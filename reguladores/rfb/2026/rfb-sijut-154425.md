@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154425
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154425/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154425"
-sha256_texto: "42e7fdd906f3d2f724252499030e6bcfa4a0c9fa6b8bed9e483631759635282e"
+sha256_texto: "c5119bacbfa52a2d4177f4e7f92811f0e14408c9514bad02fa531f7eae8ec939"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/REC nº 26, de 4 de novembro de 2026
@@ -27,6 +27,8 @@ Autorizar o fornecimento de 75.900 (Setenta e cinco mil e novecentos) selos de c
 
 Tabela
 
-<table>   <tr>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Características    do Produto</p>    </td>    <td>    <p>Quantidade    de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>JACK    DANIEL'S</p>    </td>    <td>    <p>Uísque    americano, em caixas de 12 garrafas de 1000 ML 40% GL até 8 anos.</p>    </td>    <td>    <p>75.900</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| JACK DANIEL'S | Uísque americano, em caixas de 12 garrafas de 1000 ML 40% GL até 8 anos. | 75.900 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

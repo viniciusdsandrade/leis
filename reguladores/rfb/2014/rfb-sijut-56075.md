@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56075/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56075/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56075"
-sha256_texto: "648a0fb410f4ab3e568533f34098776d68fe18cb8fb3102c05e5c8c34f07da5b"
+sha256_texto: "129c84c96bf94d199c5750ab1e51b9e9ed243950a4683d16664f76ff856ac389"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 41, de 9 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribui�
 
 – Nulidade do cadastro abaixo, em razão da coexistência em multiplicidade com a inscrição 07.453.601/0001-07:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.445.951/0001-13</p>  		</td>  		<td>  			<p>SUPER  			ESTRELA MINI MERCADO PANIFICADORA E MERCADO LTDA</p>  		</td>  		<td>  			<p>10580.720014/2014-27</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.445.951/0001-13 | SUPER ESTRELA MINI MERCADO PANIFICADORA E MERCADO LTDA | 10580.720014/2014-27 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

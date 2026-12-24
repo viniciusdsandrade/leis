@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67615/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67615/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67615"
-sha256_texto: "ed40fa72fce37c78edcc3b13b052d41bbcafbc6609c6c69e63e03cf54ce53162"
+sha256_texto: "b8a6bebcda7cd05f34299d589716efc3b19ae1b75422d77c6d676522c0f014ea"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 7, de 2 de setembro de 2015
@@ -27,7 +27,9 @@ Inspetora-Chefe da Inspetoria da Receita Federal do Brasil em Curitiba/PR, nos t
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>INTERESSADO</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>DATA  				DA INAPTIDÃO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>H.A.R.  				COMERCIAL IMPORTADORA LTDA - ME</p>  			</td>  			<td>  				<p>10.751.251/0001-61</p>  			</td>  			<td>  				<p>15165.723464/2014-96</p>  			</td>  			<td>  				<p>01/01/2013</p>  			</td>  		</tr>  	</table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| H.A.R. COMERCIAL IMPORTADORA LTDA - ME | 10.751.251/0001-61 | 15165.723464/2014-96 | 01/01/2013 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

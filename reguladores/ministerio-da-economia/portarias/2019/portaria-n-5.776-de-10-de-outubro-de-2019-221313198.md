@@ -33,4 +33,10 @@ AMPLIAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>32000</p></td><td><p>Ministério de Minas e Energia</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>22.984.589</p></td><td><p>22.984.589</p></td></tr><tr><td><p>32396</p></td><td><p>Agência Nacional de Mineração - ANM</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>6.835.411</p></td><td><p>6.835.411</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>29.820.000</p></td><td><p>29.820.000</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 32000 | Ministério de Minas e Energia | 0 | 0 | 0 | 22.984.589 | 22.984.589 |
+| 32396 | Agência Nacional de Mineração - ANM | 0 | 0 | 0 | 6.835.411 | 6.835.411 |
+|  | TOTAL | 0 | 0 | 0 | 29.820.000 | 29.820.000 |

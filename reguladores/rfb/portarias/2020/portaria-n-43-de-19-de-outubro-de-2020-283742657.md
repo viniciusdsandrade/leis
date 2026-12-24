@@ -31,4 +31,9 @@ HAMILTON SOBRAL GUEDES
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE DE ATENDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>DATA DE REINÍCIO DE ATIVIDADE PRESENCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAC - JOÃO PESSOA</p></td>      <td rowspan="1" colspan="1"><p>05 DE OUTUBRO DE 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARF- GUARABIRA</p></td>      <td rowspan="1" colspan="1"><p>05 DE OUTUBRO DE 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARF - SANTA RITA</p></td>      <td rowspan="1" colspan="1"><p>15 DE OUTUBRO DE 2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARF - ITABAIANA</p></td>      <td rowspan="1" colspan="1"><p>15 DE OUTUBRO DE 2020</p></td>     </tr>    </tbody>   </table>
+| UNIDADE DE ATENDIMENTO | DATA DE REINÍCIO DE ATIVIDADE PRESENCIAL |
+| --- | --- |
+| CAC - JOÃO PESSOA | 05 DE OUTUBRO DE 2020 |
+| ARF- GUARABIRA | 05 DE OUTUBRO DE 2020 |
+| ARF - SANTA RITA | 15 DE OUTUBRO DE 2020 |
+| ARF - ITABAIANA | 15 DE OUTUBRO DE 2020 |

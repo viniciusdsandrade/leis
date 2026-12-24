@@ -27,4 +27,23 @@ José Ricardo de Matos Cunha
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALÉXIA FREIRE SOUTO</p></td>      <td rowspan="1" colspan="1"><p>21160</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNA MONTANO</p></td>      <td rowspan="1" colspan="1"><p>17539</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINA SCHUCH DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>20135</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINE NUNES FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>20963</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIELE CRISTINA RITTER SUSZEK</p></td>      <td rowspan="1" colspan="1"><p>21230</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DENISE MALINSKI FIORESI</p></td>      <td rowspan="1" colspan="1"><p>20706</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIEL CORREA FISCHER RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>20923</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELA BUENO LUZ</p></td>      <td rowspan="1" colspan="1"><p>15346</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HUMBERTO DE MELLO CUNHA</p></td>      <td rowspan="1" colspan="1"><p>19760</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IGOR SILVA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>21242</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LINDA CHRISTINE NOGUEIRA SANFELICE</p></td>      <td rowspan="1" colspan="1"><p>19037</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARIANE SCAPIN TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>21285</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MIGUEL PEIXOTO FRANCO</p></td>      <td rowspan="1" colspan="1"><p>21122</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MILENA APARECIDA VELHO</p></td>      <td rowspan="1" colspan="1"><p>21214</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATANAEL JUNIOR COPINI</p></td>      <td rowspan="1" colspan="1"><p>20925</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULA NICOLI MORAES</p></td>      <td rowspan="1" colspan="1"><p>18826</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAUL HILGERT</p></td>      <td rowspan="1" colspan="1"><p>23103</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VICTORIA CORREA COUTO FAORO</p></td>      <td rowspan="1" colspan="1"><p>21225</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ALÉXIA FREIRE SOUTO | 21160 | RS |
+| BRUNA MONTANO | 17539 | RS |
+| CAROLINA SCHUCH DE CASTRO | 20135 | RS |
+| CAROLINE NUNES FERREIRA | 20963 | RS |
+| DANIELE CRISTINA RITTER SUSZEK | 21230 | RS |
+| DENISE MALINSKI FIORESI | 20706 | RS |
+| GABRIEL CORREA FISCHER RIBEIRO | 20923 | RS |
+| GABRIELA BUENO LUZ | 15346 | RS |
+| HUMBERTO DE MELLO CUNHA | 19760 | RS |
+| IGOR SILVA DOS SANTOS | 21242 | RS |
+| LINDA CHRISTINE NOGUEIRA SANFELICE | 19037 | RS |
+| MARIANE SCAPIN TEIXEIRA | 21285 | RS |
+| MIGUEL PEIXOTO FRANCO | 21122 | RS |
+| MILENA APARECIDA VELHO | 21214 | RS |
+| NATANAEL JUNIOR COPINI | 20925 | RS |
+| PAULA NICOLI MORAES | 18826 | RS |
+| RAUL HILGERT | 23103 | RS |
+| VICTORIA CORREA COUTO FAORO | 21225 | RS |

@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR RECEBIDO ANO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER ATUALIZADO</p><p>(PRODUÇÃO DE 2022)</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER RECEBIDO/ANO</p><p>(DIFERENÇA ENTRE O VALOR ATUALIZADO</p><p>E VALOR JÁ RECEBIDO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>231290</p></td>      <td rowspan="1" colspan="1"><p>SANTA CASA DE MISERICÓRDIA DE SOBRAL</p></td>      <td rowspan="1" colspan="1"><p>3021114</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.708.960,02</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.478.175,40</p></td>      <td rowspan="1" colspan="1"><p>R$ 769.215,38</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | ESTABELECIMENTO | CNES | GESTÃO | VALOR RECEBIDO ANO | VALOR A SER ATUALIZADO<br>(PRODUÇÃO DE 2022) | VALOR A SER RECEBIDO/ANO<br>(DIFERENÇA ENTRE O VALOR ATUALIZADO<br>E VALOR JÁ RECEBIDO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | 231290 | SANTA CASA DE MISERICÓRDIA DE SOBRAL | 3021114 | MUNICIPAL | R$ 4.708.960,02 | R$ 5.478.175,40 | R$ 769.215,38 |

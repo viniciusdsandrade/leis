@@ -23,6 +23,10 @@ Homologar a 1ª REFORMULAÇÃO ORÇAMENTÁRIA do Conselho Regional de Nutricioni
 
 CRN-6 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 8.351.711,98</p></td><td><p>Despesa Corrente: 8.351.711,98</p></td></tr><tr><td><p>Receita Capital: 3.300.000,00</p></td><td><p>Despesa Capital: 3.300.000,00</p></td></tr><tr><td><p>TOTAL: 11.651.711,98</p></td><td><p>TOTAL: 11.651.711,98</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 8.351.711,98 | Despesa Corrente: 8.351.711,98 |
+| Receita Capital: 3.300.000,00 | Despesa Capital: 3.300.000,00 |
+| TOTAL: 11.651.711,98 | TOTAL: 11.651.711,98 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO

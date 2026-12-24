@@ -23,10 +23,18 @@ Homologar a 1ª REFORMULAÇÃO ORÇAMENTÁRIA dos Conselhos Regionais de Nutrici
 
 CRN-4 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 6.772.000,00</p></td><td><p>Despesa Corrente: 7.257.000,00</p></td></tr><tr><td><p>Receita Capital: 1.386.000,00</p></td><td><p>Despesa Capital: 901.000,00</p></td></tr><tr><td><p>TOTAL: 8.158.000,00</p></td><td><p>TOTAL: 8.158.000,00</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 6.772.000,00 | Despesa Corrente: 7.257.000,00 |
+| Receita Capital: 1.386.000,00 | Despesa Capital: 901.000,00 |
+| TOTAL: 8.158.000,00 | TOTAL: 8.158.000,00 |
 
 CRN-10 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS - R$</p></td><td><p>DESPESAS - R$</p></td></tr><tr><td><p>Receita Corrente: 2.015.145,92</p></td><td><p>Despesa Corrente: 2.003.069,90</p></td></tr><tr><td><p>Receita Capital: 38.000,00</p></td><td><p>Despesa Capital: 50.076,02</p></td></tr><tr><td><p>TOTAL: 2.053.145,92</p></td><td><p>TOTAL: 2.053.145,92</p></td></tr></table>
+| RECEITAS - R$ | DESPESAS - R$ |
+| --- | --- |
+| Receita Corrente: 2.015.145,92 | Despesa Corrente: 2.003.069,90 |
+| Receita Capital: 38.000,00 | Despesa Capital: 50.076,02 |
+| TOTAL: 2.053.145,92 | TOTAL: 2.053.145,92 |
 
 RITA DE CÁSSIA FERREIRA FRUMENTO

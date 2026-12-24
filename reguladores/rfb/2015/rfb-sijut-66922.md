@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66922/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66922/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66922"
-sha256_texto: "682a56899250be99c5c45bd9d92d04de63335a0d5fb877e49ed3a5bd3fdec435"
+sha256_texto: "08ce2352c92671d8fddd519b4f9f5205568839dc85a15556fe9e0bf61b790d48"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 31, de 4 de agosto de 2015
@@ -33,4 +33,7 @@ DANIEL OLIVEIRA RIBEIRO
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>00.938.451/0001-74</p>  		</td>  		<td>  			<p>CACHAÇA  			AMAGO DA TRADIÇÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>38.470.043/0001-03</p>  		</td>  		<td>  			<p>REAL  			BLUE ICE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 00.938.451/0001-74 | CACHAÇA AMAGO DA TRADIÇÃO | De 671ml até 1000ml | 2208.40.00 | Q |
+| 38.470.043/0001-03 | REAL BLUE ICE | De 671ml até 1000ml | 2208.90.00 | N |

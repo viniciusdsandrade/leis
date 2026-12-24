@@ -27,4 +27,14 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADOLFO DA SILVA MACIEL</p></td>      <td rowspan="1" colspan="1"><p>20277</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OTÁVIO ZOLIN PIVOTO</p></td>      <td rowspan="1" colspan="1"><p>19616</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARINE MOREIRA KRAUSE</p></td>      <td rowspan="1" colspan="1"><p>20002</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUÍSA NEUKAMP DIEDRICH</p></td>      <td rowspan="1" colspan="1"><p>13977</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADOLFO DA SILVA MACIEL</p></td>      <td rowspan="1" colspan="1"><p>20277</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EVERALDO BATISTA DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>20446</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERGIO SILVA BORGES</p></td>      <td rowspan="1" colspan="1"><p>3855</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROSAINE MORAES</p></td>      <td rowspan="1" colspan="1"><p>6007</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GEÓRGIA CAMARGO GÓSS</p></td>      <td rowspan="1" colspan="1"><p>14275</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ADOLFO DA SILVA MACIEL | 20277 | RS |
+| OTÁVIO ZOLIN PIVOTO | 19616 | RS |
+| KARINE MOREIRA KRAUSE | 20002 | RS |
+| LUÍSA NEUKAMP DIEDRICH | 13977 | RS |
+| ADOLFO DA SILVA MACIEL | 20277 | RS |
+| EVERALDO BATISTA DOS SANTOS | 20446 | RS |
+| SERGIO SILVA BORGES | 3855 | RS |
+| ROSAINE MORAES | 6007 | RS |
+| GEÓRGIA CAMARGO GÓSS | 14275 | RS |

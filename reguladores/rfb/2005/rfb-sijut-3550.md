@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3550/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3550/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3550"
-sha256_texto: "e927f21ab589e1cc5758caaf3e3f58e1d017577e1974dff329495eed2e7798e6"
+sha256_texto: "03d6d6b9c7af6945063718bb2b5ff4d1be2341201dfcd7020f4aad33ff99ea10"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 9, de 9 de fevereiro de 2005
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: H1STAREX SVX Versão: SVX Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2005/2005 Nome do veículo: H1STAREX SV Versão: SV Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2005/2005
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: H1STAREX    SVX </p>    </td>    </tr>    <tr>    <td>    <p>Versão:    SVX </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 12 (doze) pessoas sentadas, incluindo o motorista </p>     </td>    </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>     <td>    <p>Cilindradas:    2.607cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca:    Hyundai </p>    </td>     </tr>   <tr>    <td>    <p>Fabricante:    Hyundai Motor Company - Coréia do Sul </p>    </td>    </tr>   <tr>    <td>     <p>Ano/modelo:    2005/2005 </p>    </td>    </tr>   <tr>    <td>    <p>Nome do veículo: H1STAREX    SV </p>    </td>    </tr>    <tr>    <td>    <p>Versão:    SV </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 12 (doze) pessoas sentadas, incluindo o motorista </p>     </td>    </tr>   <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>     <td>    <p>Cilindradas:    2.607cm³ </p>    </td>    </tr>   <tr>    <td>    <p>Marca:    Hyundai </p>    </td>     </tr>   <tr>    <td>    <p>Fabricante:    Hyundai Motor Company - Coréia do Sul </p>    </td>    </tr>   <tr>    <td>     <p>Ano/modelo:    2005/2005 </p>    </td>    </tr>  </tbody></table>
+Nome do veículo: H1STAREX SVX
+
+Versão: SVX
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: H1STAREX SV
+
+Versão: SV
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2005/2005

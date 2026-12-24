@@ -23,6 +23,8 @@ baixado_em: 2026-11-28
 
 Nº 183 - O Secretário-Executivo doConselho Nacional de Política Fazendária - CONFAZ , no uso das atribuições que lhe são conferidas pelo inciso IX, do art.5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna públicoque estão habilitadas a exercer a atividade de distribuição e revenda deequipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>           <strong>       DENOMINAÇÃO       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       ENDEREÇO       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           </p><p>              </p>             <p>           Maria             Gerliane            Rodrigues Fonseca             Calvancante            – ME      </p><p></p>             <p>           </p><p>              </p>            </td>   <td>    <p>           17.032.984/0001-50      </p><p></p>            </td>   <td>               Praça Prefeito João Freire de Carvalho, 386 –             Centro            <p></p>                                                   Cabrobó            – PE      <p></p>                        CEP: 56.180-000      <p></p>            </td>  </tr></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| Maria Gerliane Rodrigues Fonseca Calvancante – ME | 17.032.984/0001-50 | Praça Prefeito João Freire de Carvalho, 386 – Centro<br>Cabrobó – PE<br>CEP: 56.180-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

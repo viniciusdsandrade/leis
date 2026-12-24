@@ -27,7 +27,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 28: Departamento de Letras Estrangeiras Modernas - Processo nº 23071.912156/2022-11 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA RIBEIRO LISBOA</p></td>      <td rowspan="1" colspan="1"><p>7,71</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | CAMILA RIBEIRO LISBOA | 7,71 |
 
 2 - Edital nº 40/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +37,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 29: Departamento de Fisioterapia - Processo nº 23071.911276/2022-06 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 3 - Edital nº 43/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -43,7 +45,9 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 3.1.1 - Seleção nº 31: Departamento de Finanças e Controladoria - Processo nº 23071.912678/2022-79 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PRISCYLA DE MOURA LOPES FURTADO</p></td>      <td rowspan="1" colspan="1"><p>7,16</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | PRISCYLA DE MOURA LOPES FURTADO | 7,16 |
 
 4 - Edital nº 55/2022 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -51,7 +55,7 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 4.1.1 - Seleção nº 41: Departamento de Medicina - Processo nº 23071.914420/2022-90 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÃO HOUVE CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NÃO HOUVE CANDIDATO APROVADO
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

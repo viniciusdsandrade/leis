@@ -41,4 +41,10 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>IRMÃOS MINGOTI &amp; CIA LTDA - ME</p></td><td><p>06.044.464/0001-86</p></td><td><p>293</p></td></tr><tr><td><p>NENEM TRANSPORTE E TURISMO LTDA</p></td><td><p>04.697.277/0001-76</p></td><td><p>294</p></td></tr><tr><td><p>JJ TURISMO E TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS LTDA ME</p></td><td><p>18.751.408/0001-60</p></td><td><p>295</p></td></tr><tr><td><p>COOPERATIVA NACIONAL DO TRANSPORTE ALTERNATIVO DO BRASIL - COONTRAL-BR</p></td><td><p>26.681.664/0001-57</p></td><td><p>296</p></td></tr><tr><td><p>EVT TRANSPORTES LTDA</p></td><td><p>11.884.579/0001-19</p></td><td><p>297</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| IRMÃOS MINGOTI &amp; CIA LTDA - ME | 06.044.464/0001-86 | 293 |
+| NENEM TRANSPORTE E TURISMO LTDA | 04.697.277/0001-76 | 294 |
+| JJ TURISMO E TRANSPORTE RODOVIÁRIO COLETIVO DE PASSAGEIROS LTDA ME | 18.751.408/0001-60 | 295 |
+| COOPERATIVA NACIONAL DO TRANSPORTE ALTERNATIVO DO BRASIL - COONTRAL-BR | 26.681.664/0001-57 | 296 |
+| EVT TRANSPORTES LTDA | 11.884.579/0001-19 | 297 |

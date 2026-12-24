@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39751/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39751/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39751"
-sha256_texto: "bf773fdfbadb3c7f54f309df534c7616ceaf1d16c810393b4018b8a882790cfd"
+sha256_texto: "cdab816347bb7b5218433ff1b4fa48078cfc04bc75631196c83f7ecaf8ff6d33"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 12, de 26 de fevereiro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** Autorizado o fornecimento de 23.880 (vinte três mil, oitocentos e oitenta) selos para uísque importação amarelo, código 9829-14, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>23.880 </p>    </td>    <td>    <p>1.990 </p>    </td>    <td>    <p>Uísque Johnnie Walker Double Black </p>    </td>    <td>    <p>Em caixas de 12 garrafas de    1000 ml 40 GL idade até 12 anos. </p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 23.880 | 1.990 | Uísque Johnnie Walker Double Black | Em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

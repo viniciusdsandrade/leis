@@ -31,7 +31,12 @@ CONSIDERANDO a deliberação da 120ª Reunião Plenária Ordinária realizada em
 
 **Art. 1º** - O anexo I da Resolução CREF11/MS nº 278/2023 de 13 de dezembro de 2023. publicada no DOU de 02/01/2024 passa a vigorar com a seguinte alteração:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DESLOC. PARA OUTRAS CAPITAIS DE ESTADO (R$)</p></td>      <td rowspan="1" colspan="1"><p>DESLOC. PARA CAMPO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>DEMAIS DESLOCAMENTOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSELHEIROS/MEMBROS DAS CÂMARAS</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>387,86</p></td>      <td rowspan="1" colspan="1"><p>342,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLABORADOR EVENTUAL - MNISTRANTE - PALESTRANTE</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>342,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNCIONÁRIOS COMISSIONADOS/ CARGOS NÍVEL SUPERIOR</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>      <td rowspan="1" colspan="1"><p>383,90</p></td>      <td rowspan="1" colspan="1"><p>338,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS DE NÍVEL MÉDIO</p></td>      <td rowspan="1" colspan="1"><p>429,36</p></td>      <td rowspan="1" colspan="1"><p>383,90</p></td>      <td rowspan="1" colspan="1"><p>338,43</p></td>     </tr>    </tbody>   </table>
+| CARGO/FUNÇÃO | DESLOC. PARA OUTRAS CAPITAIS DE ESTADO (R$) | DESLOC. PARA CAMPO GRANDE | DEMAIS DESLOCAMENTOS |
+| --- | --- | --- | --- |
+| CONSELHEIROS/MEMBROS DAS CÂMARAS | 600,00 | 387,86 | 342,23 |
+| COLABORADOR EVENTUAL - MNISTRANTE - PALESTRANTE | 600,00 | 600,00 | 342,23 |
+| FUNCIONÁRIOS COMISSIONADOS/ CARGOS NÍVEL SUPERIOR | 600,00 | 383,90 | 338,43 |
+| CARGOS DE NÍVEL MÉDIO | 429,36 | 383,90 | 338,43 |
 
 **Art. 2º** - Esta Resolução entra em vigor a partir de 1º de janeiro de 2025
 

@@ -35,7 +35,15 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 17 SP 21</p><p>II - membro: Fernanda Machado Bezerra, oftalmologista, CRM 159015;</p></td></tr><tr><td><p>III - membro: Marcos Paulo Suehiro Dantas, oftalmologista, CRM 162834;</p><p>IV - membro: Pedro Augusto Costa de Andrade, oftalmologista, CRM 146418;</p></td></tr><tr><td><p>V - membro: Ricardo Rodrigues Radi, oftalmologista, CRM 150911.</p></td></tr></table>
+I - Nº do SNT: 1 11 17 SP 21
+
+II - membro: Fernanda Machado Bezerra, oftalmologista, CRM 159015;
+
+III - membro: Marcos Paulo Suehiro Dantas, oftalmologista, CRM 162834;
+
+IV - membro: Pedro Augusto Costa de Andrade, oftalmologista, CRM 146418;
+
+V - membro: Ricardo Rodrigues Radi, oftalmologista, CRM 150911.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 506/SAS/MS, de 9 de março de 2017, publicada no Diário Oficial da União nº 54, de 20 de março de 2017, Seção 1, página 70, o membro a seguir:
 
@@ -43,7 +51,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 07 SP 41</p></td></tr><tr><td><p>II - membro: Wande Liparizzi Filho, nefrologista, CRM 106378.</p></td></tr></table>
+I - Nº do SNT: 1 01 07 SP 41
+
+II - membro: Wande Liparizzi Filho, nefrologista, CRM 106378.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

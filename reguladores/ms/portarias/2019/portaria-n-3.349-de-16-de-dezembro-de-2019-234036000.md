@@ -35,7 +35,9 @@ Considerando a documentação apresentada pelo Município de Codó/MA na Propost
 
 **Art. 1º** Fica habilitado, no âmbito da Rede Cegonha, o Centro de Parto Normal vinculado ao estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CPN</p></td><td><p>Nº DE QUARTOS PPP</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (ANO R$)</p></td></tr><tr><td><p>210330</p></td><td><p>MA</p></td><td><p>CODÓ</p></td><td><p>HGM HOSPITAL GERAL MUNICIPAL DR MARCOLINO JR</p></td><td><p>2449641</p></td><td><p>MUNICIPAL</p></td><td><p>15959</p></td><td><p>PERI-HOSPITALAR NOSSA SENHORA DE LOURDES</p></td><td><p>5</p></td><td><p>14.12 - UNIDADE DE CENTRO DE PARTO NORMAL PERI-HOSPITALAR 5PPP</p></td><td><p>1.200.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CPN | Nº DE QUARTOS PPP | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (ANO R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 210330 | MA | CODÓ | HGM HOSPITAL GERAL MUNICIPAL DR MARCOLINO JR | 2449641 | MUNICIPAL | 15959 | PERI-HOSPITALAR NOSSA SENHORA DE LOURDES | 5 | 14.12 - UNIDADE DE CENTRO DE PARTO NORMAL PERI-HOSPITALAR 5PPP | 1.200.000,00 |
 
 **Parágrafo único.** O Ministério da Saúde acompanhará as informações sobre as ações executadas pelo Centro de Parto Normal, podendo suspender a habilitação a qualquer momento, caso constatado o não cumprimento dos requisitos de constituição e habilitação estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

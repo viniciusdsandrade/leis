@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53337/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53337/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53337"
-sha256_texto: "0ed9ddfa84aa548ab0016bd8c49979eade2595be86e6037b5881041fe15684d3"
+sha256_texto: "359974425f904261a2ace1350d634c546055bc127048f3a241d4fee5e9523258"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAP nº 1, de 13 de junho de 2014
@@ -25,7 +25,10 @@ O INSPETOR-SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAPANEMA-PR, no uso das at
 
 **Art. 1°** - Incluir no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEISE  			CRISTINA DE LIMA PEREIRA</p>  		</td>  		<td>  			<p>063.427.829-03</p>  		</td>  		<td>  			<p>10935.721827/2014-77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CÉLIO  			RODRIGUES JÚNIOR</p>  		</td>  		<td>  			<p>337.516.668-00</p>  		</td>  		<td>  			<p>10935.721828/2014-11</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| DEISE CRISTINA DE LIMA PEREIRA | 063.427.829-03 | 10935.721827/2014-77 |
+| CÉLIO RODRIGUES JÚNIOR | 337.516.668-00 | 10935.721828/2014-11 |
 
 **Art. 2º** - O número de registro do ajudante de despachante aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoas Físicas (CPF) na Receita Federal do Brasil, conforme prescreve o art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012.
 

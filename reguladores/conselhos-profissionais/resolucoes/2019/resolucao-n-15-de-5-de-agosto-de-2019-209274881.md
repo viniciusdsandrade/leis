@@ -25,7 +25,10 @@ CONSIDERANDO o decidido na 20ª Reunião Plenária, do XVII Plenário do Conselh
 
 **Art. 1º** - Aprovar a Primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 20ª Região, para o exercício de 2019, conforme o que segue:
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>R$ 2.666.432,56</p></td><td><p>Despesas Correntes</p></td><td><p>R$ 2.621.932,56</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>R$ 1.364.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>R$ 1.408.500,56</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 4.030.432,56</p></td><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 4.030.432,56</p></td></tr></table>
+| Receitas Correntes | R$ 2.666.432,56 | Despesas Correntes | R$ 2.621.932,56 |
+| --- | --- | --- | --- |
+| Receitas de Capital | R$ 1.364.000,00 | Despesas de Capital | R$ 1.408.500,56 |
+| TOTAL DA RECEITA | R$ 4.030.432,56 | TOTAL DA DESPESA | R$ 4.030.432,56 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

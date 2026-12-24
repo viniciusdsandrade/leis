@@ -21,7 +21,16 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Sunny Side of the Doc", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table><tr></tr><tr><td><p></p><p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS</p><p>INTERNACIONAIS-2018</p><p>SUNNY SIDE OF THE DOC</p><p></p></td></tr><tr><td><p></p><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p><p></p></td></tr><tr><td><p>1</p></td><td><p>Filmes Mais Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>Filmart Produções Artísticas Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Sambaqui Cultural Cine Vídeo Ltda. ME</p></td></tr><tr><td><p>4</p></td><td><p>DDK Digital Ltda EPP</p></td></tr><tr><td><p>5</p></td><td><p>Canal Azul Produções Culturais Ltda.</p></td></tr><tr><td><p>6</p></td><td><p>Terra Firme Produções Cinematográficas Ltda-ME</p></td></tr><tr><td><p>7</p></td><td><p>Juliano Geanfrancesco Luccas ME</p></td></tr></table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS<br>INTERNACIONAIS-2018<br>SUNNY SIDE OF THE DOC |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Filmes Mais Ltda. |
+| 2 | Filmart Produções Artísticas Ltda. |
+| 3 | Sambaqui Cultural Cine Vídeo Ltda. ME |
+| 4 | DDK Digital Ltda EPP |
+| 5 | Canal Azul Produções Culturais Ltda. |
+| 6 | Terra Firme Produções Cinematográficas Ltda-ME |
+| 7 | Juliano Geanfrancesco Luccas ME |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

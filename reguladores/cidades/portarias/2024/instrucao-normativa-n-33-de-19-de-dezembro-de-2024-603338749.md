@@ -45,7 +45,10 @@ II - a implantação e o custeio da infraestrutura de distribuição de energia 
 
 9.1 ...............................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Renda Bruta Familiar Mensal</p></td>      <td rowspan="1" colspan="1"><p>Prestação mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 1.412,00 (mil quatrocentos e doze reais)</p></td>      <td rowspan="1" colspan="1"><p>10% (dez por cento) da renda familiar, observada parcela mínima de R$ 80,00 (oitenta reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 1.412,01 (mil quatrocentos e doze reais e um centavo) a R$ 4.700,00 (quatro mil e setecentos reais)</p></td>      <td rowspan="1" colspan="1"><p>15% (quinze por cento) da renda familiar, subtraindo-se R$ 70,60 (setenta reais e sessenta centavos) do valor apurado</p></td>     </tr>    </tbody>   </table>
+| Renda Bruta Familiar Mensal | Prestação mensal |
+| --- | --- |
+| Até R$ 1.412,00 (mil quatrocentos e doze reais) | 10% (dez por cento) da renda familiar, observada parcela mínima de R$ 80,00 (oitenta reais) |
+| De R$ 1.412,01 (mil quatrocentos e doze reais e um centavo) a R$ 4.700,00 (quatro mil e setecentos reais) | 15% (quinze por cento) da renda familiar, subtraindo-se R$ 70,60 (setenta reais e sessenta centavos) do valor apurado |
 
 .....................................
 

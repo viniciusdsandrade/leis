@@ -51,16 +51,34 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Municípios com mudança de tipo de ESF para ESFR
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>ESFR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301308</p> 			</td> 			<td> 			<p>Codajás</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301852</p> 			</td> 			<td> 			<p>Iranduba</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>1502905</p> 			</td> 			<td> 			<p>Curuçá</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>1504752</p> 			</td> 			<td> 			<p>Mojuí dos Campos</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>5</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1301308 | Codajás | 1 |
+| AM | 1301852 | Iranduba | 2 |
+| PA | 1502905 | Curuçá | 1 |
+| PA | 1504752 | Mojuí dos Campos | 1 |
+| Total | - | 4 | 5 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>INE da ESFR</p> 			</td> 			<td> 			<p>Número de Unidade de Apoio</p> 			</td> 			<td> 			<p>Número de Embarcação</p> 			</td> 			<td> 			<p>Custeio mensal das embarcações</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301308</p> 			</td> 			<td> 			<p>Codajás</p> 			</td> 			<td> 			<p>0000008575</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>R$ 10.695,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301852</p> 			</td> 			<td> 			<p>Iranduba</p> 			</td> 			<td> 			<p>0000009148</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>1 porte diferenciado*</p> 			</td> 			<td> 			<p>R$ 5.347,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301852</p> 			</td> 			<td> 			<p>Iranduba</p> 			</td> 			<td> 			<p>0000009253</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>1 porte diferenciado*</p> 			</td> 			<td> 			<p>R$ 5.347,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>1502905</p> 			</td> 			<td> 			<p>Curuçá</p> 			</td> 			<td> 			<p>0000023558</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>R$ 2.673,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>1504752</p> 			</td> 			<td> 			<p>Mojuí dos Campos</p> 			</td> 			<td> 			<p>0001531689</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>R$ 2.673,75</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município | INE da ESFR | Número de Unidade de Apoio | Número de Embarcação | Custeio mensal das embarcações |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301308 | Codajás | 0000008575 | 4 | 4 | R$ 10.695,00 |
+| AM | 1301852 | Iranduba | 0000009148 | 3 | 1 porte diferenciado\* | R$ 5.347,50 |
+| AM | 1301852 | Iranduba | 0000009253 | 3 | 1 porte diferenciado\* | R$ 5.347,50 |
+| PA | 1502905 | Curuçá | 0000023558 | 1 | 1 | R$ 2.673,75 |
+| PA | 1504752 | Mojuí dos Campos | 0001531689 | 4 | 1 | R$ 2.673,75 |
 
 (\*) Conforme estabelece os §§ 1º e 2º do art. 72 da Seção IX da Portaria de Consolidação nº 6 de 28 de setembro de 2017.
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>INE da ESFR</p> 			</td> 			<td> 			<p>Agente Comunitário de Saúde</p> 			</td> 			<td> 			<p>Microscopista</p> 			</td> 			<td> 			<p>Auxiliar ou Técnico de Enfermagem</p> 			</td> 			<td> 			<p>Auxiliar ou Técnico de Saúde Bucal</p> 			</td> 			<td> 			<p>Profissional de nível superior</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301308</p> 			</td> 			<td> 			<p>Codajás</p> 			</td> 			<td> 			<p>8575</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301852</p> 			</td> 			<td> 			<p>Iranduba</p> 			</td> 			<td> 			<p>9148</p> 			</td> 			<td> 			<p>7*</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1301852</p> 			</td> 			<td> 			<p>Iranduba</p> 			</td> 			<td> 			<p>9253</p> 			</td> 			<td> 			<p>7*</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>1502905</p> 			</td> 			<td> 			<p>Curuçá</p> 			</td> 			<td> 			<p>23558</p> 			</td> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PA</p> 			</td> 			<td> 			<p>1504752</p> 			</td> 			<td> 			<p>Mojuí dos Campos</p> 			</td> 			<td> 			<p>1531689</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301308 | Codajás | 8575 | - | 6 | 11 | - | 1 |
+| AM | 1301852 | Iranduba | 9148 | 7\* | 3 | 3 | 1 | 2 |
+| AM | 1301852 | Iranduba | 9253 | 7\* | 2 | 3 | 1 | 2 |
+| PA | 1502905 | Curuçá | 23558 | 12 | - | 2 | 1 | 2 |
+| PA | 1504752 | Mojuí dos Campos | 1531689 | - | 1 | 1 | 1 | 1 |
 
 (\*) Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

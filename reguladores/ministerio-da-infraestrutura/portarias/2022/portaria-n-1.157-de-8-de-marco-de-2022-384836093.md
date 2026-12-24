@@ -33,4 +33,23 @@ Diretor-Geral
 
 ## ANEXO I — LISTAGEM DOS ATOS NORMATIVOS INFERIORES A DECRETO REVOGADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>Normativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2003</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 1/DIT, de 27/11/2003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2007</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 1/DG, de 01/01/2007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2008</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço 3/DG, de 03/05/2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2011</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço DG nº 2, de 18/01/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2012</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Serviço 001/2012/DIREX, de 23/01/2012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2014</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 1916, de 08/12/2014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Instrução de Serviço nº 3, de 03/02/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 1.616, de 08/09/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2016</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 1737, de 23/09/2016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Memorando 14/2017/CGCONT/DIR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2017</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 923, de 15/05/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 750, de 09/02/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular 955/2018/ASSJUR/DIR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2018</p></td>      <td rowspan="1" colspan="1"><p>Memorando-Circular nº 2461/2018/COPERT/CGPERT/DIR/DNIT SEDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2319, de 05/04/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019</p></td>      <td rowspan="1" colspan="1"><p>Ofício-Circular 2044/CGMRR/DIR de 24/06/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Serviço nº 1, de 23/03/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Resolução CONSAD nº 38, de 16/04/2020</p></td>     </tr>    </tbody>   </table>
+| Ano | Normativo |
+| --- | --- |
+| 2003 | Instrução de Serviço 1/DIT, de 27/11/2003 |
+| 2007 | Instrução de Serviço 1/DG, de 01/01/2007 |
+| 2008 | Instrução de Serviço 3/DG, de 03/05/2008 |
+| 2011 | Instrução de Serviço DG nº 2, de 18/01/2011 |
+| 2012 | Ordem de Serviço 001/2012/DIREX, de 23/01/2012 |
+| 2014 | Portaria nº 1916, de 08/12/2014 |
+| 2016 | Instrução de Serviço nº 3, de 03/02/2016 |
+| 2016 | Portaria nº 1.616, de 08/09/2016 |
+| 2016 | Portaria nº 1737, de 23/09/2016 |
+| 2017 | Memorando 14/2017/CGCONT/DIR |
+| 2017 | Portaria nº 923, de 15/05/2017 |
+| 2018 | Portaria nº 750, de 09/02/2018 |
+| 2018 | Memorando-Circular 955/2018/ASSJUR/DIR |
+| 2018 | Memorando-Circular nº 2461/2018/COPERT/CGPERT/DIR/DNIT SEDE |
+| 2019 | Portaria nº 2319, de 05/04/2019 |
+| 2019 | Ofício-Circular 2044/CGMRR/DIR de 24/06/2019 |
+| 2020 | Ordem de Serviço nº 1, de 23/03/2020 |
+| 2020 | Resolução CONSAD nº 38, de 16/04/2020 |

@@ -67,10 +67,34 @@ II - redução da base de cálculo do ICMS, de tal forma que a carga tributária
 
 (BENS DO ATIVO IMOBILIZADO - CLÁUSULA PRIMEIRA, I DO *CAPUT*)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>BENS</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1.</p> </td> <td> <p>Cisalho</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>2.</p> </td> <td> <p>Punsadora</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>3.</p> </td> <td> <p>Pregadora</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>4.</p> </td> <td> <p>Cabine de pintura</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>Compressora de ar</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>6.</p> </td> <td> <p>Máq solda mig/mag</p> </td> <td> <p>85151900</p> </td> </tr><tr><td> <p>7.</p> </td> <td> <p>Maquina de pino</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>8.</p> </td> <td> <p>Cisalho de cobre</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>9.</p> </td> <td> <p>Punsadora de cobre manual</p> </td> <td> <p>85437099</p> </td> </tr><tr><td> <p>10.</p> </td> <td> <p>Pregadora de cobre</p> </td> <td> <p>85437099</p> </td> </tr></tbody></table>
+| ITEM | BENS | NCM |
+| --- | --- | --- |
+| 1. | Cisalho | 85437099 |
+| 2. | Punsadora | 85437099 |
+| 3. | Pregadora | 85437099 |
+| 4. | Cabine de pintura | 85437099 |
+| 5. | Compressora de ar | 85437099 |
+| 6. | Máq solda mig/mag | 85151900 |
+| 7. | Maquina de pino | 85437099 |
+| 8. | Cisalho de cobre | 85437099 |
+| 9. | Punsadora de cobre manual | 85437099 |
+| 10. | Pregadora de cobre | 85437099 |
 
 ## ANEXO II
 
 (CLÁUSULA PRIMEIRA, II DO *CAPUT*)
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>1.</p> </td> <td> <p>Quadros, painéis, consoles, cabinas, armários e outros suportes com dois ou mais aparelhos das posições 85.35 ou 85.36, para comando elétrico ou distribuição de energia elétrica, incluídos os que incorporem instrumentos ou aparelhos do Capítulo 90, bem como os aparelhos de comando numérico, exceto os aparelhos de comutação da posição 85.17</p> </td> <td> <p>8537</p> </td> </tr><tr><td> <p>2.</p> </td> <td> <p>Para tensão não superior a 1.000V</p> </td> <td> <p>8537.10</p> </td> </tr><tr><td> <p>3.</p> </td> <td> <p>Comando numérico computadorizado (CNC)</p> </td> <td> <p>8537.10.1</p> </td> </tr><tr><td> <p>4.</p> </td> <td> <p>Com processador e barramento de 32 bits ou superior, incorporando recursos gráficos e execução de macros, resolução inferior ou igual a 1 micrômetro e capacidade de conexão digital para servo-acionamento, com monitor policromático</p> </td> <td> <p>8537.10.11</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>Outros</p> </td> <td> <p>8537.10.19</p> </td> </tr><tr><td> <p>6.</p> </td> <td> <p>Controladores programáveis</p> </td> <td> <p>8537.10.20</p> </td> </tr><tr><td> <p>7.</p> </td> <td> <p>Controladores de demanda de energia elétrica</p> </td> <td> <p>8537.10.30</p> </td> </tr><tr><td> <p>8.</p> </td> <td> <p>Outros</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td> <p>9.</p> </td> <td> <p>Para tensão superior a 1.000V</p> </td> <td> <p>8537.20</p> </td> </tr><tr><td> <p>10.</p> </td> <td> <p>Subestações isoladas a gás (GIS - “Gas-Insulated Switchgear” ou HIS - “Highly Integrated Switchgear”), para tensão superior a 52kV</p> </td> <td> <p>8537.20.10</p> </td> </tr><tr><td> <p>11.</p> </td> <td> <p>Outros</p> </td> <td> <p>8537.20.90</p> </td> </tr><tr><td> <p>12.</p> </td> <td> <p>Quadros, painéis, consoles, cabinas, armários e outros suportes, da posição 85.37, desprovidos dos seus aparelhos</p> </td> <td> <p>8538.10.00</p> </td> </tr></tbody></table>
+| ITEM | PRODUTO | NCM |
+| --- | --- | --- |
+| 1. | Quadros, painéis, consoles, cabinas, armários e outros suportes com dois ou mais aparelhos das posições 85.35 ou 85.36, para comando elétrico ou distribuição de energia elétrica, incluídos os que incorporem instrumentos ou aparelhos do Capítulo 90, bem como os aparelhos de comando numérico, exceto os aparelhos de comutação da posição 85.17 | 8537 |
+| 2. | Para tensão não superior a 1.000V | 8537.10 |
+| 3. | Comando numérico computadorizado (CNC) | 8537.10.1 |
+| 4. | Com processador e barramento de 32 bits ou superior, incorporando recursos gráficos e execução de macros, resolução inferior ou igual a 1 micrômetro e capacidade de conexão digital para servo-acionamento, com monitor policromático | 8537.10.11 |
+| 5. | Outros | 8537.10.19 |
+| 6. | Controladores programáveis | 8537.10.20 |
+| 7. | Controladores de demanda de energia elétrica | 8537.10.30 |
+| 8. | Outros | 8537.10.90 |
+| 9. | Para tensão superior a 1.000V | 8537.20 |
+| 10. | Subestações isoladas a gás (GIS - “Gas-Insulated Switchgear” ou HIS - “Highly Integrated Switchgear”), para tensão superior a 52kV | 8537.20.10 |
+| 11. | Outros | 8537.20.90 |
+| 12. | Quadros, painéis, consoles, cabinas, armários e outros suportes, da posição 85.37, desprovidos dos seus aparelhos | 8538.10.00 |

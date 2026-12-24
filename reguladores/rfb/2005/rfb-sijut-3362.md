@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3362/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3362/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3362"
-sha256_texto: "03a94baa760643b25e14cf693131fcda28d0a7a00b438b1b9fb649d40c95c227"
+sha256_texto: "81cea89c6e29f24334a38a1c9b448f983faad4795b6adb7406762f57f38c62c1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 5, de 13 de janeiro de 2005
@@ -29,7 +29,12 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III - R NEXT UL KS FTB 05/07/2004 III - R NEXT LI KS FTB 05/07/2004 III - M MALBORO UL KS SP 10/11/2004 III - R MALBORO UL KS FT 10/11/2004
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>      </td>    <td>    <p>MARCA    COMERCIAL </p>       </td>    <td>    <p>VERSÃO </p>      </td>    <td>    <p>VIGÊNCIA </p>      </td>    </tr>    <tr>    <td>    <p>III - R</p>      </td>    <td>    <p>NEXT </p>      </td>    <td>     <p>UL KS FTB </p>      </td>    <td>    <p>05/07/2004 </p>      </td>    </tr>   <tr>    <td>     <p>III - R</p>      </td>    <td>    <p>NEXT </p>      </td>    <td>    <p>LI KS FTB </p>       </td>    <td>    <p>05/07/2004    </p>      </td>    </tr>   <tr>    <td>    <p>III - M</p>       </td>    <td>    <p>MALBORO </p>      </td>    <td>    <p>UL KS SP </p>      </td>    <td>     <p>10/11/2004    </p>      </td>    </tr>   <tr>    <td>    <p>III - R</p>      </td>    <td>     <p>MALBORO </p>      </td>    <td>    <p>UL KS FT </p>      </td>    <td>    <p>10/11/2004    </p>            </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III - R | NEXT | UL KS FTB | 05/07/2004 |
+| III - R | NEXT | LI KS FTB | 05/07/2004 |
+| III - M | MALBORO | UL KS SP | 10/11/2004 |
+| III - R | MALBORO | UL KS FT | 10/11/2004 |
 
 **Art. 2º** Os enquadramentos a que se refere o artigo anterior foram comunicados à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

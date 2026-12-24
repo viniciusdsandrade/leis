@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47334/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47334/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47334"
-sha256_texto: "c7b83198ecae3a3a773c965b990912af2cd90474c42977f1e8ba11bb9a0f9486"
+sha256_texto: "97190529fd8736e1fd1ea1b6819a7102e3513054df078fe34bfb0b524c32b16d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 15, de 25 de outubro de 2013
@@ -25,11 +25,21 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 1\. INCLUIR no Registro de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>Américo    Pereira Conceição</p>    </td>    <td>    <p>000.459.530-07</p>    </td>    <td>    <p>11050.721753/2013-14</p>    </td>   </tr>   <tr>    <td>    <p>Claudiomiro Gonçalves Neves</p>    </td>    <td>    <p>484.078.790-53</p>    </td>    <td>    <p>11050.721754/2013-51</p>    </td>   </tr>   <tr>    <td>    <p>Kaue Roselli</p>    </td>    <td>    <p>019.488.320-54</p>    </td>    <td>    <p>11050.721638/2013-31</p>    </td>   </tr>   <tr>    <td>    <p>Paulo Alan Silveira Ribeiro</p>    </td>    <td>    <p>997.068.810-34</p>    </td>    <td>    <p>11050.721639/2013-86</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Américo Pereira Conceição | 000.459.530-07 | 11050.721753/2013-14 |
+| Claudiomiro Gonçalves Neves | 484.078.790-53 | 11050.721754/2013-51 |
+| Kaue Roselli | 019.488.320-54 | 11050.721638/2013-31 |
+| Paulo Alan Silveira Ribeiro | 997.068.810-34 | 11050.721639/2013-86 |
 
 2\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, das seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nº    REGISTRO</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>   </tr>   <tr>    <td>    <p>10A.02.243</p>    </td>    <td>    <p>Américo Pereira Conceição</p>    </td>    <td>    <p>000.459.530-07</p>    </td>   </tr>   <tr>    <td>    <p>10A.02.970</p>    </td>    <td>    <p>Claudiomiro Gonçalves Neves</p>    </td>    <td>    <p>484.078.790-53</p>    </td>   </tr>   <tr>    <td>    <p>10A.03.699</p>    </td>    <td>    <p>Kaue Roselli</p>    </td>    <td>    <p>019.488.320-54</p>    </td>   </tr>   <tr>    <td>    <p>10A.02.716</p>    </td>    <td>    <p>Paulo Alan Silveira Ribeiro</p>    </td>    <td>    <p>997.068.810-34</p>    </td>   </tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.02.243 | Américo Pereira Conceição | 000.459.530-07 |
+| 10A.02.970 | Claudiomiro Gonçalves Neves | 484.078.790-53 |
+| 10A.03.699 | Kaue Roselli | 019.488.320-54 |
+| 10A.02.716 | Paulo Alan Silveira Ribeiro | 997.068.810-34 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

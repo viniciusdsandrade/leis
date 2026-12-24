@@ -31,7 +31,10 @@ CONSIDERANDO a manifestação da Secretaria da Fazenda e Planejamento do Estado 
 
 “
 
-<table><tbody><tr><td colspan="2"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>685.</p> </td> <td> <p>CAE-LIDER TRAINING DO BRASIL LTDA.</p> <p>CNPJ: 13.558.731/0001-07</p> <p>IE: 127.691.404.112</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>685.</td><td>CAE-LIDER TRAINING DO BRASIL LTDA.<br>CNPJ: 13.558.731/0001-07<br>IE: 127.691.404.112</td></tr>
+</table>
 
 ”.
 

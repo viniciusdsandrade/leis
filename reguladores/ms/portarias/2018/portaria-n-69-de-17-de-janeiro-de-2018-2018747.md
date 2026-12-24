@@ -37,7 +37,13 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Patos de Minas/MG</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital Regional Antônio Dias</p></td></tr><tr><td><p>CNES</p></td><td><p>2726726</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr><tr><td><p>Nº de leitos GAR</p></td><td><p>08</p></td></tr></table>
+| Município | Patos de Minas/MG |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital Regional Antônio Dias |
+| CNES | 2726726 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
+| Nº de leitos GAR | 08 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos nas mencionadas Portarias, poderá ter suspensos os efeitos de sua habilitação.
 

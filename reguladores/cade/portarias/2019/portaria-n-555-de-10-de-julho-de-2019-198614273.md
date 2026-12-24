@@ -35,4 +35,10 @@ Unidade de Avaliação: Conselho Administrativo de Defesa Econômica - Cade
 
 Ano Base: 2019/2020
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Meta</p></td><td><p>Percentual (%)</p></td></tr><tr><td><p>Prazo Médio de Ato de Concentração Sumário no Cade</p></td><td><p>&lt; 30</p></td><td><p>20</p></td></tr><tr><td><p>Número de Edições da Revista de Defesa da Concorrência</p></td><td><p>2</p></td><td><p>20</p></td></tr><tr><td><p>Documentos hábeis avaliados pela UCG sem restrições</p></td><td><p>³ 95%</p></td><td><p>20</p></td></tr><tr><td><p>Número de horas em evento de capacitação</p></td><td><p>10.000</p></td><td><p>20</p></td></tr><tr><td><p>Novos serviços digitais disponibilizados</p></td><td><p>3</p></td><td><p>20</p></td></tr></table>
+| Indicador | Meta | Percentual (%) |
+| --- | --- | --- |
+| Prazo Médio de Ato de Concentração Sumário no Cade | &lt; 30 | 20 |
+| Número de Edições da Revista de Defesa da Concorrência | 2 | 20 |
+| Documentos hábeis avaliados pela UCG sem restrições | ³ 95% | 20 |
+| Número de horas em evento de capacitação | 10.000 | 20 |
+| Novos serviços digitais disponibilizados | 3 | 20 |

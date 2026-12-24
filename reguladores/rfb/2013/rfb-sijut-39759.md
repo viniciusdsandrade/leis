@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39759/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39759/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39759"
-sha256_texto: "02b139125426622f21792fc78dc0b883899f24e40d1ce3503e556ef5aadccafb"
+sha256_texto: "3d8dc06a872ec5f17cf58ec97b1076a33a5e33a5a40cf0ada370012c012388f4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/DOU nº 6, de 25 de fevereiro de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM DOURADOS/MS, no uso das 
 
 **Art. 1º** Declarar NULO os CPF’s abaixo relacionados por ter sido constatada fraude na inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROC. ADMINISTRATIVO </p>    </td>   </tr>   <tr>    <td>    <p>448.453.831-87 </p>    </td>    <td>    <p>SILVESTRE RAMAO GONÇALVES </p>    </td>    <td>    <p>13161.720932/2012-13 </p>    </td>   </tr>   <tr>    <td>    <p>052.343.881-82 </p>    </td>    <td>    <p>RRITA ESPINDULA </p>    </td>    <td>    <p>13161.720893/2012-54 </p>    </td>   </tr>   <tr>    <td>    <p>035.288.171-27 </p>    </td>    <td>    <p>HELENA RIBEIROS </p>    </td>    <td>    <p>13161.720923/2011-41 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROC. ADMINISTRATIVO |
+| --- | --- | --- |
+| 448.453.831-87 | SILVESTRE RAMAO GONÇALVES | 13161.720932/2012-13 |
+| 052.343.881-82 | RRITA ESPINDULA | 13161.720893/2012-54 |
+| 035.288.171-27 | HELENA RIBEIROS | 13161.720923/2011-41 |
 
 ELVIS CAIÇARA DA SILVA
 

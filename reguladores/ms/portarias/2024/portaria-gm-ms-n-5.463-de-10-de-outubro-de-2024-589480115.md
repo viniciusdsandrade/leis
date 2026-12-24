@@ -39,4 +39,6 @@ SWEDENBERGER DO NASCIMENTO BARBOSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código do IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Nº Propostas SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>Tipo SRT</p></td>      <td rowspan="1" colspan="1"><p>Parcela única</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>351518</p></td>      <td rowspan="1" colspan="1"><p>Espírito Santo do Pinhal</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>202808</p></td>      <td rowspan="1" colspan="1"><p>6582087</p></td>      <td rowspan="1" colspan="1"><p>SRT tipo II</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | Código do IBGE | Município | Gestão | Nº Propostas SAIPS | CNES | Tipo SRT | Parcela única |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 351518 | Espírito Santo do Pinhal | Municipal | 202808 | 6582087 | SRT tipo II | R$ 20.000,00 |

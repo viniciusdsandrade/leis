@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 07 PE 03</p></td></tr><tr><td><p>IX - membro: Lúcio de Vieira Leite Maranhão, oftalmologista, CRM 15656.</p></td></tr></table>
+Nº do SNT 1 11 07 PE 03
+
+IX - membro: Lúcio de Vieira Leite Maranhão, oftalmologista, CRM 15656.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 11, da Portaria nº 637/SAS/MS, de 28 de maio de 2019, publicada no Diário Oficial da União nº 104, de 31 de maio de 2019, Seção 1, página 63, o membro a seguir:
 
@@ -43,7 +45,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 17 GO 02</p></td></tr><tr><td><p>VIII - membro: Rodrigo Rosa de Lima, urologista, CRM 15274.</p></td></tr></table>
+Nº do SNT 1 01 17 GO 02
+
+VIII - membro: Rodrigo Rosa de Lima, urologista, CRM 15274.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 5°, da Portaria nº 2.019/SAS/MS, de 24 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de dezembro de 2018, Seção 1, página 429, o membro a seguir:
 
@@ -51,7 +55,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 16 GO 03</p></td></tr><tr><td><p>VII - membro: Rodrigo Rosa de Lima, urologista, CRM 15274.</p></td></tr></table>
+Nº do SNT 1 01 16 GO 03
+
+VII - membro: Rodrigo Rosa de Lima, urologista, CRM 15274.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada no art. 2°, da Portaria nº 267/SAS/MS, de 25 de fevereiro de 2019, publicada no Diário Oficial da União nº 42, de 28 fevereiro de 2019, Seção 1, página 157, o membro a seguir:
 
@@ -59,7 +65,9 @@ CÓRNEA: 24.07
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 19 GO 01</p></td></tr><tr><td><p>V - membro: Isabella Franco Bastos, oftamologista, CRM 19512.</p></td></tr></table>
+Nº do SNT 1 11 19 GO 01
+
+V - membro: Isabella Franco Bastos, oftamologista, CRM 19512.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada no art. 7°, da Portaria nº 1.532/SAS/MS, de 25 de setembro de 2018, publicada no Diário Oficial da União nº 189, de 1º de outubro de 2018, Seção 1, página 71, o membro a seguir:
 
@@ -67,7 +75,9 @@ CÓRNEA: 24.07
 
 GOÍAS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 00 GO 07</p></td></tr><tr><td><p>XIII - membro: Bruno Viana Gonçalves, oftamologista, CRM 20463.</p></td></tr></table>
+Nº do SNT 1 11 00 GO 07
+
+XIII - membro: Bruno Viana Gonçalves, oftamologista, CRM 20463.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

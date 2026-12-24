@@ -35,7 +35,13 @@ Considerando a necessidade de acelerar a estruturação e a consolidação da re
 
 **Art. 1º** Ficam habilitados serviços residenciais terapêuticos para realizarem os Procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS, conforme Portaria nº 857, de 22 de agosto de 2012 e estabelecidos recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 864.000,00 (oitocentos e sessenta e quatro mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Goiás e Municípios, conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Gestão do Serviço</p></td><td><p>Tipo</p></td><td><p>Código</p></td><td><p>SAIPS</p></td><td><p>Nº de Moradores</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>GO</p></td><td><p>Morrinhos</p></td><td><p>521380</p></td><td><p>7093691</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>82.27</p></td><td><p>14307</p></td><td><p>10</p></td><td><p>R$ 240.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>Palmelo</p></td><td><p>521580</p></td><td><p>5128544</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>82.28</p></td><td><p>14563</p></td><td><p>10</p></td><td><p>R$ 240.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>Rio Verde</p></td><td><p>521880</p></td><td><p>5930081</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>82.29</p></td><td><p>36334</p></td><td><p>10</p></td><td><p>R$ 240.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>Silvânia</p></td><td><p>522060</p></td><td><p>7214235</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>82.30</p></td><td><p>20478</p></td><td><p>6</p></td><td><p>R$ 144.000,00</p></td></tr><tr><td><p>TOTAL R$ 864.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Gestão do Serviço | Tipo | Código | SAIPS | Nº de Moradores | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Morrinhos | 521380 | 7093691 | Municipal | SRT II | 82.27 | 14307 | 10 | R$ 240.000,00 |
+| GO | Palmelo | 521580 | 5128544 | Municipal | SRT II | 82.28 | 14563 | 10 | R$ 240.000,00 |
+| GO | Rio Verde | 521880 | 5930081 | Municipal | SRT II | 82.29 | 36334 | 10 | R$ 240.000,00 |
+| GO | Silvânia | 522060 | 7214235 | Municipal | SRT II | 82.30 | 20478 | 6 | R$ 144.000,00 |
+| TOTAL R$ 864.000,00 |  |  |  |  |  |  |  |  |  |
 
 **Art. 2º** Determinar que o Fundo Nacional de Saúde adote as medidas necessárias para a transferência, regular e automática, do montante estabelecido no Art. 1º, ao Fundos Municipais de Saúde, em parcelas mensais, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

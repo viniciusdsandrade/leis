@@ -23,15 +23,35 @@ O DIRETOR-GERAL DO CENTRO FEDERAL DE EDUCAÇÃO TECNOLÓGICA CELSO SUCKOW DA FON
 
 MARACANÃ - ENGENHARIA MECÂNICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>RESULTADO<strong>FINAL</strong></p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JONATAS MOTTA QUIRINO</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRENNO TAVARES DUARTE</p></td>      <td rowspan="1" colspan="1"><p>5,60</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AYRTON ALEF CASTANHEIRA PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>5,27</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRÍGIDA BASTOS DE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>5,03</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA CAROLINA VIANA PASSOS</p></td>      <td rowspan="1" colspan="1"><p>4,73</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| **NOME** | RESULTADO**FINAL** | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| JONATAS MOTTA QUIRINO | 9,07 | 1º COLOCADO |
+| BRENNO TAVARES DUARTE | 5,60 | 2º COLOCADO |
+| AYRTON ALEF CASTANHEIRA PEREIRA | 5,27 | 3º COLOCADO |
+| BRÍGIDA BASTOS DE ALMEIDA | 5,03 | 4º COLOCADO |
+| ANA CAROLINA VIANA PASSOS | 4,73 | 5º COLOCADO |
 
 MARACANÃ - RELAÇÕES INTERNACIONAIS E HISTÓRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BIANCA PEREIRA BITTENCOURT</p></td>      <td rowspan="1" colspan="1"><p>8,43</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDRÉA BROWNING GILL</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IVI VASCONCELOS ELIAS</p></td>      <td rowspan="1" colspan="1"><p>8,23</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FRANCISCO EDUARDO LEMOS DE MATOS</p></td>      <td rowspan="1" colspan="1"><p>8,07</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LETICIA CORDEIRO SIMÕES DE MORAES LIMA</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VICTÓRIA MONTEIRO DA SILVA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,90</p></td>      <td rowspan="1" colspan="1"><p>6º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KARINA STANGE CALANDRIN</p></td>      <td rowspan="1" colspan="1"><p>7,83</p></td>      <td rowspan="1" colspan="1"><p>7º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| BIANCA PEREIRA BITTENCOURT | 8,43 | 1º COLOCADO |
+| ANDRÉA BROWNING GILL | 8,33 | 2º COLOCADO |
+| IVI VASCONCELOS ELIAS | 8,23 | 3º COLOCADO |
+| FRANCISCO EDUARDO LEMOS DE MATOS | 8,07 | 4º COLOCADO |
+| LETICIA CORDEIRO SIMÕES DE MORAES LIMA | 8,00 | 5º COLOCADO |
+| VICTÓRIA MONTEIRO DA SILVA SANTOS | 7,90 | 6º COLOCADO |
+| KARINA STANGE CALANDRIN | 7,83 | 7º COLOCADO |
 
 NOVA IGUAÇU - ENGENHARIA DE CONTROLE E AUTOMAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JAIR LUIZ DE AZEVEDO FILHO</p></td>      <td rowspan="1" colspan="1"><p>4,53</p></td>      <td rowspan="1" colspan="1"><p>1º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENE CRUZ FREIRE</p></td>      <td rowspan="1" colspan="1"><p>4,07</p></td>      <td rowspan="1" colspan="1"><p>2º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOSÉ VICTOR GONÇALEZ DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>3º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERGIO OCORDERO CALVIMONTES</p></td>      <td rowspan="1" colspan="1"><p>2,83</p></td>      <td rowspan="1" colspan="1"><p>4º COLOCADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROQUE HUDSON DA SILVA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>2,73</p></td>      <td rowspan="1" colspan="1"><p>5º COLOCADO</p></td>     </tr>    </tbody>   </table>
+| NOME | RESULTADO FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- |
+| JAIR LUIZ DE AZEVEDO FILHO | 4,53 | 1º COLOCADO |
+| RENE CRUZ FREIRE | 4,07 | 2º COLOCADO |
+| JOSÉ VICTOR GONÇALEZ DE SOUZA | 3,00 | 3º COLOCADO |
+| SERGIO OCORDERO CALVIMONTES | 2,83 | 4º COLOCADO |
+| ROQUE HUDSON DA SILVA MARTINS | 2,73 | 5º COLOCADO |
 
 **Art. 2º.** Esta portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

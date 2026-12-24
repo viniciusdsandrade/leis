@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67998/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67998/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67998"
-sha256_texto: "55f397e69c9b02574108a9abdf98a2cc47dda5cb6e2a35f63d02fc14a41924dc"
+sha256_texto: "108ec7581dde977f306d974c0cb3115d3555977c394e20fe4e9e31dc794ba3be"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 59, de 18 de setembro de 2015
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ das pessoas jurídicas excluídas.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>02.741.174/0001-30</p>  		</td>  		<td>  			<p>13.283.767/0001-17</p>  		</td>  		<td>  			<p>14.739.122/0001-09</p>  		</td>  	</tr>  </table>
+| 02.741.174/0001-30 | 13.283.767/0001-17 | 14.739.122/0001-09 |
+| --- | --- | --- |

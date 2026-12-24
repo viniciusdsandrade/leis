@@ -35,7 +35,14 @@ A **cláusula primeira** do Convênio ICMS 101/97 , de 12 de dezembro de 1997, p
 
 "Cláusula primeira Ficam isentas do ICMS as operações com os produtos a seguir indicados, classificados na posição ou código da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH:
 
-<table><tr><td>               <p>      DISCRIMINAÇÃO     </p>    </td>    <td>               <p>      CÓDIGO NBM/SH     </p>    </td>   </tr><tr><td>               <p>      Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos     </p>    </td>    <td>               <p>      8412.80.00     </p>    </td>   </tr><tr><td>               <p>      Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em     </p>     <p>      corrente contínua, com potência não superior a 2 HP     </p>    </td>    <td>               <p>      8413.81.00     </p>    </td>   </tr><tr><td>               <p>      Aquecedores solares de água     </p>    </td>    <td>               <p>      8419.19.10     </p>    </td>   </tr><tr><td>               <p>      Gerador fotovoltaico de potência não superior a 750W     </p>    </td>    <td>               <p>      8501.31.20     </p>    </td>   </tr><tr><td>               <p>      Aerogeradores de energia eólica     </p>    </td>    <td>               <p>      8502.31.00     </p>    </td>   </tr><tr><td>               <p>      Células solares não montadas     </p>    </td>    <td>               <p>      8541.40.16     </p>    </td>   </tr></table>
+| DISCRIMINAÇÃO | CÓDIGO NBM/SH |
+| --- | --- |
+| Aerogeradores para conversão de energia dos ventos em energia mecânica para fins de bombeamento de água e/ou moagem de grãos | 8412.80.00 |
+| Bomba para líquidos, para uso em sistema de energia solar fotovoltaico em<br>corrente contínua, com potência não superior a 2 HP | 8413.81.00 |
+| Aquecedores solares de água | 8419.19.10 |
+| Gerador fotovoltaico de potência não superior a 750W | 8501.31.20 |
+| Aerogeradores de energia eólica | 8502.31.00 |
+| Células solares não montadas | 8541.40.16 |
 
 **Parágrafo único** O benefício previsto no "caput" somente se aplica aos equipamentos que forem isentos ou tributados à alíquota zero do Imposto sobre Produtos Industrializados."
 

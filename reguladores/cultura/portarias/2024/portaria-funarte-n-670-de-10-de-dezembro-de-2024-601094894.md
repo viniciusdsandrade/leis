@@ -23,11 +23,15 @@ Considerando: A Portaria Funarte nº 669, de 06 de dezembro de 2024, publicada n
 
 **Art. 1º** Substituir a Inabilitada da classificação da etapa de habilitação Joselita Almeida Cerqueira, conforme itens 13,8, 13.9 e 13.10 do edital, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>358630</p></td>      <td rowspan="1" colspan="1"><p>Joselita Almeida Cerqueira</p></td>      <td rowspan="1" colspan="1"><p>Lita Cerqueira: Através do tempo</p></td>      <td rowspan="1" colspan="1"><p>Negro(a)</p></td>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>49,88</p></td>      <td rowspan="1" colspan="1"><p>Inabilitada</p></td>     </tr>    </tbody>   </table>
+| ID | PROPONENTE | PROPOSTA | TIPO DE INSCRIÇÃO | REGIÃO | NOTA | SITUAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 358630 | Joselita Almeida Cerqueira | Lita Cerqueira: Através do tempo | Negro(a) | Nordeste | 49,88 | Inabilitada |
 
 **Art. 2°** Homologar a classificação de Uiler Costa Santos para a etapa de habilitação, conforme item 13.12 do edital, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ID</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>NOTA</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>360143</p></td>      <td rowspan="1" colspan="1"><p>Uiler Studio</p></td>      <td rowspan="1" colspan="1"><p>Coroas</p></td>      <td rowspan="1" colspan="1"><p>Negro(a)</p></td>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>38,82</p></td>      <td rowspan="1" colspan="1"><p>Para habilitação</p></td>     </tr>    </tbody>   </table>
+| ID | PROPONENTE | PROPOSTA | TIPO DE INSCRIÇÃO | REGIÃO | NOTA | SITUAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 360143 | Uiler Studio | Coroas | Negro(a) | Nordeste | 38,82 | Para habilitação |
 
 **Art. 3°** Esta portaria entra em vigor na data de sua publicação.
 

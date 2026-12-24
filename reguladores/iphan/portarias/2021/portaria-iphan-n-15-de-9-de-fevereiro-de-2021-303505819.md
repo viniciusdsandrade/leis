@@ -273,21 +273,91 @@ LARISSA PEIXOTO
 
 ## ANEXO I — SOLICITAÇÃO DE CESSÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgão de origem:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgão solicitante:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Servidor:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Matrícula:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Cargo:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/função a ser ocupado:</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>Fundamento legal para a cessão:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Unidade onde serão desempenhadas as atividades:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Localidade onde serão desempenhadas as atividades:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Competências institucionais da unidade:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Atividades que serão desempenhadas:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Entregas previstas:</p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Órgão de origem:</td></tr>
+<tr><td colspan="2">Órgão solicitante:</td></tr>
+<tr><td colspan="2">Servidor:</td></tr>
+<tr><td>Matrícula:</td><td>Cargo:</td></tr>
+<tr><td>Cargo/função a ser ocupado:</td><td>Fundamento legal para a cessão:</td></tr>
+<tr><td colspan="2">Unidade onde serão desempenhadas as atividades:</td></tr>
+<tr><td colspan="2">Localidade onde serão desempenhadas as atividades:</td></tr>
+<tr><td colspan="2">Competências institucionais da unidade:</td></tr>
+<tr><td colspan="2">Atividades que serão desempenhadas:</td></tr>
+<tr><td colspan="2">Entregas previstas:</td></tr>
+</table>
 
 ## ANEXO II — SOLICITAÇÃO DE REQUISIÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de Requisitante:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgão de Requisitado:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundamento legal para a requisição:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade onde serão desempenhadas as atividades:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localidade onde serão desempenhadas as atividades:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Competências institucionais da unidade:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades que serão desempenhadas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entregas previstas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Competências necessárias do servidor:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Competências desejadas:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Formação acadêmica:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo da requisição se houver:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras informações relevantes:</p><p></p></td>     </tr>    </tbody>   </table>
+Órgão de Requisitante:
+
+Órgão de Requisitado:
+
+Fundamento legal para a requisição:
+
+Unidade onde serão desempenhadas as atividades:
+
+Localidade onde serão desempenhadas as atividades:
+
+Competências institucionais da unidade:
+
+Atividades que serão desempenhadas:
+
+Entregas previstas:
+
+Competências necessárias do servidor:
+
+Competências desejadas:
+
+Formação acadêmica:
+
+Prazo da requisição se houver:
+
+Outras informações relevantes:
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>INDICAÇÕES ESPECÍFICAS DA UNIDADE COM SERVIDOR COM PERFIL IDENTIFICADO PARA ATENDER AS ATIVIDADES PRETENDIDAS PELO ÓRGÃO REQUISITANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Unidade:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quant. de servidores lotados:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quant. de servidores em efetivo exercício:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lotação Ideal:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quant. de servidores licenciados, afastados, cedidos e requisitados conforme alíneas "b" a "e" do inciso I do art. 7º, da Portaria XXX, de XXX de 2020</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Observações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>__________________________________</p><p>NOME DO SERVIDOR DA UNIDADE DE GESTÃO DE PESSOAS RESPONSÁVEL PELO PREENCHIMENTO</p><p>Matrícula nº</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>OBSERVAÇÃO: Deverá ser preenchido um formulário para cada unidade que possui servidor com as qualidades técnicas necessárias para desempenhar as atividades pretendidas pelo órgão requisitante.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">INDICAÇÕES ESPECÍFICAS DA UNIDADE COM SERVIDOR COM PERFIL IDENTIFICADO PARA ATENDER AS ATIVIDADES PRETENDIDAS PELO ÓRGÃO REQUISITANTE</td></tr>
+<tr><td>Nome da Unidade:</td><td></td></tr>
+<tr><td>Quant. de servidores lotados:</td><td></td></tr>
+<tr><td>Quant. de servidores em efetivo exercício:</td><td></td></tr>
+<tr><td>Lotação Ideal:</td><td></td></tr>
+<tr><td>Quant. de servidores licenciados, afastados, cedidos e requisitados conforme alíneas "b" a "e" do inciso I do art. 7º, da Portaria XXX, de XXX de 2020</td><td></td></tr>
+<tr><td colspan="2">Observações:</td></tr>
+<tr><td colspan="2">__________________________________<br>NOME DO SERVIDOR DA UNIDADE DE GESTÃO DE PESSOAS RESPONSÁVEL PELO PREENCHIMENTO<br>Matrícula nº</td></tr>
+<tr><td colspan="2">OBSERVAÇÃO: Deverá ser preenchido um formulário para cada unidade que possui servidor com as qualidades técnicas necessárias para desempenhar as atividades pretendidas pelo órgão requisitante.</td></tr>
+</table>
 
 ## ANEXO IV — INFORMAÇÕES DA UNIDADE DE GESTÃO DE PESSOAS
 
 SOLICITAÇÃO DE CESSÃO DE SERVIDOR DO IPHAN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>1. INFORMAÇÕES PRELIMINARES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome do servidor:</p><p></p></td>      <td rowspan="1" colspan="4"><p>Matrícula:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo efetivo:</p><p></p></td>      <td rowspan="1" colspan="4"><p>Data de início do exercício:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Escolaridade exigida para o cargo ocupado pelo servidor no IPHAN:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Unidade de Exercício:</p><p></p></td>      <td rowspan="1" colspan="4"><p>Código:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Estágio Probatório:</p><p></p><p>( ) Sim, data prevista para o término ______/______/_______. ( ) Não.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>O servidor está notificado em procedimento administrativo disciplinar?</p><p>( ) Sim. ( ) Não.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Concordância do servidor quanto a cessão ( ) Sim, fls.__________. ( ) Não, fls.__________.</p><p></p><p>Pode ser consignada mediante mensagem de correio eletrônico.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>1.1. DADOS DA CESSÃO, DO ÓRGÃO CESSIONÁRIO E DO ÔNUS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>O pedido de cessão vincula-se ao exercício de cargo ou função comissionada? ( ) Sim. ( ) Não.</p><p>Para atender a situação previstas em lei específica? ( ) Sim. ( ) Não.</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Órgão cessionário:</p><p></p></td>      <td rowspan="1" colspan="1"><p>SIGLA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Se Órgão da União, qual Poder: ( ) Executivo. ( ) Legislativo. ( ) Judiciário.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Empresas pública ou sociedades de economia mista:</p><p>( ) Sim. ( ) Não.</p><p>1. ( )Não recebe recursos do Tesouro Nacional para o custeio total ou parcial de despesas de pessoal ou para o custeio em geral.</p><p>2. ( ) Recebe recursos do Tesouro Nacional para o custeio total ou parcial de despesas de pessoal ou para o custeio em geral.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>Qual cargo em comissão ou função de confiança o servidor exercerá?</p><p></p></td>      <td rowspan="1" colspan="2"><p>Código do cargo /função:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>A cessão para outros Poderes ou Entes Federativos somente ocorrerá para o exercício de cargo em comissão ou função de confiança com graduação mínima equivalente ao nível 4 do Grupo-DAS. Indicar a equivalência, observadas as disposições da Portaria nº 121/ME/GM, de 27 de março de 2019, ou outra norma que a venha suceder com igual finalidade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>A cessão será com ônus para: ( ) Cedente. ( ) Cessionário.</p><p>Em caso de ônus para o cessionário atentar-se que o valor a ser reembolsado será apresentado mensalmente discriminado por parcela, devendo ser efetivado mediante GRU, observadas as indicações do Anexo VII desta Portaria.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>1.2. INDICAÇÕES ESPECÍFICAS QUANTO AO NÚMERO DE SERVIDORES DA UNIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da Unidade</p><p></p><p></p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="3"><p>Quantidade de servidores:</p></td>      <td rowspan="1" colspan="2"><p>Lotação ideal:</p><p></p><p></p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>Quantidade de servidores licenciados, afastados, cedidos e requisitados conforme alíneas "b" a "e" do inciso I do art. 7º, da Portaria XXX, de XXX de 2020</p><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Lotados:</p><p></p><p></p><p></p></td>      <td rowspan="1" colspan="2"><p>Em efetivo exercício:</p><p></p><p></p></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Observações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p></p><p>__________________________________________________</p><p>NOME DO SERVIDOR DA UNIDADE DE GESTÃO DE PESSOAS RESPONSÁVEL PELO PREENCHIMENTO</p><p>Matrícula nº</p><p></p><p>___________________________,_______/_____/______.</p><p>(local) (data)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">1. INFORMAÇÕES PRELIMINARES</td></tr>
+<tr><td colspan="3">Nome do servidor:</td><td colspan="4">Matrícula:</td></tr>
+<tr><td colspan="3">Cargo efetivo:</td><td colspan="4">Data de início do exercício:</td></tr>
+<tr><td colspan="7">Escolaridade exigida para o cargo ocupado pelo servidor no IPHAN:</td></tr>
+<tr><td colspan="3">Unidade de Exercício:</td><td colspan="4">Código:</td></tr>
+<tr><td colspan="7">Estágio Probatório:<br>( ) Sim, data prevista para o término ______/______/_______. ( ) Não.</td></tr>
+<tr><td colspan="7">O servidor está notificado em procedimento administrativo disciplinar?<br>( ) Sim. ( ) Não.</td></tr>
+<tr><td colspan="7">Concordância do servidor quanto a cessão ( ) Sim, fls.__________. ( ) Não, fls.__________.<br>Pode ser consignada mediante mensagem de correio eletrônico.</td></tr>
+<tr><td colspan="7">1.1. DADOS DA CESSÃO, DO ÓRGÃO CESSIONÁRIO E DO ÔNUS</td></tr>
+<tr><td colspan="7">O pedido de cessão vincula-se ao exercício de cargo ou função comissionada? ( ) Sim. ( ) Não.<br>Para atender a situação previstas em lei específica? ( ) Sim. ( ) Não.</td></tr>
+<tr><td colspan="6">Órgão cessionário:</td><td>SIGLA:</td></tr>
+<tr><td colspan="7">Se Órgão da União, qual Poder: ( ) Executivo. ( ) Legislativo. ( ) Judiciário.</td></tr>
+<tr><td colspan="7">Empresas pública ou sociedades de economia mista:<br>( ) Sim. ( ) Não.<br>1. ( )Não recebe recursos do Tesouro Nacional para o custeio total ou parcial de despesas de pessoal ou para o custeio em geral.<br>2. ( ) Recebe recursos do Tesouro Nacional para o custeio total ou parcial de despesas de pessoal ou para o custeio em geral.</td></tr>
+<tr><td colspan="5">Qual cargo em comissão ou função de confiança o servidor exercerá?</td><td colspan="2">Código do cargo /função:</td></tr>
+<tr><td colspan="7">A cessão para outros Poderes ou Entes Federativos somente ocorrerá para o exercício de cargo em comissão ou função de confiança com graduação mínima equivalente ao nível 4 do Grupo-DAS. Indicar a equivalência, observadas as disposições da Portaria nº 121/ME/GM, de 27 de março de 2019, ou outra norma que a venha suceder com igual finalidade.</td></tr>
+<tr><td colspan="7">A cessão será com ônus para: ( ) Cedente. ( ) Cessionário.<br>Em caso de ônus para o cessionário atentar-se que o valor a ser reembolsado será apresentado mensalmente discriminado por parcela, devendo ser efetivado mediante GRU, observadas as indicações do Anexo VII desta Portaria.</td></tr>
+<tr><td colspan="7">1.2. INDICAÇÕES ESPECÍFICAS QUANTO AO NÚMERO DE SERVIDORES DA UNIDADE</td></tr>
+<tr><td>Nome da Unidade</td><td colspan="3">Quantidade de servidores:</td><td colspan="2">Lotação ideal:</td><td>Quantidade de servidores licenciados, afastados, cedidos e requisitados conforme alíneas "b" a "e" do inciso I do art. 7º, da Portaria XXX, de XXX de 2020</td></tr>
+<tr><td></td><td>Lotados:</td><td colspan="2">Em efetivo exercício:</td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="7">Observações:</td></tr>
+<tr><td colspan="7">__________________________________________________<br>NOME DO SERVIDOR DA UNIDADE DE GESTÃO DE PESSOAS RESPONSÁVEL PELO PREENCHIMENTO<br>Matrícula nº<br>___________________________,_______/_____/______.<br>(local) (data)</td></tr>
+</table>
 
 OBSERVAÇÕES
 
@@ -315,11 +385,28 @@ OBSERVAÇÕES
 
 ## ANEXO V — MANIFESTAÇÃO DA CHEFIA IMEDIATA ACERCA DE CESSÃO DE SERVIDOR INTEGRANTE DO QUADRO DE PESSOAL DO IPHAN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>1. INDICAÇÕES ESPECIFICAS - CHEFIA IMEDIATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1.1. MANIFESTAÇÃO CIRCUNSTANCIADA DA CHEFIA IMEDIATA ACERCA DA CESSÃO SOLICITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>A análise deve primar pela oportunidade e conveniência para a Administração, avaliando, sobretudo o comprometimento do serviço prestado pela respectiva unidade:</p><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>_________________,_______/_____/_____</p><p>(local) (data)</p><p></p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p>______________________________________</p><p>NOME E ASSINATURA DA CHEFIA IMEDIATA</p><p></p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">1. INDICAÇÕES ESPECIFICAS - CHEFIA IMEDIATA</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">1.1. MANIFESTAÇÃO CIRCUNSTANCIADA DA CHEFIA IMEDIATA ACERCA DA CESSÃO SOLICITADA</td></tr>
+<tr><td colspan="2">A análise deve primar pela oportunidade e conveniência para a Administração, avaliando, sobretudo o comprometimento do serviço prestado pela respectiva unidade:</td></tr>
+<tr><td>_________________,_______/_____/_____<br>(local) (data)</td><td>______________________________________<br>NOME E ASSINATURA DA CHEFIA IMEDIATA</td></tr>
+</table>
 
 ## ANEXO VI — TERMO DE APRESENTAÇÃO QUANDO DO ENCERRAMENTO DE CESSÃO A PEDIDO DO SERVIDOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Eu, ___________________________________________________________________________</p><p>(nome do servidor)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupante do cargo:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Matrícula:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Então cedido ao (à)________________________________________________________________________</p><p>(órgão/entidade)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Conforme Portaria nº___________/______________________________, de ____/____/_____.</p><p>(órgão emitente)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Apresento-me nesta data ______/______/_____, para retomada ao efetivo exercício junto ao Instituto do Patrimônio Histórico e Artístico Nacional - Iphan, em razão do encerramento da cessão em _____/_____/_____ a meu pedido.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>______________,_______/_____/_____</p><p>(local) (data)</p><p></p></td>      <td rowspan="1" colspan="1"><p></p><p>______________________________________</p><p>Assinatura do servidor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Recebimento na Unidade de Gestão de Pessoas</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>______________,_______/_____/_____</p><p>(local) (data)</p><p></p><p></p></td>      <td rowspan="1" colspan="1"><p>______________________________________</p><p>Nome/Matrícula Servidor da Unidade</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Eu, ___________________________________________________________________________<br>(nome do servidor)</td></tr>
+<tr><td>Ocupante do cargo:</td><td>Matrícula:</td></tr>
+<tr><td colspan="2">Então cedido ao (à)________________________________________________________________________<br>(órgão/entidade)</td></tr>
+<tr><td colspan="2">Conforme Portaria nº___________/______________________________, de ____/____/_____.<br>(órgão emitente)</td></tr>
+<tr><td colspan="2">Apresento-me nesta data ______/______/_____, para retomada ao efetivo exercício junto ao Instituto do Patrimônio Histórico e Artístico Nacional - Iphan, em razão do encerramento da cessão em _____/_____/_____ a meu pedido.</td></tr>
+<tr><td>______________,_______/_____/_____<br>(local) (data)</td><td>______________________________________<br>Assinatura do servidor</td></tr>
+<tr><td colspan="2">Recebimento na Unidade de Gestão de Pessoas</td></tr>
+<tr><td>______________,_______/_____/_____<br>(local) (data)</td><td>______________________________________<br>Nome/Matrícula Servidor da Unidade</td></tr>
+</table>
 
 OBSERVAÇÕES
 

@@ -23,7 +23,12 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 1º** Estabelecer o calendário para o preenchimento do Coleta ano base 2021.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Preenchimento dos dados</p><p>- dados cadastrais do programa;</p><p>- docentes;</p><p>- discentes e</p><p>- trabalhos de conclusão</p></td>      <td rowspan="1" colspan="1"><p>Até 20/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Coleta automática dos dados pela Plataforma Sucupira</p><p></p></td>      <td rowspan="1" colspan="1"><p>De 20/5 a 23/5/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Homologação pela Pró-Reitoria dos dados enviados</p><p></p></td>      <td rowspan="1" colspan="1"><p>De 24/5 a 03/06/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COLETA - ano base 2021</p><p>Preenchimento e homologação dos dados</p><p>- projetos e linhas de pesquisa;</p><p>- disciplinas e</p><p>- produção intelectual</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2023</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | DATA |
+| --- | --- |
+| COLETA - ano base 2021<br>Preenchimento dos dados<br>- dados cadastrais do programa;<br>- docentes;<br>- discentes e<br>- trabalhos de conclusão | Até 20/05/2022 |
+| COLETA - ano base 2021<br>Coleta automática dos dados pela Plataforma Sucupira | De 20/5 a 23/5/2022 |
+| COLETA - ano base 2021<br>Homologação pela Pró-Reitoria dos dados enviados | De 24/5 a 03/06/2022 |
+| COLETA - ano base 2021<br>Preenchimento e homologação dos dados<br>- projetos e linhas de pesquisa;<br>- disciplinas e<br>- produção intelectual | Até 31/03/2023 |
 
 **Art. 2º** A proposta do programa será enviada no último ano do quadriênio.
 

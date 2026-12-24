@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64855/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64855/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64855"
-sha256_texto: "f384dc8159e8b74e4c3a38bf4633338844b8e5bfb6f89e1f233024ec6a1a5f11"
+sha256_texto: "043f1314602bee6783bf87c1579e13007bcef2f38b5f6f2c89d96c35d5c8254e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 56, de 29 de maio de 2015
@@ -25,7 +25,17 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria nº 372, de 24 de outubro de 2014, do Ministério dos Transportes , publicada no D.O.U de 27 de outubro de 2014
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:   			GOETZE LOBATO ENGENHARIA LTDA, participante do CONSORCIO    			NOVA 323, CNPJ 21.212.814/0001-60</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			: 89.952.709/0001-09</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:   			51.227.34834/74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Projeto área de infraestrutura de transporte  			rodoviário conforme  descrito na Portaria 372, de 24  			de outubro de 2014, de titularidade da empresa CONCESSIONÁRIO  			ROTA DAS FRONTEIRAS S/A.  CNPJ 20.438.642/0001-84,   			habilitada pelo Ato Declaratório Executivo da Delegacia da  			Receita Federal do Brasil em Maringá nº 1, de 14 de  			Janeiro  de 2015,publicado no DOU de 15 de Janeiro de 2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: 26/09/2014 a 26/03/2019   			conforme contrato   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA : Transportes   			</p>  		</td>  	</tr>  </table>
+EMPRESA: GOETZE LOBATO ENGENHARIA LTDA, participante do CONSORCIO NOVA 323, CNPJ 21.212.814/0001-60
+
+CNPJ : 89.952.709/0001-09
+
+CEI: 51.227.34834/74
+
+NOME DO PROJETO: Projeto área de infraestrutura de transporte rodoviário conforme descrito na Portaria 372, de 24 de outubro de 2014, de titularidade da empresa CONCESSIONÁRIO ROTA DAS FRONTEIRAS S/A. CNPJ 20.438.642/0001-84, habilitada pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Maringá nº 1, de 14 de Janeiro de 2015,publicado no DOU de 15 de Janeiro de 2015
+
+PRAZO ESTIMADO DE EXECUÇÃO: 26/09/2014 a 26/03/2019 conforme contrato
+
+SETOR DE INFRAESTRUTURA : Transportes
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

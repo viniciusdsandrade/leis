@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73044/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73044/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73044"
-sha256_texto: "e0d505af64ff246ec184348012583c9ef7fe5db76b068d8f328deb17ca21824b"
+sha256_texto: "f8c058f021ae8dbc76bae35b77cf101c323c70341239a9773bd11518eb131ca5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SAN nº 2, de 15 de abril de 2016
@@ -43,4 +43,4 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>83.313.247/0001-95</p>  		</td>  		<td>  			<p><br>  			</p>  		</td>  	</tr>  </table>
+83.313.247/0001-95

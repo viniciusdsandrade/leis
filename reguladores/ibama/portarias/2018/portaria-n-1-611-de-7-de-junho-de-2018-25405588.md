@@ -53,4 +53,29 @@ SUELY ARAÚJO
 
 ## ANEXO I — RELAÇÃO DOS CETAS DO IBAMA
 
-<table><tr></tr><tr><td><p>ID</p></td><td><p>UF</p></td><td><p>LOCALIDADE</p></td></tr><tr><td><p>1</p></td><td><p>AC</p></td><td><p>Rio Branco</p></td></tr><tr><td><p>2</p></td><td><p>AL</p></td><td><p>Maceió</p></td></tr><tr><td><p>3</p></td><td><p>AM</p></td><td><p>Manaus</p></td></tr><tr><td><p>4</p></td><td><p>AP</p></td><td><p>Macapá</p></td></tr><tr><td><p>5</p></td><td><p>BA</p></td><td><p>Porto Seguro</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>Salvador</p></td></tr><tr><td><p>7</p></td><td><p>CE</p></td><td><p>Fortaleza</p></td></tr><tr><td><p>8</p></td><td><p>DF</p></td><td><p>Brasília</p></td></tr><tr><td><p>9</p></td><td><p>ES</p></td><td><p>Serra</p></td></tr><tr><td><p>10</p></td><td><p>GO</p></td><td><p>Goiânia</p></td></tr><tr><td><p>11</p></td><td><p>MA</p></td><td><p>São Luiz</p></td></tr><tr><td><p>12</p></td><td><p>MG</p></td><td><p>Belo Horizonte</p></td></tr><tr><td><p>13</p></td><td><p>MG</p></td><td><p>CRAS Lagoa Grande - Nova Lima-MG</p></td></tr><tr><td><p>14</p></td><td><p>MG</p></td><td><p>Juiz de Fora</p></td></tr><tr><td><p>15</p></td><td><p>MG</p></td><td><p>Montes Claros</p></td></tr><tr><td><p>16</p></td><td><p>PA</p></td><td><p>Belém</p></td></tr><tr><td><p>17</p></td><td><p>PB</p></td><td><p>Cabedelo</p></td></tr><tr><td><p>18</p></td><td><p>PI</p></td><td><p>Teresina</p></td></tr><tr><td><p>19</p></td><td><p>RJ</p></td><td><p>Seropédica</p></td></tr><tr><td><p>20</p></td><td><p>RN</p></td><td><p>Natal</p></td></tr><tr><td><p>21</p></td><td><p>RS</p></td><td><p>Porto Alegre</p></td></tr><tr><td><p>22</p></td><td><p>RR</p></td><td><p>Boa Vista</p></td></tr><tr><td><p>23</p></td><td><p>SE</p></td><td><p>Aracaju</p></td></tr><tr><td><p>24</p></td><td><p>SP</p></td><td><p>Lorena</p></td></tr></table>
+| ID | UF | LOCALIDADE |
+| --- | --- | --- |
+| 1 | AC | Rio Branco |
+| 2 | AL | Maceió |
+| 3 | AM | Manaus |
+| 4 | AP | Macapá |
+| 5 | BA | Porto Seguro |
+| 6 | BA | Salvador |
+| 7 | CE | Fortaleza |
+| 8 | DF | Brasília |
+| 9 | ES | Serra |
+| 10 | GO | Goiânia |
+| 11 | MA | São Luiz |
+| 12 | MG | Belo Horizonte |
+| 13 | MG | CRAS Lagoa Grande - Nova Lima-MG |
+| 14 | MG | Juiz de Fora |
+| 15 | MG | Montes Claros |
+| 16 | PA | Belém |
+| 17 | PB | Cabedelo |
+| 18 | PI | Teresina |
+| 19 | RJ | Seropédica |
+| 20 | RN | Natal |
+| 21 | RS | Porto Alegre |
+| 22 | RR | Boa Vista |
+| 23 | SE | Aracaju |
+| 24 | SP | Lorena |

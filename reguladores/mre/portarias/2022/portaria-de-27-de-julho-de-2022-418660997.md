@@ -21,6 +21,11 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaportes diplomáticos, com base no art. 6º, § 3º, do Decreto 5.978, de 4 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Cargo / Função</p></td>      <td rowspan="1" colspan="1"><p>Missão / Justificativa</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Lucas de Andrade Ribeiro</p></td>      <td rowspan="1" colspan="1"><p>Polícia Federal</p></td>      <td rowspan="1" colspan="1"><p>Adido policial federal adjunto</p></td>      <td rowspan="1" colspan="1"><p>Desempenho de funções análogas às do adido e substituição deste em suas ausências.</p></td>      <td rowspan="1" colspan="1"><p>09/02/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciene Batista Gomes</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cônjuge</p></td>      <td rowspan="1" colspan="1"><p>09/02/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Lucas de Andrade Ribeiro Filho</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Filho dependente</p></td>      <td rowspan="1" colspan="1"><p>09/02/2026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>André Luís Gomes de Andrade Ribeiro</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Filho dependente</p></td>      <td rowspan="1" colspan="1"><p>09/02/2026</p></td>     </tr>    </tbody>   </table>
+| Nomes | Instituição | Cargo / Função | Missão / Justificativa | Validade do passaporte |
+| --- | --- | --- | --- | --- |
+| João Lucas de Andrade Ribeiro | Polícia Federal | Adido policial federal adjunto | Desempenho de funções análogas às do adido e substituição deste em suas ausências. | 09/02/2026 |
+| Luciene Batista Gomes |  |  | Cônjuge | 09/02/2026 |
+| João Lucas de Andrade Ribeiro Filho |  |  | Filho dependente | 09/02/2026 |
+| André Luís Gomes de Andrade Ribeiro |  |  | Filho dependente | 09/02/2026 |
 
 CARLOS ALBERTO FRANCO FRANÇA

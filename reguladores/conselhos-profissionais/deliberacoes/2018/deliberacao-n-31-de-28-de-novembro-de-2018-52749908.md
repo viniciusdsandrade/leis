@@ -33,11 +33,24 @@ DELIBERA:
 
 ANUIDADE PESSOA FÍSICA
 
-<table><tr></tr><tr><td><p>CONDIÇÃO</p></td><td><p>VALOR ANUIDADE em R$</p></td></tr><tr><td><p>Nível Superior</p></td><td><p>R$ 543,08</p></td></tr><tr><td><p>Nível Médio</p></td><td><p>R$ 271,53</p></td></tr><tr><td><p>Recém-formados Nível Superior</p></td><td><p>R$ 271,54</p></td></tr><tr><td><p>Recém-formados Nível Médio</p></td><td><p>R$ 135,77</p></td></tr></table>
+| CONDIÇÃO | VALOR ANUIDADE em R$ |
+| --- | --- |
+| Nível Superior | R$ 543,08 |
+| Nível Médio | R$ 271,53 |
+| Recém-formados Nível Superior | R$ 271,54 |
+| Recém-formados Nível Médio | R$ 135,77 |
 
 ANUIDADE PESSOA JURÍDICA
 
-<table><tr></tr><tr><td><p>CAPITAL SOCIAL em R$</p></td><td><p>VALOR ANUIDADE em R$</p></td></tr><tr><td><p>Até R$ 50.000,00</p></td><td><p>R$ 754,29</p></td></tr><tr><td><p>Acima de R$ 50.000,00 e até R$ 200.000,00</p></td><td><p>R$ 1.508,61</p></td></tr><tr><td><p>Acima de R$ 200.000,00 e até R$ 500.000,00</p></td><td><p>R$ 2.262,90</p></td></tr><tr><td><p>Acima de R$ 500.000,00 e até R$ 1.000.000,00</p></td><td><p>R$ 3.017,20</p></td></tr><tr><td><p>Acima de R$ 1.000.000,00 e até R$ 2.000.000,00</p></td><td><p>R$ 3.771,53</p></td></tr><tr><td><p>Acima de R$ 2.000.000,00 e até R$ 10.000.000,00</p></td><td><p>R$ 4.525,82</p></td></tr><tr><td><p>Acima de R$ 10.000.000,00</p></td><td><p>R$ 6.034,41</p></td></tr></table>
+| CAPITAL SOCIAL em R$ | VALOR ANUIDADE em R$ |
+| --- | --- |
+| Até R$ 50.000,00 | R$ 754,29 |
+| Acima de R$ 50.000,00 e até R$ 200.000,00 | R$ 1.508,61 |
+| Acima de R$ 200.000,00 e até R$ 500.000,00 | R$ 2.262,90 |
+| Acima de R$ 500.000,00 e até R$ 1.000.000,00 | R$ 3.017,20 |
+| Acima de R$ 1.000.000,00 e até R$ 2.000.000,00 | R$ 3.771,53 |
+| Acima de R$ 2.000.000,00 e até R$ 10.000.000,00 | R$ 4.525,82 |
+| Acima de R$ 10.000.000,00 | R$ 6.034,41 |
 
 **§ 1º** - O valor diferenciado da anuidade para recém-formados aplica-se apenas no exercício financeiro do primeiro ano de inscrição, sendo vedada a extensão aos demais.
 
@@ -47,7 +60,21 @@ ANUIDADE PESSOA JURÍDICA
 
 **Art. 4º** - Os valores das taxas a serem cobradas pelo Conselho Regional de Farmácia do Estado do Maranhão - CRF/MA para o exercício de 2019, referentes a serviços e a emissão de documentos, serão os seguintes:
 
-<table><tr></tr><tr><td><p>ESPÉCIES DE TAXAS</p></td><td><p>VALOR em R$</p></td></tr><tr><td><p>Inscrição de Pessoas Jurídicas</p></td><td><p>R$ 435,81</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas de Nível Superior</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas de Nível Médio</p></td><td><p>R$ 72,61</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas - recém-inscrito nível superior (1ª inscrição)</p></td><td><p>R$ 72,61</p></td></tr><tr><td><p>Inscrição de Pessoas Físicas - recém-inscrito nível médio (1ª inscrição)</p></td><td><p>R$ 36,30</p></td></tr><tr><td><p>Transferência</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Expedição ou substituição de Carteira</p></td><td><p>R$ 87,12</p></td></tr><tr><td><p>Expedição ou substituição de Cédula</p></td><td><p>R$ 87,12</p></td></tr><tr><td><p>Expedição de 2ª via</p></td><td><p>R$ 87,12</p></td></tr><tr><td><p>Certidões</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Visto/Alteração contratual</p></td><td><p>R$ 145,23</p></td></tr><tr><td><p>Cópia de processo acima de 30 folhas</p></td><td><p>R$ 0,30 - a contar da 1ª folha</p></td></tr><tr><td><p>Porte de remessa e retorno dos autos</p></td><td><p>R$ 87,00 até 180 fls (1 kg); passando dessa quantia observar portaria nº 19/2012 CFF</p></td></tr></table>
+| ESPÉCIES DE TAXAS | VALOR em R$ |
+| --- | --- |
+| Inscrição de Pessoas Jurídicas | R$ 435,81 |
+| Inscrição de Pessoas Físicas de Nível Superior | R$ 145,23 |
+| Inscrição de Pessoas Físicas de Nível Médio | R$ 72,61 |
+| Inscrição de Pessoas Físicas - recém-inscrito nível superior (1ª inscrição) | R$ 72,61 |
+| Inscrição de Pessoas Físicas - recém-inscrito nível médio (1ª inscrição) | R$ 36,30 |
+| Transferência | R$ 145,23 |
+| Expedição ou substituição de Carteira | R$ 87,12 |
+| Expedição ou substituição de Cédula | R$ 87,12 |
+| Expedição de 2ª via | R$ 87,12 |
+| Certidões | R$ 145,23 |
+| Visto/Alteração contratual | R$ 145,23 |
+| Cópia de processo acima de 30 folhas | R$ 0,30 - a contar da 1ª folha |
+| Porte de remessa e retorno dos autos | R$ 87,00 até 180 fls (1 kg); passando dessa quantia observar portaria nº 19/2012 CFF |
 
 **Art. 5º** - Esta Deliberação entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 

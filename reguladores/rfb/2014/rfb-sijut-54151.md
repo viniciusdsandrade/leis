@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54151/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54151/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54151"
-sha256_texto: "899d454ab216426e36605d0154e15176ece0f5dbcd10c3ccd01d508e3b078ee7"
+sha256_texto: "f39dda0fd3fde993a80f1d883a24964a41234acaab4417e0fa05a2c65778f41c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/AQA nº 1, de 15 de julho de 2014
@@ -59,4 +59,9 @@ Número ADE de Publicação no DOU: 0
 
 Data de Publicação no DOU: 0
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.239.836/0001-10</p>  		</td>  		<td>  			<p>CACHAÇA  			THARA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.750.985/0001-52</p>  		</td>  		<td>  			<p>LUDWIG</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.750.985/0001-52</p>  		</td>  		<td>  			<p>SAUDADES  			DE MATÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>58.750.985/0001-52</p>  		</td>  		<td>  			<p>SCUTTI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 15.239.836/0001-10 | CACHAÇA THARA | De 671ml até 1000ml | 2208.40.00 | O |
+| 58.750.985/0001-52 | LUDWIG | De 671ml até 1000ml | 2208.90.00 | L |
+| 58.750.985/0001-52 | SAUDADES DE MATÃO | De 671ml até 1000ml | 2208.40.00 | L |
+| 58.750.985/0001-52 | SCUTTI | De 671ml até 1000ml | 2208.60.00 | P |

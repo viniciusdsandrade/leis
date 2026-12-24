@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431680</p></td>      <td rowspan="1" colspan="1"><p>SANTA CRUZ DO SUL</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ANA NERY</p></td>      <td rowspan="1" colspan="1"><p>2255936</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.415.138,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| RS | 431680 | SANTA CRUZ DO SUL | HOSPITAL ANA NERY | 2255936 | MUNICIPAL | R$ 2.415.138,00 |

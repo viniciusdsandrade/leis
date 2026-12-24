@@ -31,7 +31,9 @@ Considerando o monitoramento da produção do Sistema de Informações Ambulator
 
 **Art. 1º** Fica restabelecido o repasse de recurso financeiro destinado ao incentivo de custeio mensal de habilitação da Unidade de Pronto Atendimento - UPA 24h localizada no Município de Seabra (BA), descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>Opção de custeio</p></td><td><p>Gestão</p></td><td><p>PORTARIA HABILITAÇÃO EM CUSTEIO</p></td><td><p>PORTARIA QUALIFICAÇÃO EM CUSTEIO</p></td><td><p>VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$</p></td><td><p>VALOR DO CUSTEIO DA QUALIFICAÇÃO ANUAL R$</p></td><td><p>VALOR DO REPASSE A SER RESTABELECIDO</p><p>ANUAL R$</p></td><td><p>PARCELA PARA RESTABELECIMENTO</p></td></tr><tr><td><p>290000</p></td><td><p>BA</p></td><td><p>Seabra</p></td><td><p>7084129</p></td><td><p>III</p></td><td><p>Estadual</p></td><td><p>PORTARIA N° 2.400, DE 19 DE OUTUBRO DE 2012</p></td><td><p>-</p></td><td><p>R$ 1.200.000,00</p></td><td><p>-</p></td><td><p>R$ 1.200.000,00</p></td><td><p>10/2019</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | Opção de custeio | Gestão | PORTARIA HABILITAÇÃO EM CUSTEIO | PORTARIA QUALIFICAÇÃO EM CUSTEIO | VALOR DO CUSTEIO DA HABILITAÇÃO ANUAL R$ | VALOR DO CUSTEIO DA QUALIFICAÇÃO ANUAL R$ | VALOR DO REPASSE A SER RESTABELECIDO<br>ANUAL R$ | PARCELA PARA RESTABELECIMENTO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 290000 | BA | Seabra | 7084129 | III | Estadual | PORTARIA N° 2.400, DE 19 DE OUTUBRO DE 2012 | - | R$ 1.200.000,00 | - | R$ 1.200.000,00 | 10/2019 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para o restabelecimento, regular e automático, dos montantes constantes no art. 1º desta Portaria, em parcelas mensais, para o Fundo Estadual de Saúde da Bahia.
 

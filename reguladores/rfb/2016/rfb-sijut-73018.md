@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73018/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73018/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73018"
-sha256_texto: "42da4895166c71a81dab33eabce098066c5274c1ee14567974267b5b473752a9"
+sha256_texto: "a4f7164ee7dc99b4e39d362a0e2303bae749b0d53c4f225ce55fa20ad0200c9d"
 baixado_em: "2026-10-16"
 ---
 # Portaria RFB nº 579, de 13 de abril de 2016
@@ -25,7 +25,8 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 **Art. 1º** No Anexo X do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF nº 203, de 14 de maio de 2012, altera-se o quantitativo referente ao cargo/função FG 1 da categoria Assistente da unidade SRRF - 7ª RF da 7ª Região Fiscal, nos termos a seguir:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>  				7a.</p>  			</td>  			<td>  				<p>  				SRRF  				- 7ª RF</p>  			</td>  			<td>  				<p>  				Assistente</p>  			</td>  			<td>  				<p>  				FG  				1</p>  			</td>  			<td>  				<p>  				2</p>  			</td>  		</tr>  	</table>
+| 7a. | SRRF - 7ª RF | Assistente | FG 1 | 2 |
+| --- | --- | --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

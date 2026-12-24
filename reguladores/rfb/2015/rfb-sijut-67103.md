@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67103/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67103/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67103"
-sha256_texto: "4a96d7c4db7ac47400977f5d24531f4506565b7d5d6813f6d2f002f3db0ed841"
+sha256_texto: "eccc9956fd41b9839ad0dfe87b06d354728da99f00964df8cc62f28616f4d33d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 75, de 14 de agosto de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de vício no ato de inscrição praticado perante o CNPJ, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE  EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>AWK  			VEICULOS LTDA</p>  		</td>  		<td>  			<p>06.144.524/0001-32</p>  		</td>  		<td>  			<p>19985.722890/2014-18</p>  		</td>  		<td>  			<p>08/03/2004</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| AWK VEICULOS LTDA | 06.144.524/0001-32 | 19985.722890/2014-18 | 08/03/2004 |
 
 ARTHUR CEZAR ROCHA CAZELLA

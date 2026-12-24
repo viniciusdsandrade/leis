@@ -49,4 +49,10 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230440</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>Hospital Universitário Walter Cantídio</p></td>      <td rowspan="1" colspan="1"><p>2561492</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>30.309.189,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230440</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>Maternidade Escola Assis Chateaubriand</p></td>      <td rowspan="1" colspan="1"><p>2481286</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>7.526.391,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>37.835.580,93</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>VALOR ANUAL (R$)</td></tr>
+<tr><td>CE</td><td>230440</td><td>Fortaleza</td><td>Hospital Universitário Walter Cantídio</td><td>2561492</td><td>Municipal</td><td>30.309.189,56</td></tr>
+<tr><td>CE</td><td>230440</td><td>Fortaleza</td><td>Maternidade Escola Assis Chateaubriand</td><td>2481286</td><td>Municipal</td><td>7.526.391,37</td></tr>
+<tr><td colspan="6">TOTAL</td><td>37.835.580,93</td></tr>
+</table>

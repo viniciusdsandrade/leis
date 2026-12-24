@@ -35,4 +35,9 @@ NÍSIA TRINDADE LIMA
 
 ANEXO USF E UBS COM ADESÃO CANCELADA AO PROGRAMA SAÚDE NA HORA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE ADESÃO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>DATA DE PUBLICAÇÃO DA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DO CANCELAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>VÁRZEA BRANCA</p></td>      <td rowspan="1" colspan="1"><p>221135</p></td>      <td rowspan="1" colspan="1"><p>2366487</p></td>      <td rowspan="1" colspan="1"><p>USF ou UBS 60 horas Simplificado</p></td>      <td rowspan="1" colspan="1"><p>530</p></td>      <td rowspan="1" colspan="1"><p>26/03/2020</p></td>      <td rowspan="1" colspan="1"><p>Suspensão do custeio da USF por seis competências consecutivas do SCNES.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="2"><p>1 UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>CNES</td><td>TIPO DE ADESÃO</td><td>NÚMERO DA PORTARIA</td><td>DATA DE PUBLICAÇÃO DA PORTARIA</td><td>MOTIVO DO CANCELAMENTO</td></tr>
+<tr><td>PI</td><td>VÁRZEA BRANCA</td><td>221135</td><td>2366487</td><td>USF ou UBS 60 horas Simplificado</td><td>530</td><td>26/03/2020</td><td>Suspensão do custeio da USF por seis competências consecutivas do SCNES.</td></tr>
+<tr><td>TOTAL</td><td colspan="2">1 MUNICÍPIO</td><td colspan="2">1 UNIDADE</td><td>-</td><td>-</td><td>-</td></tr>
+</table>

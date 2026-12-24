@@ -39,14 +39,61 @@ Diretor-Geral
 
 Passagem Inferior no quilômetro 252 + 456 m
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO</p></td>      <td rowspan="1" colspan="2"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LESTE</p></td>      <td rowspan="1" colspan="1"><p>NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P01</p></td>      <td rowspan="1" colspan="1"><p>769.772,6723</p></td>      <td rowspan="1" colspan="1"><p>7.523.729,2034</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P02</p></td>      <td rowspan="1" colspan="1"><p>769.775,3553</p></td>      <td rowspan="1" colspan="1"><p>7.523.707,8841</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P03</p></td>      <td rowspan="1" colspan="1"><p>769.739,3696</p></td>      <td rowspan="1" colspan="1"><p>7.523.700,9036</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P04</p></td>      <td rowspan="1" colspan="1"><p>769.737,0871</p></td>      <td rowspan="1" colspan="1"><p>7.523.703,9376</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P05</p></td>      <td rowspan="1" colspan="1"><p>769.738,5573</p></td>      <td rowspan="1" colspan="1"><p>7.523.708,9713</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>547,00 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LESTE</td><td>NORTE</td></tr>
+<tr><td>P01</td><td>769.772,6723</td><td>7.523.729,2034</td></tr>
+<tr><td>P02</td><td>769.775,3553</td><td>7.523.707,8841</td></tr>
+<tr><td>P03</td><td>769.739,3696</td><td>7.523.700,9036</td></tr>
+<tr><td>P04</td><td>769.737,0871</td><td>7.523.703,9376</td></tr>
+<tr><td>P05</td><td>769.738,5573</td><td>7.523.708,9713</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>547,00 m²</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO</p></td>      <td rowspan="1" colspan="2"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LESTE</p></td>      <td rowspan="1" colspan="1"><p>NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P01</p></td>      <td rowspan="1" colspan="1"><p>769.752,7818</p></td>      <td rowspan="1" colspan="1"><p>7.523.679,7908</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P02</p></td>      <td rowspan="1" colspan="1"><p>769.772,5045</p></td>      <td rowspan="1" colspan="1"><p>7.523.651,3053</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P03</p></td>      <td rowspan="1" colspan="1"><p>769.763,6604</p></td>      <td rowspan="1" colspan="1"><p>7.523.647,6237</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P04</p></td>      <td rowspan="1" colspan="1"><p>769.748,5054</p></td>      <td rowspan="1" colspan="1"><p>7.523.679,6096</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>232,00 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LESTE</td><td>NORTE</td></tr>
+<tr><td>P01</td><td>769.752,7818</td><td>7.523.679,7908</td></tr>
+<tr><td>P02</td><td>769.772,5045</td><td>7.523.651,3053</td></tr>
+<tr><td>P03</td><td>769.763,6604</td><td>7.523.647,6237</td></tr>
+<tr><td>P04</td><td>769.748,5054</td><td>7.523.679,6096</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>232,00 m²</td></tr>
+</table>
 
 ## ANEXO 2
 
 Viaduto rodoviário sobre a ferrovia no quilômetro ferroviário 255 + 187 m
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO</p></td>      <td rowspan="1" colspan="2"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LESTE</p></td>      <td rowspan="1" colspan="1"><p>NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P01</p></td>      <td rowspan="1" colspan="1"><p>767.704,5497</p></td>      <td rowspan="1" colspan="1"><p>7.523.326,2072</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P02</p></td>      <td rowspan="1" colspan="1"><p>767.748,6488</p></td>      <td rowspan="1" colspan="1"><p>7.523.332,2980</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P03</p></td>      <td rowspan="1" colspan="1"><p>767.820,1710</p></td>      <td rowspan="1" colspan="1"><p>7.523.185,7380</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P04</p></td>      <td rowspan="1" colspan="1"><p>767.789,0900</p></td>      <td rowspan="1" colspan="1"><p>7.523.173,3700</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P05</p></td>      <td rowspan="1" colspan="1"><p>767.756,5250</p></td>      <td rowspan="1" colspan="1"><p>7.523.164,9640</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>9.191,00 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LESTE</td><td>NORTE</td></tr>
+<tr><td>P01</td><td>767.704,5497</td><td>7.523.326,2072</td></tr>
+<tr><td>P02</td><td>767.748,6488</td><td>7.523.332,2980</td></tr>
+<tr><td>P03</td><td>767.820,1710</td><td>7.523.185,7380</td></tr>
+<tr><td>P04</td><td>767.789,0900</td><td>7.523.173,3700</td></tr>
+<tr><td>P05</td><td>767.756,5250</td><td>7.523.164,9640</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>9.191,00 m²</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PONTO</p></td>      <td rowspan="1" colspan="2"><p>COORDENADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>LESTE</p></td>      <td rowspan="1" colspan="1"><p>NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P01</p></td>      <td rowspan="1" colspan="1"><p>767.722,6524</p></td>      <td rowspan="1" colspan="1"><p>7.523.128,5705</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P02</p></td>      <td rowspan="1" colspan="1"><p>767.768,4000</p></td>      <td rowspan="1" colspan="1"><p>7.523.136,8390</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P03</p></td>      <td rowspan="1" colspan="1"><p>767.818,5560</p></td>      <td rowspan="1" colspan="1"><p>7.523.152,0650</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P04</p></td>      <td rowspan="1" colspan="1"><p>767.850,6170</p></td>      <td rowspan="1" colspan="1"><p>7.523.166,6950</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P05</p></td>      <td rowspan="1" colspan="1"><p>767.859,3210</p></td>      <td rowspan="1" colspan="1"><p>7.523.137,6310</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P06</p></td>      <td rowspan="1" colspan="1"><p>767.922,2310</p></td>      <td rowspan="1" colspan="1"><p>7.523.142,2010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P07</p></td>      <td rowspan="1" colspan="1"><p>767.930,0290</p></td>      <td rowspan="1" colspan="1"><p>7.523.010,3800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P08</p></td>      <td rowspan="1" colspan="1"><p>767.911,2840</p></td>      <td rowspan="1" colspan="1"><p>7.522.989,1850</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>P09</p></td>      <td rowspan="1" colspan="1"><p>767.720,7402</p></td>      <td rowspan="1" colspan="1"><p>7.523.086,2056</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>22.174,00 m²</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>PONTO</td><td colspan="2">COORDENADAS</td></tr>
+<tr><td></td><td>LESTE</td><td>NORTE</td></tr>
+<tr><td>P01</td><td>767.722,6524</td><td>7.523.128,5705</td></tr>
+<tr><td>P02</td><td>767.768,4000</td><td>7.523.136,8390</td></tr>
+<tr><td>P03</td><td>767.818,5560</td><td>7.523.152,0650</td></tr>
+<tr><td>P04</td><td>767.850,6170</td><td>7.523.166,6950</td></tr>
+<tr><td>P05</td><td>767.859,3210</td><td>7.523.137,6310</td></tr>
+<tr><td>P06</td><td>767.922,2310</td><td>7.523.142,2010</td></tr>
+<tr><td>P07</td><td>767.930,0290</td><td>7.523.010,3800</td></tr>
+<tr><td>P08</td><td>767.911,2840</td><td>7.522.989,1850</td></tr>
+<tr><td>P09</td><td>767.720,7402</td><td>7.523.086,2056</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>22.174,00 m²</td></tr>
+</table>

@@ -27,4 +27,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social - CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nº de Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente da petição/Processo</p></td>      <td rowspan="1" colspan="1"><p>Expediente do Pedido de Suspensão Temporária</p></td>      <td rowspan="1" colspan="1"><p>Assunto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.334.242/0001-38</p></td>      <td rowspan="1" colspan="1"><p>25351.459306/2020-71</p></td>      <td rowspan="1" colspan="1"><p>4034873/20-3</p></td>      <td rowspan="1" colspan="1"><p>0483941/23-9</p></td>      <td rowspan="1" colspan="1"><p>10483 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Medicamentos Sintéticos</p></td>     </tr>    </tbody>   </table>
+| Razão Social - CNPJ | Nº de Processo | Expediente da petição/Processo | Expediente do Pedido de Suspensão Temporária | Assunto |
+| --- | --- | --- | --- | --- |
+| 11.334.242/0001-38 | 25351.459306/2020-71 | 4034873/20-3 | 0483941/23-9 | 10483 - ENSAIOS CLÍNICOS - Anuência em Processo de Pesquisa Clínica de ORPC's - Medicamentos Sintéticos |

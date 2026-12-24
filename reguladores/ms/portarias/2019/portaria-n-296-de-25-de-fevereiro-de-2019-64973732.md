@@ -37,7 +37,9 @@ Considerando o Parecer Técnico nº 628/2018, constante do NUP-SEI nº 25000.094
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td><td><p>Código de incentivo</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>SC</p></td><td><p>Bela Vista do Toldo</p></td><td><p>420213</p></td><td><p>9257209</p></td><td><p>USB</p></td><td><p>25000.220720/2018-58</p></td><td><p>Municipal</p></td><td><p>15076</p></td><td><p>82.50</p></td><td><p>R$ 157.500,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Proposta | Código de incentivo | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Bela Vista do Toldo | 420213 | 9257209 | USB | 25000.220720/2018-58 | Municipal | 15076 | 82.50 | R$ 157.500,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 157.500,00 (cento e cinquenta e sete mil e quinhentos reais) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Santa Catarina e do Município de Bela Vista do Toldo.
 

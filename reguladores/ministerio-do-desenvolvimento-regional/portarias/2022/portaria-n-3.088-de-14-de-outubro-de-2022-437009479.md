@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Paramoti</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>091</p></td>      <td rowspan="1" colspan="1"><p>10/08/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017518/2022-43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Rio do Prado</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>049</p></td>      <td rowspan="1" colspan="1"><p>18/08/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017687/2022-83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Venturosa</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>174</p></td>      <td rowspan="1" colspan="1"><p>04/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017599/2022-81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Acauã</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>042</p></td>      <td rowspan="1" colspan="1"><p>05/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017680/2022-61</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Paramoti | Estiagem - 1.4.1.1.0 | 091 | 10/08/2022 | 59051.017518/2022-43 |
+| MG | Rio do Prado | Seca - 1.4.1.2.0 | 049 | 18/08/2022 | 59051.017687/2022-83 |
+| PE | Venturosa | Estiagem - 1.4.1.1.0 | 174 | 04/10/2022 | 59051.017599/2022-81 |
+| PI | Acauã | Estiagem - 1.4.1.1.0 | 042 | 05/10/2022 | 59051.017680/2022-61 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

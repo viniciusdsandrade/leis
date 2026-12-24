@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4912/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4912/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4912"
-sha256_texto: "3af695404a06777f2ce7dbbf6fda132fb501194c9371ac3908879fae781bd598"
+sha256_texto: "1c72a39a20d7a002ec222d97103bedda47f25bb2e46c2264bc605dfdca83ccd6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 53, de 11 de outubro de 2001
@@ -35,4 +35,8 @@ TABELA DE ENQUADRAMENTO DASMARCAS DE CIGARRO
 
 --------------------------------------------------------- CLASSE EMPRESA MARCA VIGÊNCIA FISCAL FABRICANTE COMERCIAL --------------------------------------------------------- III - R SOUZA CRUZ S.A. CARLTON SILVER 28/09/2001 CARLTON RED CARLTON BLUE I CIA. SULAMERICANA KAISER LIGHT - DE TABACOS S.A. SUAVE 10/09/2001 KAISER I CIBRASA INDÚSTRIA OLÉ - SUAVE E COMÉRCIO DE OLÉ - KING SIZE 21/06/2001 TABACOS LTDA. ---------------------------------------------------------
 
-<table>   <tr>    <td>    <p>CLASSE    FISCAL</p>    </td>    <td>    <p>EMPRESA    FABRICANTE</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>VIGÊNCIA</p>    </td>   </tr>   <tr>    <td>    <p>III - R</p>    </td>    <td>    <p>SOUZA    CRUZ S.A.</p>    </td>    <td>    <p>CARLTON SILVER<br>    CARLTON RED<br>    CARLTON BLUE</p>    </td>    <td>    <p>28/09/2001</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>CIA.    SULAMERICANA DE TABACOS S.A.</p>    </td>    <td>    <p>KAISER LIGHT – SUAVE<br>    KAISER</p>    </td>    <td>    <p>10/09/2001</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>CIBRASA    INDÚSTRIA E COMÉRCIO DE TABACOS LTDA.</p>    </td>    <td>    <p>OLÉ – SUAVE<br>    OLÉ – KING SIZE</p>    </td>    <td>    <p>21/06/2001</p>    </td>   </tr>  </table>
+| CLASSE FISCAL | EMPRESA FABRICANTE | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III - R | SOUZA CRUZ S.A. | CARLTON SILVER<br>CARLTON RED<br>CARLTON BLUE | 28/09/2001 |
+| I | CIA. SULAMERICANA DE TABACOS S.A. | KAISER LIGHT – SUAVE<br>KAISER | 10/09/2001 |
+| I | CIBRASA INDÚSTRIA E COMÉRCIO DE TABACOS LTDA. | OLÉ – SUAVE<br>OLÉ – KING SIZE | 21/06/2001 |

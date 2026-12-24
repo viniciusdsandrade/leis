@@ -25,7 +25,12 @@ O MINISTRO DE ESTADO DO TRABALHO E PREVIDÊNCIA, no uso das atribuições que lh
 
 **Art. 2º** Determinar, conforme previsto nos art. 117 e 118 da Portaria MTP nº 672, de 8 de novembro de 2021, que a NR-35 e seus anexos sejam interpretados conforme o disposto na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regulamento</p></td>      <td rowspan="1" colspan="1"><p>Tipificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NR-35</p></td>      <td rowspan="1" colspan="1"><p>NR Especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo I</p></td>      <td rowspan="1" colspan="1"><p>Tipo 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo II</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anexo III</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>     </tr>    </tbody>   </table>
+| Regulamento | Tipificação |
+| --- | --- |
+| NR-35 | NR Especial |
+| Anexo I | Tipo 2 |
+| Anexo II | Tipo 1 |
+| Anexo III | Tipo 1 |
 
 **Art. 3º** Na data da entrada em vigor desta, ficam revogadas as seguintes normas:
 

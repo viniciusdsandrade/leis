@@ -35,7 +35,9 @@ Considerando a necessidade de monitorar o tempo decorrido entre a data do diagn�
 
 **Art. 2º** Ficam incluídos os atributos complementares para o procedimento relacionado a seguir:
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>02.03.02.003-0 - EXAME ANATOMOPATOLÓGICO PARA CONGELAMENTO/PARAFINA POR PEÇA CIRÚRGICA OU POR BIÓPSIA (EXCETO COLO UTERINO E MAMA)</p></td></tr><tr><td><p>Incluir: Atributos Complementares:</p></td><td><p>009-Exige Cartão Nacional - CNS</p><p>048-Exige CID</p></td></tr></table>
+| Procedimento: | 02.03.02.003-0 - EXAME ANATOMOPATOLÓGICO PARA CONGELAMENTO/PARAFINA POR PEÇA CIRÚRGICA OU POR BIÓPSIA (EXCETO COLO UTERINO E MAMA) |
+| --- | --- |
+| Incluir: Atributos Complementares: | 009-Exige Cartão Nacional - CNS<br>048-Exige CID |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais a partir da competência seguinte à sua publicação.
 

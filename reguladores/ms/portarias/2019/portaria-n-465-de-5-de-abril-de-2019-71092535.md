@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 11 DF 09</p></td></tr><tr><td><p>II - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo CRM 20096.</p></td></tr></table>
+I - Nº do SNT 1 02 11 DF 09
+
+II - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo CRM 20096.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.763/SAS/MS, de 20 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, Seção 1, páginas 67 e 68, o membro a seguir:
 
@@ -43,7 +45,9 @@ CORAÇÃO: 24.11
 
 ESPIRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 01 ES 03</p></td></tr><tr><td><p>II - membro: Cesar Quintaes Freitas Lima Filho, cirurgião do aparelho digestivo CRM 9910.</p></td></tr></table>
+I - Nº do SNT 1 03 01 ES 03
+
+II - membro: Cesar Quintaes Freitas Lima Filho, cirurgião do aparelho digestivo CRM 9910.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pela Portaria nº 1.763/SAS/MS, de 20 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, Seção 1, página 67 e 68 os membros a seguir:
 
@@ -51,7 +55,13 @@ FÍGADO: 24.09
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 07 PE 06</p></td></tr><tr><td><p>II - membro: Fernando de Alencar Carvalho, cirurgião geral, CRM 25546;</p></td></tr><tr><td><p>III - membro: Fernando Jorge Diniz Cavalcanti, cirurgião geral, CRM 20235;</p></td></tr><tr><td><p>IV - membro: Raimundo Hugo Matias Furtado, cirurgião geral, CRM 20320.</p></td></tr></table>
+I - Nº do SNT 1 02 07 PE 06
+
+II - membro: Fernando de Alencar Carvalho, cirurgião geral, CRM 25546;
+
+III - membro: Fernando Jorge Diniz Cavalcanti, cirurgião geral, CRM 20235;
+
+IV - membro: Raimundo Hugo Matias Furtado, cirurgião geral, CRM 20320.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,11 +35,22 @@ CONSIDERANDO a deliberação tomada em Reunião Plenária do CREF20/SE realizada
 
 **Art. 1º** - Reformular o orçamento do CREF20/SE do ano de 2024, na seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Custo 4 - Projeto de Desenvolvimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA DE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER TRASPOSTO</p></td>      <td rowspan="1" colspan="1"><p>CONTA DE DESTINAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.047 Serviços de Assessoria e Consultoria</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.005 - Máquinas e Equipamentos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Custo 4 - Projeto de Desenvolvimento</td></tr>
+<tr><td>CONTA DE ORIGEM</td><td>VALOR A SER TRASPOSTO</td><td>CONTA DE DESTINAÇÃO</td></tr>
+<tr><td>6.2.2.1.01.01.047 Serviços de Assessoria e Consultoria</td><td>R$ 100.000,00</td><td>6.2.2.1.01.02.005 - Máquinas e Equipamentos</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Custo 7 - Fundo de Desenvolvimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTA DE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER TRASPOSTO</p></td>      <td rowspan="1" colspan="1"><p>CONTA DE DESTINAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.01.066 - Demais serviços administrativos e operacionais</p></td>      <td rowspan="1" colspan="1"><p>R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.004 - Móveis e Utensílios de Escritório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 150.000,00</p></td>      <td rowspan="1" colspan="1"><p>6.2.2.1.01.02.005 - Máquinas e Equipamentos</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Custo 7 - Fundo de Desenvolvimento</td></tr>
+<tr><td>CONTA DE ORIGEM</td><td>VALOR A SER TRASPOSTO</td><td>CONTA DE DESTINAÇÃO</td></tr>
+<tr><td>6.2.2.1.01.01.066 - Demais serviços administrativos e operacionais</td><td>R$ 50.000,00</td><td>6.2.2.1.01.02.004 - Móveis e Utensílios de Escritório</td></tr>
+<tr><td></td><td>R$ 150.000,00</td><td>6.2.2.1.01.02.005 - Máquinas e Equipamentos</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>VALOR TOTAL A SER TRANSPOSTO = R$ 300.000,00</p></td>     </tr>    </tbody>   </table>
+VALOR TOTAL A SER TRANSPOSTO = R$ 300.000,00
 
 Parágrafo Único - Fica alterado o orçamento de 2024, nos moldes do art. 1º desta Resolução, e autorizada sua movimentação financeira, obedecendo a legislação aplicável a cada caso.
 

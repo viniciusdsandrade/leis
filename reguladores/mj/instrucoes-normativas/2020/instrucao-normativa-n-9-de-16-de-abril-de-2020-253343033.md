@@ -77,16 +77,118 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 Fundação Nacional do Índio - FUNAI
 
-<table><tr></tr><tr><td><p>1) NOME DO (S) INTERESSADO (S):</p></td><td><p>2) CPF/CNPJ:</p></td></tr><tr><td><p>3) ENDEREÇO PARA CORRESPONDÊNCIA (rua, bairro, cidade):</p></td><td><p>4) CEP:</p></td><td><p>5) UF:</p></td></tr><tr><td><p>6) E-MAIL</p></td></tr><tr><td><p>7) NOME DO REPRESENTANTE LEGAL (Se for o caso de Procurador)</p></td><td><p>8) CPF:</p></td><td></td></tr></table>
+| 1) NOME DO (S) INTERESSADO (S): | 2) CPF/CNPJ: |  |
+| --- | --- | --- |
+| 3) ENDEREÇO PARA CORRESPONDÊNCIA (rua, bairro, cidade): | 4) CEP: | 5) UF: |
+| 6) E-MAIL |  |  |
+| 7) NOME DO REPRESENTANTE LEGAL (Se for o caso de Procurador) | 8) CPF: |  |
 
-<table><tr></tr><tr><td><p>9) DENOMINAÇÃO DO IMÓVEL:</p></td><td><p>10) SUPERFÍCIE TOTAL (ha):</p></td></tr><tr><td><p>11) LOCALIZAÇÃO (Município):</p></td><td><p>12) ESTADO:</p></td></tr><tr><td><p>13) PROTOCOLO DE SUBMISSÃO NO SIGEF</p></td></tr><tr><td><p>14) CÓDIGO DO IMÓVEL SNCR</p></td></tr><tr><td><p>15) REGISTRO / MATRÍCULA Nº:</p></td><td><p>16) LIVRO Nº:</p></td><td><p>17) FOLHA/FICHA (S) Nº:</p></td><td><p>18) DATA:</p></td><td><p>19) SUPERFÍCIE (ha):</p></td></tr><tr><td><p>20) CRI/COMARCA:</p></td><td><p>21) MUNICÍPIO:</p></td><td><p>22) UF:</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>15) REGISTRO / MATRÍCULA Nº:</p></td><td><p>16) LIVRO Nº:</p></td><td><p>17) FOLHA/FICHA (S) Nº:</p></td><td><p>18) DATA:</p></td><td><p>19) SUPERFÍCIE (ha):</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20) CRI/COMARCA:</p></td><td><p>21) MUNICÍPIO:</p></td><td><p>22) UF:</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>15) REGISTRO / MATRÍCULA Nº:</p></td><td><p>16) LIVRO Nº:</p></td><td><p>17) FOLHA/FICHA (S) Nº:</p></td><td><p>18) DATA:</p></td><td><p>19) SUPERFÍCIE (ha):</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20) CRI/COMARCA:</p></td><td><p>21) MUNICÍPIO:</p></td><td><p>22) UF:</p></td></tr><tr><td></td><td></td><td></td></tr></table>
+| 9) DENOMINAÇÃO DO IMÓVEL: | 10) SUPERFÍCIE TOTAL (ha): |  |  |  |
+| --- | --- | --- | --- | --- |
+| 11) LOCALIZAÇÃO (Município): | 12) ESTADO: |  |  |  |
+| 13) PROTOCOLO DE SUBMISSÃO NO SIGEF |  |  |  |  |
+| 14) CÓDIGO DO IMÓVEL SNCR |  |  |  |  |
+| 15) REGISTRO / MATRÍCULA Nº: | 16) LIVRO Nº: | 17) FOLHA/FICHA (S) Nº: | 18) DATA: | 19) SUPERFÍCIE (ha): |
+| 20) CRI/COMARCA: | 21) MUNICÍPIO: | 22) UF: |  |  |
+| 15) REGISTRO / MATRÍCULA Nº: | 16) LIVRO Nº: | 17) FOLHA/FICHA (S) Nº: | 18) DATA: | 19) SUPERFÍCIE (ha): |
+| 20) CRI/COMARCA: | 21) MUNICÍPIO: | 22) UF: |  |  |
+| 15) REGISTRO / MATRÍCULA Nº: | 16) LIVRO Nº: | 17) FOLHA/FICHA (S) Nº: | 18) DATA: | 19) SUPERFÍCIE (ha): |
+| 20) CRI/COMARCA: | 21) MUNICÍPIO: | 22) UF: |  |  |
 
-<table><tr></tr><tr><td><p>15) REGISTRO / MATRÍCULA Nº:</p></td><td><p>16) LIVRO Nº:</p></td><td><p>17) FOLHA/FICHA (S) Nº:</p></td><td><p>18) DATA:</p></td><td><p>19) SUPERFÍCIE (ha):</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20) CRI/COMARCA:</p></td><td><p>21) MUNICÍPIO:</p></td><td><p>22) UF:</p></td></tr><tr><td></td><td></td><td></td></tr></table>
+| 15) REGISTRO / MATRÍCULA Nº: | 16) LIVRO Nº: | 17) FOLHA/FICHA (S) Nº: | 18) DATA: | 19) SUPERFÍCIE (ha): |
+| --- | --- | --- | --- | --- |
+| 20) CRI/COMARCA: | 21) MUNICÍPIO: | 22) UF: |  |  |
 
-<table><tr></tr><tr><td><p>23) RESPONSÁVEL TÉCNICO:</p></td><td><p>24) ATRIBUIÇÃO PROFISSIONAL:</p></td></tr><tr><td></td><td></td></tr><tr><td><p>25) REGISTRO NO CREA / VISTO Nº:</p></td><td><p>26) ART Nº:</p></td><td><p>27) TELEFONE:</p></td></tr><tr><td></td><td></td><td></td></tr></table>
+| 23) RESPONSÁVEL TÉCNICO: | 24) ATRIBUIÇÃO PROFISSIONAL: |  |
+| --- | --- | --- |
+| 25) REGISTRO NO CREA / VISTO Nº: | 26) ART Nº: | 27) TELEFONE: |
 
-<table><tr></tr><tr><td><p>Senhor Presidente, venho por meio deste solicitar, desta Fundação, Declaração de Reconhecimento de Limites. Declaro serem verdadeiros os dados contidos neste</p></td></tr><tr><td><p>Requerimento, sob pena de responder civil, penal e administrativamente pelas irregularidades ou fraudes comprovadas através da análise da documentação apresentada.</p></td></tr><tr><td><p>_________________, ___________ de _______________________ de ________.</p><p>Local Dia Mês Ano</p></td></tr><tr><td><p>________________________________________</p><p>Assinatura do Requerente com firma reconhecida</p></td></tr></table>
+Senhor Presidente, venho por meio deste solicitar, desta Fundação, Declaração de Reconhecimento de Limites. Declaro serem verdadeiros os dados contidos neste
 
-<table><tr></tr><tr><td><p>Instruções para preenchimento doRequerimento</p><p>1) NOME DO INTERESSADO: informar o nome do proprietário ou da empresa a qual pertence o imóvel.</p><p>2) CPF/CNPJ: informar o nº do Cadastro de Pessoa Física - CPF, quanto se tratar de pessoa física ou do Cadastro Nacional de Pessoa Jurídica - CNPJ, quando for empresa.</p><p>3) ENDEREÇO (rua, bairro, cidade): informar o endereço completo do proprietário ou da empresa, incluindo rua, nº, bairro e cidade.</p></td></tr><tr><td><p>4) CEP: informar o Código de Endereçamento Postal - CEP, correspondente ao endereço.</p><p>5)UF: informar a unidade da federação.</p><p>6) E-MAIL: Endereço eletrônico do interessado ou seu(s) representante(s) legal(ais).</p></td></tr><tr><td><p>7) NOME REPRESENTANTE LEGAL: informar o nome do procurador nomeado por procuração pública.</p><p>8) CPF: informar o nº do Cadastro de Pessoa Física - CPF, do procurador.</p><p>9) DENOMINAÇÃO DO IMÓVEL: informar o nome do imóvel.</p></td></tr><tr><td><p>10) SUPERFICIE TOTAL: informar a superfície total do nome do imóvel em hectares.</p><p>11) LOCALIZAÇÃO: informar qual o município onde se localiza o imóvel.</p><p>12) UF: informar a unidade da federação onde se localiza o imóvel.</p></td></tr><tr><td><p>13) PROTOCOLO DE SUBMISSÃO NO SIGEF: Código disponibilizado automaticamente pelo SIGEF quando da submissão de peças técnicas de georreferenciamento para análise naquele sistema.</p><p>14) CÓDIGO DO IMÓVEL NO SNCR: O código do imóvel rural consta no CCIR e na descrição da matrícula fornecida pelo cartório de registro de imóveis. É composto por 13 números e difere do número do CCIR. Se você não tem um CCIR impresso ligue ou procure uma unidade da rede Incra para obter o código do seu imóvel.</p></td></tr><tr><td><p>15) REGISTRO/ MATRÍCULA Nº: informar o nº do registro imobiliário e da matrícula do imóvel.</p><p>16) LIVRO/FICHA Nº: informar o nº do livro ou da ficha do registro do imóvel.</p></td></tr><tr><td><p>17) FOLHA Nº: informar o nº da folha onde está registrado o imóvel.</p><p>18) DATA: informar a data do registro no cartório.</p><p>19) SUPERFÍCIE: informar a área em hectares do imóvel para esta matricula.</p></td></tr><tr><td><p>20) CRI/COMARCA: informar o Cartório / Comarca onde está registrado o imóvel.</p><p>21) MUNICÍPIO: informar o município onde está registrado o imóvel.</p><p>22) UF: informar a unidade da federação onde está registrado o imóvel.</p></td></tr><tr><td><p><em>Caso o imóvel possua mais de um registro / matrícula preencher os demais campos.</em></p><p>23) RESPONSÁVEL TÉCNICO: informar o nome do responsável técnico pelo georreferenciamento e respectivo memorial descritivo.</p><p>24) ATRIBUIÇÃO PROFISSIONAL: informar a atribuição profissional do responsável técnico.</p></td></tr><tr><td><p>25) CREA/VISTO Nº: informar o nº do registro profissional e visto do responsável técnico junto ao CREA e a unidade federativa.</p><p>26) ART Nº: informar o nº da Anotação de Responsabilidade técnica - ART, específica para esta solicitação.</p><p>27) TELEFONE: informar o nº do telefone de contato do responsável técnico, inclusive o código de área.</p></td></tr></table>
+Requerimento, sob pena de responder civil, penal e administrativamente pelas irregularidades ou fraudes comprovadas através da análise da documentação apresentada.
 
-<table><tr></tr><tr><td><p>Documentos a serem anexados:</p><p>1. Relatório Técnico (dispensado para os casos previstos nos incisos IV a VII, do art. 10, do Decreto nº 4.449/2002);</p><p>2. Documentos de dominialidade (registro imobiliário);</p></td></tr><tr><td><p>3. Planta do Imóvel;</p><p>4. Planilha ODS</p><p>5. Memorial Descritivo;</p></td></tr><tr><td><p>6. Anotações de Responsabilidade Técnica - ART;</p><p>7. Arquivos Digitais;</p><p>8. Relatórios resultantes de processamento.</p></td></tr><tr><td><p>9. Código do imóvel (SNCR/INCRA)</p></td></tr></table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ de \_\_\_\_\_\_\_\_.
+
+Local Dia Mês Ano
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura do Requerente com firma reconhecida
+
+Instruções para preenchimento doRequerimento
+
+1) NOME DO INTERESSADO: informar o nome do proprietário ou da empresa a qual pertence o imóvel.
+
+2) CPF/CNPJ: informar o nº do Cadastro de Pessoa Física - CPF, quanto se tratar de pessoa física ou do Cadastro Nacional de Pessoa Jurídica - CNPJ, quando for empresa.
+
+3) ENDEREÇO (rua, bairro, cidade): informar o endereço completo do proprietário ou da empresa, incluindo rua, nº, bairro e cidade.
+
+4) CEP: informar o Código de Endereçamento Postal - CEP, correspondente ao endereço.
+
+5)UF: informar a unidade da federação.
+
+6) E-MAIL: Endereço eletrônico do interessado ou seu(s) representante(s) legal(ais).
+
+7) NOME REPRESENTANTE LEGAL: informar o nome do procurador nomeado por procuração pública.
+
+8) CPF: informar o nº do Cadastro de Pessoa Física - CPF, do procurador.
+
+9) DENOMINAÇÃO DO IMÓVEL: informar o nome do imóvel.
+
+10) SUPERFICIE TOTAL: informar a superfície total do nome do imóvel em hectares.
+
+11) LOCALIZAÇÃO: informar qual o município onde se localiza o imóvel.
+
+12) UF: informar a unidade da federação onde se localiza o imóvel.
+
+13) PROTOCOLO DE SUBMISSÃO NO SIGEF: Código disponibilizado automaticamente pelo SIGEF quando da submissão de peças técnicas de georreferenciamento para análise naquele sistema.
+
+14) CÓDIGO DO IMÓVEL NO SNCR: O código do imóvel rural consta no CCIR e na descrição da matrícula fornecida pelo cartório de registro de imóveis. É composto por 13 números e difere do número do CCIR. Se você não tem um CCIR impresso ligue ou procure uma unidade da rede Incra para obter o código do seu imóvel.
+
+15) REGISTRO/ MATRÍCULA Nº: informar o nº do registro imobiliário e da matrícula do imóvel.
+
+16) LIVRO/FICHA Nº: informar o nº do livro ou da ficha do registro do imóvel.
+
+17) FOLHA Nº: informar o nº da folha onde está registrado o imóvel.
+
+18) DATA: informar a data do registro no cartório.
+
+19) SUPERFÍCIE: informar a área em hectares do imóvel para esta matricula.
+
+20) CRI/COMARCA: informar o Cartório / Comarca onde está registrado o imóvel.
+
+21) MUNICÍPIO: informar o município onde está registrado o imóvel.
+
+22) UF: informar a unidade da federação onde está registrado o imóvel.
+
+*Caso o imóvel possua mais de um registro / matrícula preencher os demais campos.*
+
+23) RESPONSÁVEL TÉCNICO: informar o nome do responsável técnico pelo georreferenciamento e respectivo memorial descritivo.
+
+24) ATRIBUIÇÃO PROFISSIONAL: informar a atribuição profissional do responsável técnico.
+
+25) CREA/VISTO Nº: informar o nº do registro profissional e visto do responsável técnico junto ao CREA e a unidade federativa.
+
+26) ART Nº: informar o nº da Anotação de Responsabilidade técnica - ART, específica para esta solicitação.
+
+27) TELEFONE: informar o nº do telefone de contato do responsável técnico, inclusive o código de área.
+
+Documentos a serem anexados:
+
+1. Relatório Técnico (dispensado para os casos previstos nos incisos IV a VII, do art. 10, do Decreto nº 4.449/2002);
+
+2. Documentos de dominialidade (registro imobiliário);
+
+3. Planta do Imóvel;
+
+4. Planilha ODS
+
+5. Memorial Descritivo;
+
+6. Anotações de Responsabilidade Técnica - ART;
+
+7. Arquivos Digitais;
+
+8. Relatórios resultantes de processamento.
+
+9. Código do imóvel (SNCR/INCRA)

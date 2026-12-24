@@ -49,4 +49,24 @@ GILBERTO OCCHI
 
 MUNICÍPIOS APROVADOS POR MEIO DO EDITAL SCTIE/MS Nº 1/2018 A RECEBEREM RECURSOS DE INVESTIMENTO E CUSTEIO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR DE CUSTEIO</p></td><td><p>VALOR DE INVESTIMENTO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>CE</p></td><td><p>231150</p></td><td><p>Quixeré</p></td><td><p>R$ 232.982,32</p></td><td><p>R$ 121.244,20</p></td><td><p>R$ 354.226,52</p></td></tr><tr><td><p>TOTAL CE</p></td><td><p>R$ 232.982,32</p></td><td><p>R$ 121.244,20</p></td><td><p>R$ 354.226,52</p></td></tr><tr><td><p>MG</p></td><td><p>310160</p></td><td><p>Alfenas</p></td><td><p>R$ 254.638,32</p></td><td><p>R$ 136.562,20</p></td><td><p>R$ 391.200,52</p></td></tr><tr><td><p>MG</p></td><td><p>310670</p></td><td><p>Betim</p></td><td><p>R$ 400.900,00</p></td><td><p>R$ 98.500,00</p></td><td><p>R$ 499.400,00</p></td></tr><tr><td><p>TOTAL MG</p></td><td><p>R$ 655.538,32</p></td><td><p>R$ 235.062,20</p></td><td><p>R$ 890.600,52</p></td></tr><tr><td><p>PE</p></td><td><p>261640</p></td><td><p>Vitória de Santo Antão</p></td><td><p>R$ 235.991,32</p></td><td><p>R$ 122.932,20</p></td><td><p>R$ 358.923,52</p></td></tr><tr><td><p>TOTAL PE</p></td><td><p>R$ 235.991,32</p></td><td><p>R$ 122.932,20</p></td><td><p>R$ 358.923,52</p></td></tr><tr><td><p>RS</p></td><td><p>430910</p></td><td><p>Gramado</p></td><td><p>R$ 350.000,00</p></td><td><p>R$ 150.000,00</p></td><td><p>R$ 500.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431320</p></td><td><p>Nova Petrópolis</p></td><td><p>R$ 281.511,42</p></td><td><p>R$ 138.995,40</p></td><td><p>R$ 420.506,82</p></td></tr><tr><td><p>TOTAL RS</p></td><td><p>R$ 631.511,42</p></td><td><p>R$ 288.995,40</p></td><td><p>R$ 920.506,82</p></td></tr><tr><td><p>SC</p></td><td><p>420590</p></td><td><p>Gaspar</p></td><td><p>R$ 307.061,32</p></td><td><p>R$ 151.532,20</p></td><td><p>R$ 458.593,52</p></td></tr><tr><td><p>SC</p></td><td><p>421560</p></td><td><p>Santa Rosa de Lima</p></td><td><p>R$ 210.561,32</p></td><td><p>R$ 81.532,20</p></td><td><p>R$ 292.093,52</p></td></tr><tr><td><p>TOTAL SC</p></td><td><p>R$ 517.622,64</p></td><td><p>R$ 233.064,40</p></td><td><p>R$ 750.687,04</p></td></tr><tr><td><p>SE</p></td><td><p>280150</p></td><td><p>Carmópolis</p></td><td><p>R$ 286.261,32</p></td><td><p>R$ 86.132,20</p></td><td><p>R$ 372.393,52</p></td></tr><tr><td><p>TOTAL SE</p></td><td><p>R$ 286.261,32</p></td><td><p>R$ 86.132,20</p></td><td><p>R$ 372.393,52</p></td></tr><tr><td><p>SP</p></td><td><p>351340</p></td><td><p>Cruzeiro</p></td><td><p>R$ 220.831,32</p></td><td><p>R$ 118.862,20</p></td><td><p>R$ 339.693,52</p></td></tr><tr><td><p>SP</p></td><td><p>353770</p></td><td><p>Piacatu</p></td><td><p>R$ 219.261,32</p></td><td><p>R$ 77.032,20</p></td><td><p>R$ 296.293,52</p></td></tr><tr><td><p>TOTAL SP</p></td><td><p>R$ 440.092,64</p></td><td><p>R$ 195.894,40</p></td><td><p>R$ 635.987,04</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>R$ 3.000.000,00</p></td><td><p>R$ 1.283.325,00</p></td><td><p>R$ 4.283.325,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | VALOR DE CUSTEIO | VALOR DE INVESTIMENTO | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| CE | 231150 | Quixeré | R$ 232.982,32 | R$ 121.244,20 | R$ 354.226,52 |
+| TOTAL CE | R$ 232.982,32 | R$ 121.244,20 | R$ 354.226,52 |  |  |
+| MG | 310160 | Alfenas | R$ 254.638,32 | R$ 136.562,20 | R$ 391.200,52 |
+| MG | 310670 | Betim | R$ 400.900,00 | R$ 98.500,00 | R$ 499.400,00 |
+| TOTAL MG | R$ 655.538,32 | R$ 235.062,20 | R$ 890.600,52 |  |  |
+| PE | 261640 | Vitória de Santo Antão | R$ 235.991,32 | R$ 122.932,20 | R$ 358.923,52 |
+| TOTAL PE | R$ 235.991,32 | R$ 122.932,20 | R$ 358.923,52 |  |  |
+| RS | 430910 | Gramado | R$ 350.000,00 | R$ 150.000,00 | R$ 500.000,00 |
+| RS | 431320 | Nova Petrópolis | R$ 281.511,42 | R$ 138.995,40 | R$ 420.506,82 |
+| TOTAL RS | R$ 631.511,42 | R$ 288.995,40 | R$ 920.506,82 |  |  |
+| SC | 420590 | Gaspar | R$ 307.061,32 | R$ 151.532,20 | R$ 458.593,52 |
+| SC | 421560 | Santa Rosa de Lima | R$ 210.561,32 | R$ 81.532,20 | R$ 292.093,52 |
+| TOTAL SC | R$ 517.622,64 | R$ 233.064,40 | R$ 750.687,04 |  |  |
+| SE | 280150 | Carmópolis | R$ 286.261,32 | R$ 86.132,20 | R$ 372.393,52 |
+| TOTAL SE | R$ 286.261,32 | R$ 86.132,20 | R$ 372.393,52 |  |  |
+| SP | 351340 | Cruzeiro | R$ 220.831,32 | R$ 118.862,20 | R$ 339.693,52 |
+| SP | 353770 | Piacatu | R$ 219.261,32 | R$ 77.032,20 | R$ 296.293,52 |
+| TOTAL SP | R$ 440.092,64 | R$ 195.894,40 | R$ 635.987,04 |  |  |
+| TOTAL GERAL | R$ 3.000.000,00 | R$ 1.283.325,00 | R$ 4.283.325,00 |  |  |

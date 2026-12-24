@@ -121,21 +121,38 @@ CXXXII GMC - Montevidéu, 11/IX/24
 
 Nº do certificado: ......................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País de origem:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País(es) de trânsito (caso corresponda):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País de destino:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da autoridade veterinária emissora:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+País de origem:
+
+País(es) de trânsito (caso corresponda):
+
+País de destino:
+
+Nome da autoridade veterinária emissora:
 
 I. Identificação do animal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de</p><p>ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome do animal</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Raça</p></td>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Pelagem</p></td>      <td rowspan="1" colspan="1"><p>Data de</p><p>nascimento</p></td>      <td rowspan="1" colspan="1"><p>Número do microchip (transponder) e</p><p>data de aplicação*</p></td>      <td rowspan="1" colspan="1"><p>Localização do microchip (transponder)*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nº de<br>ordem | Nome do animal | Espécie | Raça | Sexo | Pelagem | Data de<br>nascimento | Número do microchip (transponder) e<br>data de aplicação\* | Localização do microchip (transponder)\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |  |  |
 
 \*Caso corresponda.
 
 II. Informação de origem
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do proprietário ou responsável:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade/País:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do proprietário ou responsável:
+
+Endereço:
+
+Cidade/País:
 
 III. Informação de destino
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do proprietário ou responsável:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cidade/País:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do proprietário ou responsável:
+
+Endereço:
+
+Cidade/País:
 
 IV. Informações zoossanitárias
 
@@ -145,7 +162,10 @@ a. O(s) animal(is) foi(ram) vacinado(s) contra a raiva\*.
 
 1\. Dados da vacinação antirrábica
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem *</p></td>      <td rowspan="1" colspan="1"><p>Data da vacinação</p><p>(dia/mês/ano)</p></td>      <td rowspan="1" colspan="1"><p>Data de vencimento da vacinação **</p><p>(dia/mês/ano)</p></td>      <td rowspan="1" colspan="1"><p>Marca/Nome comercial da vacina</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de série/lote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nº de ordem \* | Data da vacinação<br>(dia/mês/ano) | Data de vencimento da vacinação \*\*<br>(dia/mês/ano) | Marca/Nome comercial da vacina | Laboratório | Número de série/lote |
+| --- | --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  |
+| 2 |  |  |  |  |  |
 
 \* Manter o mesmo número de ordem da tabela "I. Identificação do animal".
 
@@ -163,13 +183,19 @@ O(s) animal(is) foi(foram) submetido(s), dentro dos quinze (15) dias anteriores 
 
 2.1. Tratamento antiparasitário interno:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem *</p></td>      <td rowspan="1" colspan="1"><p>Data de administração</p><p>(dia/mês/ano)</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Marca/Nome comercial</p></td>      <td rowspan="1" colspan="1"><p>Princípio ativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nº de ordem \* | Data de administração<br>(dia/mês/ano) | Laboratório | Marca/Nome comercial | Princípio ativo |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
 
 \* Manter o mesmo número de ordem da tabela "I. Identificação do animal".
 
 2.2 Tratamento antiparasitário externo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem *</p></td>      <td rowspan="1" colspan="1"><p>Data de administração</p><p>(dia/mês/ano)</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Marca/Nome comercial</p></td>      <td rowspan="1" colspan="1"><p>Princípio ativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nº de ordem \* | Data de administração<br>(dia/mês/ano) | Laboratório | Marca/Nome comercial | Princípio ativo |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
 
 \* Manter o mesmo número de ordem da tabela "I. Identificação do animal".
 
@@ -193,19 +219,28 @@ Carimbo da autoridade veterinária: ............................................
 
 ## ANEXO III — MODELO DE CERTIFICADO COM EXIGÊNCIAS ADICIONAIS PARA A CIRCULAÇÃO DE CANINOS E FELINOS DOMÉSTICOS ENTRE OS ESTADOS PARTES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número CVI de referência:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País emissor do CVI de referência:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País de procedência:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>País de destino:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da autoridade veterinária emissora do presente certificado:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Número CVI de referência:
+
+País emissor do CVI de referência:
+
+País de procedência:
+
+País de destino:
+
+Nome da autoridade veterinária emissora do presente certificado:
 
 I. Identificação do animal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Nome do animal</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>      <td rowspan="1" colspan="1"><p>Raça</p></td>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Pelagem</p></td>      <td rowspan="1" colspan="1"><p>Data de nascimento</p></td>      <td rowspan="1" colspan="1"><p>Número do microchip (transponder) e data de aplicação *</p></td>      <td rowspan="1" colspan="1"><p>Localização do microchip (transponder)*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Nome do animal | Espécie | Raça | Sexo | Pelagem | Data de nascimento | Número do microchip (transponder) e data de aplicação \* | Localização do microchip (transponder)\* |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  |  |  |  |
+| 2 |  |  |  |  |  |  |  |  |
 
 \*Caso corresponda.
 
 II. Informação adicional:
 
 O veterinário oficial abaixo assinado certifica que:
-
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p></td>     </tr>    </tbody>   </table>
 
 Este certificado é de uso exclusivo entre os Estados Partes e é válido sempre que esteja acompanhado do Certificado Veterinário Internacional (CVI) de referência original ou passaporte oficial vigente, e ambos os documentos devem continuar na posse do proprietário ou responsável.
 

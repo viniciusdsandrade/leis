@@ -37,7 +37,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 02 MG 52</p></td></tr><tr><td><p>II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138;</p></td></tr></table>
+I - Nº do SNT 1 01 02 MG 52
+
+II - membro: Isadora Mota Aguiar, cirurgiã geral, CRM 60138;
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,15 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e remessa de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucy Miranda Rowland</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Exeter (Reino Unido)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Richard Toby Pennington</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Exeter (Reino Unido)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timothy Charles Hill</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Exeter (Reino Unido)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kennedy Lewis</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Exeter (Reino Unido)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cornelis Jan van Groenigen</p></td>      <td rowspan="1" colspan="1"><p>Holandesa</p></td>      <td rowspan="1" colspan="1"><p>Universidade de Exeter (Reino Unido)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rebecca Mitchell</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Quanterra Systems Ltd (Reino Unido)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joseph Durston</p></td>      <td rowspan="1" colspan="1"><p>Britânica</p></td>      <td rowspan="1" colspan="1"><p>Quanterra Systems Ltd (Reino Unido)</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Lucy Miranda Rowland | Britânica | Universidade de Exeter (Reino Unido) |
+| Richard Toby Pennington | Britânica | Universidade de Exeter (Reino Unido) |
+| Timothy Charles Hill | Britânica | Universidade de Exeter (Reino Unido) |
+| Kennedy Lewis | Britânica | Universidade de Exeter (Reino Unido) |
+| Cornelis Jan van Groenigen | Holandesa | Universidade de Exeter (Reino Unido) |
+| Rebecca Mitchell | Britânica | Quanterra Systems Ltd (Reino Unido) |
+| Joseph Durston | Britânica | Quanterra Systems Ltd (Reino Unido) |
 
 **Art. 3º** A remessa ao exterior está registrada no Sistema Nacional de Gestão do Patrimônio Genético e do Conhecimento Tradicional Associado (SISGEN) com o Cadastro nº A9FE369.
 

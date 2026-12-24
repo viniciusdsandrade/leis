@@ -39,4 +39,9 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>UF</p> 			</td> 			<td rowspan="2"> 			<p>IBGE</p> 			</td> 			<td rowspan="2"> 			<p>MUNICÍPIO</p> 			</td> 			<td rowspan="2"> 			<p>CÓDIGO NO CNES</p> 			</td> 		<td rowspan="2"> 			<p>TIPO DE REPASSE</p> 			</td> 			<td> 			<p>CLASSIFI-CAÇÃO</p> 			</td> 			<td> 			<p>INCENTIVO</p> 			</td> 		</tr> 		<tr> 			 			<td> 			<p>CEO TIPO</p> 			</td> 			<td> 			<p>IMPLANTAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>270430</p> 			</td> 			<td> 			<p>MACEIÓ</p> 			</td> 			<td> 			<p>2720094</p> 			</td> 			<td> 			<p>Estadual</p> 			</td> 			<td> 			<p>III</p> 			</td> 			<td> 			<p>R$ 120.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td rowspan="2">UF</td><td rowspan="2">IBGE</td><td rowspan="2">MUNICÍPIO</td><td rowspan="2">CÓDIGO NO CNES</td><td rowspan="2">TIPO DE REPASSE</td><td>CLASSIFI-CAÇÃO</td><td>INCENTIVO</td></tr>
+<tr><td>CEO TIPO</td><td>IMPLANTAÇÃO</td></tr>
+<tr><td>AL</td><td>270430</td><td>MACEIÓ</td><td>2720094</td><td>Estadual</td><td>III</td><td>R$ 120.000,00</td></tr>
+</table>

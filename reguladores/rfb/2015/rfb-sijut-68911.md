@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68911/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68911/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68911"
-sha256_texto: "44801be9ebd134840d69cf15c665a517ea83d65ce79e617573b568d0efee1759"
+sha256_texto: "86f550e30bcac1e9a96aa259fb350df0899be25201b2eeeae76dd7f8e5288014"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 151, de 27 de outubro de 2015
@@ -27,6 +27,8 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidade</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VODKA  			ABSOLUT</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1.000 ml, 40 GL</p>  		</td>  		<td>  			<p>77.280</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| VODKA ABSOLUT | Caixas de 12 garrafas de 1.000 ml, 40 GL | 77.280 |
 
 ROMERO MAYNARD DE ARRUDA FALCÃO

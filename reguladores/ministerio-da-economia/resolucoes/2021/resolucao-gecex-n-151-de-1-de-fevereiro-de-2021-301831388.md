@@ -23,7 +23,13 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Ficam excluídas do Anexo I da Resolução nº 102, de 2018, da Câmara de Comércio Exterior, as seguintes autopeças, incluídas pelos respectivos atos legais indicados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Ato Legal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7326.19.00</p></td>      <td rowspan="1" colspan="1"><p>001</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102, de 17/12/2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.31.10</p></td>      <td rowspan="1" colspan="1"><p>006</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102, de 17/12/2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8539.29.10</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102, de 17/12/2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8708.50.99</p></td>      <td rowspan="1" colspan="1"><p>008</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102, de 17/12/2018.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.90</p></td>      <td rowspan="1" colspan="1"><p>006</p></td>      <td rowspan="1" colspan="1"><p>Resolução CAMEX nº 102, de 17/12/2018.</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Ato Legal |
+| --- | --- | --- |
+| 7326.19.00 | 001 | Resolução CAMEX nº 102, de 17/12/2018. |
+| 8501.31.10 | 006 | Resolução CAMEX nº 102, de 17/12/2018. |
+| 8539.29.10 | 002 | Resolução CAMEX nº 102, de 17/12/2018. |
+| 8708.50.99 | 008 | Resolução CAMEX nº 102, de 17/12/2018. |
+| 9032.89.90 | 006 | Resolução CAMEX nº 102, de 17/12/2018. |
 
 **Art. 2º** Esta Resolução entrará em vigor sete dias após sua publicação.
 

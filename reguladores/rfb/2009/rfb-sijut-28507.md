@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28507/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28507/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28507"
-sha256_texto: "adc441f6f48a3e410f61b0d70b4abf9575027e6b47c19c529c4524458cedcddb"
+sha256_texto: "981f5a131da5adf5a5bbe24f761b5a65f90a12c3651ed0181a985de1d5b6d0a1"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 531, de 12 de novembro de 2009
@@ -53,4 +53,9 @@ ANEXO ÚNICO
 
 CRONOGRAMA DE TRANSFERÊNCIA DOS VALORES DEPOSITADOS NA CAIXA DATA VALOR MÍNIMO (R$) 20/10/2009 5.000.000.000 (cinco bilhões de reais) ATÉ 30/11/2009 Saldo remanescente dos depósitos identificados
 
-<table>   <tbody><tr>    <td colspan="2">    <p>CRONOGRAMA    DE TRANSFERÊNCIA DOS VALORES DEPOSITADOS NA CAIXA</p>     </td>    </tr>   <tr>    <td>    <p>DATA</p>    </td>    <td>    <p>VALOR    MÍNIMO (R$)</p>     </td>    </tr>   <tr>    <td>    <p>20/10/2009</p>    </td>    <td>    <p>5.000.000.000    (cinco bilhões de reais)</p>     </td>    </tr>   <tr>    <td>    <p>ATÉ    30/11/2009</p>    </td>    <td>    <p>Saldo    remanescente dos depósitos identificados</p>     </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="2">CRONOGRAMA DE TRANSFERÊNCIA DOS VALORES DEPOSITADOS NA CAIXA</td></tr>
+<tr><td>DATA</td><td>VALOR MÍNIMO (R$)</td></tr>
+<tr><td>20/10/2009</td><td>5.000.000.000 (cinco bilhões de reais)</td></tr>
+<tr><td>ATÉ 30/11/2009</td><td>Saldo remanescente dos depósitos identificados</td></tr>
+</table>

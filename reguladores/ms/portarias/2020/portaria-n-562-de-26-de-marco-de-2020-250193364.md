@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MA</p></td><td><p>210232</p></td><td><p>BURITICUPU</p></td><td><p>9961011</p></td><td><p>MUNICIPAL</p></td><td><p>112584</p></td><td><p>III</p></td><td><p>SIM</p></td><td><p>82.41 - UPA 24H NOVA OPÇÃO III</p></td><td><p>R$ 1.560.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | 210232 | BURITICUPU | 9961011 | MUNICIPAL | 112584 | III | SIM | 82.41 - UPA 24H NOVA OPÇÃO III | R$ 1.560.000,00 |

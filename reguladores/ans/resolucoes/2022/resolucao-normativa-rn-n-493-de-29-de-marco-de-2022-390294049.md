@@ -179,24 +179,57 @@ PAULO ROBERTO REBELLO FILHO
 
 ## ANEXO I — TPS - VENCIMENTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>MÊS DE RECOLHIMENTO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PERÍODO BASE DE CÁLCULO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>Dezembro, Janeiro e Fevereiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>Março, Abril e Maio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>Junho, Julho e Agosto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>Setembro, Outubro e Novembro</p></td>     </tr>    </tbody>   </table>
+| **MÊS DE RECOLHIMENTO** | **PERÍODO BASE DE CÁLCULO** |
+| --- | --- |
+| Março | Dezembro, Janeiro e Fevereiro |
+| Junho | Março, Abril e Maio |
+| Setembro | Junho, Julho e Agosto |
+| Dezembro | Setembro, Outubro e Novembro |
 
 ## ANEXO II — TABELA I
 
 TPS - DESCONTOS POR ABRANGÊNCIA GEOGRÁFICA DO PLANO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ABRANGÊNCIA GEOGRÁFICA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCONTO (%)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nacional</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo de Estados</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo de Municípios</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>    </tbody>   </table>
+| **ABRANGÊNCIA GEOGRÁFICA** | **DESCONTO (%)** |
+| --- | --- |
+| Nacional | 5 |
+| Grupo de Estados | 10 |
+| Estadual | 15 |
+| Grupo de Municípios | 20 |
+| Municipal | 25 |
 
 TABELA II
 
 TPS - DESCONTOS POR COBERTURA MÉDICO-HOSPITALAR- ODONTOLÓGICA OFERECIDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>C<strong>OBERTURA</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESCONTO (%)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ambulatorial (A)</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A + Hospitalar (H)</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A+H+Odontológico (O)</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A+H+ Obstetrícia (OB)</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A+H+OB+O</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A+O</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H+O</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H+OB</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H+OB+O</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>O</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>    </tbody>   </table>
+| C**OBERTURA** | **DESCONTO (%)** |
+| --- | --- |
+| Ambulatorial (A) | 20 |
+| A + Hospitalar (H) | 6 |
+| A+H+Odontológico (O) | 4 |
+| A+H+ Obstetrícia (OB) | 4 |
+| A+H+OB+O | 2 |
+| A+O | 14 |
+| H | 16 |
+| H+O | 14 |
+| H+OB | 14 |
+| H+OB+O | 12 |
+| O | 32 |
 
 ## ANEXO III — ATOS DE SAÚDE SUPLEMENTAR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ATOS DE SAÚDE SUPLEMENTAR</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de Produto - TRP</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de Operadora - TRO</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração de Dados de Produto - TAP</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração de Dados de Operadora - TAO</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedido de Reajuste de Contraprestação</p><p>Pecuniária - TRC</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>    </tbody>   </table>
+| **ATOS DE SAÚDE SUPLEMENTAR** | **VALOR (R$)** |
+| --- | --- |
+| Registro de Produto - TRP | 1.000,00 |
+| Registro de Operadora - TRO | 2.000,00 |
+| Alteração de Dados de Produto - TAP | 500,00 |
+| Alteração de Dados de Operadora - TAO | 1.000,00 |
+| Pedido de Reajuste de Contraprestação<br>Pecuniária - TRC | 1.000,00 |
 
 ## ANEXO IV — TAO - TAXA DE ALTERAÇÃO DE DADOS DA OPERADORA EM PROCESSO DE ATOS INDICADOS NO PARÁGRAFO ÚNICO DO ART. 16
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Ato</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor da TAO (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração do nome fantasia (com ou sem alteração do contrato ou estatuto)</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração do endereço da sede da operadora (com ou sem alteração do contrato ou estatuto)</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alteração do representante legal ou representante junto à ANS (com ou sem alteração do contrato ou estatuto)</p></td>      <td rowspan="1" colspan="1"><p>500,00</p></td>     </tr>    </tbody>   </table>
+| **Ato** | **Valor da TAO (R$)** |
+| --- | --- |
+| Alteração do nome fantasia (com ou sem alteração do contrato ou estatuto) | 500,00 |
+| Alteração do endereço da sede da operadora (com ou sem alteração do contrato ou estatuto) | 500,00 |
+| Alteração do representante legal ou representante junto à ANS (com ou sem alteração do contrato ou estatuto) | 500,00 |

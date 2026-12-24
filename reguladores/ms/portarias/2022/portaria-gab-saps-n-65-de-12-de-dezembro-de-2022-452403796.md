@@ -29,4 +29,6 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.215139/2018-14</p></td>      <td rowspan="1" colspan="1"><p>XXX.310.202-XX</p></td>      <td rowspan="1" colspan="1"><p>Gabriele Vendramel Merlim</p></td>      <td rowspan="1" colspan="1"><p>1100593</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>Campo Novo de Rondônia/RO</p></td>     </tr>    </tbody>   </table>
+| PROCESSO RMS | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.215139/2018-14 | XXX.310.202-XX | Gabriele Vendramel Merlim | 1100593 | RO | Campo Novo de Rondônia/RO |

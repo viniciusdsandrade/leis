@@ -145,19 +145,95 @@ LEIAUTE DO ARQUIVO DA GIA ST - Versão 2
 
 REGISTRO PRINCIPAL
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAMA-<br> NHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>SOMA</p> </td> </tr><tr><td> <p>ID Registro</p> </td> <td> <p>A0</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>Fixo</p> </td> <td> <p>GST</p> </td> <td> <p>3</p> </td> <td> <p>X</p> </td> <td> <p>5</p> </td> </tr><tr><td> <p>Versão</p> </td> <td> <p>02</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> <td> <p>7</p> </td> </tr><tr><td> <p>Ref. 5</p> </td> <td> <p>Período de Referência - formato:MMAAAA</p> </td> <td> <p>6</p> </td> <td> <p>N</p> </td> <td> <p>13</p> </td> </tr><tr><td> <p>Ref. 6</p> </td> <td> <p>Inscrição Estadual - alinhada à esquerda</p> </td> <td> <p>14</p> </td> <td> <p>X</p> </td> <td> <p>27</p> </td> </tr><tr><td> <p>Ref. 1</p> </td> <td> <p>“X” em caso de GIA Sem Movimento</p> </td> <td> <p>1</p> </td> <td> <p>X</p> </td> <td> <p>28</p> </td> </tr><tr><td> <p>Ref. 2</p> </td> <td> <p>“X” em caso de substituição de GIA</p> </td> <td> <p>1</p> </td> <td> <p>X</p> </td> <td> <p>29</p> </td> </tr><tr><td rowspan="12"> <p>Ref. 3</p> </td> <td> <p>Data do 1º Vencimento do ICMS-ST</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>37</p> </td> </tr><tr><td> <p>Valor do 1º Vencimento</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>52</p> </td> </tr><tr><td> <p>Data do 2º Vencimento do ICMS-ST</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>60</p> </td> </tr><tr><td> <p>Valor do 2º Vencimento</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>75</p> </td> </tr><tr><td> <p>Data do 3º Vencimento do ICMS-ST</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>83</p> </td> </tr><tr><td> <p>Valor do 3º Vencimento</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>98</p> </td> </tr><tr><td> <p>Data do 4º Vencimento do ICMS-ST</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>106</p> </td> </tr><tr><td> <p>Valor do 4º Vencimento</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>121</p> </td> </tr><tr><td> <p>Data do 5º Vencimento do ICMS-ST</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>129</p> </td> </tr><tr><td> <p>Valor do 5º Vencimento</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>144</p> </td> </tr><tr><td> <p>Data do 6º Vencimento do ICMS-ST</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>152</p> </td> </tr><tr><td> <p>Valor do 6º Vencimento</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>167</p> </td> </tr><tr><td> <p>Ref. 4</p> </td> <td> <p>Sigla da UF Favorecida</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> <td> <p>169</p> </td> </tr><tr><td> <p>Ref. 7</p> </td> <td> <p>Valor dos produtos</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>184</p> </td> </tr><tr><td> <p>Ref. 8</p> </td> <td> <p>Valor do IPI</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>199</p> </td> </tr><tr><td> <p>Ref. 9</p> </td> <td> <p>Despesas Acessórias</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>214</p> </td> </tr><tr><td> <p>Ref. 10</p> </td> <td> <p>Base de Cálculo do ICMS próprio</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>229</p> </td> </tr><tr><td> <p>Ref. 11</p> </td> <td> <p>ICMS próprio</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>244</p> </td> </tr><tr><td> <p>Ref. 12</p> </td> <td> <p>Base de Cálculo do ICMS-ST</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>259</p> </td> </tr><tr><td> <p>Ref. 13</p> </td> <td> <p>ICMS retido por ST</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>274</p> </td> </tr><tr><td> <p>Ref. 14</p> </td> <td> <p>ICMS de devoluções de Mercadorias</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>289</p> </td> </tr><tr><td> <p>Ref. 15</p> </td> <td> <p>ICMS de ressarcimentos</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>304</p> </td> </tr><tr><td> <p>Ref. 16</p> </td> <td> <p>Crédito do período anterior</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>319</p> </td> </tr><tr><td> <p>Ref. 17</p> </td> <td> <p>Pagamentos antecipados</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>334</p> </td> </tr><tr><td> <p>Ref. 18</p> </td> <td> <p>ICMS-ST devido</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>349</p> </td> </tr><tr><td> <p>Ref. 19</p> </td> <td> <p>Repasse de ICMS-ST ref. Combustíveis</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>364</p> </td> </tr><tr><td> <p>Ref. 20</p> </td> <td> <p>Crédito para o período seguinte</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>379</p> </td> </tr><tr><td> <p>Ref. 21</p> </td> <td> <p>Total do ICMS-ST a recolher</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>394</p> </td> </tr><tr><td> <p>Ref. 28</p> </td> <td> <p>CNPJ - Inscrição no Cadastro Nacional de P. Jurídicas</p> </td> <td> <p>14</p> </td> <td> <p>N</p> </td> <td> <p>408</p> </td> </tr><tr><td> <p>Ref. 29</p> </td> <td> <p>Nome do declarante</p> </td> <td> <p>46</p> </td> <td> <p>X</p> </td> <td> <p>454</p> </td> </tr><tr><td> <p>Ref. 30</p> </td> <td> <p>CPF/MF do declarante</p> </td> <td> <p>11</p> </td> <td> <p>N</p> </td> <td> <p>465</p> </td> </tr><tr><td> <p>Ref. 31</p> </td> <td> <p>Cargo do declarante na empresa</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> <td> <p>495</p> </td> </tr><tr><td rowspan="2"> <p>Ref. 32</p> </td> <td> <p>Telefone DDD</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> <td> <p>499</p> </td> </tr><tr><td> <p>Telefone Número</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>507</p> </td> </tr><tr><td rowspan="2"> <p>Ref. 33</p> </td> <td> <p>Fax DDD</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> <td> <p>511</p> </td> </tr><tr><td> <p>Fax Número</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>519</p> </td> </tr><tr><td> <p>Ref. 34</p> </td> <td> <p>e-mail do declarante</p> </td> <td> <p>40</p> </td> <td> <p>X</p> </td> <td> <p>559</p> </td> </tr><tr><td rowspan="2"> <p>Ref. 35</p> </td> <td> <p>Local</p> </td> <td> <p>30</p> </td> <td> <p>X</p> </td> <td> <p>589</p> </td> </tr><tr><td> <p>Data – AAAAMMDD</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>597</p> </td> </tr><tr><td rowspan="3"> <p>Ref. 36</p> </td> <td> <p>Informações Complementares - 1ª linha</p> </td> <td> <p>60</p> </td> <td> <p>X</p> </td> <td> <p>657</p> </td> </tr><tr><td> <p>Informações Complementares - 2ª linha</p> </td> <td> <p>60</p> </td> <td> <p>X</p> </td> <td> <p>717</p> </td> </tr><tr><td> <p>Informações Complementares - 3ª linha</p> </td> <td> <p>60</p> </td> <td> <p>X</p> </td> <td> <p>777</p> </td> </tr><tr><td> <p>Ref. 37</p> </td> <td> <p>Distribuidor de Comb. ou TRR c/ operações p/ UF (S/N)</p> </td> <td> <p>1</p> </td> <td> <p>X</p> </td> <td> <p>778</p> </td> </tr><tr><td> <p>Ref. 38</p> </td> <td> <p>Efetuou transferência p/UF favorecida (S/N)</p> </td> <td> <p>1</p> </td> <td> <p>X</p> </td> <td> <p>779</p> </td> </tr><tr><td> <p>Código En-<br> trega GIA</p> </td> <td> <p>Reservado para uso futuro</p> </td> <td> <p>6</p> </td> <td> <p>X</p> </td> <td> <p>785</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Quantidade Total de Linhas do Anexo I</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> <td> <p>789</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Quantidade Total de Linhas do Anexo II</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> <td> <p>793</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Quantidade Total de Linhas do Anexo III</p> </td> <td> <p>4</p> </td> <td> <p>N</p> </td> <td> <p>797</p> </td> </tr></tbody></table>
+<table>
+<tr><td>CAMPO</td><td>CONTEÚDO</td><td>TAMA-<br>NHO</td><td>TIPO</td><td>SOMA</td></tr>
+<tr><td>ID Registro</td><td>A0</td><td>2</td><td>X</td><td>2</td></tr>
+<tr><td>Fixo</td><td>GST</td><td>3</td><td>X</td><td>5</td></tr>
+<tr><td>Versão</td><td>02</td><td>2</td><td>X</td><td>7</td></tr>
+<tr><td>Ref. 5</td><td>Período de Referência - formato:MMAAAA</td><td>6</td><td>N</td><td>13</td></tr>
+<tr><td>Ref. 6</td><td>Inscrição Estadual - alinhada à esquerda</td><td>14</td><td>X</td><td>27</td></tr>
+<tr><td>Ref. 1</td><td>“X” em caso de GIA Sem Movimento</td><td>1</td><td>X</td><td>28</td></tr>
+<tr><td>Ref. 2</td><td>“X” em caso de substituição de GIA</td><td>1</td><td>X</td><td>29</td></tr>
+<tr><td rowspan="12">Ref. 3</td><td>Data do 1º Vencimento do ICMS-ST</td><td>8</td><td>N</td><td>37</td></tr>
+<tr><td>Valor do 1º Vencimento</td><td>15</td><td>N</td><td>52</td></tr>
+<tr><td>Data do 2º Vencimento do ICMS-ST</td><td>8</td><td>N</td><td>60</td></tr>
+<tr><td>Valor do 2º Vencimento</td><td>15</td><td>N</td><td>75</td></tr>
+<tr><td>Data do 3º Vencimento do ICMS-ST</td><td>8</td><td>N</td><td>83</td></tr>
+<tr><td>Valor do 3º Vencimento</td><td>15</td><td>N</td><td>98</td></tr>
+<tr><td>Data do 4º Vencimento do ICMS-ST</td><td>8</td><td>N</td><td>106</td></tr>
+<tr><td>Valor do 4º Vencimento</td><td>15</td><td>N</td><td>121</td></tr>
+<tr><td>Data do 5º Vencimento do ICMS-ST</td><td>8</td><td>N</td><td>129</td></tr>
+<tr><td>Valor do 5º Vencimento</td><td>15</td><td>N</td><td>144</td></tr>
+<tr><td>Data do 6º Vencimento do ICMS-ST</td><td>8</td><td>N</td><td>152</td></tr>
+<tr><td>Valor do 6º Vencimento</td><td>15</td><td>N</td><td>167</td></tr>
+<tr><td>Ref. 4</td><td>Sigla da UF Favorecida</td><td>2</td><td>X</td><td>169</td></tr>
+<tr><td>Ref. 7</td><td>Valor dos produtos</td><td>15</td><td>N</td><td>184</td></tr>
+<tr><td>Ref. 8</td><td>Valor do IPI</td><td>15</td><td>N</td><td>199</td></tr>
+<tr><td>Ref. 9</td><td>Despesas Acessórias</td><td>15</td><td>N</td><td>214</td></tr>
+<tr><td>Ref. 10</td><td>Base de Cálculo do ICMS próprio</td><td>15</td><td>N</td><td>229</td></tr>
+<tr><td>Ref. 11</td><td>ICMS próprio</td><td>15</td><td>N</td><td>244</td></tr>
+<tr><td>Ref. 12</td><td>Base de Cálculo do ICMS-ST</td><td>15</td><td>N</td><td>259</td></tr>
+<tr><td>Ref. 13</td><td>ICMS retido por ST</td><td>15</td><td>N</td><td>274</td></tr>
+<tr><td>Ref. 14</td><td>ICMS de devoluções de Mercadorias</td><td>15</td><td>N</td><td>289</td></tr>
+<tr><td>Ref. 15</td><td>ICMS de ressarcimentos</td><td>15</td><td>N</td><td>304</td></tr>
+<tr><td>Ref. 16</td><td>Crédito do período anterior</td><td>15</td><td>N</td><td>319</td></tr>
+<tr><td>Ref. 17</td><td>Pagamentos antecipados</td><td>15</td><td>N</td><td>334</td></tr>
+<tr><td>Ref. 18</td><td>ICMS-ST devido</td><td>15</td><td>N</td><td>349</td></tr>
+<tr><td>Ref. 19</td><td>Repasse de ICMS-ST ref. Combustíveis</td><td>15</td><td>N</td><td>364</td></tr>
+<tr><td>Ref. 20</td><td>Crédito para o período seguinte</td><td>15</td><td>N</td><td>379</td></tr>
+<tr><td>Ref. 21</td><td>Total do ICMS-ST a recolher</td><td>15</td><td>N</td><td>394</td></tr>
+<tr><td>Ref. 28</td><td>CNPJ - Inscrição no Cadastro Nacional de P. Jurídicas</td><td>14</td><td>N</td><td>408</td></tr>
+<tr><td>Ref. 29</td><td>Nome do declarante</td><td>46</td><td>X</td><td>454</td></tr>
+<tr><td>Ref. 30</td><td>CPF/MF do declarante</td><td>11</td><td>N</td><td>465</td></tr>
+<tr><td>Ref. 31</td><td>Cargo do declarante na empresa</td><td>30</td><td>X</td><td>495</td></tr>
+<tr><td rowspan="2">Ref. 32</td><td>Telefone DDD</td><td>4</td><td>N</td><td>499</td></tr>
+<tr><td>Telefone Número</td><td>8</td><td>N</td><td>507</td></tr>
+<tr><td rowspan="2">Ref. 33</td><td>Fax DDD</td><td>4</td><td>N</td><td>511</td></tr>
+<tr><td>Fax Número</td><td>8</td><td>N</td><td>519</td></tr>
+<tr><td>Ref. 34</td><td>e-mail do declarante</td><td>40</td><td>X</td><td>559</td></tr>
+<tr><td rowspan="2">Ref. 35</td><td>Local</td><td>30</td><td>X</td><td>589</td></tr>
+<tr><td>Data – AAAAMMDD</td><td>8</td><td>N</td><td>597</td></tr>
+<tr><td rowspan="3">Ref. 36</td><td>Informações Complementares - 1ª linha</td><td>60</td><td>X</td><td>657</td></tr>
+<tr><td>Informações Complementares - 2ª linha</td><td>60</td><td>X</td><td>717</td></tr>
+<tr><td>Informações Complementares - 3ª linha</td><td>60</td><td>X</td><td>777</td></tr>
+<tr><td>Ref. 37</td><td>Distribuidor de Comb. ou TRR c/ operações p/ UF (S/N)</td><td>1</td><td>X</td><td>778</td></tr>
+<tr><td>Ref. 38</td><td>Efetuou transferência p/UF favorecida (S/N)</td><td>1</td><td>X</td><td>779</td></tr>
+<tr><td>Código En-<br>trega GIA</td><td>Reservado para uso futuro</td><td>6</td><td>X</td><td>785</td></tr>
+<tr><td></td><td>Quantidade Total de Linhas do Anexo I</td><td>4</td><td>N</td><td>789</td></tr>
+<tr><td></td><td>Quantidade Total de Linhas do Anexo II</td><td>4</td><td>N</td><td>793</td></tr>
+<tr><td></td><td>Quantidade Total de Linhas do Anexo III</td><td>4</td><td>N</td><td>797</td></tr>
+</table>
 
 REGISTRO ANEXO I
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAMA-NHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>SOMA</p> </td> </tr><tr><td> <p>ID Registro</p> </td> <td> <p>A1</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Número da nota fiscal</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>10</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Série da nota fiscal</p> </td> <td> <p>3</p> </td> <td> <p>X</p> </td> <td> <p>13</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>14</p> </td> <td> <p>X</p> </td> <td> <p>27</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Data de emissão da nota fiscal-formato:AAAAMMDD</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>35</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Valor do ICMS-ST de devolução</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>50</p> </td> </tr></tbody></table>
+| CAMPO | CONTEÚDO | TAMA-NHO | TIPO | SOMA |
+| --- | --- | --- | --- | --- |
+| ID Registro | A1 | 2 | X | 2 |
+|  | Número da nota fiscal | 8 | N | 10 |
+|  | Série da nota fiscal | 3 | X | 13 |
+|  | Inscrição Estadual | 14 | X | 27 |
+|  | Data de emissão da nota fiscal-formato:AAAAMMDD | 8 | N | 35 |
+|  | Valor do ICMS-ST de devolução | 15 | N | 50 |
 
 REGISTRO ANEXO II
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAMA-NHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>SOMA</p> </td> </tr><tr><td> <p>ID Registro</p> </td> <td> <p>A2</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Número da nota fiscal</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>10</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Série da nota fiscal</p> </td> <td> <p>3</p> </td> <td> <p>X</p> </td> <td> <p>13</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>14</p> </td> <td> <p>X</p> </td> <td> <p>27</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Data de emissão da nota fiscal-formato:AAAAMMDD</p> </td> <td> <p>8</p> </td> <td> <p>N</p> </td> <td> <p>35</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Valor do ICMS-ST de ressarcimento</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>50</p> </td> </tr></tbody></table>
+| CAMPO | CONTEÚDO | TAMA-NHO | TIPO | SOMA |
+| --- | --- | --- | --- | --- |
+| ID Registro | A2 | 2 | X | 2 |
+|  | Número da nota fiscal | 8 | N | 10 |
+|  | Série da nota fiscal | 3 | X | 13 |
+|  | Inscrição Estadual | 14 | X | 27 |
+|  | Data de emissão da nota fiscal-formato:AAAAMMDD | 8 | N | 35 |
+|  | Valor do ICMS-ST de ressarcimento | 15 | N | 50 |
 
 REGISTRO ANEXO III
 
-<table><tbody><tr><td> <p>CAMPO</p> </td> <td> <p>CONTEÚDO</p> </td> <td> <p>TAMA-NHO</p> </td> <td> <p>TIPO</p> </td> <td> <p>SOMA</p> </td> </tr><tr><td> <p>ID Registro</p> </td> <td> <p>A3</p> </td> <td> <p>2</p> </td> <td> <p>X</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Inscrição Estadual</p> </td> <td> <p>14</p> </td> <td> <p>X</p> </td> <td> <p>16</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Base de Cálculo</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>31</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>Valor do ICMS destacado</p> </td> <td> <p>15</p> </td> <td> <p>N</p> </td> <td> <p>46</p> </td> </tr></tbody></table>
+| CAMPO | CONTEÚDO | TAMA-NHO | TIPO | SOMA |
+| --- | --- | --- | --- | --- |
+| ID Registro | A3 | 2 | X | 2 |
+|  | Inscrição Estadual | 14 | X | 16 |
+|  | Base de Cálculo | 15 | N | 31 |
+|  | Valor do ICMS destacado | 15 | N | 46 |
 
 Obs.: Campos Numéricos devem ser alinhados a direita
 

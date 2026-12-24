@@ -25,21 +25,38 @@ CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>106º</p></td>      <td rowspan="1" colspan="1"><p>ANTONIO DA SILVA VASCO</p></td>      <td rowspan="1" colspan="1"><p>*** . 655.731 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>109º</p></td>      <td rowspan="1" colspan="1"><p>RITA DE CASSIA DA SILVA FERNANDES</p></td>      <td rowspan="1" colspan="1"><p>*** . 645.742 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>110º</p></td>      <td rowspan="1" colspan="1"><p>FELIPE SILVA MONTEIRO</p></td>      <td rowspan="1" colspan="1"><p>*** . 182.101 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>111º</p></td>      <td rowspan="1" colspan="1"><p>LAYANNE DE SOUSA BATISTA</p></td>      <td rowspan="1" colspan="1"><p>*** . 292.721 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 106º | ANTONIO DA SILVA VASCO | \*\*\* . 655.731 - \*\* |
+| 109º | RITA DE CASSIA DA SILVA FERNANDES | \*\*\* . 645.742 - \*\* |
+| 110º | FELIPE SILVA MONTEIRO | \*\*\* . 182.101 - \*\* |
+| 111º | LAYANNE DE SOUSA BATISTA | \*\*\* . 292.721 - \*\* |
 
 Candidatos - vagas para negro (cotas raciais)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>ATHOS MATHEUS RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>*** . 811.016 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 21º | ATHOS MATHEUS RIBEIRO | \*\*\* . 811.016 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>111º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ SANTANA RAMOS DE SOUZA MARQUES</p></td>      <td rowspan="1" colspan="1"><p>*** . 516.151 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112º</p></td>      <td rowspan="1" colspan="1"><p>VITOR GABRIEL GONÇALVES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>*** . 039.401 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>113º</p></td>      <td rowspan="1" colspan="1"><p>SIMONE CASTILHO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>*** . 460.281 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115º</p></td>      <td rowspan="1" colspan="1"><p>ALLAN ARONI</p></td>      <td rowspan="1" colspan="1"><p>*** . 152.528 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>116º</p></td>      <td rowspan="1" colspan="1"><p>DIVINO DIOGO DO NASCIMENTO MARTINS</p></td>      <td rowspan="1" colspan="1"><p>*** . 817.521 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>117º</p></td>      <td rowspan="1" colspan="1"><p>RAFAELA NOGUEIRA</p></td>      <td rowspan="1" colspan="1"><p>*** . 787.019 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 111º | ANDRÉ SANTANA RAMOS DE SOUZA MARQUES | \*\*\* . 516.151 - \*\* |
+| 112º | VITOR GABRIEL GONÇALVES DA SILVA | \*\*\* . 039.401 - \*\* |
+| 113º | SIMONE CASTILHO DE OLIVEIRA | \*\*\* . 460.281 - \*\* |
+| 115º | ALLAN ARONI | \*\*\* . 152.528 - \*\* |
+| 116º | DIVINO DIOGO DO NASCIMENTO MARTINS | \*\*\* . 817.521 - \*\* |
+| 117º | RAFAELA NOGUEIRA | \*\*\* . 787.019 - \*\* |
 
 Candidatos - vagas para negro (cotas raciais)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20º</p></td>      <td rowspan="1" colspan="1"><p>ALESSANDRA TOMAZ</p></td>      <td rowspan="1" colspan="1"><p>*** . 578.701 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21º</p></td>      <td rowspan="1" colspan="1"><p>NÍVEA DE OLIVEIRA FELIX</p></td>      <td rowspan="1" colspan="1"><p>*** . 539.797 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 20º | ALESSANDRA TOMAZ | \*\*\* . 578.701 - \*\* |
+| 21º | NÍVEA DE OLIVEIRA FELIX | \*\*\* . 539.797 - \*\* |
 
 **Art. 2º** Os candidatos convocados substituirão aqueles relacionados a seguir, pelo período remanescente da vaga, em razão da desistência da vaga ou por motivo de rescisão contratual:
 
@@ -47,21 +64,38 @@ CÓD 103 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR I - NÍVEL SUPERIOR
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96º</p></td>      <td rowspan="1" colspan="1"><p>MIRZA MARIA FARIAS PINTO</p></td>      <td rowspan="1" colspan="1"><p>*** . 947.607 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99º</p></td>      <td rowspan="1" colspan="1"><p>VITOR NUNES DE ARAUJO FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>*** . 350.161 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101º</p></td>      <td rowspan="1" colspan="1"><p>EDUARDO MARTINS PEREIRA VASCO</p></td>      <td rowspan="1" colspan="1"><p>*** . 019.091 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104º</p></td>      <td rowspan="1" colspan="1"><p>RODRIGO CARDOSO DE ARRUDA</p></td>      <td rowspan="1" colspan="1"><p>*** . 204.611 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 96º | MIRZA MARIA FARIAS PINTO | \*\*\* . 947.607 - \*\* |
+| 99º | VITOR NUNES DE ARAUJO FERREIRA | \*\*\* . 350.161 - \*\* |
+| 101º | EDUARDO MARTINS PEREIRA VASCO | \*\*\* . 019.091 - \*\* |
+| 104º | RODRIGO CARDOSO DE ARRUDA | \*\*\* . 204.611 - \*\* |
 
 Candidatos - vagas para negro (cotas raciais)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>RENAN GOMES SANT'ANNA</p></td>      <td rowspan="1" colspan="1"><p>*** . 820.961 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 4º | RENAN GOMES SANT'ANNA | \*\*\* . 820.961 - \*\* |
 
 CÓD 104 - ATIVIDADES TÉCNICAS DE SUPORTE - NÍVEL SUPERIOR II - NÍVEL SUPERIOR - QUALQUER ÁREA DE FORMAÇÃO II
 
 Candidatos - vagas de ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34º</p></td>      <td rowspan="1" colspan="1"><p>RENAN SILVA MACEDO BERNARDES</p></td>      <td rowspan="1" colspan="1"><p>*** . 119.561 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88º</p></td>      <td rowspan="1" colspan="1"><p>YURE GABRIEL SILVA AIRES</p></td>      <td rowspan="1" colspan="1"><p>*** . 636.471 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96º</p></td>      <td rowspan="1" colspan="1"><p>LUDMILDE ALVES COSTA RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>*** . 666.741 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100º</p></td>      <td rowspan="1" colspan="1"><p>MARIANE SOARES RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>*** . 544.231 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103º</p></td>      <td rowspan="1" colspan="1"><p>CHRISTIANO MARCOS DA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>*** . 673.441 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>107º</p></td>      <td rowspan="1" colspan="1"><p>FABRICIA RIBEIRO DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>*** . 936.181 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 34º | RENAN SILVA MACEDO BERNARDES | \*\*\* . 119.561 - \*\* |
+| 88º | YURE GABRIEL SILVA AIRES | \*\*\* . 636.471 - \*\* |
+| 96º | LUDMILDE ALVES COSTA RODRIGUES | \*\*\* . 666.741 - \*\* |
+| 100º | MARIANE SOARES RODRIGUES | \*\*\* . 544.231 - \*\* |
+| 103º | CHRISTIANO MARCOS DA CRUZ | \*\*\* . 673.441 - \*\* |
+| 107º | FABRICIA RIBEIRO DA SILVA | \*\*\* . 936.181 - \*\* |
 
 Candidatos - vagas para negro (cotas raciais)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato (a)</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15º</p></td>      <td rowspan="1" colspan="1"><p>ELIANE DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>***. 139.081 - **</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19º</p></td>      <td rowspan="1" colspan="1"><p>HEULLY PEREIRA CUNHA</p></td>      <td rowspan="1" colspan="1"><p>*** . 170.221 - **</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato (a) | CPF |
+| --- | --- | --- |
+| 15º | ELIANE DE SOUZA | \*\*\*. 139.081 - \*\* |
+| 19º | HEULLY PEREIRA CUNHA | \*\*\* . 170.221 - \*\* |
 
 **Art. 3º** Os candidatos convocados deverão entrar em contato com o Departamento de Gestão de Pessoas, por meio do telefone (61) 2021-5243 ou do endereço eletrônico codef.cgcpq@mte.gov.br, para orientações acerca do agendamento de perícia médica e para assinatura do contrato.
 
@@ -79,4 +113,24 @@ FRANCISCO MACENA DA SILVA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RELAÇÃO DE EXAMES ADMISSIONAIS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hemograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lipidograma completo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para LUES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorologia para Chagas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicose;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Triglicerídeos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Urina: EAS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ureia, creatinina e ácido úrico;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Transaminases (TGO e TGP);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Raio X de tórax em PA e perfil;</p></td>     </tr>    </tbody>   </table>
+RELAÇÃO DE EXAMES ADMISSIONAIS:
+
+Hemograma completo;
+
+Lipidograma completo;
+
+Sorologia para LUES;
+
+Sorologia para Chagas;
+
+Glicose;
+
+Triglicerídeos;
+
+Urina: EAS;
+
+Ureia, creatinina e ácido úrico;
+
+Transaminases (TGO e TGP);
+
+Raio X de tórax em PA e perfil;

@@ -23,7 +23,9 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material científico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Bond Reis</p></td>      <td rowspan="1" colspan="1"><p>Brasileira</p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Santa Catarina</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Lucas Bond Reis | Brasileira | Universidade Federal de Santa Catarina |
 
 **Art. 3º** As atividades de coleta com finalidade científica, são autorizadas para a localidade junto as comunidades Laklãnõ Xokleng que vivem na terra Indígena Ibirama Laklãnõ enquanto forma de contribuir para a construção de uma História Indígena de longa duração no Alto Vale do Itajaí (Santa Catarina).
 

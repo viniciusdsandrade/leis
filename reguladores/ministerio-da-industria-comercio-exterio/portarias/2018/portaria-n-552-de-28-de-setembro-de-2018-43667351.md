@@ -25,7 +25,9 @@ CONSIDERANDO esgotado o prazo estabelecido pelo art. 24, § 1º da Resolução n
 
 **Art. 1º** Suspender, por 90 dias, com base no § 2º do art. 33 do Decreto n° 6.008, de 2006, disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos à linha do produto de informática, abaixo listado, da empresa UNICOBA DA AMAZÔNIA LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, que deixou de realizar investimentos em P&D conforme dispõe o art. 5º do Decreto n° 6.008, de 2006.
 
-<table><tr></tr><tr><td><p>DESCRIÇÃO/</p><p>CÓDIGO PADRÃO SUFRAMA</p></td><td><p>DOCUMENTO APROBATÓRIO</p></td><td><p>NCM</p></td></tr><tr><td><p>MÁQUINAS E TERMINAIS RECICLADORES/RECIRCULADORES AUTOMÁTICOS DE CÉDULAS BANCÁRIAS (TCR-TELLER CASH RECYCLER MECHINE)/2086</p></td><td><p>Resolução nº 0111, de 28 de maio de 2009</p></td><td><p>84729010</p></td></tr></table>
+| DESCRIÇÃO/<br>CÓDIGO PADRÃO SUFRAMA | DOCUMENTO APROBATÓRIO | NCM |
+| --- | --- | --- |
+| MÁQUINAS E TERMINAIS RECICLADORES/RECIRCULADORES AUTOMÁTICOS DE CÉDULAS BANCÁRIAS (TCR-TELLER CASH RECYCLER MECHINE)/2086 | Resolução nº 0111, de 28 de maio de 2009 | 84729010 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, com ressarcimento previsto no art. 33 do Decreto nº 6.008, de 2006, relativo aos tributos do período de inadimplemento.
 

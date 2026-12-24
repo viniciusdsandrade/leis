@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57231/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57231/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57231"
-sha256_texto: "5ddac136381cf3071db45a5cc7f45bc15d3ab9ca4fc5725e6fedef78135c468a"
+sha256_texto: "d35deab66bc209aa9a89899aee67e8d24affa265466134920946bc0b66ebed21"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 38, de 13 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 Art. Único. Fica baixada a inscrição no CNPJ da pessoa jurídica a seguir identificada, considerada inexistente de fato nos termos da alínea “b” do inciso II do artigo 27, da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, pelo fato de não ser localizada em seu endereço constante do CNPJ, além de não serem localizados os seus representantes legais. Conforme constatado no processo administrativo nº 10845.724258/2014-21:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALEXSAN  			COMÉRCIO DE ALIMENTOS E GORDURAS LTDA   			</p>  		</td>  		<td>  			<p>13.868.907/0001-19</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| ALEXSAN COMÉRCIO DE ALIMENTOS E GORDURAS LTDA | 13.868.907/0001-19 |
 
 RENATO CESAR LEITE

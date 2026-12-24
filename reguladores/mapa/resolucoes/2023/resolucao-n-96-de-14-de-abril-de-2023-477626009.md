@@ -23,7 +23,11 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Acatar, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.013864/2021-30</p></td>      <td rowspan="1" colspan="1"><p>Dario Jose Magnani</p></td>      <td rowspan="1" colspan="1"><p>20210062260</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.014132/2021-67</p></td>      <td rowspan="1" colspan="1"><p>Jose Rodrigues De Souza</p></td>      <td rowspan="1" colspan="1"><p>202105937061</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.014134/2021-56</p></td>      <td rowspan="1" colspan="1"><p>Jose Rodrigues De Souza</p></td>      <td rowspan="1" colspan="1"><p>202105937062</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.013864/2021-30 | Dario Jose Magnani | 20210062260 | Tradicional |
+| 2 | 21066.014132/2021-67 | Jose Rodrigues De Souza | 202105937061 | Mais |
+| 3 | 21066.014134/2021-56 | Jose Rodrigues De Souza | 202105937062 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70443/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70443/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70443"
-sha256_texto: "d695f6c0df431ed60e4787cec26b7cd9c5c3d842b3d1c7ac557877fcfee76977"
+sha256_texto: "87cd51065f974cb157d4717cb454dccdeadaeb1ef10ac1873719010d86103976"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/NIU nº 96, de 17 de dezembro de 2015
@@ -27,7 +27,10 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estarem 
 
 .
 
-<table>  			<col>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>CNPJ</p>  				</td>  				<td>  					<p>NOME  					EMPRESARIAL</p>  				</td>  				<td>  					<p>PROCESSO</p>  				</td>  				<td>  					<p>DT.  					EFEITO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>30.643.522/0001-72</p>  				</td>  				<td>  					<p>S  					A ORGANIZACAO EXCELSIOR CONTABILIDADE E ADMINISTRACAO</p>  				</td>  				<td>  					<p>10735.721333/2015-20</p>  				</td>  				<td>  					<p>01/01/2016</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>28.802.023/0001-39</p>  				</td>  				<td>  					<p>BAZAR  					VILA RICA LTDA - ME</p>  				</td>  				<td>  					<p>10735.721363/2015-36</p>  				</td>  				<td>  					<p>01/01/2016</p>  				</td>  			</tr>  		</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 30.643.522/0001-72 | S A ORGANIZACAO EXCELSIOR CONTABILIDADE E ADMINISTRACAO | 10735.721333/2015-20 | 01/01/2016 |
+| 28.802.023/0001-39 | BAZAR VILA RICA LTDA - ME | 10735.721363/2015-36 | 01/01/2016 |
 
 **Art. 2°** É facultado ao sujeito passivo, no prazo de 15 dias, contado da data de publicação desta Portaria, no Diário Oficial da União (DOU), apresentar recurso administrativo dirigido ao Delegado da Receita Federal do Brasil em Nova Iguaçu/RJ.
 

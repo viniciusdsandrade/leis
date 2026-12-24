@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53682/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53682/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53682"
-sha256_texto: "27574597114b60d522f7d985cd61c8f21c93fa4f5047266e4edf35663f060711"
+sha256_texto: "4275f66991a495170cfe9f922d4f2f5df60e6c6fa239851dee7594cc5ee69de1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 30, de 1º de julho de 2014
@@ -29,6 +29,8 @@ O Auditor Fiscal da Receita Federal do Brasil Raimundo Brasileiro Filho, matríc
 
 **Art. 3º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.102.924/0001-76</p>  		</td>  		<td>  			<p>JURUBEBA  			LEÃO DO NORTE</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2205.10.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 15.102.924/0001-76 | JURUBEBA LEÃO DO NORTE | De 376ml até 670ml | 2205.10.00 | I |
 
 RAIMUNDO BRASILEIRO FILHO

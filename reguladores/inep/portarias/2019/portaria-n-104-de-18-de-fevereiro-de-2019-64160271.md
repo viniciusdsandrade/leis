@@ -53,4 +53,43 @@ MARCUS VINICIUS CARVALHO RODRIGUES
 
 VALOR MÁXIMO ESTIMADO DO REPASSE DE RECURSOS PARA A REALIZAÇÃO DO CENSO ESCOLAR DA EDUCAÇÃO BÁSICA BIÊNIO 2019/2020, SEGUNDO CRITÉRIO DE DISTRIBUIÇÃO DE RECURSOS DOS CONVÊNIOS ESTABELECIDOS PELA DEED/INEP COM BASE NOS DADOS DO CENSO ESCOLAR 2018.
 
-<table><tr></tr><tr><td><p>Unidade Geográfica</p></td><td><p>VALOR máximo estimado do repasse de DESPESA CORRENTE para o Censo Escolar 2019 (R$)</p></td><td><p>VALOR máximo estimado do repasse de DESPESA CORRENTE para o Censo Escolar 2020 (R$)</p></td><td><p>VALOR máximo estimado do repasse de DESPESA DE CAPITAL para o Censo Escolar 2019/2020 (R$)</p></td><td><p>VALOR TOTAL máximo estimado do repasse para o Censo Escolar da Educação Básica 2019/2020</p></td></tr><tr><td><p>mínimo</p></td><td><p>R$ 134.255,84</p></td><td><p>R$ 138.790,59</p></td><td><p>R$ 96.000,00</p></td><td><p>R$ 371.596,31</p></td></tr><tr><td><p>máximo</p></td><td><p>R$ 292.122,01</p></td><td><p>R$ 326.719,82</p></td><td><p>R$ 96.000,00</p></td><td><p>R$ 695.659,19</p></td></tr><tr><td><p>total</p></td><td><p>R$ 4.804.582,00</p></td><td><p>R$ 5.058.118,00</p></td><td><p>R$ 2.592.000,00</p></td><td><p>R$ 12.454.700,00</p></td></tr><tr><td><p>Norte</p></td></tr><tr><td><p>RO</p></td><td><p>R$131.833,77</p></td><td><p>R$138.790,59</p></td><td><p>R$96.000,00</p></td><td><p>R$366.624,36</p></td></tr><tr><td><p>AC</p></td><td><p>R$138.391,37</p></td><td><p>R$145.694,23</p></td><td><p>R$96.000,00</p></td><td><p>R$380.085,60</p></td></tr><tr><td><p>AM</p></td><td><p>R$218.128,65</p></td><td><p>R$229.639,22</p></td><td><p>R$96.000,00</p></td><td><p>R$543.767,87</p></td></tr><tr><td><p>RR</p></td><td><p>R$153.169,03</p></td><td><p>R$161.251,71</p></td><td><p>R$96.000,00</p></td><td><p>R$410.420,74</p></td></tr><tr><td><p>PA</p></td><td><p>R$269.394,31</p></td><td><p>R$283.610,14</p></td><td><p>R$96.000,00</p></td><td><p>R$649.004,45</p></td></tr><tr><td><p>AP</p></td><td><p>R$134.255,84</p></td><td><p>R$141.340,47</p></td><td><p>R$96.000,00</p></td><td><p>R$371.596,31</p></td></tr><tr><td><p>TO</p></td><td><p>R$147.586,44</p></td><td><p>R$155.374,52</p></td><td><p>R$96.000,00</p></td><td><p>R$398.960,96</p></td></tr><tr><td><p>Nordeste</p></td></tr><tr><td><p>MA</p></td><td><p>R$310.343,13</p></td><td><p>R$326.719,82</p></td><td><p>R$96.000,00</p></td><td><p>R$733.062,95</p></td></tr><tr><td><p>PI</p></td><td><p>R$151.277,19</p></td><td><p>R$159.260,03</p></td><td><p>R$96.000,00</p></td><td><p>R$406.537,22</p></td></tr><tr><td><p>CE</p></td><td><p>R$179.213,90</p></td><td><p>R$188.670,95</p></td><td><p>R$96.000,00</p></td><td><p>R$463.884,85</p></td></tr><tr><td><p>RN</p></td><td><p>R$140.978,57</p></td><td><p>R$148.417,96</p></td><td><p>R$96.000,00</p></td><td><p>R$385.396,53</p></td></tr><tr><td><p>PB</p></td><td><p>R$148.793,11</p></td><td><p>R$156.644,87</p></td><td><p>R$96.000,00</p></td><td><p>R$401.437,98</p></td></tr><tr><td><p>PE</p></td><td><p>R$180.576,70</p></td><td><p>R$190.105,66</p></td><td><p>R$96.000,00</p></td><td><p>R$466.682,36</p></td></tr><tr><td><p>AL</p></td><td><p>R$139.878,26</p></td><td><p>R$147.259,59</p></td><td><p>R$96.000,00</p></td><td><p>R$383.137,85</p></td></tr><tr><td><p>SE</p></td><td><p>R$136.373,20</p></td><td><p>R$143.569,56</p></td><td><p>R$96.000,00</p></td><td><p>R$375.942,76</p></td></tr><tr><td><p>BA</p></td><td><p>R$292.122,01</p></td><td><p>R$307.537,18</p></td><td><p>R$96.000,00</p></td><td><p>R$695.659,19</p></td></tr><tr><td><p>Sudeste</p></td></tr><tr><td><p>MG</p></td><td><p>R$247.222,69</p></td><td><p>R$260.268,54</p></td><td><p>R$96.000,00</p></td><td><p>R$603.491,23</p></td></tr><tr><td><p>ES</p></td><td><p>R$136.892,59</p></td><td><p>R$144.116,36</p></td><td><p>R$96.000,00</p></td><td><p>R$377.008,95</p></td></tr><tr><td><p>RJ</p></td><td><p>R$158.324,87</p></td><td><p>R$166.679,61</p></td><td><p>R$96.000,00</p></td><td><p>R$421.004,48</p></td></tr><tr><td><p>SP</p></td><td><p>R$255.333,95</p></td><td><p>R$268.807,83</p></td><td><p>R$96.000,00</p></td><td><p>R$620.141,78</p></td></tr><tr><td><p>Sul</p></td></tr><tr><td><p>PR</p></td><td><p>R$181.483,71</p></td><td><p>R$191.060,54</p></td><td><p>R$96.000,00</p></td><td><p>R$468.544,25</p></td></tr><tr><td><p>SC</p></td><td><p>R$157.420,90</p></td><td><p>R$165.727,94</p></td><td><p>R$96.000,00</p></td><td><p>R$419.148,84</p></td></tr><tr><td><p>RS</p></td><td><p>R$184.709,07</p></td><td><p>R$194.456,09</p></td><td><p>R$96.000,00</p></td><td><p>R$475.165,16</p></td></tr><tr><td><p>Centro-Oeste</p></td></tr><tr><td><p>MS</p></td><td><p>R$150.114,52</p></td><td><p>R$158.036,01</p></td><td><p>R$96.000,00</p></td><td><p>R$404.150,53</p></td></tr><tr><td><p>MT</p></td><td><p>R$161.699,26</p></td><td><p>R$170.232,07</p></td><td><p>R$96.000,00</p></td><td><p>R$427.931,33</p></td></tr><tr><td><p>GO</p></td><td><p>R$154.943,81</p></td><td><p>R$163.120,14</p></td><td><p>R$96.000,00</p></td><td><p>R$414.063,95</p></td></tr><tr><td><p>DF</p></td><td><p>R$144.121,15</p></td><td><p>R$151.726,37</p></td><td><p>R$96.000,00</p></td><td><p>R$391.847,52</p></td></tr><tr><td><p>Fonte: Inep/Deed</p></td></tr><tr><td><p> Nota: (1) os pesos atribuídos por componente foram definidos a partir do critério de dificuldade para realização do Censo Escolar, estabelecido pela DEED, e varia de 0 a 5</p></td></tr><tr><td><p>(2) o índice de Qualidade da Coleta do Censo Escolar foi estabelecido como a proporção de duplicidades no cadastro de alunos NOVOS identificado no Censo Escolar 2018.</p></td></tr></table>
+| Unidade Geográfica | VALOR máximo estimado do repasse de DESPESA CORRENTE para o Censo Escolar 2019 (R$) | VALOR máximo estimado do repasse de DESPESA CORRENTE para o Censo Escolar 2020 (R$) | VALOR máximo estimado do repasse de DESPESA DE CAPITAL para o Censo Escolar 2019/2020 (R$) | VALOR TOTAL máximo estimado do repasse para o Censo Escolar da Educação Básica 2019/2020 |
+| --- | --- | --- | --- | --- |
+| mínimo | R$ 134.255,84 | R$ 138.790,59 | R$ 96.000,00 | R$ 371.596,31 |
+| máximo | R$ 292.122,01 | R$ 326.719,82 | R$ 96.000,00 | R$ 695.659,19 |
+| total | R$ 4.804.582,00 | R$ 5.058.118,00 | R$ 2.592.000,00 | R$ 12.454.700,00 |
+| Norte |  |  |  |  |
+| RO | R$131.833,77 | R$138.790,59 | R$96.000,00 | R$366.624,36 |
+| AC | R$138.391,37 | R$145.694,23 | R$96.000,00 | R$380.085,60 |
+| AM | R$218.128,65 | R$229.639,22 | R$96.000,00 | R$543.767,87 |
+| RR | R$153.169,03 | R$161.251,71 | R$96.000,00 | R$410.420,74 |
+| PA | R$269.394,31 | R$283.610,14 | R$96.000,00 | R$649.004,45 |
+| AP | R$134.255,84 | R$141.340,47 | R$96.000,00 | R$371.596,31 |
+| TO | R$147.586,44 | R$155.374,52 | R$96.000,00 | R$398.960,96 |
+| Nordeste |  |  |  |  |
+| MA | R$310.343,13 | R$326.719,82 | R$96.000,00 | R$733.062,95 |
+| PI | R$151.277,19 | R$159.260,03 | R$96.000,00 | R$406.537,22 |
+| CE | R$179.213,90 | R$188.670,95 | R$96.000,00 | R$463.884,85 |
+| RN | R$140.978,57 | R$148.417,96 | R$96.000,00 | R$385.396,53 |
+| PB | R$148.793,11 | R$156.644,87 | R$96.000,00 | R$401.437,98 |
+| PE | R$180.576,70 | R$190.105,66 | R$96.000,00 | R$466.682,36 |
+| AL | R$139.878,26 | R$147.259,59 | R$96.000,00 | R$383.137,85 |
+| SE | R$136.373,20 | R$143.569,56 | R$96.000,00 | R$375.942,76 |
+| BA | R$292.122,01 | R$307.537,18 | R$96.000,00 | R$695.659,19 |
+| Sudeste |  |  |  |  |
+| MG | R$247.222,69 | R$260.268,54 | R$96.000,00 | R$603.491,23 |
+| ES | R$136.892,59 | R$144.116,36 | R$96.000,00 | R$377.008,95 |
+| RJ | R$158.324,87 | R$166.679,61 | R$96.000,00 | R$421.004,48 |
+| SP | R$255.333,95 | R$268.807,83 | R$96.000,00 | R$620.141,78 |
+| Sul |  |  |  |  |
+| PR | R$181.483,71 | R$191.060,54 | R$96.000,00 | R$468.544,25 |
+| SC | R$157.420,90 | R$165.727,94 | R$96.000,00 | R$419.148,84 |
+| RS | R$184.709,07 | R$194.456,09 | R$96.000,00 | R$475.165,16 |
+| Centro-Oeste |  |  |  |  |
+| MS | R$150.114,52 | R$158.036,01 | R$96.000,00 | R$404.150,53 |
+| MT | R$161.699,26 | R$170.232,07 | R$96.000,00 | R$427.931,33 |
+| GO | R$154.943,81 | R$163.120,14 | R$96.000,00 | R$414.063,95 |
+| DF | R$144.121,15 | R$151.726,37 | R$96.000,00 | R$391.847,52 |
+| Fonte: Inep/Deed |  |  |  |  |
+| Nota: (1) os pesos atribuídos por componente foram definidos a partir do critério de dificuldade para realização do Censo Escolar, estabelecido pela DEED, e varia de 0 a 5 |  |  |  |  |
+| (2) o índice de Qualidade da Coleta do Censo Escolar foi estabelecido como a proporção de duplicidades no cadastro de alunos NOVOS identificado no Censo Escolar 2018. |  |  |  |  |

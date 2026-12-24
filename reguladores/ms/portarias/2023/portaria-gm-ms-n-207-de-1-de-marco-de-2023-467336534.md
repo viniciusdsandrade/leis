@@ -51,8 +51,12 @@ NÍSIA VERÔNICA TRINDADE LIMA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE SUSPENSÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO REPASSE A SER RESTABELECIDO (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>291810</p></td>      <td rowspan="1" colspan="1"><p>JEREMOABO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>7122276</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA GM/MS Nº 3.196, DE 21 DE DEZEMBRO DE 2020</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CNES | DESCRIÇÃO | PORTARIA DE SUSPENSÃO | VALOR DO REPASSE A SER RESTABELECIDO (ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 291810 | JEREMOABO | MUNICIPAL | 7122276 | USB | PORTARIA GM/MS Nº 3.196, DE 21 DE DEZEMBRO DE 2020 | 157.500,00 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>291810</p></td>      <td rowspan="1" colspan="1"><p>JEREMOABO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>7122276</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192</p></td>      <td rowspan="1" colspan="1"><p>157.500,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | CNES | DESCRIÇÃO | CÓDIGO DE INCENTIVO HABILITAÇÃO | VALOR TOTAL (ANUAL R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 291810 | JEREMOABO | MUNICIPAL | 7122276 | USB | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB SAMU 192 | 157.500,00 |

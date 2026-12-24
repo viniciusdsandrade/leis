@@ -35,4 +35,6 @@ JAIRO GUND
 
 RELAÇÃO NOMINAL DA EMBARCAÇÃO DE PESCA NA MODALIDADE DE PERMISSIONAMENTO DE CERCO COM AUTORIZAÇÃO DE PESCA ESPECIAL TEMPORÁRIA PARA A CAPTURA DA TAINHA (MUGIL LIZA) POR MEIO DE LIMINAR NA TUTELA ANTECIPADA ANTECEDENTE Nº 5029497-33.2022.4.02.5101/RJ- TEMPORADA DE PESCA DO ANO DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>Nº Processo SEI/MAPA</p></td>      <td rowspan="1" colspan="1"><p>Nome da embarcação de pesca</p></td>      <td rowspan="1" colspan="1"><p>RGP</p></td>      <td rowspan="1" colspan="1"><p>TIE/TIEM</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21000.016309/2022-13</p></td>      <td rowspan="1" colspan="1"><p>MARCOS ANTONIO F</p></td>      <td rowspan="1" colspan="1"><p>SC-0001256-7</p></td>      <td rowspan="1" colspan="1"><p>443-010059-4</p></td>      <td rowspan="1" colspan="1"><p>Credenciada</p></td>     </tr>    </tbody>   </table>
+| Nº | Nº Processo SEI/MAPA | Nome da embarcação de pesca | RGP | TIE/TIEM | Situação |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 21000.016309/2022-13 | MARCOS ANTONIO F | SC-0001256-7 | 443-010059-4 | Credenciada |

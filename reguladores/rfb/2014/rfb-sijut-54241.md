@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54241/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54241/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54241"
-sha256_texto: "66cf519cd5f467862bb09db35863bf6d444abad50e4821e5ece30b3b5e5c3177"
+sha256_texto: "e038174925bba19651485f6c5fee05c53e6c79ac7c4ba9957f17b3ffa8e7fe80"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 16, de 17 de julho de 2014
@@ -35,4 +35,6 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUAD  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.915.276/0001-89</p>  		</td>  		<td>  			<p>VELHOTE</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUAD (letra) |
+| --- | --- | --- | --- | --- |
+| 12.915.276/0001-89 | VELHOTE | De 376ml até 670ml | 2208.40.00 | D |

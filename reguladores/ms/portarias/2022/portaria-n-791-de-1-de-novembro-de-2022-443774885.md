@@ -41,7 +41,11 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laboratório de Imunologia de Transplantes da ISCMPA - Irmandade Santa Casa de Misericórdia de Porto Alegre/RS</p></td>      <td rowspan="1" colspan="1"><p>CNPJ: 92.815.000/0001-68</p><p>CNES: 2237253</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Laboratório de Imunologia de Transplantes da ISCMPA - Irmandade Santa Casa de Misericórdia de Porto Alegre/RS</td><td>CNPJ: 92.815.000/0001-68<br>CNES: 2237253</td></tr>
+</table>
 
 **Art. 2º** A renovação de autorização e habilitação concedida por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

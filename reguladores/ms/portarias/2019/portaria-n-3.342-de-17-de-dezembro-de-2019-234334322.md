@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Recife/PE na Propos
 
 **Art. 1º** Fica habilitado, no âmbito da Rede Cegonha, o Centro de Parto Normal - CPN vinculado ao estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CPN</p></td><td><p>Nº DE QUARTOS PPP</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (ANO R$)</p></td></tr><tr><td><p>261160</p></td><td><p>PE</p></td><td><p>RECIFE</p></td><td><p>US 444 HOSPITAL DA MULHER DO RECIFE DRA. MERCES PONTES CUNHA</p></td><td><p>7958838</p></td><td><p>MUNICIPAL</p></td><td><p>18048</p></td><td><p>INTRA-HOSPITALAR TIPO II</p></td><td><p>3</p></td><td><p>14.18 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA -HOSPITALAR TIPO II 3PPP</p></td><td><p>480.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CPN | Nº DE QUARTOS PPP | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (ANO R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 261160 | PE | RECIFE | US 444 HOSPITAL DA MULHER DO RECIFE DRA. MERCES PONTES CUNHA | 7958838 | MUNICIPAL | 18048 | INTRA-HOSPITALAR TIPO II | 3 | 14.18 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA -HOSPITALAR TIPO II 3PPP | 480.000,00 |
 
 **Parágrafo único.** O Ministério da Saúde acompanhará as informações sobre as ações executadas pelo Centro de Parto Normal, podendo suspender a habilitação a qualquer momento, caso constatado o não cumprimento dos requisitos de constituição e habilitação estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

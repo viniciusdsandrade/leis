@@ -21,7 +21,9 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, no uso das atribuições que lhe s
 
 **Art.1º** - Certificar que a comunidade, a seguir identificada, se Autodefiniu como Remanescente de Quilombo, conforme Declaração de Autodefinição que instrui o processo administrativo 01420.103107/2018-68:
 
-<table><tr></tr><tr><td><p>COMUNIDADE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTADO</p></td></tr><tr><td><p>UNIDOS DE CANDEIAS</p></td><td><p>CONCEIÇÃO DE MATO DENTRO</p></td><td><p>MG</p></td></tr></table>
+| COMUNIDADE | MUNICÍPIO | ESTADO |
+| --- | --- | --- |
+| UNIDOS DE CANDEIAS | CONCEIÇÃO DE MATO DENTRO | MG |
 
 **Art.2º** Autorizar o registro da presente certificação no Livro de Cadastro Geral nº 020, sob o nº 2.779, às fls. 002.
 

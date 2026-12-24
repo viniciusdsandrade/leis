@@ -23,6 +23,9 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 134 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     KCMS FÁBRICA DE SOFTWARES E    </p>    <p>     AUTOMAÇÃO LTDA ME    </p>   </td>   <td>    <p>     02.653.127/0001-35    </p>   </td>   <td>    <p>     Rua Pedro Álvares Cabral, 271, Vila Álvaro Soares    </p>    <p>     Sorocaba - SP    </p>    <p>     CEP: 18.090-505    </p>   </td>  </tr><tr><td>    <p>     FAGUNDEZ DISTRIBUIÇÃO LTDA    </p>   </td>   <td>    <p>     07.953.689/0001-18    </p>   </td>   <td>    <p>     Av. Maringá, 1354 - Bairro Emiliano Perneta    </p>    <p>                      Pinhais-PR    </p>    <p>     CEP: 83.324-442    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| KCMS FÁBRICA DE SOFTWARES E<br>AUTOMAÇÃO LTDA ME | 02.653.127/0001-35 | Rua Pedro Álvares Cabral, 271, Vila Álvaro Soares<br>Sorocaba - SP<br>CEP: 18.090-505 |
+| FAGUNDEZ DISTRIBUIÇÃO LTDA | 07.953.689/0001-18 | Av. Maringá, 1354 - Bairro Emiliano Perneta<br>Pinhais-PR<br>CEP: 83.324-442 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

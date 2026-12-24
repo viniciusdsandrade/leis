@@ -23,10 +23,12 @@ O VICE-REITOR DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeado pela Portaria
 
 Onde se lê: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>Seção de Comunicação Administrativa - SCA.DCAA/PROAD</p></td>      <td rowspan="1" colspan="1"><p>FG-05</p></td>      <td rowspan="1" colspan="1"><p>Seção de Comunicação Administrativa - SCA.DCAA/PROAD</p></td>     </tr>    </tbody>   </table>
+| S/FG | Seção de Comunicação Administrativa - SCA.DCAA/PROAD | FG-05 | Seção de Comunicação Administrativa - SCA.DCAA/PROAD |
+| --- | --- | --- | --- |
 
 Leia-se: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>Seção de Comunicação Administrativa - SCA.DCAA/PROAD</p></td>      <td rowspan="1" colspan="1"><p>FG-06</p></td>      <td rowspan="1" colspan="1"><p>Seção de Comunicação Administrativa - SCA.DCAA/PROAD</p></td>     </tr>    </tbody>   </table>
+| S/FG | Seção de Comunicação Administrativa - SCA.DCAA/PROAD | FG-06 | Seção de Comunicação Administrativa - SCA.DCAA/PROAD |
+| --- | --- | --- | --- |
 
 GABRIEL RIVAS DE MELO

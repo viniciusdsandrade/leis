@@ -37,7 +37,26 @@ CONSIDERANDO os artigos 25 e 26, ambos da Lei nº 3.820/1960, decide:
 
 I - SERVIÇOS E EXPEDIÇÃO DE DOCUMENTOS
 
-<table><tr></tr><tr><td><p>TABELA 1 - PESSOA JURÍDICA</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Serviço de Inscrição de Pessoa Jurídica</p></td><td><p>435,81</p></td></tr><tr><td><p>Serviço de expedição de cancelamento de inscrição</p></td><td><p>145,23</p></td></tr><tr><td><p>Serviço de cadastro de Alteração contratual e expedição de documento</p></td><td><p>145,23</p></td></tr><tr><td><p>Serviços referentes ao contrato de trabalho</p></td><td><p>145,23</p></td></tr><tr><td><p>Serviços referentes ao cadastro de contrato social</p></td><td><p>145,23</p></td></tr><tr><td><p>Reativação de Pessoa Jurídica</p></td><td><p>435,81</p></td></tr><tr><td><p>Cópia de processos acima de 30 (trinta) folhas</p></td><td><p>0,30 - a contar da primeira folha</p></td></tr><tr><td></td><td></td></tr><tr><td><p>TABELA 2 - PESSOA FÍSICA</p></td><td><p>VALOR (R$)</p></td></tr><tr><td><p>Serviços de Inscrição de Pessoa Física - nível superior</p></td><td><p>145,23</p></td></tr><tr><td><p>Serviços de Inscrição de Pessoa Física - nível médio</p></td><td><p>50% do nível superior ( 72,61 )</p></td></tr><tr><td><p>Serviços de Inscrição de Pessoa Física - primeira inscrição</p></td><td><p>50% dos respectivos valores para nível superior e para nível médio</p></td></tr><tr><td><p>Serviços de Expedição ou Substituição de Carteira ou Cédula</p></td><td><p>87,12</p></td></tr><tr><td><p>Serviços de expedição de Certidão para fins de Transferência para outro Regional</p></td><td><p>145,23</p></td></tr><tr><td><p>Serviços de emissão de AAPF, prevista na Resolução nº 507 do CFF</p></td><td><p>72,61</p></td></tr><tr><td><p>Serviços de Expedição de Segunda Via de qualquer documento</p></td><td><p>87,12</p></td></tr><tr><td><p>Reativação</p></td><td><p>145,23 - 50% para nível médio</p></td></tr><tr><td><p>Serviço de revalidação de inscrição definitiva de profissional estrangeiro</p></td><td><p>87,12</p></td></tr><tr><td><p>Cópia de processo ético acima de 30 (trinta) folhas</p></td><td><p>0,30 - a contar da primeira folha</p></td></tr></table>
+| TABELA 1 - PESSOA JURÍDICA | VALOR (R$) |
+| --- | --- |
+| Serviço de Inscrição de Pessoa Jurídica | 435,81 |
+| Serviço de expedição de cancelamento de inscrição | 145,23 |
+| Serviço de cadastro de Alteração contratual e expedição de documento | 145,23 |
+| Serviços referentes ao contrato de trabalho | 145,23 |
+| Serviços referentes ao cadastro de contrato social | 145,23 |
+| Reativação de Pessoa Jurídica | 435,81 |
+| Cópia de processos acima de 30 (trinta) folhas | 0,30 - a contar da primeira folha |
+| TABELA 2 - PESSOA FÍSICA | VALOR (R$) |
+| Serviços de Inscrição de Pessoa Física - nível superior | 145,23 |
+| Serviços de Inscrição de Pessoa Física - nível médio | 50% do nível superior ( 72,61 ) |
+| Serviços de Inscrição de Pessoa Física - primeira inscrição | 50% dos respectivos valores para nível superior e para nível médio |
+| Serviços de Expedição ou Substituição de Carteira ou Cédula | 87,12 |
+| Serviços de expedição de Certidão para fins de Transferência para outro Regional | 145,23 |
+| Serviços de emissão de AAPF, prevista na Resolução nº 507 do CFF | 72,61 |
+| Serviços de Expedição de Segunda Via de qualquer documento | 87,12 |
+| Reativação | 145,23 - 50% para nível médio |
+| Serviço de revalidação de inscrição definitiva de profissional estrangeiro | 87,12 |
+| Cópia de processo ético acima de 30 (trinta) folhas | 0,30 - a contar da primeira folha |
 
 **Art. 2º** - O pagamento dos valores estabelecidos nas tabelas 01 e 02 será feito no ato do requerimento dos respectivos serviços ou documentos.
 

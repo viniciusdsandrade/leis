@@ -33,4 +33,19 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>BUENO VIAGENS EIRELI - ME</p></td><td><p>05.493.209/0001-58</p></td><td><p>143</p></td></tr><tr><td><p>CATTANI SUL TRANSPORTES E TURISMO LTDA</p></td><td><p>77.472.371/0001-09</p></td><td><p>146</p></td></tr><tr><td><p>EDSON AGÊNCIA DE VIAGENS EXPRESSO E TURISMO EIREL</p></td><td><p>11.482.281/0001-82</p></td><td><p>131</p></td></tr><tr><td><p>EMPRESA MOREIRA LTDA</p></td><td><p>01.561.646/0001-00</p></td><td><p>110</p></td></tr><tr><td><p>EXPRESSO SÃO MARCOS LTDA</p></td><td><p>88.628.417/0001-44</p></td><td><p>128</p></td></tr><tr><td><p>EXPRESSO VILA RICA LTDA - ME</p></td><td><p>05.373.334/0001-24</p></td><td><p>98</p></td></tr><tr><td><p>RÁPIDO MACAENSE LTDA</p></td><td><p>29.689.999/0001-00</p></td><td><p>167</p></td></tr><tr><td><p>RÁPIDO RIBEIRÃO PRETO LTDA</p></td><td><p>56.007.859/0001-87</p></td><td><p>159</p></td></tr><tr><td><p>REAL ALAGOAS DE VIAÇÃO LTDA</p></td><td><p>12.191.409/0001-11</p></td><td><p>132</p></td></tr><tr><td><p>SOLIMÕES TRANSPORTES DE PASSAGEIROS E CARGAS EIRELI</p></td><td><p>07.549.414/0001-13</p></td><td><p>156</p></td></tr><tr><td><p>UNESUL DE TRANSPORTES LTDA</p></td><td><p>92.667.948/0001-13</p></td><td><p>133</p></td></tr><tr><td><p>VERDE TRANSPORTES LTDA</p></td><td><p>01.751.730/0001-97</p></td><td><p>118</p></td></tr><tr><td><p>VIAÇÃO ARAGUARINA LTDA EM RECUPERAÇÃO JUDICIAL</p></td><td><p>01.552.504/0001-87</p></td><td><p>81</p></td></tr><tr><td><p>VIAÇÃO SUDOESTE TRANSPORTES E TURISMO LTDA</p></td><td><p>02.026.255/0001-59</p></td><td><p>92</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| BUENO VIAGENS EIRELI - ME | 05.493.209/0001-58 | 143 |
+| CATTANI SUL TRANSPORTES E TURISMO LTDA | 77.472.371/0001-09 | 146 |
+| EDSON AGÊNCIA DE VIAGENS EXPRESSO E TURISMO EIREL | 11.482.281/0001-82 | 131 |
+| EMPRESA MOREIRA LTDA | 01.561.646/0001-00 | 110 |
+| EXPRESSO SÃO MARCOS LTDA | 88.628.417/0001-44 | 128 |
+| EXPRESSO VILA RICA LTDA - ME | 05.373.334/0001-24 | 98 |
+| RÁPIDO MACAENSE LTDA | 29.689.999/0001-00 | 167 |
+| RÁPIDO RIBEIRÃO PRETO LTDA | 56.007.859/0001-87 | 159 |
+| REAL ALAGOAS DE VIAÇÃO LTDA | 12.191.409/0001-11 | 132 |
+| SOLIMÕES TRANSPORTES DE PASSAGEIROS E CARGAS EIRELI | 07.549.414/0001-13 | 156 |
+| UNESUL DE TRANSPORTES LTDA | 92.667.948/0001-13 | 133 |
+| VERDE TRANSPORTES LTDA | 01.751.730/0001-97 | 118 |
+| VIAÇÃO ARAGUARINA LTDA EM RECUPERAÇÃO JUDICIAL | 01.552.504/0001-87 | 81 |
+| VIAÇÃO SUDOESTE TRANSPORTES E TURISMO LTDA | 02.026.255/0001-59 | 92 |

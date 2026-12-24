@@ -27,7 +27,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 174ª Reunião Ord
 
 Leiaute da Relação dos contribuintes beneficiados no cumprimento de obrigações tributárias relativas ao ICMS na prestação de serviço de transporte e na armazenagem de Etanol Combustível no sistema dutoviário.
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |
 
 ".
 

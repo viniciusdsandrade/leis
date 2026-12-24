@@ -57,8 +57,14 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — HABILITAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CLASSIFICAÇÃO ANTERIOR DA HABILITAÇÃO</p></td><td><p>NOVA CLASSIFICAÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR DO ACRÉSCIMO ANUAL NO TETO MAC R$</p><p></p></td><td><p>NUP-SEI</p></td><td><p>GESTÃO</p></td><td><p>CÓD</p></td><td><p>PROPOSTA SAIPS</p></td></tr><tr><td><p>BA</p></td><td><p>Bom Jesus da Lapa</p></td><td><p>290390</p></td><td><p>6737633</p></td><td><p>1.462/GM/MS de 24/06/2011</p></td><td><p>UPA 24h Porte I</p></td><td><p>UPA 24h Opção V</p></td><td><p>900.000,00</p></td><td><p>25000.133912/2015-82</p></td><td><p>Municipal</p></td><td><p>82.42</p></td><td><p>21989</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>900.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | PORTARIA DE HABILITAÇÃO | CLASSIFICAÇÃO ANTERIOR DA HABILITAÇÃO | NOVA CLASSIFICAÇÃO DA HABILITAÇÃO | VALOR DO ACRÉSCIMO ANUAL NO TETO MAC R$ | NUP-SEI | GESTÃO | CÓD | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Bom Jesus da Lapa | 290390 | 6737633 | 1.462/GM/MS de 24/06/2011 | UPA 24h Porte I | UPA 24h Opção V | 900.000,00 | 25000.133912/2015-82 | Municipal | 82.42 | 21989 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | 900.000,00 |  |  |  |  |  |  |
 
 ## ANEXO II — QUALIFICAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>PORTARIA DE QUALIFICAÇÃO</p></td><td><p>CLASSIFICAÇÃO ANTERIOR DA HABILITAÇÃO</p></td><td><p>NOVA CLASSIFICAÇÃO DA QUALIFICAÇÃO</p></td><td><p>VALOR DO ACRÉSCIMO ANUAL NO TETO MAC R$</p><p></p></td><td><p>NUP-SEI</p></td><td><p>GESTÃO</p></td><td><p>CÓD</p></td><td><p>PROPOSTA SAIPS</p></td></tr><tr><td><p>BA</p></td><td><p>Bom Jesus da Lapa</p></td><td><p>290390</p></td><td><p>6737633</p></td><td><p>1.108/GM/MS de 5/06/2013</p></td><td><p>UPA 24h Porte I</p></td><td><p>UPA 24h Opção V</p></td><td><p>660.000,00</p></td><td><p>25000.133912/2015-82</p></td><td><p>Municipal</p></td><td><p>82.02</p></td><td><p>23488</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>660.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | PORTARIA DE QUALIFICAÇÃO | CLASSIFICAÇÃO ANTERIOR DA HABILITAÇÃO | NOVA CLASSIFICAÇÃO DA QUALIFICAÇÃO | VALOR DO ACRÉSCIMO ANUAL NO TETO MAC R$ | NUP-SEI | GESTÃO | CÓD | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Bom Jesus da Lapa | 290390 | 6737633 | 1.108/GM/MS de 5/06/2013 | UPA 24h Porte I | UPA 24h Opção V | 660.000,00 | 25000.133912/2015-82 | Municipal | 82.02 | 23488 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | 660.000,00 |  |  |  |  |  |  |

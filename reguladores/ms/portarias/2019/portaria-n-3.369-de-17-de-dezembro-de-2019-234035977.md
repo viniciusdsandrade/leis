@@ -59,4 +59,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>Nº LEITOS DE UTI ADULTO TIPO II - QUALIFICAÇÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PE</p></td><td><p>260410</p></td><td><p>CARUARU</p></td><td><p>HOSPITAL MESTRE VITALINO</p></td><td><p>7498810</p></td><td><p>ESTADUAL</p></td><td><p>82.18 - UTI REDE DE URGENCIA E EMERGENCIA</p></td><td><p>20</p></td><td><p>2.460.275,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | Nº LEITOS DE UTI ADULTO TIPO II - QUALIFICAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260410 | CARUARU | HOSPITAL MESTRE VITALINO | 7498810 | ESTADUAL | 82.18 - UTI REDE DE URGENCIA E EMERGENCIA | 20 | 2.460.275,00 |

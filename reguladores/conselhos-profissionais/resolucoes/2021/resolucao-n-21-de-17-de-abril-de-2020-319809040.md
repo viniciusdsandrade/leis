@@ -27,7 +27,16 @@ CONSIDERANDO a necessidade de se implementar meio eficaz para que profissionais 
 
 **Art. 2º** O valor da taxa do TRT-Múltiplo será equivalente ao somatório das taxas aplicáveis para cada um dos contratos informados, em conformidade com a faixa em que, pelo seu valor, estejam inseridos, até o limite global de R$ 4.000,00 (quatro mil reais):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Contrato de Obra ou Serviço</p></td>      <td rowspan="1" colspan="1"><p>Valor do TRT-Múltiplo (em Reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até R$ 200,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 200,01 até R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 300,01 até R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 500,01 até R$ 1.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 7,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 1.000,01 até R$ 2.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 12,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 2.000,01 até R$ 3.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 18,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 3.000,01 até R$ 4.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 25,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igual ou superior a R$ 4.000,01</p></td>      <td rowspan="1" colspan="1"><p>Obrigatória a utilização do TRT de Obra/Serviço</p></td>     </tr>    </tbody>   </table>
+| Valor do Contrato de Obra ou Serviço | Valor do TRT-Múltiplo (em Reais) |
+| --- | --- |
+| até R$ 200,00 | R$ 1,55 |
+| de R$ 200,01 até R$ 300,00 | R$ 3,15 |
+| de R$ 300,01 até R$ 500,00 | R$ 4,70 |
+| de R$ 500,01 até R$ 1.000,00 | R$ 7,87 |
+| de R$ 1.000,01 até R$ 2.000,00 | R$ 12,65 |
+| de R$ 2.000,01 até R$ 3.000,00 | R$ 18,95 |
+| de R$ 3.000,01 até R$ 4.000,00 | R$ 25,43 |
+| Igual ou superior a R$ 4.000,01 | Obrigatória a utilização do TRT de Obra/Serviço |
 
 **Art. 3º** O preenchimento das informações relativas às atividades técnicas contratadas e a quitação da respectiva taxa do TRT-Múltiplo deverão ser realizadas, impreterivelmente, até o décimo dia útil do mês seguinte à data em que iniciada a sua execução.
 

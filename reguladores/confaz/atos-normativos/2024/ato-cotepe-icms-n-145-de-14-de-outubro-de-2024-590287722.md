@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda e Planejamento do
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>208</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>43.619.832/0017-60</p></td>      <td rowspan="1" colspan="1"><p>150.010.190.110</p></td>      <td rowspan="1" colspan="1"><p>BRANCO PERES AGRO S/A</p></td>      <td rowspan="1" colspan="1"><p>12.03.2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>209</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>50.878.908/0001-70</p></td>      <td rowspan="1" colspan="1"><p>132.641.401.111</p></td>      <td rowspan="1" colspan="1"><p>FS COMERCIALIZAÇÃO DE ETANOL LTDA</p></td>      <td rowspan="1" colspan="1"><p>22.07.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">SÃO PAULO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>208</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>43.619.832/0017-60</td><td>150.010.190.110</td><td>BRANCO PERES AGRO S/A</td><td>12.03.2024</td></tr>
+<tr><td>209</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/ TRANSFERÊNCIA/ OPERAÇÃO INTERNA</td><td>50.878.908/0001-70</td><td>132.641.401.111</td><td>FS COMERCIALIZAÇÃO DE ETANOL LTDA</td><td>22.07.2024</td></tr>
+</table>
 
 ".
 

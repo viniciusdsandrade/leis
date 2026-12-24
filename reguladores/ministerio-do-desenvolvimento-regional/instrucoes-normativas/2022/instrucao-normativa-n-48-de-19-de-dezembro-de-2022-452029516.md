@@ -441,7 +441,12 @@ Juros do financiamento
 
 I - conforme tabela abaixo, para operações com proponentes cuja renda familiar mensal bruta esteja limitada a R$ 4.400,00 (quatro mil e quatrocentos reais).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Renda familiar mensal bruta</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>      <td rowspan="1" colspan="1"><p>A partir de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>limitada à R$ 2.400,00</p></td>      <td rowspan="1" colspan="1"><p>4,02%</p></td>      <td rowspan="1" colspan="1"><p>3,80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 2.400,01 a R$ 3.000,00</p></td>      <td rowspan="1" colspan="1"><p>4,02%</p></td>      <td rowspan="1" colspan="1"><p>3,80%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 3.000,01 a R$ 3.700,00</p></td>      <td rowspan="1" colspan="1"><p>4,02%</p></td>      <td rowspan="1" colspan="1"><p>3,84%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 3.700,01 a R$ 4.400,00</p></td>      <td rowspan="1" colspan="1"><p>4,84%</p></td>      <td rowspan="1" colspan="1"><p>4,84%</p></td>     </tr>    </tbody>   </table>
+| Renda familiar mensal bruta | 2023 | A partir de 2024 |
+| --- | --- | --- |
+| limitada à R$ 2.400,00 | 4,02% | 3,80% |
+| de R$ 2.400,01 a R$ 3.000,00 | 4,02% | 3,80% |
+| de R$ 3.000,01 a R$ 3.700,00 | 4,02% | 3,84% |
+| de R$ 3.700,01 a R$ 4.400,00 | 4,84% | 4,84% |
 
 II - em 6% (seis por cento) ao ano, para operações com proponentes cuja renda familiar mensal bruta seja superior a R$ 4.400,00 (quatro mil e quatrocentos reais).
 
@@ -599,7 +604,15 @@ II - ao pagamento de parte da aquisição ou construção do imóvel, nos termos
 
 I - diferencial de juros, de que trata o § 2º do art. 38, calculado com base no fluxo teórico do financiamento, pelo prazo da operação, nas condições e limites percentuais anuais dispostos a seguir, conforme anexo I, inciso I, da Resolução CCFGTS n. 702, de 2012.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Renda familiar mensal bruta</p></td>      <td rowspan="1" colspan="2"><p>2023</p></td>      <td rowspan="1" colspan="2"><p>A partir de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>N e NE</p></td>      <td rowspan="1" colspan="1"><p>CO, S e SE</p></td>      <td rowspan="1" colspan="1"><p>N e NE</p></td>      <td rowspan="1" colspan="1"><p>CO, S e SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>limitada à R$ 2.400,00</p></td>      <td rowspan="1" colspan="1"><p>1,43%</p></td>      <td rowspan="1" colspan="1"><p>1,18%</p></td>      <td rowspan="1" colspan="1"><p>1,21%</p></td>      <td rowspan="1" colspan="1"><p>0,96%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 2.400,01 a R$ 3.000,00</p></td>      <td rowspan="1" colspan="1"><p>0,93%</p></td>      <td rowspan="1" colspan="1"><p>0,68%</p></td>      <td rowspan="1" colspan="1"><p>0,71%</p></td>      <td rowspan="1" colspan="1"><p>0,46%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 3.000,01 a R$ 3.700,00</p></td>      <td rowspan="1" colspan="1"><p>0,18%</p></td>      <td rowspan="1" colspan="1"><p>0,18%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 3.700,01 a R$ 4.400,00</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Renda familiar mensal bruta</td><td colspan="2">2023</td><td colspan="2">A partir de 2024</td></tr>
+<tr><td></td><td>N e NE</td><td>CO, S e SE</td><td>N e NE</td><td>CO, S e SE</td></tr>
+<tr><td>limitada à R$ 2.400,00</td><td>1,43%</td><td>1,18%</td><td>1,21%</td><td>0,96%</td></tr>
+<tr><td>de R$ 2.400,01 a R$ 3.000,00</td><td>0,93%</td><td>0,68%</td><td>0,71%</td><td>0,46%</td></tr>
+<tr><td>de R$ 3.000,01 a R$ 3.700,00</td><td>0,18%</td><td>0,18%</td><td>0,00%</td><td>0,00%</td></tr>
+<tr><td>de R$ 3.700,01 a R$ 4.400,00</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td>0,00%</td></tr>
+</table>
 
 II - taxa de administração, de que trata o art. 38 da Resolução CCFGTS n. 702, de 2012, nos casos de financiamentos concedidos a pessoas físicas com renda familiar mensal bruta limitada a R$ 2.600,00 (dois mil e seiscentos reais), conforme art. 29, inciso II, da Resolução CCFGTS n. 702, de 2012.
 
@@ -645,7 +658,35 @@ RDmín: Valor limite mínimo da renda familiar mensal bruta do beneficiário cor
 
 **§ 2º** O Fator comprometimento despesa/renda médio da unidade federada será definido pelos valores indicados na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região</p></td>      <td rowspan="1" colspan="1"><p>Unidade Federada</p></td>      <td rowspan="1" colspan="1"><p>FD/R</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>7,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>-0,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>-3,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>-0,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>-8,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>-5,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>-7,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>0,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>-6,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>-5,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>-8,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>0,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>-6,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>3,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>0,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>5,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>-4,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>-3,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>-5,1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>-5,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>-1,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>2,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>-5,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>-1,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>4,58</p></td>     </tr>    </tbody>   </table>
+| Região | Unidade Federada | FD/R |
+| --- | --- | --- |
+| Centro-Oeste | DF | 7,17 |
+|  | GO | -0,68 |
+|  | MS | -3,49 |
+|  | MT | -0,13 |
+| Nordeste | AL | -8,14 |
+|  | BA | -5,03 |
+|  | CE | -7,87 |
+|  | MA | 0,69 |
+|  | PB | -6,78 |
+|  | PE | -5,31 |
+|  | PI | -8,13 |
+|  | RN | 0,58 |
+|  | SE | -6,18 |
+| Norte | AC | 3,44 |
+|  | AM | 0,56 |
+|  | AP | 10 |
+|  | PA | 5,45 |
+|  | RO | -10 |
+|  | RR | -4,83 |
+|  | TO | -3,17 |
+| Sudeste | ES | -5,1 |
+|  | MG | -5,68 |
+|  | RJ | -1,78 |
+|  | SP | 2,07 |
+| Sul | PR | -5,13 |
+|  | RS | -1,09 |
+|  | SC | 4,58 |
 
 **§ 3º** O Fator demanda de recursos pela família frente ao valor de venda ou investimento do imóvel objeto do financiamento será calculado de acordo com a fórmula a seguir especificada:
 
@@ -679,13 +720,37 @@ A: área real privativa coberta-padrão do imóvel, nos termos da NBR 12.721/200
 
 **§ 5º** O Fator recorte populacional será definido pelos valores indicados na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Recorte Populacional/Territorial</p></td>      <td rowspan="1" colspan="1"><p>DF, RJ e SP</p></td>      <td rowspan="1" colspan="1"><p>Sul, ES e MG</p></td>      <td rowspan="1" colspan="1"><p>Centro-Oeste (exceto DF)</p></td>      <td rowspan="1" colspan="1"><p>Norte e Nordeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capitais estaduais classificadas pelo IBGE como metrópoles.</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>      <td rowspan="1" colspan="1"><p>1,1</p></td>      <td rowspan="1" colspan="1"><p>1,1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais capitais estaduais e municípios com população maior ou igual a 250</p></td>      <td rowspan="1" colspan="1"><p>1,15</p></td>      <td rowspan="1" colspan="1"><p>1,15</p></td>      <td rowspan="1" colspan="1"><p>1,1</p></td>      <td rowspan="1" colspan="1"><p>1,1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>(duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população maior ou igual a 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>capitais estaduais, de Campinas/SP, da Baixada Santista e das Regiões Integradas de</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desenvolvimento - RIDE de capital.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população igual ou maior que 100 (cem) mil habitantes.</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0,90</p></td>      <td rowspan="1" colspan="1"><p>0,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população menor que 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>capitais estaduais, de Campinas/SP, da Baixada Santista e das RIDE de capital.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população menor que 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população maior ou igual a 50 (cinquenta) mil habitantes e menor que 100 (cem) mil habitantes.</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>      <td rowspan="1" colspan="1"><p>0,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população maior ou igual a 20 (vinte) mil habitantes e menor que 50 (cinquenta) mil habitantes.</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais municípios.</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>      <td rowspan="1" colspan="1"><p>0,70</p></td>     </tr>    </tbody>   </table>
+| Recorte Populacional/Territorial | DF, RJ e SP | Sul, ES e MG | Centro-Oeste (exceto DF) | Norte e Nordeste |
+| --- | --- | --- | --- | --- |
+| Capitais estaduais classificadas pelo IBGE como metrópoles. | 1,2 | 1,2 | 1,1 | 1,1 |
+| Demais capitais estaduais e municípios com população maior ou igual a 250 | 1,15 | 1,15 | 1,1 | 1,1 |
+| (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional. |  |  |  |  |
+| Municípios com população maior ou igual a 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das |  |  |  |  |
+| capitais estaduais, de Campinas/SP, da Baixada Santista e das Regiões Integradas de |  |  |  |  |
+| Desenvolvimento - RIDE de capital. |  |  |  |  |
+| Municípios com população igual ou maior que 100 (cem) mil habitantes. | 1 | 1 | 0,90 | 0,90 |
+| Municípios com população menor que 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das |  |  |  |  |
+| capitais estaduais, de Campinas/SP, da Baixada Santista e das RIDE de capital. |  |  |  |  |
+| Municípios com população menor que 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional. |  |  |  |  |
+| Municípios com população maior ou igual a 50 (cinquenta) mil habitantes e menor que 100 (cem) mil habitantes. | 0,80 | 0,80 | 0,80 | 0,80 |
+| Municípios com população maior ou igual a 20 (vinte) mil habitantes e menor que 50 (cinquenta) mil habitantes. | 0,70 | 0,70 | 0,70 | 0,70 |
+| Demais municípios. | 0,70 | 0,70 | 0,70 | 0,70 |
 
 **§ 6º** Os fatores de que tratam os parágrafos 2º, 3º e 4º do caput terão peso limitado a 10 (dez) pontos cada um, sendo que a pontuação referente ao fator de que trata o § 4º do caput variará apenas positivamente.
 
 **§ 7º** No caso de operações de financiamento de imóveis prontos comercializados no âmbito do Programa Carta de Crédito Individual, o desconto de que trata o caput será limitado aos valores indicados na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Recorte Populacional/Territorial</p></td>      <td rowspan="1" colspan="1"><p>DF, RJ e SP</p></td>      <td rowspan="1" colspan="1"><p>Sul, ES e MG</p></td>      <td rowspan="1" colspan="1"><p>Centro-Oeste (exceto DF)</p></td>      <td rowspan="1" colspan="1"><p>Norte e Nordeste</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Capitais estaduais classificadas pelo IBGE como metrópoles.</p></td>      <td rowspan="1" colspan="1"><p>1,62</p></td>      <td rowspan="1" colspan="1"><p>1,62</p></td>      <td rowspan="1" colspan="1"><p>1,49</p></td>      <td rowspan="1" colspan="1"><p>1,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais capitais estaduais e municípios com população maior ou igual a 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional.</p></td>      <td rowspan="1" colspan="1"><p>1,55</p></td>      <td rowspan="1" colspan="1"><p>1,55</p></td>      <td rowspan="1" colspan="1"><p>1,49</p></td>      <td rowspan="1" colspan="1"><p>1,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população maior ou igual a 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das Regiões Integradas de Desenvolvimento - RIDE de capital.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população igual ou maior que 100 (cem) mil habitantes.</p></td>      <td rowspan="1" colspan="1"><p>1,35</p></td>      <td rowspan="1" colspan="1"><p>1,35</p></td>      <td rowspan="1" colspan="1"><p>1,22</p></td>      <td rowspan="1" colspan="1"><p>1,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população menor que 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das RIDE de capital.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população menor que 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população maior ou igual a 50 (cinquenta) mil habitantes e menor que 100 (cem) mil habitantes.</p></td>      <td rowspan="1" colspan="1"><p>1,08</p></td>      <td rowspan="1" colspan="1"><p>1,08</p></td>      <td rowspan="1" colspan="1"><p>1,08</p></td>      <td rowspan="1" colspan="1"><p>1,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios com população maior ou igual a 20 (vinte) mil habitantes e menor que 50 (cinquenta) mil habitantes.</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Demais municípios.</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>      <td rowspan="1" colspan="1"><p>0,95</p></td>     </tr>    </tbody>   </table>
+| Recorte Populacional/Territorial | DF, RJ e SP | Sul, ES e MG | Centro-Oeste (exceto DF) | Norte e Nordeste |
+| --- | --- | --- | --- | --- |
+| Capitais estaduais classificadas pelo IBGE como metrópoles. | 1,62 | 1,62 | 1,49 | 1,49 |
+| Demais capitais estaduais e municípios com população maior ou igual a 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional. | 1,55 | 1,55 | 1,49 | 1,49 |
+| Municípios com população maior ou igual a 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das Regiões Integradas de Desenvolvimento - RIDE de capital. |  |  |  |  |
+| Municípios com população igual ou maior que 100 (cem) mil habitantes. | 1,35 | 1,35 | 1,22 | 1,22 |
+| Municípios com população menor que 100 (cem) mil habitantes integrantes das Regiões Metropolitanas das capitais estaduais, de Campinas/SP, da Baixada Santista e das RIDE de capital. |  |  |  |  |
+| Municípios com população menor que 250 (duzentos e cinquenta) mil habitantes classificados pelo IBGE como capital regional. |  |  |  |  |
+| Municípios com população maior ou igual a 50 (cinquenta) mil habitantes e menor que 100 (cem) mil habitantes. | 1,08 | 1,08 | 1,08 | 1,08 |
+| Municípios com população maior ou igual a 20 (vinte) mil habitantes e menor que 50 (cinquenta) mil habitantes. | 0,95 | 0,95 | 0,95 | 0,95 |
+| Demais municípios. | 0,95 | 0,95 | 0,95 | 0,95 |
 
 **Art. 54.** O desconto de que trata o art. 53 será reduzido nos percentuais e situações seguintes:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56802/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56802/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56802"
-sha256_texto: "04dc9fade5fb0d257120be9f7ea2c3d59f707a6674108c51ec97295a15808a5f"
+sha256_texto: "caf26713e6463a0e570043a58f41880eb0fc4a44f0a34e11e9df2b6f3e07baa2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 246, de 29 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMÉRCIO  			DE ALIMENTOS GRÃOS-NOBRE LTDA</p>  		</td>  		<td>  			<p>11.948.170/0001-19</p>  		</td>  		<td>  			<p>19515.720646/2014-49</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| COMÉRCIO DE ALIMENTOS GRÃOS-NOBRE LTDA | 11.948.170/0001-19 | 19515.720646/2014-49 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 33, de 29 de julho de 2014, publicado no DOU nº 145, de 31 de julho de 2014, pág. 97, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

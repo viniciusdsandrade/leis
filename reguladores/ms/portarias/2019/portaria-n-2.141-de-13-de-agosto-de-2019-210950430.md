@@ -33,7 +33,10 @@ Considerando a documentação apresentada pelo Município de Belo Horizonte/MG n
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir como Centro Especializado em Reabilitação - CER II.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td></tr><tr><td><p>310620</p></td><td><p>MG</p></td><td><p>BELO HORIZONTE</p></td><td><p>CENTRO DE REFERENCIA EM REABILITAÇÃO VENDA NOVA</p></td><td><p>9134638</p></td><td><p>MUNICIPAL</p></td><td><p>CER II</p></td><td><p>22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA</p></td><td><p>82.23 - CENTRO ESPECIALIZADO EM REABILITAÇÃO II (CER II)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL</p></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 310620 | MG | BELO HORIZONTE | CENTRO DE REFERENCIA EM REABILITAÇÃO VENDA NOVA | 9134638 | MUNICIPAL | CER II | 22.08 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE FÍSICA | 82.23 - CENTRO ESPECIALIZADO EM REABILITAÇÃO II (CER II) |
+|  |  |  |  |  |  |  | 22.09 - CENTRO ESPECIALIZADO EM REABILITAÇÃO (CER) - MODALIDADE INTELECTUAL |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 1.680.000,00 (um milhão, seiscentos e oitenta mil reais), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de Minas Gerais e Município de Belo Horizonte.
 

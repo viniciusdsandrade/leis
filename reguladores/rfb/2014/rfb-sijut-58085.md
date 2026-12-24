@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58085/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58085/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58085"
-sha256_texto: "c4661c9993809e459545569f598f372a575b7e3e0308ddf8a1feab564e7d9d66"
+sha256_texto: "a31be9123ba7649dd16d3f403bf173b4ea9893869572a7ba04e5b70fa8a34bbb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/POA nº 19, de 10 de novembro de 2014
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 **Art. 1º** INCLUIR no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>832.238.860-87</p>  		</td>  		<td>  			<p>LUIZ  			GUILHERME FERNADES SANTOS</p>  		</td>  		<td>  			<p>10521.721010/2014-61</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 832.238.860-87 | LUIZ GUILHERME FERNADES SANTOS | 10521.721010/2014-61 |
 
 **Art. 2º** CANCELAR a inscrição no Registro de Ajudantes de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			DE REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.03.212</p>  		</td>  		<td>  			<p>LUIZ  			GUILHERME FERNADES SANTOS</p>  		</td>  		<td>  			<p>832.238.860-87</p>  		</td>  	</tr>  </table>
+| Nº DE REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.03.212 | LUIZ GUILHERME FERNADES SANTOS | 832.238.860-87 |
 
 **Art. 3º** O Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

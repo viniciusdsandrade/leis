@@ -39,7 +39,13 @@ Parágrafo Único: Considera-se disponibilidade financeira a existência de recu
 
 **Artigo 5º** - Havendo mais interessados do que vagas, a representação será concedida a Vice-Presidente(s) e/ou Conselheiro(s) Efetivo(s) e/ou Suplente(s) que tiver(em) maior pontuação, conforme critérios a seguir:
 
-<table><tr></tr><tr><td><p>Ocorrência</p></td><td><p>Para Quem</p></td><td><p>Pontuação</p></td></tr><tr><td><p>Presença em Reunião Plenária</p></td><td><p>- Conselheiros efetivos;</p><p>- Conselheiros Suplentes; e</p><p>- Vice-Presidentes</p></td><td><p>1 ponto por presença</p></td></tr><tr><td><p>Presença em Reunião de Câmara</p></td><td><p>- Conselheiros Efetivos; e</p><p>- Conselheiros Suplentes;</p></td><td><p>1 ponto por presença</p></td></tr><tr><td><p>Presença em Reunião do Conselho Diretor</p></td><td><p>Vice-Presidentes</p></td><td><p>1 ponto por presença</p></td></tr><tr><td><p>Presença em Reunião convocada pelo CFC</p></td><td><p>- Conselheiros Efetivos;</p><p>- Conselheiros Suplentes; e</p><p>- Vice-Presidentes</p></td><td><p>1 ponto por presença</p></td></tr><tr><td><p>Elaboração e Publicação de artigo científico em revista técnica de Contabilidade ou periódicos</p></td><td><p>- Conselheiros Efetivos;</p><p>- Conselheiros Suplentes; e</p><p>- Vice-Presidentes</p></td><td><p>1 ponto por publicação</p></td></tr></table>
+| Ocorrência | Para Quem | Pontuação |
+| --- | --- | --- |
+| Presença em Reunião Plenária | - Conselheiros efetivos;<br>- Conselheiros Suplentes; e<br>- Vice-Presidentes | 1 ponto por presença |
+| Presença em Reunião de Câmara | - Conselheiros Efetivos; e<br>- Conselheiros Suplentes; | 1 ponto por presença |
+| Presença em Reunião do Conselho Diretor | Vice-Presidentes | 1 ponto por presença |
+| Presença em Reunião convocada pelo CFC | - Conselheiros Efetivos;<br>- Conselheiros Suplentes; e<br>- Vice-Presidentes | 1 ponto por presença |
+| Elaboração e Publicação de artigo científico em revista técnica de Contabilidade ou periódicos | - Conselheiros Efetivos;<br>- Conselheiros Suplentes; e<br>- Vice-Presidentes | 1 ponto por publicação |
 
 Parágrafo Primeiro: Caso haja empate na pontuação, o desempate será feito por meio de sorteio a ser realizado no Plenário do CRCDF.
 

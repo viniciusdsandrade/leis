@@ -25,13 +25,29 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.047</p></td><td><p>Inscrições</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03</p></td><td><p>Diárias</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.3.02.03.002</p></td><td><p>Diárias - Conselheiros</p></td><td><p>3.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 6.000,00 |
+| 6.3.1 | Despesas Correntes | 6.000,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 6.000,00 |
+| 6.3.1.3.02 | Serviços | 6.000,00 |
+| 6.3.1.3.02.01 | Serviços | 3.000,00 |
+| 6.3.1.3.02.01.047 | Inscrições | 3.000,00 |
+| 6.3.1.3.02.03 | Diárias | 3.000,00 |
+| 6.3.1.3.02.03.002 | Diárias - Conselheiros | 3.000,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações:
 
 ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>6.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.013</p></td><td><p>Estágios</p></td><td><p>6.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 6.000,00 |
+| 6.3.1 | Despesas Correntes | 6.000,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 6.000,00 |
+| 6.3.1.3.02 | Serviços | 6.000,00 |
+| 6.3.1.3.02.01 | Serviços | 6.000,00 |
+| 6.3.1.3.02.01.013 | Estágios | 6.000,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

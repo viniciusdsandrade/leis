@@ -31,4 +31,17 @@ DANIELLE CALAZANS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UNIDADE ORÇAMENTÁRIA</p></td><td rowspan="1" colspan="1"><p>Detalhamento limite Portaria 20.314/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>25101 - MINISTÉRIO DA ECONOMIA</p></td><td rowspan="1" colspan="1"><p>R$ 472.407.810,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>25201 - BACEN - CONSELHO DE CONTROLE DE ATIVIDADE FINANCEIRA - COAF</p></td><td rowspan="1" colspan="1"><p>R$ 9.726.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>25203 - COMISSÃO DE VALORES MOBILIÁRIOS - CVM</p></td><td rowspan="1" colspan="1"><p>R$ 31.413.700,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>38201 - FUNDAÇÃO JORGE DUPRAT FIGUEIREDO DE SEGURANÇA DO TRABALHO - FUNDACENTRO</p></td><td rowspan="1" colspan="1"><p>R$ 150.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>47205 - INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA - IBGE</p></td><td rowspan="1" colspan="1"><p>R$ 8.275.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>28203 - INSTITUTO NACIONAL DA PROPRIEDADE INDUSTRIAL - INPI</p></td><td rowspan="1" colspan="1"><p>R$ 1.200.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>33201 - INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS</p></td><td rowspan="1" colspan="1"><p>R$ 19.491.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>25300 - INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA</p></td><td rowspan="1" colspan="1"><p>R$ 1.411.720,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>33206- SUPERINTENDÊNCIA DE PREVIDÊNCIA COMPLEMENTAR - PREVIC</p></td><td rowspan="1" colspan="1"><p>R$ 611.920,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>28233 - SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS - SUFRAMA</p></td><td rowspan="1" colspan="1"><p>R$ 4.000.000,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>25208 - SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP</p></td><td rowspan="1" colspan="1"><p>R$ 12.744.600,00</p></td></tr><tr><td rowspan="1" colspan="1"><p>TOTAL</p></td><td rowspan="1" colspan="1"><p>R$ 561.431.750,00</p></td></tr></table>
+| UNIDADE ORÇAMENTÁRIA | Detalhamento limite Portaria 20.314/2020 |
+| --- | --- |
+| 25101 - MINISTÉRIO DA ECONOMIA | R$ 472.407.810,00 |
+| 25201 - BACEN - CONSELHO DE CONTROLE DE ATIVIDADE FINANCEIRA - COAF | R$ 9.726.000,00 |
+| 25203 - COMISSÃO DE VALORES MOBILIÁRIOS - CVM | R$ 31.413.700,00 |
+| 38201 - FUNDAÇÃO JORGE DUPRAT FIGUEIREDO DE SEGURANÇA DO TRABALHO - FUNDACENTRO | R$ 150.000,00 |
+| 47205 - INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA - IBGE | R$ 8.275.000,00 |
+| 28203 - INSTITUTO NACIONAL DA PROPRIEDADE INDUSTRIAL - INPI | R$ 1.200.000,00 |
+| 33201 - INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS | R$ 19.491.000,00 |
+| 25300 - INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA | R$ 1.411.720,00 |
+| 33206- SUPERINTENDÊNCIA DE PREVIDÊNCIA COMPLEMENTAR - PREVIC | R$ 611.920,00 |
+| 28233 - SUPERINTENDÊNCIA DA ZONA FRANCA DE MANAUS - SUFRAMA | R$ 4.000.000,00 |
+| 25208 - SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP | R$ 12.744.600,00 |
+| TOTAL | R$ 561.431.750,00 |

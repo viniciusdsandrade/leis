@@ -29,7 +29,12 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 **Art. 1º** Ficam alterados os atributos de procedimentos da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, conforme segue:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Código</p></td><td rowspan="1" colspan="1"><p>Nome</p></td><td rowspan="1" colspan="1"><p>Alteração</p></td></tr><tr><td rowspan="1" colspan="1"><p>0101040067</p></td><td rowspan="1" colspan="1"><p>APLICAÇÃO DE SUPLEMENTOS DE MICRO NUTRIENTES</p></td><td rowspan="1" colspan="1"><p>Incluir CBO: 223405 Farmacêutico</p></td></tr><tr><td rowspan="1" colspan="1"><p>0201020025</p></td><td rowspan="1" colspan="1"><p>COLETA DE LINFA P/ PESQUISA DE M LEPRAE</p></td><td rowspan="1" colspan="1"><p>Incluir CBO: 223415 Farmacêutico analista clínico</p></td></tr><tr><td rowspan="1" colspan="1"><p>0301050082</p></td><td rowspan="1" colspan="1"><p>ANTIBIOTICOTERAPIA PARENTERAL</p></td><td rowspan="1" colspan="1"><p>Incluir CBO: 223405 Farmacêutico</p></td></tr><tr><td rowspan="1" colspan="1"><p>0301050112</p></td><td rowspan="1" colspan="1"><p>ADMINISTRAÇÃO DE IMUNODERIVADOS (ORAL E/OU PARENTERAL)</p></td><td rowspan="1" colspan="1"><p>Incluir CBO: 223405 Farmacêutico</p></td></tr></table>
+| Código | Nome | Alteração |
+| --- | --- | --- |
+| 0101040067 | APLICAÇÃO DE SUPLEMENTOS DE MICRO NUTRIENTES | Incluir CBO: 223405 Farmacêutico |
+| 0201020025 | COLETA DE LINFA P/ PESQUISA DE M LEPRAE | Incluir CBO: 223415 Farmacêutico analista clínico |
+| 0301050082 | ANTIBIOTICOTERAPIA PARENTERAL | Incluir CBO: 223405 Farmacêutico |
+| 0301050112 | ADMINISTRAÇÃO DE IMUNODERIVADOS (ORAL E/OU PARENTERAL) | Incluir CBO: 223405 Farmacêutico |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão dos Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle (CGSI/DRAC/SAES) a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde.
 

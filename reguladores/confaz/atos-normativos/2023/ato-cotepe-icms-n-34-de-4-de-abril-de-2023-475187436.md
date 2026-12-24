@@ -29,7 +29,17 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Unidade Federada: MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DO CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>41.785.833</p></td>      <td rowspan="1" colspan="1"><p>HERCULANO MINERAÇÃO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>17.469.701</p></td>      <td rowspan="1" colspan="1"><p>ARCELORMITTAL BRASIL S/A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>09.605.503</p></td>      <td rowspan="1" colspan="1"><p>MINERAÇÃO FERRO PURO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>33.592.510</p></td>      <td rowspan="1" colspan="1"><p>VALE S/A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>29.196.180</p></td>      <td rowspan="1" colspan="1"><p>GSM MINERAÇÃO LTDA.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>17.174.889</p></td>      <td rowspan="1" colspan="1"><p>EXTRATIVA MINERAL S/A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Unidade Federada: MINAS GERAIS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>NÚCLEO DO CNPJ</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>2</td><td>MG</td><td>41.785.833</td><td>HERCULANO MINERAÇÃO LTDA.</td></tr>
+<tr><td>3</td><td>MG</td><td>17.469.701</td><td>ARCELORMITTAL BRASIL S/A.</td></tr>
+<tr><td>4</td><td>MG</td><td>09.605.503</td><td>MINERAÇÃO FERRO PURO LTDA.</td></tr>
+<tr><td>5</td><td>MG</td><td>33.592.510</td><td>VALE S/A.</td></tr>
+<tr><td>6</td><td>MG</td><td>29.196.180</td><td>GSM MINERAÇÃO LTDA.</td></tr>
+<tr><td>7</td><td>MG</td><td>17.174.889</td><td>EXTRATIVA MINERAL S/A.</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

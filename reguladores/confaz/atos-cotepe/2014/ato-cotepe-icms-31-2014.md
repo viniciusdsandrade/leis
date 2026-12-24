@@ -52,7 +52,10 @@ END: AVENIDA DO TURISMO 2539, TARUMA MANAUS-AM - CEP 69041-010
 
 RELAÇÃO DE PRODUTOS APTOS
 
-<table><tbody><tr><td> <p>NºOrd</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> <td> <p>OBS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>VTP - Motocicleta Policial Original de Fábrica para Escolta e Patrulhamento</p> </td> <td> <p>8711.50.00</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Simulador de motocicletas para batedores</p> </td> <td> <p>8230.00.00</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| NºOrd | PRODUTO | NCM | OBS |
+| --- | --- | --- | --- |
+| 1 | VTP - Motocicleta Policial Original de Fábrica para Escolta e Patrulhamento | 8711.50.00 |  |
+| 2 | Simulador de motocicletas para batedores | 8230.00.00 |  |
 
 EMPRESA: RF COM SISTEMAS LTDA.
 
@@ -66,7 +69,18 @@ SÃO JOSÉ DOS CAMPOS-SP - CEP 12241-421
 
 RELAÇÃO DE PRODUTOS APTOS
 
-<table><tbody><tr><td> <p>Nº Ord</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> <td> <p>OBS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Shelter</p> </td> <td> <p>8609.00.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Semi-reboque</p> </td> <td> <p>8716.39.00</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Carroceria modular</p> </td> <td> <p>8707.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Carroceria modular</p> </td> <td> <p>8705.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Rack</p> </td> <td> <p>7326.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Rack</p> </td> <td> <p>8529.90.11</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Sistema Intercomunicador Ponto a Ponto Intercom 2000</p> </td> <td> <p>8517.12.12</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Sistema Suspensão Ar Traseiro</p> </td> <td> <p>8425.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Sistema nivelamento</p> </td> <td> <p>8425.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Estação transportável Sistema pos. auto antena Vsat</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr></tbody></table>
+| Nº Ord | PRODUTO | NCM | OBS |
+| --- | --- | --- | --- |
+| 1 | Shelter | 8609.00.00 | (1) |
+| 2 | Semi-reboque | 8716.39.00 |  |
+| 3 | Carroceria modular | 8707.90.90 | (1) |
+| 4 | Carroceria modular | 8705.90.90 | (1) |
+| 5 | Rack | 7326.19.00 | (1) |
+| 6 | Rack | 8529.90.11 | (1) |
+| 7 | Sistema Intercomunicador Ponto a Ponto Intercom 2000 | 8517.12.12 | (1) |
+| 8 | Sistema Suspensão Ar Traseiro | 8425.42.00 | (1) |
+| 9 | Sistema nivelamento | 8425.42.00 | (1) |
+| 10 | Estação transportável Sistema pos. auto antena Vsat | 8529.90.90 | (1) |
 
 (1) Produto não está enquadrado em uma NCM contemplada com isenção de PIS, Confins ou IPI, porém, conforme os incisos XIV e XV, do §12, do art 8ºe incisos XI e XII, do art. 28, da Lei nº10.865, de 30 de abril de 2004, modificada pela Lei nº11.727, de 23 de junho de 2008, o produto é componente, parte ou peça de um veículo militar, simulador ou trator, estando, conforme a Cláusula Primeira do Convênio ICMS 95/12, enquadrado na NCM 8710.00.00.
 
@@ -78,7 +92,9 @@ END: RUA DR. SILVA LEME 10, 60 E 80, BAIRRO BELENZINHO. SÃO PAULO-SP - CEP 0304
 
 RELAÇÃO DE PRODUTOS APTOS
 
-<table><tbody><tr><td> <p>NºOrd</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> <td> <p>OBS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Simuladores de veículos e equipamentos militares</p> </td> <td> <p>9031.80.99</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| NºOrd | PRODUTO | NCM | OBS |
+| --- | --- | --- | --- |
+| 1 | Simuladores de veículos e equipamentos militares | 9031.80.99 |  |
 
 (1) Produto não está enquadrado em uma NCM contemplada com isenção de PIS, Confins ou IPI, porém, conforme os incisos XIV e XV, do §12, do art. 8ºe incisos XI e XII, do art. 28, da Lei nº10.865, de 30 de abril de 2004, modificada pela Lei nº11.727, de 23 de junho de 2008, o produto é componente, parte ou peça de um veículo militar, simulador ou trator, estando, conforme a Cláusula Primeira do Convênio ICMS 95/12, enquadrado na NCM 8710.00.00.
 
@@ -94,7 +110,413 @@ SÃO JOSÉ DOS CAMPOS - SP. CEP 12241-421
 
 RELAÇÃO DE PRODUTOS APTOS
 
-<table><tbody><tr><td> <p>Nº Ord</p> </td> <td> <p>PRODUTO</p> </td> <td> <p>NCM</p> </td> <td> <p>OBS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>RESERVATÓRIO DE ÁGUA GERADOR</p> </td> <td> <p>3923.90.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>TANQUE SISTEMA REFRIGERAÇÃO</p> </td> <td> <p>3926.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>MANGUEIRA RADIADOR GERADOR</p> </td> <td> <p>4009.11.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>CORREIA BOMBA D’ÁGUA GERADOR</p> </td> <td> <p>4010.39.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>VEDAÇÃO TERMOSTATO</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>ANEL VEDAÇÃO O-RING - FILTRO ÓLEO GERADOR</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>ANEL VEDAÇÃO O-RING GERADOR CUMMINS</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>JUNTA VEDAÇÃO CARTER QD12000</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p> PARAFUSO - GASKET ONAN PART. NO 185-5663 </p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>GAXETA TERMOSTATO</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>JUNTA DO COLETOR DE ADMISSÃO</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>ANEL VEDAÇÃO O-RING - CUMMINS</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>CAPA DO CILINDRO COM GAXETA</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>JUNTA BOMBA ÁGUA GERADOR</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>COXIM ISOLADOR DE VIBRAÇÃO</p> </td> <td> <p>4016.99.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>COTOVELO 90ºFEMEA</p> </td> <td> <p>7307.19.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>PRISIONEIRO BOMBA INJETORA GERADOR</p> </td> <td> <p>7318.15.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p> PARAFUSO - SCREW ONAN PART. NO 185-5662 </p> </td> <td> <p>7318.15.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>PINO</p> </td> <td> <p>7318.15.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>PLACA - GERADOR CUMMINS</p> </td> <td> <p>7318.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>MOLA P/GERADOR</p> </td> <td> <p>7320.20.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>GAXETA P/GERADOR</p> </td> <td> <p>7326.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>JUNTA DO COLETOR DE ESCAPE</p> </td> <td> <p> </p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>FERROLHO</p> </td> <td> <p>8301.40.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>TAMPA CARTER</p> </td> <td> <p>8409.99.12</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>PAINEL ISOLAMENTO</p> </td> <td> <p>8409.99.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>BOMBA COMBUSTÍVEL ELÉTRICA</p> </td> <td> <p>8413.30.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>BOMBA INJETORA GERADOR</p> </td> <td> <p>8413.30.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>BOMBA ÁGUA GERADOR</p> </td> <td> <p>8413.30.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>FILTRO ÓLEO GERADOR</p> </td> <td> <p>8421.23.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>SOLENÓIDE DE PARADA PARA GERADOR</p> </td> <td> <p>8481.80.92</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>POLIA PARA KIT ROTOR</p> </td> <td> <p>8483.50.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>JUNTA DO CABECOTE DE CILINDROS</p> </td> <td> <p>8484.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>GERADOR</p> </td> <td> <p>8502.11.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>ALTERNADOR GERADOR</p> </td> <td> <p>8502.20.11</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>PAINEL REMOTO SWITCH SIMPLES GERADOR ONAN</p> </td> <td> <p>8502.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>CONTROLE REMOTO SWITCH GERADOR ONAN</p> </td> <td> <p>8502.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>CABO CONEXÃO PAINEL/GERADOR ONAN</p> </td> <td> <p>8502.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>TAMPA LATERAL PAINEL</p> </td> <td> <p>8502.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>MÓDULO CONTROLADOR PARA</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>ROTOR PARA GERADOR DIESEL</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>FILTRO DIESEL COMBUSTÍVEL GERADOR</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>ESCOVA PARA O CONJUNTO DO GERADOR</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>TAMPA RESERVATÓRIO DE ÁGUA</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>TAMPA FRONTAL - CARENAGEM GERADOR</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>TAMPA REMOVÍVEL - CARENAGEM GERADOR</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>TUBO E ESCAPE GERADOR ONAN</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>TAMPA LATERAL PAINEL</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>PAINEL TAMPA SUPERIOR</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>TAMPA DE RADIADOR PARA CUMMINS</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>CONTROL ASSY</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>MÓDULO CONTROLE ELETRÔNICO</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>TUBO SILENCIADOR DE ESCAPAMENTO</p> </td> <td> <p>8503.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>TRANSFORMADOR DE CARGA GERADOR</p> </td> <td> <p>8504.40.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>REGULADOR GERADOR</p> </td> <td> <p>8511.80.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>ESTADOR P/ GERADOR</p> </td> <td> <p>8511.90.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>INTERRUPTOR P/ GERADOR</p> </td> <td> <p>8536.50.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>PLUG CONECTOR</p> </td> <td> <p>8536.90.40</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>CONECTOR DE MANGUEIRA</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>TERMINAL CONEXÃO ALIM BATERIA</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>PAINEL REMOTO DIGITAL GERADOR</p> </td> <td> <p>8537.10.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>CABO CONEXÃO PAINEL/GERADOR</p> </td> <td> <p>8544.49.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>KIT CHICOTE</p> </td> <td> <p>8544.49.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>LACRE DO RADIADOR</p> </td> <td> <p>8708.91.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>TANQUE REFRIGERAÇÃO</p> </td> <td> <p>8708.91.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>GAXETA TERMOSTATO GERADOR</p> </td> <td> <p>8708.91.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>RESERVATÓRIO DE ÁGUA GERADOR</p> </td> <td> <p>8708.91.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>SILENCIADOR DE ESCAPE PARA LINHA CUMMINS HDKAG</p> </td> <td> <p>8708.92.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>KIT SILENCIOSO</p> </td> <td> <p>8708.92.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>BOMBA COMBUSTÍVEL ELÉTRICA</p> </td> <td> <p>8708.99.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>HORIMETRO 12 VDC</p> </td> <td> <p>9029.10.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>COXIM ISOLADOR DE VIBRAÇÃO</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>TERMOSTATO</p> </td> <td> <p>9032.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>EMISSOR DE TEMPERATURA DE ÁGUA</p> </td> <td> <p>9032.8982</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>MÓDULO INVERSOR ELETRÔNICO</p> </td> <td> <p>9032.89.89</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>MÓDULO CONTROLE ELETRÔNICO</p> </td> <td> <p>9032.89.89</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>JUNTA BOMBA INJETORA</p> </td> <td> <p>7326.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>ABRAÇADEIRA</p> </td> <td> <p>7326.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>CABO DE INTERLIGACÃO KIT ROTOR</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>CHICOTE COMPLETO DO CONTROLE</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>KIT CABO DE DADOS</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>RADIADOR P/ GERADOR</p> </td> <td> <p>8409.99.99</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>INDICADOR ÓLEO</p> </td> <td> <p>8409.99.99</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>BOCAL BOMBA INJETORA GERADOR</p> </td> <td> <p>8409.99.99</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>GRAXA PARA MONTANGEM DE MASTRO</p> </td> <td> <p>2712.90.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>LUBRIFICANTE P/ MASTRO PNEUMÁTICO 475 ML</p> </td> <td> <p>3910.00.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>CORDA ESTAIAMENTO TOPO MASTRO 7-42 BRANCO</p> </td> <td> <p>5607.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>CABO ESTAIAMENTO - AZUL C/ TRAVA</p> </td> <td> <p>5607.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>CONDUÍTE ESPIRAL</p> </td> <td> <p>5909.00.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>CONDUÍTE ESPIRAL CINZA</p> </td> <td> <p>5909.00.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>MASTRO PORTÁTIL FIBRA CARBONO</p> </td> <td> <p>6815.10.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>TORRE TELESCÓPICA</p> </td> <td> <p>7308.20.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>TORRE TELESCÓPICA TRELICADA</p> </td> <td> <p>7308.20.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>MOSQUETÃO DE AL C/ TRAVA</p> </td> <td> <p>7318.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>PINO TRAVA PARA PLATAFORMA</p> </td> <td> <p>7318.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>BASE ROTATIVA PARA MASTRO</p> </td> <td> <p>7326.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>PINO TRAVA PARA MASTRO</p> </td> <td> <p>7326.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>MASTRO TELESCÓPICO STILETTO</p> </td> <td> <p>7610.90.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>USED RANGER PACK MAST</p> </td> <td> <p>7610.90.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>COTOVELO A PROVA D'ÁGUA P/ NYCOIL</p> </td> <td> <p>7616.99.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>SEÇÃO ALUMINIO</p> </td> <td> <p>7616.99.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>BASE PAN TILT ACCUPOINT</p> </td> <td> <p>7616.99.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>COTOVELO A PROVA D'ÁGUA P/ NYCOIL</p> </td> <td> <p>7616.99.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>COTOVELO A PROVA D'ÁGUA P/ NYCOIL</p> </td> <td> <p>7616.99.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>FERRAMENTA DE MAO</p> </td> <td> <p>8205.59.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>SISTEMA PNEUMÁTICO</p> </td> <td> <p>8414.80.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>COMPRESSOR DE AR</p> </td> <td> <p>8414.80.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>SISTEMA PNEUMÁTICO</p> </td> <td> <p>8414.80.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>MASTRO PNEUMAT TELESCÓPICO</p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p> MASTRO PNEUMAT BLACK HARDCOAT FINISH </p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>MASTRO PNEUMAT TELESCÓPICO</p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>JOYSTICK CONTROL QJDCVS-115</p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>MASTRO POSITIONER</p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>SUPORTE MONTAGEM EXT</p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>MASTRO TELESCÓPICO</p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>SISTEMA DETECCAO D-TEC</p> </td> <td> <p>8428.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>SEÇÃO MASTRO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>6 ¾ INCH MAST SECTION</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>KIT ANEL COMPRESSÃO MASTRO PNEUMATIC</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>COLAR P/ MASTRO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>SECÇÃO P MASTRO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>SEÇÃO BASE MASTRO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>BUCHA COLAR P/ MASTRO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>SEÇÃO ALUMINIO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>KIT MONTAGEM INTERNA</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>7 ½ MAST SECTION FOR 9.5-56 LUKON 24</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>COLAR P/ MASTRO - SEM TRAVA</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>T-YOKE ASM BLUE</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>KIT MONTAGEM INTERNA</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>KIT DRENO MASTRO TELESCÓPICO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>COLAR 4 1/2`` COM ELO ESTAI MASTRO 10-60</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>PINO TRAVA UNIVERSAL MASTRO 10-60</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>PARAF FIX COLAR MASTRO 10-60</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>PARAF SEXT INT FIX TRAVA MASTRO 10-60</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>MOLAR TRAVA MASTRO 10-60</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>COLAR 6`` MASTRO - SEM TRAVA</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>SUPORTE MONTAGEM EXT SEÇÃO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p> KIT SEAL / KIT VEDAÇÃO P/ MASTRO PNEUMATIC 7 </p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>SUPORTE AL NYCOIL</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>ANEL VEDAÇÃO 8.1/4`` SEAL MASTRO TELESCÓPICO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>ALAVANCA TRAVA MASTRO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>SISTEMA INTERLOCK MASTRO TELESCÓPICO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>ORIFICE BOLT</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>144</p> </td> <td> <p>1`` LOCKWASHER</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>145</p> </td> <td> <p>BUCHA COLAR P/ MASTRO</p> </td> <td> <p>8431.31.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>KIT DE VÁLVULA DE AR D-TEC II</p> </td> <td> <p>8481.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>VÁLVULA</p> </td> <td> <p>8481.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>148</p> </td> <td> <p>VÁLVULA SOLENÓIDE</p> </td> <td> <p>8481.80.92</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>CONTROLE DO MASTRO STILETTO</p> </td> <td> <p>8529.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>ANTENA POSITIONER LPAP-HD</p> </td> <td> <p>8529.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>POSICIONADOR LINK MICROONDAS ACCUPOINT S/ SENSOR 11 KG</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>CONTROLADOR P/ ACCUPOINT PREMIUM</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>CONTROLE REMOTO P/ CONTROLADOR ACCUPOINT - CONJUNTO</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>POSIONADOR LINK MICROONDAS ACCUPOINT S/ SENSOR</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>POSIONADOR LINK MICROONDAS ACCUPOINT C/ SENSOR</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>156</p> </td> <td> <p>CONTROLADOR P/ ACCUPOINT BASE</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p> CONTROLADOR P/ ACCUPOINT BASE PLUS </p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>CONTROLADOR P/ ACCUPOINT ENHANCED</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>BASE ROTATIVA MASTRO</p> </td> <td> <p>8539.90.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>DETECTOR DE OBJETO D-TEC II</p> </td> <td> <p>9032.89.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>PLACA SENSOR P/ DETEC II</p> </td> <td> <p>9032.90.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>REFLETOR SOM - D - TEC II</p> </td> <td> <p>9032.90.99</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>163</p> </td> <td> <p>MESA PEDESTAL</p> </td> <td> <p>9403.70.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>164</p> </td> <td> <p>HOLOFOTE LED 160W/24 VDC</p> </td> <td> <p>9405.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>NO BREAK</p> </td> <td> <p>8504.40.40</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>SISTEMA NO BREAK</p> </td> <td> <p>8504.40.40</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>167</p> </td> <td> <p>UPS NOBREAK</p> </td> <td> <p>8504.40.40</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>168</p> </td> <td> <p>MÓDULO BATERIA P/ UPS NOBREAK</p> </td> <td> <p>8507.20.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>169</p> </td> <td> <p>CONTROLADOR DE CARGA</p> </td> <td> <p>8504.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>170</p> </td> <td> <p>CONTROLADOR FOTOVOLTATAICO</p> </td> <td> <p>8504.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>171</p> </td> <td> <p>INVERSOR MORNINGSTAR SURESINE</p> </td> <td> <p>8504.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>CONTROLADOR SUNGUARD</p> </td> <td> <p>9032.89.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>173</p> </td> <td> <p>CONTROLADOR SUNLIGHT SL-10</p> </td> <td> <p>9032.89.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>CONVERSOR DE CARGA</p> </td> <td> <p>9032.89.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>175</p> </td> <td> <p>DISPLEY P/ CONTROLADOR CARGA TRISTAR</p> </td> <td> <p>9032.89.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>176</p> </td> <td> <p>DISPLEY REMOTO P/ CONTR TRISTAR</p> </td> <td> <p>9032.89.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>177</p> </td> <td> <p>SENS TEMP P/ CONTR CARGA TRISTAR</p> </td> <td> <p>9032.89.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>178</p> </td> <td> <p>INVERSOR</p> </td> <td> <p>8504.40.29</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>179</p> </td> <td> <p>CONVERSOR</p> </td> <td> <p>8504.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>180</p> </td> <td> <p>CARREGADOR BATERIA</p> </td> <td> <p>8504.40.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>181</p> </td> <td> <p>INVERSOR</p> </td> <td> <p>8504.40.30</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>182</p> </td> <td> <p>PAINEL REMOTO ACS P/ PROSINE</p> </td> <td> <p>8504.40.30</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>183</p> </td> <td> <p>FONTE DE ALIMENTAÇÃO MODELO</p> </td> <td> <p>8507.80.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>184</p> </td> <td> <p>KIT DE COMUNICAÇÃO SERIAL PARA MONITOR DE BATERIAS</p> </td> <td> <p>9028.30.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>185</p> </td> <td> <p>MONITOR BATERIA E-METER LINK 10</p> </td> <td> <p>9028.30.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>186</p> </td> <td> <p>CONTROLADOR CARGA ECHO CHARGE</p> </td> <td> <p>9032.89.11</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>187</p> </td> <td> <p>PRENDEDOR TAMPA BATERIA MOD. BOR. 1618</p> </td> <td> <p>4016.99.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>188</p> </td> <td> <p>CASE BLACKBOX</p> </td> <td> <p>3923.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>189</p> </td> <td> <p>CASE CLASSIC RACK</p> </td> <td> <p>3923.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>190</p> </td> <td> <p>CASE PLÁSTICO MEDCHEST</p> </td> <td> <p>3923.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>MALA TRANSPORTE</p> </td> <td> <p>3923.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>192</p> </td> <td> <p>CONJUNTO DE MOBILIDADE</p> </td> <td> <p>4202.12.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>KIT MOBILIDADE</p> </td> <td> <p>4202.12.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>ORGANIZADOR DE TAMPA DA MALA 1</p> </td> <td> <p>4202.12.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>195</p> </td> <td> <p>MALA TRANSPORTE</p> </td> <td> <p>4202.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>196</p> </td> <td> <p>MESA DE CAMPO DUPLO REFORÇO C/ CADEIRAS</p> </td> <td> <p>4202.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>EQUIPAMENTOS DE TESTE</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>198</p> </td> <td> <p>RECEPTOR DE GPS</p> </td> <td> <p>9014.80.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>199</p> </td> <td> <p>TERMINAL SATÉLITE DIGITAL BANDA KU</p> </td> <td> <p>8517.61.43</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>200</p> </td> <td> <p>CABO AÇO POSICIONADOR</p> </td> <td> <p>7326.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>201</p> </td> <td> <p>GPS 17 - HVS COM CONECTOR AVL</p> </td> <td> <p>8526.91.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>202</p> </td> <td> <p>ALIMENTADOR PARA CTRLADOR RCI</p> </td> <td> <p>8529.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>203</p> </td> <td> <p>CONTROLE LOCALIZADOR DE SATÉLITE</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>204</p> </td> <td> <p>CONTROLE P/POSICIONADOR ANTENA AVL</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>205</p> </td> <td> <p>KIT CABO AZIMUTE POSICIONADOR</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>206</p> </td> <td> <p>POSICIONADOR ANTENA</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>207</p> </td> <td> <p>SISTEMA ANTENA VSAT BANDA</p> </td> <td> <p>8529.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>208</p> </td> <td> <p>DISPLAY LCD P/ CONTROLE OISICIONADOR ANTENA</p> </td> <td> <p>8531.20.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>209</p> </td> <td> <p>BUSSOLA FLUX GATE</p> </td> <td> <p>9014.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>210</p> </td> <td> <p>ANTENA PARABÓLICA OFF-SET</p> </td> <td> <p>8529.10.11</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>211</p> </td> <td> <p>ALIMENTADOR BANDA C TXRX (WR 137) LINEAR</p> </td> <td> <p>8529.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>212</p> </td> <td> <p>SUPORTE FIXO DA PARABOLA DE 1.8 SKYWARE</p> </td> <td> <p>7326.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>213</p> </td> <td> <p>ALMOFADA P LIMPEZA DE AMOSTRA PARA GDA-X</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>214</p> </td> <td> <p>BATERIA RECARREGÁVEL DE ÍONS DE LÍTIO</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>215</p> </td> <td> <p>CÉLULA ELETROMECÂNICA - ECZ</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>216</p> </td> <td> <p>CONJUNTO DE GAXETA</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>217</p> </td> <td> <p>DETECTOR PORTÁTIL DE GASES NOCIVOS - GDA2</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>218</p> </td> <td> <p>DETETOR FOTOIONIZADOR - PID</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>219</p> </td> <td> <p>DETETOR PORTÁTIL     DEC     GASES     NOCIVOS     E     EXPLOSIVOS GDA-X</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>220</p> </td> <td> <p>DISPOSITIVO PARA MONTAGEM EM VEÍCULO</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>221</p> </td> <td> <p>FILTRO DE CICLO PARA RECICLAGEM</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>222</p> </td> <td> <p>FILTRO DE GÁS RECICLAGEM ZERO</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>223</p> </td> <td> <p>OPCAO GPS GDA</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>224</p> </td> <td> <p>OPCAO WLAN GDA 2</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>225</p> </td> <td> <p>SUBISTÂNCIA PARA VERIFICAÇÃO DE SISTEMA</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>226</p> </td> <td> <p>THERMO DASABSORÇÃO</p> </td> <td> <p>9027.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>227</p> </td> <td> <p>ESPECTOMETRO RAMAN - LS - ID</p> </td> <td> <p>9027.30.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>228</p> </td> <td> <p>SCANER DETECÇÃO DE GÁS INFRAVERMELHO</p> </td> <td> <p>9027.30.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>229</p> </td> <td> <p>BOTA PROTEÇÃO CBRN</p> </td> <td> <p>4015.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>230</p> </td> <td> <p>LUVA DE BUTIL QBRN</p> </td> <td> <p>4015.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>231</p> </td> <td> <p>LUVA DE BUTIL QBRN COM INTERIOR EM ALGODÃO</p> </td> <td> <p>4015.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>232</p> </td> <td> <p>LUVA QBRN COM FILTRO CARBONO CELULAR CAMUFLAGEM DE SELVA</p> </td> <td> <p>4015.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>233</p> </td> <td> <p>PAR DE LUVAS DE PROTEÇÃO DE NITRIL</p> </td> <td> <p>4015.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>234</p> </td> <td> <p>PAR DE SOBRE BOTAS DE BUTYL PARA PROTEÇÃO</p> </td> <td> <p>4015.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>235</p> </td> <td> <p>SOBRE BOTA DE PROTEÇÃO QBRN COM ELÁSTICO</p> </td> <td> <p>4015.19.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>236</p> </td> <td> <p>COLETE DE RESFRIAMENTO FRIOTEK</p> </td> <td> <p>6110.30.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>237</p> </td> <td> <p>CBN ROUPA DESCONTAMINANTE LEVE</p> </td> <td> <p>6211.33.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>238</p> </td> <td> <p>ROUPA DE PROTEÇÃO QBRN CAMUFL DE SELVA FILTRO DE CARBONO CELULAR</p> </td> <td> <p>6211.33.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>239</p> </td> <td> <p>MEIA DE PROTEÇÃO QBRN COM FILTRO CARBONO CELULAR</p> </td> <td> <p>6217.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>240</p> </td> <td> <p>VENTILADOR 3 VELOCIDADES</p> </td> <td> <p>8414.59.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>241</p> </td> <td> <p>VENTOINHA 3 VEL COM MANGUEIRA, CINTA, BATERIA, 2 FILTROS</p> </td> <td> <p>8414.59.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>242</p> </td> <td> <p>BATERIA C/ CARREGADOR</p> </td> <td> <p>8506.50.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>243</p> </td> <td> <p>FILTRO</p> </td> <td> <p>9020.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>244</p> </td> <td> <p>MÁSCARA DE PROTEÇÃO</p> </td> <td> <p> </p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>245</p> </td> <td> <p>DESCONTAMINANTE</p> </td> <td> <p>3402.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>246</p> </td> <td> <p>BOLSA EM TNT</p> </td> <td> <p>4202.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>247</p> </td> <td> <p>SACO DE ROUPA CONTAMINADO COMPLETO</p> </td> <td> <p>4819.40.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>248</p> </td> <td> <p>SACO ROUPA LIMPA COMPLETO</p> </td> <td> <p>4819.40.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>249</p> </td> <td> <p>ESTAÇÃO INFLÁVEL DESCONT DETOX COMPLETA</p> </td> <td> <p>6306.22.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>250</p> </td> <td> <p>SISTEMA COLETOR DE ÁGUA CONTAMINADA</p> </td> <td> <p>7309.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>251</p> </td> <td> <p>TANQUE ÁGUA DUPLO USO FLEXÍVEL</p> </td> <td> <p>7309.00.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>252</p> </td> <td> <p>PISTOLA SANIJET</p> </td> <td> <p>8424.20.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>253</p> </td> <td> <p>SANIJET 921</p> </td> <td> <p>8424.30.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>254</p> </td> <td> <p>PDS/10 MIL DESCONT / DETOXIFIC PORTÁTIL</p> </td> <td> <p>8424.81.11</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>255</p> </td> <td> <p>MANGUEIRA DE ALTA PRESSÃO</p> </td> <td> <p>8424.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>256</p> </td> <td> <p>MISTURADOR P/ DUCHA</p> </td> <td> <p>8424.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>257</p> </td> <td> <p>DUCHA TUNEL DESCONTAMINANTE</p> </td> <td> <p>8481.80.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>258</p> </td> <td> <p>DUCHA PORTÁTIL P CAMPING</p> </td> <td> <p>8516.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>259</p> </td> <td> <p>FLUIDO REFRIGERANTE</p> </td> <td> <p>2710.19.32</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>260</p> </td> <td> <p>FLUIDO REFRIGERANTE</p> </td> <td> <p>2905.31.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>261</p> </td> <td> <p>FLUIDO REFRIGERANTE</p> </td> <td> <p>3910.00.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>262</p> </td> <td> <p>ÓLEO ISOLANTE REFRIGERANTE</p> </td> <td> <p>3910.00.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>263</p> </td> <td> <p>ANEL VEDAÇÃO 5-1071</p> </td> <td> <p>4016.93.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>264</p> </td> <td> <p>BOLSA P/ WATTÍMETRO TIPO 43</p> </td> <td> <p>4202.12.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>265</p> </td> <td> <p>BOLSA TRANSPORTE</p> </td> <td> <p>4202.12.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>266</p> </td> <td> <p>MALA PARA TRANSPORTE</p> </td> <td> <p>4202.12.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>267</p> </td> <td> <p>PEG-RACK 93-00-01</p> </td> <td> <p>7616.99.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>268</p> </td> <td> <p>KIT ADAPTADOR, VENTILADOR BIRD</p> </td> <td> <p>8414.59.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>269</p> </td> <td> <p>MONITOR DE POTÊNCIA</p> </td> <td> <p>8481.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>270</p> </td> <td> <p>FONTE DE ALIMENTAÇÃO MULTIACOPLADOR</p> </td> <td> <p>8504.31.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>271</p> </td> <td> <p>ADAPTADOR/CARREGADOR</p> </td> <td> <p>8504.40.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>272</p> </td> <td> <p>FONTE DE ALIMENTAÇÃO MEDIDOR</p> </td> <td> <p>8504.40.29</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>273</p> </td> <td> <p>KIT REPOSICAO BATERIA WATTÍMETRO</p> </td> <td> <p>8506.10.30</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>274</p> </td> <td> <p> BELT CLIP EXT. BATERY PACK FOR SA </p> </td> <td> <p>8507.20.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>275</p> </td> <td> <p>BATERIA EXTRA ANALISADOR DE ESPECTRO BIRD</p> </td> <td> <p>8507.30.11</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>276</p> </td> <td> <p>COMBINADOR</p> </td> <td> <p>8517.90.99</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>277</p> </td> <td> <p> VIRTUAL POWER METER SOFTWARE 5012 - 120V </p> </td> <td> <p>8524.39.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>278</p> </td> <td> <p>SOFTWARE BIRD</p> </td> <td> <p>8524.99.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>279</p> </td> <td> <p>ANTENA 3DBD PIM RATEDQ</p> </td> <td> <p>8529.10.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>280</p> </td> <td> <p>AMOSTRADOR SINAL</p> </td> <td> <p>8529.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>281</p> </td> <td> <p>DUPLEXADOR</p> </td> <td> <p>8529.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>282</p> </td> <td> <p>FIELD STRENGTH ANTENA</p> </td> <td> <p>8529.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>283</p> </td> <td> <p>ACOPLADOR HÍBRIDO DIRECIONAL</p> </td> <td> <p>8529.90.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>284</p> </td> <td> <p>DIVISOR POTÊNCIA</p> </td> <td> <p>8529.90.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>285</p> </td> <td> <p>DUPLEXER OUTDOOR 806-960/1710-2170 MHZ</p> </td> <td> <p>8529.90.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>286</p> </td> <td> <p>TRIPLEXER OUTDOOR 900/1800/2100 MHZ</p> </td> <td> <p>8529.90.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>287</p> </td> <td> <p>AMOSTRADOR SINAL RF</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>288</p> </td> <td> <p>ANEL VEDAÇÃO O-RING CARGA 8730 A</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>289</p> </td> <td> <p>ATENUADOR</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>290</p> </td> <td> <p>CARGA BROADCAST</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>291</p> </td> <td> <p>CARGA RESISTIVA</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>292</p> </td> <td> <p>COMBINAÇÃO ABERTO-CURTO-CARGA, (M) N</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>293</p> </td> <td> <p>CONDUTOR CENTRAL CARGA</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>294</p> </td> <td> <p>ECONOLOAD</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>295</p> </td> <td> <p>INTERLOCK PARA TEMPERATURA CARGA 8251 D</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>296</p> </td> <td> <p>KIT REPARO CARGA</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>297</p> </td> <td> <p>PRESELECTOR 144-174 MHZ</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>298</p> </td> <td> <p>PRE-SELETOR 450-470 MHZ</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>299</p> </td> <td> <p>RCVR PRESELECTOR</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>300</p> </td> <td> <p>RESISTOR</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>301</p> </td> <td> <p>SENSOR DE POTÊNCIA</p> </td> <td> <p>8533.29.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>302</p> </td> <td> <p>KIT REPARO CARGA</p> </td> <td> <p>8533.90.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>303</p> </td> <td> <p>TUBO EXTERNO PARA CARGA RESISTIVA</p> </td> <td> <p>8533.90.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>304</p> </td> <td> <p>POWER SPLITTER</p> </td> <td> <p>8536.30.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>305</p> </td> <td> <p>KIT VERIFICAÇÃO/AJUSTE PARA AT-400 BIRD</p> </td> <td> <p>8536.69.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>306</p> </td> <td> <p>ADAPTADOR DE PRECISÃO</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>307</p> </td> <td> <p>COMBINADOR 132</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>308</p> </td> <td> <p>CONECTOR BIRD</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>309</p> </td> <td> <p>DUAL JUNCTION CIRCULATOR</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>310</p> </td> <td> <p>KIT ADAPTADORES COAXIAIS</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>311</p> </td> <td> <p>KIT MONTAGEM ACOPLADOR LINHA 1 5/8</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>312</p> </td> <td> <p>MULTIACOPLADOR RECEPÇÃO</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>313</p> </td> <td> <p>QC CONNECTOR,</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>314</p> </td> <td> <p>SISTEMA DE COMBINADORES E MULTIACOPLADORES TX/RX</p> </td> <td> <p>8536.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>315</p> </td> <td> <p>ATENUADOR</p> </td> <td> <p>8543.89.99</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>316</p> </td> <td> <p>WATTÍMETRO DE RF</p> </td> <td> <p>9030.39.29</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>317</p> </td> <td> <p>GALVONÔMETRO WATTÍMETRO BIRD</p> </td> <td> <p>9030.39.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>318</p> </td> <td> <p>WATTMETER METER MOVEMENT KIT</p> </td> <td> <p>9030.39.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>319</p> </td> <td> <p>ACOPLADOR BIDIRE</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>320</p> </td> <td> <p>ANALIZADOR ANTENAS E CABOS RF</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>321</p> </td> <td> <p>ANTENA 960-2400 MHZ C/ CABO MONITOR N M/N F</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>322</p> </td> <td> <p>CIRCULADOR 450/470 MHZ 60W</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>323</p> </td> <td> <p>EQUIP CALIBRAÇÃO MÓVEL MULTI-SENSORES</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>324</p> </td> <td> <p>MEDIDOR POTÊNCIA DIGITAL BIRD</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>325</p> </td> <td> <p>MEDIDOR RF THRULINE</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>326</p> </td> <td> <p>MONITOR DE ANTENA E CABO</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>327</p> </td> <td> <p>PASTILHA WATIMETRO</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>328</p> </td> <td> <p>PLATAFORMA RX 16 PORTAS MULTIACOPLADOR</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>329</p> </td> <td> <p>RF POWER CALORIMETER</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>330</p> </td> <td> <p>SENSOR DE POTÊNCIA</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>331</p> </td> <td> <p>SITE ANALYZER</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>332</p> </td> <td> <p>TERMINAÇÃO SENSOR DE POTÊNCIA 40 MHZ</p> </td> <td> <p>9030.40.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>333</p> </td> <td> <p>CARGA 50 OHMS 10 W DC -</p> </td> <td> <p>9030.89.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>334</p> </td> <td> <p>ANALISADOR DE ESPECTRO</p> </td> <td> <p>9030.89.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>335</p> </td> <td> <p>VNA 2 CONEXOES</p> </td> <td> <p>9030.89.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>336</p> </td> <td> <p>PLUMBING ASSEMBLY, BIRD</p> </td> <td> <p>9030.90.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>337</p> </td> <td> <p>STANDARD ELEMENTS</p> </td> <td> <p>9030.90.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>338</p> </td> <td> <p>ACOPLADOR</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>339</p> </td> <td> <p>ADAPTADOR AC SITE ANALYZER 15 VDC OUTPUT</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>340</p> </td> <td> <p>ANEL VEDAÇÃO O-RING - BIRD</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>341</p> </td> <td> <p>BOLSA P/ TESTADOR DE ANTENA</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>342</p> </td> <td> <p>CALIBRATION KIT BIRD</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>343</p> </td> <td> <p>COMBINADOR/DIVISOR</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>344</p> </td> <td> <p>COMBINATION OPEN-SHORT LOAD</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>345</p> </td> <td> <p>CONECTOR CALIBRAÇÃO DC</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>346</p> </td> <td> <p> DC FEED-IN ELEMENT BIRD </p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>347</p> </td> <td> <p>DIRECTIONAL COUPLER ELEMENT</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>348</p> </td> <td> <p> DPM ELEMENTS, 2 MHZ TO 2.7 GHZ (DPM-XX) </p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>349</p> </td> <td> <p>ELEMENTO CALIBRAÇÃO</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>350</p> </td> <td> <p>ELEMENTO DIRECIONAL PADRÃO LINHA EIA</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>351</p> </td> <td> <p>ELEMENTO SEÇÃO DE LINHA</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>352</p> </td> <td> <p> FLANGED KIT TO RF POWER METER MODEL </p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>353</p> </td> <td> <p>FONTE SITE ANALYSER</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>354</p> </td> <td> <p>GALVANÔMETRO WATTÍMETRO BIRD</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>355</p> </td> <td> <p>KIT REPARO WATTÍMETRO</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>356</p> </td> <td> <p>MEDIDOR POT RF - BIRD</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>357</p> </td> <td> <p>MONITOR TRANSMISSOR POTÊNCIA</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>358</p> </td> <td> <p>PASTILHA WATTÍMETRO</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>359</p> </td> <td> <p>RIGID LINE</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>360</p> </td> <td> <p>SEÇÃO LINHA 1 5/8 C/ SONDA P/ WATTÍMETRO</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>361</p> </td> <td> <p>SENSOR POTÊNCIA 0,1 - 100W / 25 - 1000 MHZ</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>362</p> </td> <td> <p>STANDARD ELEMENTS</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>363</p> </td> <td> <p>TESTADOR DE ANTENAS</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>364</p> </td> <td> <p>WATER CHAMBER P/ BIRD</p> </td> <td> <p>9030.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>365</p> </td> <td> <p>INTERLOCK PARA TEMPERATURA</p> </td> <td> <p>9032.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>366</p> </td> <td> <p>TERMOSTATO CONTROLE TEMPERATURA</p> </td> <td> <p>9032.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>367</p> </td> <td> <p>PLACA / TAMPA</p> </td> <td> <p>7326.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>368</p> </td> <td> <p>ADAPTADOR DIN F/ DIN F</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>369</p> </td> <td> <p>CABO COAXIAL</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>370</p> </td> <td> <p>CABO DADOS RS-232 DB9 - 3 M</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>371</p> </td> <td> <p>CABO DE INTERFACE USB</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>372</p> </td> <td> <p>CABO FORÇA PARA ADAPTADOR AC</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>373</p> </td> <td> <p>CABO INTERNO BIRD 43</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>374</p> </td> <td> <p>CABO P/ TESTE</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>375</p> </td> <td> <p>CALIBRATION COMBO DIN 7/16 F</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>376</p> </td> <td> <p>CALIBRATION COMBO N F</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>377</p> </td> <td> <p>CABO CALIBRAÇÃO DIN 7/16 M</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>378</p> </td> <td> <p>KIT CALIBRAÇÃO TPM</p> </td> <td> <p>8544.42.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>379</p> </td> <td> <p>BROADCAST POWER</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>380</p> </td> <td> <p>KIT CONVERSÃO DO MODELO 43 PARA 43P</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>381</p> </td> <td> <p>MEDIDOR POTÊNCIA</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>382</p> </td> <td> <p>METER DISPLAY PANEL</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>383</p> </td> <td> <p>MONITOR DE POTÊNCIA</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>384</p> </td> <td> <p>MONITOR TRANSMISSOR POTÊNCIA</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>385</p> </td> <td> <p>PAINEL MEDIDOR</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>386</p> </td> <td> <p>PAINEL MOSTRADOR POTÊNCIA</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>387</p> </td> <td> <p>SENSOR DE POTÊNCIA</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>388</p> </td> <td> <p>SISTEMA AMPLIFICADOR TOPO DE TORRE (TTA) 792-824 MHZ</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>389</p> </td> <td> <p>WATTÍMETRO BIRD</p> </td> <td> <p>9030.33.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>390</p> </td> <td> <p>ACOPLADOR</p> </td> <td> <p>8543.70.99</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>391</p> </td> <td> <p>SENSOR POTÊNCIA</p> </td> <td> <p>9030.33.19</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>392</p> </td> <td> <p>CONDICIONADOR DE AR</p> </td> <td> <p>8415.10.11</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>393</p> </td> <td> <p>CONDICIONADOR DE AR</p> </td> <td> <p>8415.20.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>394</p> </td> <td> <p>CONDICIONADOR DE AR</p> </td> <td> <p>8415.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>395</p> </td> <td> <p>CONDICIONADOR DE AR</p> </td> <td> <p>8415.82.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>396</p> </td> <td> <p>CONDICIONADOR DE AR</p> </td> <td> <p>8415.82.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>397</p> </td> <td> <p>CONDICIONADOR DE AR</p> </td> <td> <p>8415.90.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>398</p> </td> <td> <p>CONDICIONADOR DE AR</p> </td> <td> <p>8415.90.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>399</p> </td> <td> <p>PAINEL SOLAR</p> </td> <td> <p>8501.31.20</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>400</p> </td> <td> <p>BATERIA AUTOMOTIVA</p> </td> <td> <p>8507.10.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>401</p> </td> <td> <p>BATERIA AUTOMOTIVA</p> </td> <td> <p>8507.10.00</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>402</p> </td> <td> <p>BATERIA AUTOMOTIVA</p> </td> <td> <p>8507.20.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>403</p> </td> <td> <p>BATERIA AUTOMOTIVA</p> </td> <td> <p>8507.20.90</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>404</p> </td> <td> <p>BATERIA AUTOMOTIVA</p> </td> <td> <p>8507.10.10</p> </td> <td> <p>(1)</p> </td> </tr><tr><td> <p>405</p> </td> <td> <p>DÍODO ISOLADOR DE BATERIA</p> </td> <td> <p>8541.10.99</p> </td> <td> <p>(1)</p> </td> </tr></tbody></table>
+| Nº Ord | PRODUTO | NCM | OBS |
+| --- | --- | --- | --- |
+| 1 | RESERVATÓRIO DE ÁGUA GERADOR | 3923.90.00 | (1) |
+| 2 | TANQUE SISTEMA REFRIGERAÇÃO | 3926.90.90 | (1) |
+| 3 | MANGUEIRA RADIADOR GERADOR | 4009.11.00 | (1) |
+| 4 | CORREIA BOMBA D’ÁGUA GERADOR | 4010.39.00 | (1) |
+| 5 | VEDAÇÃO TERMOSTATO | 4016.93.00 | (1) |
+| 6 | ANEL VEDAÇÃO O-RING - FILTRO ÓLEO GERADOR | 4016.93.00 | (1) |
+| 7 | ANEL VEDAÇÃO O-RING GERADOR CUMMINS | 4016.93.00 | (1) |
+| 8 | JUNTA VEDAÇÃO CARTER QD12000 | 4016.93.00 | (1) |
+| 9 | PARAFUSO - GASKET ONAN PART. NO 185-5663 | 4016.93.00 | (1) |
+| 10 | GAXETA TERMOSTATO | 4016.93.00 | (1) |
+| 11 | JUNTA DO COLETOR DE ADMISSÃO | 4016.93.00 | (1) |
+| 12 | ANEL VEDAÇÃO O-RING - CUMMINS | 4016.93.00 | (1) |
+| 13 | CAPA DO CILINDRO COM GAXETA | 4016.93.00 | (1) |
+| 14 | JUNTA BOMBA ÁGUA GERADOR | 4016.93.00 | (1) |
+| 15 | COXIM ISOLADOR DE VIBRAÇÃO | 4016.99.90 | (1) |
+| 16 | COTOVELO 90ºFEMEA | 7307.19.20 | (1) |
+| 17 | PRISIONEIRO BOMBA INJETORA GERADOR | 7318.15.00 | (1) |
+| 18 | PARAFUSO - SCREW ONAN PART. NO 185-5662 | 7318.15.00 | (1) |
+| 19 | PINO | 7318.15.00 | (1) |
+| 20 | PLACA - GERADOR CUMMINS | 7318.19.00 | (1) |
+| 21 | MOLA P/GERADOR | 7320.20.10 | (1) |
+| 22 | GAXETA P/GERADOR | 7326.19.00 | (1) |
+| 23 | JUNTA DO COLETOR DE ESCAPE |  | (1) |
+| 24 | FERROLHO | 8301.40.00 | (1) |
+| 25 | TAMPA CARTER | 8409.99.12 | (1) |
+| 26 | PAINEL ISOLAMENTO | 8409.99.90 | (1) |
+| 27 | BOMBA COMBUSTÍVEL ELÉTRICA | 8413.30.20 | (1) |
+| 28 | BOMBA INJETORA GERADOR | 8413.30.20 | (1) |
+| 29 | BOMBA ÁGUA GERADOR | 8413.30.90 | (1) |
+| 30 | FILTRO ÓLEO GERADOR | 8421.23.00 | (1) |
+| 31 | SOLENÓIDE DE PARADA PARA GERADOR | 8481.80.92 | (1) |
+| 32 | POLIA PARA KIT ROTOR | 8483.50.90 | (1) |
+| 33 | JUNTA DO CABECOTE DE CILINDROS | 8484.10.00 | (1) |
+| 34 | GERADOR | 8502.11.10 | (1) |
+| 35 | ALTERNADOR GERADOR | 8502.20.11 | (1) |
+| 36 | PAINEL REMOTO SWITCH SIMPLES GERADOR ONAN | 8502.20.90 | (1) |
+| 37 | CONTROLE REMOTO SWITCH GERADOR ONAN | 8502.20.90 | (1) |
+| 38 | CABO CONEXÃO PAINEL/GERADOR ONAN | 8502.20.90 | (1) |
+| 39 | TAMPA LATERAL PAINEL | 8502.20.90 | (1) |
+| 40 | MÓDULO CONTROLADOR PARA | 8503.00.90 | (1) |
+| 41 | ROTOR PARA GERADOR DIESEL | 8503.00.90 | (1) |
+| 42 | FILTRO DIESEL COMBUSTÍVEL GERADOR | 8503.00.90 | (1) |
+| 43 | ESCOVA PARA O CONJUNTO DO GERADOR | 8503.00.90 | (1) |
+| 44 | TAMPA RESERVATÓRIO DE ÁGUA | 8503.00.90 | (1) |
+| 45 | TAMPA FRONTAL - CARENAGEM GERADOR | 8503.00.90 | (1) |
+| 46 | TAMPA REMOVÍVEL - CARENAGEM GERADOR | 8503.00.90 | (1) |
+| 47 | TUBO E ESCAPE GERADOR ONAN | 8503.00.90 | (1) |
+| 48 | TAMPA LATERAL PAINEL | 8503.00.90 | (1) |
+| 49 | PAINEL TAMPA SUPERIOR | 8503.00.90 | (1) |
+| 50 | TAMPA DE RADIADOR PARA CUMMINS | 8503.00.90 | (1) |
+| 51 | CONTROL ASSY | 8503.00.90 | (1) |
+| 52 | MÓDULO CONTROLE ELETRÔNICO | 8503.00.90 | (1) |
+| 53 | TUBO SILENCIADOR DE ESCAPAMENTO | 8503.00.90 | (1) |
+| 54 | TRANSFORMADOR DE CARGA GERADOR | 8504.40.10 | (1) |
+| 55 | REGULADOR GERADOR | 8511.80.20 | (1) |
+| 56 | ESTADOR P/ GERADOR | 8511.90.00 | (1) |
+| 57 | INTERRUPTOR P/ GERADOR | 8536.50.90 | (1) |
+| 58 | PLUG CONECTOR | 8536.90.40 | (1) |
+| 59 | CONECTOR DE MANGUEIRA | 8536.90.90 | (1) |
+| 60 | TERMINAL CONEXÃO ALIM BATERIA | 8536.90.90 | (1) |
+| 61 | PAINEL REMOTO DIGITAL GERADOR | 8537.10.19 | (1) |
+| 62 | CABO CONEXÃO PAINEL/GERADOR | 8544.49.00 | (1) |
+| 63 | KIT CHICOTE | 8544.49.00 | (1) |
+| 64 | LACRE DO RADIADOR | 8708.91.00 | (1) |
+| 65 | TANQUE REFRIGERAÇÃO | 8708.91.00 | (1) |
+| 66 | GAXETA TERMOSTATO GERADOR | 8708.91.00 | (1) |
+| 67 | RESERVATÓRIO DE ÁGUA GERADOR | 8708.91.00 | (1) |
+| 68 | SILENCIADOR DE ESCAPE PARA LINHA CUMMINS HDKAG | 8708.92.00 | (1) |
+| 69 | KIT SILENCIOSO | 8708.92.00 | (1) |
+| 70 | BOMBA COMBUSTÍVEL ELÉTRICA | 8708.99.90 | (1) |
+| 71 | HORIMETRO 12 VDC | 9029.10.10 | (1) |
+| 72 | COXIM ISOLADOR DE VIBRAÇÃO | 9030.40.90 | (1) |
+| 73 | TERMOSTATO | 9032.10.90 | (1) |
+| 74 | EMISSOR DE TEMPERATURA DE ÁGUA | 9032.8982 | (1) |
+| 75 | MÓDULO INVERSOR ELETRÔNICO | 9032.89.89 | (1) |
+| 76 | MÓDULO CONTROLE ELETRÔNICO | 9032.89.89 | (1) |
+| 77 | JUNTA BOMBA INJETORA | 7326.90.90 | (1) |
+| 78 | ABRAÇADEIRA | 7326.90.90 | (1) |
+| 79 | CABO DE INTERLIGACÃO KIT ROTOR | 8544.42.00 | (1) |
+| 80 | CHICOTE COMPLETO DO CONTROLE | 8544.42.00 | (1) |
+| 81 | KIT CABO DE DADOS | 8544.42.00 | (1) |
+| 82 | RADIADOR P/ GERADOR | 8409.99.99 | (1) |
+| 83 | INDICADOR ÓLEO | 8409.99.99 | (1) |
+| 84 | BOCAL BOMBA INJETORA GERADOR | 8409.99.99 | (1) |
+| 85 | GRAXA PARA MONTANGEM DE MASTRO | 2712.90.00 | (1) |
+| 86 | LUBRIFICANTE P/ MASTRO PNEUMÁTICO 475 ML | 3910.00.19 | (1) |
+| 87 | CORDA ESTAIAMENTO TOPO MASTRO 7-42 BRANCO | 5607.90.90 | (1) |
+| 88 | CABO ESTAIAMENTO - AZUL C/ TRAVA | 5607.90.90 | (1) |
+| 89 | CONDUÍTE ESPIRAL | 5909.00.00 | (1) |
+| 90 | CONDUÍTE ESPIRAL CINZA | 5909.00.00 | (1) |
+| 91 | MASTRO PORTÁTIL FIBRA CARBONO | 6815.10.10 | (1) |
+| 92 | TORRE TELESCÓPICA | 7308.20.00 | (1) |
+| 93 | TORRE TELESCÓPICA TRELICADA | 7308.20.00 | (1) |
+| 94 | MOSQUETÃO DE AL C/ TRAVA | 7318.29.00 | (1) |
+| 95 | PINO TRAVA PARA PLATAFORMA | 7318.29.00 | (1) |
+| 96 | BASE ROTATIVA PARA MASTRO | 7326.19.00 | (1) |
+| 97 | PINO TRAVA PARA MASTRO | 7326.19.00 | (1) |
+| 98 | MASTRO TELESCÓPICO STILETTO | 7610.90.00 | (1) |
+| 99 | USED RANGER PACK MAST | 7610.90.00 | (1) |
+| 100 | COTOVELO A PROVA D'ÁGUA P/ NYCOIL | 7616.99.00 | (1) |
+| 101 | SEÇÃO ALUMINIO | 7616.99.00 | (1) |
+| 102 | BASE PAN TILT ACCUPOINT | 7616.99.00 | (1) |
+| 103 | COTOVELO A PROVA D'ÁGUA P/ NYCOIL | 7616.99.00 | (1) |
+| 104 | COTOVELO A PROVA D'ÁGUA P/ NYCOIL | 7616.99.00 | (1) |
+| 105 | FERRAMENTA DE MAO | 8205.59.00 | (1) |
+| 106 | SISTEMA PNEUMÁTICO | 8414.80.19 | (1) |
+| 107 | COMPRESSOR DE AR | 8414.80.19 | (1) |
+| 108 | SISTEMA PNEUMÁTICO | 8414.80.90 | (1) |
+| 109 | MASTRO PNEUMAT TELESCÓPICO | 8428.20.90 | (1) |
+| 110 | MASTRO PNEUMAT BLACK HARDCOAT FINISH | 8428.20.90 | (1) |
+| 111 | MASTRO PNEUMAT TELESCÓPICO | 8428.20.90 | (1) |
+| 112 | JOYSTICK CONTROL QJDCVS-115 | 8428.20.90 | (1) |
+| 113 | MASTRO POSITIONER | 8428.20.90 | (1) |
+| 114 | SUPORTE MONTAGEM EXT | 8428.20.90 | (1) |
+| 115 | MASTRO TELESCÓPICO | 8428.20.90 | (1) |
+| 116 | SISTEMA DETECCAO D-TEC | 8428.20.90 | (1) |
+| 117 | SEÇÃO MASTRO | 8431.31.90 | (1) |
+| 118 | 6 ¾ INCH MAST SECTION | 8431.31.90 | (1) |
+| 119 | KIT ANEL COMPRESSÃO MASTRO PNEUMATIC | 8431.31.90 | (1) |
+| 120 | COLAR P/ MASTRO | 8431.31.90 | (1) |
+| 121 | SECÇÃO P MASTRO | 8431.31.90 | (1) |
+| 122 | SEÇÃO BASE MASTRO | 8431.31.90 | (1) |
+| 123 | BUCHA COLAR P/ MASTRO | 8431.31.90 | (1) |
+| 124 | SEÇÃO ALUMINIO | 8431.31.90 | (1) |
+| 125 | KIT MONTAGEM INTERNA | 8431.31.90 | (1) |
+| 126 | 7 ½ MAST SECTION FOR 9.5-56 LUKON 24 | 8431.31.90 | (1) |
+| 127 | COLAR P/ MASTRO - SEM TRAVA | 8431.31.90 | (1) |
+| 128 | T-YOKE ASM BLUE | 8431.31.90 | (1) |
+| 129 | KIT MONTAGEM INTERNA | 8431.31.90 | (1) |
+| 130 | KIT DRENO MASTRO TELESCÓPICO | 8431.31.90 | (1) |
+| 131 | COLAR 4 1/2\`\` COM ELO ESTAI MASTRO 10-60 | 8431.31.90 | (1) |
+| 132 | PINO TRAVA UNIVERSAL MASTRO 10-60 | 8431.31.90 | (1) |
+| 133 | PARAF FIX COLAR MASTRO 10-60 | 8431.31.90 | (1) |
+| 134 | PARAF SEXT INT FIX TRAVA MASTRO 10-60 | 8431.31.90 | (1) |
+| 135 | MOLAR TRAVA MASTRO 10-60 | 8431.31.90 | (1) |
+| 136 | COLAR 6\`\` MASTRO - SEM TRAVA | 8431.31.90 | (1) |
+| 137 | SUPORTE MONTAGEM EXT SEÇÃO | 8431.31.90 | (1) |
+| 138 | KIT SEAL / KIT VEDAÇÃO P/ MASTRO PNEUMATIC 7 | 8431.31.90 | (1) |
+| 139 | SUPORTE AL NYCOIL | 8431.31.90 | (1) |
+| 140 | ANEL VEDAÇÃO 8.1/4\`\` SEAL MASTRO TELESCÓPICO | 8431.31.90 | (1) |
+| 141 | ALAVANCA TRAVA MASTRO | 8431.31.90 | (1) |
+| 142 | SISTEMA INTERLOCK MASTRO TELESCÓPICO | 8431.31.90 | (1) |
+| 143 | ORIFICE BOLT | 8431.31.90 | (1) |
+| 144 | 1\`\` LOCKWASHER | 8431.31.90 | (1) |
+| 145 | BUCHA COLAR P/ MASTRO | 8431.31.90 | (1) |
+| 146 | KIT DE VÁLVULA DE AR D-TEC II | 8481.20.90 | (1) |
+| 147 | VÁLVULA | 8481.20.90 | (1) |
+| 148 | VÁLVULA SOLENÓIDE | 8481.80.92 | (1) |
+| 149 | CONTROLE DO MASTRO STILETTO | 8529.10.90 | (1) |
+| 150 | ANTENA POSITIONER LPAP-HD | 8529.10.90 | (1) |
+| 151 | POSICIONADOR LINK MICROONDAS ACCUPOINT S/ SENSOR 11 KG | 8529.90.90 | (1) |
+| 152 | CONTROLADOR P/ ACCUPOINT PREMIUM | 8529.90.90 | (1) |
+| 153 | CONTROLE REMOTO P/ CONTROLADOR ACCUPOINT - CONJUNTO | 8529.90.90 | (1) |
+| 154 | POSIONADOR LINK MICROONDAS ACCUPOINT S/ SENSOR | 8529.90.90 | (1) |
+| 155 | POSIONADOR LINK MICROONDAS ACCUPOINT C/ SENSOR | 8529.90.90 | (1) |
+| 156 | CONTROLADOR P/ ACCUPOINT BASE | 8529.90.90 | (1) |
+| 157 | CONTROLADOR P/ ACCUPOINT BASE PLUS | 8529.90.90 | (1) |
+| 158 | CONTROLADOR P/ ACCUPOINT ENHANCED | 8529.90.90 | (1) |
+| 159 | BASE ROTATIVA MASTRO | 8539.90.20 | (1) |
+| 160 | DETECTOR DE OBJETO D-TEC II | 9032.89.19 | (1) |
+| 161 | PLACA SENSOR P/ DETEC II | 9032.90.10 | (1) |
+| 162 | REFLETOR SOM - D - TEC II | 9032.90.99 | (1) |
+| 163 | MESA PEDESTAL | 9403.70.00 | (1) |
+| 164 | HOLOFOTE LED 160W/24 VDC | 9405.40.90 | (1) |
+| 165 | NO BREAK | 8504.40.40 | (1) |
+| 166 | SISTEMA NO BREAK | 8504.40.40 | (1) |
+| 167 | UPS NOBREAK | 8504.40.40 | (1) |
+| 168 | MÓDULO BATERIA P/ UPS NOBREAK | 8507.20.10 | (1) |
+| 169 | CONTROLADOR DE CARGA | 8504.40.90 | (1) |
+| 170 | CONTROLADOR FOTOVOLTATAICO | 8504.40.90 | (1) |
+| 171 | INVERSOR MORNINGSTAR SURESINE | 8504.40.90 | (1) |
+| 172 | CONTROLADOR SUNGUARD | 9032.89.19 | (1) |
+| 173 | CONTROLADOR SUNLIGHT SL-10 | 9032.89.19 | (1) |
+| 174 | CONVERSOR DE CARGA | 9032.89.19 | (1) |
+| 175 | DISPLEY P/ CONTROLADOR CARGA TRISTAR | 9032.89.19 | (1) |
+| 176 | DISPLEY REMOTO P/ CONTR TRISTAR | 9032.89.19 | (1) |
+| 177 | SENS TEMP P/ CONTR CARGA TRISTAR | 9032.89.19 | (1) |
+| 178 | INVERSOR | 8504.40.29 | (1) |
+| 179 | CONVERSOR | 8504.40.90 | (1) |
+| 180 | CARREGADOR BATERIA | 8504.40.10 | (1) |
+| 181 | INVERSOR | 8504.40.30 | (1) |
+| 182 | PAINEL REMOTO ACS P/ PROSINE | 8504.40.30 | (1) |
+| 183 | FONTE DE ALIMENTAÇÃO MODELO | 8507.80.00 | (1) |
+| 184 | KIT DE COMUNICAÇÃO SERIAL PARA MONITOR DE BATERIAS | 9028.30.90 | (1) |
+| 185 | MONITOR BATERIA E-METER LINK 10 | 9028.30.90 | (1) |
+| 186 | CONTROLADOR CARGA ECHO CHARGE | 9032.89.11 | (1) |
+| 187 | PRENDEDOR TAMPA BATERIA MOD. BOR. 1618 | 4016.99.90 | (1) |
+| 188 | CASE BLACKBOX | 3923.10.90 | (1) |
+| 189 | CASE CLASSIC RACK | 3923.10.90 | (1) |
+| 190 | CASE PLÁSTICO MEDCHEST | 3923.10.90 | (1) |
+| 191 | MALA TRANSPORTE | 3923.10.90 | (1) |
+| 192 | CONJUNTO DE MOBILIDADE | 4202.12.10 | (1) |
+| 193 | KIT MOBILIDADE | 4202.12.10 | (1) |
+| 194 | ORGANIZADOR DE TAMPA DA MALA 1 | 4202.12.10 | (1) |
+| 195 | MALA TRANSPORTE | 4202.19.00 | (1) |
+| 196 | MESA DE CAMPO DUPLO REFORÇO C/ CADEIRAS | 4202.19.00 | (1) |
+| 197 | EQUIPAMENTOS DE TESTE | 9030.40.90 | (1) |
+| 198 | RECEPTOR DE GPS | 9014.80.90 | (1) |
+| 199 | TERMINAL SATÉLITE DIGITAL BANDA KU | 8517.61.43 | (1) |
+| 200 | CABO AÇO POSICIONADOR | 7326.19.00 | (1) |
+| 201 | GPS 17 - HVS COM CONECTOR AVL | 8526.91.00 | (1) |
+| 202 | ALIMENTADOR PARA CTRLADOR RCI | 8529.10.90 | (1) |
+| 203 | CONTROLE LOCALIZADOR DE SATÉLITE | 8529.90.90 | (1) |
+| 204 | CONTROLE P/POSICIONADOR ANTENA AVL | 8529.90.90 | (1) |
+| 205 | KIT CABO AZIMUTE POSICIONADOR | 8529.90.90 | (1) |
+| 206 | POSICIONADOR ANTENA | 8529.90.90 | (1) |
+| 207 | SISTEMA ANTENA VSAT BANDA | 8529.90.90 | (1) |
+| 208 | DISPLAY LCD P/ CONTROLE OISICIONADOR ANTENA | 8531.20.00 | (1) |
+| 209 | BUSSOLA FLUX GATE | 9014.10.00 | (1) |
+| 210 | ANTENA PARABÓLICA OFF-SET | 8529.10.11 | (1) |
+| 211 | ALIMENTADOR BANDA C TXRX (WR 137) LINEAR | 8529.10.90 | (1) |
+| 212 | SUPORTE FIXO DA PARABOLA DE 1.8 SKYWARE | 7326.90.90 | (1) |
+| 213 | ALMOFADA P LIMPEZA DE AMOSTRA PARA GDA-X | 9027.10.00 | (1) |
+| 214 | BATERIA RECARREGÁVEL DE ÍONS DE LÍTIO | 9027.10.00 | (1) |
+| 215 | CÉLULA ELETROMECÂNICA - ECZ | 9027.10.00 | (1) |
+| 216 | CONJUNTO DE GAXETA | 9027.10.00 | (1) |
+| 217 | DETECTOR PORTÁTIL DE GASES NOCIVOS - GDA2 | 9027.10.00 | (1) |
+| 218 | DETETOR FOTOIONIZADOR - PID | 9027.10.00 | (1) |
+| 219 | DETETOR PORTÁTIL DEC GASES NOCIVOS E EXPLOSIVOS GDA-X | 9027.10.00 | (1) |
+| 220 | DISPOSITIVO PARA MONTAGEM EM VEÍCULO | 9027.10.00 | (1) |
+| 221 | FILTRO DE CICLO PARA RECICLAGEM | 9027.10.00 | (1) |
+| 222 | FILTRO DE GÁS RECICLAGEM ZERO | 9027.10.00 | (1) |
+| 223 | OPCAO GPS GDA | 9027.10.00 | (1) |
+| 224 | OPCAO WLAN GDA 2 | 9027.10.00 | (1) |
+| 225 | SUBISTÂNCIA PARA VERIFICAÇÃO DE SISTEMA | 9027.10.00 | (1) |
+| 226 | THERMO DASABSORÇÃO | 9027.10.00 | (1) |
+| 227 | ESPECTOMETRO RAMAN - LS - ID | 9027.30.19 | (1) |
+| 228 | SCANER DETECÇÃO DE GÁS INFRAVERMELHO | 9027.30.20 | (1) |
+| 229 | BOTA PROTEÇÃO CBRN | 4015.19.00 | (1) |
+| 230 | LUVA DE BUTIL QBRN | 4015.19.00 | (1) |
+| 231 | LUVA DE BUTIL QBRN COM INTERIOR EM ALGODÃO | 4015.19.00 | (1) |
+| 232 | LUVA QBRN COM FILTRO CARBONO CELULAR CAMUFLAGEM DE SELVA | 4015.19.00 | (1) |
+| 233 | PAR DE LUVAS DE PROTEÇÃO DE NITRIL | 4015.19.00 | (1) |
+| 234 | PAR DE SOBRE BOTAS DE BUTYL PARA PROTEÇÃO | 4015.19.00 | (1) |
+| 235 | SOBRE BOTA DE PROTEÇÃO QBRN COM ELÁSTICO | 4015.19.00 | (1) |
+| 236 | COLETE DE RESFRIAMENTO FRIOTEK | 6110.30.00 | (1) |
+| 237 | CBN ROUPA DESCONTAMINANTE LEVE | 6211.33.00 | (1) |
+| 238 | ROUPA DE PROTEÇÃO QBRN CAMUFL DE SELVA FILTRO DE CARBONO CELULAR | 6211.33.00 | (1) |
+| 239 | MEIA DE PROTEÇÃO QBRN COM FILTRO CARBONO CELULAR | 6217.10.00 | (1) |
+| 240 | VENTILADOR 3 VELOCIDADES | 8414.59.90 | (1) |
+| 241 | VENTOINHA 3 VEL COM MANGUEIRA, CINTA, BATERIA, 2 FILTROS | 8414.59.90 | (1) |
+| 242 | BATERIA C/ CARREGADOR | 8506.50.10 | (1) |
+| 243 | FILTRO | 9020.00.90 | (1) |
+| 244 | MÁSCARA DE PROTEÇÃO |  | (1) |
+| 245 | DESCONTAMINANTE | 3402.90.90 | (1) |
+| 246 | BOLSA EM TNT | 4202.29.00 | (1) |
+| 247 | SACO DE ROUPA CONTAMINADO COMPLETO | 4819.40.00 | (1) |
+| 248 | SACO ROUPA LIMPA COMPLETO | 4819.40.00 | (1) |
+| 249 | ESTAÇÃO INFLÁVEL DESCONT DETOX COMPLETA | 6306.22.00 | (1) |
+| 250 | SISTEMA COLETOR DE ÁGUA CONTAMINADA | 7309.00.90 | (1) |
+| 251 | TANQUE ÁGUA DUPLO USO FLEXÍVEL | 7309.00.90 | (1) |
+| 252 | PISTOLA SANIJET | 8424.20.00 | (1) |
+| 253 | SANIJET 921 | 8424.30.90 | (1) |
+| 254 | PDS/10 MIL DESCONT / DETOXIFIC PORTÁTIL | 8424.81.11 | (1) |
+| 255 | MANGUEIRA DE ALTA PRESSÃO | 8424.90.90 | (1) |
+| 256 | MISTURADOR P/ DUCHA | 8424.90.90 | (1) |
+| 257 | DUCHA TUNEL DESCONTAMINANTE | 8481.80.19 | (1) |
+| 258 | DUCHA PORTÁTIL P CAMPING | 8516.10.00 | (1) |
+| 259 | FLUIDO REFRIGERANTE | 2710.19.32 | (1) |
+| 260 | FLUIDO REFRIGERANTE | 2905.31.00 | (1) |
+| 261 | FLUIDO REFRIGERANTE | 3910.00.19 | (1) |
+| 262 | ÓLEO ISOLANTE REFRIGERANTE | 3910.00.19 | (1) |
+| 263 | ANEL VEDAÇÃO 5-1071 | 4016.93.00 | (1) |
+| 264 | BOLSA P/ WATTÍMETRO TIPO 43 | 4202.12.10 | (1) |
+| 265 | BOLSA TRANSPORTE | 4202.12.10 | (1) |
+| 266 | MALA PARA TRANSPORTE | 4202.12.10 | (1) |
+| 267 | PEG-RACK 93-00-01 | 7616.99.00 | (1) |
+| 268 | KIT ADAPTADOR, VENTILADOR BIRD | 8414.59.10 | (1) |
+| 269 | MONITOR DE POTÊNCIA | 8481.20.90 | (1) |
+| 270 | FONTE DE ALIMENTAÇÃO MULTIACOPLADOR | 8504.31.19 | (1) |
+| 271 | ADAPTADOR/CARREGADOR | 8504.40.10 | (1) |
+| 272 | FONTE DE ALIMENTAÇÃO MEDIDOR | 8504.40.29 | (1) |
+| 273 | KIT REPOSICAO BATERIA WATTÍMETRO | 8506.10.30 | (1) |
+| 274 | BELT CLIP EXT. BATERY PACK FOR SA | 8507.20.10 | (1) |
+| 275 | BATERIA EXTRA ANALISADOR DE ESPECTRO BIRD | 8507.30.11 | (1) |
+| 276 | COMBINADOR | 8517.90.99 | (1) |
+| 277 | VIRTUAL POWER METER SOFTWARE 5012 - 120V | 8524.39.00 | (1) |
+| 278 | SOFTWARE BIRD | 8524.99.00 | (1) |
+| 279 | ANTENA 3DBD PIM RATEDQ | 8529.10.19 | (1) |
+| 280 | AMOSTRADOR SINAL | 8529.10.90 | (1) |
+| 281 | DUPLEXADOR | 8529.10.90 | (1) |
+| 282 | FIELD STRENGTH ANTENA | 8529.10.90 | (1) |
+| 283 | ACOPLADOR HÍBRIDO DIRECIONAL | 8529.90.19 | (1) |
+| 284 | DIVISOR POTÊNCIA | 8529.90.19 | (1) |
+| 285 | DUPLEXER OUTDOOR 806-960/1710-2170 MHZ | 8529.90.19 | (1) |
+| 286 | TRIPLEXER OUTDOOR 900/1800/2100 MHZ | 8529.90.19 | (1) |
+| 287 | AMOSTRADOR SINAL RF | 8533.29.00 | (1) |
+| 288 | ANEL VEDAÇÃO O-RING CARGA 8730 A | 8533.29.00 | (1) |
+| 289 | ATENUADOR | 8533.29.00 | (1) |
+| 290 | CARGA BROADCAST | 8533.29.00 | (1) |
+| 291 | CARGA RESISTIVA | 8533.29.00 | (1) |
+| 292 | COMBINAÇÃO ABERTO-CURTO-CARGA, (M) N | 8533.29.00 | (1) |
+| 293 | CONDUTOR CENTRAL CARGA | 8533.29.00 | (1) |
+| 294 | ECONOLOAD | 8533.29.00 | (1) |
+| 295 | INTERLOCK PARA TEMPERATURA CARGA 8251 D | 8533.29.00 | (1) |
+| 296 | KIT REPARO CARGA | 8533.29.00 | (1) |
+| 297 | PRESELECTOR 144-174 MHZ | 8533.29.00 | (1) |
+| 298 | PRE-SELETOR 450-470 MHZ | 8533.29.00 | (1) |
+| 299 | RCVR PRESELECTOR | 8533.29.00 | (1) |
+| 300 | RESISTOR | 8533.29.00 | (1) |
+| 301 | SENSOR DE POTÊNCIA | 8533.29.00 | (1) |
+| 302 | KIT REPARO CARGA | 8533.90.00 | (1) |
+| 303 | TUBO EXTERNO PARA CARGA RESISTIVA | 8533.90.00 | (1) |
+| 304 | POWER SPLITTER | 8536.30.00 | (1) |
+| 305 | KIT VERIFICAÇÃO/AJUSTE PARA AT-400 BIRD | 8536.69.90 | (1) |
+| 306 | ADAPTADOR DE PRECISÃO | 8536.90.90 | (1) |
+| 307 | COMBINADOR 132 | 8536.90.90 | (1) |
+| 308 | CONECTOR BIRD | 8536.90.90 | (1) |
+| 309 | DUAL JUNCTION CIRCULATOR | 8536.90.90 | (1) |
+| 310 | KIT ADAPTADORES COAXIAIS | 8536.90.90 | (1) |
+| 311 | KIT MONTAGEM ACOPLADOR LINHA 1 5/8 | 8536.90.90 | (1) |
+| 312 | MULTIACOPLADOR RECEPÇÃO | 8536.90.90 | (1) |
+| 313 | QC CONNECTOR, | 8536.90.90 | (1) |
+| 314 | SISTEMA DE COMBINADORES E MULTIACOPLADORES TX/RX | 8536.90.90 | (1) |
+| 315 | ATENUADOR | 8543.89.99 | (1) |
+| 316 | WATTÍMETRO DE RF | 9030.39.29 | (1) |
+| 317 | GALVONÔMETRO WATTÍMETRO BIRD | 9030.39.90 | (1) |
+| 318 | WATTMETER METER MOVEMENT KIT | 9030.39.90 | (1) |
+| 319 | ACOPLADOR BIDIRE | 9030.40.90 | (1) |
+| 320 | ANALIZADOR ANTENAS E CABOS RF | 9030.40.90 | (1) |
+| 321 | ANTENA 960-2400 MHZ C/ CABO MONITOR N M/N F | 9030.40.90 | (1) |
+| 322 | CIRCULADOR 450/470 MHZ 60W | 9030.40.90 | (1) |
+| 323 | EQUIP CALIBRAÇÃO MÓVEL MULTI-SENSORES | 9030.40.90 | (1) |
+| 324 | MEDIDOR POTÊNCIA DIGITAL BIRD | 9030.40.90 | (1) |
+| 325 | MEDIDOR RF THRULINE | 9030.40.90 | (1) |
+| 326 | MONITOR DE ANTENA E CABO | 9030.40.90 | (1) |
+| 327 | PASTILHA WATIMETRO | 9030.40.90 | (1) |
+| 328 | PLATAFORMA RX 16 PORTAS MULTIACOPLADOR | 9030.40.90 | (1) |
+| 329 | RF POWER CALORIMETER | 9030.40.90 | (1) |
+| 330 | SENSOR DE POTÊNCIA | 9030.40.90 | (1) |
+| 331 | SITE ANALYZER | 9030.40.90 | (1) |
+| 332 | TERMINAÇÃO SENSOR DE POTÊNCIA 40 MHZ | 9030.40.90 | (1) |
+| 333 | CARGA 50 OHMS 10 W DC - | 9030.89.10 | (1) |
+| 334 | ANALISADOR DE ESPECTRO | 9030.89.20 | (1) |
+| 335 | VNA 2 CONEXOES | 9030.89.20 | (1) |
+| 336 | PLUMBING ASSEMBLY, BIRD | 9030.90.20 | (1) |
+| 337 | STANDARD ELEMENTS | 9030.90.20 | (1) |
+| 338 | ACOPLADOR | 9030.90.90 | (1) |
+| 339 | ADAPTADOR AC SITE ANALYZER 15 VDC OUTPUT | 9030.90.90 | (1) |
+| 340 | ANEL VEDAÇÃO O-RING - BIRD | 9030.90.90 | (1) |
+| 341 | BOLSA P/ TESTADOR DE ANTENA | 9030.90.90 | (1) |
+| 342 | CALIBRATION KIT BIRD | 9030.90.90 | (1) |
+| 343 | COMBINADOR/DIVISOR | 9030.90.90 | (1) |
+| 344 | COMBINATION OPEN-SHORT LOAD | 9030.90.90 | (1) |
+| 345 | CONECTOR CALIBRAÇÃO DC | 9030.90.90 | (1) |
+| 346 | DC FEED-IN ELEMENT BIRD | 9030.90.90 | (1) |
+| 347 | DIRECTIONAL COUPLER ELEMENT | 9030.90.90 | (1) |
+| 348 | DPM ELEMENTS, 2 MHZ TO 2.7 GHZ (DPM-XX) | 9030.90.90 | (1) |
+| 349 | ELEMENTO CALIBRAÇÃO | 9030.90.90 | (1) |
+| 350 | ELEMENTO DIRECIONAL PADRÃO LINHA EIA | 9030.90.90 | (1) |
+| 351 | ELEMENTO SEÇÃO DE LINHA | 9030.90.90 | (1) |
+| 352 | FLANGED KIT TO RF POWER METER MODEL | 9030.90.90 | (1) |
+| 353 | FONTE SITE ANALYSER | 9030.90.90 | (1) |
+| 354 | GALVANÔMETRO WATTÍMETRO BIRD | 9030.90.90 | (1) |
+| 355 | KIT REPARO WATTÍMETRO | 9030.90.90 | (1) |
+| 356 | MEDIDOR POT RF - BIRD | 9030.90.90 | (1) |
+| 357 | MONITOR TRANSMISSOR POTÊNCIA | 9030.90.90 | (1) |
+| 358 | PASTILHA WATTÍMETRO | 9030.90.90 | (1) |
+| 359 | RIGID LINE | 9030.90.90 | (1) |
+| 360 | SEÇÃO LINHA 1 5/8 C/ SONDA P/ WATTÍMETRO | 9030.90.90 | (1) |
+| 361 | SENSOR POTÊNCIA 0,1 - 100W / 25 - 1000 MHZ | 9030.90.90 | (1) |
+| 362 | STANDARD ELEMENTS | 9030.90.90 | (1) |
+| 363 | TESTADOR DE ANTENAS | 9030.90.90 | (1) |
+| 364 | WATER CHAMBER P/ BIRD | 9030.90.90 | (1) |
+| 365 | INTERLOCK PARA TEMPERATURA | 9032.10.90 | (1) |
+| 366 | TERMOSTATO CONTROLE TEMPERATURA | 9032.10.90 | (1) |
+| 367 | PLACA / TAMPA | 7326.90.90 | (1) |
+| 368 | ADAPTADOR DIN F/ DIN F | 8544.42.00 | (1) |
+| 369 | CABO COAXIAL | 8544.42.00 | (1) |
+| 370 | CABO DADOS RS-232 DB9 - 3 M | 8544.42.00 | (1) |
+| 371 | CABO DE INTERFACE USB | 8544.42.00 | (1) |
+| 372 | CABO FORÇA PARA ADAPTADOR AC | 8544.42.00 | (1) |
+| 373 | CABO INTERNO BIRD 43 | 8544.42.00 | (1) |
+| 374 | CABO P/ TESTE | 8544.42.00 | (1) |
+| 375 | CALIBRATION COMBO DIN 7/16 F | 8544.42.00 | (1) |
+| 376 | CALIBRATION COMBO N F | 8544.42.00 | (1) |
+| 377 | CABO CALIBRAÇÃO DIN 7/16 M | 8544.42.00 | (1) |
+| 378 | KIT CALIBRAÇÃO TPM | 8544.42.00 | (1) |
+| 379 | BROADCAST POWER | 9030.33.90 | (1) |
+| 380 | KIT CONVERSÃO DO MODELO 43 PARA 43P | 9030.33.90 | (1) |
+| 381 | MEDIDOR POTÊNCIA | 9030.33.90 | (1) |
+| 382 | METER DISPLAY PANEL | 9030.33.90 | (1) |
+| 383 | MONITOR DE POTÊNCIA | 9030.33.90 | (1) |
+| 384 | MONITOR TRANSMISSOR POTÊNCIA | 9030.33.90 | (1) |
+| 385 | PAINEL MEDIDOR | 9030.33.90 | (1) |
+| 386 | PAINEL MOSTRADOR POTÊNCIA | 9030.33.90 | (1) |
+| 387 | SENSOR DE POTÊNCIA | 9030.33.90 | (1) |
+| 388 | SISTEMA AMPLIFICADOR TOPO DE TORRE (TTA) 792-824 MHZ | 9030.33.90 | (1) |
+| 389 | WATTÍMETRO BIRD | 9030.33.90 | (1) |
+| 390 | ACOPLADOR | 8543.70.99 | (1) |
+| 391 | SENSOR POTÊNCIA | 9030.33.19 | (1) |
+| 392 | CONDICIONADOR DE AR | 8415.10.11 | (1) |
+| 393 | CONDICIONADOR DE AR | 8415.20.10 | (1) |
+| 394 | CONDICIONADOR DE AR | 8415.20.90 | (1) |
+| 395 | CONDICIONADOR DE AR | 8415.82.10 | (1) |
+| 396 | CONDICIONADOR DE AR | 8415.82.90 | (1) |
+| 397 | CONDICIONADOR DE AR | 8415.90.90 | (1) |
+| 398 | CONDICIONADOR DE AR | 8415.90.10 | (1) |
+| 399 | PAINEL SOLAR | 8501.31.20 | (1) |
+| 400 | BATERIA AUTOMOTIVA | 8507.10.90 | (1) |
+| 401 | BATERIA AUTOMOTIVA | 8507.10.00 | (1) |
+| 402 | BATERIA AUTOMOTIVA | 8507.20.10 | (1) |
+| 403 | BATERIA AUTOMOTIVA | 8507.20.90 | (1) |
+| 404 | BATERIA AUTOMOTIVA | 8507.10.10 | (1) |
+| 405 | DÍODO ISOLADOR DE BATERIA | 8541.10.99 | (1) |
 
 (1) Produto não está enquadrado em uma NCM contemplada com isenção de PIS, Confins ou IPI, porém, conforme os incisos XIV e XV, do §12, do art. 8ºe incisos XI e XII, do art. 28, da Lei nº10.865, de 30 de abril de 2004, modificada pela Lei nº11.727, de 23 de junho de 2008, o produto é componente, parte ou peça de um veículo militar, simulador ou trator, estando, conforme a Cláusula Primeira do Convênio ICMS 95/12, enquadrado na NCM 8710.00.00.
 

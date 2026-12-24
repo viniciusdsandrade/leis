@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53042/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53042/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53042"
-sha256_texto: "5bd67a2862a6e8e474371affc63188a496fb576cf675a7713da2af0427187e4e"
+sha256_texto: "d8f9a42d1c7396810f820418aa8a89aa8f59cd13839a3e4cfe8fc48b1b9566d0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 18, de 5 de junho de 2014
@@ -43,4 +43,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>00.945.605/0001-55</p>  		</td>  		<td>  			<p>53.608.030/0001-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.206.827/0001-40</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  </table>
+| 00.945.605/0001-55 | 53.608.030/0001-41 |
+| --- | --- |
+| 61.206.827/0001-40 |  |

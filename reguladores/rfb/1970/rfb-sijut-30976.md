@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30976/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30976/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30976"
-sha256_texto: "dc91e639b74a114434ef9ca7b9cc04c749a2c7f3f6a6985f9cf073b36e9c9ac0"
+sha256_texto: "a9f7ecf20c6525fcd77855f7ee964bed60088e56c026d3ad289dd911fba3104e"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 209, de 30 de julho de 1970
@@ -47,4 +47,7 @@ Correlação dos artigos dos Regulamentos do Imposto de Renda:
 
 RIR 66 RIR 94 RIR 99 Art. 153 Art. 193 e § 2º Art. 247 Art. 191 Art. 396 Revogado
 
-<table>   <tbody><tr>    <td>    <p>RIR 66</p>    </td>    <td>     <p>RIR 94</p>    </td>    <td>    <p>RIR 99</p>    </td>    </tr>   <tr>    <td>     <p>Art. 153</p>    </td>    <td>    <p>Art. 193 e § 2<del>º</del></p>    </td>    <td>    <p>Art. 247</p>     </td>    </tr>   <tr>    <td>    <p>Art. 191</p>    </td>    <td>    <p>Art. 396</p>     </td>    <td>    <p>Revogado</p>    </td>    </tr>  </tbody></table>
+| RIR 66 | RIR 94 | RIR 99 |
+| --- | --- | --- |
+| Art. 153 | Art. 193 e § 2~~º~~ | Art. 247 |
+| Art. 191 | Art. 396 | Revogado |

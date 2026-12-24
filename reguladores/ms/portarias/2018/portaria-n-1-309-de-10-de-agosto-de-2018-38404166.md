@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>HLA Diagnóstico LTDA</p></td><td><p>CNPJ: 01.719.693/0001-30 CNES: 2711842</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| HLA Diagnóstico LTDA | CNPJ: 01.719.693/0001-30 CNES: 2711842 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>HLA Diagnóstico LTDA</p></td><td><p>CNPJ: 01.719.693/0001-30 CNES: 2711842</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| HLA Diagnóstico LTDA | CNPJ: 01.719.693/0001-30 CNES: 2711842 |
 
 **Art. 3º** A renovação de autorização e o recadastramento concedido por meio desta Portaria terá validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

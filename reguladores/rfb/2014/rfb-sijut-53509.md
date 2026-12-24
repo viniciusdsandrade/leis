@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53509/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53509/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53509"
-sha256_texto: "ccade82a5f453dbb5e8907a99ad638fe48023621cd96464381364a280dc6bfbd"
+sha256_texto: "ca14d2c7c6946d1bcc104c2d1d2ad7e457f5c1c282fe2fe8b47a4805ff105d39"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 15, de 24 de junho de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SÃO BERNARDO DO CAMPO, SP, no uso da
 
 **Art. 1º** - Autorizado o fornecimento de 19.680 (dezenove mil e seiscentos e oitenta) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9729-14, Tipo UÍSQUE, Cor AMARELO, para os produtos e quantidades a seguir especificados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO PRODUTO</p>  		</td>  		<td>  			<p>QUANT.</p>  			<p>CAIXAS</p>  		</td>  		<td>  			<p>QUANT.</p>  			<p>UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILLIAM  			LAWSON'S FINEST BLENDED WHISKY</p>  		</td>  		<td>  			<p>Caixa  			com 12 garrafas de 1 litro, 40 GL, idade até 4 anos</p>  		</td>  		<td>  			<p>1.640</p>  		</td>  		<td>  			<p>19.680</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT.<br>CAIXAS | QUANT.<br>UNIDADES |
+| --- | --- | --- | --- |
+| WILLIAM LAWSON'S FINEST BLENDED WHISKY | Caixa com 12 garrafas de 1 litro, 40 GL, idade até 4 anos | 1.640 | 19.680 |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

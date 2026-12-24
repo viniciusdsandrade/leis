@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42510/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42510/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42510"
-sha256_texto: "1fe66f628cf3e589f26abc712496fac167b1349a23b5f12599ff5457fc3e6281"
+sha256_texto: "cc11eaed84a47ebe2be66cb70bb588f0a520855da85746f19c026d66a32b4a0f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 27, de 31 de maio de 2013
@@ -45,4 +45,6 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>02.706.735/0001-60 </p>    </td>   </tr>   <tr>    <td>    <p>64.503.022/0001-57 </p>    </td>   </tr>  </table>
+02.706.735/0001-60
+
+64.503.022/0001-57

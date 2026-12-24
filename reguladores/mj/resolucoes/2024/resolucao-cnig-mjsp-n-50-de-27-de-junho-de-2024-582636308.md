@@ -123,27 +123,72 @@ Presidente do Conselho
 
 1\. FUNDAMENTO LEGAL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Resolução do CNIg: RESOLUÇÃO CNIG/MJSP Nº 50, DE 27 DE JUNHO DE 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Tipo de autorização:</p><p>( ) Residência (Art. 5º)</p><p>( ) Alteração de Prazo para indeterminado (Art. 7º)</p></td>     </tr>    </tbody>   </table>
+1. Resolução do CNIg: RESOLUÇÃO CNIG/MJSP Nº 50, DE 27 DE JUNHO DE 2024
+
+2. Tipo de autorização:
+
+( ) Residência (Art. 5º)
+
+( ) Alteração de Prazo para indeterminado (Art. 7º)
 
 2\. DADOS DO SOLICITANTE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>3. Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>4. Endereço</p></td>      <td rowspan="1" colspan="1"><p>5. Cidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6. UF</p></td>      <td rowspan="1" colspan="1"><p>7. CEP</p></td>      <td rowspan="1" colspan="1"><p>8. Telefone</p></td>      <td rowspan="1" colspan="1"><p>9. Correio eletrônico</p></td>      <td rowspan="1" colspan="1"><p>10. CNPJ/CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">3. Nome:</td></tr>
+<tr><td colspan="4">4. Endereço</td><td>5. Cidade</td></tr>
+<tr><td>6. UF</td><td>7. CEP</td><td>8. Telefone</td><td>9. Correio eletrônico</td><td>10. CNPJ/CPF</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 2.1. DADOS ESPECÍFICOS DA EMPRESA: (Se couber)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>11. Razão/Denominação Social:</p></td>      <td rowspan="1" colspan="1"><p>12. CNPJ:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>13. Objeto Social (resumo):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14. Data da constituição:</p></td>      <td rowspan="1" colspan="2"><p>15. Data da última alteração contratual:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>16. Pessoa(s) jurídica(s) estrangeira(s) associada(s): (Se couber)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>17. Relação das principais associadas, quando se tratar de Sociedade Anônima: (Se couber)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>18. Valor do investimento de capital estrangeiro: (Se couber)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>19. Data do último investimento: (Se couber)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>20. Data de registro no Banco Central do Brasil: (Se couber)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>21. Administrador (es) - Nome e cargo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>22. Número atual de empregados:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>22.1. Quantidade de brasileiros:</p></td>      <td rowspan="1" colspan="1"><p>22.2 Quantidade de imigrantes:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">11. Razão/Denominação Social:</td><td>12. CNPJ:</td></tr>
+<tr><td colspan="3">13. Objeto Social (resumo):</td></tr>
+<tr><td>14. Data da constituição:</td><td colspan="2">15. Data da última alteração contratual:</td></tr>
+<tr><td colspan="3">16. Pessoa(s) jurídica(s) estrangeira(s) associada(s): (Se couber)</td></tr>
+<tr><td colspan="3">17. Relação das principais associadas, quando se tratar de Sociedade Anônima: (Se couber)</td></tr>
+<tr><td colspan="3">18. Valor do investimento de capital estrangeiro: (Se couber)</td></tr>
+<tr><td colspan="3">19. Data do último investimento: (Se couber)</td></tr>
+<tr><td colspan="3">20. Data de registro no Banco Central do Brasil: (Se couber)</td></tr>
+<tr><td colspan="3">21. Administrador (es) - Nome e cargo:</td></tr>
+<tr><td colspan="3">22. Número atual de empregados:</td></tr>
+<tr><td colspan="2">22.1. Quantidade de brasileiros:</td><td>22.2 Quantidade de imigrantes:</td></tr>
+</table>
 
 3\. DADOS DO IMIGRANTE:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="11"><p>23. Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>24. Filiação</p><p>Pai:</p><p>Mãe:</p></td>      <td rowspan="1" colspan="5"><p>25. Correio eletrônico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26. Sexo</p></td>      <td rowspan="1" colspan="2"><p>27. Estado civil</p></td>      <td rowspan="1" colspan="4"><p>28. Data de nascimento</p></td>      <td rowspan="1" colspan="1"><p>29. CPF</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>30. Nacionalidade</p></td>      <td rowspan="1" colspan="9"><p>31. Documento de viagem - Validade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>32. Endereço Residencial</p></td>      <td rowspan="1" colspan="2"><p>33. Telefone</p></td>      <td rowspan="1" colspan="7"><p>34. Cidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>35. UF</p></td>      <td rowspan="1" colspan="9"><p>36. CEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>37. Função no Brasil</p></td>      <td rowspan="1" colspan="7"><p>38. Local de trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>39. Informar o valor da última remuneração recebida no exterior, convertido para a moeda nacional brasileira: R$: (Se couber)</p></td>      <td rowspan="1" colspan="6"><p>40. Informar a remuneração que o imigrante irá perceber no Brasil em reais R$:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>41. Situação migratória atual do imigrante</p><p>( ) Visitante; ( ) Portador de visto diplomático, oficial ou de cortesia; ( ) Portador de Visto temporário;</p><p>( ) Outra hipótese de Autorização de Residência; ( ) Em necessidade de regularização no País; ou</p><p>( ) Outra condição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="11"><p>42. RNM Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="11">23. Nome</td></tr>
+<tr><td colspan="6">24. Filiação<br>Pai:<br>Mãe:</td><td colspan="5">25. Correio eletrônico</td></tr>
+<tr><td>26. Sexo</td><td colspan="2">27. Estado civil</td><td colspan="4">28. Data de nascimento</td><td>29. CPF</td><td colspan="3"></td></tr>
+<tr><td colspan="2">30. Nacionalidade</td><td colspan="9">31. Documento de viagem - Validade</td></tr>
+<tr><td colspan="2">32. Endereço Residencial</td><td colspan="2">33. Telefone</td><td colspan="7">34. Cidade</td></tr>
+<tr><td colspan="2">35. UF</td><td colspan="9">36. CEP</td></tr>
+<tr><td colspan="4">37. Função no Brasil</td><td colspan="7">38. Local de trabalho</td></tr>
+<tr><td colspan="5">39. Informar o valor da última remuneração recebida no exterior, convertido para a moeda nacional brasileira: R$: (Se couber)</td><td colspan="6">40. Informar a remuneração que o imigrante irá perceber no Brasil em reais R$:</td></tr>
+<tr><td colspan="11">41. Situação migratória atual do imigrante<br>( ) Visitante; ( ) Portador de visto diplomático, oficial ou de cortesia; ( ) Portador de Visto temporário;<br>( ) Outra hipótese de Autorização de Residência; ( ) Em necessidade de regularização no País; ou<br>( ) Outra condição</td></tr>
+<tr><td colspan="11">42. RNM Nº</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4\. DADOS DA INSTITUIÇÃO DE ENSINO ONDE O IMIGRANTE CONCLUIU O CURSO:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>43. Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>44. Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>45. Cidade</p></td>      <td rowspan="1" colspan="1"><p>46. UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47. CEP</p></td>      <td rowspan="1" colspan="1"><p>48. Telefone</p></td>      <td rowspan="1" colspan="1"><p>49. Correio eletrônico</p></td>      <td rowspan="1" colspan="1"><p>50. CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">43. Nome</td></tr>
+<tr><td colspan="4">44. Endereço</td></tr>
+<tr><td colspan="3">45. Cidade</td><td>46. UF</td></tr>
+<tr><td>47. CEP</td><td>48. Telefone</td><td>49. Correio eletrônico</td><td>50. CNPJ</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 5\. DA JUSTIFICATIVA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>51. Justificativa da solicitação de autorização de residência do imigrante:</p><p></p></td>     </tr>    </tbody>   </table>
+51. Justificativa da solicitação de autorização de residência do imigrante:
 
 6\. DECLARAÇÃO GERAL DE RESPONSABILIDADE:
 
@@ -161,7 +206,11 @@ a
 
 7\. DADOS DO REPRESENTANTE LEGAL:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>53. Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54. CPF / CNPJ</p></td>      <td rowspan="1" colspan="1"><p>55. Correio eletrônico</p></td>      <td rowspan="1" colspan="1"><p>56. Telefone</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">53. Nome</td></tr>
+<tr><td>54. CPF / CNPJ</td><td>55. Correio eletrônico</td><td>56. Telefone</td></tr>
+</table>
 
 8\. TERMO DE RESPONSABILIDADE:
 

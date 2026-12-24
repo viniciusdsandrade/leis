@@ -35,7 +35,9 @@ Considerando a solicitação de redistribuição da cota anual para cadastro de 
 
 **Art. 1º** Fica redistribuída a cota anual para cadastro de novos doadores voluntários de medula óssea do Estado de Alagoas na forma do quadro a seguir:
 
-<table><tr></tr><tr><td><p>Resolução</p><p>CIB/AL</p></td><td><p>Município/UF</p></td><td><p>Gestão</p></td><td><p>Laboratório</p></td><td><p>Número de Cadastros de DVMO/ano</p></td></tr><tr><td><p>Nº 12/2018</p></td><td><p>Maceió/AL</p></td><td><p>Municipal</p></td><td><p>Histocon</p><p>CNES: 7884672</p></td><td><p>10.823</p></td></tr></table>
+| Resolução<br>CIB/AL | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 12/2018 | Maceió/AL | Municipal | Histocon<br>CNES: 7884672 | 10.823 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

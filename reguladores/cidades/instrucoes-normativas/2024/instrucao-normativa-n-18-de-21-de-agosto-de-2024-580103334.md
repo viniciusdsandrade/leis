@@ -39,7 +39,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.1 Por Regiões Geográficas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>Orçamento Oneroso*</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Descontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>10.754.977</p></td>      <td rowspan="1" colspan="1"><p>528.408</p></td>      <td rowspan="1" colspan="1"><p>1.025.511</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>21.575.519</p></td>      <td rowspan="1" colspan="1"><p>395.511</p></td>      <td rowspan="1" colspan="1"><p>3.774.489</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>59.469.504</p></td>      <td rowspan="1" colspan="1"><p>153.427</p></td>      <td rowspan="1" colspan="1"><p>3.350.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>22.000.000</p></td>      <td rowspan="1" colspan="1"><p>129.141</p></td>      <td rowspan="1" colspan="1"><p>1.400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>12.500.000</p></td>      <td rowspan="1" colspan="1"><p>93.513</p></td>      <td rowspan="1" colspan="1"><p>1.450.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>126.300.000</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>      <td rowspan="1" colspan="1"><p>11.000.000</p></td>     </tr>    </tbody>   </table>
+| Região Geográfica | Orçamento Oneroso\* | Pró-Moradia | Descontos |
+| --- | --- | --- | --- |
+| Norte | 10.754.977 | 528.408 | 1.025.511 |
+| Nordeste | 21.575.519 | 395.511 | 3.774.489 |
+| Sudeste | 59.469.504 | 153.427 | 3.350.000 |
+| Sul | 22.000.000 | 129.141 | 1.400.000 |
+| Centro-Oeste | 12.500.000 | 93.513 | 1.450.000 |
+| TOTAL | 126.300.000 | 1.300.000 | 11.000.000 |
 
 \*Programas: Apoio à Produção de Habitações, Carta de Crédito Individual, Carta de Crédito Associativo e Pró-Cotista.
 
@@ -51,7 +58,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.2 Por programas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Orçamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>71.200.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>49.300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>5.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>127.600.000</p></td>     </tr>    </tbody>   </table>
+| Programa | Orçamento |
+| --- | --- |
+| Apoio à Produção de Habitações | 71.200.000 |
+| Carta de Crédito Individual | 49.300.000 |
+| Carta de Crédito Associativo | 300.000 |
+| Pró-Cotista | 5.500.000 |
+| Pró-Moradia | 1.300.000 |
+| TOTAL | 127.600.000 |
 
 " (NR)
 
@@ -63,7 +77,9 @@ Unidades Habitacionais (UH) financiadas/Famílias Atendidas e Postos de Emprego 
 
 (quantidade)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UH financiadas/Famílias atendidas (1) (2)</p></td>      <td rowspan="1" colspan="1"><p>639.984</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Postos de emprego gerados (1)</p></td>      <td rowspan="1" colspan="1"><p>2.947.560</p></td>     </tr>    </tbody>   </table>
+| UH financiadas/Famílias atendidas (1) (2) | 639.984 |
+| --- | --- |
+| Postos de emprego gerados (1) | 2.947.560 |
 
 ............................................................................................." (NR)
 

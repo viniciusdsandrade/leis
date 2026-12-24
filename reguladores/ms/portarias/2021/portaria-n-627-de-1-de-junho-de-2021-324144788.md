@@ -37,9 +37,21 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I -Nº do SNT: 2 12 11 ES 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - denominação: Hospital Evangélico de Vila Velha / Associação Evangélica Beneficente Espirito Santense</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 28.127.926/0001-61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2494442</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - endereço: Rua Vênus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.</p></td>     </tr>    </tbody>   </table>
+I -Nº do SNT: 2 12 11 ES 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT: 1 12 11 ES 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - responsável técnico: Diogo de Carvalho Leal, ortopedista e traumatologista, CRM 12739 - ES;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Bruno Barreira Campagnoli, ortopedista e traumatologista, CRM 7402 - ES.</p></td>     </tr>    </tbody>   </table>
+II - denominação: Hospital Evangélico de Vila Velha / Associação Evangélica Beneficente Espirito Santense
+
+III - CNPJ: 28.127.926/0001-61
+
+IV - CNES: 2494442
+
+V - endereço: Rua Vênus, S/N, Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.
+
+I - Nº do SNT: 1 12 11 ES 04
+
+II - responsável técnico: Diogo de Carvalho Leal, ortopedista e traumatologista, CRM 12739 - ES;
+
+III - membro: Bruno Barreira Campagnoli, ortopedista e traumatologista, CRM 7402 - ES.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

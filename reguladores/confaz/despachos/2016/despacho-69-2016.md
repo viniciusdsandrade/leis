@@ -29,19 +29,29 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LJ Sistemas Ltda</p> </td> <td> <p>05.679.193/0001-72</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0342016, nome: SIGECF, versão: 1.8.0, código MD5: 6A9219A39927F56D1C9A41489C5D5811</p> <p>*SIGECF</p> </td> </tr><tr><td> <p>Millennium Network Ltda</p> </td> <td> <p>73.831.265/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0362016, nome: Storemanager, versão: M16, código MD5:</p> <p>D0EFEC664DCC31F0F476E318C6B5936F *BINBROWSER</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LJ Sistemas Ltda | 05.679.193/0001-72 | Laudo de Análise Funcional PAF-ECF número: POL0342016, nome: SIGECF, versão: 1.8.0, código MD5: 6A9219A39927F56D1C9A41489C5D5811<br>\*SIGECF |
+| Millennium Network Ltda | 73.831.265/0001-05 | Laudo de Análise Funcional PAF-ECF número: POL0362016, nome: Storemanager, versão: M16, código MD5:<br>D0EFEC664DCC31F0F476E318C6B5936F \*BINBROWSER |
 
 2\. Fundação Visconde De Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>M I M DE ARAUJO SERVIÇOS DE INFORMÁTICA ME</p> <p> </p> </td> <td> <p>06.933.476/0001-61</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0172016, nome: CHECK_PAF, versão: 6.0, código MD5:</p> <p>E94F64D4CF434C0349DF95ACA6EAF730</p> <p>CaixaFacil</p> </td> </tr><tr><td> <p>CASTRO &amp; CRUZ TDA</p> </td> <td> <p>05.772.502/0001-54</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0152016, nome: INFOPDV, versão: 2015.0.0, código MD5: 21392a54c6881db4bee46fb2d4c4852f</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| M I M DE ARAUJO SERVIÇOS DE INFORMÁTICA ME | 06.933.476/0001-61 | Laudo de Análise Funcional PAF-ECF número: FVC0172016, nome: CHECK\_PAF, versão: 6.0, código MD5:<br>E94F64D4CF434C0349DF95ACA6EAF730<br>CaixaFacil |
+| CASTRO &amp; CRUZ TDA | 05.772.502/0001-54 | Laudo de Análise Funcional PAF-ECF número: FVC0152016, nome: INFOPDV, versão: 2015.0.0, código MD5: 21392a54c6881db4bee46fb2d4c4852f |
 
 3\. Instituto Federal de Educação Ciência e Tecnologia – IPB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Infonext Sistemas de Informática LTDA.</p> </td> <td> <p>08.661.663/0001-69</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: IPB0012016, nome: Orion, versão:  3.0, código MD5:</p> <p>7738C3023CAC0BDF5E8702AF6B899759</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Infonext Sistemas de Informática LTDA. | 08.661.663/0001-69 | Laudo de Análise Funcional PAF-ECF número: IPB0012016, nome: Orion, versão: 3.0, código MD5:<br>7738C3023CAC0BDF5E8702AF6B899759 |
 
 4\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> ALDUS INFORMÁTICA LTDA</p> </td> <td> <p> 04.632.696/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0092016, nome:</p> <p> GENIOPAF, versão: 16, código MD5:</p> <p> 44b6af9738c85b2049aebc18c1373320</p> <p>GenioPaf</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALDUS INFORMÁTICA LTDA | 04.632.696/0001-20 | Laudo de Análise Funcional PAF-ECF número: UNS0092016, nome:<br>GENIOPAF, versão: 16, código MD5:<br>44b6af9738c85b2049aebc18c1373320<br>GenioPaf |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

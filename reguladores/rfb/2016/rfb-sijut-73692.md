@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73692/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73692/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73692"
-sha256_texto: "db27736059dea5ac179335c88b32d18578173130547cb984895f844a872d32a7"
+sha256_texto: "79e7a9f15f659269a1acc358c3b4570d3def29032e40a727b34f97673babc742"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 21, de 6 de maio de 2016
@@ -27,7 +27,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ/SP, no uso das atribuições
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  		<td>  			<p>Unidades</p>  		</td>  		<td>  			<p>Caixas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodca  			Absolut</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de vodca, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>198.720</p>  		</td>  		<td>  			<p>16.560</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodca  			Absolut</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de vodca, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>108.000</p>  		</td>  		<td>  			<p>9.000</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ballantines  			Finest</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>292.848</p>  		</td>  		<td>  			<p>24.404</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ballantines  			Finest</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>100.848</p>  		</td>  		<td>  			<p>8.404</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ballantines  			12YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1.000 ml de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>36.012</p>  		</td>  		<td>  			<p>3.001</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ballantines  			12YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>18.012</p>  		</td>  		<td>  			<p>1.501</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chivas  			Regal 12YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>123.144</p>  		</td>  		<td>  			<p>10.262</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Chivas  			Regal 12YO</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 750 ml de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>54.024</p>  		</td>  		<td>  			<p>4.502</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Whiskey  			Jameson</p>  		</td>  		<td>  			<p>Caixas  			com 6 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>12.390</p>  		</td>  		<td>  			<p>2.065</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Whiskey  			Jameson</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 1 litro de uísque, de graduação  			alcoólica de 40%</p>  		</td>  		<td>  			<p>6.600</p>  		</td>  		<td>  			<p>550</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do produto | Unidades | Caixas |
+| --- | --- | --- | --- |
+| Vodca Absolut | Caixas com 12 garrafas de 1 litro de vodca, de graduação alcoólica de 40% | 198.720 | 16.560 |
+| Vodca Absolut | Caixas com 12 garrafas de 750 ml de vodca, de graduação alcoólica de 40% | 108.000 | 9.000 |
+| Ballantines Finest | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 292.848 | 24.404 |
+| Ballantines Finest | Caixas com 12 garrafas de 750 ml de uísque, de graduação alcoólica de 40% | 100.848 | 8.404 |
+| Ballantines 12YO | Caixas com 12 garrafas de 1.000 ml de uísque, de graduação alcoólica de 40% | 36.012 | 3.001 |
+| Ballantines 12YO | Caixas com 12 garrafas de 750 ml de uísque, de graduação alcoólica de 40% | 18.012 | 1.501 |
+| Chivas Regal 12YO | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 123.144 | 10.262 |
+| Chivas Regal 12YO | Caixas com 12 garrafas de 750 ml de uísque, de graduação alcoólica de 40% | 54.024 | 4.502 |
+| Whiskey Jameson | Caixas com 6 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 12.390 | 2.065 |
+| Whiskey Jameson | Caixas com 12 garrafas de 1 litro de uísque, de graduação alcoólica de 40% | 6.600 | 550 |
 
 **Artigo 2º** – O importador terá o prazo de quinze dias, contados da publicação deste Ato Declaratório Executivo, para efetuar o pagamento dos selos e retirá-los nesta Delegacia da Receita Federal do Brasil.
 

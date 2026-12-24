@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52341/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52341/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52341"
-sha256_texto: "f1fcb13da6e68ee06a086efb4dff74fd9d79771f18c9c5c4f847610c71b21160"
+sha256_texto: "828383cf9eb83c062bcac0e1c8b549c79e4d1cee490333ebe9cc92ea933246ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 3, de 8 de maio de 2014
@@ -43,4 +43,17 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação das pessoas jurídicas excluídas
 
-<table>   <tr>    <td colspan="3">    <p>CNPJ</p>    </td>   </tr>   <tr>    <td>    <p>00.874.383/0001-27</p>    </td>    <td>    <p>02.595.982/0001-37</p>    </td>    <td>    <p>02.649.563/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>03.296.094/0001-86</p>    </td>    <td>    <p>04.875.673/0001-46</p>    </td>    <td>    <p>07.200.850/0001-82</p>    </td>   </tr>   <tr>    <td>    <p>07.201.361/0001-45</p>    </td>    <td>    <p>07.222.029/0001-67</p>    </td>    <td>    <p>07.258.502/0001-66</p>    </td>   </tr>   <tr>    <td>    <p>07.273.782/0001-81</p>    </td>    <td>    <p>07.276.397/0001-98</p>    </td>    <td>    <p>07.391.485/0001-30</p>    </td>   </tr>   <tr>    <td>    <p>07.786.916/0001-68</p>    </td>    <td>    <p>09.529.140/0001-26</p>    </td>    <td>    <p>11.659.893/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>11.773.314/0001-43</p>    </td>    <td>    <p>12.343.794/0001-75</p>    </td>    <td>    <p>23.453.855/0001-73</p>    </td>   </tr>   <tr>    <td>    <p>23.487.846/0001-01</p>    </td>    <td>    <p>35.002.120/0001-02</p>    </td>    <td>    <p>35.030.188/0001-03</p>    </td>   </tr>   <tr>    <td>    <p>35.221.944/0001-73</p>    </td>    <td>    <p>35.229.640/0001-52</p>    </td>    <td>    <p>35.240.498/0001-44</p>    </td>   </tr>   <tr>    <td>    <p>35.249.226/0001-05</p>    </td>    <td>    <p>41.428.889/0001-90</p>    </td>    <td>    <p>63.542.575/0001-56</p>    </td>   </tr>   <tr>    <td>    <p>63.547.251/0001-00</p>    </td>    <td>    <p>72.347.198/0001-95</p>    </td>    <td>    <p>73.879.926/0001-72</p>    </td>   </tr>   <tr>    <td>    <p>73.949.158/0001-86</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="3">CNPJ</td></tr>
+<tr><td>00.874.383/0001-27</td><td>02.595.982/0001-37</td><td>02.649.563/0001-30</td></tr>
+<tr><td>03.296.094/0001-86</td><td>04.875.673/0001-46</td><td>07.200.850/0001-82</td></tr>
+<tr><td>07.201.361/0001-45</td><td>07.222.029/0001-67</td><td>07.258.502/0001-66</td></tr>
+<tr><td>07.273.782/0001-81</td><td>07.276.397/0001-98</td><td>07.391.485/0001-30</td></tr>
+<tr><td>07.786.916/0001-68</td><td>09.529.140/0001-26</td><td>11.659.893/0001-06</td></tr>
+<tr><td>11.773.314/0001-43</td><td>12.343.794/0001-75</td><td>23.453.855/0001-73</td></tr>
+<tr><td>23.487.846/0001-01</td><td>35.002.120/0001-02</td><td>35.030.188/0001-03</td></tr>
+<tr><td>35.221.944/0001-73</td><td>35.229.640/0001-52</td><td>35.240.498/0001-44</td></tr>
+<tr><td>35.249.226/0001-05</td><td>41.428.889/0001-90</td><td>63.542.575/0001-56</td></tr>
+<tr><td>63.547.251/0001-00</td><td>72.347.198/0001-95</td><td>73.879.926/0001-72</td></tr>
+<tr><td>73.949.158/0001-86</td><td></td><td></td></tr>
+</table>

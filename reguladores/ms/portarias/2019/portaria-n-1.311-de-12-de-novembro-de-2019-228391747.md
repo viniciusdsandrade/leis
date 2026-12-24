@@ -35,7 +35,23 @@ RIM: 24.08
 
 BAHIA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 00 BA 03</p></td></tr><tr><td><p>XXII - membro: Rogério da Hora Passos, nefrologista, CRM 14481;</p></td></tr><tr><td><p>XXIII - membro: Luis Filipe Miranda Rebelo Conceição, nefrologista, CRM 24557;</p></td></tr><tr><td><p>XXIV - membro: Maurício Brito Teixeira, nefrologista, CRM 18956;</p></td></tr><tr><td><p>XXV - membro: Fábio Ricardo Dantas Dutra, nefrologista, CRM 14116;</p></td></tr><tr><td><p>XXVI - membro: Marcelo Augusto Duarte Silveira, nefrologista, CRM 23836;</p></td></tr><tr><td><p>XXVII - membro: Carolina Sá Nascimento, nefrologista, CRM 23544;</p></td></tr><tr><td><p>XXVIII - membro: Sérgio Pinto de Souza, nefrologista, CRM 14085;</p></td></tr><tr><td><p>XXIX - membro: Ezequiel Fabiane Sapnholi, urologista, CRM 22954.</p></td></tr></table>
+Nº do SNT 1 01 00 BA 03
+
+XXII - membro: Rogério da Hora Passos, nefrologista, CRM 14481;
+
+XXIII - membro: Luis Filipe Miranda Rebelo Conceição, nefrologista, CRM 24557;
+
+XXIV - membro: Maurício Brito Teixeira, nefrologista, CRM 18956;
+
+XXV - membro: Fábio Ricardo Dantas Dutra, nefrologista, CRM 14116;
+
+XXVI - membro: Marcelo Augusto Duarte Silveira, nefrologista, CRM 23836;
+
+XXVII - membro: Carolina Sá Nascimento, nefrologista, CRM 23544;
+
+XXVIII - membro: Sérgio Pinto de Souza, nefrologista, CRM 14085;
+
+XXIX - membro: Ezequiel Fabiane Sapnholi, urologista, CRM 22954.
 
 **Art. 2º** Fica incluída na equipe de transplante habilitada no art. 12 da Portaria nº 1.261/SAS/MS, de 9 de agosto de 2018, publicada no Diário Oficial da União nº 154, de 10 de agosto de 2018, Seção 1, páginas 119 e 120, o membro a seguir:
 
@@ -43,7 +59,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PIAUÍ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 16 PI 02</p></td></tr><tr><td><p>IV - membro: Natália de Sampaio Brandão, oftalmologista, CRM 5582.</p></td></tr></table>
+Nº do SNT 1 11 16 PI 02
+
+IV - membro: Natália de Sampaio Brandão, oftalmologista, CRM 5582.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada no art. 12, da Portaria nº 1.790/SAS/MS, de 24 de dezembro de 2017, publicada no Diário Oficial da União nº 226, de 27 de novembro de 2017, Seção 1, páginas 117 e 118, os membros a seguir:
 
@@ -55,7 +73,13 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 21 15 SP 39</p></td></tr><tr><td><p>XII - membro: Alexandre Almeida Candolo, hematologista e hemoterapeuta, CRM 134732;</p></td></tr><tr><td><p>XIII - membro: Cintia Delbem Albino, hematologista e hemoterapeuta, CRM 161571;</p></td></tr><tr><td><p>XIV - membro: Laila Rigolin Fortunato, hematologista e hemoterapeuta pediátrica, CRM 177959.</p></td></tr></table>
+Nº do SNT 1 21 15 SP 39
+
+XII - membro: Alexandre Almeida Candolo, hematologista e hemoterapeuta, CRM 134732;
+
+XIII - membro: Cintia Delbem Albino, hematologista e hemoterapeuta, CRM 161571;
+
+XIV - membro: Laila Rigolin Fortunato, hematologista e hemoterapeuta pediátrica, CRM 177959.
 
 **Art. 4º** Fica incluída na equipe de transplante habilitada no art. 11 da Portaria nº 512/SAS/MS, de 3 de maio de 2018, publicada no Diário Oficial da União nº 92, de 15 de maio de 2018, Seção 1, páginas 39 e 41, o membro a seguir:
 
@@ -63,7 +87,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 99 SP 31</p></td></tr><tr><td><p>IV - membro: Thaís Shiota Tanaka Chela, oftalmologista, CRM 135673.</p></td></tr></table>
+Nº do SNT 1 11 99 SP 31
+
+IV - membro: Thaís Shiota Tanaka Chela, oftalmologista, CRM 135673.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

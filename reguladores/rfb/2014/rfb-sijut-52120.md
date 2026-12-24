@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52120/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52120/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52120"
-sha256_texto: "796c3ad3df9c6bda8bc50c126fce6170a3818b41635e04740c6c51b34344f886"
+sha256_texto: "d2a979485fba87458407f43572f81404ef2f6c0de0ee46918ea31638315a5a04"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/DIV nº 14, de 23 de abril de 2014
@@ -27,7 +27,14 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 2º** A referida empresa exerce a atividade de engarrafadora de aguardente de cana, do código 22.08.40.00 da TIPI, das marcas comercias, tipos e capacidades dos recipientes relacionados abaixo:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>TIPO DO RECIPIENTE</p>    </td>    <td>    <p>CAPACIDADE DO RECIPIENTE (ml)</p>    </td>   </tr>   <tr>    <td>    <p>Vale da Canastra Prata</p>    </td>    <td>    <p>Não Retornável</p>    </td>    <td>    <p>670, 700 e 720</p>    </td>   </tr>   <tr>    <td>    <p>Vale da Canastra Ouro</p>    </td>    <td>    <p>Não Retornável</p>    </td>    <td>    <p>670, 700 e 720</p>    </td>   </tr>   <tr>    <td>    <p>Show de Bola Prata</p>    </td>    <td>    <p>Não Retornável</p>    </td>    <td>    <p>670, 700 e 720</p>    </td>   </tr>   <tr>    <td>    <p>Show de Bola Ouro</p>    </td>    <td>    <p>Não Retornável</p>    </td>    <td>    <p>670, 700 e 720</p>    </td>   </tr>   <tr>    <td>    <p>Savana Prata</p>    </td>    <td>    <p>Não Retornável</p>    </td>    <td>    <p>670, 700 e 720</p>    </td>   </tr>   <tr>    <td>    <p>Savana Ouro</p>    </td>    <td>    <p>Não Retornável</p>    </td>    <td>    <p>670, 700 e 720</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | TIPO DO RECIPIENTE | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- | --- |
+| Vale da Canastra Prata | Não Retornável | 670, 700 e 720 |
+| Vale da Canastra Ouro | Não Retornável | 670, 700 e 720 |
+| Show de Bola Prata | Não Retornável | 670, 700 e 720 |
+| Show de Bola Ouro | Não Retornável | 670, 700 e 720 |
+| Savana Prata | Não Retornável | 670, 700 e 720 |
+| Savana Ouro | Não Retornável | 670, 700 e 720 |
 
 **Art. 3º** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB Nº 1.432, de 26 de dezembro de 2013, com as respectivas alterações supervenientes, sob pena de suspensão ou cancelamento desta inscrição.
 

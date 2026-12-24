@@ -23,10 +23,21 @@ I - Homologar o Resultado Final do Processo Seletivo Simplificado destinado à C
 
 Curso/Disciplina: Direito - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220370</p></td>      <td rowspan="1" colspan="1"><p>LAURA PIMENTA KRAUSE</p></td>      <td rowspan="1" colspan="1"><p>70,42</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220320</p></td>      <td rowspan="1" colspan="1"><p>EDYVAR DE MATTOS GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>60,30</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220357</p></td>      <td rowspan="1" colspan="1"><p>LÉCIO SILVA MACHADO</p></td>      <td rowspan="1" colspan="1"><p>55,82</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220331</p></td>      <td rowspan="1" colspan="1"><p>PHILIPPE VIEIRA AFONSO</p></td>      <td rowspan="1" colspan="1"><p>54,30</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 220370 | LAURA PIMENTA KRAUSE | 70,42 | 1º |
+| 220320 | EDYVAR DE MATTOS GUIMARÃES | 60,30 | 2º |
+| 220357 | LÉCIO SILVA MACHADO | 55,82 | 3º |
+| 220331 | PHILIPPE VIEIRA AFONSO | 54,30 | 4º |
 
 Curso/Disciplina: Engenharia de Produção - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220343</p></td>      <td rowspan="1" colspan="1"><p>GELSON JUNIOR DONATTI SCHIMITH BERGER</p></td>      <td rowspan="1" colspan="1"><p>70,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220312</p></td>      <td rowspan="1" colspan="1"><p>THIARA CEZANA GOMES</p></td>      <td rowspan="1" colspan="1"><p>69,98</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220345</p></td>      <td rowspan="1" colspan="1"><p>RÔMULO HENRIQUE GOMES DE JESUS</p></td>      <td rowspan="1" colspan="1"><p>69,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220338</p></td>      <td rowspan="1" colspan="1"><p>REGINALDO CARREIRO SANTOS</p></td>      <td rowspan="1" colspan="1"><p>65,82</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>220347</p></td>      <td rowspan="1" colspan="1"><p>JÚLIA FERNANDES SANT'ANA</p></td>      <td rowspan="1" colspan="1"><p>64,62</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 220343 | GELSON JUNIOR DONATTI SCHIMITH BERGER | 70,60 | 1º |
+| 220312 | THIARA CEZANA GOMES | 69,98 | 2º |
+| 220345 | RÔMULO HENRIQUE GOMES DE JESUS | 69,70 | 3º |
+| 220338 | REGINALDO CARREIRO SANTOS | 65,82 | 4º |
+| 220347 | JÚLIA FERNANDES SANT'ANA | 64,62 | 5º |
 
 GIBSON DALL'ORTO MUNIZ DA SILVA

@@ -73,4 +73,21 @@ RAUL JUNGMANN
 
 FORMULÁRIO DE PROGRAMAÇÃO TRIMESTRAL DE DIÁRIAS E PASSAGENS
 
-<table><tr></tr><tr><td><p>Formulário para Indicação da Programação de Viagens Oficiais</p></td></tr><tr><td><p>Unidade Administrativa</p></td><td><p></p></td></tr><tr><td><p>Ordem de prioridade da viagem na unidade (de 1 a N)</p></td><td><p></p></td></tr><tr><td><p>Nome da atividade</p></td><td><p></p></td></tr><tr><td><p>Objetivos</p></td><td><p></p></td></tr><tr><td><p>Local da atividade</p></td><td><p></p></td></tr><tr><td><p>Início</p></td><td><p></p></td></tr><tr><td><p>Término</p></td><td><p></p></td></tr><tr><td><p>Destino (CIDADE/UF/PAIS)</p></td><td><p></p></td></tr><tr><td><p>N º de participantes</p></td><td><p></p></td></tr><tr><td><p>Estimativa de custos</p></td><td><p>Quantidade de diárias</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Valor em diárias</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Valor em passagens</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Soma</p></td><td><p></p></td></tr><tr><td><p>Justificativa do interesse institucional</p></td><td><p></p></td></tr><tr><td><p>Justificativa para a indicação do servidor/militar</p></td><td><p></p></td></tr><tr><td><p>Apoio oferecido no destino (transporte, pousada, alimentação etc.)</p></td><td><p></p></td></tr></table>
+| Formulário para Indicação da Programação de Viagens Oficiais |  |
+| --- | --- |
+| Unidade Administrativa |  |
+| Ordem de prioridade da viagem na unidade (de 1 a N) |  |
+| Nome da atividade |  |
+| Objetivos |  |
+| Local da atividade |  |
+| Início |  |
+| Término |  |
+| Destino (CIDADE/UF/PAIS) |  |
+| N º de participantes |  |
+| Estimativa de custos | Quantidade de diárias |
+|  | Valor em diárias |
+|  | Valor em passagens |
+|  | Soma |
+| Justificativa do interesse institucional |  |
+| Justificativa para a indicação do servidor/militar |  |
+| Apoio oferecido no destino (transporte, pousada, alimentação etc.) |  |

@@ -29,7 +29,10 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      59     </p>    </td>    <td>     <p>      BCP S/A     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      SP, AM, AP, MA, PA e RR     </p>    </td>   </tr><tr><td>     <p>      110     </p>    </td>    <td>     <p>      TELECOM SOUTH AMÉRICA S/A     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo território nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 59 | BCP S/A | São Paulo - SP | SP, AM, AP, MA, PA e RR |
+| 110 | TELECOM SOUTH AMÉRICA S/A | São Paulo - SP | Todo território nacional<br>(STFC Local, LDN e LDI) |
 
 ”.
 
@@ -37,7 +40,11 @@ C O N V Ê N I O
 
 “
 
-<table><tr><td>     <p>      132     </p>    </td>    <td>     <p>      TELECOMUNICAÇÕES DOLLARPHONE DO BRASIL LTDA     </p>    </td>    <td>     <p>      Rio de Janeiro     </p>    </td>    <td>     <p>      Todo território nacional     </p>     <p>      (STFC)     </p>    </td>   </tr><tr><td>     <p>      133     </p>    </td>    <td>     <p>      HELLO BRAZIL TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      São Paulo     </p>    </td>    <td>     <p>      Todo território nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      134     </p>    </td>    <td>     <p>      STELLAR S/A     </p>    </td>    <td>     <p>      São Paulo     </p>    </td>    <td>     <p>      Todo território nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      135     </p>    </td>    <td>     <p>      CAMBRIDGE TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      São Paulo     </p>    </td>    <td>     <p>      Todo território nacional     </p>     <p>      (STFC Local, LDN e LDI)     </p>    </td>   </tr></table>
+| 132 | TELECOMUNICAÇÕES DOLLARPHONE DO BRASIL LTDA | Rio de Janeiro | Todo território nacional<br>(STFC) |
+| --- | --- | --- | --- |
+| 133 | HELLO BRAZIL TELECOMUNICAÇÕES LTDA | São Paulo | Todo território nacional<br>(STFC Local, LDN e LDI) |
+| 134 | STELLAR S/A | São Paulo | Todo território nacional<br>(STFC Local, LDN e LDI) |
+| 135 | CAMBRIDGE TELECOMUNICAÇÕES LTDA | São Paulo | Todo território nacional<br>(STFC Local, LDN e LDI) |
 
 ”.
 

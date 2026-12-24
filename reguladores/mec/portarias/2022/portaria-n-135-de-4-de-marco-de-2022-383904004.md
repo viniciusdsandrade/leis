@@ -31,4 +31,11 @@ MILTON RIBEIRO
 
 DO MEC PARA O IFB
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p><strong>CÓDIGO DO ÓRGÃO: 26428 - IFB</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO SIAPE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CARGO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CLASSE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>QUANTIDADE</strong></p></td>      <td rowspan="1" colspan="2"><p><strong>CÓDIGO DE VAGA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>INICIAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>FINAL</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>701058</p></td>      <td rowspan="1" colspan="1"><p>Pedagogo-Área</p></td>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0983418</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>TOTAL DISTRIBUÍDO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>1</strong></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6"><strong>CÓDIGO DO ÓRGÃO: 26428 - IFB</strong></td></tr>
+<tr><td><strong>CÓDIGO SIAPE</strong></td><td><strong>CARGO</strong></td><td><strong>CLASSE</strong></td><td><strong>QUANTIDADE</strong></td><td colspan="2"><strong>CÓDIGO DE VAGA</strong></td></tr>
+<tr><td></td><td></td><td></td><td></td><td><strong>INICIAL</strong></td><td><strong>FINAL</strong></td></tr>
+<tr><td>701058</td><td>Pedagogo-Área</td><td>E</td><td>1</td><td>0983418</td><td>-</td></tr>
+<tr><td colspan="3"><strong>TOTAL DISTRIBUÍDO</strong></td><td><strong>1</strong></td><td colspan="2"></td></tr>
+</table>

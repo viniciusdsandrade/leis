@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 01 SC 05</p></td></tr><tr><td><p>IX - membro: Gabriel de Almeida Ferreira, oftalmologista, CRM 25614.</p></td></tr></table>
+Nº do SNT 1 11 01 SC 05
+
+IX - membro: Gabriel de Almeida Ferreira, oftalmologista, CRM 25614.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 7° da Portaria nº 358/SAS/MS, de 27 de março de 2018, publicada no Diário Oficial da União nº 63, de 3 de abril de 2018, Seção 1, página 52, o membro a seguir:
 
@@ -43,7 +45,9 @@ RIM: 24.08
 
 ACRE
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 10 AC 01</p></td></tr><tr><td><p>VII - membro: Felipe Carlos de Souza Oliveira, urologista, CRM 52975885.</p></td></tr></table>
+Nº do SNT 1 01 10 AC 01
+
+VII - membro: Felipe Carlos de Souza Oliveira, urologista, CRM 52975885.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 11 da Portaria nº 1.261/SAS/MS, de 9 de agosto de 2018, publicada no Diário Oficial da União nº 154, de 10 de agosto de 2018, Seção 1, página 120, o membro a seguir:
 
@@ -51,7 +55,9 @@ RIM: 24.08
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 14 MS 01</p></td></tr><tr><td><p>XI - membro: Gustavo Vieira Dutra, urologista, CRM 6750.</p></td></tr></table>
+Nº do SNT 1 01 14 MS 01
+
+XI - membro: Gustavo Vieira Dutra, urologista, CRM 6750.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

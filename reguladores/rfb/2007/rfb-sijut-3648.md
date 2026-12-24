@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3648/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3648/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3648"
-sha256_texto: "e5897aea113879c563a4a7a0179f046fae710a38d2635f69450b6eafdd4450c8"
+sha256_texto: "67916e6777450a0ccd2b4922a78af052afb5508b0064065ebc193448e298495d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 11, de 2 de fevereiro de 2007
@@ -27,7 +27,11 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO TRIBUTÁRIA e a COORDENADORA-GERAL DE ADM
 
 Data de Apresentação Declarações, Demonstrativos e Documentos Período de Apuração De Interesse Principal das Pessoas Físicas Diário Declaração Final de Espólio Sessenta dias contados da data do trânsito em julgado da decisão judicial da partilha, sobrepartilha ou adjudicação dos bens inventariados. Diário Declaração de Saída Definitiva Data da saída do Brasil, no caso de residente no País que se retirar em caráter permanente; ou trinta dias contados da data em que completar 12 meses consecutivos de ausência do País, no caso de residente que se retirar em caráter temporário.
 
-<table>    <tbody><tr>     <td>     <p>Data     de Apresentação</p>        </td>          <td>     <p>Declarações,     Demonstrativos e Documentos</p>          </td>          <td>     <p>Período     de Apuração</p>        </td>         </tr>    <tr>     <td>     <p> </p>          </td>          <td>     <p>De     Interesse Principal das Pessoas Físicas</p>        </td>          <td>     <p> </p>        </td>         </tr>      <tr>     <td>     <p>Diário</p>        </td>          <td>     <p>Declaração     Final de Espólio</p>        </td>          <td>       <p>Sessenta     dias contados da data do trânsito em julgado da decisão judicial da partilha,     sobrepartilha ou adjudicação dos bens inventariados.</p>        </td>         </tr>    <tr>     <td>     <p>Diário</p>        </td>          <td>       <p>Declaração     de Saída Definitiva</p>        </td>          <td>     <p>Data     da saída do Brasil, no caso de residente no País que se retirar em caráter     permanente; ou trinta dias contados da data em que completar 12 meses     consecutivos de ausência do País, no caso de residente que se retirar em     caráter temporário.</p>              </td>         </tr>     </tbody></table>
+| Data de Apresentação | Declarações, Demonstrativos e Documentos | Período de Apuração |
+| --- | --- | --- |
+|  | De Interesse Principal das Pessoas Físicas |  |
+| Diário | Declaração Final de Espólio | Sessenta dias contados da data do trânsito em julgado da decisão judicial da partilha, sobrepartilha ou adjudicação dos bens inventariados. |
+| Diário | Declaração de Saída Definitiva | Data da saída do Brasil, no caso de residente no País que se retirar em caráter permanente; ou trinta dias contados da data em que completar 12 meses consecutivos de ausência do País, no caso de residente que se retirar em caráter temporário. |
 
 **Art. 2º** Ficam incluídos no Ato Declaratório Executivo Conjunto Corat/Coarp nº 8, de 2007, os seguintes arts. 6º -A e 6º -B:
 

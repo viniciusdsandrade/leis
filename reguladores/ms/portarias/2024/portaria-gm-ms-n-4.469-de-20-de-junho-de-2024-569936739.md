@@ -35,11 +35,15 @@ Considerando a documentação apresentada pelo Município de Ilhéus/BA, conform
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir, como Laboratório de exames citopatológicos do colo de útero - Tipo I:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LABORATORIO SANTA VIRGINIA/Ilhéus/BA</p></td>      <td rowspan="1" colspan="1"><p>2569469</p></td>      <td rowspan="1" colspan="1"><p>04.642.188/0001-22</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Exame Citopatológico do Colo do Útero, Tipo I</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| LABORATORIO SANTA VIRGINIA/Ilhéus/BA | 2569469 | 04.642.188/0001-22 | Laboratório de Exame Citopatológico do Colo do Útero, Tipo I | 32.02 |
 
 **Art. 2º** Fica habilitado o estabelecimento a seguir, como Laboratório de exames citopatológicos do colo de útero - Tipo I:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUTO DE PATOLOGIA DE ILHÉUS/Ilhéus/BA</p></td>      <td rowspan="1" colspan="1"><p>2819228</p></td>      <td rowspan="1" colspan="1"><p>02.677.299/0001-49</p></td>      <td rowspan="1" colspan="1"><p>Laboratório de Exame Citopatológico do Colo do Útero, Tipo I</p></td>      <td rowspan="1" colspan="1"><p>32.02</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| INSTITUTO DE PATOLOGIA DE ILHÉUS/Ilhéus/BA | 2819228 | 02.677.299/0001-49 | Laboratório de Exame Citopatológico do Colo do Útero, Tipo I | 32.02 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

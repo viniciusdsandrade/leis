@@ -33,7 +33,9 @@ REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇ
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>30000 Ministério da Justiça e Segurança Pública</p></td><td><p>10.842</p></td><td><p>10.842</p></td><td><p>10.842</p></td><td><p>10.842</p></td><td><p>10.842</p></td><td><p>10.842</p></td></tr></table>
+| ÓRGÃOS | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 30000 Ministério da Justiça e Segurança Pública | 10.842 | 10.842 | 10.842 | 10.842 | 10.842 | 10.842 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +47,13 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td><td><p>10.000</p></td></tr><tr><td><p>25000 Ministério da Economia</p></td><td><p>842</p></td><td><p>842</p></td><td><p>842</p></td><td><p>842</p></td><td><p>842</p></td><td><p>842</p></td></tr><tr><td><p>36000 Ministério da Saúde</p></td><td><p>810.000</p></td><td><p>690.000</p></td><td><p>570.000</p></td><td><p>450.000</p></td><td><p>330.000</p></td><td><p>210.000</p></td></tr><tr><td><p>53000 Ministério do Desenvolvimento Regional</p></td><td><p>12.821</p></td><td><p>12.821</p></td><td><p>12.821</p></td><td><p>12.821</p></td><td><p>12.821</p></td><td><p>12.821</p></td></tr><tr><td><p>Total</p></td><td><p>833.663</p></td><td><p>713.663</p></td><td><p>593.663</p></td><td><p>473.663</p></td><td><p>353.663</p></td><td><p>233.663</p></td></tr></table>
+| ÓRGÃOS | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 20000 Presidência da República | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 | 10.000 |
+| 25000 Ministério da Economia | 842 | 842 | 842 | 842 | 842 | 842 |
+| 36000 Ministério da Saúde | 810.000 | 690.000 | 570.000 | 450.000 | 330.000 | 210.000 |
+| 53000 Ministério do Desenvolvimento Regional | 12.821 | 12.821 | 12.821 | 12.821 | 12.821 | 12.821 |
+| Total | 833.663 | 713.663 | 593.663 | 473.663 | 353.663 | 233.663 |
 
 1\. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

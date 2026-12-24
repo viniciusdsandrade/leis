@@ -27,4 +27,10 @@ LEANDRO RODRIGUES PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social - CNPJ</p></td><td><p>Nº do Processo</p></td><td><p>Expediente do Pedido de Desistência</p></td><td><p>Expediente da Petição</p></td><td><p>Assunto</p></td></tr><tr><td><p>BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90</p></td><td><p>25351.478830/2019-16</p></td><td><p>3521687/19-5</p></td><td><p>2008952/19-0</p></td><td><p>8433 - IVD - Registro de produto</p></td></tr><tr><td><p>BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90</p></td><td><p>25351.478831/2019-52</p></td><td><p>3521545/19-3</p></td><td><p>2008954/19-6</p></td><td><p>8433 - IVD - Registro de produto</p></td></tr><tr><td><p>BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90</p></td><td><p>25351.483708/2019-53</p></td><td><p>3522053/19-8</p></td><td><p>2021761/19-7</p></td><td><p>8433 - IVD - Registro de produto</p></td></tr><tr><td><p>BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90</p></td><td><p>25351.483912/2019-74</p></td><td><p>3522104/19-6</p></td><td><p>2021978/19-4</p></td><td><p>8433 - IVD - Registro de produto</p></td></tr><tr><td><p>UNICA PHARMACEUTICALS PRODUTOS FARMACEUTICOS E NUTRICIONAIS LTDA - 26.751.186/0001-04</p></td><td><p>25351.396812/2019-17</p></td><td><p>0012847/20-3</p></td><td><p>0607264/19-0</p></td><td><p>80027 - EQUIPAMENTO - Cadastro de Família de Equipamentos para Saúde</p></td></tr></table>
+| Razão Social - CNPJ | Nº do Processo | Expediente do Pedido de Desistência | Expediente da Petição | Assunto |
+| --- | --- | --- | --- | --- |
+| BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90 | 25351.478830/2019-16 | 3521687/19-5 | 2008952/19-0 | 8433 - IVD - Registro de produto |
+| BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90 | 25351.478831/2019-52 | 3521545/19-3 | 2008954/19-6 | 8433 - IVD - Registro de produto |
+| BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90 | 25351.483708/2019-53 | 3522053/19-8 | 2021761/19-7 | 8433 - IVD - Registro de produto |
+| BIO BRASIL BIOTECNOLOGIA LTDA - 10.942.372/0001-90 | 25351.483912/2019-74 | 3522104/19-6 | 2021978/19-4 | 8433 - IVD - Registro de produto |
+| UNICA PHARMACEUTICALS PRODUTOS FARMACEUTICOS E NUTRICIONAIS LTDA - 26.751.186/0001-04 | 25351.396812/2019-17 | 0012847/20-3 | 0607264/19-0 | 80027 - EQUIPAMENTO - Cadastro de Família de Equipamentos para Saúde |

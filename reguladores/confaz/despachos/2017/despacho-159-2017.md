@@ -27,10 +27,17 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Teles e Teles Informática Eireli</p> </td> <td> <p> </p> <p>01.339.695/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1102017,nome: ResulthECF, versão: 21.10de, código MD-5:</p> <p>47F97B749D0264C39F114154ACF7B630</p> <p> * RESULTHECF</p> </td> </tr><tr><td> <p> </p> <p>GGT Sistemas Ltda</p> </td> <td> <p> </p> <p>07.694.270/0001-99</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1112017,nome: Maxtec PAF-ECF, versão: 21.10de, código MD-5:</p> <p>BC6B12D5F3D144F564B0256EF12A7376 * MAXTECECF</p> </td> </tr><tr><td> <p> </p> <p>Swfast Tecnologia em Software Ltda – EPP</p> </td> <td> <p> </p> <p>14.732.712/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1082017,nome:SWFAST,</p> <p>versão: 29.0, código MD-5:</p> <p>5D107312786BBF618F36B0E3CE2B63C3 *SWFAST</p> </td> </tr><tr><td> <p> </p> <p>Q1 Soluções em Informática Ltda</p> </td> <td> <p> </p> <p>23.219.055/0001-92</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1122017,nome: SISLOJA,</p> <p>versão: 1.6, código MD-5:</p> <p>9345B529051633AAFC3DEFB2BC10EDF3 * PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Teles e Teles Informática Eireli | 01.339.695/0001-01 | Laudo de Análise Funcional de PAF-ECF número:POL1102017,nome: ResulthECF, versão: 21.10de, código MD-5:<br>47F97B749D0264C39F114154ACF7B630<br>\* RESULTHECF |
+| GGT Sistemas Ltda | 07.694.270/0001-99 | Laudo de Análise Funcional de PAF-ECF número:POL1112017,nome: Maxtec PAF-ECF, versão: 21.10de, código MD-5:<br>BC6B12D5F3D144F564B0256EF12A7376 \* MAXTECECF |
+| Swfast Tecnologia em Software Ltda – EPP | 14.732.712/0001-00 | Laudo de Análise Funcional de PAF-ECF número:POL1082017,nome:SWFAST,<br>versão: 29.0, código MD-5:<br>5D107312786BBF618F36B0E3CE2B63C3 \*SWFAST |
+| Q1 Soluções em Informática Ltda | 23.219.055/0001-92 | Laudo de Análise Funcional de PAF-ECF número:POL1122017,nome: SISLOJA,<br>versão: 1.6, código MD-5:<br>9345B529051633AAFC3DEFB2BC10EDF3 \* PDV |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Wiebbelling KW Informática LTDA.</p> <p> </p> </td> <td> <p>03.995.946/0001-23</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0212017,nome: POSKW, versão: 6.00, código MD-5:</p> <p>54bc218b7362d713f0d8acacfe9613f1</p> <p>*pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Wiebbelling KW Informática LTDA. | 03.995.946/0001-23 | Laudo de Análise Funcional de PAF-ECF número:PRS0212017,nome: POSKW, versão: 6.00, código MD-5:<br>54bc218b7362d713f0d8acacfe9613f1<br>\*pdv |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

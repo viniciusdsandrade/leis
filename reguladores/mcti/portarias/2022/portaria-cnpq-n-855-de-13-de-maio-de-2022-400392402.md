@@ -23,7 +23,9 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ryan Alexander St Laurent</p></td>      <td rowspan="1" colspan="1"><p>Norte-Americano</p></td>      <td rowspan="1" colspan="1"><p>Smithsonian National Museum of Natural History</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Ryan Alexander St Laurent | Norte-Americano | Smithsonian National Museum of Natural History |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a localidade dos municípios Parque Nacional da Serra do Itajaí, Parque Nacional de São Joaquim, Floresta Nacional de Ibirama; com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO 80758-1 e 80843-1 .
 

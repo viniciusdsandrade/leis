@@ -41,7 +41,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado, para Tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome Fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocular Centro de Oftalmologia/Ocular Serviços Médicos Ltda./Teófilo Otoni/MG</p></td>      <td rowspan="1" colspan="1"><p>9644040</p></td>      <td rowspan="1" colspan="1"><p>28.318.338/0001-05</p></td>      <td rowspan="1" colspan="1"><p>Tratamento do Glaucoma com medicamentos no âmbito da Política Nacional de Atenção Oftalmológica</p></td>      <td rowspan="1" colspan="1"><p>05.06</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome Fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação |
+| --- | --- | --- | --- | --- |
+| Ocular Centro de Oftalmologia/Ocular Serviços Médicos Ltda./Teófilo Otoni/MG | 9644040 | 28.318.338/0001-05 | Tratamento do Glaucoma com medicamentos no âmbito da Política Nacional de Atenção Oftalmológica | 05.06 |
 
 **Art. 2º** O custeio do impacto financeiro gerado por esta Portaria ocorrerá por conta de remanejamento de recurso já alocado no teto do gestor estadual de Minas Gerais.
 

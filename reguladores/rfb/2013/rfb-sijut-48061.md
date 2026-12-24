@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48061/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48061/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48061"
-sha256_texto: "bf02997a505508093d6978344b2ddd3aa2f8814ee4c2250f417f67a7940749d2"
+sha256_texto: "cf16e0834d9688e4ae06547bb6d1a19321d45bc862f1619f14f62128ca4fed27"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 75, de 21 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>03.342.535/0001-39 </p>    </td>    <td>    <p>PONTESEG - SEGURANÇA    PATRIMONIAL LTDA </p>    </td>    <td>    <p>10580.730.636/2013-82 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.342.535/0001-39 | PONTESEG - SEGURANÇA PATRIMONIAL LTDA | 10580.730.636/2013-82 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

@@ -41,4 +41,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>RECURSO ANUAL (PORTARIA Nº 2.516/GM/MS, DE 11 DE NOVEMBRO DE 2014) (R$)</p></td>      <td rowspan="1" colspan="1"><p>ACRÉSCIMO VALOR ANUAL</p><p>RECURSOS NOVOS (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>221100</p></td>      <td rowspan="1" colspan="1"><p>TERESINA</p></td>      <td rowspan="1" colspan="1"><p>2323451</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DA POLÍCIA MILITAR DIRCEU ARCOVERDE</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>868.700,00</p></td>      <td rowspan="1" colspan="1"><p>434.350,00</p></td>      <td rowspan="1" colspan="1"><p>1.303.050,00</p></td>     </tr>    </tbody>   </table>
+| IBGE | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | RECURSO ANUAL (PORTARIA Nº 2.516/GM/MS, DE 11 DE NOVEMBRO DE 2014) (R$) | ACRÉSCIMO VALOR ANUAL<br>RECURSOS NOVOS (R$) | VALOR TOTAL ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 221100 | TERESINA | 2323451 | HOSPITAL DA POLÍCIA MILITAR DIRCEU ARCOVERDE | MUNICIPAL | 868.700,00 | 434.350,00 | 1.303.050,00 |

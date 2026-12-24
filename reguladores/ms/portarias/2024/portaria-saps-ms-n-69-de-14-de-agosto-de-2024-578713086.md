@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138731/2023-52</p></td>      <td rowspan="1" colspan="1"><p>XXX.714.087-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCOS PAULO GOESE</p></td>      <td rowspan="1" colspan="1"><p>3506580</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>TABOÃO DA SERRA</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138731/2023-52 | XXX.714.087-XX | MARCOS PAULO GOESE | 3506580 | SP | TABOÃO DA SERRA | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.138731/2023-52</p></td>      <td rowspan="1" colspan="1"><p>XXX.714.087-XX</p></td>      <td rowspan="1" colspan="1"><p>MARCOS PAULO GOESE</p></td>      <td rowspan="1" colspan="1"><p>5105773</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>CUIABÁ</p></td>      <td rowspan="1" colspan="1"><p>12/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.138731/2023-52 | XXX.714.087-XX | MARCOS PAULO GOESE | 5105773 | MT | CUIABÁ | 12/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

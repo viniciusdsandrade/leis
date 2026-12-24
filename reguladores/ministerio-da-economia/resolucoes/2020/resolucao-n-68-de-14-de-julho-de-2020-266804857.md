@@ -23,7 +23,21 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR , no uso das atr
 
 **Art. 1º** Manter, pelo prazo remanescente das medidas, por razões de interesse público, nos termos do inciso I, § 3º, art. 19, da Portaria SECEX nº 13, de 29 de janeiro de 2020, e do inciso III do art. 3º do Decreto nº 8.058, de 26 de julho de 2013, os direitos antidumping definitivos aplicados por meio das Portarias SECINT nº 494 e nº 495, de 12 de julho de 2019, publicadas no Diário Oficial da União de 15 de julho de 2019, às importações brasileiras de laminados planos de aço ao silício, denominados magnéticos, de grãos não orientados (aço GNO), comumente classificadas nos itens 7225.19.00 e 7226.19.00 da Nomenclatura Comum do Mercosul - NCM, originárias da Alemanha, da China, da Coreia do Sul e de Taipé Chinês, a serem recolhidos sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, conforme os montantes abaixo especificados, nos termos da recomendação constante do Anexo Único.
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Baoshan Iron &amp; Steel Co. Ltd</p></td><td><p>90,00</p></td></tr><tr><td></td><td><p>China Steel Corporation, Foshan SMC Long &amp; Wide Steel Co., Ltd., Hon Win Steel Manufacturing Co., Ltd., Jiangsu Huaxi Group Corporation, Jiangyin Huaxin Electrical Equipment Co.Ltd., Jiangyin Suokang Electricity Co., Ltd, Jiangyin Tenghua Import and Export Co., Ltd, Maanshan Iron &amp; Steel Company Limited, Posco (Guangdong) Steel Co., Ltd, Shougang Group, SK Networks (Shanghai) Co., Ltd.</p></td><td><p>132,50</p></td></tr><tr><td></td><td><p>Wuxi Jefe Precision Co., Ltd</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>Demais Empresas</p></td><td><p>166,32</p></td></tr><tr><td><p></p><p></p><p>Coreia do Sul</p><p></p><p></p></td><td><p>Posco - Pohang Iron and Steel Company</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>Kiswire Ltd</p></td><td><p>132,50</p></td></tr><tr><td></td><td><p>Samsung C&amp;T Corporation</p></td><td><p>132,50</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>166,32</p></td></tr><tr><td><p>Taipé Chinês</p><p></p></td><td><p>China Steel Corporation - CSC</p></td><td><p>90,00</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>166,32</p></td></tr><tr><td><p></p><p>Alemanha</p><p></p><p></p></td><td><p>Thyssenkrupp Steel Europe AG</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>C.D. Wälzholz KG.</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>166,32</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping Definitivo (US$/t) |
+| --- | --- | --- |
+| China | Baoshan Iron &amp; Steel Co. Ltd | 90,00 |
+|  | China Steel Corporation, Foshan SMC Long &amp; Wide Steel Co., Ltd., Hon Win Steel Manufacturing Co., Ltd., Jiangsu Huaxi Group Corporation, Jiangyin Huaxin Electrical Equipment Co.Ltd., Jiangyin Suokang Electricity Co., Ltd, Jiangyin Tenghua Import and Export Co., Ltd, Maanshan Iron &amp; Steel Company Limited, Posco (Guangdong) Steel Co., Ltd, Shougang Group, SK Networks (Shanghai) Co., Ltd. | 132,50 |
+|  | Wuxi Jefe Precision Co., Ltd | 166,32 |
+|  | Demais Empresas | 166,32 |
+| Coreia do Sul | Posco - Pohang Iron and Steel Company | 166,32 |
+|  | Kiswire Ltd | 132,50 |
+|  | Samsung C&amp;T Corporation | 132,50 |
+|  | Demais empresas | 166,32 |
+| Taipé Chinês | China Steel Corporation - CSC | 90,00 |
+|  | Demais empresas | 166,32 |
+| Alemanha | Thyssenkrupp Steel Europe AG | 166,32 |
+|  | C.D. Wälzholz KG. | 166,32 |
+|  | Demais empresas | 166,32 |
 
 **Art. 2º** Encerrar a avaliação de interesse público instaurada por meio da Circular SECEX nº 26, de 20 de abril de 2020.
 
@@ -53,7 +67,18 @@ As importações brasileiras de aço GNO originárias de China, Coreia do Sul e 
 
 A investigação original de dumping em relação às importações de aço GNO originárias de China, Coreia do Sul e Taipé Chinês foi encerrada em 17 de julho de 2013, por meio da publicação da Resolução CAMEX nº 49/2013, a qual determinou a aplicação de direitos antidumping às importações de aço GNO originárias da China, Coreia do Sul e Taipé Chinês, conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p></p></td><td><p>Medida antidumping aplicada sobre importações de aço GNO originárias da China, da Coreia do Sul e de Taipé Chinês</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Origem</p></td><td><p>Produtor/exportador</p></td><td><p>DAD (US$/t)</p></td><td><p>DAD ad valorem (%)</p></td></tr><tr><td><p>China</p></td><td><p>Baoshan Iron &amp; Steel Co. Ltd.</p></td><td><p>175,94</p></td><td><p>15,97</p></td></tr><tr><td><p></p></td><td><p>China Steel Corporation</p><p>Foshan SMC Long &amp; Wide Steel Co., Ltd.</p><p>Hon Win Steel Manufacturing Co., Ltd.</p><p>Jiangsu Huaxi Group Corporation</p></td><td><p>251,63</p></td><td><p>22,84</p></td></tr><tr><td><p></p></td><td><p>Jiangyin Huaxin Electrical Equipment Co.Ltd.</p><p>Jiangyin Suokang Electricity Co., Ltd.</p><p>Jiangyin Tenghua Import and Export Co., Ltd.</p><p>Maanshan Iron &amp; Steel Company Limited</p></td><td></td><td></td></tr><tr><td><p></p></td><td><p>Posco (Guangdong) Steel Co., Ltd.</p><p>Shougang Group</p><p>SK Networks (Shanghai) Co., Ltd.</p></td><td></td><td></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>432,95</p></td><td><p>39,30</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Posco - Pohang Iron and Steel Company</p><p>Kiswire Ltd</p></td><td><p>132,5</p></td><td><p>11,50</p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>231,4</p></td><td><p>20,10</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>China Steel Corporation - CSC</p></td><td><p>198,34</p></td><td><p>21,30</p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>567,16</p></td><td><p>60,90</p></td></tr></table>
+|  | Medida antidumping aplicada sobre importações de aço GNO originárias da China, da Coreia do Sul e de Taipé Chinês |  |  |
+| --- | --- | --- | --- |
+| Origem | Produtor/exportador | DAD (US$/t) | DAD ad valorem (%) |
+| China | Baoshan Iron &amp; Steel Co. Ltd. | 175,94 | 15,97 |
+|  | China Steel Corporation<br>Foshan SMC Long &amp; Wide Steel Co., Ltd.<br>Hon Win Steel Manufacturing Co., Ltd.<br>Jiangsu Huaxi Group Corporation | 251,63 | 22,84 |
+|  | Jiangyin Huaxin Electrical Equipment Co.Ltd.<br>Jiangyin Suokang Electricity Co., Ltd.<br>Jiangyin Tenghua Import and Export Co., Ltd.<br>Maanshan Iron &amp; Steel Company Limited |  |  |
+|  | Posco (Guangdong) Steel Co., Ltd.<br>Shougang Group<br>SK Networks (Shanghai) Co., Ltd. |  |  |
+|  | Demais empresas | 432,95 | 39,30 |
+| Coreia do Sul | Posco - Pohang Iron and Steel Company<br>Kiswire Ltd | 132,5 | 11,50 |
+|  | Demais empresas | 231,4 | 20,10 |
+| Taipé Chinês | China Steel Corporation - CSC | 198,34 | 21,30 |
+|  | Demais empresas | 567,16 | 60,90 |
 
 Em 26 de novembro de 2013, a Resolução CAMEX nº 100/2013 determinou a instauração da primeira avaliação de interesse público para analisar pedido conjunto da Whirlpool S.A. (Whirpool) e da WEG Equipamentos Elétricos S.A. (WEG) de suspensão do direito antidumping definitivo aplicados ao aço GNO importado da China, Coreia do Sul e Taipé Chinês. Concluída a avaliação, publicou-se, em 25 de agosto de 2014, a Resolução CAMEX nº 74/2014, determinando que, até 15 de agosto de 2015, o direito antidumping aplicado às importações advindas das referidas três origens fosse reduzido a zero até o limite de 45 mil toneladas importadas.
 
@@ -89,7 +114,17 @@ Contudo, em 13 de agosto de 2015, por meio da Resolução CAMEX nº 79/2015, a d
 
 Em 5 de novembro de 2015, foi publicada a Resolução CAMEX nº 108/2015, determinando o recolhimento da diferença do direito antidumping referente às importações realizadas na quota estabelecida na Resolução CAMEX nº 79/2015 e a redução do direito antidumping definitivo sobre importações de aço GNO originárias da China, Coreia do Sul e Taipé Chinês para US$ 90,00/t para empresas conhecidas e para US$ 132,50/t para as demais empresas.
 
-<table><tr></tr><tr><td><p></p></td><td><p>Redução do direito antidumping aplicado sobre importações de aço GNO originárias da China, da Coreia do Sul e de Taipé Chinês</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Origem</p></td><td><p>Produtor/exportador</p></td><td><p>DAD (US$/t)</p></td><td><p>DAD ad valorem (%)</p></td></tr><tr><td><p>China</p></td><td><p>Baoshan Iron &amp; Steel Co. Ltd.</p><p>China Steel Corporation</p><p>Foshan SMC Long &amp; Wide Steel Co., Ltd.</p><p>Hon Win Steel Manufacturing Co., Ltd.</p></td><td><p>90,00</p></td><td><p>8,16</p></td></tr><tr><td><p></p></td><td><p>Jiangsu Huaxi Group Corporation</p><p>Jiangyin Huaxin Electrical Equipment Co. Ltd.</p><p>Jiangyin Suokang Electricity Co., Ltd</p><p>Jiangyin Tenghua Import and Export Co., Ltd.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Maanshan Iron &amp; Steel Company Limited</p><p>Posco (Guangdong) Steel Co., Ltd.</p><p>Shougang Group</p><p>SK Networks (Shanghai) Co., Ltd.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>132,50</p></td><td><p>12,02</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Posco - Pohang Iron and Steel Company</p><p>Kiswire Ltd</p></td><td><p>90,00</p></td><td><p>7,81</p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>132,50</p></td><td><p>11,50</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>China Steel Corporation - CSC</p></td><td><p>90,00</p></td><td><p>9,66</p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>132,50</p></td><td><p>14,22</p></td></tr></table>
+|  | Redução do direito antidumping aplicado sobre importações de aço GNO originárias da China, da Coreia do Sul e de Taipé Chinês |  |  |
+| --- | --- | --- | --- |
+| Origem | Produtor/exportador | DAD (US$/t) | DAD ad valorem (%) |
+| China | Baoshan Iron &amp; Steel Co. Ltd.<br>China Steel Corporation<br>Foshan SMC Long &amp; Wide Steel Co., Ltd.<br>Hon Win Steel Manufacturing Co., Ltd. | 90,00 | 8,16 |
+|  | Jiangsu Huaxi Group Corporation<br>Jiangyin Huaxin Electrical Equipment Co. Ltd.<br>Jiangyin Suokang Electricity Co., Ltd<br>Jiangyin Tenghua Import and Export Co., Ltd. |  |  |
+|  | Maanshan Iron &amp; Steel Company Limited<br>Posco (Guangdong) Steel Co., Ltd.<br>Shougang Group<br>SK Networks (Shanghai) Co., Ltd. |  |  |
+|  | Demais empresas | 132,50 | 12,02 |
+| Coreia do Sul | Posco - Pohang Iron and Steel Company<br>Kiswire Ltd | 90,00 | 7,81 |
+|  | Demais empresas | 132,50 | 11,50 |
+| Taipé Chinês | China Steel Corporation - CSC | 90,00 | 9,66 |
+|  | Demais empresas | 132,50 | 14,22 |
 
 A Nota Técnica n° 06145/2015/DF-COGCI/SUDEP/SEAE/MF, que fundamentou a referida Resolução, observou que:
 
@@ -109,9 +144,27 @@ Em 2018, foram iniciados processos de revisão de final de período das medidas 
 
 Ao final das respectivas investigações, a SDCOM emitiu os Pareceres nºs 18 e 19/2019, recomendando a prorrogação, por um período de até 5 anos, dos direitos antidumping aplicado às importações de aço GNO originários da China, Coreia do Sul e Taipé Chinês e a aplicação de medida antidumping definitiva, também por um período de até cinco anos, às importações advindas da Alemanha, conforme exposto abaixo:
 
-<table><tr></tr><tr><td></td><td><p>Direitos recomendados pela SDCOM ao final da revisão de final de período das medidas antidumping aplicadas às importações brasileiras de aço GNO originárias da China, da Coreia do Sul e de Taipé Chinês</p></td><td></td><td></td></tr><tr><td><p>Origem</p></td><td><p>Produtor/exportador</p></td><td><p>DAD (US$/t)</p></td><td><p>DAD ad valorem (%)</p></td></tr><tr><td><p>China</p></td><td><p>Baoshan Iron &amp; Steel Co. Ltd</p></td><td><p>216,22</p></td><td><p>30,9%</p></td></tr><tr><td><p></p></td><td><p>China Steel Corporation</p><p>Foshan SMC Long &amp; Wide Steel Co., Ltd.</p><p>Hon Win Steel Manufacturing Co., Ltd.</p><p>Jiangsu Huaxi Group Corporation</p></td><td><p>251,63</p></td><td><p>36,0%</p></td></tr><tr><td><p></p></td><td><p>Jiangyin Huaxin Electrical Equipment Co.Ltd.</p><p>Jiangyin Suokang Electricity Co., Ltd</p><p>Jiangyin Tenghua Import and Export Co., Ltd</p><p>Maanshan Iron &amp; Steel Company Limited</p></td><td></td><td></td></tr><tr><td><p></p></td><td><p>Posco (Guangdong) Steel Co., Ltd</p><p>Shougang Group</p><p>SK Networks (Shanghai) Co., Ltd.</p><p>Wuxi Jefe Precision Co., Ltd</p></td><td></td><td></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>432,95</p></td><td><p>62,0%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Posco - Pohang Iron and Steel Company</p></td><td><p>231,4</p></td><td><p>31,6%</p></td></tr><tr><td><p></p></td><td><p>Kiswire Ltd</p></td><td><p>132,5</p></td><td><p>18,1%</p></td></tr><tr><td><p></p></td><td><p>Samsung C&amp;T Corporation</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>231,4</p></td><td><p>31,6%</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>China Steel Corporation - CSC</p></td><td><p>166,23</p></td><td><p>24,8%</p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>567,16</p></td><td><p>84,7%</p></td></tr></table>
+|  | Direitos recomendados pela SDCOM ao final da revisão de final de período das medidas antidumping aplicadas às importações brasileiras de aço GNO originárias da China, da Coreia do Sul e de Taipé Chinês |  |  |
+| --- | --- | --- | --- |
+| Origem | Produtor/exportador | DAD (US$/t) | DAD ad valorem (%) |
+| China | Baoshan Iron &amp; Steel Co. Ltd | 216,22 | 30,9% |
+|  | China Steel Corporation<br>Foshan SMC Long &amp; Wide Steel Co., Ltd.<br>Hon Win Steel Manufacturing Co., Ltd.<br>Jiangsu Huaxi Group Corporation | 251,63 | 36,0% |
+|  | Jiangyin Huaxin Electrical Equipment Co.Ltd.<br>Jiangyin Suokang Electricity Co., Ltd<br>Jiangyin Tenghua Import and Export Co., Ltd<br>Maanshan Iron &amp; Steel Company Limited |  |  |
+|  | Posco (Guangdong) Steel Co., Ltd<br>Shougang Group<br>SK Networks (Shanghai) Co., Ltd.<br>Wuxi Jefe Precision Co., Ltd |  |  |
+|  | Demais empresas | 432,95 | 62,0% |
+| Coreia do Sul | Posco - Pohang Iron and Steel Company | 231,4 | 31,6% |
+|  | Kiswire Ltd | 132,5 | 18,1% |
+|  | Samsung C&amp;T Corporation |  |  |
+|  | Demais empresas | 231,4 | 31,6% |
+| Taipé Chinês | China Steel Corporation - CSC | 166,23 | 24,8% |
+|  | Demais empresas | 567,16 | 84,7% |
 
-<table><tr></tr><tr><td><p></p></td><td><p>Direito recomendado pela SDCOM ao final da investigação original de dumping em relação às importações brasileiras de aço GNO originárias da Alemanha</p></td><td><p></p></td></tr><tr><td><p>Origem</p></td><td><p>Produtor/exportador</p></td><td><p>DAD (US$/t)</p></td><td><p>DAD ad valorem (%)</p></td></tr><tr><td><p>Alemanha</p></td><td><p>C.D. Wälzholz KG.</p></td><td><p>646,42</p></td><td><p>84,6%</p></td></tr><tr><td><p></p></td><td><p>Thyssenkrupp Steel Europe AG.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p></p></td><td><p></p></td></tr></table>
+|  | Direito recomendado pela SDCOM ao final da investigação original de dumping em relação às importações brasileiras de aço GNO originárias da Alemanha |  |  |
+| --- | --- | --- | --- |
+| Origem | Produtor/exportador | DAD (US$/t) | DAD ad valorem (%) |
+| Alemanha | C.D. Wälzholz KG. | 646,42 | 84,6% |
+|  | Thyssenkrupp Steel Europe AG. |  |  |
+|  | Demais empresas |  |  |
 
 Contudo, em paralelo à revisão de final de período e à investigação original, a SDCOM conduziu uma avaliação de interesse público com a finalidade de investigar o impacto das medidas antidumping em relação às importações de aço GNO originárias da China, Coreia do Sul Taipé Chinês e Alemanha. Ou seja, esta foi a terceira avaliação de interesse público em relação às importações de aço GNO originários da China, Coreia do Sul e Taipé Chinês e a primeira em relação às importações de aço GNO originários da Alemanha.
 
@@ -173,7 +226,24 @@ d) Aplicação dos US$ 166,32/t para os "outros produtores/exportadores" das inv
 
 Assim, em 15 de julho de 2019, foram publicadas as Portarias SECINT nº 494 e 495/2019, acatando as recomendações feitas pela SDCOM por meio do Parecer SEI nº 11/2019, alterando os direitos antidumping por razões de interesse público, nos termos das métricas acima expostas, conforme consta na tabela abaixo:
 
-<table><tr></tr><tr><td><p></p></td><td><p>Montante dos direitos alterados pelas Portarias SECINT nº 494/2019 e 495/2019</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Origem</p></td><td><p>Produtor/exportador</p></td><td><p>DAD (US$/t)</p></td><td><p>DAD ad valorem (%)</p></td></tr><tr><td><p>China</p></td><td><p>Baoshan Iron &amp; Steel Co. Ltd</p></td><td><p>90</p></td><td><p>12,9</p></td></tr><tr><td><p></p></td><td><p>China Steel Corporation</p><p>Foshan SMC Long &amp; Wide Steel Co., Ltd.</p><p>Hon Win Steel Manufacturing Co., Ltd.</p><p>Jiangsu Huaxi Group Corporation</p></td><td><p>132,5</p></td><td><p>19,0</p></td></tr><tr><td><p></p></td><td><p>Jiangyin Huaxin Electrical Equipment Co.Ltd.</p><p>Jiangyin Suokang Electricity Co., Ltd</p><p>Jiangyin Tenghua Import and Export Co., Ltd</p><p>Maanshan Iron &amp; Steel Company Limited</p></td><td></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Posco (Guangdong) Steel Co., Ltd</p><p>Shougang Group</p><p>SK Networks (Shanghai) Co., Ltd.</p></td><td></td><td><p></p></td></tr><tr><td></td><td><p>Wuxi Jefe Precision Co., Ltd</p></td><td><p>166,32</p></td><td><p>23,8</p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>166,32</p></td><td><p>23,8</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>Posco - Pohang Iron and Steel Company</p></td><td><p>166,32</p></td><td><p>22,7</p></td></tr><tr><td><p></p></td><td><p>Kiswire Ltd</p></td><td><p>132,5</p></td><td><p>18,1</p></td></tr><tr><td><p></p></td><td><p>Samsung C&amp;T Corporation</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>166,32</p></td><td><p>22,7</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>China Steel Corporation - CSC</p></td><td><p>90</p></td><td><p>13,4</p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>166,32</p></td><td><p>24,8</p></td></tr><tr><td><p>Alemanha</p></td><td><p>Thyssenkrupp</p></td><td><p>166,32</p></td><td><p>21,8</p></td></tr><tr><td><p></p></td><td><p>CD Walzhoz</p></td><td><p>166,32</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Demais empresas</p></td><td><p>166,32</p></td><td><p></p></td></tr></table>
+|  | Montante dos direitos alterados pelas Portarias SECINT nº 494/2019 e 495/2019 |  |  |
+| --- | --- | --- | --- |
+| Origem | Produtor/exportador | DAD (US$/t) | DAD ad valorem (%) |
+| China | Baoshan Iron &amp; Steel Co. Ltd | 90 | 12,9 |
+|  | China Steel Corporation<br>Foshan SMC Long &amp; Wide Steel Co., Ltd.<br>Hon Win Steel Manufacturing Co., Ltd.<br>Jiangsu Huaxi Group Corporation | 132,5 | 19,0 |
+|  | Jiangyin Huaxin Electrical Equipment Co.Ltd.<br>Jiangyin Suokang Electricity Co., Ltd<br>Jiangyin Tenghua Import and Export Co., Ltd<br>Maanshan Iron &amp; Steel Company Limited |  |  |
+|  | Posco (Guangdong) Steel Co., Ltd<br>Shougang Group<br>SK Networks (Shanghai) Co., Ltd. |  |  |
+|  | Wuxi Jefe Precision Co., Ltd | 166,32 | 23,8 |
+|  | Demais empresas | 166,32 | 23,8 |
+| Coreia do Sul | Posco - Pohang Iron and Steel Company | 166,32 | 22,7 |
+|  | Kiswire Ltd | 132,5 | 18,1 |
+|  | Samsung C&amp;T Corporation |  |  |
+|  | Demais empresas | 166,32 | 22,7 |
+| Taipé Chinês | China Steel Corporation - CSC | 90 | 13,4 |
+|  | Demais empresas | 166,32 | 24,8 |
+| Alemanha | Thyssenkrupp | 166,32 | 21,8 |
+|  | CD Walzhoz | 166,32 |  |
+|  | Demais empresas | 166,32 |  |
 
 Ainda de acordo com as Portarias SECINT nº 494 e 495/2019, as alterações vigorariam pelo prazo de um ano, ao final do qual deveria ser realizada uma reavaliação das circunstâncias que ensejaram a referida decisão.
 
@@ -299,7 +369,21 @@ Ou seja, a avaliação de interesse público realizada em 2019 analisou os perí
 
 Nesse sentido, como referência, o quadro abaixo delimita os períodos de análise da presente avaliação de interesse público com base nos períodos observados em cada uma das investigações de defesa comercial, bem como em períodos mais recentes, com intuito de refletir a temporalidade da medida de defesa comercial em vigor e de compreender as informações sobre mercado brasileiro ao longo da vigência das medidas aplicadas.
 
-<table><tr></tr><tr><td><p>Processos</p></td><td><p>Períodos (Defesa Comercial)</p></td><td><p>Períodos</p></td><td><p>Períodos (Interesse Público)</p></td></tr><tr><td><p>Original - China, Coreia do Sul e Taipé Chinês</p></td><td><p>P1</p></td><td><p>janeiro a dezembro de 2007</p></td><td><p>T1</p></td></tr><tr><td><p></p></td><td><p>P2</p></td><td><p>janeiro a dezembro de 2008</p></td><td><p>T2</p></td></tr><tr><td><p></p></td><td><p>P3</p></td><td><p>janeiro a dezembro de 2009</p></td><td><p>T3</p></td></tr><tr><td><p></p></td><td><p>P4</p></td><td><p>janeiro a dezembro de 2010</p></td><td><p>T4</p></td></tr><tr><td><p></p></td><td><p>P5</p></td><td><p>janeiro a dezembro de 2011</p></td><td><p>T5</p></td></tr><tr><td><p>Revisão - China, Coreia do Sul e Taipé Chinês</p><p>Original - Alemanha</p></td><td><p>P1</p></td><td><p>outubro de 2012 a setembro de 2013</p></td><td><p>T6</p></td></tr><tr><td><p></p></td><td><p>P2</p></td><td><p>outubro de 2013 a setembro de 2014</p></td><td><p>T7</p></td></tr><tr><td><p></p></td><td><p>P3</p></td><td><p>outubro de 2014 a setembro de 2015</p></td><td><p>T8</p></td></tr><tr><td><p></p></td><td><p>P4</p></td><td><p>outubro de 2015 a setembro de 2016</p></td><td><p>T9</p></td></tr><tr><td><p></p></td><td><p>P5</p></td><td><p>outubro de 2016 a setembro de 2017</p></td><td><p>T10</p></td></tr><tr><td><p>Cenário recente</p></td><td><p></p></td><td><p>janeiro a dezembro de 2018</p></td><td><p>T11</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>janeiro a dezembro de 2019</p></td><td><p>T12</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p>janeiro a abril de 2020</p></td><td><p>T13</p></td></tr></table>
+| Processos | Períodos (Defesa Comercial) | Períodos | Períodos (Interesse Público) |
+| --- | --- | --- | --- |
+| Original - China, Coreia do Sul e Taipé Chinês | P1 | janeiro a dezembro de 2007 | T1 |
+|  | P2 | janeiro a dezembro de 2008 | T2 |
+|  | P3 | janeiro a dezembro de 2009 | T3 |
+|  | P4 | janeiro a dezembro de 2010 | T4 |
+|  | P5 | janeiro a dezembro de 2011 | T5 |
+| Revisão - China, Coreia do Sul e Taipé Chinês<br>Original - Alemanha | P1 | outubro de 2012 a setembro de 2013 | T6 |
+|  | P2 | outubro de 2013 a setembro de 2014 | T7 |
+|  | P3 | outubro de 2014 a setembro de 2015 | T8 |
+|  | P4 | outubro de 2015 a setembro de 2016 | T9 |
+|  | P5 | outubro de 2016 a setembro de 2017 | T10 |
+| Cenário recente |  | janeiro a dezembro de 2018 | T11 |
+|  |  | janeiro a dezembro de 2019 | T12 |
+|  |  | janeiro a abril de 2020 | T13 |
 
 2.1. Características do produto, da cadeia produtiva e do mercado de produto sob análise
 
@@ -375,7 +459,13 @@ De forma mais específica, a WEG explica que o aço GNO seria insubstituível de
 
 A empresa apresenta ainda, de forma ilustrativa, a tabela a seguir, segundo a qual perdas magnéticas maiores estariam associadas aos aços "AÇO CARBONO SAE 1006/08" e "AÇO CORE-260", que estão fora do escopo de aplicação do direito antidumping, que quando comparadas às perdas associadas ao produto objeto, "AÇO GNO E230" e "AÇO GNO E170".
 
-<table><tr></tr><tr><td><p>Relação de perdas magnéticas</p></td><td></td></tr><tr><td><p>AÇOS</p></td><td><p>PERDAS A 1.5T</p></td></tr><tr><td><p>AÇO CARBONO SAE 1006/08</p></td><td><p>11W/kg</p></td></tr><tr><td><p>AÇO CORE-260</p></td><td><p>5.5W/kg</p></td></tr><tr><td><p>AÇO GNO E230</p></td><td><p>5.19W/kg</p></td></tr><tr><td><p>AÇO GNO E170</p></td><td><p>4.33W/kg</p></td></tr></table>
+| Relação de perdas magnéticas |  |
+| --- | --- |
+| AÇOS | PERDAS A 1.5T |
+| AÇO CARBONO SAE 1006/08 | 11W/kg |
+| AÇO CORE-260 | 5.5W/kg |
+| AÇO GNO E230 | 5.19W/kg |
+| AÇO GNO E170 | 4.33W/kg |
 
 A Aperam, por sua vez, argumentou que, em situações bem específicas, aços semiprocessados poderiam atender às aplicações dos aços GNO. Contudo, o aço semiprocessado teria que passar por tratamento térmico para que pudesse ser utilizado, introduzindo, assim, uma etapa adicional antes do uso do aço e tornando necessário que a empresa possuísse fornos de tratamento específicos para esse processamento.
 
@@ -411,7 +501,17 @@ No caso em análise, conforme o disposto nas Portarias SECINT nº 494 e 495/2019
 
 Adotando-se metodologia mais conservadora e mais precisa em relação à avaliação de interesse público anterior, o cálculo do índice considerou as importações discriminadas por produtor/exportador no período de T1 a T12. Vale destacar ainda que empresas relacionadas ou pertencentes ao mesmo grupo econômico tiveram suas participações consolidadas. Para fins de apresentação neste documento, no entanto, os produtores com menor participação de mercado foram agrupados, conforme tabela e gráficos a seguir:
 
-<table><tr></tr><tr><td><p>Empresas</p></td><td><p>T1</p></td><td><p>T2</p></td><td><p>T3</p></td><td><p>T4</p></td><td><p>T5</p></td><td><p>T6</p></td><td><p>T7</p></td><td><p>T8</p></td><td><p>T9</p></td><td><p>T10</p></td><td><p>T11</p></td><td><p>T12</p></td></tr><tr><td><p>Aperam</p></td><td><p>70-80</p></td><td><p>60-70</p></td><td><p>50-60</p></td><td><p>60-70</p></td><td><p>70-80</p></td><td><p>50-60</p></td><td><p>60-70</p></td><td><p>60-70</p></td><td><p>60-70</p></td><td><p>60-70</p></td><td><p>60-70</p></td><td><p>70-80</p></td></tr><tr><td><p>[CONF]</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>10-20</p></td><td><p>10-20</p></td></tr><tr><td><p>[CONF]</p></td><td><p>0-10</p></td><td><p>10-20</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>[CONF]</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>[CONF]</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>[CONF]</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>[CONF]</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>Outros</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>HHI</p></td><td><p>5.835,87</p></td><td><p>4.447,33</p></td><td><p>3.351,50</p></td><td><p>4.878,19</p></td><td><p>5.418,01</p></td><td><p>4.066,78</p></td><td><p>4.300,87</p></td><td><p>4.272,61</p></td><td><p>4.787,78</p></td><td><p>4.873,83</p></td><td><p>5.169,87</p></td><td><p>5.273,80</p></td></tr></table>
+| Empresas | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Aperam | 70-80 | 60-70 | 50-60 | 60-70 | 70-80 | 50-60 | 60-70 | 60-70 | 60-70 | 60-70 | 60-70 | 70-80 |
+| [CONF] | 0-10 | 0-10 | 10-20 | 10-20 | 10-20 | 10-20 | 10-20 | 10-20 | 0-10 | 0-10 | 10-20 | 10-20 |
+| [CONF] | 0-10 | 10-20 | 0-10 | 0-10 | 10-20 | 10-20 | 10-20 | 10-20 | 0-10 | 0-10 | 0-10 | 0-10 |
+| [CONF] | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 10-20 | 10-20 | 0-10 | 0-10 |
+| [CONF] | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| [CONF] | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| [CONF] | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| Outros | 10-20 | 10-20 | 10-20 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| HHI | 5.835,87 | 4.447,33 | 3.351,50 | 4.878,19 | 5.418,01 | 4.066,78 | 4.300,87 | 4.272,61 | 4.787,78 | 4.873,83 | 5.169,87 | 5.273,80 |
 
 Ao se analisar as mudanças ocorridas desde T10, intervalo de tempo alvo desta avaliação de interesse público, percebe-se que o mercado permaneceu altamente concentrado, com níveis superiores a 2.500 pontos, após T10. Houve um aumento no índice HHI de 8,2%, passando de 4.873 pontos em T10 para 5.273 em T12.
 
@@ -463,7 +563,22 @@ Nos termos do Parecer SEI nº 11/2019, 65% da capacidade produtiva mundial de 20
 
 Acerca desse quesito, a Aperam, na presente avaliação de interesse público, apresentou os dados de capacidade mundial de aço GNO por país, publicados pela CRU International, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Capacidade Instalada de Aço GNO (Milhares De T)</p></td><td></td><td></td><td></td></tr><tr><td><p>Exportadores</p></td><td><p>2017</p></td><td><p>2018</p></td><td><p>2019</p></td></tr><tr><td><p>China</p></td><td><p>7.515</p></td><td><p>7.515</p></td><td><p>7.515</p></td></tr><tr><td><p>Alemanha</p></td><td><p>530</p></td><td><p>530</p></td><td><p>530</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>682</p></td><td><p>682</p></td><td><p>682</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>600</p></td><td><p>600</p></td><td><p>600</p></td></tr><tr><td><p>Japão</p></td><td><p>1.870</p></td><td><p>1.870</p></td><td><p>1.870</p></td></tr><tr><td><p>Rússia</p></td><td><p>870</p></td><td><p>870</p></td><td><p>870</p></td></tr><tr><td><p>Índia</p></td><td><p>700</p></td><td><p>700</p></td><td><p>700</p></td></tr><tr><td><p>Áustria</p></td><td><p>250</p></td><td><p>250</p></td><td><p>250</p></td></tr><tr><td><p>França</p></td><td><p>210</p></td><td><p>210</p></td><td><p>210</p></td></tr><tr><td><p>Vietnã</p></td><td><p>200</p></td><td><p>200</p></td><td><p>200</p></td></tr><tr><td><p>Eslováquia</p></td><td><p>180</p></td><td><p>180</p></td><td><p>180</p></td></tr><tr><td><p>Outros países</p></td><td><p>721</p></td><td><p>721</p></td><td><p>721</p></td></tr><tr><td><p>Total</p></td><td><p>14.328</p></td><td><p>14.328</p></td><td><p>14.328</p></td></tr></table>
+| Capacidade Instalada de Aço GNO (Milhares De T) |  |  |  |
+| --- | --- | --- | --- |
+| Exportadores | 2017 | 2018 | 2019 |
+| China | 7.515 | 7.515 | 7.515 |
+| Alemanha | 530 | 530 | 530 |
+| Coreia do Sul | 682 | 682 | 682 |
+| Taipé Chinês | 600 | 600 | 600 |
+| Japão | 1.870 | 1.870 | 1.870 |
+| Rússia | 870 | 870 | 870 |
+| Índia | 700 | 700 | 700 |
+| Áustria | 250 | 250 | 250 |
+| França | 210 | 210 | 210 |
+| Vietnã | 200 | 200 | 200 |
+| Eslováquia | 180 | 180 | 180 |
+| Outros países | 721 | 721 | 721 |
+| Total | 14.328 | 14.328 | 14.328 |
 
 A empresa destacou em sua planilha que, da capacidade instalada mundial de 14,3 milhões de toneladas em 2019, 9,3 milhões de toneladas (o equivalente a 65,1% do total) corresponderia à capacidade associada a países sujeitos a medidas de defesa comercial aplicadas pelo Brasil e, 5 milhões (o equivalente a 34,9% do total) a fontes alternativas, tais como Japão (13,1%), Rússia (6,1%), Índia (4,9%) e Áustria (1,7%).
 
@@ -475,7 +590,19 @@ A empresa acrescentou que outros países com volume de produção relevante no c
 
 Já a WEG, por sua vez, informou que, segundo a World Steel Association, apenas 3% de todo o aço produzido no mundo seria dedicado a equipamentos elétricos, sendo a maior parte direcionada à construção civil e a componentes mecânicos. Considerando esse percentual de produção, a empresa apresentou as informações a seguir sobre os maiores produtores mundiais de aço em 2019:
 
-<table><tr></tr><tr><td><p>Situação dos maiores produtores mundiais de aço em 2019, segundo WEG (milhares de t)</p></td><td></td><td></td><td></td></tr><tr><td><p><strong>País</strong></p></td><td><p>Capacidade Aço</p></td><td><p>Estimativa GNO</p></td><td><p>Situação</p></td></tr><tr><td><p>China</p></td><td><p>928,3</p></td><td><p>27,85</p></td><td><p>Sobretaxada</p></td></tr><tr><td><p>Índia</p></td><td><p>106,5</p></td><td><p>3,20</p></td><td><p>Pendente Homologação</p></td></tr><tr><td><p>Japão</p></td><td><p>104,3</p></td><td><p>3,13</p></td><td><p>Baixa Oferta / Preço desproporcional</p></td></tr><tr><td><p>EUA</p></td><td><p>86,6</p></td><td><p>2,60</p></td><td><p>Preço desproporcional</p></td></tr><tr><td><p>Coreia</p></td><td><p>72,5</p></td><td><p>2,18</p></td><td><p>Sobretaxada</p></td></tr><tr><td><p>Rússia</p></td><td><p>71,7</p></td><td><p>2,15</p></td><td><p>Não homologada - Material reprovado</p></td></tr><tr><td><p>Alemanha</p></td><td><p>42,4</p></td><td><p>1,27</p></td><td><p>Sobretaxada</p></td></tr><tr><td><p>Turquia</p></td><td><p>37,3</p></td><td><p>1,12</p></td><td><p>Não homologada - Material reprovado</p></td></tr><tr><td><p>Brasil</p></td><td><p>34,9</p></td><td><p>1,05</p></td><td><p>Único produtor nacional</p></td></tr><tr><td><p>Total Analisado</p></td><td><p>1.447,20</p></td><td><p>43,41</p></td><td></td></tr></table>
+| Situação dos maiores produtores mundiais de aço em 2019, segundo WEG (milhares de t) |  |  |  |
+| --- | --- | --- | --- |
+| **País** | Capacidade Aço | Estimativa GNO | Situação |
+| China | 928,3 | 27,85 | Sobretaxada |
+| Índia | 106,5 | 3,20 | Pendente Homologação |
+| Japão | 104,3 | 3,13 | Baixa Oferta / Preço desproporcional |
+| EUA | 86,6 | 2,60 | Preço desproporcional |
+| Coreia | 72,5 | 2,18 | Sobretaxada |
+| Rússia | 71,7 | 2,15 | Não homologada - Material reprovado |
+| Alemanha | 42,4 | 1,27 | Sobretaxada |
+| Turquia | 37,3 | 1,12 | Não homologada - Material reprovado |
+| Brasil | 34,9 | 1,05 | Único produtor nacional |
+| Total Analisado | 1.447,20 | 43,41 |  |
 
 A partir das informações da tabela acima, a WEG argumentou que apenas restariam 2,4% da produção mundial com livre acesso, considerando que (i) 72% estariam sujeitas a medidas antidumping; (ii) 13% não seriam acessíveis em razão de baixa oferta e prática desproporcional de preços; e (iii) 12% não seriam acessíveis por ausência de homologação.
 
@@ -491,7 +618,19 @@ Na avaliação de interesse público anterior, constatou-se que as quatro origen
 
 Na presente avaliação, a EMBRACO apresentou dados do Trade Map referentes aos anos 2018 e 2019, contendo volume e preço das exportações dos dez maiores exportadores globais de produtos classificados nos itens 7225.19 e 7226.19 do Sistema Harmonizado (SH).
 
-<table><tr></tr><tr><td><p>Quantidade e valores exportados pelos dez principais países</p></td><td><p>2018</p></td><td><p>2019</p></td></tr><tr><td><p>Exportadores</p></td><td><p>t</p></td><td><p>US$/t</p></td><td><p>t</p></td><td><p>US$/t</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>490.120,00</p></td><td><p>756,76</p></td><td><p>463.752,85</p></td><td><p>690,34</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>445.150,00</p></td><td><p>816,86</p></td><td><p>431.636,00</p></td><td><p>779,60</p></td></tr><tr><td><p>Alemanha</p></td><td><p>333.078,00</p></td><td><p>950,71</p></td><td><p>297.415,00</p></td><td><p>846,32</p></td></tr><tr><td><p>China</p></td><td><p>378.643,00</p></td><td><p>809,87</p></td><td><p>288.481,96</p></td><td><p>766,03</p></td></tr><tr><td><p>Japão</p></td><td><p>334.578,00</p></td><td><p>1.025,43</p></td><td><p>253.372,38</p></td><td><p>989,54</p></td></tr><tr><td><p>Rússia</p></td><td><p>256.715,00</p></td><td><p>730,04</p></td><td><p>176.103,31</p></td><td><p>661,18</p></td></tr><tr><td><p>Áustria</p></td><td><p>159.560,00</p></td><td><p>997,61</p></td><td><p>149.524,82</p></td><td><p>890,30</p></td></tr><tr><td><p>Turquia</p></td><td><p>115.786,00</p></td><td><p>642,13</p></td><td><p>74.432,17</p></td><td><p>584,76</p></td></tr><tr><td><p>França</p></td><td><p>84.564,00</p></td><td><p>1.154,82</p></td><td><p>72.248,09</p></td><td><p>1.054,53</p></td></tr><tr><td><p>Eslováquia</p></td><td><p>85.104,00</p></td><td><p>965,08</p></td><td><p>69.555,03</p></td><td><p>917,40</p></td></tr></table>
+| Quantidade e valores exportados pelos dez principais países | 2018 | 2019 |  |  |
+| --- | --- | --- | --- | --- |
+| Exportadores | t | US$/t | t | US$/t |
+| Coreia do Sul | 490.120,00 | 756,76 | 463.752,85 | 690,34 |
+| Taipé Chinês | 445.150,00 | 816,86 | 431.636,00 | 779,60 |
+| Alemanha | 333.078,00 | 950,71 | 297.415,00 | 846,32 |
+| China | 378.643,00 | 809,87 | 288.481,96 | 766,03 |
+| Japão | 334.578,00 | 1.025,43 | 253.372,38 | 989,54 |
+| Rússia | 256.715,00 | 730,04 | 176.103,31 | 661,18 |
+| Áustria | 159.560,00 | 997,61 | 149.524,82 | 890,30 |
+| Turquia | 115.786,00 | 642,13 | 74.432,17 | 584,76 |
+| França | 84.564,00 | 1.154,82 | 72.248,09 | 1.054,53 |
+| Eslováquia | 85.104,00 | 965,08 | 69.555,03 | 917,40 |
 
 Segundo a empresa, as origens objeto das medidas antidumping representaram 60% do total exportado pelo mundo em 2019, mas não poderia importar das outras origens exportadoras, em especial, pelas razões listadas a seguir:
 
@@ -521,7 +660,26 @@ Na extração dos dados de exportação do Trade Map feitas pela SDCOM, verifico
 
 Vale reforçar que tais códigos são mais abrangentes que os códigos NCM que compõem o produto sob análise, de forma que os dados apresentados a seguir representam uma aproximação das possibilidades de exportação de interesse neste documento.
 
-<table><tr></tr><tr><td></td><td><p>Principais exportadores em 2019</p><p>(HS 7225.19.00 e 7226.19.00)</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Países</p></td><td><p>Quantidade (t)</p></td><td><p>Percentual</p></td><td><p>Preço ponderado (US$/t)</p></td></tr><tr><td><p>1</p></td><td><p>Taipé Chinês</p></td><td><p>477.723</p></td><td><p>17,5%</p></td><td><p>773,24</p></td></tr><tr><td><p>2</p></td><td><p>Coreia do Sul</p></td><td><p>463.753</p></td><td><p>17,0%</p></td><td><p>690,34</p></td></tr><tr><td><p>3</p></td><td><p>Alemanha</p></td><td><p>319.384</p></td><td><p>11,7%</p></td><td><p>842,67</p></td></tr><tr><td><p>4</p></td><td><p>Japão</p></td><td><p>253.372</p></td><td><p>9,3%</p></td><td><p>989,07</p></td></tr><tr><td><p>5</p></td><td><p>China</p></td><td><p>311.062</p></td><td><p>11,4%</p></td><td><p>765,46</p></td></tr><tr><td><p>6</p></td><td><p>Áustria</p></td><td><p>159.495</p></td><td><p>5,8%</p></td><td><p>903,90</p></td></tr><tr><td><p>7</p></td><td><p>Rússia</p></td><td><p>189.596</p></td><td><p>6,9%</p></td><td><p>656,28</p></td></tr><tr><td><p>8</p></td><td><p>França</p></td><td><p>72.248</p></td><td><p>2,6%</p></td><td><p>1.054,34</p></td></tr><tr><td><p>9</p></td><td><p>Eslováquia</p></td><td><p>74.199</p></td><td><p>2,7%</p></td><td><p>928,83</p></td></tr><tr><td><p>10</p></td><td><p>Romênia</p></td><td><p>65.638</p></td><td><p>2,4%</p></td><td><p>934,50</p></td></tr><tr><td><p>11</p></td><td><p>Itália</p></td><td><p>61.143</p></td><td><p>2,2%</p></td><td><p>965,67</p></td></tr><tr><td><p>12</p></td><td><p>Turquia</p></td><td><p>74.432</p></td><td><p>2,7%</p></td><td><p>584,78</p></td></tr><tr><td><p>13</p></td><td><p>Eslovênia</p></td><td><p>49.143</p></td><td><p>1,8%</p></td><td><p>794,13</p></td></tr><tr><td><p>14</p></td><td><p>Hong Kong, China</p></td><td><p>40.737</p></td><td><p>1,5%</p></td><td><p>857,60</p></td></tr><tr><td><p>15</p></td><td><p>Vietnã</p></td><td><p>42.850</p></td><td><p>1,6%</p></td><td><p>686,63</p></td></tr><tr><td></td><td><p>Outros</p></td><td><p>73.897</p></td><td><p>2,7%</p></td><td></td></tr><tr><td></td><td><p>Total</p></td><td><p>2.728.672</p></td><td><p>100,0%</p></td><td></td></tr></table>
+|  | Principais exportadores em 2019<br>(HS 7225.19.00 e 7226.19.00) |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Países | Quantidade (t) | Percentual | Preço ponderado (US$/t) |
+| 1 | Taipé Chinês | 477.723 | 17,5% | 773,24 |
+| 2 | Coreia do Sul | 463.753 | 17,0% | 690,34 |
+| 3 | Alemanha | 319.384 | 11,7% | 842,67 |
+| 4 | Japão | 253.372 | 9,3% | 989,07 |
+| 5 | China | 311.062 | 11,4% | 765,46 |
+| 6 | Áustria | 159.495 | 5,8% | 903,90 |
+| 7 | Rússia | 189.596 | 6,9% | 656,28 |
+| 8 | França | 72.248 | 2,6% | 1.054,34 |
+| 9 | Eslováquia | 74.199 | 2,7% | 928,83 |
+| 10 | Romênia | 65.638 | 2,4% | 934,50 |
+| 11 | Itália | 61.143 | 2,2% | 965,67 |
+| 12 | Turquia | 74.432 | 2,7% | 584,78 |
+| 13 | Eslovênia | 49.143 | 1,8% | 794,13 |
+| 14 | Hong Kong, China | 40.737 | 1,5% | 857,60 |
+| 15 | Vietnã | 42.850 | 1,6% | 686,63 |
+|  | Outros | 73.897 | 2,7% |  |
+|  | Total | 2.728.672 | 100,0% |  |
 
 A tabela mostra que as origens gravadas pelo Brasil representaram 57,6% das exportações globais em 2019, em termos de quantidade. Ademais, verifica-se que Turquia, Rússia e Vietnã apresentaram preços médios estimados mais competitivos que as origens gravadas, estando ainda o preço associado à Eslovênia abaixo do preço médio dessas quinze principais origens, que corresponde a US$ 828,50.
 
@@ -533,7 +691,19 @@ Adicionalmente, com o intuito de avaliar o perfil dos maiores exportadores, busc
 
 Nesse contexto, a EMBRACO e SEW apresentaram a balança comercial dos principais exportadores mundiais em termos de volume e valor, conforme dados do Trade Map:
 
-<table><tr></tr><tr><td><p>Balança comercial dos 10 principais países exportadores</p></td><td><p>2018</p></td><td><p>2019</p></td></tr><tr><td><p>Exportadores</p></td><td><p>t</p></td><td><p>US$</p></td><td><p>t</p></td><td><p>US$</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>422.663,00</p></td><td><p>313.877.000,00</p></td><td><p>407.151,26</p></td><td><p>277.390.000,00</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>413.248,00</p></td><td><p>323.267.000,00</p></td><td><p>417.242,00</p></td><td><p>318.976.000,00</p></td></tr><tr><td><p>Alemanha</p></td><td><p>271.528,00</p></td><td><p>244.460.000,00</p></td><td><p>229.213,00</p></td><td><p>176.249.000,00</p></td></tr><tr><td><p>China</p></td><td><p>-15.076,00</p></td><td><p>-55.438.000,00</p></td><td><p>-66.024,51</p></td><td><p>-71.487.000,00</p></td></tr><tr><td><p>Japão</p></td><td><p>263.164,00</p></td><td><p>86.909.000,00</p></td><td><p>197.753,45</p></td><td><p>204.249.000,00</p></td></tr><tr><td><p>Rússia</p></td><td><p>255.663,00</p></td><td><p>186.171.000,00</p></td><td><p>175.543,56</p></td><td><p>115.708.000,00</p></td></tr><tr><td><p>Áustria</p></td><td><p>141.199,00</p></td><td><p>139.806.000,00</p></td><td><p>133.727,81</p></td><td><p>118.593.000,00</p></td></tr><tr><td><p>Turquia</p></td><td><p>4.118,00</p></td><td><p>-18.870.000,00</p></td><td><p>-10.164,87</p></td><td><p>-19.536.000,00</p></td></tr><tr><td><p>França</p></td><td><p>-50.438,00</p></td><td><p>-17.018.000,00</p></td><td><p>-78.673,72</p></td><td><p>-43.946.000,00</p></td></tr><tr><td><p>Eslováquia</p></td><td><p>78.711,00</p></td><td><p>72.672.000,00</p></td><td><p>64.214,10</p></td><td><p>56.571.000,00</p></td></tr></table>
+| Balança comercial dos 10 principais países exportadores | 2018 | 2019 |  |  |
+| --- | --- | --- | --- | --- |
+| Exportadores | t | US$ | t | US$ |
+| Coreia do Sul | 422.663,00 | 313.877.000,00 | 407.151,26 | 277.390.000,00 |
+| Taipé Chinês | 413.248,00 | 323.267.000,00 | 417.242,00 | 318.976.000,00 |
+| Alemanha | 271.528,00 | 244.460.000,00 | 229.213,00 | 176.249.000,00 |
+| China | -15.076,00 | -55.438.000,00 | -66.024,51 | -71.487.000,00 |
+| Japão | 263.164,00 | 86.909.000,00 | 197.753,45 | 204.249.000,00 |
+| Rússia | 255.663,00 | 186.171.000,00 | 175.543,56 | 115.708.000,00 |
+| Áustria | 141.199,00 | 139.806.000,00 | 133.727,81 | 118.593.000,00 |
+| Turquia | 4.118,00 | -18.870.000,00 | -10.164,87 | -19.536.000,00 |
+| França | -50.438,00 | -17.018.000,00 | -78.673,72 | -43.946.000,00 |
+| Eslováquia | 78.711,00 | 72.672.000,00 | 64.214,10 | 56.571.000,00 |
 
 As empresas apontaram as seguintes questões sobre as origens não gravadas com saldos positivo de balança comercial: (i) não possuiriam fornecedores homologados pela EMBRACO ([CONFIDENCIAL] ) ou pela SEW ([CONFIDENCIAL] ); (ii) praticariam preços muito elevados (Japão, Áustria e Eslováquia) ou (iii) priorizariam o atendimento de outros mercados, restando pouco excedente exportador para o Brasil (Japão, Áustria e Eslováquia). Acrescentaram que Turquia e França apresentam balança comercial negativa, o que denotaria menor excedente exportável nessas origens.
 
@@ -543,7 +713,22 @@ Já a Aperam não se manifestou sobre esse quesito.
 
 Aqui, deve-se registrar que o saldo da balança comercial não foi analisado no Parecer SEI nº 11/2019. Assim, visando a seguir a linha de comparação feita nos critérios anteriores, a SDCOM extraiu os dados do Trade Map, considerando as transações envolvendo os códigos SH 7225.19 e 7226.19 em conjunto para os anos de 2018 e 2019, obtendo-se o seguinte cenário em termos de valor:
 
-<table><tr></tr><tr><td></td><td><p>Saldo da balança comercial por país - 2018 e 2019 (1.000 US$)</p></td><td></td><td></td></tr><tr><td></td><td><p>Países</p></td><td><p>2018</p></td><td><p>2019</p></td></tr><tr><td><p>1</p></td><td><p>Taipé Chinês</p></td><td><p>323.267,00</p></td><td><p>350.330,00</p></td></tr><tr><td><p>2</p></td><td><p>Coreia do Sul</p></td><td><p>313.877,00</p></td><td><p>277.391,00</p></td></tr><tr><td><p>3</p></td><td><p>Alemanha</p></td><td><p>248.343,00</p></td><td><p>185.298,00</p></td></tr><tr><td><p>4</p></td><td><p>Japão</p></td><td><p>286.909,00</p></td><td><p>204.140,00</p></td></tr><tr><td><p>5</p></td><td><p>China</p></td><td><p>- 55.438,00</p></td><td><p>- 85.426,00</p></td></tr><tr><td><p>6</p></td><td><p>Áustria</p></td><td><p>139.815,00</p></td><td><p>128.785,00</p></td></tr><tr><td><p>7</p></td><td><p>Rússia</p></td><td><p>186.171,00</p></td><td><p>123.514,00</p></td></tr><tr><td><p>8</p></td><td><p>França</p></td><td><p>- 17.018,00</p></td><td><p>- 43.826,00</p></td></tr><tr><td><p>9</p></td><td><p>Eslováquia</p></td><td><p>72.672,00</p></td><td><p>61.125,00</p></td></tr><tr><td><p>10</p></td><td><p>Romênia</p></td><td><p>- 10.679,00</p></td><td><p>11.078,00</p></td></tr><tr><td><p>11</p></td><td><p>Turquia</p></td><td><p>- 16.506,00</p></td><td><p>- 19.534,00</p></td></tr><tr><td><p>12</p></td><td><p>Eslovênia</p></td><td><p>18.236,00</p></td><td><p>12.445,00</p></td></tr><tr><td><p>13</p></td><td><p>Vietnã</p></td><td><p>- 5.486,00</p></td><td><p>- 38.992,00</p></td></tr></table>
+|  | Saldo da balança comercial por país - 2018 e 2019 (1.000 US$) |  |  |
+| --- | --- | --- | --- |
+|  | Países | 2018 | 2019 |
+| 1 | Taipé Chinês | 323.267,00 | 350.330,00 |
+| 2 | Coreia do Sul | 313.877,00 | 277.391,00 |
+| 3 | Alemanha | 248.343,00 | 185.298,00 |
+| 4 | Japão | 286.909,00 | 204.140,00 |
+| 5 | China | - 55.438,00 | - 85.426,00 |
+| 6 | Áustria | 139.815,00 | 128.785,00 |
+| 7 | Rússia | 186.171,00 | 123.514,00 |
+| 8 | França | - 17.018,00 | - 43.826,00 |
+| 9 | Eslováquia | 72.672,00 | 61.125,00 |
+| 10 | Romênia | - 10.679,00 | 11.078,00 |
+| 11 | Turquia | - 16.506,00 | - 19.534,00 |
+| 12 | Eslovênia | 18.236,00 | 12.445,00 |
+| 13 | Vietnã | - 5.486,00 | - 38.992,00 |
 
 Em teoria, países que são importadores líquidos do produto teriam menos incentivo a direcionar sua produção para outros destinos, além dos países com os quais já transacionam. Nesse contexto, verifica-se da tabela que, considerando o saldo consolidado dos códigos 7225.19 e 7226.19, em 2018 apresentaram saldo positivo nas transações em questão os países não gravados Japão, Áustria, Rússia, Eslováquia e Eslovênia e, em 2019, além desses mesmos países, a Romênia.
 
@@ -559,7 +744,17 @@ Ademais, registrou-se que, com base nos dados até então analisados, as possív
 
 Sobre esse quesito, as empresas EMBRACO e SEW apresentaram a evolução do volume e do preço das importações de aço GNO pelo Brasil, com base em dados da COMEX STAT, conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Importações brasileiras de aço GNO</p></td><td></td><td></td></tr><tr><td><p>Origens</p></td><td><p>2018</p></td><td><p>2019</p></td></tr><tr><td></td><td><p>t</p></td><td><p>US$/t</p></td><td><p>t</p></td><td><p>US$/t</p></td></tr><tr><td><p>China</p></td><td><p>24.698</p></td><td><p>800,94</p></td><td><p>21.807</p></td><td><p>816,24</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>2.134</p></td><td><p>840,85</p></td><td><p>1.957</p></td><td><p>815,86</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>3.743</p></td><td><p>783,07</p></td><td><p>565</p></td><td><p>769,47</p></td></tr><tr><td><p>Alemanha</p></td><td><p>12.224</p></td><td><p>984,02</p></td><td><p>6.080</p></td><td><p>881,01</p></td></tr><tr><td><p>Origens c/ AD</p></td><td><p>42.798</p></td><td><p>853,66</p></td><td><p>30.409</p></td><td><p>828,30</p></td></tr><tr><td><p>Demais origens</p></td><td><p>5.483</p></td><td><p>622,87</p></td><td><p>13.364</p></td><td><p>826,75</p></td></tr><tr><td><p>Importações Totais</p></td><td><p>48.281</p></td><td><p>827,45</p></td><td><p>43.773</p></td><td><p>827,83</p></td></tr></table>
+| Importações brasileiras de aço GNO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Origens | 2018 | 2019 |  |  |
+|  | t | US$/t | t | US$/t |
+| China | 24.698 | 800,94 | 21.807 | 816,24 |
+| Coreia do Sul | 2.134 | 840,85 | 1.957 | 815,86 |
+| Taipé Chinês | 3.743 | 783,07 | 565 | 769,47 |
+| Alemanha | 12.224 | 984,02 | 6.080 | 881,01 |
+| Origens c/ AD | 42.798 | 853,66 | 30.409 | 828,30 |
+| Demais origens | 5.483 | 622,87 | 13.364 | 826,75 |
+| Importações Totais | 48.281 | 827,45 | 43.773 | 827,83 |
 
 A respeito dos dados apresentados, as empresas destacaram a tendência de queda nas importações brasileiras totais de aço GNO, que só não teria sido mais acentuada em decorrência do aumento das importações originárias das demais origens, em especial da Áustria.
 
@@ -583,9 +778,40 @@ Ao observar os dados, percebe-se que China, Coreia do Sul, Taipé Chinês e Alem
 
 Além disso, constata-se que as quatro origens sob análise corresponderam, em T12, a [CONFIDENCIAL] 60-70% das importações totais brasileiras, sendo [CONFIDENCIAL].
 
-<table><tr></tr><tr><td><p>Importações Brasileiras das NCM 7225.19.00 e 7226.19.00 de T1 a T6 (t)</p></td></tr><tr><td><p>Origem</p></td><td><p>T1</p></td><td><p>% total</p></td><td><p>T2</p></td><td><p>% total</p></td><td><p>T3</p></td><td><p>% total</p></td><td><p>T4</p></td><td><p>% total</p></td><td><p>T5</p></td><td><p>% total</p></td><td><p>T6</p></td><td><p>% total</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>41,18</p></td><td><p>0-10</p></td><td><p>55,96</p></td><td><p>0-10</p></td><td><p>115,44</p></td><td><p>0-10</p></td><td><p>76,11</p></td><td><p>0-10</p></td><td><p>106,92</p></td><td><p>0-10</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>30-40</p></td><td><p>162,52</p></td><td><p>20-30</p></td><td><p>259,62</p></td><td><p>50-60</p></td><td><p>248,35</p></td><td><p>40-50</p></td><td><p>234,67</p></td><td><p>50-60</p></td><td><p>303,00</p></td><td><p>40-50</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>100,0</p></td><td><p>20-30</p></td><td><p>224,85</p></td><td><p>30-40</p></td><td><p>154,85</p></td><td><p>20-30</p></td><td><p>217,19</p></td><td><p>20-30</p></td><td><p>252,68</p></td><td><p>30-40</p></td><td><p>312,22</p></td><td><p>30-40</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>175,81</p></td><td><p>10-20</p></td><td><p>195,78</p></td><td><p>10-20</p></td><td><p>182,00</p></td><td><p>10-20</p></td><td><p>82,53</p></td><td><p>0-10</p></td><td><p>236,09</p></td><td><p>10-20</p></td></tr><tr><td><p>Total sob análise</p></td><td><p>100,0</p></td><td><p>70-80</p></td><td><p>179,66</p></td><td><p>80-90</p></td><td><p>206,48</p></td><td><p>91,4%</p></td><td><p>221,81</p></td><td><p>90-100</p></td><td><p>209,24</p></td><td><p>90-100</p></td><td><p>286,77</p></td><td><p>90-100</p></td></tr><tr><td><p>Áustria</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>0-10</p></td></tr><tr><td><p>Japão</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>87,35</p></td><td><p>10-20</p></td><td><p>46,25</p></td><td><p>0-10</p></td><td><p>8,10</p></td><td><p>0-10</p></td><td><p>1,24</p></td><td><p>0-10</p></td><td><p>6,41</p></td><td><p>0-10</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>881,02</p></td><td><p>0-10</p></td><td><p>154,80</p></td><td><p>0-10</p></td><td><p>177,96</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Rússia</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>172,10</p></td><td><p>0-10</p></td><td><p>105,91</p></td><td><p>0-10</p></td><td><p>467,99</p></td><td><p>0-10</p></td><td><p>96,98</p></td><td><p>0-10</p></td><td><p>46,03</p></td><td><p>0-10</p></td></tr><tr><td><p>Vietnã</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Outros</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>15,78</p></td><td><p>0-10</p></td><td><p>74,80</p></td><td><p>0-10</p></td><td><p>41,29</p></td><td><p>0-10</p></td><td><p>113,52</p></td><td><p>0-10</p></td><td><p>11,31</p></td><td><p>0-10</p></td></tr><tr><td><p>Total (exceto ob análise)</p></td><td><p>100,0</p></td><td><p>20-30</p></td><td><p>90,42</p></td><td><p>10-20</p></td><td><p>56,95</p></td><td><p>0-10</p></td><td><p>60,08</p></td><td><p>0-10</p></td><td><p>26,82</p></td><td><p>0-10</p></td><td><p>11,94</p></td><td><p>0-10</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td></td><td><p>157,01</p></td><td></td><td><p>168,53</p></td><td></td><td><p>180,77</p></td><td></td><td><p>162,95</p></td><td></td><td><p>217,02</p></td><td></td></tr></table>
+| Importações Brasileiras das NCM 7225.19.00 e 7226.19.00 de T1 a T6 (t) |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Origem | T1 | % total | T2 | % total | T3 | % total | T4 | % total | T5 | % total | T6 | % total |
+| Alemanha | 100,0 | 0-10 | 41,18 | 0-10 | 55,96 | 0-10 | 115,44 | 0-10 | 76,11 | 0-10 | 106,92 | 0-10 |
+| China | 100,0 | 30-40 | 162,52 | 20-30 | 259,62 | 50-60 | 248,35 | 40-50 | 234,67 | 50-60 | 303,00 | 40-50 |
+| Taipé Chinês | 100,0 | 20-30 | 224,85 | 30-40 | 154,85 | 20-30 | 217,19 | 20-30 | 252,68 | 30-40 | 312,22 | 30-40 |
+| Coreia do Sul | 100,0 | 10-20 | 175,81 | 10-20 | 195,78 | 10-20 | 182,00 | 10-20 | 82,53 | 0-10 | 236,09 | 10-20 |
+| Total sob análise | 100,0 | 70-80 | 179,66 | 80-90 | 206,48 | 91,4% | 221,81 | 90-100 | 209,24 | 90-100 | 286,77 | 90-100 |
+| Áustria | - | - | - | - | - | - | - | - | - | - | 100,0 | 0-10 |
+| Japão | 100,0 | 10-20 | 87,35 | 10-20 | 46,25 | 0-10 | 8,10 | 0-10 | 1,24 | 0-10 | 6,41 | 0-10 |
+| Índia | 100,0 | 0-10 | 881,02 | 0-10 | 154,80 | 0-10 | 177,96 | 0-10 | - | - | - | - |
+| Rússia | 100,0 | 0-10 | 172,10 | 0-10 | 105,91 | 0-10 | 467,99 | 0-10 | 96,98 | 0-10 | 46,03 | 0-10 |
+| Vietnã | - | - | - | - | - | - | - | - | - | - | - | - |
+| Outros | 100,0 | 0-10 | 15,78 | 0-10 | 74,80 | 0-10 | 41,29 | 0-10 | 113,52 | 0-10 | 11,31 | 0-10 |
+| Total (exceto ob análise) | 100,0 | 20-30 | 90,42 | 10-20 | 56,95 | 0-10 | 60,08 | 0-10 | 26,82 | 0-10 | 11,94 | 0-10 |
+| Total | 100,0 |  | 157,01 |  | 168,53 |  | 180,77 |  | 162,95 |  | 217,02 |  |
 
-<table><tr></tr><tr><td><p>Importações Brasileiras das NCMs 7225.19.00 e 7226.19.00 de T7 a T13* (t)</p></td></tr><tr><td><p>Origem</p></td><td><p>T7</p></td><td><p>% total</p></td><td><p>T8</p></td><td><p>% total</p></td><td><p>T9</p></td><td><p>% total</p></td><td><p>T10</p></td><td><p>% total</p></td><td><p>T11</p></td><td><p>% total</p></td><td><p>T12</p></td><td><p>% total</p></td><td><p>T13*</p></td><td><p>% total</p></td></tr><tr><td><p>Alemanha</p></td><td><p>79,2</p></td><td><p>0-10</p></td><td><p>579,3</p></td><td><p>10-20</p></td><td><p>1.378,8</p></td><td><p>30-40</p></td><td><p>1.789,6</p></td><td><p>40-50</p></td><td><p>982,2</p></td><td><p>20-30</p></td><td><p>488,5</p></td><td><p>10-20</p></td><td><p>116,0</p></td><td><p>0-10</p></td></tr><tr><td><p>China</p></td><td><p>189,1</p></td><td><p>30-40</p></td><td><p>173,1</p></td><td><p>30-40</p></td><td><p>103,3</p></td><td><p>20-30</p></td><td><p>107,3</p></td><td><p>20-30</p></td><td><p>181,4</p></td><td><p>50-60</p></td><td><p>160,4</p></td><td><p>40-50</p></td><td><p>75,4</p></td><td><p>30-40</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>234,6</p></td><td><p>30-40</p></td><td><p>196,0</p></td><td><p>20-30</p></td><td><p>95,2</p></td><td><p>10-20</p></td><td><p>45,9</p></td><td><p>0-10</p></td><td><p>40,1</p></td><td><p>0-10</p></td><td><p>6,1</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>382,0</p></td><td><p>20-30</p></td><td><p>249,7</p></td><td><p>10-20</p></td><td><p>120,3</p></td><td><p>10-20</p></td><td><p>117,2</p></td><td><p>10-20</p></td><td><p>46,3</p></td><td><p>0-10</p></td><td><p>42,4</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>Total sob análise</p></td><td><p>230,1</p></td><td><p>90-100</p></td><td><p>210,4</p></td><td><p>90-100</p></td><td><p>158,7</p></td><td><p>90-100</p></td><td><p>161,8</p></td><td><p>80-90</p></td><td><p>148,4</p></td><td><p>80-90</p></td><td><p>105,5</p></td><td><p>60-70</p></td><td><p>40,5</p></td><td><p>40-50</p></td></tr><tr><td><p>Áustria</p></td><td><p>2.587,3</p></td><td><p>0-10</p></td><td><p>564,3</p></td><td><p>0-10</p></td><td><p>812,4</p></td><td><p>0-10</p></td><td><p>5.070,3</p></td><td><p>0-10</p></td><td><p>3.045,6</p></td><td><p>0-10</p></td><td><p>13.543,7</p></td><td><p>20-30</p></td><td><p>9.685,6</p></td><td><p>20-30</p></td></tr><tr><td><p>Japão</p></td><td><p>6,0</p></td><td><p>0-10</p></td><td><p>16,4</p></td><td><p>0-10</p></td><td><p>0,4</p></td><td><p>0-10</p></td><td><p>4,6</p></td><td><p>0-10</p></td><td><p>2,8</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>0-10</p></td></tr><tr><td><p>Índia</p></td><td><p>2.061,9</p></td><td><p>0-10</p></td><td><p>6.738,4</p></td><td><p>0-10</p></td><td><p>4.439,9</p></td><td><p>0-10</p></td><td><p>46,0</p></td><td><p>0-10</p></td><td><p>3.246,1</p></td><td><p>0-10</p></td><td><p>1.189,0</p></td><td><p>0-10</p></td><td><p>7.960,9</p></td><td><p>10-20</p></td></tr><tr><td><p>Rússia</p></td><td><p>64,2</p></td><td><p>0-10</p></td><td><p>63,7</p></td><td><p>0-10</p></td><td><p>47,7</p></td><td><p>0-10</p></td><td><p>31,0</p></td><td><p>0-10</p></td><td><p>85,7</p></td><td><p>0-10</p></td><td><p>50,8</p></td><td><p>0-10</p></td><td><p>14,1</p></td><td><p>0-10</p></td></tr><tr><td><p>Vietnã</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>16,6</p></td><td><p>0-10</p></td><td><p>189,7</p></td><td><p>0-10</p></td><td><p>2.689,9</p></td><td><p>10-20</p></td></tr><tr><td><p>Outros</p></td><td><p>50,9</p></td><td><p>0-10</p></td><td><p>17,5</p></td><td><p>0-10</p></td><td><p>-</p></td><td><p>0-10</p></td><td><p>39,6</p></td><td><p>0-10</p></td><td><p>2,3</p></td><td><p>0-10</p></td><td><p>15,7</p></td><td><p>0-10</p></td><td><p>19,6</p></td><td><p>0-10</p></td></tr><tr><td><p>Total (exceto ob análise)</p></td><td><p>54,4</p></td><td><p>0-10</p></td><td><p>66,2</p></td><td><p>0-10</p></td><td><p>38,7</p></td><td><p>0-10</p></td><td><p>57,2</p></td><td><p>10-20</p></td><td><p>57,4</p></td><td><p>10-20</p></td><td><p>136,1</p></td><td><p>30-40</p></td><td><p>167,1</p></td><td><p>50-60</p></td></tr><tr><td><p>Total</p></td><td><p>185,5</p></td><td><p></p></td><td><p>173,8</p></td><td><p></p></td><td><p>128,2</p></td><td><p></p></td><td><p>135,3</p></td><td><p></p></td><td><p>125,3</p></td><td><p></p></td><td><p>113,3</p></td><td><p></p></td><td><p>72,6</p></td><td><p></p></td></tr><tr><td><p>*T13 abrange apenas o período de janeiro a abril de 2020.</p></td></tr></table>
+| Importações Brasileiras das NCMs 7225.19.00 e 7226.19.00 de T7 a T13\* (t) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Origem | T7 | % total | T8 | % total | T9 | % total | T10 | % total | T11 | % total | T12 | % total | T13\* | % total |
+| Alemanha | 79,2 | 0-10 | 579,3 | 10-20 | 1.378,8 | 30-40 | 1.789,6 | 40-50 | 982,2 | 20-30 | 488,5 | 10-20 | 116,0 | 0-10 |
+| China | 189,1 | 30-40 | 173,1 | 30-40 | 103,3 | 20-30 | 107,3 | 20-30 | 181,4 | 50-60 | 160,4 | 40-50 | 75,4 | 30-40 |
+| Taipé Chinês | 234,6 | 30-40 | 196,0 | 20-30 | 95,2 | 10-20 | 45,9 | 0-10 | 40,1 | 0-10 | 6,1 | 0-10 | - | - |
+| Coreia do Sul | 382,0 | 20-30 | 249,7 | 10-20 | 120,3 | 10-20 | 117,2 | 10-20 | 46,3 | 0-10 | 42,4 | 0-10 | - | - |
+| Total sob análise | 230,1 | 90-100 | 210,4 | 90-100 | 158,7 | 90-100 | 161,8 | 80-90 | 148,4 | 80-90 | 105,5 | 60-70 | 40,5 | 40-50 |
+| Áustria | 2.587,3 | 0-10 | 564,3 | 0-10 | 812,4 | 0-10 | 5.070,3 | 0-10 | 3.045,6 | 0-10 | 13.543,7 | 20-30 | 9.685,6 | 20-30 |
+| Japão | 6,0 | 0-10 | 16,4 | 0-10 | 0,4 | 0-10 | 4,6 | 0-10 | 2,8 | 0-10 | - | 0-10 | - | 0-10 |
+| Índia | 2.061,9 | 0-10 | 6.738,4 | 0-10 | 4.439,9 | 0-10 | 46,0 | 0-10 | 3.246,1 | 0-10 | 1.189,0 | 0-10 | 7.960,9 | 10-20 |
+| Rússia | 64,2 | 0-10 | 63,7 | 0-10 | 47,7 | 0-10 | 31,0 | 0-10 | 85,7 | 0-10 | 50,8 | 0-10 | 14,1 | 0-10 |
+| Vietnã | 100,0 | 0-10 | - | - | - | - | - | - | 16,6 | 0-10 | 189,7 | 0-10 | 2.689,9 | 10-20 |
+| Outros | 50,9 | 0-10 | 17,5 | 0-10 | - | 0-10 | 39,6 | 0-10 | 2,3 | 0-10 | 15,7 | 0-10 | 19,6 | 0-10 |
+| Total (exceto ob análise) | 54,4 | 0-10 | 66,2 | 0-10 | 38,7 | 0-10 | 57,2 | 10-20 | 57,4 | 10-20 | 136,1 | 30-40 | 167,1 | 50-60 |
+| Total | 185,5 |  | 173,8 |  | 128,2 |  | 135,3 |  | 125,3 |  | 113,3 |  | 72,6 |  |
+| \*T13 abrange apenas o período de janeiro a abril de 2020. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Quando se observa a variação desde o último período analisado pela avaliação de interesse público realizada em 2019, verifica-se que, de T10 a T12, houve queda das importações totais (-16,3%) e das importações das origens investigadas (-34,8%) e um elevado aumento percentual das importações de outras origens (137,8%).
 
@@ -605,7 +831,17 @@ Consoante o Parecer SEI nº 11/2019, origens não gravadas (tais como, França, 
 
 Na presente avaliação, a tabela abaixo apresenta os valores cobrados por cada origem, considerando as importações depuradas.
 
-<table><tr></tr><tr><td><p>Evolução de preços (nº índice)</p></td></tr><tr><td><p>Origem</p></td><td><p>T1</p></td><td><p>T2</p></td><td><p>T3</p></td><td><p>T4</p></td><td><p>T5</p></td><td><p>T6</p></td><td><p>T7</p></td><td><p>T8</p></td><td><p>T9</p></td><td><p>T10</p></td><td><p>T11</p></td><td><p>T12</p></td><td><p>T13</p></td></tr><tr><td><p>Indústria doméstica</p></td><td><p>100,0</p></td><td><p>132,65</p></td><td><p>99,63</p></td><td><p>113,01</p></td><td><p>121,31</p></td><td><p>103,54</p></td><td><p>104,16</p></td><td><p>80,51</p></td><td><p>65,52</p></td><td><p>73,95</p></td><td><p>83,21</p></td><td><p>75,69</p></td><td><p>69,36</p></td></tr><tr><td><p>Alemanha</p></td><td><p>100,0</p></td><td><p>500,25</p></td><td><p>169,04</p></td><td><p>452,43</p></td><td><p>148,44</p></td><td><p>211,70</p></td><td><p>141,14</p></td><td><p>108,45</p></td><td><p>96,55</p></td><td><p>101,82</p></td><td><p>133,23</p></td><td><p>120,26</p></td><td><p>101,71</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>144,95</p></td><td><p>128,55</p></td><td><p>118,23</p></td><td><p>139,69</p></td><td><p>111,29</p></td><td><p>113,10</p></td><td><p>104,05</p></td><td><p>83,01</p></td><td><p>82,55</p></td><td><p>99,94</p></td><td><p>101,49</p></td><td><p>95,03</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>100,0</p></td><td><p>129,93</p></td><td><p>123,60</p></td><td><p>117,89</p></td><td><p>130,06</p></td><td><p>121,65</p></td><td><p>110,07</p></td><td><p>107,43</p></td><td><p>95,74</p></td><td><p>80,77</p></td><td><p>101,20</p></td><td><p>100,60</p></td><td><p>-</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>100,0</p></td><td><p>140,49</p></td><td><p>147,93</p></td><td><p>122,31</p></td><td><p>137,30</p></td><td><p>109,39</p></td><td><p>108,62</p></td><td><p>106,68</p></td><td><p>90,18</p></td><td><p>81,21</p></td><td><p>99,43</p></td><td><p>97,18</p></td><td><p>-</p></td></tr><tr><td><p>Áustria</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>97,31</p></td><td><p>84,93</p></td><td><p>76,22</p></td><td><p>76,29</p></td><td><p>82,35</p></td><td><p>72,42</p></td><td><p>71,02</p></td></tr><tr><td><p>Índia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>99,84</p></td><td><p>75,76</p></td><td><p>71,25</p></td><td><p>86,84</p></td><td><p>84,86</p></td><td><p>83,35</p></td></tr><tr><td><p>Vietnã</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>93,87</p></td><td><p>78,49</p></td><td><p>80,95</p></td></tr></table>
+| Evolução de preços (nº índice) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Origem | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 |
+| Indústria doméstica | 100,0 | 132,65 | 99,63 | 113,01 | 121,31 | 103,54 | 104,16 | 80,51 | 65,52 | 73,95 | 83,21 | 75,69 | 69,36 |
+| Alemanha | 100,0 | 500,25 | 169,04 | 452,43 | 148,44 | 211,70 | 141,14 | 108,45 | 96,55 | 101,82 | 133,23 | 120,26 | 101,71 |
+| China | 100,0 | 144,95 | 128,55 | 118,23 | 139,69 | 111,29 | 113,10 | 104,05 | 83,01 | 82,55 | 99,94 | 101,49 | 95,03 |
+| Taipé Chinês | 100,0 | 129,93 | 123,60 | 117,89 | 130,06 | 121,65 | 110,07 | 107,43 | 95,74 | 80,77 | 101,20 | 100,60 | - |
+| Coreia do Sul | 100,0 | 140,49 | 147,93 | 122,31 | 137,30 | 109,39 | 108,62 | 106,68 | 90,18 | 81,21 | 99,43 | 97,18 | - |
+| Áustria | - | - | - | - | - | 100,0 | 97,31 | 84,93 | 76,22 | 76,29 | 82,35 | 72,42 | 71,02 |
+| Índia | - | - | - | - | - | - | 100,0 | 99,84 | 75,76 | 71,25 | 86,84 | 84,86 | 83,35 |
+| Vietnã | - | - | - | - | - | - | 100,0 | - | - | - | 93,87 | 78,49 | 80,95 |
 
 Como se pode observar, há também aqui alterações em relação às conclusões obtidas na avaliação de interesse público passada: enquanto lá se verificou que, em 2018, os preços praticados pelas origens não gravadas eram superiores à média mundial e à média cobrada pela indústria doméstica, aqui constatou-se que, em 2019, os preços praticados pelas origens não gravadas (como Áustria, Índia e Vietnã) são inferiores à média mundial de US$ 854,66/t e à média cobrada pela indústria doméstica.
 
@@ -681,7 +917,32 @@ e) Marrocos: aplica salvaguardas sobre diversos produtos de aço.
 
 A WEG, por sua vez, apresentou relatório da Organização Mundial do Comércio (OMC), incluindo medidas em vigor e investigações iniciadas, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Medidas restritivas de comércio - SH 7225.19 e 7226.19</p></td></tr><tr><td><p>Member imposing</p></td><td><p>Partner affected</p></td><td><p>Requirements</p></td><td><p>Phase</p></td></tr><tr><td><p>Australia</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Canada</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>European Union</p></td><td><p>Bilateral</p></td><td><p>Anti dumping</p></td><td><p>In force</p></td></tr><tr><td><p>European Union</p></td><td><p>Bilateral</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>India</p></td><td><p>All Members</p></td><td><p>Safeguards</p></td><td><p>In force</p></td></tr><tr><td><p>India</p></td><td><p>Bilateral</p></td><td><p>Anti dumping</p></td><td><p>In force</p></td></tr><tr><td><p>Japan</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Japan</p></td><td><p>Bilateral</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Kyrgyz Republic</p></td><td><p>All Members</p></td><td><p>Sanitary and Phytosanitary</p></td><td><p>Initiation</p></td></tr><tr><td><p>Mali</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Morocco</p></td><td><p>All Members</p></td><td><p>Safeguards</p></td><td><p>In force</p></td></tr><tr><td><p>New Zealand</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Philippines</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Russian Federation</p></td><td><p>Bilateral</p></td><td><p>Anti dumping</p></td><td><p>In force</p></td></tr><tr><td><p>Singapore</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Switzerland</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Chinese Taipei</p></td><td><p>Bilateral</p></td><td><p>Anti dumping</p></td><td><p>Initiation</p></td></tr><tr><td><p>Chinese Taipei</p></td><td><p>Bilateral</p></td><td><p>Countervailing</p></td><td><p>Initiation</p></td></tr><tr><td><p>Thailand</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>Turkey</p></td><td><p>All Members</p></td><td><p>Quantitative Restrictions</p></td><td><p>In force</p></td></tr><tr><td><p>United States of America</p></td><td><p>Bilateral</p></td><td><p>Anti dumping</p></td><td><p>In force</p></td></tr><tr><td><p>United States of America</p></td><td><p>Bilateral</p></td><td><p>Anti dumping</p></td><td><p>Initiation</p></td></tr><tr><td><p>United States of America</p></td><td><p>Bilateral</p></td><td><p>Countervailing</p></td><td><p>In force</p></td></tr></table>
+| Medidas restritivas de comércio - SH 7225.19 e 7226.19 |  |  |  |
+| --- | --- | --- | --- |
+| Member imposing | Partner affected | Requirements | Phase |
+| Australia | All Members | Quantitative Restrictions | In force |
+| Canada | All Members | Quantitative Restrictions | In force |
+| European Union | Bilateral | Anti dumping | In force |
+| European Union | Bilateral | Quantitative Restrictions | In force |
+| India | All Members | Safeguards | In force |
+| India | Bilateral | Anti dumping | In force |
+| Japan | All Members | Quantitative Restrictions | In force |
+| Japan | Bilateral | Quantitative Restrictions | In force |
+| Kyrgyz Republic | All Members | Sanitary and Phytosanitary | Initiation |
+| Mali | All Members | Quantitative Restrictions | In force |
+| Morocco | All Members | Safeguards | In force |
+| New Zealand | All Members | Quantitative Restrictions | In force |
+| Philippines | All Members | Quantitative Restrictions | In force |
+| Russian Federation | Bilateral | Anti dumping | In force |
+| Singapore | All Members | Quantitative Restrictions | In force |
+| Switzerland | All Members | Quantitative Restrictions | In force |
+| Chinese Taipei | Bilateral | Anti dumping | Initiation |
+| Chinese Taipei | Bilateral | Countervailing | Initiation |
+| Thailand | All Members | Quantitative Restrictions | In force |
+| Turkey | All Members | Quantitative Restrictions | In force |
+| United States of America | Bilateral | Anti dumping | In force |
+| United States of America | Bilateral | Anti dumping | Initiation |
+| United States of America | Bilateral | Countervailing | In force |
 
 A Aperam, por sua vez, indicou a aplicação, pelos Estados Unidos, de medidas antidumping e compensatórias às importações originárias da China e do Taipé Chinês e de medidas antidumping às importações originárias da Coreia do Sul. Destacou ainda a sobretaxa de 25% aplicada pelos EUA sobre as importações de diversos tipos de aço, incluindo o produto sob análise, com base na Seção 232, alegando ameaças à segurança nacional.
 
@@ -689,7 +950,16 @@ Conforme já apresentado neste documento, não há outras medidas de defesa come
 
 Acerca de medidas aplicadas por outros países, em consulta ao Portal Integrado de Inteligência Comercial (Integrated Trade Intelligence Portal - I-TIP) da OMC, verificou-se que, além das medidas antidumping aplicadas pelo Brasil, estão em vigor as seguintes medidas de defesa comercial, considerando os códigos SH 7225.19 e 7226.19:
 
-<table><tr></tr><tr><td><p>Medidas de defesa comercial aplicadas por outros países sobre os produtos SH 722519 e 722619</p></td></tr><tr><td><p>País/Membro aplicador</p></td><td><p>Parceiro Afetado</p></td><td><p>Medida de defesa comercial</p></td></tr><tr><td><p>União Europeia</p></td><td><p>Brasil, China, Irã, Rússia, Ucrânia</p></td><td><p>Antidumping</p></td></tr><tr><td><p>Índia</p></td><td><p>Brasil, China, Indonésia, Japão, Coreia do Sul, Rússia e Ucrânia</p></td><td><p>Antidumping</p></td></tr><tr><td></td><td><p>Mundo</p></td><td><p>Salvaguardas</p></td></tr><tr><td><p>Marrocos</p></td><td><p>Mundo</p></td><td><p>Salvaguardas</p></td></tr><tr><td><p>Rússia</p></td><td><p>China</p></td><td><p>Antidumping</p></td></tr><tr><td><p>Estados Unidos</p></td><td><p>Austrália, Áustria, Bélgica, Brasil, China, França, Alemanha, Índia, Itália, Japão, Coreia do Sul, Países Baixos, África do Sul, Taipé Chinês, Turquia e Reino Unido</p></td><td><p>Antidumping</p></td></tr><tr><td></td><td><p>Brasil, China, Índia e Coreia do Sul</p></td><td><p>Medida compensatória</p></td></tr></table>
+| Medidas de defesa comercial aplicadas por outros países sobre os produtos SH 722519 e 722619 |  |  |
+| --- | --- | --- |
+| País/Membro aplicador | Parceiro Afetado | Medida de defesa comercial |
+| União Europeia | Brasil, China, Irã, Rússia, Ucrânia | Antidumping |
+| Índia | Brasil, China, Indonésia, Japão, Coreia do Sul, Rússia e Ucrânia | Antidumping |
+|  | Mundo | Salvaguardas |
+| Marrocos | Mundo | Salvaguardas |
+| Rússia | China | Antidumping |
+| Estados Unidos | Austrália, Áustria, Bélgica, Brasil, China, França, Alemanha, Índia, Itália, Japão, Coreia do Sul, Países Baixos, África do Sul, Taipé Chinês, Turquia e Reino Unido | Antidumping |
+|  | Brasil, China, Índia e Coreia do Sul | Medida compensatória |
 
 Nota-se, então, que, das medidas de defesa comercial listadas no Parecer SEI nº 11/2019, não estão mais em vigor (i) as medidas compensatórias aplicadas pelos Estados Unidos face às importações de Taipé Chinês, (ii) as salvaguardas comerciais impostas pela União Europeia e (iii) as medidas antidumping aplicadas pela Indonésia às importações oriundas da China, Índia e Tailândia.
 
@@ -723,7 +993,10 @@ A Aperam, por sua vez, argumentou que as empresas importadoras se beneficiariam,
 
 Ao se observar, então, os dados de importação, verifica-se a seguinte participação relativa de importações realizadas sob o regime de drawback em relação às importações totais, em termos de quantidade:
 
-<table><tr></tr><tr><td><p>Percentual das importações totais realizado sob o regime de drawback</p></td></tr><tr><td><p></p></td><td><p>T1</p></td><td><p>T2</p></td><td><p>T3</p></td><td><p>T4</p></td><td><p>T5</p></td><td><p>T6</p></td><td><p>T7</p></td><td><p>T8</p></td><td><p>T9</p></td><td><p>T10</p></td><td><p>T11</p></td><td><p>T12</p></td><td><p>T13</p></td><td><p>Média</p></td></tr><tr><td><p>% importações totais - regime drawback</p></td><td><p>80-90</p></td><td><p>70-80</p></td><td><p>60-70</p></td><td><p>80-90</p></td><td><p>90-100</p></td><td><p>90-100</p></td><td><p>90-100</p></td><td><p>80-90</p></td><td><p>90-100</p></td><td><p>90-100</p></td><td><p>90-100</p></td><td><p>90-100</p></td><td><p>90-100</p></td><td><p>80-90</p></td></tr></table>
+| Percentual das importações totais realizado sob o regime de drawback |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 | Média |
+| % importações totais - regime drawback | 80-90 | 70-80 | 60-70 | 80-90 | 90-100 | 90-100 | 90-100 | 80-90 | 90-100 | 90-100 | 90-100 | 90-100 | 90-100 | 80-90 |
 
 De T1 a T13, a média de participação das importações realizadas sob esse regime em relação ao total foi de [CONFIDENCIAL]80-90% . No entanto, percebe-se que a participação era, em média, mais baixa de T1 a T5, e se mantém em patamar mais elevado no período mais recente. Com efeito, ao se tomar o período de T10 a T13, a média passa a ser [CONFIDENCIAL] 90-100%.
 
@@ -733,7 +1006,22 @@ Assim, no contexto do mercado brasileiro de aço GNO, o elevado valor da alíquo
 
 Conforme o disposto no Parecer SEI nº 11/2019, o Brasil possuía os seguintes acordos de preferências tarifárias relativos aos códigos NCM 7225.19.00 e 7226.19.00, sendo que nenhuma das origens era relevante às importações brasileiras:
 
-<table><tr></tr><tr><td><p>Preferências tarifárias (NCMs 7225.19.00 e 7226.19.00</p></td></tr><tr><td><p>País</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE - 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE - 36 - Mercosul - Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE - 35 - Mercosul - Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE - 72 - Mercosul - Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>APTR04 - Cuba - Brasil</p></td><td><p>28%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE - 59 - Mercosul - Equador</p></td><td><p>69%</p></td></tr><tr><td><p>Egito</p></td><td><p>ALC - Mercosul - Egito</p></td><td><p>30%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC - Mercosul - Israel</p></td><td><p>90%</p></td></tr><tr><td><p>México</p></td><td><p>APTR04 - México - Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE - 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE - 58 - Mercosul - Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE - 18 - Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>APTR04 - Venezuela - Brasil</p></td><td><p>28%</p></td></tr></table>
+| Preferências tarifárias (NCMs 7225.19.00 e 7226.19.00 |  |  |
+| --- | --- | --- |
+| País | Base Legal | Preferência Tarifária |
+| Argentina | ACE - 18 - Mercosul | 100% |
+| Bolívia | ACE - 36 - Mercosul - Bolívia | 100% |
+| Chile | ACE - 35 - Mercosul - Chile | 100% |
+| Colômbia | ACE - 72 - Mercosul - Colômbia | 100% |
+| Cuba | APTR04 - Cuba - Brasil | 28% |
+| Equador | ACE - 59 - Mercosul - Equador | 69% |
+| Egito | ALC - Mercosul - Egito | 30% |
+| Israel | ALC - Mercosul - Israel | 90% |
+| México | APTR04 - México - Brasil | 20% |
+| Paraguai | ACE - 18 - Mercosul | 100% |
+| Peru | ACE - 58 - Mercosul - Peru | 100% |
+| Uruguai | ACE - 18 - Mercosul | 100% |
+| Venezuela | APTR04 - Venezuela - Brasil | 28% |
 
 Na presente avaliação de interesse público, verificou-se que tais conclusões permanecem válidas: os acordos comerciais continuam em vigor e os países aos quais foram concedidas preferências tarifárias não são fontes relevantes às importações brasileiras.
 
@@ -759,7 +1047,16 @@ Caso seja aprovado em [CONFIDENCIAL] é realizada a certificação [CONFIDENCIAL
 
 Retoma-se também que, conforme verificação in loco realizada no âmbito da avaliação de interesse público anterior, os fornecedores já homologados pela EMBRACO eram os seguintes:
 
-<table><tr></tr><tr><td><p>Fornecedores homologados pela EMBRACO até maio de 2019</p></td></tr><tr><td><p>Origem</p></td><td><p>Empresa</p></td><td><p>Especificação do Aço</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Fornecedores homologados pela EMBRACO até maio de 2019 |  |  |
+| --- | --- | --- |
+| Origem | Empresa | Especificação do Aço |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Ademais, naquela oportunidade, a empresa apresentou documentos sobre a reprovação de produtos provenientes de uma empresa alemã ([CONFIDENCIAL]) e de outra japonesa ([CONFIDENCIAL]). De acordo com a empresa, no processo de homologação das duas empresas citadas, todas as etapas de certificações descritas acima foram realizadas. Ademais, a empresa afirmou que os fornecedores foram aprovados nas etapas [CONFIDENCIAL] contudo, reprovados [CONFIDENCIAL].
 
@@ -769,7 +1066,21 @@ Especificamente, a EMBRACO apresentou os seguintes documentos que se referem a f
 
 Consolidando os processos de homologação, a EMBRACO apresentou a tabela a seguir:
 
-<table><tr></tr><tr><td><p>Atualização dos processos de homologação de fornecedores pela EMBRACO</p></td></tr><tr><td><p>País de Origem</p></td><td><p>Fornecedor</p></td><td><p>Final do Processo de Homologação</p></td><td><p>Status</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr><tr><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td><td><p>[CONFIDENCIAL]</p></td></tr></table>
+| Atualização dos processos de homologação de fornecedores pela EMBRACO |  |  |  |
+| --- | --- | --- | --- |
+| País de Origem | Fornecedor | Final do Processo de Homologação | Status |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Por fim, segundo a empresa, apesar da homologação de novos fornecedores, [CONFIDENCIAL].
 
@@ -809,7 +1120,21 @@ Não tendo as partes interessadas apresentado considerações sobre o mercado no
 
 Nesse sentido, para dimensionar o mercado brasileiro de aço GNO, foram consideradas as quantidades vendidas no mercado interno, líquidas de devoluções, e as quantidades totais importadas, apuradas com base nos dados oficiais da Receita Federal do Brasil.
 
-<table><tr></tr><tr><td><p>Mercado brasileiro de aço GNO (nº índice)</p></td></tr><tr><td><p>Períodos</p></td><td><p>Vendas ID - Mercado Interno</p></td><td><p>% MB</p></td><td><p>Importações - Origens sob análise</p></td><td><p>% MB</p></td><td><p>Importações - Outras origens</p></td><td><p>% MB</p></td><td><p>Mercado brasileiro (MB)</p></td></tr><tr><td><p>T1</p></td><td><p>100,0</p></td><td><p>70-80</p></td><td><p>100,0</p></td><td><p>10-20</p></td><td><p>100,0</p></td><td><p>0-10</p></td><td><p>100,0</p></td></tr><tr><td><p>T2</p></td><td><p>92,2</p></td><td><p>60-70</p></td><td><p>179,7</p></td><td><p>20-30</p></td><td><p>90,4</p></td><td><p>0-10</p></td><td><p>107,8</p></td></tr><tr><td><p>T3</p></td><td><p>62,2</p></td><td><p>50-60</p></td><td><p>206,5</p></td><td><p>40-50</p></td><td><p>57,0</p></td><td><p>0-10</p></td><td><p>87,8</p></td></tr><tr><td><p>T4</p></td><td><p>118,6</p></td><td><p>60-70</p></td><td><p>221,8</p></td><td><p>20-30</p></td><td><p>60,1</p></td><td><p>0-10</p></td><td><p>133,6</p></td></tr><tr><td><p>T5</p></td><td><p>129,8</p></td><td><p>70-80</p></td><td><p>209,2</p></td><td><p>20-30</p></td><td><p>26,8</p></td><td><p>0-10</p></td><td><p>137,7</p></td></tr><tr><td><p>T6</p></td><td><p>98,7</p></td><td><p>50-60</p></td><td><p>286,8</p></td><td><p>40-50</p></td><td><p>11,9</p></td><td><p>0-10</p></td><td><p>127,1</p></td></tr><tr><td><p>T7</p></td><td><p>97,5</p></td><td><p>60-70</p></td><td><p>230,1</p></td><td><p>30-40</p></td><td><p>54,4</p></td><td><p>0-10</p></td><td><p>118,7</p></td></tr><tr><td><p>T8</p></td><td><p>92,1</p></td><td><p>60-70</p></td><td><p>210,4</p></td><td><p>30-40</p></td><td><p>66,2</p></td><td><p>0-10</p></td><td><p>111,8</p></td></tr><tr><td><p>T9</p></td><td><p>83,3</p></td><td><p>60-70</p></td><td><p>158,7</p></td><td><p>30-40</p></td><td><p>38,7</p></td><td><p>0-10</p></td><td><p>94,1</p></td></tr><tr><td><p>T10</p></td><td><p>89,9</p></td><td><p>60-70</p></td><td><p>161,8</p></td><td><p>20-30</p></td><td><p>57,2</p></td><td><p>0-10</p></td><td><p>100,8</p></td></tr><tr><td><p>T11</p></td><td><p>91,6</p></td><td><p>60-70</p></td><td><p>148,4</p></td><td><p>20-30</p></td><td><p>57,4</p></td><td><p>0-10</p></td><td><p>99,7</p></td></tr><tr><td><p>T12</p></td><td><p>86,1</p></td><td><p>70-80</p></td><td><p>105,5</p></td><td><p>20-30</p></td><td><p>136,1</p></td><td><p>0-10</p></td><td><p>92,6</p></td></tr></table>
+| Mercado brasileiro de aço GNO (nº índice) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Períodos | Vendas ID - Mercado Interno | % MB | Importações - Origens sob análise | % MB | Importações - Outras origens | % MB | Mercado brasileiro (MB) |
+| T1 | 100,0 | 70-80 | 100,0 | 10-20 | 100,0 | 0-10 | 100,0 |
+| T2 | 92,2 | 60-70 | 179,7 | 20-30 | 90,4 | 0-10 | 107,8 |
+| T3 | 62,2 | 50-60 | 206,5 | 40-50 | 57,0 | 0-10 | 87,8 |
+| T4 | 118,6 | 60-70 | 221,8 | 20-30 | 60,1 | 0-10 | 133,6 |
+| T5 | 129,8 | 70-80 | 209,2 | 20-30 | 26,8 | 0-10 | 137,7 |
+| T6 | 98,7 | 50-60 | 286,8 | 40-50 | 11,9 | 0-10 | 127,1 |
+| T7 | 97,5 | 60-70 | 230,1 | 30-40 | 54,4 | 0-10 | 118,7 |
+| T8 | 92,1 | 60-70 | 210,4 | 30-40 | 66,2 | 0-10 | 111,8 |
+| T9 | 83,3 | 60-70 | 158,7 | 30-40 | 38,7 | 0-10 | 94,1 |
+| T10 | 89,9 | 60-70 | 161,8 | 20-30 | 57,2 | 0-10 | 100,8 |
+| T11 | 91,6 | 60-70 | 148,4 | 20-30 | 57,4 | 0-10 | 99,7 |
+| T12 | 86,1 | 70-80 | 105,5 | 20-30 | 136,1 | 0-10 | 92,6 |
 
 Conforme pode ser observado do período como um todo, o mercado brasileiro apresentou uma tendência de crescimento entre T1 e T5 e, de forma oposta, uma tendência de queda entre T5 e T12. De T1 a T12, houve queda de 7,4%, como movimento resultante de uma queda das vendas da indústria doméstica de 13,9%, assim como do crescimento das importações sob análise e das provenientes de outras origens de 5,5% e 36,1%, respectivamente.
 
@@ -835,7 +1160,21 @@ Por fim, a POSCO argumentou que suas exportações exerceriam papel vital como f
 
 Apresentados brevemente os argumentos das partes, passa-se à análise dos dados disponíveis. A tabela e o gráfico abaixo apresentam os dados agregados do mercado brasileiro do produto sob análise e os dados da capacidade instalada efetiva, da produção, das vendas no mercado interno e das vendas do mercado externo da indústria nacional de aço GNO. Cabe novamente ressaltar que não houve consumo cativo por parte da indústria doméstica, como explicitado na seção anterior.
 
-<table><tr></tr><tr><td><p><strong>Capacidade instalada, produção, vendas da indústria doméstica e mercado brasileiro (nº índice)</strong></p></td></tr><tr><td><p>Períodos</p></td><td><p>Capacidade instalada efetiva</p></td><td><p>Mercado Brasileiro</p></td><td><p>Produção</p></td><td><p>Vendas ID - Mercado interno</p></td><td><p>Vendas ID - Mercado externo</p></td></tr><tr><td><p>T1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>T2</p></td><td><p>97,6</p></td><td><p>107,8</p></td><td><p>96,3</p></td><td><p>92,2</p></td><td><p>81,4</p></td></tr><tr><td><p>T3</p></td><td><p>99,6</p></td><td><p>87,8</p></td><td><p>60,7</p></td><td><p>62,2</p></td><td><p>117,8</p></td></tr><tr><td><p>T4</p></td><td><p>104,6</p></td><td><p>133,6</p></td><td><p>117,5</p></td><td><p>118,6</p></td><td><p>93,4</p></td></tr><tr><td><p>T5</p></td><td><p>103,8</p></td><td><p>137,7</p></td><td><p>127,3</p></td><td><p>129,8</p></td><td><p>84,8</p></td></tr><tr><td><p>T6</p></td><td><p>97,5</p></td><td><p>127,1</p></td><td><p>96,6</p></td><td><p>98,7</p></td><td><p>34,7</p></td></tr><tr><td><p>T7</p></td><td><p>97,5</p></td><td><p>118,7</p></td><td><p>96,3</p></td><td><p>97,5</p></td><td><p>65,9</p></td></tr><tr><td><p>T8</p></td><td><p>97,5</p></td><td><p>111,8</p></td><td><p>92,5</p></td><td><p>92,1</p></td><td><p>96,7</p></td></tr><tr><td><p>T9</p></td><td><p>97,5</p></td><td><p>94,1</p></td><td><p>81,8</p></td><td><p>83,3</p></td><td><p>38,7</p></td></tr><tr><td><p>T10</p></td><td><p>97,5</p></td><td><p>100,8</p></td><td><p>88,9</p></td><td><p>89,9</p></td><td><p>27,9</p></td></tr><tr><td><p>T11</p></td><td><p>97,5</p></td><td><p>99,7</p></td><td><p>90,4</p></td><td><p>91,6</p></td><td><p>18,2</p></td></tr><tr><td><p>T12</p></td><td><p>97,5</p></td><td><p>92,6</p></td><td><p>83,3</p></td><td><p>86,1</p></td><td><p>64,4</p></td></tr></table>
+| **Capacidade instalada, produção, vendas da indústria doméstica e mercado brasileiro (nº índice)** |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Períodos | Capacidade instalada efetiva | Mercado Brasileiro | Produção | Vendas ID - Mercado interno | Vendas ID - Mercado externo |
+| T1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| T2 | 97,6 | 107,8 | 96,3 | 92,2 | 81,4 |
+| T3 | 99,6 | 87,8 | 60,7 | 62,2 | 117,8 |
+| T4 | 104,6 | 133,6 | 117,5 | 118,6 | 93,4 |
+| T5 | 103,8 | 137,7 | 127,3 | 129,8 | 84,8 |
+| T6 | 97,5 | 127,1 | 96,6 | 98,7 | 34,7 |
+| T7 | 97,5 | 118,7 | 96,3 | 97,5 | 65,9 |
+| T8 | 97,5 | 111,8 | 92,5 | 92,1 | 96,7 |
+| T9 | 97,5 | 94,1 | 81,8 | 83,3 | 38,7 |
+| T10 | 97,5 | 100,8 | 88,9 | 89,9 | 27,9 |
+| T11 | 97,5 | 99,7 | 90,4 | 91,6 | 18,2 |
+| T12 | 97,5 | 92,6 | 83,3 | 86,1 | 64,4 |
 
 Ao observar os dados, verifica-se que a capacidade instalada efetiva da indústria doméstica foi inferior ao mercado brasileiro de T4 a T7. Já a produção doméstica foi inferior ao mercado em todos os períodos. Assim, observa-se que o mercado nacional depende das importações para ter sua demanda suprida.
 
@@ -869,9 +1208,19 @@ Nesta seção, busca-se avaliar eventual risco de restrições à oferta naciona
 
 Em relação ao risco de restrição à oferta nacional em termos de preço, EMBRACO e SEW apresentaram as informações sobre aquisição de aço GNO nacional, conforme a seguir:
 
-<table><tr></tr><tr><td><p>Preço de aquisição de aço GNO produzido no Brasil pela EMBRACO [CONFIDENCIAL]</p></td></tr><tr><td><p>Período</p></td><td><p>Valor (R$)</p></td><td><p>Volume (t)</p></td><td><p>Preço Aquisição EMBRACO (R$/t)</p></td></tr><tr><td><p>2017</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>2018</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>2019</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço de aquisição de aço GNO produzido no Brasil pela EMBRACO [CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+| Período | Valor (R$) | Volume (t) | Preço Aquisição EMBRACO (R$/t) |
+| 2017 | [CONF] | [CONF] | [CONF] |
+| 2018 | [CONF] | [CONF] | [CONF] |
+| 2019 | [CONF] | [CONF] | [CONF] |
 
-<table><tr></tr><tr><td><p>Preço de aquisição de aço GNO produzido no Brasil pela SEW [CONFIDENCIAL]</p></td></tr><tr><td><p>Período</p></td><td><p>Valor (R$)</p></td><td><p>Volume (t)</p></td><td><p>Preço Aquisição EMBRACO (R$/t)</p></td></tr><tr><td><p>2017</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>2018</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>2019</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr></table>
+| Preço de aquisição de aço GNO produzido no Brasil pela SEW [CONFIDENCIAL] |  |  |  |
+| --- | --- | --- | --- |
+| Período | Valor (R$) | Volume (t) | Preço Aquisição EMBRACO (R$/t) |
+| 2017 | [CONF] | [CONF] | [CONF] |
+| 2018 | [CONF] | [CONF] | [CONF] |
+| 2019 | [CONF] | [CONF] | [CONF] |
 
 Fonte: SEW.
 
@@ -957,7 +1306,12 @@ Tendo em vista que a análise de impacto sobre o bem-estar forneceu inputs a ser
 
 Ao realizar a simulação do exercício de bem-estar com parâmetros default de elasticidades, o estudo apresentado pelas peticionárias alcançou as seguintes estimativas relativas a impactos na indústria doméstica:
 
-<table><tr></tr><tr><td><p>Impactos na indústria doméstica estimados pela análise de bem-estar</p></td></tr><tr><td><p>Cenários de retirada das medidas</p></td><td><p>%Preço - Brasil</p></td><td><p>%Quantidade - Brasil</p></td><td><p>Exc. do Produtor (US$ milhão)</p></td></tr><tr><td><p>50%</p></td><td><p>-0,40%</p></td><td><p>-2,10%</p></td><td><p>-0,41</p></td></tr><tr><td><p>75%</p></td><td><p>-0,70%</p></td><td><p>-3,20%</p></td><td><p>-0,63</p></td></tr><tr><td><p>100%</p></td><td><p>-0,90%</p></td><td><p>-4,40%</p></td><td><p>-0,86</p></td></tr></table>
+| Impactos na indústria doméstica estimados pela análise de bem-estar |  |  |  |
+| --- | --- | --- | --- |
+| Cenários de retirada das medidas | %Preço - Brasil | %Quantidade - Brasil | Exc. do Produtor (US$ milhão) |
+| 50% | -0,40% | -2,10% | -0,41 |
+| 75% | -0,70% | -3,20% | -0,63 |
+| 100% | -0,90% | -4,40% | -0,86 |
 
 Foi relatado que, a depender do grau de redução no montante das medidas antidumping aplicadas, o preço do aço GNO produzido no Brasil reduziria entre 0,40% e 0,90%, a quantidade demandada do produto brasileiro cairia entre 2,10% e 4,40% e o excedente do produtor diminuiria entre US$ 0,41 milhão e US$ 0,86 milhão.
 
@@ -967,33 +1321,84 @@ No Cenário B, o volume comercializado pela indústria doméstica se reduziria e
 
 Sobre impactos relacionados à cadeia a jusante, o exercício de bem-estar apresentado pelas peticionárias chegou às seguintes estimativas:
 
-<table><tr></tr><tr><td><p>Impactos nos consumidores nacionais de aço gno estimados pela análise de bem-estar</p></td></tr><tr><td><p>Cenários de retirada das medidas</p></td><td><p>%P - Total</p></td><td><p>%Q - Total</p></td><td><p>Exc. do Consumidor (US$ milhão)</p></td></tr><tr><td><p>50%</p></td><td><p>-1,30%</p></td><td><p>0,70%</p></td><td><p>1,89</p></td></tr><tr><td><p>75%</p></td><td><p>-2,10%</p></td><td><p>1,10%</p></td><td><p>2,92</p></td></tr><tr><td><p>100%</p></td><td><p>-2,80%</p></td><td><p>1,50%</p></td><td><p>4,03</p></td></tr></table>
+| Impactos nos consumidores nacionais de aço gno estimados pela análise de bem-estar |  |  |  |
+| --- | --- | --- | --- |
+| Cenários de retirada das medidas | %P - Total | %Q - Total | Exc. do Consumidor (US$ milhão) |
+| 50% | -1,30% | 0,70% | 1,89 |
+| 75% | -2,10% | 1,10% | 2,92 |
+| 100% | -2,80% | 1,50% | 4,03 |
 
 Nesse contexto, o estudo indica que o índice de preços do aço GNO no mercado brasileiro reduziria entre 1,30% e 2,80%, a quantidade total demanda no mercado nacional cresceria entre 0,70% e 1,50% e o excedente do produtor aumentaria entre US$ 1,89 milhão e US$ 4,03 milhões.
 
 No que se refere à análise por MIP, no Cenário A proposto, o efeito positivo na cadeia a jusante seria dado pelo choque de demanda nos setores consumidores da cadeia produtiva do aço GNO, tendo em vista a redução de seu preço. O racional adotado pelo estudo para estimar a redução de preço do GNO importado da China, Coreia do Sul, Taipé Chinês e Alemanha está apresentado na tabela a seguir:
 
-<table><tr></tr><tr><td><p>Cálculo da redução esperada dos preços internacionais, com base da retirada do direito antidumping</p></td></tr><tr><td><p>Exportador</p></td><td><p>Volume (t)</p></td><td><p>Preço CIF (R$/t)</p></td><td><p>Preço CIF (US$/t)</p></td><td><p>Medida AD (US$/t)</p></td><td><p>Preço Esperado sem AD (US$/t)</p></td><td><p>Redução esperada no preço médio</p></td></tr><tr><td><p>China</p></td><td><p>21.806</p></td><td><p>3.510,14</p></td><td><p>889,52</p></td><td><p>90,00</p></td><td><p>799,52</p></td><td><p>-12,2%</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>1.957</p></td><td><p>3.476,99</p></td><td><p>881,12</p></td><td><p>166,00</p></td><td><p>715,12</p></td><td></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>565</p></td><td><p>3.372,54</p></td><td><p>854,65</p></td><td><p>90,00</p></td><td><p>764,65</p></td><td></td></tr><tr><td><p>Alemanha</p></td><td><p>6.080</p></td><td><p>3.772,57</p></td><td><p>956,02</p></td><td><p>166,00</p></td><td><p>790,02</p></td><td></td></tr></table>
+| Cálculo da redução esperada dos preços internacionais, com base da retirada do direito antidumping |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Exportador | Volume (t) | Preço CIF (R$/t) | Preço CIF (US$/t) | Medida AD (US$/t) | Preço Esperado sem AD (US$/t) | Redução esperada no preço médio |
+| China | 21.806 | 3.510,14 | 889,52 | 90,00 | 799,52 | -12,2% |
+| Coreia do Sul | 1.957 | 3.476,99 | 881,12 | 166,00 | 715,12 |  |
+| Taipé Chinês | 565 | 3.372,54 | 854,65 | 90,00 | 764,65 |  |
+| Alemanha | 6.080 | 3.772,57 | 956,02 | 166,00 | 790,02 |  |
 
 A tabela a seguir, por sua vez, apresentaria a variação de preço esperada com e sem o uso do regime de drawback. Segundo o referido estudo, o efeito final no preço do GNO importado é de redução de 11,7% quando utilizado sob o regime de drawback e de redução de 9,1%, caso contrário.
 
-<table><tr></tr><tr><td><p>Internalização da redução de preços das importações [CONFIDENCIAL]</p></td></tr><tr><td></td><td></td><td><p>Sem Drawback</p></td><td><p>Com Drawback</p></td></tr><tr><td></td><td><p>(%)</p></td><td><p>Com direito AD</p></td><td><p>Sem direito AD</p></td><td><p>Com direito AD</p></td><td><p>Sem direito AD</p></td></tr><tr><td><p>Preço CIF</p></td><td></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td><td><p>100</p></td></tr><tr><td><p>Margem de dumping</p></td><td><p>-12,2</p></td><td></td><td><p>-12,2</p></td><td></td><td><p>-12,2</p></td></tr><tr><td><p>Imposto de Importação</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td></td><td></td></tr><tr><td><p>IPI</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td></td><td></td></tr><tr><td><p>ICMS (referência SP)</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td></td><td></td></tr><tr><td><p>PIS</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td></td><td></td></tr><tr><td><p>COFINS</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td></td><td></td></tr><tr><td><p>Despesas aduaneiras</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Preço internado</p></td><td></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Variação percentual</p></td><td></td><td></td><td><p>-9,1%</p></td><td></td><td><p>-11,7%</p></td></tr></table>
+| Internalização da redução de preços das importações [CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Sem Drawback | Com Drawback |  |  |
+|  | (%) | Com direito AD | Sem direito AD | Com direito AD | Sem direito AD |
+| Preço CIF |  | 100 | 100 | 100 | 100 |
+| Margem de dumping | -12,2 |  | -12,2 |  | -12,2 |
+| Imposto de Importação | [CONF] | [CONF] | [CONF] |  |  |
+| IPI | [CONF] | [CONF] | [CONF] |  |  |
+| ICMS (referência SP) | [CONF] | [CONF] | [CONF] |  |  |
+| PIS | [CONF] | [CONF] | [CONF] |  |  |
+| COFINS | [CONF] | [CONF] | [CONF] |  |  |
+| Despesas aduaneiras | [CONF] | [CONF] | [CONF] | [CONF] | [CONF] |
+| Preço internado |  | [CONF] | [CONF] | [CONF] | [CONF] |
+| Variação percentual |  |  | -9,1% |  | -11,7% |
 
 O estudo supõe, então, que os setores repassam a redução do custo aos preços, ocasionando variação positiva na demanda por compressores e motores elétricos (Etapa 1) e pelos produtos a jusante na cadeia, os eletrodomésticos, refrigeradores industriais, aparelhos de ar condicionado, entre outros (Etapa 2).
 
 Assim, a tabela abaixo apresenta, para o Cenário A, o efeito direto estimado com a suspensão das medidas antidumping para os setores demandantes de aço GNO que utilizam o insumo em seu processo produtivo, direta ou indiretamente. O choque positivo na demanda pelos dois produtos em exportações e vendas locais, devido à redução de preços, poderia variar entre R$ 317,5 milhões, caso o repasse fosse integral, e R$ 79,4 milhões, caso o repasse fosse de apenas 25%.
 
-<table><tr></tr><tr><td><p>Variação na demanda final dos setores demandantes de GNO (R$ mi) - valores de 2019 (Cenário A)</p></td></tr><tr><td></td><td><p>Hipótese de Repasse de preços</p></td></tr><tr><td><p>Setor</p></td><td><p>Destinação/Insumo</p></td><td><p>100%</p></td><td><p>75%</p></td><td><p>50%</p></td><td><p>25%</p></td></tr><tr><td><p>Compressores</p></td><td><p>Exportação</p></td><td><p>29,5</p></td><td><p>22,1</p></td><td><p>14,7</p></td><td><p>7,4</p></td></tr><tr><td><p>Motores Elétricos</p></td><td><p>Exportação</p></td><td><p>136,2</p></td><td><p>102,2</p></td><td><p>68,1</p></td><td><p>34,1</p></td></tr><tr><td><p>Ar condicionado</p></td><td><p>Motor elétrico</p></td><td><p>8,8</p></td><td><p>6,6</p></td><td><p>4,4</p></td><td><p>2,2</p></td></tr><tr><td><p>Refrigeradores e ventiladores</p></td><td><p>Compressor</p></td><td><p>2,3</p></td><td><p>1,7</p></td><td><p>1,1</p></td><td><p>0,6</p></td></tr><tr><td><p>Outros produtos industriais</p></td><td><p>Motor elétrico</p></td><td><p>35,3</p></td><td><p>26,5</p></td><td><p>17,7</p></td><td><p>8,8</p></td></tr><tr><td><p>Eletrodomésticos</p></td><td><p>Compressor</p></td><td><p>35,4</p></td><td><p>26,6</p></td><td><p>17,7</p></td><td><p>8,9</p></td></tr><tr><td></td><td><p>Motor elétrico</p></td><td><p>69,9</p></td><td><p>52,4</p></td><td><p>34,9</p></td><td><p>17,5</p></td></tr><tr><td><p>Variação total da demanda</p></td><td><p>317,5</p></td><td><p>238,1</p></td><td><p>158,7</p></td><td><p>79,4</p></td></tr></table>
+| Variação na demanda final dos setores demandantes de GNO (R$ mi) - valores de 2019 (Cenário A) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Hipótese de Repasse de preços |  |  |  |  |
+| Setor | Destinação/Insumo | 100% | 75% | 50% | 25% |
+| Compressores | Exportação | 29,5 | 22,1 | 14,7 | 7,4 |
+| Motores Elétricos | Exportação | 136,2 | 102,2 | 68,1 | 34,1 |
+| Ar condicionado | Motor elétrico | 8,8 | 6,6 | 4,4 | 2,2 |
+| Refrigeradores e ventiladores | Compressor | 2,3 | 1,7 | 1,1 | 0,6 |
+| Outros produtos industriais | Motor elétrico | 35,3 | 26,5 | 17,7 | 8,8 |
+| Eletrodomésticos | Compressor | 35,4 | 26,6 | 17,7 | 8,9 |
+|  | Motor elétrico | 69,9 | 52,4 | 34,9 | 17,5 |
+| Variação total da demanda | 317,5 | 238,1 | 158,7 | 79,4 |  |
 
 Já no Cenário B, adotou-se a hipótese de queda do preço do GNO conforme o resultado da simulação de bem-estar, isto é, queda de 2,8% no preço total do mercado doméstico. Ademais, para estimar o efeito da queda de preço na receita líquida de cada setor afetado, foram utilizados os mesmos parâmetros para a importância do GNO no custo de produção, elasticidade-preço da demanda de cada produto e demanda estimada adotados no Cenário A.
 
 Com isso, foi estimada uma variação na demanda decorrente do barateamento de preço de R$ 87,9 milhões de reais, neste último cenário, conforme apresentado a seguir:
 
-<table><tr></tr><tr><td><p>Variação na demanda final dos setores demandantes de GNO (R$ mi) - valores de 2019 (Cenário B)</p></td></tr><tr><td><p>Cenário B</p></td><td></td></tr><tr><td><p>Setor</p></td><td><p>Destinação/Insumo</p></td><td><p>Var. Demanda</p><p>(R$ mi)</p></td></tr><tr><td><p>Compressores</p></td><td><p>Exportação</p></td><td><p>7,2</p></td></tr><tr><td><p>Motores Elétricos</p></td><td><p>Exportação</p></td><td><p>33,0</p></td></tr><tr><td><p>Ar condicionado</p></td><td><p>Motor elétrico</p></td><td><p>2,8</p></td></tr><tr><td><p>Refrigeradores e ventiladores</p></td><td><p>Compressor</p></td><td><p>0,7</p></td></tr><tr><td><p>Outros produtos industriais</p></td><td><p>Motor elétrico</p></td><td><p>11,1</p></td></tr><tr><td><p>Eletrodomésticos</p></td><td><p>Compressor</p></td><td><p>11,1</p></td></tr><tr><td></td><td><p>Motor elétrico</p></td><td><p>22,0</p></td></tr><tr><td><p>Variação total da demanda</p></td><td><p>87,9</p></td></tr></table>
+| Variação na demanda final dos setores demandantes de GNO (R$ mi) - valores de 2019 (Cenário B) |  |  |
+| --- | --- | --- |
+| Cenário B |  |  |
+| Setor | Destinação/Insumo | Var. Demanda<br>(R$ mi) |
+| Compressores | Exportação | 7,2 |
+| Motores Elétricos | Exportação | 33,0 |
+| Ar condicionado | Motor elétrico | 2,8 |
+| Refrigeradores e ventiladores | Compressor | 0,7 |
+| Outros produtos industriais | Motor elétrico | 11,1 |
+| Eletrodomésticos | Compressor | 11,1 |
+|  | Motor elétrico | 22,0 |
+| Variação total da demanda | 87,9 |  |
 
 Ao realizar a simulação do exercício de bem-estar com parâmetros default de elasticidades, o estudo apresentado pelas peticionárias alcançou as seguintes estimativas relativas aos impactos líquidos, obtidos a partir da soma das variações de excedente do consumidor e excedente do produtor:
 
-<table><tr></tr><tr><td><p>Impactos líquidos excluída a variação de arrecadação</p></td></tr><tr><td><p>Cenários de retirada do direito AD</p></td><td><p>Variação líquida (US$ milhão)</p></td></tr><tr><td><p>50%</p></td><td><p>1,48</p></td></tr><tr><td><p>75%</p></td><td><p>2,3</p></td></tr><tr><td><p>100%</p></td><td><p>3,17</p></td></tr></table>
+| Impactos líquidos excluída a variação de arrecadação |  |
+| --- | --- |
+| Cenários de retirada do direito AD | Variação líquida (US$ milhão) |
+| 50% | 1,48 |
+| 75% | 2,3 |
+| 100% | 3,17 |
 
 O estudo destacou que, a depender do grau de redução no montante das medidas antidumping aplicadas, ao se comparar as variações de excedente do consumidor e do produtor, desconsiderando a variação na arrecadação, obtém-se um saldo estimado positivo entre US$ 1,48 milhão e US$ 3,17 milhões. Quando a parcela referente à arrecadação tributária é incorporada, a variação de bem-estar assume magnitudes menores, entre US$ 30 mil e - US$ 180 mil.
 
@@ -1001,7 +1406,28 @@ Passando para a análise por MIP, conforme apresentado anteriormente em relaçã
 
 A tabela a seguir apresenta, então, os efeitos estimados em produção, valor adicionado, emprego e massa salarial positivos e negativos, diretos, indiretos e renda, para o cenário de repasse de 100% da redução de custo ao preço.
 
-<table><tr></tr><tr><td><p>Efeitos direto, indireto e renda nos indicadores econômicos (hipótese de 100% de repasse ao preço) (Cenário A)</p></td></tr><tr><td><p>Produção (R$ mi)</p></td><td><p>Efeito positivo</p></td><td><p>Efeito Negativo</p></td><td><p>Efeito Líquido</p></td></tr><tr><td><p>Total</p></td><td><p>1.342</p></td><td><p>-268</p></td><td><p>1.074</p></td></tr><tr><td><p>Efeito Direto</p></td><td><p>317</p></td><td><p>-68</p></td><td><p>249</p></td></tr><tr><td><p>Efeito Indireto</p></td><td><p>322</p></td><td><p>-78</p></td><td><p>244</p></td></tr><tr><td><p>Efeito Renda</p></td><td><p>702</p></td><td><p>-121</p></td><td><p>581</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Valor adicionado (R$ mi)</p></td><td><p>Efeito positivo</p></td><td><p>Efeito Negativo</p></td><td><p>Efeito Líquido</p></td></tr><tr><td><p>Total</p></td><td><p>450</p></td><td><p>-89</p></td><td><p>362</p></td></tr><tr><td><p>Efeito Direto</p></td><td><p>82</p></td><td><p>-15</p></td><td><p>67</p></td></tr><tr><td><p>Efeito Indireto</p></td><td><p>133</p></td><td><p>-33</p></td><td><p>100</p></td></tr><tr><td><p>Efeito Renda</p></td><td><p>236</p></td><td><p>-41</p></td><td><p>195</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Ocupações (unidades)</p></td><td><p>Efeito positivo</p></td><td><p>Efeito Negativo</p></td><td><p>Efeito Líquido</p></td></tr><tr><td><p>Total</p></td><td><p>8.187</p></td><td><p>-1.454</p></td><td><p>6.732</p></td></tr><tr><td><p>Efeito Direto</p></td><td><p>1.009</p></td><td><p>-83</p></td><td><p>926</p></td></tr><tr><td><p>Efeito Indireto</p></td><td><p>2.258</p></td><td><p>-521</p></td><td><p>1.736</p></td></tr><tr><td><p>Efeito Renda</p></td><td><p>4.920</p></td><td><p>-850</p></td><td><p>4.070</p></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td><p>Massa salarial (R$ mi)</p></td><td><p>Efeito positivo</p></td><td><p>Efeito Negativo</p></td><td><p>Efeito Líquido</p></td></tr><tr><td><p>Total</p></td><td><p>187</p></td><td><p>-32</p></td><td><p>154</p></td></tr><tr><td><p>Efeito Direto</p></td><td><p>52</p></td><td><p>-6</p></td><td><p>46</p></td></tr><tr><td><p>Efeito Indireto</p></td><td><p>54</p></td><td><p>-12</p></td><td><p>42</p></td></tr><tr><td><p>Efeito Renda</p></td><td><p>80</p></td><td><p>-14</p></td><td><p>66</p></td></tr></table>
+| Efeitos direto, indireto e renda nos indicadores econômicos (hipótese de 100% de repasse ao preço) (Cenário A) |  |  |  |
+| --- | --- | --- | --- |
+| Produção (R$ mi) | Efeito positivo | Efeito Negativo | Efeito Líquido |
+| Total | 1.342 | -268 | 1.074 |
+| Efeito Direto | 317 | -68 | 249 |
+| Efeito Indireto | 322 | -78 | 244 |
+| Efeito Renda | 702 | -121 | 581 |
+| Valor adicionado (R$ mi) | Efeito positivo | Efeito Negativo | Efeito Líquido |
+| Total | 450 | -89 | 362 |
+| Efeito Direto | 82 | -15 | 67 |
+| Efeito Indireto | 133 | -33 | 100 |
+| Efeito Renda | 236 | -41 | 195 |
+| Ocupações (unidades) | Efeito positivo | Efeito Negativo | Efeito Líquido |
+| Total | 8.187 | -1.454 | 6.732 |
+| Efeito Direto | 1.009 | -83 | 926 |
+| Efeito Indireto | 2.258 | -521 | 1.736 |
+| Efeito Renda | 4.920 | -850 | 4.070 |
+| Massa salarial (R$ mi) | Efeito positivo | Efeito Negativo | Efeito Líquido |
+| Total | 187 | -32 | 154 |
+| Efeito Direto | 52 | -6 | 46 |
+| Efeito Indireto | 54 | -12 | 42 |
+| Efeito Renda | 80 | -14 | 66 |
 
 Dessa forma, os resultados estimados pelo estudo apresentado pelas peticionárias da avaliação de interesse público indicaram que os efeitos decorrentes do choque positivo seriam superiores, em termos absolutos, aos efeitos decorrentes do choque negativo para todos os indicadores econômicos avaliados. O impacto total da redução do preço do insumo na economia doméstica seria predominante em relação ao impacto de queda da produção de GNO, considerando os encadeamentos para a economia como um todo. O efeito líquido total seria de aumento de R$ 1,07 bilhão na produção; R$ 362 milhões no valor adicionado; geração de 6.732 novas ocupações; e aumento de R$ 154 milhões em massa salarial, quando os repasses de preço são integrais.
 
@@ -1025,7 +1451,10 @@ O estudo da Aperam apresentou outra simulação de impactos para reestimar o cen
 
 Conforme o referido estudo, o efeito sobre a quantidade implicaria uma redução da produção de 11,4%, ocasionando o efeito estimado discriminado a seguir:
 
-<table><tr></tr><tr><td><p>Efeito sobre quantidade produzida pela indústria doméstica [CONFIDENCIAL]</p></td></tr><tr><td></td><td><p>Variação %</p></td><td><p>Var. qde (t) (A)</p></td><td><p>Preço(R$/t) (B)</p></td><td><p>Var. qde (A*B)</p></td><td><p>Var. qde em mi (R$ 2015)</p></td></tr><tr><td><p>Efeito quantidade</p></td><td><p>-11,4%</p></td><td><p>-16.760</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>-50,73</p></td></tr></table>
+| Efeito sobre quantidade produzida pela indústria doméstica [CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Variação % | Var. qde (t) (A) | Preço(R$/t) (B) | Var. qde (A\*B) | Var. qde em mi (R$ 2015) |
+| Efeito quantidade | -11,4% | -16.760 | [CONF] | [CONF] | -50,73 |
 
 Tomando como base o preço de [CONFIDENCIAL] por tonelada de aço GNO, o efeito sobre a quantidade totalizaria uma redução de [CONFIDENCIAL] na produção do setor, o que equivaleria a R$ 50,73 milhões em reais de 2015. Segundo o estudo, esse valor corresponde ao efeito a ser aplicado na MIP.
 
@@ -1035,7 +1464,12 @@ Sobre preços, o efeito da retirada da medida de defesa comercial teria o condã
 
 A hipótese listada de queda no preço de GNO, caso repassada ao longo da cadeia até chegar aos consumidores finais, apresentaria variação total da demanda final de produtos que usam o produto pode chegar em R$ 77,50 milhões (em reais de 2015). Num contexto de uma cadeia produtiva longa, a parte em tela estimou o efeito de repasse integral sobre preços, chegando-se a efeitos líquidos distintos do estudo apresentado pelas pleiteantes, aos quais podem ser resumidos a seguir, em termos líquidos (efeitos positivos e negativos agregados):
 
-<table><tr></tr><tr><td><p>Comparação dos efeitos líquidos estimados</p></td></tr><tr><td><p>Partes interessadas</p></td><td><p>Produção (R$ mi)</p></td><td><p>Valor Adicionado (R$ mi)</p></td><td><p>Renda (R$ mi)</p></td><td><p>Emprego (ocupações)</p></td></tr><tr><td><p>Aperam</p></td><td><p>20</p></td><td><p>16</p></td><td><p>14</p></td><td><p>442</p></td></tr><tr><td><p>Pleiteantes de IP</p></td><td><p>1.074</p></td><td><p>362</p></td><td><p>154</p></td><td><p>6.732</p></td></tr><tr><td><p>Diferença</p></td><td><p>-1.054</p></td><td><p>-346</p></td><td><p>-140</p></td><td><p>-6.290</p></td></tr></table>
+| Comparação dos efeitos líquidos estimados |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Partes interessadas | Produção (R$ mi) | Valor Adicionado (R$ mi) | Renda (R$ mi) | Emprego (ocupações) |
+| Aperam | 20 | 16 | 14 | 442 |
+| Pleiteantes de IP | 1.074 | 362 | 154 | 6.732 |
+| Diferença | -1.054 | -346 | -140 | -6.290 |
 
 Em análise mais conservadora, foram também calculados os impactos econômicos considerando repasses de 75%, 50% e 25% da queda de preço ao longo da distribuição da cadeia, obtendo-se, em resumo, quedas sucessivas em temos produção, valor adicionado, renda e emprego, fruto do efeito líquido dos diferentes repasses.
 
@@ -1043,13 +1477,29 @@ Na simulação proposta, a única hipótese de impacto positivo (emprego, renda 
 
 Num segundo passo, sob a perspectiva do modelo de equilíbrio parcial, com base na calibragem para o mercado de GNO no ano de 2019, assumindo-se, em tese, as premissas utilizadas pela SDCOM por ocasião de sua determinação final de interesse público (sensibilidade e elasticidades), foi obtido o seguinte resultado em termos de bem-estar:
 
-<table><tr></tr><tr><td><p>Bem-estar (retirada dos direitos antidumping)</p></td><td></td><td></td><td></td></tr><tr><td><p>Variações</p></td><td><p><em>Default</em></p></td><td><p>Mín</p></td><td><p>Máx</p></td></tr><tr><td><p>Quantidade - BR</p></td><td><p>-3,62%</p></td><td><p>-1,54%</p></td><td><p>-5,85%</p></td></tr><tr><td><p>Preço - BR</p></td><td><p>-0,72%</p></td><td><p>-0,51%</p></td><td><p>-0,84%</p></td></tr><tr><td><p>Excedente do produtor (milhão USD)</p></td><td><p>-0,64</p></td><td><p>-0,45</p></td><td><p>-0,73</p></td></tr><tr><td><p>Excedente do consumidor (milhão USD)</p></td><td><p>3,11</p></td><td><p>2,75</p></td><td><p>3,28</p></td></tr><tr><td><p>Variação da arrecadação com o direito AD</p><p>(milhão USD)</p></td><td><p>-3,28</p></td><td><p>-3,28</p></td><td><p>-3,28</p></td></tr><tr><td><p>Bem-estar líquido (milhão USD)</p></td><td><p>-0,81</p></td><td><p>-0,98</p></td><td><p>-0,72</p></td></tr></table>
+| Bem-estar (retirada dos direitos antidumping) |  |  |  |
+| --- | --- | --- | --- |
+| Variações | *Default* | Mín | Máx |
+| Quantidade - BR | -3,62% | -1,54% | -5,85% |
+| Preço - BR | -0,72% | -0,51% | -0,84% |
+| Excedente do produtor (milhão USD) | -0,64 | -0,45 | -0,73 |
+| Excedente do consumidor (milhão USD) | 3,11 | 2,75 | 3,28 |
+| Variação da arrecadação com o direito AD<br>(milhão USD) | -3,28 | -3,28 | -3,28 |
+| Bem-estar líquido (milhão USD) | -0,81 | -0,98 | -0,72 |
 
 Do ponto de vista dos agentes, segundo o estudo trazido, haveria natural perda de bem-estar dos produtores e ganho dos consumidores, além de queda na arrecadação do governo devido ao fim da medida antidumping. Nesse sentido, o resultado líquido de bem-estar na economia, considerando todos os agentes, seria negativo em todas as especificações de parâmetros. Ademais foram trazidos resultados agregados indicando que a retirada das medidas antidumping trariam uma perda líquida de desempenho econômico para o Brasil em termos de produção, valor adicionado, renda, impostos indiretos e empregos.
 
 Por fim, foi estimado cenário de elevação do direito antidumping, supondo a continuação de dano à indústria doméstica com base na simulação dos impactos econômicos da ampliação das medidas para as importações da China e do Taipé Chinês, que passariam a ser, respectivamente, de US$ 166,32/t e US$ 132,50/t. Foram mantidas as medidas vigentes para Coreia do Sul e Alemanha, apresentando-se com base no parâmetro default:
 
-<table><tr></tr><tr><td><p>Bem-estar (elevação dos direitos antidumping)</p></td></tr><tr><td><p>Variações</p></td><td><p>Default</p></td></tr><tr><td><p>Quantidade - BR</p></td><td><p>1,47%</p></td></tr><tr><td><p>Preço - BR</p></td><td><p>0,29%</p></td></tr><tr><td><p>Excedente do produtor (milhão USD)</p></td><td><p>0,27</p></td></tr><tr><td><p>Excedente do consumidor (milhão USD)</p></td><td><p>-1,26</p></td></tr><tr><td><p>Variação da arrecadação (com AD proposto) (milhão USD)</p></td><td><p>1,03</p></td></tr><tr><td><p>Bem-estar líquido (milhão USD)</p></td><td><p>0,03</p></td></tr></table>
+| Bem-estar (elevação dos direitos antidumping) |  |
+| --- | --- |
+| Variações | Default |
+| Quantidade - BR | 1,47% |
+| Preço - BR | 0,29% |
+| Excedente do produtor (milhão USD) | 0,27 |
+| Excedente do consumidor (milhão USD) | -1,26 |
+| Variação da arrecadação (com AD proposto) (milhão USD) | 1,03 |
+| Bem-estar líquido (milhão USD) | 0,03 |
 
 Na estimativa, haveria então a elevação no excedente do produtor e na arrecadação do governo, bem como queda no excedente dos demandantes de GNO. Considerando todos os agentes da economia, tal cenário indicaria uma variação líquida marginalmente positiva no bem-estar agregado, ou seja, aumento da medida antidumping com geração de resultados líquidos pequenos, mas positivos, sobre o mercado de GNO. Em termos de efeitos agregados na economia, o aumento no valor das medidas AD sobre as importações da China e do Taipé Chinês seria capaz de gerar crescimentos de R$ 22 milhões na produção, R$ 8 milhões no valor adicionado, R$ 4 milhões na renda e 133 postos de trabalho.
 
@@ -1099,7 +1549,14 @@ Por fim, antes de passar à apresentação dos resultados, esclarece-se que, na 
 
 Iniciando pelas estimativas alcançadas com relação a impactos em indicadores da indústria doméstica, foram verificadas as variações a seguir, já considerando a análise de sensibilidade:
 
-<table><tr></tr><tr><td><p>Variações de indicadores da indústria doméstica</p></td></tr><tr><td><p>Variável</p></td><td><p>Suspensão</p></td><td><p>Reaplicação</p></td></tr><tr><td></td><td><p>Mín</p></td><td><p>Máx</p></td><td><p>Mín</p></td><td><p>Máx</p></td></tr><tr><td><p>qBRA (D%)</p></td><td><p>-8,83</p></td><td><p>-2,13</p></td><td><p>2,82</p></td><td><p>9,72</p></td></tr><tr><td><p>pBRA (D %)</p></td><td><p>-2,45</p></td><td><p>-0,36</p></td><td><p>0,47</p></td><td><p>2,62</p></td></tr><tr><td><p>Dispêndio (US$)</p></td><td><p>-9,24</p></td><td><p>-2,61</p></td><td><p>3,48</p></td><td><p>10,31</p></td></tr><tr><td><p>Participação de mercado (D %)</p></td><td><p>60-70</p></td><td><p>60-70</p></td><td><p>70-80</p></td><td><p>70-80</p></td></tr></table>
+| Variações de indicadores da indústria doméstica |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Variável | Suspensão | Reaplicação |  |  |
+|  | Mín | Máx | Mín | Máx |
+| qBRA (D%) | -8,83 | -2,13 | 2,82 | 9,72 |
+| pBRA (D %) | -2,45 | -0,36 | 0,47 | 2,62 |
+| Dispêndio (US$) | -9,24 | -2,61 | 3,48 | 10,31 |
+| Participação de mercado (D %) | 60-70 | 60-70 | 70-80 | 70-80 |
 
 Observa-se que, em caso de suspensão, a variação de preço do produto brasileiro (pBRA) ficaria entre -2,45% e -0,36%, com variações de quantidade (qBRA) entre -8,83% e -2,13%. A redução máxima de dispêndio seria de US$ 9,24 milhões e o market share da indústria doméstica poderia cair, dos [CONFIDENCIAL], verificados em T12, até [CONFIDENCIAL].
 
@@ -1117,25 +1574,54 @@ Neste tópico, serão apresentados os resultados das estimativas que impactam a 
 
 Acerca do índice de preços do aço GNO no mercado brasileiro (P) e da quantidade consumida do produto (dispêndio real - Q) tem-se o seguinte:
 
-<table><tr></tr><tr><td><p>Variações do índice de preços e quantidade do produto (%)</p></td></tr><tr><td><p>Variável</p></td><td><p>Suspensão</p></td><td><p>Reaplicação</p></td></tr><tr><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td><p>Mínimo</p></td><td><p>Máximo</p></td></tr><tr><td><p>P</p></td><td><p>-4,52</p></td><td><p>-2,59</p></td><td><p>3,13</p></td><td><p>4,95</p></td></tr><tr><td><p>Q</p></td><td><p>0,70</p></td><td><p>3,28</p></td><td><p>-3,27</p></td><td><p>-0,82</p></td></tr></table>
+| Variações do índice de preços e quantidade do produto (%) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Variável | Suspensão | Reaplicação |  |  |
+|  | Mínimo | Máximo | Mínimo | Máximo |
+| P | -4,52 | -2,59 | 3,13 | 4,95 |
+| Q | 0,70 | 3,28 | -3,27 | -0,82 |
 
 A tabela mostra que, com a suspensão das medidas antidumping, a variação de índice de preços do produto analisado ficaria entre -4,52% e -2,59% e o aumento estimado da quantidade seria entre 0,70% e 3,28%. Por outro lado, em caso de reaplicação, foi estimado que a variação máxima do índice de preços seria 4,95% associada a uma queda máxima de quantidade de 3,27%.
 
 A alteração de preços relativos também ocasionaria variação nos dispêndios associados a cada origem, conforme apresentado na tabela abaixo:
 
-<table><tr></tr><tr><td><p>Variação no dispêndio por origem do produto (milhões US$)</p></td></tr><tr><td><p>Origem</p></td><td><p>Suspensão</p></td><td><p>Reaplicação</p></td></tr><tr><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td><p>Mínimo</p></td><td><p>Máximo</p></td></tr><tr><td><p>Alemanha</p></td><td><p>0,59</p></td><td><p>2,91</p></td><td><p>-3,99</p></td><td><p>-1,37</p></td></tr><tr><td><p>Áustria</p></td><td><p>-1,58</p></td><td><p>-0,3</p></td><td><p>0,4</p></td><td><p>1,96</p></td></tr><tr><td><p>China</p></td><td><p>0,65</p></td><td><p>3,85</p></td><td><p>-4,48</p></td><td><p>-0,74</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>0,19</p></td><td><p>0,95</p></td><td><p>-0,11</p></td><td><p>0,04</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>0,02</p></td><td><p>0,1</p></td><td><p>0,06</p></td><td><p>0,28</p></td></tr><tr><td><p>Resto do mundo</p></td><td><p>-0,23</p></td><td><p>-0,04</p></td><td><p>-0,06</p></td><td><p>0</p></td></tr></table>
+| Variação no dispêndio por origem do produto (milhões US$) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Origem | Suspensão | Reaplicação |  |  |
+|  | Mínimo | Máximo | Mínimo | Máximo |
+| Alemanha | 0,59 | 2,91 | -3,99 | -1,37 |
+| Áustria | -1,58 | -0,3 | 0,4 | 1,96 |
+| China | 0,65 | 3,85 | -4,48 | -0,74 |
+| Coreia do Sul | 0,19 | 0,95 | -0,11 | 0,04 |
+| Taipé Chinês | 0,02 | 0,1 | 0,06 | 0,28 |
+| Resto do mundo | -0,23 | -0,04 | -0,06 | 0 |
 
 Em caso de suspensão das medidas, naturalmente haveria aumento no dispêndio com produtos provenientes de origens investigadas, com destaque para Alemanha e China, cujos valores poderiam aumentar US$ 2,91 e US$ 3,85 milhões, respectivamente. Caso contrário, havendo reaplicação das medidas nos montantes originalmente sugeridos, existiria uma tendência de direcionamento do dispêndio para o produto nacional, de forma que essas mesmas origens poderiam observar reduções da ordem de US$ 4 e US$ 4,5 milhões.
 
 Outra decorrência de eventual alteração das medidas antidumping vigentes seria a variação nas participações de mercado. A tabela a seguir apresenta os valores estimados em cada simulação:
 
-<table><tr></tr><tr><td><p>Participações no mercado brasileiro de aço GNO (%) [CONFIDENCIAL]</p></td></tr><tr><td><p>Origem</p></td><td><p>Inicial</p></td><td><p>Suspensão</p></td><td><p>Reaplicação</p></td></tr><tr><td></td><td></td><td><p>Mínimo</p></td><td><p>Máximo</p></td><td><p>Mínimo</p></td><td><p>Máximo</p></td></tr><tr><td><p>Alemanha</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>Áustria</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>China</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td><td><p>10-20</p></td></tr><tr><td><p>Coreia do Sul</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>Taipé Chinês</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr><tr><td><p>Resto do mundo</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td><td><p>0-10</p></td></tr></table>
+| Participações no mercado brasileiro de aço GNO (%) [CONFIDENCIAL] |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Origem | Inicial | Suspensão | Reaplicação |  |  |
+|  |  | Mínimo | Máximo | Mínimo | Máximo |
+| Alemanha | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| Áustria | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| China | 10-20 | 10-20 | 10-20 | 10-20 | 10-20 |
+| Coreia do Sul | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| Taipé Chinês | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
+| Resto do mundo | 0-10 | 0-10 | 0-10 | 0-10 | 0-10 |
 
 Da tabela, percebe-se que a suspensão das medidas poderia levar a fatia de mercado da Alemanha para [CONFIDENCIAL] e da China para [CONFIDENCIAL] . A reaplicação, por sua vez, ocasionaria queda na participação dessas origens no mercado nacional, com mínimos de [CONFIDENCIAL] e [CONFIDENCIAL] para Alemanha e China, respectivamente.
 
 Por fim, as variações no excedente do consumidor estimadas seriam US$ 4,82 milhões, em caso de suspensão, e -US$ 5,64 milhões, em caso de reaplicação. Considerando ainda a variação no excedente do produtor já relatada e a variação na arrecadação, obtêm-se estimativas de bem-estar líquido, conforme apresentado a seguir:
 
-<table><tr></tr><tr><td><p>Variações no excedente do consumidor, no excedente do produtor, na arrecadação e no bem-estar (Milhões US$)</p></td></tr><tr><td><p>Componente</p></td><td><p>Suspensão</p></td><td><p>Reaplicação</p></td></tr><tr><td><p>Excedente do consumidor</p></td><td><p>4,82</p></td><td><p>-5,64</p></td></tr><tr><td><p>Excedente do produtor</p></td><td><p>-1,01</p></td><td><p>1,23</p></td></tr><tr><td><p>Arrecadação</p></td><td><p>-3,36</p></td><td><p>2,23</p></td></tr><tr><td><p>Bem-estar líquido</p></td><td><p>0,45</p></td><td><p>-2,19</p></td></tr></table>
+| Variações no excedente do consumidor, no excedente do produtor, na arrecadação e no bem-estar (Milhões US$) |  |  |
+| --- | --- | --- |
+| Componente | Suspensão | Reaplicação |
+| Excedente do consumidor | 4,82 | -5,64 |
+| Excedente do produtor | -1,01 | 1,23 |
+| Arrecadação | -3,36 | 2,23 |
+| Bem-estar líquido | 0,45 | -2,19 |
 
 Assim, foi estimado que a suspensão das medidas antidumping aplicadas sobre as importações de aço GNO originárias de Alemanha, China, Coreia do Sul e Taipé Chinês provocaria incremento de bem-estar líquido da ordem de US$ 450 mil e, por outro lado, a reaplicação dessas medidas nos montantes originalmente sugeridos levariam a uma queda de US$ 2,19 milhões.
 
@@ -1223,4 +1709,20 @@ Contudo, cabe ponderar que, muito embora o mercado brasileiro tenha revertido a 
 
 Nesse sentido, considerando os cenários supracitados, conclui-se que não houve alteração substancial nos elementos que fundamentaram a decisão contida nas Portarias SECINT nos 494 e 495/2019. Assim, com base no disposto no art. 19, §3º, I, da Portaria SECEX nº 13/2020, bem como no art. 3º, III, do Decreto nº 8.058, de 2013, recomenda-se a manutenção dos direitos antidumping atualmente em vigor pelo prazo remanescente das medidas, conforme estabelecidos pelas Portarias SECINT nos 494 e 495, de 12 de julho de 2019, nos montantes dispostos a seguir:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/exportador</p></td><td><p>DAD (US$/t)</p></td></tr><tr><td><p>China</p><p></p><p></p><p></p><p></p></td><td><p>Baoshan Iron &amp; Steel Co. Ltd</p></td><td><p>90,00</p></td></tr><tr><td></td><td><p>China Steel Corporation</p><p>Foshan SMC Long &amp; Wide Steel Co., Ltd.</p><p>Hon Win Steel Manufacturing Co., Ltd.</p><p>Jiangsu Huaxi Group Corporation</p></td><td><p>132,50</p></td></tr><tr><td></td><td><p>Jiangyin Huaxin Electrical Equipment Co.Ltd.</p><p>Jiangyin Suokang Electricity Co., Ltd</p><p>Jiangyin Tenghua Import and Export Co., Ltd</p><p>Maanshan Iron &amp; Steel Company Limited</p></td><td></td></tr><tr><td></td><td><p>Posco (Guangdong) Steel Co., Ltd</p><p>Shougang Group</p><p>SK Networks (Shanghai) Co., Ltd.</p></td><td></td></tr><tr><td></td><td><p>Wuxi Jefe Precision Co., Ltd</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>166,32</p></td></tr><tr><td><p>Coreia do Sul</p><p></p><p></p><p></p></td><td><p>Posco - Pohang Iron and Steel Company</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>Kiswire Ltd</p></td><td><p>132,50</p></td></tr><tr><td></td><td><p>Samsung C&amp;T Corporation</p></td><td><p></p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>166,32</p></td></tr><tr><td><p>Taipé Chinês</p><p></p></td><td><p>China Steel Corporation - CSC</p></td><td><p>90,00</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>166,32</p></td></tr><tr><td><p>Alemanha</p><p></p><p></p></td><td><p>Thyssenkrupp</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>CD Walzhoz</p></td><td><p>166,32</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>166,32</p></td></tr></table>
+| Origem | Produtor/exportador | DAD (US$/t) |
+| --- | --- | --- |
+| China | Baoshan Iron &amp; Steel Co. Ltd | 90,00 |
+|  | China Steel Corporation<br>Foshan SMC Long &amp; Wide Steel Co., Ltd.<br>Hon Win Steel Manufacturing Co., Ltd.<br>Jiangsu Huaxi Group Corporation | 132,50 |
+|  | Jiangyin Huaxin Electrical Equipment Co.Ltd.<br>Jiangyin Suokang Electricity Co., Ltd<br>Jiangyin Tenghua Import and Export Co., Ltd<br>Maanshan Iron &amp; Steel Company Limited |  |
+|  | Posco (Guangdong) Steel Co., Ltd<br>Shougang Group<br>SK Networks (Shanghai) Co., Ltd. |  |
+|  | Wuxi Jefe Precision Co., Ltd | 166,32 |
+|  | Demais empresas | 166,32 |
+| Coreia do Sul | Posco - Pohang Iron and Steel Company | 166,32 |
+|  | Kiswire Ltd | 132,50 |
+|  | Samsung C&amp;T Corporation |  |
+|  | Demais empresas | 166,32 |
+| Taipé Chinês | China Steel Corporation - CSC | 90,00 |
+|  | Demais empresas | 166,32 |
+| Alemanha | Thyssenkrupp | 166,32 |
+|  | CD Walzhoz | 166,32 |
+|  | Demais empresas | 166,32 |

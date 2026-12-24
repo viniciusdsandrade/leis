@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Barracão</p></td>      <td rowspan="1" colspan="1"><p>Enxurradas - 1.2.2.0.0</p></td>      <td rowspan="1" colspan="1"><p>304</p></td>      <td rowspan="1" colspan="1"><p>13/12/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039612/2024-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Prudentópolis</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>749</p></td>      <td rowspan="1" colspan="1"><p>12/12/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039628/2024-28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Chuvisca</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>1.695</p></td>      <td rowspan="1" colspan="1"><p>06/12/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039574/2024-09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Sombrio</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>225</p></td>      <td rowspan="1" colspan="1"><p>28/11/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.039573/2024-56</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Barracão | Enxurradas - 1.2.2.0.0 | 304 | 13/12/2024 | 59051.039612/2024-15 |
+| PR | Prudentópolis | Chuvas Intensas - 1.3.2.1.4 | 749 | 12/12/2024 | 59051.039628/2024-28 |
+| RS | Chuvisca | Vendaval - 1.3.2.1.5 | 1.695 | 06/12/2024 | 59051.039574/2024-09 |
+| SC | Sombrio | Vendaval - 1.3.2.1.5 | 225 | 28/11/2024 | 59051.039573/2024-56 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

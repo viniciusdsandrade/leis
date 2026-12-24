@@ -35,7 +35,9 @@ CORAÇÃO: 24.11
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 18 MG 08</p></td></tr><tr><td><p>II - membro: Silvio Amadeu de Andrade, cardiologista, CRM 39041.</p></td></tr></table>
+I - Nº do SNT 1 03 18 MG 08
+
+II - membro: Silvio Amadeu de Andrade, cardiologista, CRM 39041.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

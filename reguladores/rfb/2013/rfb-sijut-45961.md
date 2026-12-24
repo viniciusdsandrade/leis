@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45961/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45961/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45961"
-sha256_texto: "81b4feb98ddfdcbf7058a2175cf99e9d17f2a1b2ed053e73f2a88ef08e67fcf2"
+sha256_texto: "5536c459e008503f1cad6e8d6b6d1a0c8774dcdb23d7c5fcaaab4c073cbcb3f4"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 376, de 6 de setembro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DT. EFEITO</p>    </td>   </tr>   <tr>    <td>    <p>48.869.358/0001-81</p>    </td>    <td>    <p>TELAVO TELECOMUNICAÇÕES LTDA – EPP</p>    </td>    <td>    <p>16227-004387/2010-39</p>    </td>    <td>    <p>01/10/2013</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 48.869.358/0001-81 | TELAVO TELECOMUNICAÇÕES LTDA – EPP | 16227-004387/2010-39 | 01/10/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

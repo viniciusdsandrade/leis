@@ -33,7 +33,9 @@ JAMIL MEGID JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: MATO GROSSO</p><p>Processo nº 50000.037.732/2018-61</p></td></tr></table>
+Unidade da Federação: MATO GROSSO
+
+Processo nº 50000.037.732/2018-61
 
 PROGRAMA DE TRABALHO PARA 2019 - 1ª Alteração
 
@@ -43,10 +45,23 @@ Relação de Empreendimentos
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Programa</p></td><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Valor</p></td></tr><tr><td><p>A.1</p></td><td><p>MT-010</p></td><td><p>Duplicação e Ampl. Capacidade e Segurança Rodoviária da MT 010 (Rod. Arquit. Helder Cândia)-Cuibá-Rosário Oeste Entr. MT-251 - Entr.BR-163/364 (Rodoanel)</p></td><td><p>5.500.000,00</p></td></tr><tr><td><p>A.2</p></td><td><p>Região 01 a 09</p></td><td><p>Serviços de Conservação da malha viária da Região 01 a 09</p></td><td><p>10.478.121,00</p></td></tr><tr><td><p>A.3</p></td><td><p>MT- 040</p></td><td><p>Implantação e pavimentação asfáltica da MT- 270/040 - Fátima-Entr. MT-456 (Mimoso) - Entr. MT-140-Entr. MT-456 (Mimoso)</p></td><td><p>9.000.000,00</p></td></tr><tr><td><p>A.4</p></td><td><p>Av. W11</p></td><td><p>Implantação e pavimentação da rodovia municipal, trecho Entr. BR-364 (Rondonópilis) - Acesso Avenida W11</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>Valor Total do Programa</p></td><td><p>25.978.121,00</p></td></tr></table>
+| Programa | Rodovia | Trecho | Valor |
+| --- | --- | --- | --- |
+| A.1 | MT-010 | Duplicação e Ampl. Capacidade e Segurança Rodoviária da MT 010 (Rod. Arquit. Helder Cândia)-Cuibá-Rosário Oeste Entr. MT-251 - Entr.BR-163/364 (Rodoanel) | 5.500.000,00 |
+| A.2 | Região 01 a 09 | Serviços de Conservação da malha viária da Região 01 a 09 | 10.478.121,00 |
+| A.3 | MT- 040 | Implantação e pavimentação asfáltica da MT- 270/040 - Fátima-Entr. MT-456 (Mimoso) - Entr. MT-140-Entr. MT-456 (Mimoso) | 9.000.000,00 |
+| A.4 | Av. W11 | Implantação e pavimentação da rodovia municipal, trecho Entr. BR-364 (Rondonópilis) - Acesso Avenida W11 | 1.000.000,00 |
+| Valor Total do Programa | 25.978.121,00 |  |  |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A.1. MT-010</p></td><td><p>1.375.000,00</p></td><td><p>1.375.000,00</p></td><td><p>1.375.000,00</p></td><td><p>1.375.000,00</p></td><td><p>5.500.000,00</p></td></tr><tr><td><p>A.2. Região 01 a 09</p></td><td><p>2.619.530,25</p></td><td><p>2.619.530,25</p></td><td><p>2.619.530,25</p></td><td><p>2.619.530,25</p></td><td><p>10.478.121,00</p></td></tr><tr><td><p>A.3. MT-040</p></td><td><p>2.250.000,00</p></td><td><p>2.250.000,00 2</p></td><td><p>2.250.000,00 2</p></td><td><p>2.250.000,00 2</p></td><td><p>9.000.000,00</p></td></tr><tr><td><p>A.4. Av. W11 2</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>250.000,00</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>6.494.530,25</p></td><td><p>6.494.530,2 5</p></td><td><p>6.494.530,25</p></td><td><p>6.494.530,25</p></td><td><p>25.978.121,00</p></td></tr></table>
+| Discriminação | Trimestre | Total Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A.1. MT-010 | 1.375.000,00 | 1.375.000,00 | 1.375.000,00 | 1.375.000,00 | 5.500.000,00 |
+| A.2. Região 01 a 09 | 2.619.530,25 | 2.619.530,25 | 2.619.530,25 | 2.619.530,25 | 10.478.121,00 |
+| A.3. MT-040 | 2.250.000,00 | 2.250.000,00 2 | 2.250.000,00 2 | 2.250.000,00 2 | 9.000.000,00 |
+| A.4. Av. W11 2 | 250.000,00 | 250.000,00 | 250.000,00 | 250.000,00 | 1.000.000,00 |
+| Total da Unidade da Federação | 6.494.530,25 | 6.494.530,2 5 | 6.494.530,25 | 6.494.530,25 | 25.978.121,00 |

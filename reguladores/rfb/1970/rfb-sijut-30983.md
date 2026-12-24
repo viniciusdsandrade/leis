@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30983/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30983/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30983"
-sha256_texto: "486795b846d9dd0901f187406d84e9cdff9b47116104b401b75720e8d092e665"
+sha256_texto: "8dbcb314c5af25869fb3a54d1120ae50fa7cab47cbce085d335265f13a5a37c8"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 239, de 31 de julho de 1970
@@ -41,6 +41,9 @@ Correlação dos artigos dos Regulamentos do Imposto de Renda:
 
 RIR 66 RIR 94 RIR 99 Art. 162 Art. 242 Art. 299 Art. 245 - -
 
-<table>   <tbody><tr>    <td>    <p>RIR 66</p>    </td>     <td>    <p>RIR 94</p>    </td>    <td>    <p>RIR 99</p>    </td>    </tr>   <tr>     <td>    <p>Art. 162</p>    </td>    <td>    <p>Art. 242</p>    </td>    <td>    <p>Art. 299</p>     </td>    </tr>   <tr>    <td>    <p>Art. 245</p>    </td>    <td>    <p>-</p>     </td>    <td>    <p>-</p>    </td>    </tr>  </tbody></table>
+| RIR 66 | RIR 94 | RIR 99 |
+| --- | --- | --- |
+| Art. 162 | Art. 242 | Art. 299 |
+| Art. 245 | - | - |
 
 Pareceres correlacionados: 02/86 e 16/76.

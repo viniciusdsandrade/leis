@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/674/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/674/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "674"
-sha256_texto: "c883ff3ad201cf3d91548714c884f893a55d5e1b7c130dd0110ff7373d99cc0f"
+sha256_texto: "725a3831a7c19b9739d8f9044d08e047f31f4debfed6a1d62e7236a20b9c4bb5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 8, de 26 de janeiro de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 28 e 31 de janeiro 
 
 DIA Cr$ 28/01/94 252,84 31/01/94 257,05 01/02/94 261,32
 
-<table>    <tbody>      <tr>        <td>          <div>                       DIA                            Cr$           28/01/94                        252,84           31/01/94                        257,05           01/02/94                        261,32          </div>        </td>      </tr>    </tbody>  </table>
+DIA Cr$ 28/01/94 252,84 31/01/94 257,05 01/02/94 261,32
 
 SÁLVIO MEDEIROS COSTA

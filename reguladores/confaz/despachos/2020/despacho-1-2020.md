@@ -27,12 +27,16 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Adaptive Tecnologia da Informação Ltda.</p> <p>SCN, Quadra 2, Bloco A, 190, Sala 504, Edifício Corporate Financial Center, Asa Norte</p> <p>Brasília/DF</p> <p>CEP: 70.712-900</p> </td> <td> <p>06.173.891/0001-64</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0112019</p> <p>Nome: PETROS</p> <p>Versão: 2.19.12</p> <p>Código MD5: d259bfa7c32246e47c0d6e7c695b5985 FrenteCaixa</p> <p>Data do término da análise: 06/12/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Adaptive Tecnologia da Informação Ltda.<br>SCN, Quadra 2, Bloco A, 190, Sala 504, Edifício Corporate Financial Center, Asa Norte<br>Brasília/DF<br>CEP: 70.712-900 | 06.173.891/0001-64 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0112019<br>Nome: PETROS<br>Versão: 2.19.12<br>Código MD5: d259bfa7c32246e47c0d6e7c695b5985 FrenteCaixa<br>Data do término da análise: 06/12/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PB &amp; RL Processamento de Dados Ltda - EPP</p> <p>AL Peru, 49, Conj. Residencial 02, Alphaville</p> <p>Barueri/SP</p> <p>CEP: 06.470-050</p> </td> <td> <p>57.814.881/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0162019</p> <p>Nome: SPARTAKUS</p> <p>Versão: V19.11.01</p> <p>Código MD5: 320f766a611a2656ac60f5909a839418</p> <p>Data do término da análise: 18/12/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PB &amp; RL Processamento de Dados Ltda - EPP<br>AL Peru, 49, Conj. Residencial 02, Alphaville<br>Barueri/SP<br>CEP: 06.470-050 | 57.814.881/0001-00 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0162019<br>Nome: SPARTAKUS<br>Versão: V19.11.01<br>Código MD5: 320f766a611a2656ac60f5909a839418<br>Data do término da análise: 18/12/2019 |
 
 RENATA LARISSA SILVESTRE

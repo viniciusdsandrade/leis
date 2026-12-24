@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154443
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154443/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154443"
-sha256_texto: "27808761beba5250fde9c9c5a004cc486116418b7659aaff16c83b46cb66f953"
+sha256_texto: "0d48dbfe7c9b9ba82c4296e89219e0ad8cb1710741fb703312e716383b87043c"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 119, de 4 de novembro de 2026
@@ -27,7 +27,10 @@ O DELEGADO ADJUNTO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM VARGINHA/MG, no 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CARACTERÍSTICAS    DO PRODUTO</p>    </td>    <td>    <p>QUANTIDADE</p>    </td>   </tr>   <tr>    <td>    <p>MAKER'S    MARK</p>    </td>    <td>    <p>7.560    caixas com 12 garrafas de 750 ml de uísque, graduação alcoólica de 45%.</p>    </td>    <td>    <p>90.720</p>    </td>   </tr>   <tr>    <td>    <p>MAKER'S    MARK</p>    </td>    <td>    <p>1.000    caixas com 06 garrafas de 750 ml de uísque, graduação alcoólica de 45%.</p>    </td>    <td>    <p>6.000</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICAS DO PRODUTO | QUANTIDADE |
+| --- | --- | --- |
+| MAKER'S MARK | 7.560 caixas com 12 garrafas de 750 ml de uísque, graduação alcoólica de 45%. | 90.720 |
+| MAKER'S MARK | 1.000 caixas com 06 garrafas de 750 ml de uísque, graduação alcoólica de 45%. | 6.000 |
 
 **Parágrafo único.** O estabelecimento interessado deverá cumprir as obrigações citadas na Instrução Normativa RFB nº 1.432, de 26 de dezembro de 2013, principalmente a de efetuar o pagamento dos selos e retirá-los na unidade da RFB de seu domicílio fiscal no prazo de 15 (quinze dias) a contar da data de publicação deste ADE, sob pena de ficar sem efeito a autorização para a importação.
 

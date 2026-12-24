@@ -115,11 +115,28 @@ baixado_em: 2026-11-28
 
 2.5.4.1. portas internas:
 
-<table><tr><td>     <p>             Porta       </p><p></p>               </td>    <td>     <p>             Tipo de Conector       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>     <p>             P1       </p><p></p>               </td>    <td>     <p>             Molex, com sete pinos       </p><p></p>               </td>    <td>     <p>             Saída para placa de teclas e       <em>        led       </em>       </p><p></p>               </td>   </tr><tr><td>     <p>             P2       </p><p></p>               </td>    <td>     <p>             Barra de pinos 2X17       </p><p></p>               </td>    <td>                  Saída para Memória    Fiscal       <p></p>               </td>   </tr><tr><td>     <p>             P3       </p><p></p>               </td>    <td>                  <strong>        FFC 180º com 23 pinos fêmea        </strong><p></p>                      </td>    <td>     <p>             Saída para mecanismo impressor       </p><p></p>               </td>   </tr><tr><td>     <p>             P4       </p><p></p>               </td>    <td>     <p>             Molex, com três pinos       </p><p></p>               </td>    <td>     <p>             Saída para o rebobinador da fita-detalhe       </p><p></p>               </td>   </tr><tr><td>     <p>             P5       </p><p></p>               </td>    <td>     <p>             Molex, com dois pinos       </p><p></p>               </td>    <td>     <p>             Saída para o sensor de papel       </p><p></p>               </td>   </tr><tr><td>     <p>             P6       </p><p></p>               </td>    <td>     <p>             Molex, com três pinos – retirado       </p><p></p>               </td>    <td>     <p>             Sem função       </p><p></p>               </td>   </tr><tr><td>     <p>             P7       </p><p></p>               </td>    <td>           Molex, com dois pinos         </td>    <td>     <p>             Saída para chave ON/OFF       </p><p></p>               </td>   </tr><tr><td>     <p>             OP1/J1 (jumper)       </p><p></p>               </td>    <td>     <p>             Barra de dois pinos       </p><p></p>               </td>    <td>     <p>             Limpeza da Memória de Trabalho       </p><p></p>               </td>   </tr><tr><td>     <p>             INT/J2 (jumper)       </p><p></p>               </td>    <td>     <p>             Barra de dois pinos       </p><p></p>               </td>    <td>     <p>             Intervenção técnica       </p><p></p>               </td>   </tr><tr><td>     <p>             J3 e OP4       </p><p></p>               </td>    <td>     <p>             Barra de dois pinos – retirado       </p><p></p>               </td>    <td>     <p>             Sem função       </p><p></p>               </td>   </tr></table>
+| Porta | Tipo de Conector | Função |
+| --- | --- | --- |
+| P1 | Molex, com sete pinos | Saída para placa de teclas e *led* |
+| P2 | Barra de pinos 2X17 | Saída para Memória Fiscal |
+| P3 | **FFC 180º com 23 pinos fêmea** | Saída para mecanismo impressor |
+| P4 | Molex, com três pinos | Saída para o rebobinador da fita-detalhe |
+| P5 | Molex, com dois pinos | Saída para o sensor de papel |
+| P6 | Molex, com três pinos – retirado | Sem função |
+| P7 | Molex, com dois pinos | Saída para chave ON/OFF |
+| OP1/J1 (jumper) | Barra de dois pinos | Limpeza da Memória de Trabalho |
+| INT/J2 (jumper) | Barra de dois pinos | Intervenção técnica |
+| J3 e OP4 | Barra de dois pinos – retirado | Sem função |
 
 2.5.4.2. portas externas:
 
-<table><tr><td>     <p>             Tipo de Conector       </p><p></p>               </td>    <td>     <p>             Função       </p><p></p>               </td>   </tr><tr><td>     <p>             RJ45       </p><p></p>               </td>    <td>     <p>             Saída para       <em>        display       </em>       </p><p></p>               </td>   </tr><tr><td>     <p>             DB9 (fêmea)       </p><p></p>               </td>    <td>                  Saída para    impressão de cheques       <p></p>               </td>   </tr><tr><td>     <p>             DB9 (macho)       </p><p></p>               </td>    <td>     <p>             Comunicação com computador       </p><p></p>               </td>   </tr><tr><td>                  <strong>        Mini DIN com seis pinos        </strong><p></p>                      </td>    <td>     <p>             Entrada para alimentação de energia       </p><p></p>               </td>   </tr><tr><td>     <p>             RJ11       </p><p></p>               </td>    <td>     <p>             Saída para gaveta       </p><p></p>               </td>   </tr></table>
+| Tipo de Conector | Função |
+| --- | --- |
+| RJ45 | Saída para *display* |
+| DB9 (fêmea) | Saída para impressão de cheques |
+| DB9 (macho) | Comunicação com computador |
+| **Mini DIN com seis pinos** | Entrada para alimentação de energia |
+| RJ11 | Saída para gaveta |
 
 2.5.5. Memória Fiscal:
 

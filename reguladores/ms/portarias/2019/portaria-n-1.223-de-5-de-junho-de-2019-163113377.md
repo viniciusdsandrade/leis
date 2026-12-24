@@ -41,8 +41,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Programa UPA 24h</p></td><td><p>Categoria</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Recursos Repassado</p></td></tr><tr><td><p>MG</p></td><td><p>Jaíba</p></td><td><p>313505</p></td><td><p>2013 PAC2</p></td><td><p>Ampliada Porte I</p></td><td><p>97552.158000/1130-15</p></td><td><p>25000.111057/2013-97</p></td><td><p>Portaria nº 1.580/GM/MS, de 1º de agosto de 2013</p></td><td><p>R$ 1.486.260,00</p></td><td><p>R$ 1.486.260,00</p></td></tr></table>
+| UF | Município | IBGE | Programa UPA 24h | Categoria | Proposta | NUP-SEI | Portaria de Habilitação | Valor da Proposta | Recursos Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Jaíba | 313505 | 2013 PAC2 | Ampliada Porte I | 97552.158000/1130-15 | 25000.111057/2013-97 | Portaria nº 1.580/GM/MS, de 1º de agosto de 2013 | R$ 1.486.260,00 | R$ 1.486.260,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Programa UPA 24h</p></td><td><p>Categoria</p></td><td><p>Proposta</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Recursos Repassado</p></td></tr><tr><td><p>MG</p></td><td><p>Jaíba</p></td><td><p>313505</p></td><td><p>2013 PAC2</p></td><td><p>Ampliada Porte I</p></td><td><p>97552.158000/1130-23</p></td><td><p>Portaria nº 3.167/GM/MS, de 20 de dezembro de 2013</p></td><td><p>R$ 587.528,00</p><p></p></td><td><p>R$ 587.528,00</p><p></p></td></tr></table>
+| UF | Município | IBGE | Programa UPA 24h | Categoria | Proposta | Portaria de Habilitação | Valor da Proposta | Recursos Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Jaíba | 313505 | 2013 PAC2 | Ampliada Porte I | 97552.158000/1130-23 | Portaria nº 3.167/GM/MS, de 20 de dezembro de 2013 | R$ 587.528,00 | R$ 587.528,00 |

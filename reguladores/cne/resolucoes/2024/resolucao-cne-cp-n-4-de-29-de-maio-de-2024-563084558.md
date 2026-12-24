@@ -473,10 +473,33 @@ LUIZ ROBERTO LIZA CURI
 
 QUADROS DE ORGANIZAÇÃO DE ÁREAS EQUIVALENTES ENTRE A FORMAÇÃO ORIGINAL E A SEGUNDA LICENCIATURA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREAS</p></td>      <td rowspan="1" colspan="1"><p>CURSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Humanas</p></td>      <td rowspan="1" colspan="1"><p>História</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Geografia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Sociologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Antropologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Filosofia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ciência da Religião</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Outras formações análogas</p></td>     </tr>    </tbody>   </table>
+| ÁREAS | CURSOS |
+| --- | --- |
+| Ciências Humanas | História |
+|  | Geografia |
+|  | Sociologia |
+|  | Antropologia |
+|  | Filosofia |
+|  | Ciência da Religião |
+|  | Outras formações análogas |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREAS</p></td>      <td rowspan="1" colspan="1"><p>CURSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linguagens</p></td>      <td rowspan="1" colspan="1"><p>Língua Portuguesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Língua Estrangeira Moderna</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Artes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Outras formações análogas</p></td>     </tr>    </tbody>   </table>
+| ÁREAS | CURSOS |
+| --- | --- |
+| Linguagens | Língua Portuguesa |
+|  | Língua Estrangeira Moderna |
+|  | Artes |
+|  | Outras formações análogas |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREAS</p></td>      <td rowspan="1" colspan="1"><p>CURSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências da Natureza</p></td>      <td rowspan="1" colspan="1"><p>Biologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ciências</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Educação Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Outras formações análogas</p></td>     </tr>    </tbody>   </table>
+| ÁREAS | CURSOS |
+| --- | --- |
+| Ciências da Natureza | Biologia |
+|  | Ciências |
+|  | Educação Física |
+|  | Outras formações análogas |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÁREAS</p></td>      <td rowspan="1" colspan="1"><p>CURSOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Exatas</p></td>      <td rowspan="1" colspan="1"><p>Matemática</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Química</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Outras formações análogas</p></td>     </tr>    </tbody>   </table>
+| ÁREAS | CURSOS |
+| --- | --- |
+| Ciências Exatas | Matemática |
+|  | Física |
+|  | Química |
+|  | Outras formações análogas |

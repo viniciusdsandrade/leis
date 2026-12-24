@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Smallsoft Tecnologia Em Informática Eireli</p> </td> <td> <p>07.426.598/0001-24</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1252017, nome: Small Commerce, versão: 2018.0.0.4, código</p> <p>MD-5:</p> <p>DEFAA79FA519B9A5F19FA69FF98243ED *FRENTE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Smallsoft Tecnologia Em Informática Eireli | 07.426.598/0001-24 | Laudo de Análise Funcional de PAF-ECF número: POL1252017, nome: Small Commerce, versão: 2018.0.0.4, código<br>MD-5:<br>DEFAA79FA519B9A5F19FA69FF98243ED \*FRENTE |
 
 BRUNO PESSANHA NEGRIS

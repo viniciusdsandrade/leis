@@ -531,7 +531,10 @@ O critério para o arredondamento das demandas de reclamação ponderadas utiliz
 
 Quadro 1: Critério de arredondamento do número de demandas ponderadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Condições</p></td>      <td rowspan="1" colspan="1"><p>Procedimentos</p></td>      <td rowspan="1" colspan="1"><p>Exemplos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>&lt;5</p></td>      <td rowspan="1" colspan="1"><p>Arredondamento para baixo</p></td>      <td rowspan="1" colspan="1"><p>3,4 passa para 3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>³5</p></td>      <td rowspan="1" colspan="1"><p>Arredondamento para cima</p></td>      <td rowspan="1" colspan="1"><p>42,8 passa a 43,0</p><p>25,5 passa a 26,0</p></td>     </tr>    </tbody>   </table>
+| Condições | Procedimentos | Exemplos |
+| --- | --- | --- |
+| &lt;5 | Arredondamento para baixo | 3,4 passa para 3,0 |
+| ³5 | Arredondamento para cima | 42,8 passa a 43,0<br>25,5 passa a 26,0 |
 
 Aplicação às administradoras de benefícios
 
@@ -557,7 +560,15 @@ As Operadoras são classificadas nas faixas de desempenho por meio de percentis 
 
 Quadro 2: Classificação das Operadoras por faixa.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>0 - faixa 0: operadoras em que a: Taxa &lt; P25</p><p>I - faixa 1: operadoras em que a: P25 &lt; Taxa &lt; P45</p><p>II - faixa 2: operadoras em que a: P45 &lt; Taxa &lt; P60</p><p>III - faixa 3: Operadoras em que a: P60 &lt; Taxa &lt; P75</p><p>IV - faixa 4: operadoras em que a: Taxa &gt; P75</p></td>     </tr>    </tbody>   </table>
+0 - faixa 0: operadoras em que a: Taxa &lt; P25
+
+I - faixa 1: operadoras em que a: P25 &lt; Taxa &lt; P45
+
+II - faixa 2: operadoras em que a: P45 &lt; Taxa &lt; P60
+
+III - faixa 3: Operadoras em que a: P60 &lt; Taxa &lt; P75
+
+IV - faixa 4: operadoras em que a: Taxa &gt; P75
 
 Meta
 

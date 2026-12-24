@@ -33,7 +33,9 @@ JAMIL MEGID JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: AMAZONAS</p><p>Processo nº 50000.037722/2018-25</p></td></tr></table>
+Unidade da Federação: AMAZONAS
+
+Processo nº 50000.037722/2018-25
 
 PROGRAMA DE TRABALHO PARA 2019 - 1ª Alteração
 
@@ -41,4 +43,18 @@ Programa de Trabalho contendo as alterações propostas pela Unidade da Federaç
 
 Relação de Empreendimentos
 
-<table><tr><td><p>A - Programa de manutenção, recuperação e conservação de rodovias</p></td></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>01. AM-070</p></td><td><p>Km 0 (Iranduba) - Km-78,14 (Manacapuru).</p></td><td><p>2.419.942,28</p></td></tr><tr><td><p>02. AM-010</p></td><td><p>Km 17 (Ponte da Bolívia) - Km 269 (Itacoatiara).</p></td><td><p>2.986.553,30</p></td></tr><tr><td><p>03. AM-240</p></td><td><p>Km 0 (Entroncamento BR-174) - Km 75 (Hidrelétrica de Balbina).</p></td><td><p>2.375.283,85</p></td></tr><tr><td><p>04. AM-363</p></td><td><p>Km 0 (Itapiranga ) - Km 26 (Entroncamento AM-010)</p></td><td><p>4.219.882,29</p></td></tr><tr><td><p>05. AM-354</p></td><td><p>Km 0 (Entroncamento BR-174) - Km 42,81 (Estrada de Manaquiri).</p></td><td><p>2.539.622,28</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>14.541.284,00</p></td></tr><tr><td><p>Cronograma Financeiro</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>(Valores em R$ 1,00)</p></td></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de manutenção, recuperação e conservação de rodovias</p></td><td><p>0,00</p></td><td><p>5.901.094,11</p></td><td><p>6.412.122,00</p></td><td><p>2.228.067,89</p></td><td><p>14.541.284,00</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>0,00</p></td><td><p>5.901.094,11</p></td><td><p>6.412.122,00</p></td><td><p>2.228.067,89</p></td><td><p>14.541.284,00</p></td></tr></table>
+| A - Programa de manutenção, recuperação e conservação de rodovias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Rodovia | Trecho | Custo (R$1,00) |  |  |  |
+| 01. AM-070 | Km 0 (Iranduba) - Km-78,14 (Manacapuru). | 2.419.942,28 |  |  |  |
+| 02. AM-010 | Km 17 (Ponte da Bolívia) - Km 269 (Itacoatiara). | 2.986.553,30 |  |  |  |
+| 03. AM-240 | Km 0 (Entroncamento BR-174) - Km 75 (Hidrelétrica de Balbina). | 2.375.283,85 |  |  |  |
+| 04. AM-363 | Km 0 (Itapiranga ) - Km 26 (Entroncamento AM-010) | 4.219.882,29 |  |  |  |
+| 05. AM-354 | Km 0 (Entroncamento BR-174) - Km 42,81 (Estrada de Manaquiri). | 2.539.622,28 |  |  |  |
+| Total do Programa | 14.541.284,00 |  |  |  |  |
+| Cronograma Financeiro |  |  |  |  |  |
+|  |  |  |  | (Valores em R$ 1,00) |  |
+| Discriminação | Trimestre | Total Programa |  |  |  |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de manutenção, recuperação e conservação de rodovias | 0,00 | 5.901.094,11 | 6.412.122,00 | 2.228.067,89 | 14.541.284,00 |
+| Total da Unidade da Federação | 0,00 | 5.901.094,11 | 6.412.122,00 | 2.228.067,89 | 14.541.284,00 |

@@ -23,15 +23,17 @@ O REITOR DA UNIVERSIDADE FEDERAL DO DELTA DO PARNAÍBA - UFDPar, nomeado pela Po
 
 I - Área: Clínica Médica - Medicina de Família e Comunidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ORDEM</p></td>      <td rowspan="1" colspan="1"><p>CANDIDATO(A)</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>IARA RANONA SOUSA PRADO</p></td>      <td rowspan="1" colspan="1"><p>Aprovada/Classificada</p></td>     </tr>    </tbody>   </table>
+| ORDEM | CANDIDATO(A) | RESULTADO |
+| --- | --- | --- |
+| 1 | IARA RANONA SOUSA PRADO | Aprovada/Classificada |
 
 II - Área: Pediatria
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NENHUM CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NENHUM CANDIDATO APROVADO
 
 III - Área: Ginecologia Obstetrícia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NENHUM CANDIDATO APROVADO</p></td>     </tr>    </tbody>   </table>
+NENHUM CANDIDATO APROVADO
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

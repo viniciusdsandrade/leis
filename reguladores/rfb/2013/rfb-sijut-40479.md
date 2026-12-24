@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40479/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40479/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40479"
-sha256_texto: "a19dd087f76b9657fec3e4bb56c75d881fd5a7b72b324b9933e2fc925a8d9bd9"
+sha256_texto: "18605fc4cb6f8ca92961aa87287708049c750377f36d61e2b63fedad66160058"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 35, de 22 de março de 2013
@@ -37,4 +37,12 @@ ARI SILVIO DE SOUZA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO (letra/ nº recibo    )  </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ABACAXI BOMME </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>    <td>    <p>05675422739853 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ABACAXI MOECANA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>H </p>    </td>    <td>    <p>05675530739854 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>ABACAXI MOECANA </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 Ex 01 </p>    </td>    <td>    <p>H </p>    </td>    <td>    <p>05675647739855 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>MARACUJÁ BOMME </p>    </td>    <td>    <p>De 181ml até 375ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>B </p>    </td>    <td>    <p>05675754739856 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>MARACUJÁ BOMME </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>    <td>    <p>05675861739857 </p>    </td>   </tr>   <tr>    <td>    <p>09.067.962/0001-32 </p>    </td>    <td>    <p>MARACUJÁ BOMME </p>    </td>    <td>    <p>Acima de 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>    <td>    <p>05675979739858 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra/ nº recibo )</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ABACAXI BOMME</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td><td>05675422739853</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ABACAXI MOECANA</td><td>De 671ml até 1000ml</td><td>2206.00.90 Ex 01</td><td>H</td><td>05675530739854</td></tr>
+<tr><td>09.067.962/0001-32</td><td>ABACAXI MOECANA</td><td>Acima de 1000ml</td><td>2206.00.90 Ex 01</td><td>H</td><td>05675647739855</td></tr>
+<tr><td>09.067.962/0001-32</td><td>MARACUJÁ BOMME</td><td>De 181ml até 375ml</td><td>2206.00.90</td><td>B</td><td>05675754739856</td></tr>
+<tr><td>09.067.962/0001-32</td><td>MARACUJÁ BOMME</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td><td>05675861739857</td></tr>
+<tr><td>09.067.962/0001-32</td><td>MARACUJÁ BOMME</td><td>Acima de 1000ml</td><td>2206.00.90</td><td>D</td><td>05675979739858</td></tr>
+</table>

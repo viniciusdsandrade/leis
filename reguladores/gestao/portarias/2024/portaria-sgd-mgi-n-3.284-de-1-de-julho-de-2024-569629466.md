@@ -33,4 +33,7 @@ ROGÉRIO SOUZA MASCARENHAS
 
 Quadro demonstrativo das GSISTEs distribuídas ao Órgão Central do Sistema de Administração dos Recursos de Tecnologia da Informação - SISP
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>Nível Intermediário</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Órgão Central do SISP</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>     </tr>    </tbody>   </table>
+|  | Nível Superior | Nível Intermediário | TOTAL |
+| --- | --- | --- | --- |
+| 1. Órgão Central do SISP | 40 | 20 | 60 |
+| TOTAL | 40 | 20 | 60 |

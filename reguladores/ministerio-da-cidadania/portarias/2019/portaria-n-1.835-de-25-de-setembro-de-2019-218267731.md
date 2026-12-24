@@ -29,4 +29,6 @@ OSMAR GASPARINI TERRA
 
 Classificação Final do Edital de Chamamento Público nº 4/2019.
 
-<table><tr></tr><tr><td><p>CLASSIFICAÇÃO</p></td><td><p>PROPOSTA</p></td><td><p>ENTIDADE</p></td><td><p>NOTA</p></td></tr><tr><td><p>1º</p></td><td><p>041852/2019</p></td><td><p>CONFEDERAÇÃO BRASILEIRA DO DESPORTO ESCOLAR - CBDE</p></td><td><p>58</p></td></tr></table>
+| CLASSIFICAÇÃO | PROPOSTA | ENTIDADE | NOTA |
+| --- | --- | --- | --- |
+| 1º | 041852/2019 | CONFEDERAÇÃO BRASILEIRA DO DESPORTO ESCOLAR - CBDE | 58 |

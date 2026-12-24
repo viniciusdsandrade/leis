@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4662/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4662/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4662"
-sha256_texto: "f2854b183c258159076294fe4196fda825f06e0d22a7e1f9764f2a4f985b7717"
+sha256_texto: "7d127b7c7122e9e367c11e1cc9972c9ac87a4adebb85f971e025d2b71df99acb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 41, de 14 de setembro de 2004
@@ -31,4 +31,18 @@ ANEXO ÚNICO
 
 Nome do veículo:H1STAREX SVX Versão: SVX Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista Tipo de Ignição: por compressão a diesel Cilindradas: 2.607cm³ Marca: Hyundai Fabricante: Hyundai Motor Company - Coréia do Sul Ano/modelo: 2004/2005
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo:H1STAREX    SVX </p>    </td>    </tr>   <tr>    <td>     <p>Versão:    SVX </p>    </td>    </tr>   <tr>    <td>    <p>Capacidade    de transporte: 12 (doze) pessoas sentadas, incluindo o motorista </p>    </td>    </tr>    <tr>    <td>    <p>Tipo de    Ignição: por compressão a diesel </p>    </td>    </tr>   <tr>    <td>    <p>Cilindradas:    2.607cm³ </p>     </td>    </tr>   <tr>    <td>    <p>Marca:    Hyundai </p>    </td>    </tr>   <tr>     <td>    <p>Fabricante:    Hyundai Motor Company - Coréia do Sul </p>    </td>    </tr>   <tr>    <td>    <p>Ano/modelo:    2004/2005 </p>    </td>     </tr>  </tbody></table>
+Nome do veículo:H1STAREX SVX
+
+Versão: SVX
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.607cm³
+
+Marca: Hyundai
+
+Fabricante: Hyundai Motor Company - Coréia do Sul
+
+Ano/modelo: 2004/2005

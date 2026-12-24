@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50007/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50007/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50007"
-sha256_texto: "e61e6b3a864f13ce56ca5d4c60caf8bfa8d32d5efcf84e1d4173dde03947bda7"
+sha256_texto: "22d7732f22b302acac83a280485cc05c302e384eae8a5d182a1ae381a845a56e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 4, de 14 de fevereiro de 2014
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>46.522.991/0001-73</p>    </td>    <td>    <p>65.697.310/0001-52</p>    </td>   </tr>  </table>
+| 46.522.991/0001-73 | 65.697.310/0001-52 |
+| --- | --- |

@@ -29,4 +29,12 @@ MARIO RODRIGUES JUNIOR
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAR</p></td><td><p>CNPJ</p></td></tr><tr><td><p>BENTO &amp; FRAGOSO - TRANSPORTE DE PASSAGEIROS E SERVIÇOS DE FRETAMENTO LTDA - ME</p></td><td><p>160</p></td><td><p>10.861.396/0001-15</p></td></tr><tr><td><p>COLITUR TRANSPORTES RODOVIÁRIOS LTDA</p></td><td><p>38</p></td><td><p>28.690.998/0001-12</p></td></tr><tr><td><p>FABBITUR TRANSPORTES E TURISMO LTDA - ME</p></td><td><p>162</p></td><td><p>33.374.141/0001-23</p></td></tr><tr><td><p>GRACIOSA TRANSPORTE E TURISMO LTDA - ME</p></td><td><p>173</p></td><td><p>97.476.113/0001-08</p></td></tr><tr><td><p>J S SERVIÇOS LOGÍSTICOS LTDA</p></td><td><p>139</p></td><td><p>10.918.268/0001-60</p></td></tr><tr><td><p>VIAÇÃO ESMERALDA TRANSPORTES LTDA</p></td><td><p>148</p></td><td><p>04.229.706/0001-80</p></td></tr><tr><td><p>VIAÇÃO PLATINA LTDA</p></td><td><p>116</p></td><td><p>25.431.016/0001-80</p></td></tr></table>
+| Razão Social | TAR | CNPJ |
+| --- | --- | --- |
+| BENTO &amp; FRAGOSO - TRANSPORTE DE PASSAGEIROS E SERVIÇOS DE FRETAMENTO LTDA - ME | 160 | 10.861.396/0001-15 |
+| COLITUR TRANSPORTES RODOVIÁRIOS LTDA | 38 | 28.690.998/0001-12 |
+| FABBITUR TRANSPORTES E TURISMO LTDA - ME | 162 | 33.374.141/0001-23 |
+| GRACIOSA TRANSPORTE E TURISMO LTDA - ME | 173 | 97.476.113/0001-08 |
+| J S SERVIÇOS LOGÍSTICOS LTDA | 139 | 10.918.268/0001-60 |
+| VIAÇÃO ESMERALDA TRANSPORTES LTDA | 148 | 04.229.706/0001-80 |
+| VIAÇÃO PLATINA LTDA | 116 | 25.431.016/0001-80 |

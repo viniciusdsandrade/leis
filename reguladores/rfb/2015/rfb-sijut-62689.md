@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62689/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62689/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62689"
-sha256_texto: "68fe1b36526a5d33275ecc8c02e1d14eb257e395f5b4b4f7578150e4a444d412"
+sha256_texto: "d5a950cf347735427199b43ae1604ef0df238e855e14d8ec364a2a6d43affa49"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 34, de 30 de março de 2015
@@ -27,7 +27,18 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>Retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco Niágara</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Suave</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Suave</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>Retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>Retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco Fino Merlot</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Suave</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>Não  			retornável</p>  		</td>  		<td>  			<p>2.000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Suave</p>  		</td>  		<td>  			<p>Montebello</p>  		</td>  		<td>  			<p>2204.29.11</p>  		</td>  		<td>  			<p>Retornável</p>  		</td>  		<td>  			<p>4.600  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Vinho Branco de Mesa Seco | Montebello | 2204.21.00 | Não retornável | 2.000 ml |
+| Vinho Branco de Mesa Seco | Montebello | 2204.29.11 | Retornável | 4.600 ml |
+| Vinho Branco de Mesa Seco Niágara | Montebello | 2204.21.00 | Não retornável | 2.000 ml |
+| Vinho Branco de Mesa Suave | Montebello | 2204.21.00 | Não retornável | 2.000 ml |
+| Vinho Branco de Mesa Suave | Montebello | 2204.29.11 | Retornável | 4.600 ml |
+| Vinho Tinto de Mesa Seco | Montebello | 2204.21.00 | Não retornável | 2.000 ml |
+| Vinho Tinto de Mesa Seco | Montebello | 2204.29.11 | Retornável | 4.600 ml |
+| Vinho Tinto de Mesa Seco Fino Merlot | Montebello | 2204.21.00 | Não retornável | 750 ml |
+| Vinho Tinto de Mesa Suave | Montebello | 2204.21.00 | Não retornável | 2.000 ml |
+| Vinho Tinto de Mesa Suave | Montebello | 2204.29.11 | Retornável | 4.600 ml |
 
 ."
 

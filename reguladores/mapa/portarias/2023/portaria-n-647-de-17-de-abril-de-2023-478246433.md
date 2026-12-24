@@ -23,7 +23,9 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>014 - SP</p></td>      <td rowspan="1" colspan="1"><p>Carlos Eugênio Deniponte</p></td>      <td rowspan="1" colspan="1"><p>4.363</p></td>      <td rowspan="1" colspan="1"><p>21052.004555/2023-90</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº do processo |
+| --- | --- | --- | --- |
+| 014 - SP | Carlos Eugênio Deniponte | 4.363 | 21052.004555/2023-90 |
 
 **Art. 2** - Nos termos do Artigo 10º da Instrução Normativa nº 22, de 20/06/2013, o médico veterinário somente poderá requerer nova habilitação decorrido o prazo de um ano do cancelamento.
 

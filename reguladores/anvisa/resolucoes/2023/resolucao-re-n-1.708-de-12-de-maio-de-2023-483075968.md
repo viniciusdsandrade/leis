@@ -29,4 +29,6 @@ CLAUDIOSVAM MARTINS ALVES DE SOUSA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº de Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da petição/Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Suspensão Temporária</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.946.877/0001-84</p></td>      <td rowspan="1" colspan="1"><p>25351.824946/2021-48</p></td>      <td rowspan="1" colspan="1"><p>0164216/23-5</p></td>      <td rowspan="1" colspan="1"><p>0164216/23-5</p></td>      <td rowspan="1" colspan="1"><p>10751 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) de ORPCs - Sintético</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº de Processo** | **Expediente da petição/Processo** | **Expediente do Pedido de Suspensão Temporária** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| 14.946.877/0001-84 | 25351.824946/2021-48 | 0164216/23-5 | 0164216/23-5 | 10751 - ENSAIOS CLÍNICOS - Anuência em processo do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) de ORPCs - Sintético |

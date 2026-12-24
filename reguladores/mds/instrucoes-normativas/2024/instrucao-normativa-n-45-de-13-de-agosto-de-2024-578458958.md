@@ -79,7 +79,17 @@ Os valores unitários de referência para celebração de parcerias no âmbito d
 
 Tabela 1: Valor unitário de referência da tecnologia, por modelo e unidade da federação, e com alíquota máxima de ISSQN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p>Modelo tradicional</p></td>      <td rowspan="1" colspan="1"><p>Modelo com ampliação do telhado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>32.670,27</p></td>      <td rowspan="1" colspan="1"><p>35.135,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>30.356,92</p></td>      <td rowspan="1" colspan="1"><p>32.023,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>31.615,67</p></td>      <td rowspan="1" colspan="1"><p>34.024,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>32.288,95</p></td>      <td rowspan="1" colspan="1"><p>35.252,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>31.450,37</p></td>      <td rowspan="1" colspan="1"><p>33.730,16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>32.032,31</p></td>      <td rowspan="1" colspan="1"><p>34.671,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>31.283,60</p></td>      <td rowspan="1" colspan="1"><p>33.109,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>30.483,84</p></td>      <td rowspan="1" colspan="1"><p>32.380,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>31.623,21</p></td>      <td rowspan="1" colspan="1"><p>34.073,20</p></td>     </tr>    </tbody>   </table>
+| Estado | Modelo tradicional | Modelo com ampliação do telhado |
+| --- | --- | --- |
+| Acre | 32.670,27 | 35.135,72 |
+| Amapá | 30.356,92 | 32.023,85 |
+| Amazonas | 31.615,67 | 34.024,36 |
+| Maranhão | 32.288,95 | 35.252,94 |
+| Mato Grosso | 31.450,37 | 33.730,16 |
+| Pará | 32.032,31 | 34.671,10 |
+| Rondônia | 31.283,60 | 33.109,63 |
+| Roraima | 30.483,84 | 32.380,05 |
+| Tocantins | 31.623,21 | 34.073,20 |
 
 Os valores unitários de referência da tecnologia incluem recursos para adimplemento do Imposto Sobre Serviços de Qualquer Natureza (ISSQN) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual cada entidade executora está submetida.
 

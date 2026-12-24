@@ -63,4 +63,7 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ENTIDADE</p> 			</td> 			<td> 			<p>Nº DA PROPOSTA</p> 			</td> 			<td> 			<p>CÓD. EMENDA</p> 			</td> 			<td> 			<p>VALOR POR PARLAMENTAR (R$)</p> 			</td> 			<td> 			<p>VALOR TOTAL DA PROPOSTA (R$)</p> 			</td> 			<td> 			<p>FUNCIONAL PROGRAMÁTICA</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ES</p> 			</td> 			<td> 			<p>CARIACICA</p> 			</td> 			<td> 			<p>FUNDO MUNICIPAL DE SAUDE DE CARIACICA</p> 			</td> 			<td> 			<p>13917136000118005</p> 			</td> 			<td> 			<p>32640007</p> 			</td> 			<td> 			<p>250.006,00</p> 			</td> 			<td> 			<p>250.006,00</p> 			</td> 			<td> 			<p>10301201585810032</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>TOTAL</p> 			</td> 			<td> 			<p>1 PROPOSTAS</p> 			</td> 			<td> </td> 			<td> 			<p>250.006,00</p> 			</td> 			<td> </td> 		</tr> 	</tbody> </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | CARIACICA | FUNDO MUNICIPAL DE SAUDE DE CARIACICA | 13917136000118005 | 32640007 | 250.006,00 | 250.006,00 | 10301201585810032 |
+| TOTAL | 1 PROPOSTAS |  | 250.006,00 |  |  |  |  |

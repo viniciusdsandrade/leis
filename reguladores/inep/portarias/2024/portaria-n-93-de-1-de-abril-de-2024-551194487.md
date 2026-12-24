@@ -29,4 +29,6 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 RESULTADOS FINAIS - PARTICIPANTES APROVADOS SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>222120210648695</p></td>      <td rowspan="1" colspan="1"><p>BRUNNO GUIMARÃES PEPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Nº | CÓDIGO INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 1 | 222120210648695 | BRUNNO GUIMARÃES PEPE |

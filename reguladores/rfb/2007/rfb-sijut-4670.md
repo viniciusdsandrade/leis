@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4670/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4670/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4670"
-sha256_texto: "c6f3d6a24431cc9ff724b39df2089b87050f7eb93dcb355856ffc9688d645085"
+sha256_texto: "ace7ad69200b60cc6867b91d3050037d7cedc2cbf0146aeb59ce3b1d5dc705f2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 41, de 12 de setembro de 2007
@@ -27,7 +27,10 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Marlboro BL KS 10/9/2007 III-M Maço Marlboro BL SP 10/9/2007
 
-<table>      <tbody>        <tr>          <td>            <p>                        Classe             Fiscal                        </p>            <div>            </div>          </td>          <td>            <p>Embalagem                        </p>            <div>            </div>          </td>          <td>            <p>Marca             Comercial                        </p>            <div>            </div>          </td>          <td>            <p>Versão                        </p>            <div>            </div>          </td>          <td>            <p>Vigência                        </p>            <div>            </div>          </td>        </tr>        <tr>          <td>            <p>III-R                        </p>            <div>            </div>          </td>          <td>            <p>Rígida                        </p>            <div>            </div>          </td>          <td>            <p>Marlboro                        </p>            <div>            </div>          </td>          <td>            <p>BL             KS                        </p>            <div>            </div>          </td>          <td>            <p>10/9/2007                        </p>            <div>            </div>          </td>        </tr>        <tr>          <td>            <p>III-M                        </p>            <div>            </div>          </td>          <td>            <p>Maço                        </p>            <div>            </div>          </td>          <td>            <p>Marlboro                        </p>            <div>            </div>          </td>          <td>            <p>BL             SP                        </p>            <div>            </div>          </td>          <td>            <p>10/9/2007</p></td>        </tr>      </tbody>    </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Marlboro | BL KS | 10/9/2007 |
+| III-M | Maço | Marlboro | BL SP | 10/9/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -25,7 +25,10 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 Art. 1º.....................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTITATIVO DE OPO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5208707</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Goiânia</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5201108</p></td>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Anápolis</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>    </tbody>   </table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | QUANTITATIVO DE OPO |
+| --- | --- | --- | --- | --- |
+| 5208707 | GO | Goiânia | Estadual | 02 |
+| 5201108 | GO | Anápolis | Estadual | 01 |
 
 "Parágrafo único. ...................................................................................................: (NR)"
 

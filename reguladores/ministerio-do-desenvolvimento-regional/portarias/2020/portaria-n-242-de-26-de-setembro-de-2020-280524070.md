@@ -35,6 +35,129 @@ Louise Caroline Campos Löw
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>Ata de Atos Normativos Vigentes por pertinência temática</p></td></tr><tr><td rowspan="1" colspan="1"><p>Área:</p></td><td rowspan="1" colspan="1"><p>Incentivos Fiscais</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espécie</p></td><td rowspan="1" colspan="1"><p>N° do Ato</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>47/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>191/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>190/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>66/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>251/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>56/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>66/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>12/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>62/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>395/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>67/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>65/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>OS</p></td><td rowspan="1" colspan="1"><p>2/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>87/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Área:</p></td><td rowspan="1" colspan="1"><p>Fundos - FDA</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espécie</p></td><td rowspan="1" colspan="1"><p>N° do Ato</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>82/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>83/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>72/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>74/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>284/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>49/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>71/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>63/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>47/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>256/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>257/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>221/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>100/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>10/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>16/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>47/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>27/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>512/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>447/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>182/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Área:</p></td><td rowspan="1" colspan="1"><p>Fundos - FNO</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espécie</p></td><td rowspan="1" colspan="1"><p>N° do Ato</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>80/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>81/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>15/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>45/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>66/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>62/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>192/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>14/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>121/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>130/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>181/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Área:</p></td><td rowspan="1" colspan="1"><p>Convênios</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espécie</p></td><td rowspan="1" colspan="1"><p>N° do Ato</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>63/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>193/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>448/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>388/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>63/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>79/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>32/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>35/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>104/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>186/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Área:</p></td><td rowspan="1" colspan="1"><p>Administração</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espécie</p></td><td rowspan="1" colspan="1"><p>N° do Ato</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>97/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>164/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>22/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>372/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>01/2004</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>98/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>146/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>17/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Área:</p></td><td rowspan="1" colspan="1"><p>Institucional/Outros</p></td></tr><tr><td rowspan="1" colspan="1"><p>Espécie</p></td><td rowspan="1" colspan="1"><p>N° do Ato</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>1/2008</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>13/2009</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>57/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>5/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>40/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>11/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>1/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>2/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>300/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>299/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>213/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>62/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>61/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>60/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>20/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>19/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>254/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>201/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>199/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>70/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>57/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>18/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>488/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>425/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>384/2019</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Ata de Atos Normativos Vigentes por pertinência temática</td></tr>
+<tr><td>Área:</td><td>Incentivos Fiscais</td></tr>
+<tr><td>Espécie</td><td>N° do Ato</td></tr>
+<tr><td>Resolução</td><td>47/2019</td></tr>
+<tr><td>Resolução</td><td>191/2018</td></tr>
+<tr><td>Resolução</td><td>190/2018</td></tr>
+<tr><td>Resolução</td><td>66/2018</td></tr>
+<tr><td>Resolução</td><td>251/2017</td></tr>
+<tr><td>Resolução</td><td>56/2017</td></tr>
+<tr><td>Resolução</td><td>66/2016</td></tr>
+<tr><td>Resolução</td><td>12/2015</td></tr>
+<tr><td>Ad Referendum</td><td>62/2013</td></tr>
+<tr><td>Ad Referendum</td><td>395/2019</td></tr>
+<tr><td>Ad Referendum</td><td>67/2019</td></tr>
+<tr><td>Resolução</td><td>65/2017</td></tr>
+<tr><td>OS</td><td>2/2018</td></tr>
+<tr><td>Resolução</td><td>87/2020</td></tr>
+<tr><td>Área:</td><td>Fundos - FDA</td></tr>
+<tr><td>Espécie</td><td>N° do Ato</td></tr>
+<tr><td>Resolução</td><td>82/2019</td></tr>
+<tr><td>Resolução</td><td>83/2019</td></tr>
+<tr><td>Resolução</td><td>72/2018</td></tr>
+<tr><td>Resolução</td><td>74/2018</td></tr>
+<tr><td>Resolução</td><td>284/2018</td></tr>
+<tr><td>Resolução</td><td>49/2018</td></tr>
+<tr><td>Resolução</td><td>71/2017</td></tr>
+<tr><td>Resolução</td><td>63/2017</td></tr>
+<tr><td>Resolução</td><td>47/2016</td></tr>
+<tr><td>Resolução</td><td>256/2017</td></tr>
+<tr><td>Resolução</td><td>257/2017</td></tr>
+<tr><td>Resolução</td><td>221/2016</td></tr>
+<tr><td>Resolução</td><td>100/2016</td></tr>
+<tr><td>Resolução</td><td>10/2016</td></tr>
+<tr><td>Resolução</td><td>16/2015</td></tr>
+<tr><td>Resolução</td><td>47/2015</td></tr>
+<tr><td>Resolução</td><td>27/2013</td></tr>
+<tr><td>Ad Referendum</td><td>512/2019</td></tr>
+<tr><td>Ad Referendum</td><td>447/2019</td></tr>
+<tr><td>Resolução</td><td>182/2020</td></tr>
+<tr><td>Área:</td><td>Fundos - FNO</td></tr>
+<tr><td>Espécie</td><td>N° do Ato</td></tr>
+<tr><td>Resolução</td><td>80/2019</td></tr>
+<tr><td>Resolução</td><td>81/2019</td></tr>
+<tr><td>Ad Referendum</td><td>15/2019</td></tr>
+<tr><td>Ad Referendum</td><td>45/2018</td></tr>
+<tr><td>Resolução</td><td>66/2017</td></tr>
+<tr><td>Resolução</td><td>62/2017</td></tr>
+<tr><td>Resolução</td><td>192/2018</td></tr>
+<tr><td>Ad Referendum</td><td>14/2016</td></tr>
+<tr><td>Ad Referendum</td><td>121/2019</td></tr>
+<tr><td>Ad Referendum</td><td>130/2019</td></tr>
+<tr><td>Resolução</td><td>181/2020</td></tr>
+<tr><td>Área:</td><td>Convênios</td></tr>
+<tr><td>Espécie</td><td>N° do Ato</td></tr>
+<tr><td>Resolução</td><td>63/2018</td></tr>
+<tr><td>Resolução</td><td>193/2017</td></tr>
+<tr><td>Ad Referendum</td><td>448/2019</td></tr>
+<tr><td>Ad Referendum</td><td>388/2019</td></tr>
+<tr><td>Ad Referendum</td><td>63/2019</td></tr>
+<tr><td>Ad Referendum</td><td>79/2018</td></tr>
+<tr><td>Resolução</td><td>32/2018</td></tr>
+<tr><td>Resolução</td><td>35/2019</td></tr>
+<tr><td>Ad Referendum</td><td>104/2020</td></tr>
+<tr><td>Resolução</td><td>186/2020</td></tr>
+<tr><td>Área:</td><td>Administração</td></tr>
+<tr><td>Espécie</td><td>N° do Ato</td></tr>
+<tr><td>Ad Referendum</td><td>97/2020</td></tr>
+<tr><td>Resolução</td><td>164/2017</td></tr>
+<tr><td>Resolução</td><td>22/2018</td></tr>
+<tr><td>Ad Referendum</td><td>372/2019</td></tr>
+<tr><td>Portaria</td><td>01/2004</td></tr>
+<tr><td>Ad Referendum</td><td>98/2020</td></tr>
+<tr><td>Resolução</td><td>146/2020</td></tr>
+<tr><td>Resolução</td><td>17/2020</td></tr>
+<tr><td>Área:</td><td>Institucional/Outros</td></tr>
+<tr><td>Espécie</td><td>N° do Ato</td></tr>
+<tr><td>Resolução</td><td>1/2008</td></tr>
+<tr><td>Resolução</td><td>13/2009</td></tr>
+<tr><td>Resolução</td><td>57/2017</td></tr>
+<tr><td>Resolução</td><td>5/2016</td></tr>
+<tr><td>Resolução</td><td>40/2019</td></tr>
+<tr><td>Resolução</td><td>11/2019</td></tr>
+<tr><td>Resolução</td><td>1/2019</td></tr>
+<tr><td>Resolução</td><td>2/2019</td></tr>
+<tr><td>Resolução</td><td>300/2018</td></tr>
+<tr><td>Resolução</td><td>299/2018</td></tr>
+<tr><td>Resolução</td><td>213/2018</td></tr>
+<tr><td>Resolução</td><td>62/2018</td></tr>
+<tr><td>Resolução</td><td>61/2018</td></tr>
+<tr><td>Resolução</td><td>60/2018</td></tr>
+<tr><td>Resolução</td><td>20/2018</td></tr>
+<tr><td>Resolução</td><td>19/2018</td></tr>
+<tr><td>Resolução</td><td>254/2017</td></tr>
+<tr><td>Resolução</td><td>201/2017</td></tr>
+<tr><td>Resolução</td><td>199/2017</td></tr>
+<tr><td>Resolução</td><td>70/2017</td></tr>
+<tr><td>Resolução</td><td>57/2017</td></tr>
+<tr><td>Resolução</td><td>18/2017</td></tr>
+<tr><td>Ad Referendum</td><td>488/2019</td></tr>
+<tr><td>Ad Referendum</td><td>425/2019</td></tr>
+<tr><td>Ad Referendum</td><td>384/2019</td></tr>
+</table>
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>360/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>313/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>298/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>287/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>183/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>120/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>72/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>169/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>Deliberação</p></td><td rowspan="1" colspan="1"><p>01/03/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>4/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Portaria</p></td><td rowspan="1" colspan="1"><p>310/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>1/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>2/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>3/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Ad Referendum</p></td><td rowspan="1" colspan="1"><p>385/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>39/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>11/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>52/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>97/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resolução</p></td><td rowspan="1" colspan="1"><p>199/2020</p></td></tr></table>
+| Ad Referendum | 360/2019 |
+| --- | --- |
+| Ad Referendum | 313/2019 |
+| Ad Referendum | 298/2019 |
+| Ad Referendum | 287/2019 |
+| Ad Referendum | 183/2019 |
+| Ad Referendum | 120/2019 |
+| Ad Referendum | 72/2019 |
+| Ad Referendum | 169/2018 |
+| Deliberação | 01/03/2016 |
+| Resolução | 4/2019 |
+| Portaria | 310/2019 |
+| Ad Referendum | 1/2020 |
+| Ad Referendum | 2/2020 |
+| Ad Referendum | 3/2020 |
+| Ad Referendum | 385/2019 |
+| Resolução | 39/2015 |
+| Resolução | 11/2016 |
+| Resolução | 52/2020 |
+| Resolução | 97/2020 |
+| Resolução | 199/2020 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73942/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73942"
-sha256_texto: "b5d30044399fa6ecf55676d72394eea9f3dd18c8b2fe62d0ed8256ebbf251346"
+sha256_texto: "ffff1ec7c5a4434bb45273876732856212b02346d65ccc8ad8e159823b61adbe"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 43, de 16 de maio de 2016
@@ -27,7 +27,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Unidade</p>  		</td>  		<td>  			<p>Caixa</p>  		</td>  		<td>  			<p>Marca  			comercial</p>  		</td>  		<td>  			<p>Características  			do produto</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.204</p>  		</td>  		<td>  			<p>1.267</p>  		</td>  		<td>  			<p>Buchanan´s</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até  			12 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>28.224</p>  		</td>  		<td>  			<p>2.352</p>  		</td>  		<td>  			<p>Johnnie  			Walker Red Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 500 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16.992</p>  		</td>  		<td>  			<p>1.416</p>  		</td>  		<td>  			<p>Johnnie  			Walker Red Label</p>  		</td>  		<td>  			<p>Uísque  			escocês em caixas de 12 garrafas de 750 ml 40 GL idade até  			8 anos.</p>  		</td>  	</tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 15.204 | 1.267 | Buchanan´s | Uísque escocês em caixas de 12 garrafas de 1000 ml 40 GL idade até 12 anos. |
+| 28.224 | 2.352 | Johnnie Walker Red Label | Uísque escocês em caixas de 12 garrafas de 500 ml 40 GL idade até 8 anos. |
+| 16.992 | 1.416 | Johnnie Walker Red Label | Uísque escocês em caixas de 12 garrafas de 750 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

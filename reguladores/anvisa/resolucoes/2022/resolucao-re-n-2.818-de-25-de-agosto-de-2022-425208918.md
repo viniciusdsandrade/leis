@@ -27,4 +27,6 @@ AUGUSTO BENCKE GEYER
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nº do Expediente</p></td>      <td rowspan="1" colspan="1"><p>Nome Comercial</p></td>      <td rowspan="1" colspan="1"><p>Nº do Registro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07581009000182</p></td>      <td rowspan="1" colspan="1"><p>MAIS MATERIAIS ODONTOLÓGICOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>25351499416200995</p></td>      <td rowspan="1" colspan="1"><p>4589943226</p></td>      <td rowspan="1" colspan="1"><p>BRAQUETE ORTODÔNTICO</p></td>      <td rowspan="1" colspan="1"><p>80316910016</p></td>     </tr>    </tbody>   </table>
+| CNPJ | Razão Social | Nº do Processo | Nº do Expediente | Nome Comercial | Nº do Registro |
+| --- | --- | --- | --- | --- | --- |
+| 07581009000182 | MAIS MATERIAIS ODONTOLÓGICOS LTDA | 25351499416200995 | 4589943226 | BRAQUETE ORTODÔNTICO | 80316910016 |

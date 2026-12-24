@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>JOHELISS GABRIELA JIMENEZ HERNANDEZ</p></td><td><p>XXX.060.759-XX</p></td><td><p>2901924</p></td><td><p>25000.058745/2017-45</p></td></tr></table>
+| NOME | CPF | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| JOHELISS GABRIELA JIMENEZ HERNANDEZ | XXX.060.759-XX | 2901924 | 25000.058745/2017-45 |

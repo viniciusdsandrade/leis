@@ -25,7 +25,9 @@ Considerando a necessidade de organizar a classificação orçamentária por fon
 
 Art. 1oIncluir a seguinte fonte de recursos no Anexo à Portaria SOF no1, de 19 de fevereiro de 2001:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO</p> 			</td> 			<td> 			<p>ESPECIFICAÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Recursos Oriundos de Leis ou Acordos Anticorrupção</p> 			</td> 		</tr> 	</tbody> </table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 21 | Recursos Oriundos de Leis ou Acordos Anticorrupção |
 
 Art. 2oEsta Portaria entra em vigor na data de sua publicação.
 

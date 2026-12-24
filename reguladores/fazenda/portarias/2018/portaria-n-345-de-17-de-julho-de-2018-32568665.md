@@ -63,7 +63,8 @@ EDUARDO REFINETTI GUARDIA
 
 ANEXO I - Modelo para solicitação de ressarcimento
 
-<table><tr></tr><tr><td><p>Sequencial STN1</p></td><td><p>CPF2</p></td><td><p>Identificador do Contrato3</p></td><td><p>Fonte de Recursos</p></td><td><p>Região4</p></td><td><p>UF</p></td><td><p>Data da Contratação5</p></td><td><p>Valor Originalmente Contratado</p></td><td><p>Saldo Devedor Atualizado (Inciso III, art. 2º, Decreto 8.929/2016)6</p></td><td><p>Data da Concessão do Rebate</p></td><td><p>Percentual de rebate das operações do Mutuário (Bt)7</p></td><td><p>Valor do Rebate Concedido8</p></td><td><p>Valor do Rebate Concedido Atualizado9</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| Sequencial STN1 | CPF2 | Identificador do Contrato3 | Fonte de Recursos | Região4 | UF | Data da Contratação5 | Valor Originalmente Contratado | Saldo Devedor Atualizado (Inciso III, art. 2º, Decreto 8.929/2016)6 | Data da Concessão do Rebate | Percentual de rebate das operações do Mutuário (Bt)7 | Valor do Rebate Concedido8 | Valor do Rebate Concedido Atualizado9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 1Número sequencial que dever ser solicitado a STN por intermédio do endereço eletrônico: gecap.copec.df.stn@tesouro.gov.br ou outro que vier a substituí-lo.
 

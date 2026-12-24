@@ -33,7 +33,10 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>53</p> </td> <td rowspan="2"> <p>Imiglucerase</p> </td> <td rowspan="2"> <p>3002.90.99</p> </td> <td> <p>Imiglucerase 200 U.I. - injetável - por frasco-ampola</p> </td> <td rowspan="2"> <p>3003.90.29/ 3004.90.19</p> </td> </tr><tr><td> <p>Imiglucerase 400 U.I - injetável - por frasco-ampola</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">53</td><td rowspan="2">Imiglucerase</td><td rowspan="2">3002.90.99</td><td>Imiglucerase 200 U.I. - injetável - por frasco-ampola</td><td rowspan="2">3003.90.29/ 3004.90.19</td></tr>
+<tr><td>Imiglucerase 400 U.I - injetável - por frasco-ampola</td></tr>
+</table>
 
 ”.
 
@@ -41,7 +44,11 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>165</p> </td> <td rowspan="2"> <p>Alfavelaglicerase</p> </td> <td rowspan="2"> <p>3507.90.39</p> </td> <td> <p>Alfavelaglicerase 200 U.I. - injetável - por frasco-ampola</p> </td> <td rowspan="2"> <p>3003.90.99/</p> <p>3004.90.99</p> </td> </tr><tr><td> <p>Alfavelaglicerase 400 U.I. - injetável - por frasco-ampola</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>Miglustate</p> </td> <td> <p>2933.39.99</p> </td> <td> <p>Miglustate 100 mg - por cápsula</p> </td> <td> <p>3003.90.79/</p> <p>3004.90.69</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">165</td><td rowspan="2">Alfavelaglicerase</td><td rowspan="2">3507.90.39</td><td>Alfavelaglicerase 200 U.I. - injetável - por frasco-ampola</td><td rowspan="2">3003.90.99/<br>3004.90.99</td></tr>
+<tr><td>Alfavelaglicerase 400 U.I. - injetável - por frasco-ampola</td></tr>
+<tr><td>166</td><td>Miglustate</td><td>2933.39.99</td><td>Miglustate 100 mg - por cápsula</td><td>3003.90.79/<br>3004.90.69</td></tr>
+</table>
 
 .”.
 

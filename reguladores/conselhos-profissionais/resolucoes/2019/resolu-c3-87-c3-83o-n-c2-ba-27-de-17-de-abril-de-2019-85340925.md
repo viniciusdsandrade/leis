@@ -37,4 +37,14 @@ ANEXO ÚNICO
 
 RESUMO DA 1ª REFORMULAÇÃO ORÇAMENTÁRIA DO EXERCÍCIO DE 2019 DO CREFITO-4
 
-<table><tr></tr><tr><td><p>RECEITA</p></td><td><p>PARCIAL</p></td><td><p>TOTAL</p></td><td><p>DESPESA</p></td><td><p>PARCIAL</p></td><td><p>TOTAL</p></td></tr><tr><td><p> RECEITAS CORRENTES </p></td><td></td><td></td><td><p>DESPESAS CORRENTES</p></td><td></td><td></td></tr><tr><td><p>RECEITA DE CONTRIBUIÇÕES</p></td><td><p>13.550.000,00</p></td><td></td><td><p>DESPESAS DE CUSTEIO</p></td><td><p>12.235.000,00</p></td><td></td></tr><tr><td><p>RECEITA DE SERVIÇOS</p></td><td><p>1.139.000,00</p></td><td></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>3.510.000,00</p></td><td><p>15.745.000,00</p></td></tr><tr><td><p>RECEITA FINANCEIRA</p></td><td><p>1.071.000,00</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p>1.500.000,00</p></td><td><p>17.260.000,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td></td><td></td><td><p>INVESTIMENTOS</p></td><td><p>2.165.000,00</p></td><td></td></tr><tr><td><p>ALIENAÇÃO DE BENS</p></td><td><p>1.550.000,00</p></td><td><p>0,00</p></td><td><p>INVERSÕES FINANCEIRAS</p></td><td><p>8.000.000,00</p></td><td></td></tr><tr><td><p>SUPERÁVIT DO EXERC. ANT.</p></td><td><p>7.100.000,00</p></td><td><p>8.650.000,00</p></td><td></td><td></td><td><p>10.165.000,00</p></td></tr><tr><td><p>TOTAL DAS RECEITAS</p></td><td></td><td><p>25.910.000,00</p></td><td><p>TOTAL DAS DESPESAS</p></td><td></td><td><p>25.910.000,00</p></td></tr></table>
+| RECEITA | PARCIAL | TOTAL | DESPESA | PARCIAL | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| RECEITAS CORRENTES |  |  | DESPESAS CORRENTES |  |  |
+| RECEITA DE CONTRIBUIÇÕES | 13.550.000,00 |  | DESPESAS DE CUSTEIO | 12.235.000,00 |  |
+| RECEITA DE SERVIÇOS | 1.139.000,00 |  | TRANSFERÊNCIAS CORRENTES | 3.510.000,00 | 15.745.000,00 |
+| RECEITA FINANCEIRA | 1.071.000,00 |  |  |  |  |
+| OUTRAS RECEITAS CORRENTES | 1.500.000,00 | 17.260.000,00 | DESPESAS DE CAPITAL |  |  |
+| RECEITAS DE CAPITAL |  |  | INVESTIMENTOS | 2.165.000,00 |  |
+| ALIENAÇÃO DE BENS | 1.550.000,00 | 0,00 | INVERSÕES FINANCEIRAS | 8.000.000,00 |  |
+| SUPERÁVIT DO EXERC. ANT. | 7.100.000,00 | 8.650.000,00 |  |  | 10.165.000,00 |
+| TOTAL DAS RECEITAS |  | 25.910.000,00 | TOTAL DAS DESPESAS |  | 25.910.000,00 |

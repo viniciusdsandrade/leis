@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>RS</p></td><td><p>Barão</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1460</p></td><td><p>17/04/2020</p></td><td><p>59051.008790/2020-71</p></td></tr><tr><td><p>RS</p></td><td><p>Montenegro</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>8.036</p></td><td><p>07/04/2020</p></td><td><p>59051.008748/2020-50</p></td></tr><tr><td><p>RS</p></td><td><p>Quaraí</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>025</p></td><td><p>25/04/2020</p></td><td><p>59051.008793/2020-12</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Barão | Estiagem - 1.4.1.1.0 | 1460 | 17/04/2020 | 59051.008790/2020-71 |
+| RS | Montenegro | Estiagem - 1.4.1.1.0 | 8.036 | 07/04/2020 | 59051.008748/2020-50 |
+| RS | Quaraí | Estiagem - 1.4.1.1.0 | 025 | 25/04/2020 | 59051.008793/2020-12 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

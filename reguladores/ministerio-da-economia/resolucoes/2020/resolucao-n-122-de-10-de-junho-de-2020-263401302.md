@@ -41,4 +41,6 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 CRONOGRAMA
 
-<table><tr></tr><tr><td><p>Nova concessão</p></td><td><p>Estimativa de publicação do edital</p></td><td><p>Estimativa de leilão</p></td></tr><tr><td><p>Aeroporto de São Gonçalo do Amarante</p></td><td><p>2º semestre de 2021</p></td><td><p>2º semestre de 2021</p></td></tr></table>
+| Nova concessão | Estimativa de publicação do edital | Estimativa de leilão |
+| --- | --- | --- |
+| Aeroporto de São Gonçalo do Amarante | 2º semestre de 2021 | 2º semestre de 2021 |

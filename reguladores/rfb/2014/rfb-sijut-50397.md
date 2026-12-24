@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50397/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50397/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50397"
-sha256_texto: "5df8523a1eea7a7666d10a40c379f02fd1bfd6d7b3ce4b8c9901fa1f4302e258"
+sha256_texto: "591e97884707e3c4587c1daa730ba20c82319a8847cd29b781ce83462601082b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 30, de 27 de fevereiro de 2014
@@ -43,4 +43,5 @@ Três meses consecutivos ou seis alternados sem recolhimento das parcelas e/ou a
 
 Relação dos CNPJs das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>88.661.939/0001-48 </p>    </td>    <td>    <p>88.640.685/0001-81 </p>    </td>   </tr>  </table>
+| 88.661.939/0001-48 | 88.640.685/0001-81 |
+| --- | --- |

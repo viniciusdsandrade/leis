@@ -39,7 +39,16 @@ Considerando finalmente a aprovação da presente Resolução pelo Conselho Plen
 
 "Art. 7º - Os Cargos em Comissão estão classificados em Cargo Comissionado Gerencial - CCG, Cargo Comissionado de Assessoria - CCA, e Cargo Comissionado de Coordenador Financeiro, Orçamentária e Contábil - CFO, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO</strong></p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA DO CARGO</p><p>COMISSIONADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCG</p></td>      <td rowspan="1" colspan="1"><p>- Coordenador/a Executivo/a</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>- Assessor/a Especial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- Assessor/a de Comunicação e Imprensa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- Assessor/a de Tecnologia da Informação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- Assessor/a de Gestão Documental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- Assessor/a de Gestão do Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>- Assessor/a Jurídico/a</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CFO</p></td>      <td rowspan="1" colspan="1"><p>- Coordenador/a Financeiro/a, Orçamentário/a e Contábil</p></td>     </tr>    </tbody>   </table>
+| **CÓDIGO** | NOMENCLATURA DO CARGO<br>COMISSIONADO |
+| --- | --- |
+| CCG | - Coordenador/a Executivo/a |
+| CCA | - Assessor/a Especial |
+|  | - Assessor/a de Comunicação e Imprensa |
+|  | - Assessor/a de Tecnologia da Informação |
+|  | - Assessor/a de Gestão Documental |
+|  | - Assessor/a de Gestão do Trabalho |
+|  | - Assessor/a Jurídico/a |
+| CFO | - Coordenador/a Financeiro/a, Orçamentário/a e Contábil |
 
 **Art. 3º** Alterar o artigo 8º da Resolução Cfess no 510/2007, que passa a ter a seguinte redação:
 
@@ -49,19 +58,222 @@ Considerando finalmente a aprovação da presente Resolução pelo Conselho Plen
 
 CÓDIGO CCA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - IDENTIFICAÇÃO</p><p>Cargo: Assessor de Gestão do Trabalho</p><p><strong>Ocupação Principal:</strong>Assessoria em gestão do trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>II - DESCRIÇÃO SUMÁRIA</strong></p><p>Assessorar o Conselho Pleno e a Diretoria do Cfess nos aspectos diversos da gestão do trabalho.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DESCRIÇÃO DAS ATRIBUIÇÕES DETALHADAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Assessorar o processo de implantação da unidade de gestão do trabalho no Cfess;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Subsidiar a organização dos processos de trabalho, de modo a contemplar necessidades do trabalhador e interesses da gestão da entidade;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Fazer interlocução com a área administrativa-financeira da entidade e estabelecer relação com a assessoria de contabilidade da entidade, no que diz respeito aos encargos trabalhistas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Propor normativas e estabelecer controles internos sobre frequência, férias, licenças, folga, hora-extra e benefícios previstos no Acordo Coletivo de Trabalho e no Plano de Cargos, Carreiras e Remuneração dos Funcionários do Conselho Federal de Serviço Social;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Subsidiar a organização das informações referentes aos benefícios e demais valores correspondentes dos funcionários, indicando os lançamentos a serem feitos na folha de pagamento, contribuindo para o controle e distribuição de demonstrativos de pagamento dos funcionários;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Estabelecer diálogo com a direção da entidade, relativo aos direitos trabalhistas e o acompanhamento do cumprimento do ACT;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Subsidiar a coordenação dos processos de avaliação de desempenho, de progressão e promoção funcional;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Estimular o corpo funcional com estratégias de qualificação e aprimoramento profissional;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Acompanhar as obrigações de empregador como: pagamento de salários, remunerações e benefícios, registros de sistemas e obrigações do e-social;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Acompanhar a implantação e manutenção do desenho institucional atualizado;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Assessorar o processo de elaboração de editais para contratação e a admissão de funcionários/as e estagiários, assim como as providencias necessárias referentes à admissão e demissão;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Acompanhar as atividades vinculadas à efetivação da Segurança e Medicina do Trabalho;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m) Acompanhar o projeto "Aprendiz Legal" e de implementação do Estágio no Cfess.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n) Subsidiar a organização do arquivo individual dos trabalhadores;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o) Orientar os trabalhadores acerca de assuntos ligados à vida funcional;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p) Contribuir com a recepção de novos trabalhadores e sua ambientação;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>q) Assessorar a recepção, conferência e protocolo de requerimentos e solicitações dos trabalhadores, em conformidade com as orientações, formulários e fluxos existentes;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>r) Contribuir com o controle dos lançamentos na folha de pagamento do Conselho, inserindo informações referentes a encargos legais, descontos, controle de ponto, férias, entre outros;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>s) Emitir relatórios gerenciais sempre que solicitado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>IV - REQUISITOS PARA OCUPAÇÃO DO CARGO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter formação superior em gestão de RH ou assemelhado;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter conhecimentos básicos da legislação trabalhista;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter alguma experiência de gestão pública;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Saber usar softwares e sistemas adequados à administração da área de pessoal;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Demonstrar competência na elaboração de textos, como relatórios e manifestações relativas à área de pessoal;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter iniciativa e boa compreensão dos processos de trabalho;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Mostrar capacidade de diálogo e habilidades interpessoais de comunicação, apresentação e espírito de liderança.</p></td>     </tr>    </tbody>   </table>
+I - IDENTIFICAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - IDENTIFICAÇÃO</p><p>Cargo: Assessor/a Jurídico/a</p><p><strong>Ocupação Principal:</strong>Assessoria jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>II - DESCRIÇÃO SUMÁRIA</strong></p><p>Assessorar juridicamente o Conselho Pleno e a Diretoria do Cfess.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DESCRIÇÃO DAS ATRIBUIÇÕES DETALHADAS</p><p>a) Emitir pareceres escritos, inclusive sobre recursos interpostos e assessorar a direção sobre questões de natureza jurídica, ou dirimir as dúvidas de interpretação de normas, leis, acerca destas questões quando suscitadas pelo CFESS ou decorrentes de consultas dos Cress;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Elaborar Minutas de Resoluções, Portarias e outros instrumentos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Assessorar a Comissões ou Grupos de Trabalho existentes e instituídos, que tenham desdobramentos jurídicos ou judicias;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Elaborar, apresentar propostas ou apreciar sugestões, minutas de Resoluções, Portarias, Instruções e Normas Internas, propondo inovações, modificações e as alterações necessárias, emitindo sua opinião técnica, por escrito, quando necessário, quando a matéria se referir aos itens acima;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Participar das reuniões do Conselho Pleno do Cfess, desde que regularmente convocado, prestando assessoria jurídica;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Participar do Encontro Nacional do Conjunto Cfess-Cress, realizado anualmente, prestando assessoria jurídica ao CFESS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Participar de reuniões em outros órgãos ou entidades de âmbito regional ou nacional, quando houver necessidade de assessoria jurídica e desde que a matéria discutida esteja dentro do âmbito de competência e atribuição do Cfess;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Participar, quando convocada para tal, do Projeto "Cfess na Estrada" (ou similar), juntamente com os/as Conselheiros/as do Cfess e demais componentes da equipe, prestando esclarecimentos e orientações jurídicas em relação a toda a atividade do Cress;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Participar e assessorar sindicâncias e inquéritos administrativos que forem instaurados no âmbito do CFESS, ou aqueles instaurados sob a sua responsabilidade, para apuração de irregularidades no âmbito do Cfess ou dos Cress;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Prestar orientações jurídicas, verbais ou por telefone, aos membros do Cfess, desde que as questões objeto das consultas não guardem complexidade jurídica, hipótese em que será emitido parecer jurídico escrito;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Intervir, juridicamente, em relação aos Conselhos de Políticas Públicas, nas situações relacionadas às atribuições do Cfess e/ou quando o Cfess figurar como parte interessada;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Participar, quando convocada para tal, de atividades de capacitação de Conselheiros/as e Trabalhadoras/es do Conjunto Cfess-Cress;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m) Contribuir no acompanhamento/andamento dos processos judicias em que o Cfess figura como parte;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n) Contribuir na organização e assessorar nos encaminhamentos necessários à efetivação das ações jurídicas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o) Disponibilizar cópia de todos os pareceres e manifestações jurídicas emitidas desde o início da contratação com o fim de organizar o acervo no Cfess;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p) Participar, quando convocada, de audiências e reuniões realizadas fora da sede do Cfess, quando convocada a assessorar, juridicamente, as Comissões do Cfess, em matéria de sua competência;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>q) Integrar, quando convocada, mesas de debates, seminários, encontros ou eventos promovidos pelo CFESS, referentes aos temas tratados pelas Comissões do Cfess.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - REQUISITOS PARA OCUPAÇÃO DO CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter formação jurídica de nível superior com ampla abrangência de conhecimentos para as funções exigidas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter alguma experiência de assessoria ou consultoria na área delimitada;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter experiência com o debate sobre direitos sociais e humanos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter algum conhecimento de trâmites parlamentares para aprovação de projetos de interesse das profissões regulamentadas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Manifestar interesse na pesquisa de documentos e debates da área de conhecimento e de atuação em serviço social.</p></td>     </tr>    </tbody>   </table>
+Cargo: Assessor de Gestão do Trabalho
+
+**Ocupação Principal:**Assessoria em gestão do trabalho
+
+**II - DESCRIÇÃO SUMÁRIA**
+
+Assessorar o Conselho Pleno e a Diretoria do Cfess nos aspectos diversos da gestão do trabalho.
+
+III - DESCRIÇÃO DAS ATRIBUIÇÕES DETALHADAS
+
+a) Assessorar o processo de implantação da unidade de gestão do trabalho no Cfess;
+
+b) Subsidiar a organização dos processos de trabalho, de modo a contemplar necessidades do trabalhador e interesses da gestão da entidade;
+
+c) Fazer interlocução com a área administrativa-financeira da entidade e estabelecer relação com a assessoria de contabilidade da entidade, no que diz respeito aos encargos trabalhistas;
+
+d) Propor normativas e estabelecer controles internos sobre frequência, férias, licenças, folga, hora-extra e benefícios previstos no Acordo Coletivo de Trabalho e no Plano de Cargos, Carreiras e Remuneração dos Funcionários do Conselho Federal de Serviço Social;
+
+e) Subsidiar a organização das informações referentes aos benefícios e demais valores correspondentes dos funcionários, indicando os lançamentos a serem feitos na folha de pagamento, contribuindo para o controle e distribuição de demonstrativos de pagamento dos funcionários;
+
+f) Estabelecer diálogo com a direção da entidade, relativo aos direitos trabalhistas e o acompanhamento do cumprimento do ACT;
+
+g) Subsidiar a coordenação dos processos de avaliação de desempenho, de progressão e promoção funcional;
+
+h) Estimular o corpo funcional com estratégias de qualificação e aprimoramento profissional;
+
+i) Acompanhar as obrigações de empregador como: pagamento de salários, remunerações e benefícios, registros de sistemas e obrigações do e-social;
+
+j) Acompanhar a implantação e manutenção do desenho institucional atualizado;
+
+k) Assessorar o processo de elaboração de editais para contratação e a admissão de funcionários/as e estagiários, assim como as providencias necessárias referentes à admissão e demissão;
+
+l) Acompanhar as atividades vinculadas à efetivação da Segurança e Medicina do Trabalho;
+
+m) Acompanhar o projeto "Aprendiz Legal" e de implementação do Estágio no Cfess.
+
+n) Subsidiar a organização do arquivo individual dos trabalhadores;
+
+o) Orientar os trabalhadores acerca de assuntos ligados à vida funcional;
+
+p) Contribuir com a recepção de novos trabalhadores e sua ambientação;
+
+q) Assessorar a recepção, conferência e protocolo de requerimentos e solicitações dos trabalhadores, em conformidade com as orientações, formulários e fluxos existentes;
+
+r) Contribuir com o controle dos lançamentos na folha de pagamento do Conselho, inserindo informações referentes a encargos legais, descontos, controle de ponto, férias, entre outros;
+
+s) Emitir relatórios gerenciais sempre que solicitado.
+
+**IV - REQUISITOS PARA OCUPAÇÃO DO CARGO**
+
+- Ter formação superior em gestão de RH ou assemelhado;
+
+- Ter conhecimentos básicos da legislação trabalhista;
+
+- Ter alguma experiência de gestão pública;
+
+- Saber usar softwares e sistemas adequados à administração da área de pessoal;
+
+- Demonstrar competência na elaboração de textos, como relatórios e manifestações relativas à área de pessoal;
+
+- Ter iniciativa e boa compreensão dos processos de trabalho;
+
+- Mostrar capacidade de diálogo e habilidades interpessoais de comunicação, apresentação e espírito de liderança.
+
+I - IDENTIFICAÇÃO
+
+Cargo: Assessor/a Jurídico/a
+
+**Ocupação Principal:**Assessoria jurídica
+
+**II - DESCRIÇÃO SUMÁRIA**
+
+Assessorar juridicamente o Conselho Pleno e a Diretoria do Cfess.
+
+III - DESCRIÇÃO DAS ATRIBUIÇÕES DETALHADAS
+
+a) Emitir pareceres escritos, inclusive sobre recursos interpostos e assessorar a direção sobre questões de natureza jurídica, ou dirimir as dúvidas de interpretação de normas, leis, acerca destas questões quando suscitadas pelo CFESS ou decorrentes de consultas dos Cress;
+
+b) Elaborar Minutas de Resoluções, Portarias e outros instrumentos;
+
+c) Assessorar a Comissões ou Grupos de Trabalho existentes e instituídos, que tenham desdobramentos jurídicos ou judicias;
+
+d) Elaborar, apresentar propostas ou apreciar sugestões, minutas de Resoluções, Portarias, Instruções e Normas Internas, propondo inovações, modificações e as alterações necessárias, emitindo sua opinião técnica, por escrito, quando necessário, quando a matéria se referir aos itens acima;
+
+e) Participar das reuniões do Conselho Pleno do Cfess, desde que regularmente convocado, prestando assessoria jurídica;
+
+f) Participar do Encontro Nacional do Conjunto Cfess-Cress, realizado anualmente, prestando assessoria jurídica ao CFESS;
+
+g) Participar de reuniões em outros órgãos ou entidades de âmbito regional ou nacional, quando houver necessidade de assessoria jurídica e desde que a matéria discutida esteja dentro do âmbito de competência e atribuição do Cfess;
+
+h) Participar, quando convocada para tal, do Projeto "Cfess na Estrada" (ou similar), juntamente com os/as Conselheiros/as do Cfess e demais componentes da equipe, prestando esclarecimentos e orientações jurídicas em relação a toda a atividade do Cress;
+
+i) Participar e assessorar sindicâncias e inquéritos administrativos que forem instaurados no âmbito do CFESS, ou aqueles instaurados sob a sua responsabilidade, para apuração de irregularidades no âmbito do Cfess ou dos Cress;
+
+j) Prestar orientações jurídicas, verbais ou por telefone, aos membros do Cfess, desde que as questões objeto das consultas não guardem complexidade jurídica, hipótese em que será emitido parecer jurídico escrito;
+
+k) Intervir, juridicamente, em relação aos Conselhos de Políticas Públicas, nas situações relacionadas às atribuições do Cfess e/ou quando o Cfess figurar como parte interessada;
+
+l) Participar, quando convocada para tal, de atividades de capacitação de Conselheiros/as e Trabalhadoras/es do Conjunto Cfess-Cress;
+
+m) Contribuir no acompanhamento/andamento dos processos judicias em que o Cfess figura como parte;
+
+n) Contribuir na organização e assessorar nos encaminhamentos necessários à efetivação das ações jurídicas;
+
+o) Disponibilizar cópia de todos os pareceres e manifestações jurídicas emitidas desde o início da contratação com o fim de organizar o acervo no Cfess;
+
+p) Participar, quando convocada, de audiências e reuniões realizadas fora da sede do Cfess, quando convocada a assessorar, juridicamente, as Comissões do Cfess, em matéria de sua competência;
+
+q) Integrar, quando convocada, mesas de debates, seminários, encontros ou eventos promovidos pelo CFESS, referentes aos temas tratados pelas Comissões do Cfess.
+
+IV - REQUISITOS PARA OCUPAÇÃO DO CARGO
+
+- Ter formação jurídica de nível superior com ampla abrangência de conhecimentos para as funções exigidas;
+
+- Ter alguma experiência de assessoria ou consultoria na área delimitada;
+
+- Ter experiência com o debate sobre direitos sociais e humanos;
+
+- Ter algum conhecimento de trâmites parlamentares para aprovação de projetos de interesse das profissões regulamentadas;
+
+- Manifestar interesse na pesquisa de documentos e debates da área de conhecimento e de atuação em serviço social.
 
 **Art. 5º** Fica alterado o quadro do anexo II da Resolução Cfess no 510/2007, que traz a descrição e especificações do cargo de Coordenador Financeiro (Seção II do Capitulo I), que passa a se denominar Coordenador/a Financeiro/a, Orçamentário/a e Contábil, nos seguintes termos:
 
 CÓDIGO CFO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>I - IDENTIFICAÇÃO</strong></p><p>Cargo: Coordenador/a Financeiro/a, Orçamentário/a e Contábil</p><p><strong>Ocupação Principal:</strong>Coordenação de atividades financeiras, orçamentárias e contábeis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>II - DESCRIÇÃO SUMÁRIA</strong></p><p>Coordenar, supervisionar e acompanhar a operacionalização das atribuições desempenhadas pelos funcionários do setor financeiro e prestar apoio aos conselheiros e Comissões Temáticas no desenvolvimento de atividades financeiras, orçamentária e contábil deliberadas pelo Colegiado.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - DESCRIÇÃO DAS ATRIBUIÇÕES DETALHADAS</p><p>a) Coordenar às atividades vinculadas a área financeira do Cfess, orientando, estimulando e acompanhando o trabalho dos funcionários vinculados à unidade;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Coordenar e acompanhar as operações financeiras e contábeis, e os demais processos relacionados à tesouraria, tais como contas a pagar, contas a receber e folha de pagamento;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Formular diretrizes para a adequada orientação, mediante o estabelecimento de normativas internas que assegurem a consistência e padronização de atividades e operações relacionadas à sua área de atuação;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Acompanhar a utilização de suprimentos de fundos, solicitar a prestação de contas e controlar o atendimento aos dispositivos legais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Adotar procedimentos técnicos administrativos relativos ao controle e gestão das receitas financeiras do CFESS, indicando, sempre que couber, adequações necessárias conforme normas legais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Informar às instâncias competentes as irregularidades apontadas relativas à utilização e prestação de contas de recursos públicos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Formular e disponibilizar procedimentos para auxiliar as atividades, rotinas e atribuições relativas à execução orçamentária, financeira, patrimonial e contábil;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Coordenar os procedimentos para o arquivo de documentos de execução aos processos físicos e digitalizados, documentos e sistemas da área de sua competência;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Coordenar o processo de planejamento;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Coordenar o processo de elaboração de relatórios de gestão e de atividades;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Construir orientações aos Cress sobre assuntos relacionados à área financeira, de planejamento, contábil, orçamentária e patrimonial;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>l) Elaborar relatórios e informações sobre os assuntos financeiros e contábeis, sempre que solicitado;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>m) Orientar e acompanhar a gestão e fiscalização dos contratos, indicando adequações se for o caso;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>n) Acompanhar e organizar a documentação bancária, realizar negociações representando o Cfess junto às instituições bancárias;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>o) Acompanhar os trabalhos da Comissão Especial, suprindo-a de toda documentação necessária para análise e aprovação das contas do Cfess;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>p) Apoiar, quando necessário, os trabalhos das demais Comissões do Cfess, fornecendo dados, e no controle das despesas atinentes às atividades das comissões;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>q) Acompanhar e apoiar o trabalho da assessoria contábil e da execução dos orçamentos;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>r) Subsidiar com informações e documentos o Conselho Fiscal;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>s) Participar de eventos promovidos pelo Cfess, sempre que houver necessidade;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>t) Integrar Comissões, por deliberação da Diretoria do Cfess, que estejam no âmbito de competência do cargo;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>u) Executar outras atribuições de natureza e requisitos similares.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - REQUISITOS PARA OCUPAÇÃO DO CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter formação contábil de nível superior e/ou em administração;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Possuir conhecimento sobre contabilidade pública;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter conhecimento sobre planejamento financeiro e orçamentário;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Possuir experiência em cargos de analista e/ou gestor financeiro na área de gestão pública;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter capacidade de acompanhar os processos financeiros e estar em condições de responder a consultas relacionados à área, com entendimento amplo das tendências financeiras institucionais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Possuir capacidade de detectar irregularidades e deficiências nos documentos financeiros, bem como, de analisar e identificar problemas de forma eficaz;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Demonstrar competência na elaboração de textos, como relatórios e manifestações relativas à área financeira/contábil;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ser usuário(a) competente de software financeiro;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Mostrar capacidade de diálogo e habilidades interpessoais de comunicação;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter habilidades em excel.</p></td>     </tr>    </tbody>   </table>
+**I - IDENTIFICAÇÃO**
+
+Cargo: Coordenador/a Financeiro/a, Orçamentário/a e Contábil
+
+**Ocupação Principal:**Coordenação de atividades financeiras, orçamentárias e contábeis.
+
+**II - DESCRIÇÃO SUMÁRIA**
+
+Coordenar, supervisionar e acompanhar a operacionalização das atribuições desempenhadas pelos funcionários do setor financeiro e prestar apoio aos conselheiros e Comissões Temáticas no desenvolvimento de atividades financeiras, orçamentária e contábil deliberadas pelo Colegiado.
+
+III - DESCRIÇÃO DAS ATRIBUIÇÕES DETALHADAS
+
+a) Coordenar às atividades vinculadas a área financeira do Cfess, orientando, estimulando e acompanhando o trabalho dos funcionários vinculados à unidade;
+
+b) Coordenar e acompanhar as operações financeiras e contábeis, e os demais processos relacionados à tesouraria, tais como contas a pagar, contas a receber e folha de pagamento;
+
+c) Formular diretrizes para a adequada orientação, mediante o estabelecimento de normativas internas que assegurem a consistência e padronização de atividades e operações relacionadas à sua área de atuação;
+
+d) Acompanhar a utilização de suprimentos de fundos, solicitar a prestação de contas e controlar o atendimento aos dispositivos legais;
+
+e) Adotar procedimentos técnicos administrativos relativos ao controle e gestão das receitas financeiras do CFESS, indicando, sempre que couber, adequações necessárias conforme normas legais;
+
+f) Informar às instâncias competentes as irregularidades apontadas relativas à utilização e prestação de contas de recursos públicos;
+
+g) Formular e disponibilizar procedimentos para auxiliar as atividades, rotinas e atribuições relativas à execução orçamentária, financeira, patrimonial e contábil;
+
+h) Coordenar os procedimentos para o arquivo de documentos de execução aos processos físicos e digitalizados, documentos e sistemas da área de sua competência;
+
+i) Coordenar o processo de planejamento;
+
+j) Coordenar o processo de elaboração de relatórios de gestão e de atividades;
+
+k) Construir orientações aos Cress sobre assuntos relacionados à área financeira, de planejamento, contábil, orçamentária e patrimonial;
+
+l) Elaborar relatórios e informações sobre os assuntos financeiros e contábeis, sempre que solicitado;
+
+m) Orientar e acompanhar a gestão e fiscalização dos contratos, indicando adequações se for o caso;
+
+n) Acompanhar e organizar a documentação bancária, realizar negociações representando o Cfess junto às instituições bancárias;
+
+o) Acompanhar os trabalhos da Comissão Especial, suprindo-a de toda documentação necessária para análise e aprovação das contas do Cfess;
+
+p) Apoiar, quando necessário, os trabalhos das demais Comissões do Cfess, fornecendo dados, e no controle das despesas atinentes às atividades das comissões;
+
+q) Acompanhar e apoiar o trabalho da assessoria contábil e da execução dos orçamentos;
+
+r) Subsidiar com informações e documentos o Conselho Fiscal;
+
+s) Participar de eventos promovidos pelo Cfess, sempre que houver necessidade;
+
+t) Integrar Comissões, por deliberação da Diretoria do Cfess, que estejam no âmbito de competência do cargo;
+
+u) Executar outras atribuições de natureza e requisitos similares.
+
+IV - REQUISITOS PARA OCUPAÇÃO DO CARGO
+
+- Ter formação contábil de nível superior e/ou em administração;
+
+- Possuir conhecimento sobre contabilidade pública;
+
+- Ter conhecimento sobre planejamento financeiro e orçamentário;
+
+- Possuir experiência em cargos de analista e/ou gestor financeiro na área de gestão pública;
+
+- Ter capacidade de acompanhar os processos financeiros e estar em condições de responder a consultas relacionados à área, com entendimento amplo das tendências financeiras institucionais;
+
+- Possuir capacidade de detectar irregularidades e deficiências nos documentos financeiros, bem como, de analisar e identificar problemas de forma eficaz;
+
+- Demonstrar competência na elaboração de textos, como relatórios e manifestações relativas à área financeira/contábil;
+
+- Ser usuário(a) competente de software financeiro;
+
+- Mostrar capacidade de diálogo e habilidades interpessoais de comunicação;
+
+- Ter habilidades em excel.
 
 **Art. 6º** Alterar a Tabela de Remuneração dos Cargos em Comissão prevista no Anexo III da Resolução Cfess no 510/2007, que passa a ter a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nomenclatura</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCG</p></td>      <td rowspan="1" colspan="1"><p>Coordenador/a Executivo/a</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CFO</p></td>      <td rowspan="1" colspan="1"><p>Coordenador/a Financeiro/a, Orçamentário/a e Contábil</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a Especial</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Comunicação Social</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Gestão Documental</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a de Gestão do Trabalho</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CCA</p></td>      <td rowspan="1" colspan="1"><p>Assessor/a Jurídico/a</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>    </tbody>   </table>
+| Código | Nomenclatura | Maio/2021 |
+| --- | --- | --- |
+| CCG | Coordenador/a Executivo/a | R$ |
+| CFO | Coordenador/a Financeiro/a, Orçamentário/a e Contábil | R$ |
+| CCA | Assessor/a Especial | R$ |
+| CCA | Assessor/a de Comunicação Social | R$ |
+| CCA | Assessor/a de Tecnologia da Informação | R$ |
+| CCA | Assessor/a de Gestão Documental | R$ |
+| CCA | Assessor/a de Gestão do Trabalho | R$ |
+| CCA | Assessor/a Jurídico/a | R$ |
 
 **Art. 7º** Esta Resolução entra em vigor na data de sua publicação no Diário Oficial da União.
 

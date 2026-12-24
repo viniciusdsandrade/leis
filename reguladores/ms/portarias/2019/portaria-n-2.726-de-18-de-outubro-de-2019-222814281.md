@@ -59,4 +59,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td></tr><tr><td><p>500000</p></td><td><p>MS</p></td><td><p>ANTONIO JOAO</p></td><td><p>HOSPITAL MUNICIPAL DR ALTAIR DE OLIVEIRA</p></td><td><p>2376806</p></td><td><p>ESTADUAL</p></td><td><p>81.04 - IAE - PI</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 500000 | MS | ANTONIO JOAO | HOSPITAL MUNICIPAL DR ALTAIR DE OLIVEIRA | 2376806 | ESTADUAL | 81.04 - IAE - PI |

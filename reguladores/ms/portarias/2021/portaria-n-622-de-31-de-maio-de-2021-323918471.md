@@ -29,7 +29,9 @@ Considerando a Nota Técnica nº 40/2021, constante no NUP 25000.031583/2021-84,
 
 **Art. 1º** Fica habilitada, no código 12.02- Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 4 (quatro) leitos, em regime de Hospital Dia, a unidade de saúde a seguir identificada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>2270609</p></td>      <td rowspan="1" colspan="1"><p></p><p>29.468.055/0013-46</p><p></p></td>      <td rowspan="1" colspan="1"><p>Hospital Municipal Lourenço Jorge/Maternidade Leila Diniz</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| RJ | Rio de Janeiro | 2270609 | 29.468.055/0013-46 | Hospital Municipal Lourenço Jorge/Maternidade Leila Diniz | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro no Município do Rio de Janeiro (RJ).
 

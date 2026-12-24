@@ -51,6 +51,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO CUSTEIO (ANUAL R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>IBIRAJUBA</p></td>      <td rowspan="1" colspan="1"><p>260670</p></td>      <td rowspan="1" colspan="1"><p>USB</p></td>      <td rowspan="1" colspan="1"><p>172476</p></td>      <td rowspan="1" colspan="1"><p>6695248</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS E EMERGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS.</p></td>      <td rowspan="1" colspan="1"><p>137.186,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PALMEIRINA</p></td>      <td rowspan="1" colspan="1"><p>261010</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>172484</p></td>      <td rowspan="1" colspan="1"><p>7273223</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>137.186,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>274.372,80</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>DESCRIÇÃO</td><td>Nº PROPOSTA SAIPS</td><td>CNES</td><td>GESTÃO</td><td>AMAZÔNIA LEGAL</td><td>CÓDIGO E DESCRIÇÃO DO INCENTIVO</td><td>VALOR DO CUSTEIO (ANUAL R$)</td></tr>
+<tr><td>PE</td><td>IBIRAJUBA</td><td>260670</td><td>USB</td><td>172476</td><td>6695248</td><td>MUNICIPAL</td><td>NÃO</td><td>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS E EMERGÊNCIAS SAMU 192 E UNIDADES MÓVEIS QUALIFICADAS.</td><td>137.186,40</td></tr>
+<tr><td></td><td>PALMEIRINA</td><td>261010</td><td></td><td>172484</td><td>7273223</td><td></td><td></td><td></td><td>137.186,40</td></tr>
+<tr><td colspan="9">TOTAL</td><td>274.372,80</td></tr>
+</table>
 
 Republicada por ter saído no Diário Oficial da União nº 59, de 26 de março de 2024, Seção 1, página 74, com incorreções no original.

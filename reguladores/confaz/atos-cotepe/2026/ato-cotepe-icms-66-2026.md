@@ -27,7 +27,9 @@ Altera o Ato COTEPE/ICMS nº 48, de 4 de setembro de 2019, que dispõe sobre os 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>10.</p> </td> <td> <p>GT34 - SUBSTITUIÇÃO TRIBUTÁRIA, DIFAL E VEÍCULOS</p> </td> <td> <p>Debater, promover estudos e propor normas relacionadas à harmonização dos procedimentos e obrigações tributárias relativas às mercadorias sujeitas à substituição tributária, à atualização do Portal Nacional da Substituição Tributária, sistemática e uniformização da identificação das mercadorias e bens passíveis, antecipação de ICMS com encerramento de tributação relativo às operações subsequentes, atualização dos registros do Código Especificador da Substituição Tributária – CEST, incluindo questões relativas a DIFAL e veículos.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 10. | GT34 - SUBSTITUIÇÃO TRIBUTÁRIA, DIFAL E VEÍCULOS | Debater, promover estudos e propor normas relacionadas à harmonização dos procedimentos e obrigações tributárias relativas às mercadorias sujeitas à substituição tributária, à atualização do Portal Nacional da Substituição Tributária, sistemática e uniformização da identificação das mercadorias e bens passíveis, antecipação de ICMS com encerramento de tributação relativo às operações subsequentes, atualização dos registros do Código Especificador da Substituição Tributária – CEST, incluindo questões relativas a DIFAL e veículos. |
 
 ”.
 

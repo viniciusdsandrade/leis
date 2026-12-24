@@ -31,4 +31,9 @@ Presidente do Conselho
 
 ## ANEXO II — DO QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DO CADE
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>CARGO/ FUNÇÃO/Nº</p></td><td><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td><td><p>DAS/FG/FCPE</p></td></tr><tr><td><p>Procuradoria Federal Especializada Junto ao CADE</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Coordenação-Geral de Matéria Administrativa</p></td><td><p>1</p></td><td><p>Coordenador-Geral</p></td><td><p>FCPE 101.4</p></td></tr><tr><td><p>Departamento de Estudos Econômicos</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>1</p></td><td><p>Economista-Adjunto</p></td><td><p>DAS 101.4</p></td></tr></table>
+| UNIDADE | CARGO/ FUNÇÃO/Nº | DENOMINAÇÃO CARGO/FUNÇÃO | DAS/FG/FCPE |
+| --- | --- | --- | --- |
+| Procuradoria Federal Especializada Junto ao CADE |  |  |  |
+| Coordenação-Geral de Matéria Administrativa | 1 | Coordenador-Geral | FCPE 101.4 |
+| Departamento de Estudos Econômicos |  |  |  |
+|  | 1 | Economista-Adjunto | DAS 101.4 |

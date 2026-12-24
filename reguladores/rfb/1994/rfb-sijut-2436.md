@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2436/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2436/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2436"
-sha256_texto: "56ae242abb0d8f20164d67b2e4fe37f8b6e134fee1c3288df1c811cfed128685"
+sha256_texto: "2a9d3a2f25e5078ef100a37a6d81d1e4a8b9d786b36daa3414128fce8ba4d65a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 86, de 20 de junho de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 22 de junho de 1994:
 
 DIA CR$ 22/06/94 1.363,83
 
-<table>    <tbody>      <tr>        <td>                               DIA               CR$                     22/06/94         1.363,83          </td>      </tr>    </tbody>  </table>
+DIA CR$ 22/06/94 1.363,83
 
 SÁLVIO MEDEIROS COSTA

@@ -27,10 +27,16 @@ Em 03 de junho de 2015
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>           CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAU</p> </td> </tr><tr><td> <p>Datasig Serviços Ltda</p> <p> </p> <p> </p> </td> <td> <p> </p> <p>09.614.224/0001-68</p> <p> </p> <p> </p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1072015, nome: Datashop, versão: 4.01, código MD-5:</p> <p>03EC7A6ED5B56CBF3AF1AD4BEBE46FA4 * DATASHOP</p> </td> </tr><tr><td> <p>Vídeo Green Informática Ltda</p> <p> </p> </td> <td> <p>72.393.085/0001-26</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1142015, nome: SisLoja, versão: 2.1, código MD-5:</p> <p>60654B13A5C636B4820A6B65ACDB311D *SISLOJA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAU |
+| --- | --- | --- |
+| Datasig Serviços Ltda | 09.614.224/0001-68 | Laudo de Análise Funcional de PAF-ECF número: POL1072015, nome: Datashop, versão: 4.01, código MD-5:<br>03EC7A6ED5B56CBF3AF1AD4BEBE46FA4 \* DATASHOP |
+| Vídeo Green Informática Ltda | 72.393.085/0001-26 | Laudo de Análise Funcional de PAF-ECF número: POL1142015, nome: SisLoja, versão: 2.1, código MD-5:<br>60654B13A5C636B4820A6B65ACDB311D \*SISLOJA |
 
 2\. Instituto Filadélfia de Londrina – UNIFIL – IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Ss Comp Sistemas de Informática ltda</p> </td> <td> <p>05.410.136/0001-93</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0262014Rn01, nome: SS PLUS, versão: 8.0, código MD-5:</p> <p>fbf215f4e29a1435935bbd6807909d55</p> </td> </tr><tr><td> <p>PoliSoftware do Brasil Ltda</p> </td> <td> <p>05.033.191/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0132015, nome: POLIPDV, versão: 2.4, código MD-5:</p> <p>67522146983aff6df2b7b75ea1de96e9</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ss Comp Sistemas de Informática ltda | 05.410.136/0001-93 | Laudo de Análise Funcional de PAF-ECF número: IFL0262014Rn01, nome: SS PLUS, versão: 8.0, código MD-5:<br>fbf215f4e29a1435935bbd6807909d55 |
+| PoliSoftware do Brasil Ltda | 05.033.191/0001-01 | Laudo de Análise Funcional de PAF-ECF número: IFL0132015, nome: POLIPDV, versão: 2.4, código MD-5:<br>67522146983aff6df2b7b75ea1de96e9 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

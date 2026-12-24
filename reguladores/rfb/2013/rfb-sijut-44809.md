@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44809/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44809"
-sha256_texto: "297840e3dbe1a81280907336e6df2cfcdb23bc1e407442cca3c57f4858d66077"
+sha256_texto: "58bbe7bf0eb0b29c18c00bcbd71c416683aa7015fcb719f8bbbb1004049cb76d"
 baixado_em: "2026-10-20"
 ---
 # Portaria IRF/REC nº 21, de 13 de agosto de 2013
@@ -27,7 +27,12 @@ CONSIDERANDO perspectiva de crescimento na demanda por engenheiros mecânicos, e
 
 **Art. 1º** - Credenciar, a título precário e sem vínculo empregatício com a Receita Federal do Brasil, para prestação de assistência técnica na identificação e quantificação de mercadoria importada ou a exportar, na forma prevista na Instrução Normativa RFB nº 1.020/2010, para o período de 14 de agosto de 2013 a 31 de dezembro de 2014, os seguintes técnicos, na modalidade de Engenharia Mecânica, na forma prevista no item 3, do Capítulo VIII do Edital Conjunto 01/2012 e que constavam da relação de habilitados do art. 2º da Portaria ALFSPE nº 2/2013:
 
-<table>   <tr>    <td>    <p>ENGENHEIRO </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>AGNALDO ARAÚJO SANTANA </p>    </td>    <td>    <p>11968.720549/2012-54 </p>    </td>   </tr>   <tr>    <td>    <p>CLAUDIO OSNY LINDENMEYER </p>    </td>    <td>    <p>11808.720229/2012-37 </p>    </td>   </tr>   <tr>    <td>    <p>KLEBER FIGUEIREDO DA CUNHA </p>    </td>    <td>    <p>11808.720223/2012-60 </p>    </td>   </tr>   <tr>    <td>    <p>MÁRCIO TILLY MOUTINHO DA SILVA </p>    </td>    <td>    <p>11808.720236/2012-39 </p>    </td>   </tr>  </table>
+| ENGENHEIRO | PROCESSO |
+| --- | --- |
+| AGNALDO ARAÚJO SANTANA | 11968.720549/2012-54 |
+| CLAUDIO OSNY LINDENMEYER | 11808.720229/2012-37 |
+| KLEBER FIGUEIREDO DA CUNHA | 11808.720223/2012-60 |
+| MÁRCIO TILLY MOUTINHO DA SILVA | 11808.720236/2012-39 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

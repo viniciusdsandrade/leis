@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70859/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70859/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70859"
-sha256_texto: "d84ea54e89aa6f5abe3160b1f251ca661259513f49375f6f063b2b5599cc881e"
+sha256_texto: "2150014737ce5420939d2cb28a2d8e7505cf75ec41ef2f7ff065339ff45b4dd0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 3, de 7 de janeiro de 2016
@@ -25,7 +25,19 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA 
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria SPDE/MME nº 94, de 19 de março de 2014, publicada no D.O.U de 20 de março de 2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			GEO ENERGIA SOLUÇÕES DE SISTEMAS DE ENERGIA LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			09.014.782/0001-92</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.234.23466/76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Projeto de Transmissão de Energia Elétrica  			relativo ao Lote “C” do Leilão 02/2013 –  			ANEEL, conforme descrito no anexo da Portaria SPDE/ MME nº  			94, de 19 de março de 2014, de titularidade da empresa SÃO  			PEDRO TRANSMISSORA DE ENERGIA S/A, CNPJ 18.707.010/0001-27,   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>habilitada  			pelo Ato Declaratório Executivo da Delegacia da Receita  			Federal do Brasil em Cuiabá nº 80, de 14 de abril de  			2014, publicado no DOU de 02 de maio de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: até 09 de outubro de  			2016, conforme consta no Ato Declaratório Executivo da  			Delegacia da Receita Federal do Brasil em Cuiabá nº  			80, de 14 de abril de 2014, publicado no DOU de 02 de maio de  			2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia   			</p>  		</td>  	</tr>  </table>
+EMPRESA: GEO ENERGIA SOLUÇÕES DE SISTEMAS DE ENERGIA LTDA
+
+CNPJ: 09.014.782/0001-92
+
+CEI: 51.234.23466/76
+
+NOME DO PROJETO: Projeto de Transmissão de Energia Elétrica relativo ao Lote “C” do Leilão 02/2013 – ANEEL, conforme descrito no anexo da Portaria SPDE/ MME nº 94, de 19 de março de 2014, de titularidade da empresa SÃO PEDRO TRANSMISSORA DE ENERGIA S/A, CNPJ 18.707.010/0001-27,
+
+habilitada pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Cuiabá nº 80, de 14 de abril de 2014, publicado no DOU de 02 de maio de 2014.
+
+PRAZO ESTIMADO DE EXECUÇÃO: até 09 de outubro de 2016, conforme consta no Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Cuiabá nº 80, de 14 de abril de 2014, publicado no DOU de 02 de maio de 2014.
+
+SETOR DE INFRAESTRUTURA: Energia
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

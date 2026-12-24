@@ -41,7 +41,15 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 02 20 SP 09</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Santa Cruz - Sociedade Brasileira e Japonesa de Beneficiência Santa Cruz</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 60.552.098/0001-11</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2082624</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Santa Cruz, nº 398, Bairro: Vila Mariana, São Paulo/SP, CEP: 04.122-000.</p></td></tr></table>
+Nº do SNT: 2 02 20 SP 09
+
+I - denominação: Hospital Santa Cruz - Sociedade Brasileira e Japonesa de Beneficiência Santa Cruz
+
+II - CNPJ: 60.552.098/0001-11
+
+III - CNES: 2082624
+
+IV - endereço: Rua Santa Cruz, nº 398, Bairro: Vila Mariana, São Paulo/SP, CEP: 04.122-000.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 20 RS 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Geral Unimed</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 87.497.368/0003-57</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 5433509</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Venâncio Aires, nº 1078, Bairro: Centro, Santa Maria/RS, CEP: 97.010-000.</p></td></tr></table>
+Nº do SNT: 2 11 20 RS 03
+
+I - denominação: Hospital Geral Unimed
+
+II - CNPJ: 87.497.368/0003-57
+
+III - CNES: 5433509
+
+IV - endereço: Rua Venâncio Aires, nº 1078, Bairro: Centro, Santa Maria/RS, CEP: 97.010-000.
 
 **Art. 3º** Fica concedida autorização para realizar transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -61,7 +77,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 20 RS 04</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital de Caridade São Vicente de Paulo</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 89.124.630/0001-81</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2263858</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Venâncio Aires, nº 163, Bairro: Centro, Cruz Alta/RS, CEP: 98.005-096.</p></td></tr></table>
+Nº do SNT: 2 12 20 RS 04
+
+I - denominação: Hospital de Caridade São Vicente de Paulo
+
+II - CNPJ: 89.124.630/0001-81
+
+III - CNES: 2263858
+
+IV - endereço: Rua Venâncio Aires, nº 163, Bairro: Centro, Cruz Alta/RS, CEP: 98.005-096.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -69,7 +93,17 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 20 SP 23</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Barbara Burza Benini, cirurgiã do aparelho digestivo, CRM 115502;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Adriano Miziara Gonzalez, cirurgião hepático, CRM 76192;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Marlise Mucare, gastroenterologista, CRM 109971;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Alex Madeira Vieira, anestesiologista, CRM 115604;</p></td></tr><tr><td rowspan="1" colspan="1"><p>V - membro: Rodney Junqueira Pereira, anestesiologista, CRM 133880.</p></td></tr></table>
+Nº do SNT: 1 02 20 SP 23
+
+I - responsável técnico: Barbara Burza Benini, cirurgiã do aparelho digestivo, CRM 115502;
+
+II - membro: Adriano Miziara Gonzalez, cirurgião hepático, CRM 76192;
+
+III - membro: Marlise Mucare, gastroenterologista, CRM 109971;
+
+IV - membro: Alex Madeira Vieira, anestesiologista, CRM 115604;
+
+V - membro: Rodney Junqueira Pereira, anestesiologista, CRM 133880.
 
 **Art. 5°** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -77,19 +111,29 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 RS 04</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Bruno Botton, oftalmologista, CRM 34369;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Tiago Moraes Rizzato, oftalmologista, CRM 31417.</p></td></tr></table>
+Nº do SNT: 1 11 20 RS 04
+
+I - responsável técnico: Bruno Botton, oftalmologista, CRM 34369;
+
+II - membro: Tiago Moraes Rizzato, oftalmologista, CRM 31417.
 
 ESPIRITO SANTO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 ES 02</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Luisa Chagas Reuter Motta, oftalmologista, CRM 11142.</p></td></tr></table>
+Nº do SNT: 1 11 20 ES 02
+
+I - responsável técnico: Luisa Chagas Reuter Motta, oftalmologista, CRM 11142.
 
 MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 MS 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Carolina Bernal de Lucena, oftalmologista, CRM 8571.</p></td></tr></table>
+Nº do SNT: 1 11 20 MS 03
+
+I - responsável técnico: Carolina Bernal de Lucena, oftalmologista, CRM 8571.
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 MG 09</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Wagner Gomes Dias, oftalmologista, CRM 35655.</p></td></tr></table>
+Nº do SNT: 1 11 20 MG 09
+
+I - responsável técnico: Wagner Gomes Dias, oftalmologista, CRM 35655.
 
 **Art. 6°** Fica concedida autorização para realizar transplante de tecido músculo esquelético às equipes de saúde a seguir identificadas:
 
@@ -97,13 +141,25 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 RS 05</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Eduardo Pilar Cezar, ortopedista e traumatologista, CRM 15475;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Rogerio Kipper Picada, ortopedista e traumatologista, CRM 15504;</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - membro: Antonio Celso Ventura Duarte, ortopedista e traumatologista, CRM 13531;</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Marcel Barbieri Freitas, ortopedista e traumatologista, CRM 28010.</p></td></tr></table>
+Nº do SNT: 1 12 20 RS 05
+
+I - responsável técnico: Eduardo Pilar Cezar, ortopedista e traumatologista, CRM 15475;
+
+II - membro: Rogerio Kipper Picada, ortopedista e traumatologista, CRM 15504;
+
+III - membro: Antonio Celso Ventura Duarte, ortopedista e traumatologista, CRM 13531;
+
+IV - membro: Marcel Barbieri Freitas, ortopedista e traumatologista, CRM 28010.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 24</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Alberto Tesconi Croci, ortopedista e traumatologista, CRM 36200.</p></td></tr></table>
+Nº do SNT: 1 12 20 SP 24
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 25</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Adilio de Paula Bernardes, ortopedista e traumatologista, CRM 145794.</p></td></tr></table>
+I - responsável técnico: Alberto Tesconi Croci, ortopedista e traumatologista, CRM 36200.
+
+Nº do SNT: 1 12 20 SP 25
+
+I - responsável técnico: Adilio de Paula Bernardes, ortopedista e traumatologista, CRM 145794.
 
 **Art. 7º** As autorizações concedidas por meio desta Portaria - aos estabelecimentos e equipes de saúde especializadas - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

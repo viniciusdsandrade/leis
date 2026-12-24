@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Vargem Grande do Rio Pardo</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>243</p></td>      <td rowspan="1" colspan="1"><p>03/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017674/2022-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>São Geraldo do Araguaia</p></td>      <td rowspan="1" colspan="1"><p>Incêndio Florestal - 1.4.1.3.1</p></td>      <td rowspan="1" colspan="1"><p>030</p></td>      <td rowspan="1" colspan="1"><p>18/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017876/2022-56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Granito</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>05/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017659/2022-66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Verê</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>226</p></td>      <td rowspan="1" colspan="1"><p>19/10/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.017836/2022-12</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Vargem Grande do Rio Pardo | Estiagem - 1.4.1.1.0 | 243 | 03/10/2022 | 59051.017674/2022-12 |
+| PA | São Geraldo do Araguaia | Incêndio Florestal - 1.4.1.3.1 | 030 | 18/10/2022 | 59051.017876/2022-56 |
+| PE | Granito | Estiagem - 1.4.1.1.0 | 32 | 05/10/2022 | 59051.017659/2022-66 |
+| PR | Verê | Vendaval - 1.3.2.1.5 | 226 | 19/10/2022 | 59051.017836/2022-12 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

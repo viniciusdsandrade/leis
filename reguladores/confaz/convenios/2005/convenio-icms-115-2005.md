@@ -33,7 +33,8 @@ Cláusula primeira
 
 O item 75 do Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, passa a vigorar com a seguinte redação:
 
-<table><tr><td>            <p>     "75    </p>   </td>   <td>            <p>     Sirolimus    </p>   </td>   <td>            <p>     2933.39.99    </p>   </td>   <td>            <p>     Sirolimus - Solução oral 1mg/mg por ml e Drágeas 1 e 2 mg    </p>   </td>   <td>            <p>     3004.90.79".    </p>   </td>  </tr></table>
+| "75 | Sirolimus | 2933.39.99 | Sirolimus - Solução oral 1mg/mg por ml e Drágeas 1 e 2 mg | 3004.90.79". |
+| --- | --- | --- | --- | --- |
 
 **Cláusula segunda**
 

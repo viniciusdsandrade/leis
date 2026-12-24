@@ -23,6 +23,9 @@ A Reitora da Universidade Federal Rural do Semi-Árido, no uso de suas atribuiç
 
 Descentralizar crédito orçamentário da ação 20RK - Funcionamento de Instituições Federais de Ensino Superior, PTRES: 229708, Fonte: 1000, através da Nota de Credito n°2024NC800001, para a Universidade Federal do Rio grande do Norte, objetivando subsidiar o Termo de Execução Descentralizada nº 01/2024 processo nº 23091.000515/2024-47, cujo objeto é o Provimento de Acesso a Internet para a UFERSA e seus campi do interior, por meio da Rede Ipê da RNP e do PoP-RN. Fundamentação Legal: Decreto nº 10.426/2020. Valor: R$ 46.300,00 conforme resumo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Elemento de Despesa - Especificações</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33.90.39 - Outros serviços de pessoas jurídicas</p></td>      <td rowspan="1" colspan="1"><p>R$ 46.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 46.300,00</p></td>     </tr>    </tbody>   </table>
+| Elemento de Despesa - Especificações | Valor |
+| --- | --- |
+| 33.90.39 - Outros serviços de pessoas jurídicas | R$ 46.300,00 |
+| TOTAL | R$ 46.300,00 |
 
 Ludimilla Carvalho Serafim de Oliveira

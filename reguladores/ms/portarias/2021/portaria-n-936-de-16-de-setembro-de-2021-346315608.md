@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S.A. / Hospital do Rocio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 75.802.348/0001-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0013846</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Maria Aparecida de Oliveira, nº 599, Estrada da Lagoa, Loteamento São Jeron, Campo Largo/PR, CEP: 83.606-177.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Maternidade e Cirurgia Nossa Senhora do Rocio S.A. / Hospital do Rocio
+
+II - CNPJ: 75.802.348/0001-00
+
+III - CNES: 0013846
+
+IV - endereço: Rua Maria Aparecida de Oliveira, nº 599, Estrada da Lagoa, Loteamento São Jeron, Campo Largo/PR, CEP: 83.606-177.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica, ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL D: 24.29
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Universitária de Cardiologia - Instituto de Cardiologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.898.550/0001-98</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2237849</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Princesa Isabel, nº 395, Bairro: Azenha, Porto Alegre/RS, CEP: 90.620-001.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Fundação Universitária de Cardiologia - Instituto de Cardiologia
+
+II - CNPJ: 92.898.550/0001-98
+
+III - CNES: 2237849
+
+IV - endereço: Avenida Princesa Isabel, nº 395, Bairro: Azenha, Porto Alegre/RS, CEP: 90.620-001.
 
 **Art. 3º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL B: 24.27
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericórdia de Juiz de Fora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 21.575.709/0001-95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2153882</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: BR do Rio Branco, nº 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Santa Casa de Misericórdia de Juiz de Fora
+
+II - CNPJ: 21.575.709/0001-95
+
+III - CNES: 2153882
+
+IV - endereço: BR do Rio Branco, nº 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.
 
 **Art. 4º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

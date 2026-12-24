@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45224/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45224/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45224"
-sha256_texto: "64cae361509bbf93d93438269736bd653d11e14f822e075a7f4d26a867ccffe9"
+sha256_texto: "a84c7338b3724cd3937130411507c11a6879de631f325cb248324523ae12763c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 18, de 23 de agosto de 2013
@@ -25,7 +25,12 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA RECE
 
 **Art. 1º** - Inaptas às inscrições no Cadastro Nacional das Pessoas Jurídicas (CNPJ) abaixo identificadas, conforme constatado nos respectivos Processos Administrativos Fiscais, caracterizando as empresas como não localizadas.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>QUADROS REIS COMERCIO DE EQUIPAMENTOS AUTOMOTIVOS EIRELI - ME</p>    </td>    <td>    <p>16.921.730/0001-65</p>    </td>    <td>    <p>10935.721418/2013-90</p>    </td>   </tr>   <tr>    <td>    <p>DIEGO FIGURA COUROS - ME </p>    </td>    <td>    <p>07.922.485/0001-10</p>    </td>    <td>    <p>10935.721421/2013-11</p>    </td>   </tr>   <tr>    <td>    <p>V ROHDEN PRESENTES - ME</p>    </td>    <td>    <p>17.094.820/0001-92</p>    </td>    <td>    <p>10935.721422/2013-58</p>    </td>   </tr>   <tr>    <td>    <p>MAYCON VIEIRA DE ARAUJO - ME </p>    </td>    <td>    <p>11.629.640/0001-81</p>    </td>    <td>    <p>10935.722507/2013-53</p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| QUADROS REIS COMERCIO DE EQUIPAMENTOS AUTOMOTIVOS EIRELI - ME | 16.921.730/0001-65 | 10935.721418/2013-90 |
+| DIEGO FIGURA COUROS - ME | 07.922.485/0001-10 | 10935.721421/2013-11 |
+| V ROHDEN PRESENTES - ME | 17.094.820/0001-92 | 10935.721422/2013-58 |
+| MAYCON VIEIRA DE ARAUJO - ME | 11.629.640/0001-81 | 10935.722507/2013-53 |
 
 CLAIR MARCOS LARSEN
 

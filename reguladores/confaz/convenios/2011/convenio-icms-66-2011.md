@@ -49,4 +49,220 @@ III - a cláusula segunda:
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>CASA DE FORÇA PRINCIPAL</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>QUANT.</p> </td> <td> <p>DESCRIÇÃO DOS EQUIPAMENTOS</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> </tr><tr><td colspan="4"> <p>LOTE 1 - TURBINAS E REGULADORES</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>3</p> </td> <td colspan="2"> <p>Turbina Kaplan Vertical + Regulador de Velocidade</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>3</p> </td> <td> <p>Rotor</p> </td> <td> <p>8410.13.00</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>3</p> </td> <td> <p>Partes metálicas</p> </td> <td> <p>8410.90.00</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>3</p> </td> <td> <p>Regulador</p> </td> <td> <p>8410.90.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 2A - EQUIPAMENTOS HIDROMECÂNICOS</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>14</p> </td> <td> <p>Comportas Ensecadeiras</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>9</p> </td> <td> <p>Comportas Vagão</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>6</p> </td> <td> <p>Grades</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 2B - BLINDAGEM DO CONDUTO FORÇADO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Conduto Forçado Metálico</p> </td> <td> <p>7305.31.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 3 - EQUIPAMENTOS DE MOVIMENTAÇÃO DE CARGA</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>1</p> </td> <td> <p>Ponte Rolante</p> </td> <td> <p>8426.11.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Monovia de Tubo de Sucção</p> </td> <td> <p>8425.11.00</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>2</p> </td> <td> <p>Pórtico Rolante (TDA e SUCÇÃO)</p> </td> <td> <p>8426.30.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 4 - GERADORES E SISTEMAS DE EXITAÇÃO</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>3</p> </td> <td> <p>Gerador e Sistemas Associados</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>9.1</p> </td> <td> <p>3</p> </td> <td> <p>Hidrogeradores Sincr.Eixo Vertical 137,04 MVA     , 13,8kV, 60Hz</p> </td> <td> <p>8501.64.00</p> </td> </tr><tr><td> <p>9.2</p> </td> <td> <p>3</p> </td> <td> <p>Transf. Exitação, Tipo Seco, 500 KVA, 13,8/0,38, 60Hz</p> </td> <td> <p>8504.33.00</p> </td> </tr><tr><td> <p>9.3</p> </td> <td> <p>3</p> </td> <td> <p>Regulador de Tensão</p> </td> <td> <p>8537.10.20</p> </td> </tr><tr><td colspan="4"> <p>LOTE 5 - SUBESTAÇÃO ELEVADORA</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>1</p> </td> <td> <p>Subestação de Energia</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td rowspan="2"> <p>10.1</p> </td> <td rowspan="2"> <p>4</p> </td> <td> <p>Transformador de Força Elevador 13,8/230 k V</p> </td> <td rowspan="2"> <p>8504.23.00</p> </td> </tr><tr><td> <p>110-140 MVA</p> </td> </tr><tr><td> <p>10.2</p> </td> <td> <p>6</p> </td> <td> <p>Disjuntor Tripolar a Gás 230 kV</p> </td> <td> <p>8535.29.00</p> </td> </tr><tr><td> <p>10.3</p> </td> <td> <p>25</p> </td> <td> <p>Chave Seccionadora 230kV</p> </td> <td> <p>8535.30.27</p> </td> </tr><tr><td> <p>10.4</p> </td> <td> <p>21</p> </td> <td> <p>Transformador de Potencial de 230 kV</p> </td> <td> <p>8504.21.00</p> </td> </tr><tr><td> <p>10.5</p> </td> <td> <p>18</p> </td> <td> <p>Transformador de Corrente 230 kV</p> </td> <td> <p>8504.31.11</p> </td> </tr><tr><td> <p>10.6</p> </td> <td> <p>27</p> </td> <td> <p>Pára-raios Tipo Estação 154 kV</p> </td> <td> <p>8535.40.10</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>Outros</p> </td> <td> <p>8535.40.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 6 - SISTEMAS AUXILIARES MECÂNICOS</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistemas Auxiliares Mecânicos</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.1</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Esgotamento</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>3</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.2</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Drenagem</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>3</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>11.3</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Proteção contra Incêndio</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>3</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Conjunto de Nebulizadores e Sensores</p> </td> <td> <p>9032.89.82</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>f</p> </td> <td> <p>1</p> </td> <td> <p>Conjunto de Hidrantes</p> </td> <td> <p>8424.89.00</p> </td> </tr><tr><td> <p>g</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>h</p> </td> <td> <p>1</p> </td> <td> <p>Conjunto de Extintores</p> </td> <td> <p>8424.10.00</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.4</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Resfriamento e Água Industrial</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>f</p> </td> <td> <p>3</p> </td> <td> <p>Conjunto de Filtros</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.5</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Ar Comprimido</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>2</p> </td> <td> <p>Compressores</p> </td> <td> <p>8414.80.12</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.6</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Ventilação</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>1</p> </td> <td> <p>Conj. De Ventiladores</p> </td> <td> <p>8414.59.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Conj. De Dutos</p> </td> <td> <p>7306.90.10</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.7</p> </td> <td> <p>2</p> </td> <td> <p>Gerador Diesel</p> </td> <td> <p>8502.13.19</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.8</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Água Potável e Esgoto</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>2</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>11.9</p> </td> <td> <p>1</p> </td> <td> <p>Sistema de Ar Condicionado</p> </td> <td> <p>8415.82.10</p> </td> </tr><tr><td> <p>11.10</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Medições de Nível</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>1</p> </td> <td> <p>Conj. de Medição de Nível</p> </td> <td> <p>9026.10.29</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Conj. De Indicadores de Equilíbrio de Pressão</p> </td> <td> <p>9026.20.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 7 - SISTEMAS AUXILIARES ELÉTRICOS</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>1</p> </td> <td> <p>Auxiliares Elétricos</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>12.1</p> </td> <td> <p>1</p> </td> <td> <p>Sistema de Média Tensão 13,8 kV</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td rowspan="2"> <p>12.2</p> </td> <td> <p>3</p> </td> <td> <p>Trafo de Serviços Auxiliares 1000 kVA,</p> </td> <td> <p>8504.22.00</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>13,8/0,38/0,22kV</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>12.3</p> </td> <td> <p>3</p> </td> <td> <p>Quadro de Baixa Tensão 380/220Vca (QCMBT-SA)</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td> <p>12.4</p> </td> <td> <p>3</p> </td> <td> <p>Duto de Fases Isoladas</p> </td> <td> <p>8544.60.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 8 - TELECOMUNICAÇÕES</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>1</p> </td> <td> <p>Sistema de Telecomunicações s</p> </td> <td> <p>8517.30.14</p> </td> </tr><tr><td colspan="4"> <p>LOTE 9 - SISTEMA DIGITAL DE SUPERVISÃO E CONTROLE</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>1</p> </td> <td> <p>Sistema Digital de Controle e Supervisão e Proteção</p> </td> <td> <p>8537.10.20</p> </td> </tr><tr><td colspan="4"> <p>LOTE 10 - SISTEMAS DE BAIXA TENSÃO</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>6</p> </td> <td> <p>Painel de Instalação de BT (QSACA/QSACC/QDFSE/QDFTA/QDF-ILUM EXT./QDFCF)</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 11 - SISTEMA DE PROTEÇÃO, MEDIÇÃO E CONTROLE</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>16</p> </td> <td> <p>Painel de Proteção, Medição e Controle     (PNST U1/U2/U3-PNAT U1/U2/U3- PNMT U1/U2/U3 PNPC U1/U2/U3, PNPC TR1/TR2/TR3 e PNPC SE)</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 12 - MATERIAL</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>  </p><p></p> </td> <td> <p>90.000 toneladas cimento</p> </td> <td> <p>Obra civil</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>  </p><p></p> </td> <td> <p>12.500 toneladas aço</p> </td> <td> <p>Obra civil</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>CASA DE FORÇA SECUNDÁRIA</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>QUANT.</p> </td> <td> <p>DESCRIÇÃO DOS EQUIPAMENTOS</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> </tr><tr><td colspan="4"> <p>LOTE 1 - TURBINAS E REGULADORES</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Turbina Kaplan "S" de montante + Regulador de Velocidade</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>1</p> </td> <td> <p>Rotor</p> </td> <td> <p>8410.13.00</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>1</p> </td> <td> <p>Partes metálicas</p> </td> <td> <p>8410.90.00</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>1</p> </td> <td> <p>Regulador</p> </td> <td> <p>8410.90.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 2A - EQUIPAMENTOS HIDROMECÂNICOS</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>2</p> </td> <td> <p>Comportas Ensecadeiras</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>1</p> </td> <td> <p>Comportas Vagão</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>1</p> </td> <td> <p>Grades</p> </td> <td> <p>7308.90.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 2B - BLINDAGEM DO C0NDUTO FORÇADO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>3</p> </td> <td> <p>Conduto Forçado Metálico</p> </td> <td> <p>7305.31.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 3 - EQUIPAMENTOS DE MOVIMENTAÇÃO DE CARGA</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>1</p> </td> <td> <p>Ponte Rolante</p> </td> <td> <p>8426.11.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>1</p> </td> <td> <p>Monovia de Tubo de Sucção</p> </td> <td> <p>8425.11.00</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>1</p> </td> <td> <p>Pórtico Rolante</p> </td> <td> <p>8426.30.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 4 - GERADORES E SISTEMAS DE EXITAÇÃO</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>1</p> </td> <td> <p>Gerador e Sistemas Associados</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td rowspan="2"> <p>9.1</p> </td> <td rowspan="2"> <p>1</p> </td> <td> <p>Hidrogeradores Sincr.Eixo Horizontal</p> </td> <td rowspan="2"> <p>8501.64.00</p> </td> </tr><tr><td> <p>3.75 MVA, 4,6kV, 60Hz</p> </td> </tr><tr><td> <p>9.2</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Transf. Exitação, Tipo Seco,</p> </td> <td> <p>8504.33.00</p> </td> </tr><tr><td> <p>9.3</p> </td> <td> <p>1</p> </td> <td> <p>Regulador de Tensão</p> </td> <td> <p>8537.10.20</p> </td> </tr><tr><td colspan="4"> <p>LOTE 5 - SUBESTAÇÃO ELEVADORA</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>1</p> </td> <td> <p>Subestação de Energia</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td rowspan="2"> <p>10.1</p> </td> <td rowspan="2"> <p>1</p> </td> <td> <p>Transformador de Força Elevador 4,16/13,8 k V</p> </td> <td rowspan="2"> <p>8504.23.00</p> </td> </tr><tr><td> <p>4.2 MVA</p> </td> </tr><tr><td> <p>10.2</p> </td> <td> <p>1</p> </td> <td> <p>Disjuntor Tripolar a Gás 4,16 kV</p> </td> <td> <p>8535.21.00</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>2</p> </td> <td> <p>Disjuntor Tripolar a Gás 13,8kV</p> </td> <td> <p>8535.21.00</p> </td> </tr><tr><td> <p>10.3</p> </td> <td> <p>1</p> </td> <td> <p>Chave Seccionadora 13,8 kV</p> </td> <td> <p>8535.30.19</p> </td> </tr><tr><td> <p>10.4</p> </td> <td> <p>6</p> </td> <td> <p>Transformador de Potencial de 4,16 kV</p> </td> <td> <p>8504.31.19</p> </td> </tr><tr><td> <p>10.5</p> </td> <td> <p>6</p> </td> <td> <p>Transformador de Corrente 4,16 kV</p> </td> <td> <p>8504.31.11</p> </td> </tr><tr><td> <p>10.6</p> </td> <td> <p>3</p> </td> <td> <p>Pára-raios Tipo Estação 12,8 kV</p> </td> <td> <p>8535.40.10</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>Outros</p> </td> <td> <p>8535.40.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 6 - SISTEMAS AUXILIARES MECÂNICOS</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistemas Auxiliares Mecânicos</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.1</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Esgotamento</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>2</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.2</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Drenagem</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>2</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>11.3</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Proteção contra Incêndio</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>2</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Conjunto de Nebulizadores e Sensores</p> </td> <td> <p>9032.89.82</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>f</p> </td> <td> <p>1</p> </td> <td> <p>Conjunto de Hidrantes</p> </td> <td> <p>8424.89.00</p> </td> </tr><tr><td> <p>g</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>h</p> </td> <td> <p>1</p> </td> <td> <p>Conjunto de Extintores</p> </td> <td> <p>8424.10.00</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.4</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Resfriamento e Água Industrial</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.20</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>f</p> </td> <td> <p>2</p> </td> <td> <p>Conjunto de Filtros</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.5</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Ar Comprimido</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>2</p> </td> <td> <p>Compressores</p> </td> <td> <p>8414.80.12</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.6</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Ventilação</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Conj. De Ventiladores</p> </td> <td> <p>8414.59.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>  </p><p></p> </td> <td> <p>Conj. De Dutos</p> </td> <td> <p>7306.90.10</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.7</p> </td> <td> <p>1</p> </td> <td> <p>Gerador Diesel</p> </td> <td> <p>8502.13.19</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.8</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Água Potével e Esgoto</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>2</p> </td> <td> <p>Bombas</p> </td> <td> <p>8413.70.90</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Tubulações</p> </td> <td> <p>7304.39.20</p> </td> </tr><tr><td> <p>c</p> </td> <td> <p>1</p> </td> <td> <p>Conexões</p> </td> <td> <p>7307.19.21</p> </td> </tr><tr><td> <p>d</p> </td> <td> <p>1</p> </td> <td> <p>Válvulas</p> </td> <td> <p>8481.00.00</p> </td> </tr><tr><td> <p>e</p> </td> <td> <p>1</p> </td> <td> <p>Instrumentação</p> </td> <td> <p>9026.10.21</p> </td> </tr><tr><td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>11.9</p> </td> <td> <p>1</p> </td> <td> <p>Sistema de Ar Condicionado</p> </td> <td> <p>8415.82.10</p> </td> </tr><tr><td colspan="4"> <p>  </p><p></p> </td> </tr><tr><td> <p>11.10</p> </td> <td> <p>1</p> </td> <td colspan="2"> <p>Sistema de Medições de Nível</p> </td> </tr><tr><td> <p>a</p> </td> <td> <p>1</p> </td> <td> <p>Conj. de Medição de Nível</p> </td> <td> <p>9026.10.29</p> </td> </tr><tr><td> <p>b</p> </td> <td> <p>1</p> </td> <td> <p>Conj. de Indicadores de Equilíbrio de Pressão</p> </td> <td> <p>9026.20.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 7 - SISTEMAS AUXILIARES ELÉTRICOS</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>1</p> </td> <td> <p>Auxiliares Elétricos</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>12.1</p> </td> <td> <p>1</p> </td> <td> <p>Sistema de Média Tensão 4,16 kV</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td> <p>12.2</p> </td> <td> <p>2</p> </td> <td> <p>Trafo de Serviços Auxiliares 225 kVA,13,8/0,38/0,22kV</p> </td> <td> <p>8504.22.00</p> </td> </tr><tr><td colspan="4"> <p>LOTE 8 - TELECOMUNICAÇÕES</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>1</p> </td> <td> <p>Sistema de Telecomunicações</p> </td> <td> <p>8517.30.14</p> </td> </tr><tr><td colspan="4"> <p>LOTE 9 - SISTEMA DIGITAL DE SUPERVISÃO E CONTROLE</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>1</p> </td> <td> <p>Sistema Digital de Controle e Supervisão e Proteção</p> </td> <td> <p>8537.10.20</p> </td> </tr><tr><td colspan="4"> <p>LOTE 10 - SISTEMAS DE BAIXA TENSÃO</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>6</p> </td> <td> <p>Painel de Instalação de BT (QSACA/QSACC/QDFSE/QDFTA/QDF-ILUM EXT./QDFCF)</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 11 - SISTEMA DE PROTEÇÃO, MEDIÇÃO E CONTROLE</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>8</p> </td> <td> <p>Painel de Proteção, Medição e Controle     (PNST U4/PNAT/PNMTC1/C2/C3/PNPCTR4/PNPCG4 e PNMTG4)</p> </td> <td> <p>8537.10.90</p> </td> </tr><tr><td colspan="4"> <p>LOTE 12 - MATERIAL</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>Obra civil</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>  </p><p></p> </td> <td> <p>  </p><p></p> </td> <td> <p>Obra civil</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td></td><td>CASA DE FORÇA PRINCIPAL</td><td></td></tr>
+<tr><td>ITEM</td><td>QUANT.</td><td>DESCRIÇÃO DOS EQUIPAMENTOS</td><td>CÓDIGO NCM/SH</td></tr>
+<tr><td colspan="4">LOTE 1 - TURBINAS E REGULADORES</td></tr>
+<tr><td>1</td><td>3</td><td colspan="2">Turbina Kaplan Vertical + Regulador de Velocidade</td></tr>
+<tr><td></td><td>3</td><td>Rotor</td><td>8410.13.00</td></tr>
+<tr><td></td><td>3</td><td>Partes metálicas</td><td>8410.90.00</td></tr>
+<tr><td></td><td>3</td><td>Regulador</td><td>8410.90.00</td></tr>
+<tr><td colspan="4">LOTE 2A - EQUIPAMENTOS HIDROMECÂNICOS</td></tr>
+<tr><td>2</td><td>14</td><td>Comportas Ensecadeiras</td><td>7308.90.90</td></tr>
+<tr><td>3</td><td>9</td><td>Comportas Vagão</td><td>7308.90.90</td></tr>
+<tr><td>4</td><td>6</td><td>Grades</td><td>7308.90.90</td></tr>
+<tr><td colspan="4">LOTE 2B - BLINDAGEM DO CONDUTO FORÇADO</td></tr>
+<tr><td>5</td><td></td><td>Conduto Forçado Metálico</td><td>7305.31.00</td></tr>
+<tr><td colspan="4">LOTE 3 - EQUIPAMENTOS DE MOVIMENTAÇÃO DE CARGA</td></tr>
+<tr><td>6</td><td>1</td><td>Ponte Rolante</td><td>8426.11.00</td></tr>
+<tr><td>7</td><td></td><td>Monovia de Tubo de Sucção</td><td>8425.11.00</td></tr>
+<tr><td>8</td><td>2</td><td>Pórtico Rolante (TDA e SUCÇÃO)</td><td>8426.30.00</td></tr>
+<tr><td colspan="4">LOTE 4 - GERADORES E SISTEMAS DE EXITAÇÃO</td></tr>
+<tr><td>9</td><td>3</td><td>Gerador e Sistemas Associados</td><td></td></tr>
+<tr><td>9.1</td><td>3</td><td>Hidrogeradores Sincr.Eixo Vertical 137,04 MVA , 13,8kV, 60Hz</td><td>8501.64.00</td></tr>
+<tr><td>9.2</td><td>3</td><td>Transf. Exitação, Tipo Seco, 500 KVA, 13,8/0,38, 60Hz</td><td>8504.33.00</td></tr>
+<tr><td>9.3</td><td>3</td><td>Regulador de Tensão</td><td>8537.10.20</td></tr>
+<tr><td colspan="4">LOTE 5 - SUBESTAÇÃO ELEVADORA</td></tr>
+<tr><td>10</td><td>1</td><td>Subestação de Energia</td><td></td></tr>
+<tr><td rowspan="2">10.1</td><td rowspan="2">4</td><td>Transformador de Força Elevador 13,8/230 k V</td><td rowspan="2">8504.23.00</td></tr>
+<tr><td>110-140 MVA</td></tr>
+<tr><td>10.2</td><td>6</td><td>Disjuntor Tripolar a Gás 230 kV</td><td>8535.29.00</td></tr>
+<tr><td>10.3</td><td>25</td><td>Chave Seccionadora 230kV</td><td>8535.30.27</td></tr>
+<tr><td>10.4</td><td>21</td><td>Transformador de Potencial de 230 kV</td><td>8504.21.00</td></tr>
+<tr><td>10.5</td><td>18</td><td>Transformador de Corrente 230 kV</td><td>8504.31.11</td></tr>
+<tr><td>10.6</td><td>27</td><td>Pára-raios Tipo Estação 154 kV</td><td>8535.40.10</td></tr>
+<tr><td></td><td></td><td>Outros</td><td>8535.40.90</td></tr>
+<tr><td colspan="4">LOTE 6 - SISTEMAS AUXILIARES MECÂNICOS</td></tr>
+<tr><td>11</td><td>1</td><td colspan="2">Sistemas Auxiliares Mecânicos</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.1</td><td>1</td><td colspan="2">Sistema de Esgotamento</td></tr>
+<tr><td>a</td><td>3</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.2</td><td>1</td><td colspan="2">Sistema de Drenagem</td></tr>
+<tr><td>a</td><td>3</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>11.3</td><td>1</td><td colspan="2">Sistema de Proteção contra Incêndio</td></tr>
+<tr><td>a</td><td>3</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.20</td></tr>
+<tr><td>d</td><td>1</td><td>Conjunto de Nebulizadores e Sensores</td><td>9032.89.82</td></tr>
+<tr><td>e</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>f</td><td>1</td><td>Conjunto de Hidrantes</td><td>8424.89.00</td></tr>
+<tr><td>g</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td>h</td><td>1</td><td>Conjunto de Extintores</td><td>8424.10.00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.4</td><td>1</td><td colspan="2">Sistema de Resfriamento e Água Industrial</td></tr>
+<tr><td>a</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>b</td><td>1</td><td>Conexões</td><td>7307.19.20</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td>f</td><td>3</td><td>Conjunto de Filtros</td><td></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.5</td><td>1</td><td colspan="2">Sistema de Ar Comprimido</td></tr>
+<tr><td>a</td><td>2</td><td>Compressores</td><td>8414.80.12</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.6</td><td>1</td><td colspan="2">Sistema de Ventilação</td></tr>
+<tr><td>a</td><td>1</td><td>Conj. De Ventiladores</td><td>8414.59.90</td></tr>
+<tr><td>b</td><td>1</td><td>Conj. De Dutos</td><td>7306.90.10</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.7</td><td>2</td><td>Gerador Diesel</td><td>8502.13.19</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.8</td><td>1</td><td colspan="2">Sistema de Água Potável e Esgoto</td></tr>
+<tr><td>a</td><td>2</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td>11.9</td><td>1</td><td>Sistema de Ar Condicionado</td><td>8415.82.10</td></tr>
+<tr><td>11.10</td><td>1</td><td colspan="2">Sistema de Medições de Nível</td></tr>
+<tr><td>a</td><td>1</td><td>Conj. de Medição de Nível</td><td>9026.10.29</td></tr>
+<tr><td>b</td><td>1</td><td>Conj. De Indicadores de Equilíbrio de Pressão</td><td>9026.20.90</td></tr>
+<tr><td colspan="4">LOTE 7 - SISTEMAS AUXILIARES ELÉTRICOS</td></tr>
+<tr><td>12</td><td>1</td><td>Auxiliares Elétricos</td><td></td></tr>
+<tr><td>12.1</td><td>1</td><td>Sistema de Média Tensão 13,8 kV</td><td>8537.10.90</td></tr>
+<tr><td rowspan="2">12.2</td><td>3</td><td>Trafo de Serviços Auxiliares 1000 kVA,</td><td>8504.22.00</td></tr>
+<tr><td></td><td>13,8/0,38/0,22kV</td><td></td></tr>
+<tr><td>12.3</td><td>3</td><td>Quadro de Baixa Tensão 380/220Vca (QCMBT-SA)</td><td>8537.10.90</td></tr>
+<tr><td>12.4</td><td>3</td><td>Duto de Fases Isoladas</td><td>8544.60.00</td></tr>
+<tr><td colspan="4">LOTE 8 - TELECOMUNICAÇÕES</td></tr>
+<tr><td>13</td><td>1</td><td>Sistema de Telecomunicações s</td><td>8517.30.14</td></tr>
+<tr><td colspan="4">LOTE 9 - SISTEMA DIGITAL DE SUPERVISÃO E CONTROLE</td></tr>
+<tr><td>14</td><td>1</td><td>Sistema Digital de Controle e Supervisão e Proteção</td><td>8537.10.20</td></tr>
+<tr><td colspan="4">LOTE 10 - SISTEMAS DE BAIXA TENSÃO</td></tr>
+<tr><td>15</td><td>6</td><td>Painel de Instalação de BT (QSACA/QSACC/QDFSE/QDFTA/QDF-ILUM EXT./QDFCF)</td><td>8537.10.90</td></tr>
+<tr><td colspan="4">LOTE 11 - SISTEMA DE PROTEÇÃO, MEDIÇÃO E CONTROLE</td></tr>
+<tr><td>16</td><td>16</td><td>Painel de Proteção, Medição e Controle (PNST U1/U2/U3-PNAT U1/U2/U3- PNMT U1/U2/U3 PNPC U1/U2/U3, PNPC TR1/TR2/TR3 e PNPC SE)</td><td>8537.10.90</td></tr>
+<tr><td colspan="4">LOTE 12 - MATERIAL</td></tr>
+<tr><td>17</td><td></td><td>90.000 toneladas cimento</td><td>Obra civil</td></tr>
+<tr><td>18</td><td></td><td>12.500 toneladas aço</td><td>Obra civil</td></tr>
+<tr><td></td><td></td><td>CASA DE FORÇA SECUNDÁRIA</td><td></td></tr>
+<tr><td>ITEM</td><td>QUANT.</td><td>DESCRIÇÃO DOS EQUIPAMENTOS</td><td>CÓDIGO NCM/SH</td></tr>
+<tr><td colspan="4">LOTE 1 - TURBINAS E REGULADORES</td></tr>
+<tr><td>1</td><td>1</td><td colspan="2">Turbina Kaplan "S" de montante + Regulador de Velocidade</td></tr>
+<tr><td></td><td>1</td><td>Rotor</td><td>8410.13.00</td></tr>
+<tr><td></td><td>1</td><td>Partes metálicas</td><td>8410.90.00</td></tr>
+<tr><td></td><td>1</td><td>Regulador</td><td>8410.90.00</td></tr>
+<tr><td colspan="4">LOTE 2A - EQUIPAMENTOS HIDROMECÂNICOS</td></tr>
+<tr><td>2</td><td>2</td><td>Comportas Ensecadeiras</td><td>7308.90.90</td></tr>
+<tr><td>3</td><td>1</td><td>Comportas Vagão</td><td>7308.90.90</td></tr>
+<tr><td>4</td><td>1</td><td>Grades</td><td>7308.90.90</td></tr>
+<tr><td colspan="4">LOTE 2B - BLINDAGEM DO C0NDUTO FORÇADO</td></tr>
+<tr><td>5</td><td>3</td><td>Conduto Forçado Metálico</td><td>7305.31.00</td></tr>
+<tr><td colspan="4">LOTE 3 - EQUIPAMENTOS DE MOVIMENTAÇÃO DE CARGA</td></tr>
+<tr><td>6</td><td>1</td><td>Ponte Rolante</td><td>8426.11.00</td></tr>
+<tr><td>7</td><td>1</td><td>Monovia de Tubo de Sucção</td><td>8425.11.00</td></tr>
+<tr><td>8</td><td>1</td><td>Pórtico Rolante</td><td>8426.30.00</td></tr>
+<tr><td colspan="4">LOTE 4 - GERADORES E SISTEMAS DE EXITAÇÃO</td></tr>
+<tr><td>9</td><td>1</td><td>Gerador e Sistemas Associados</td><td></td></tr>
+<tr><td rowspan="2">9.1</td><td rowspan="2">1</td><td>Hidrogeradores Sincr.Eixo Horizontal</td><td rowspan="2">8501.64.00</td></tr>
+<tr><td>3.75 MVA, 4,6kV, 60Hz</td></tr>
+<tr><td>9.2</td><td></td><td>Transf. Exitação, Tipo Seco,</td><td>8504.33.00</td></tr>
+<tr><td>9.3</td><td>1</td><td>Regulador de Tensão</td><td>8537.10.20</td></tr>
+<tr><td colspan="4">LOTE 5 - SUBESTAÇÃO ELEVADORA</td></tr>
+<tr><td>10</td><td>1</td><td>Subestação de Energia</td><td></td></tr>
+<tr><td rowspan="2">10.1</td><td rowspan="2">1</td><td>Transformador de Força Elevador 4,16/13,8 k V</td><td rowspan="2">8504.23.00</td></tr>
+<tr><td>4.2 MVA</td></tr>
+<tr><td>10.2</td><td>1</td><td>Disjuntor Tripolar a Gás 4,16 kV</td><td>8535.21.00</td></tr>
+<tr><td></td><td>2</td><td>Disjuntor Tripolar a Gás 13,8kV</td><td>8535.21.00</td></tr>
+<tr><td>10.3</td><td>1</td><td>Chave Seccionadora 13,8 kV</td><td>8535.30.19</td></tr>
+<tr><td>10.4</td><td>6</td><td>Transformador de Potencial de 4,16 kV</td><td>8504.31.19</td></tr>
+<tr><td>10.5</td><td>6</td><td>Transformador de Corrente 4,16 kV</td><td>8504.31.11</td></tr>
+<tr><td>10.6</td><td>3</td><td>Pára-raios Tipo Estação 12,8 kV</td><td>8535.40.10</td></tr>
+<tr><td></td><td></td><td>Outros</td><td>8535.40.90</td></tr>
+<tr><td colspan="4">LOTE 6 - SISTEMAS AUXILIARES MECÂNICOS</td></tr>
+<tr><td>11</td><td>1</td><td colspan="2">Sistemas Auxiliares Mecânicos</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.1</td><td>1</td><td colspan="2">Sistema de Esgotamento</td></tr>
+<tr><td>a</td><td>2</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.2</td><td>1</td><td colspan="2">Sistema de Drenagem</td></tr>
+<tr><td>a</td><td>2</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>11.3</td><td>1</td><td colspan="2">Sistema de Proteção contra Incêndio</td></tr>
+<tr><td>a</td><td>2</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.20</td></tr>
+<tr><td>d</td><td></td><td>Conjunto de Nebulizadores e Sensores</td><td>9032.89.82</td></tr>
+<tr><td>e</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>f</td><td>1</td><td>Conjunto de Hidrantes</td><td>8424.89.00</td></tr>
+<tr><td>g</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td>h</td><td>1</td><td>Conjunto de Extintores</td><td>8424.10.00</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.4</td><td>1</td><td colspan="2">Sistema de Resfriamento e Água Industrial</td></tr>
+<tr><td>a</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>b</td><td>1</td><td>Conexões</td><td>7307.19.20</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td>f</td><td>2</td><td>Conjunto de Filtros</td><td></td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.5</td><td>1</td><td colspan="2">Sistema de Ar Comprimido</td></tr>
+<tr><td>a</td><td>2</td><td>Compressores</td><td>8414.80.12</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.6</td><td>1</td><td colspan="2">Sistema de Ventilação</td></tr>
+<tr><td>a</td><td></td><td>Conj. De Ventiladores</td><td>8414.59.90</td></tr>
+<tr><td>b</td><td></td><td>Conj. De Dutos</td><td>7306.90.10</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.7</td><td>1</td><td>Gerador Diesel</td><td>8502.13.19</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.8</td><td>1</td><td colspan="2">Sistema de Água Potével e Esgoto</td></tr>
+<tr><td>a</td><td>2</td><td>Bombas</td><td>8413.70.90</td></tr>
+<tr><td>b</td><td>1</td><td>Tubulações</td><td>7304.39.20</td></tr>
+<tr><td>c</td><td>1</td><td>Conexões</td><td>7307.19.21</td></tr>
+<tr><td>d</td><td>1</td><td>Válvulas</td><td>8481.00.00</td></tr>
+<tr><td>e</td><td>1</td><td>Instrumentação</td><td>9026.10.21</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>11.9</td><td>1</td><td>Sistema de Ar Condicionado</td><td>8415.82.10</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td>11.10</td><td>1</td><td colspan="2">Sistema de Medições de Nível</td></tr>
+<tr><td>a</td><td>1</td><td>Conj. de Medição de Nível</td><td>9026.10.29</td></tr>
+<tr><td>b</td><td>1</td><td>Conj. de Indicadores de Equilíbrio de Pressão</td><td>9026.20.90</td></tr>
+<tr><td colspan="4">LOTE 7 - SISTEMAS AUXILIARES ELÉTRICOS</td></tr>
+<tr><td>12</td><td>1</td><td>Auxiliares Elétricos</td><td></td></tr>
+<tr><td>12.1</td><td>1</td><td>Sistema de Média Tensão 4,16 kV</td><td>8537.10.90</td></tr>
+<tr><td>12.2</td><td>2</td><td>Trafo de Serviços Auxiliares 225 kVA,13,8/0,38/0,22kV</td><td>8504.22.00</td></tr>
+<tr><td colspan="4">LOTE 8 - TELECOMUNICAÇÕES</td></tr>
+<tr><td>13</td><td>1</td><td>Sistema de Telecomunicações</td><td>8517.30.14</td></tr>
+<tr><td colspan="4">LOTE 9 - SISTEMA DIGITAL DE SUPERVISÃO E CONTROLE</td></tr>
+<tr><td>14</td><td>1</td><td>Sistema Digital de Controle e Supervisão e Proteção</td><td>8537.10.20</td></tr>
+<tr><td colspan="4">LOTE 10 - SISTEMAS DE BAIXA TENSÃO</td></tr>
+<tr><td>15</td><td>6</td><td>Painel de Instalação de BT (QSACA/QSACC/QDFSE/QDFTA/QDF-ILUM EXT./QDFCF)</td><td>8537.10.90</td></tr>
+<tr><td colspan="4">LOTE 11 - SISTEMA DE PROTEÇÃO, MEDIÇÃO E CONTROLE</td></tr>
+<tr><td>16</td><td>8</td><td>Painel de Proteção, Medição e Controle (PNST U4/PNAT/PNMTC1/C2/C3/PNPCTR4/PNPCG4 e PNMTG4)</td><td>8537.10.90</td></tr>
+<tr><td colspan="4">LOTE 12 - MATERIAL</td></tr>
+<tr><td>17</td><td></td><td></td><td>Obra civil</td></tr>
+<tr><td>18</td><td></td><td></td><td>Obra civil</td></tr>
+</table>

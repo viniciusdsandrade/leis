@@ -25,11 +25,18 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10 de 23/04/2008, que relaciona as 
 
 **Art. 1º** Fica acrescido dos itens 99 a 101, com a seguinte redação, o Anexo Único do Ato COTEPE ICMS nº 10/2008:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      99     </p>    </td>    <td>     <p>      MAHA-TEL TELECOMUNICAÇÕES LTDA.     </p>    </td>    <td>     <p>      11.907.637/0001-82     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>      100     </p>    </td>    <td>     <p>      UNIVERSAL TELECOM     </p>    </td>    <td>     <p>      03.197.023/0001-26     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>      101     </p>    </td>    <td>     <p>      DIOGENES BAYDE IMPORTADORA E EXPORTADORA LTDA.     </p>    </td>    <td>     <p>      41.644.220/0001-35     </p>    </td>    <td>     <p>      Fortaleza - CE     </p>    </td>    <td>     <p>             Todo o    território nacional (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 99 | MAHA-TEL TELECOMUNICAÇÕES LTDA. | 11.907.637/0001-82 | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 100 | UNIVERSAL TELECOM | 03.197.023/0001-26 | São Paulo - SP | Todo o território nacional (STFC Local, LDN, LDI) |
+| 101 | DIOGENES BAYDE IMPORTADORA E EXPORTADORA LTDA. | 41.644.220/0001-35 | Fortaleza - CE | Todo o território nacional (STFC Local, LDN, LDI) |
 
 **Art. 2º** Ficam alterados os itens 5 e 33 do Anexo Único do Ato COTEPE ICMS nº 10/2008 , para a seguinte redação:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      CNPJ DA MATRIZ     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      5     </p>    </td>    <td>     <p>      ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA.     </p>    </td>    <td>     <p>      03.593.006/0001-08     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      STFC Local, LDN e LDI - Todo o território nacional,    exceto para os municípios de Ilhabela, Santa Branca, Bertioga,    Biritiba-Mirim, Águas de Lindóia, Serra Negra, Caraguatatuba, São Sebastião,    Ubatuba e Lindóia             </p><p></p>               </td>   </tr><tr><td>     <p>      33     </p>    </td>    <td>     <p>      GLOBAL CROSSING COMUNICAÇÕES DO BRASIL LTDA.     </p>    </td>    <td>     <p>      72.843.212/0001-41     </p>    </td>    <td>     <p>      Cotia - SP     </p>    </td>    <td>     <p>      Áreas de numeração 11, 19, 21, 31, 41, 51 e 61    (STFC local), 11 (STFC LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 5 | ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA. | 03.593.006/0001-08 | São Paulo - SP | STFC Local, LDN e LDI - Todo o território nacional, exceto para os municípios de Ilhabela, Santa Branca, Bertioga, Biritiba-Mirim, Águas de Lindóia, Serra Negra, Caraguatatuba, São Sebastião, Ubatuba e Lindóia |
+| 33 | GLOBAL CROSSING COMUNICAÇÕES DO BRASIL LTDA. | 72.843.212/0001-41 | Cotia - SP | Áreas de numeração 11, 19, 21, 31, 41, 51 e 61 (STFC local), 11 (STFC LDN e LDI) |
 
 **Art. 3º** Este Ato entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
 

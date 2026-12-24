@@ -25,4 +25,6 @@ Publica o Credenciamento de Empresa Fabricante – Convertedora de Bobina de Pap
 
 **Nº 138 - O Secretário Executivo do Conselho Nacional de Política Fazendária – CONFAZ,** no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante – convertedora a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal – ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>JR Indústria e Comércio de Bobinas Ltda - ME</p> </td> <td> <p>Rua Elfrida Roessler Jacumasso, 34 Tanguá Almirante Tamandaré - PR.</p> </td> <td> <p>21.257.713/0001-05</p> </td> <td> <p>90677786-07</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- | --- |
+| JR Indústria e Comércio de Bobinas Ltda - ME | Rua Elfrida Roessler Jacumasso, 34 Tanguá Almirante Tamandaré - PR. | 21.257.713/0001-05 | 90677786-07 |

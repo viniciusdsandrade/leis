@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61445/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61445/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61445"
-sha256_texto: "3ade136a576e68415ff509d3da132dcd1aca27db506eb32075f109d3145a3ead"
+sha256_texto: "9b9c43c6e6ce232dfd32fe39449a982832bdb27b5014e42bbeb2f59e9bb8439e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SOR nº 8, de 25 de fevereiro de 2015
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SOROCABA-SP, no uso da atribuição q
 
 **Art. 1º** Os produtos comercializados pela empresa DIALCOOL EXPORTAÇÃO, INDÚSTRIA E COMÉRCIO DE BEBIDAS EIREL 01.686.637/0001-46, relacionadas neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a ser classificados ou a ter sua classificação alterada conforme o enquadramento ora estabelecido.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.686.637/0001-46</p>  		</td>  		<td>  			<p>SAKERITA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.686.637/0001-46</p>  		</td>  		<td>  			<p>SAKERITA  			MORANGO</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.686.637/0001-46</p>  		</td>  		<td>  			<p>SAKERITA  			ABACAXI</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 01.686.637/0001-46 | SAKERITA | De 181ml até 375ml | 2206.00.90 | D |
+| 01.686.637/0001-46 | SAKERITA MORANGO | De 181ml até 375ml | 2206.00.90 | D |
+| 01.686.637/0001-46 | SAKERITA ABACAXI | De 181ml até 375ml | 2206.00.90 | D |
 
 **Art. 2º** Os produtos acondicionados em recipientes de capacidade superior a mil mililitros, relacionados neste ADE, estão sujeitos ao imposto proporcionalmente ao que for estabelecido no enquadramento para o recipiente de capacidade de mil mililitros, arredondando-se para mil mililitros a fração residual, se houver, conforme o § 9º do art. 210 do Decreto n° 7.212/2010 – RIPI.
 

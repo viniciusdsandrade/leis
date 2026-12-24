@@ -23,7 +23,13 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Não tomar conhecimento, por unanimidade na votação, dos recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.019842/2022-64</p></td>      <td rowspan="1" colspan="1"><p>Aline Odorizzi Turella Duarte</p></td>      <td rowspan="1" colspan="1"><p>20211050598</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.019708/2022-63</p></td>      <td rowspan="1" colspan="1"><p>Ari Jorge Meneses Severo</p></td>      <td rowspan="1" colspan="1"><p>20211143241</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.019822/2022-93</p></td>      <td rowspan="1" colspan="1"><p>Claudio Rudi Beutinger</p></td>      <td rowspan="1" colspan="1"><p>20210951056</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.019974/2022-96</p></td>      <td rowspan="1" colspan="1"><p>Valderino Ferrari</p></td>      <td rowspan="1" colspan="1"><p>20211122873</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.020182/2022-64</p></td>      <td rowspan="1" colspan="1"><p>Waldemar Heinrich</p></td>      <td rowspan="1" colspan="1"><p>20211628611</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref. Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.019842/2022-64 | Aline Odorizzi Turella Duarte | 20211050598 | Mais |
+| 2 | 21066.019708/2022-63 | Ari Jorge Meneses Severo | 20211143241 | Mais |
+| 3 | 21066.019822/2022-93 | Claudio Rudi Beutinger | 20210951056 | Mais |
+| 4 | 21066.019974/2022-96 | Valderino Ferrari | 20211122873 | Mais |
+| 5 | 21066.020182/2022-64 | Waldemar Heinrich | 20211628611 | Tradicional |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

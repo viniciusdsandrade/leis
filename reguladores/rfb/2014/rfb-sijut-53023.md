@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53023/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53023/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53023"
-sha256_texto: "30fad8e4519d630988c6b93fc93c1bca55b1eb8464048176db24a02d0b3f6834"
+sha256_texto: "fecdaee82ce5fcc23759e985510494e4ab7f8026dff43f5c4a01fc6e54e33c4f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 26, de 7 de maio de 2014
@@ -43,4 +43,10 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>  								<col>  								<col>  								<tr>  									<td>  										<p>00.698.707/0001-13</p>  									</td>  									<td>  										<p>SOLANGE  										DOS ANJOS &amp; CIA LTDA - ME</p>  									</td>  								</tr>  								<tr>  									<td>  										<p>76.813.534/0001-07</p>  									</td>  									<td>  										<p>MECANICA  										IRMAOS TOLOTTI LTDA - EPP</p>  									</td>  								</tr>  								<tr>  									<td>  										<p>81.374.936/0001-84</p>  									</td>  									<td>  										<p>AVIACO  										INDUSTRIA E COMERCIO LTDA - ME</p>  									</td>  								</tr>  								<tr>  									<td>  										<p>81.377.822/0001-98</p>  									</td>  									<td>  										<p>FRIGORIFICO  										DRI LTDA - EPP</p>  									</td>  								</tr>  								<tr>  									<td>  										<p>82.855.222/0001-50</p>  									</td>  									<td>  										<p>WALKER  										&amp; CIA LTDA - ME</p>  									</td>  								</tr>  								<tr>  									<td>  										<p>85.388.783/0001-85</p>  									</td>  									<td>  										<p>ELETRO  										COMERCIAL E TRANSPORTES MN LTDA</p>  									</td>  								</tr>  							</table>
+| 00.698.707/0001-13 | SOLANGE DOS ANJOS &amp; CIA LTDA - ME |
+| --- | --- |
+| 76.813.534/0001-07 | MECANICA IRMAOS TOLOTTI LTDA - EPP |
+| 81.374.936/0001-84 | AVIACO INDUSTRIA E COMERCIO LTDA - ME |
+| 81.377.822/0001-98 | FRIGORIFICO DRI LTDA - EPP |
+| 82.855.222/0001-50 | WALKER &amp; CIA LTDA - ME |
+| 85.388.783/0001-85 | ELETRO COMERCIAL E TRANSPORTES MN LTDA |

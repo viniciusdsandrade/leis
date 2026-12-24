@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71395/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71395/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71395"
-sha256_texto: "2c640d879e8b2bb345758589ce6d4b936b6f3202351fdcfcdcb62811cc041099"
+sha256_texto: "e72351ea3d00a8f8207d4b50bb4e8b6ab3e0368e6fca6852ac5ae3198615c6de"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SLS nº 1, de 1º de fevereiro de 2016
@@ -27,7 +27,9 @@ A Delegada Substituta da Delegacia da Receita Federal do Brasil em São Luís/MA
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.007.453/0001-99</p>  		</td>  		<td>  			<p>RAPOSO  			– SERVIÇOS DE VIGILÂNCIA LTDA</p>  		</td>  		<td>  			<p>10320.450318/2001-68</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.007.453/0001-99 | RAPOSO – SERVIÇOS DE VIGILÂNCIA LTDA | 10320.450318/2001-68 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

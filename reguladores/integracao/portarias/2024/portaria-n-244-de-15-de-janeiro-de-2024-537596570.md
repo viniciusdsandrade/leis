@@ -37,4 +37,12 @@ ANTONIO WALDEZ GÓES DA SILVA
 
 LIMITES PARA EMPENHO DE DESPESAS COM DIÁRIAS, PASSAGENS E OUTROS GASTOS CORRELACIONADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p>Passagens (Voos)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete do Ministro</p></td>      <td rowspan="1" colspan="1"><p>R$ 302.685,92</p></td>      <td rowspan="1" colspan="1"><p>R$ 952.464,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria-Executiva</p></td>      <td rowspan="1" colspan="1"><p>R$ 190.872,50</p></td>      <td rowspan="1" colspan="1"><p>R$ 542.923,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Proteção e Defesa Civil</p></td>      <td rowspan="1" colspan="1"><p>R$ 153.462,81</p></td>      <td rowspan="1" colspan="1"><p>R$ 759.329,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Segurança Hídrica</p></td>      <td rowspan="1" colspan="1"><p>R$ 697.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 568.650,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Políticas de Desenvolvimento Regional e Territorial</p></td>      <td rowspan="1" colspan="1"><p>R$ 110.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 297.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Fundos e Instrumentos Financeiros</p></td>      <td rowspan="1" colspan="1"><p>R$ 110.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 195.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.565.021,23</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.316.367,92</p></td>     </tr>    </tbody>   </table>
+| Unidade | Diárias | Passagens (Voos) |
+| --- | --- | --- |
+| Gabinete do Ministro | R$ 302.685,92 | R$ 952.464,36 |
+| Secretaria-Executiva | R$ 190.872,50 | R$ 542.923,78 |
+| Secretaria Nacional de Proteção e Defesa Civil | R$ 153.462,81 | R$ 759.329,78 |
+| Secretaria Nacional de Segurança Hídrica | R$ 697.000,00 | R$ 568.650,00 |
+| Secretaria Nacional de Políticas de Desenvolvimento Regional e Territorial | R$ 110.500,00 | R$ 297.500,00 |
+| Secretaria Nacional de Fundos e Instrumentos Financeiros | R$ 110.500,00 | R$ 195.500,00 |
+| TOTAL | R$ 1.565.021,23 | R$ 3.316.367,92 |

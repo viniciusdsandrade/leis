@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser passado mensalmente</p></td></tr><tr><td><p>CE</p></td><td><p>CRATEÚS</p></td><td><p>Unidade Socioeducativa de Crateús</p></td><td><p>Municipal</p></td><td><p>25</p></td><td><p>3.208,50</p></td><td><p>3.208,50</p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser passado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| CE | CRATEÚS | Unidade Socioeducativa de Crateús | Municipal | 25 | 3.208,50 | 3.208,50 |

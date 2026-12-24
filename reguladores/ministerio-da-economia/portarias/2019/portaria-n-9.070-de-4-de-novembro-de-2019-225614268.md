@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art. 1º da Portaria nº 3.046, de 20 de setembro de 2019, os modelos de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Módulo IoT montado com componentes semicondutores dedicados de alta integração e desempenho</p></td><td><p>TS-PTSS30-C_R3; TS-PTSS30-R_R3</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Módulo IoT montado com componentes semicondutores dedicados de alta integração e desempenho | TS-PTSS30-C\_R3; TS-PTSS30-R\_R3 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

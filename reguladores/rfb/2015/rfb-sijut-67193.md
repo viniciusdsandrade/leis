@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67193/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67193/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67193"
-sha256_texto: "4e637c8e0bf81332bc53edb386fa080055f7a9672c3907fa7265abf159b013f0"
+sha256_texto: "d2e46987c85902a48d1aced5e794c6559f618861697991c3c79bfa84716426be"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 19, de 17 de agosto de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 **Art. 1º.** Inapta a inscrição no Cadastro Nacional da Pessoa Jurídica a seguir identificada, com base no inciso I do artigo 37 da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, por estar omissa de declarações e demonstrativos aos quais está obrigada e também com base no inciso II do mesmo artigo, por não ser encontrada no endereço constante do CNPJ, conforme constatado no processo administrativo nº 10845.725975/2014-70:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>INSCRIÇÃO0  			NO CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALUNIX  			COMÉRCIO DE PRODUTOS QUÍMICOS LTDA.</p>  		</td>  		<td>  			<p>11.209.275/0001-56</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | INSCRIÇÃO0 NO CNPJ |
+| --- | --- |
+| ALUNIX COMÉRCIO DE PRODUTOS QUÍMICOS LTDA. | 11.209.275/0001-56 |
 
 **Art. 2º.** São considerados inidôneos, não produzindo efeitos tributários em favor de terceiros, os documentos emitidos pela pessoa jurídica mencionada no artigo 1º. a partir da data da publicação deste Ato declaratório.
 

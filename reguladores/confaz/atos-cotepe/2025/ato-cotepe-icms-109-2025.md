@@ -29,7 +29,17 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda e Planejamento do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0006-24</p> </td> <td> <p>633.764.886.112</p> </td> <td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0008-96</p> </td> <td> <p>633.811.147.112</p> </td> <td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0009-77</p> </td> <td> <p>633.908.169.114</p> </td> <td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0010-00</p> </td> <td> <p>633.908.178.115</p> </td> <td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>SP</p> </td> <td> <p>04.028.583/0011-91</p> </td> <td> <p>633.908.187.116</p> </td> <td> <p>EQUINOR ENERGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>SP</p> </td> <td> <p>02.873.528/0019-20</p> </td> <td> <p>153.540.970.115</p> </td> <td> <p>BP ENERGY DO BRASIL LTDA</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>SP</p> </td> <td> <p>08.874.534/0001-59</p> </td> <td> <p>688.271.153.111</p> </td> <td> <p>HYDROSTEC TECNOLOGIA E EQUIPAMENTOS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>37</td><td>SP</td><td>04.028.583/0006-24</td><td>633.764.886.112</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+<tr><td>38</td><td>SP</td><td>04.028.583/0008-96</td><td>633.811.147.112</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+<tr><td>39</td><td>SP</td><td>04.028.583/0009-77</td><td>633.908.169.114</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+<tr><td>40</td><td>SP</td><td>04.028.583/0010-00</td><td>633.908.178.115</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+<tr><td>41</td><td>SP</td><td>04.028.583/0011-91</td><td>633.908.187.116</td><td>EQUINOR ENERGY DO BRASIL LTDA</td></tr>
+<tr><td>42</td><td>SP</td><td>02.873.528/0019-20</td><td>153.540.970.115</td><td>BP ENERGY DO BRASIL LTDA</td></tr>
+<tr><td>43</td><td>SP</td><td>08.874.534/0001-59</td><td>688.271.153.111</td><td>HYDROSTEC TECNOLOGIA E EQUIPAMENTOS LTDA</td></tr>
+</table>
 
 ”.
 

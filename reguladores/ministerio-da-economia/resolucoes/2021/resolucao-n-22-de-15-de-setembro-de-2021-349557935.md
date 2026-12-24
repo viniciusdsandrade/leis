@@ -31,7 +31,9 @@ Autorizar, em substituição à Resolução COFIEX nº 54, de 22 de dezembro de 
 
 4\. Entidade Financiadora: Banco Interamericano de Desenvolvimento - BID e Banco Interamericano de Desenvolvimento - BID/Clean Technology Fund
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Valor do Empréstimo:</p></td>      <td rowspan="1" colspan="1"><p>até USD 240.000.000,00 - Banco Interamericano de Desenvolvimento - BID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>até USD 10.000.000,00 - Banco Interamericano de Desenvolvimento - BID/Clean Technology Fund</p></td>     </tr>    </tbody>   </table>
+| 5. Valor do Empréstimo: | até USD 240.000.000,00 - Banco Interamericano de Desenvolvimento - BID |
+| --- | --- |
+|  | até USD 10.000.000,00 - Banco Interamericano de Desenvolvimento - BID/Clean Technology Fund |
 
 6\. Valor da Contrapartida: até USD 50.000.000,00
 

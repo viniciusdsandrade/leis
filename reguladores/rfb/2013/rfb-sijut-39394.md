@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39394/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39394"
-sha256_texto: "fce684d47a1fc31105f60ab2dc2dd907af2a0e5acf43a13b1f05ae98202a65bc"
+sha256_texto: "d89e6120fa82e6e060af8bf7db68a592210d8ff1e485ae05bbf46ca3e9a812a4"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 121, de 1º de fevereiro de 2013
@@ -29,13 +29,22 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 Chefes de Equipe
 
-<table>   <tr>    <td>    <p>Região Fiscal</p>    </td>    <td>    <p>Unidades</p>    </td>    <td>    <p>Categoria</p>    </td>    <td>    <p>Cargo/Função</p>    </td>    <td>    <p>Quantidade</p>    </td>   </tr>   <tr>    <td rowspan="3">    <p>3ª</p>    <p> </p>    <p> </p>    <p> </p>    <p> </p>    </td>    <td rowspan="3">    <p>DRF - Fortaleza (CE)</p>    <p> </p>    <p> </p>    <p> </p>    <p> </p>    </td>    <td>    <p>EAC</p>    </td>    <td>    <p>FG-1</p>    </td>    <td>    <p>6</p>    </td>   </tr>   <tr>    <td>    <p>EAT</p>    </td>    <td>    <p>FG-1</p>    </td>    <td>    <p>5</p>    </td>   </tr>   <tr>    <td>    <p>EFI</p>    </td>    <td>    <p>FG-1</p>    </td>    <td>    <p>6</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantidade</td></tr>
+<tr><td rowspan="3">3ª</td><td rowspan="3">DRF - Fortaleza (CE)</td><td>EAC</td><td>FG-1</td><td>6</td></tr>
+<tr><td>EAT</td><td>FG-1</td><td>5</td></tr>
+<tr><td>EFI</td><td>FG-1</td><td>6</td></tr>
+</table>
 
 ## ANEXO X
 
 Assistentes Técnicos e Assistentes
 
-<table>   <tr>    <td>    <p>Região Fiscal</p>    </td>    <td>    <p>Unidades</p>    </td>    <td>    <p>Categoria</p>    </td>    <td>    <p>Cargo/Função</p>    </td>    <td>    <p>Quantidade</p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>3ª</p>    </td>    <td rowspan="2">    <p>DRF - Fortaleza (CE) </p>    <p> </p>    </td>    <td rowspan="2">    <p>Assistente</p>    </td>    <td>    <p>FG 1</p>    </td>    <td>    <p>1</p>    </td>   </tr>   <tr>    <td>    <p>FG 2</p>    </td>    <td>    <p>1</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantidade</td></tr>
+<tr><td rowspan="2">3ª</td><td rowspan="2">DRF - Fortaleza (CE)</td><td rowspan="2">Assistente</td><td>FG 1</td><td>1</td></tr>
+<tr><td>FG 2</td><td>1</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

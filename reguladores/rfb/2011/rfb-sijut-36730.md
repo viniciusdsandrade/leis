@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36730/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36730"
-sha256_texto: "3130fac41429683af833574473bbe5cbcb01e2d4ae23537f4dcb7975a7a1b3a9"
+sha256_texto: "3a6c2cb3bc0ed7f1421574414ad898101b5b695b3480da80bea274384ec98b93"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 32, de 11 de novembro de 2011
@@ -29,6 +29,12 @@ O COORDENADOR-GERAL DE TRIBUTAÇÃO, tendo em vista o disposto nos arts. 35, 36 
 
 Moeda Cotação Compra R$ Código Cotação Venda R$ Dólar dos Estados Unidos 1,6878 220 1,6885 Euro 2,3599 978 2.3610 Franco Suíço 1,9364 425 1,9375 Iene Japonês 0,02164 470 0,02166 Libra Esterlina 2,7091 540 2,7106
 
-<table>   <tr>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Código</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>Dólar dos Estados Unidos</p>    </td>    <td>    <p>1,6878</p>    </td>    <td>    <p>220</p>    </td>    <td>    <p>1,6885</p>    </td>   </tr>   <tr>    <td>    <p>Euro</p>    </td>    <td>    <p>2,3599</p>    </td>    <td>    <p>978</p>    </td>    <td>    <p>2.3610</p>    </td>   </tr>   <tr>    <td>    <p>Franco Suíço</p>    </td>    <td>    <p>1,9364</p>    </td>    <td>    <p>425</p>    </td>    <td>    <p>1,9375</p>    </td>   </tr>   <tr>    <td>    <p>Iene Japonês</p>    </td>    <td>    <p>0,02164</p>    </td>    <td>    <p>470</p>    </td>    <td>    <p>0,02166</p>    </td>   </tr>   <tr>    <td>    <p>Libra Esterlina</p>    </td>    <td>    <p>2,7091</p>    </td>    <td>    <p>540</p>    </td>    <td>    <p>2,7105</p>    </td>   </tr>  </table>
+| Moeda | Cotação Compra R$ | Código | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| Dólar dos Estados Unidos | 1,6878 | 220 | 1,6885 |
+| Euro | 2,3599 | 978 | 2.3610 |
+| Franco Suíço | 1,9364 | 425 | 1,9375 |
+| Iene Japonês | 0,02164 | 470 | 0,02166 |
+| Libra Esterlina | 2,7091 | 540 | 2,7105 |
 
 FERNANDO MOMBELLI

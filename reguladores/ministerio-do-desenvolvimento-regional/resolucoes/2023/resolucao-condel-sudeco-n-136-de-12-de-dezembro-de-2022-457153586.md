@@ -23,7 +23,12 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 **Art. 1°** Aprovar a proposta formulada pela Secretaria-Executiva do Colegiado, conforme Parecer Condel nº. 11, de 1º de dezembro de 2022, a fim de estabelecer o calendário de reuniões ordinárias do Conselho para o exercício de 2023, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>16.03.2023</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>15.06.2023</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>14.09.2023</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>07.12.2023</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local |
+| --- | --- | --- | --- |
+| 18ª Reunião Ordinária | 16.03.2023 | Quarta-Feira | Brasília/DF |
+| 19ª Reunião Ordinária | 15.06.2023 | Quarta-Feira | Brasília/DF |
+| 20ª Reunião Ordinária | 14.09.2023 | Quarta-Feira | Brasília/DF |
+| 21ª Reunião Ordinária | 07.12.2023 | Quarta-Feira | Brasília/DF |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

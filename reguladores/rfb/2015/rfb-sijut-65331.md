@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65331/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65331/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65331"
-sha256_texto: "9d31336507530f6858775ad63fbc58c462f989baa52cabae991480ae97ffb309"
+sha256_texto: "5138eb1c72dc271951ad7dcf998243805c6cb04382afa32fc0d4bfceb5f5a29e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 6, de 5 de junho de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Conceder Registro de Ajudante de Despachante Aduaneiro, em razão da solicitação do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>e-PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>005.349.030-45</p>  		</td>  		<td>  			<p>ANA  			CAROLINA SULZBACK</p>  		</td>  		<td>  			<p>12719.720329/2015-78</p>  		</td>  	</tr>  </table>
+| CPF | NOME | e-PROCESSO |
+| --- | --- | --- |
+| 005.349.030-45 | ANA CAROLINA SULZBACK | 12719.720329/2015-78 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.404780/2017-41</p></td><td><p>ANA MARIA BENITEZ SANCHEZ</p></td><td><p>4301655</p></td><td><p>RS</p></td><td><p>GRAVATAÍ</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.404780/2017-41 | ANA MARIA BENITEZ SANCHEZ | 4301655 | RS | GRAVATAÍ |

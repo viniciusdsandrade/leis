@@ -115,28 +115,82 @@ EDUARDO REFINETTI GUARDIA
 
 CERTIDÃO DE TEMPO DE CONTRIBUIÇÃO
 
-<table> 	<tbody> 		<tr> 			<td colspan="2"> 			<p>Nº</p> 			</td> 			<td colspan="2" rowspan="2"> 			<p>CNPJ:</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>ÓRGÃO EXPEDIDOR:</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>NOME DO SERVIDOR:</p> 			</td> 			<td> 			<p>SEXO:</p> 			</td> 			<td> 			<p>MATRÍCULA:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RG/ÓRGÃO EXPEDIDOR:</p> 			</td> 			<td> 			<p>CPF:</p> 			</td> 			<td colspan="2"> 			<p>PIS/PASEP:</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>FILIAÇÃO:</p> 			</td> 			<td colspan="2"> 			<p>DATA DE NASCIMENTO:</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>CARGO EFETIVO:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃO DE LOTAÇÃO:</p> 			</td> 			<td> 			<p>DATA DE ADMISSÃO:</p> 			</td> 			<td colspan="2"> 			<p>DATA DE EXONERAÇÃO/DEMISSÃO:</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO:</p>  			<p>DE ____/____/_______ A ____/____/_______</p> 			</td> 		</tr> 		<tr> 			<td colspan="4"> 			<p>DESTINAÇÃO DO TEMPO DE CONTRIBUIÇÃO:</p>  			<p>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO ___________(ÒRGÃO A QUE SE DESTINA)______</p>  			<p>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO ___________(ÒRGÃO A QUE SE DESTINA)______</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="2">Nº</td><td colspan="2" rowspan="2">CNPJ:</td></tr>
+<tr><td colspan="2">ÓRGÃO EXPEDIDOR:</td></tr>
+<tr><td colspan="2">NOME DO SERVIDOR:</td><td>SEXO:</td><td>MATRÍCULA:</td></tr>
+<tr><td>RG/ÓRGÃO EXPEDIDOR:</td><td>CPF:</td><td colspan="2">PIS/PASEP:</td></tr>
+<tr><td colspan="2">FILIAÇÃO:</td><td colspan="2">DATA DE NASCIMENTO:</td></tr>
+<tr><td colspan="4">CARGO EFETIVO:</td></tr>
+<tr><td>ÓRGÃO DE LOTAÇÃO:</td><td>DATA DE ADMISSÃO:</td><td colspan="2">DATA DE EXONERAÇÃO/DEMISSÃO:</td></tr>
+<tr><td colspan="4">PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO:<br>DE ____/____/_______ A ____/____/_______</td></tr>
+<tr><td colspan="4">DESTINAÇÃO DO TEMPO DE CONTRIBUIÇÃO:<br>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO ___________(ÒRGÃO A QUE SE DESTINA)______<br>PERÍODO DE ___/___/____ A ___/___/____ PARA APROVEITAMENTO NO ___________(ÒRGÃO A QUE SE DESTINA)______</td></tr>
+</table>
 
 FREQUÊNCIA
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>ANO</p> 			</td> 			<td rowspan="2"> 			<p>TEMPO BRUTO</p> 			</td> 			<td colspan="6"> 			<p>DEDUÇÕES</p> 			</td> 			<td rowspan="2"> 			<p>TEMPO LÍQUIDO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>FALTAS(*)</p> 			</td> 			<td> 			<p>LICENÇAS(*)</p> 			</td> 			<td> 			<p>LICENÇA SEM VENCIMENTOS(*)</p> 			</td> 			<td> 			<p>SUSPENSÕES(*)</p> 			</td> 			<td> 			<p>DISPONIBI-</p>  			<p>LIDADE(*)</p> 			</td> 			<td> 			<p>OUTRAS(*)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td colspan="8"> 			<p><em>TOTAL (em dias)=</em></p> 			</td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td rowspan="2">ANO</td><td rowspan="2">TEMPO BRUTO</td><td colspan="6">DEDUÇÕES</td><td rowspan="2">TEMPO LÍQUIDO</td></tr>
+<tr><td>FALTAS(*)</td><td>LICENÇAS(*)</td><td>LICENÇA SEM VENCIMENTOS(*)</td><td>SUSPENSÕES(*)</td><td>DISPONIBI-<br>LIDADE(*)</td><td>OUTRAS(*)</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="8"><em>TOTAL (em dias)=</em></td><td></td></tr>
+</table>
 
 (\*) Vide períodos discriminados no verso
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>CERTIFICO, em face do apurado, que o interessado conta, de efetivo exercício prestado neste Órgão, o tempo de contribuição de ____ dias, correspondente a ____ anos, ____ meses e ____ dias.</p>  			<p>CERTIFICO que a Lei nº ___, de ___/___/___, assegura aos servidores do Estado/Município de __________ aposentadorias voluntárias, por invalidez e compulsória, e pensão por morte, com aproveitamento de tempo de contribuição para o Regime Geral de Previdência Social ou para outro Regime Próprio de Previdência Social, na forma da contagem recíproca, conforme Lei Federal nº 6.226, de 14/07/1975, com alteração dada pela Lei Federal nº 6.864, de 01/12/1980.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong><em>Lavrei a Certidão, que não contém emendas nem rasuras.</em></strong></p>  			<p>Local e data: __________________________</p>  			<p>Assinatura do servidor</p>  			<p>Nome/Cargo/Matrícula</p> 			</td> 			<td> 			<p><strong><em>Visto do Dirigente do Órgão</em></strong></p>  			<p>Data: ____/____/_______</p>  			<p>Assinatura</p>  			<p>Nome/Cargo/Matrícula</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CERTIFICO, em face do apurado, que o interessado conta, de efetivo exercício prestado neste Órgão, o tempo de contribuição de ____ dias, correspondente a ____ anos, ____ meses e ____ dias.<br>CERTIFICO que a Lei nº ___, de ___/___/___, assegura aos servidores do Estado/Município de __________ aposentadorias voluntárias, por invalidez e compulsória, e pensão por morte, com aproveitamento de tempo de contribuição para o Regime Geral de Previdência Social ou para outro Regime Próprio de Previdência Social, na forma da contagem recíproca, conforme Lei Federal nº 6.226, de 14/07/1975, com alteração dada pela Lei Federal nº 6.864, de 01/12/1980.</td></tr>
+<tr><td><strong><em>Lavrei a Certidão, que não contém emendas nem rasuras.</em></strong><br>Local e data: __________________________<br>Assinatura do servidor<br>Nome/Cargo/Matrícula</td><td><strong><em>Visto do Dirigente do Órgão</em></strong><br>Data: ____/____/_______<br>Assinatura<br>Nome/Cargo/Matrícula</td></tr>
+</table>
 
 UNIDADE GESTORA DO RPPS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>HOMOLOGO a presente Certidão de Tempo de Contribuição e declaro que as informações nela constantes correspondem à verdade.</p>  			<p>Local e data: ________________________ ________________________________________</p>  			<p> </p>  			<p>Assinatura e carimbo do Dirigente da UG</p> 			</td> 		</tr> 	</tbody> </table>
+HOMOLOGO a presente Certidão de Tempo de Contribuição e declaro que as informações nela constantes correspondem à verdade.
+
+Local e data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura e carimbo do Dirigente da UG
 
 Endereço eletrônico para confirmação desta Certidão: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 [Verso da Certidão de Tempo de Contribuição nº \_\_\_\_\_\_\_\_\_\_\_\_\_]
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>FREQUÊNCIA - DISCRIMINAÇÃO DAS DEDUÇÕES DO TEMPO BRUTO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Períodos</p> 			</td> 			<td> 			<p>Tempo em dias</p> 			</td> 			<td> 			<p>Identificação da ocorrência</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/____ A ___/___/____</p> 			</td> 			<td> </td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">FREQUÊNCIA - DISCRIMINAÇÃO DAS DEDUÇÕES DO TEMPO BRUTO</td></tr>
+<tr><td>Períodos</td><td>Tempo em dias</td><td>Identificação da ocorrência</td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+<tr><td>DE ___/___/____ A ___/___/____</td><td></td><td></td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>TEMPO ESPECIAL INCLUÍDO, SEM CONVERSÃO, NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO (Parágrafo único do Art. 5º):</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Tempo em dias</p> 			</td> 		</tr> 		<tr> 			<td colspan="3"> 			<p>I - Exercido na condição de pessoa com deficiência:</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a)grave</p> 			</td> 			<td> 			<p>DE ___/___/_____ A ___/___/_____</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>b)moderada</p> 			</td> 			<td> 			<p>DE ___/___/_____ A ___/___/_____</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>c)leve</p> 			</td> 			<td> 			<p>DE ___/___/_____ A ___/___/_____</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>II - Exercido em atividades de risco:</p> 			</td> 			<td> 			<p>DE ___/___/_____ A ___/___/_____</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>III - Exercido em atividades sob condições especiais que prejudiquem a saúde ou a integridade física:</p> 			</td> 			<td> 			<p>DE ___/___/_____ A ___/___/_____</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>DE ___/___/_____ A ___/___/_____</p> 			</td> 			<td> </td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TEMPO ESPECIAL INCLUÍDO, SEM CONVERSÃO, NO PERÍODO DE CONTRIBUIÇÃO COMPREENDIDO NESTA CERTIDÃO (Parágrafo único do Art. 5º):</td></tr>
+<tr><td></td><td>Período</td><td>Tempo em dias</td></tr>
+<tr><td colspan="3">I - Exercido na condição de pessoa com deficiência:</td></tr>
+<tr><td>a)grave</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>b)moderada</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>c)leve</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>II - Exercido em atividades de risco:</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td rowspan="2">III - Exercido em atividades sob condições especiais que prejudiquem a saúde ou a integridade física:</td><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+<tr><td>DE ___/___/_____ A ___/___/_____</td><td></td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3"> 			<p>OBSERVAÇÕES:</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">OBSERVAÇÕES:</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>___________________________________________</p>  			<p>Assinatura do servidor que lavrou a certidão</p>  			<p>Nome/Cargo/Matrícula</p> 			</td> 			<td> 			<p>_________________________________________</p>  			<p>Assinatura do Dirigente do Órgão</p>  			<p>Nome/Cargo/Matrícula</p> 			</td> 		</tr> 	</tbody> </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do servidor que lavrou a certidão<br>Nome/Cargo/Matrícula | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Assinatura do Dirigente do Órgão<br>Nome/Cargo/Matrícula |
+| --- | --- |

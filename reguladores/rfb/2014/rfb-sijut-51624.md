@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51624/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51624/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51624"
-sha256_texto: "b66338af95741d4b8ef6ef9ef018a4647af79d66409497605ff9d599ad57352f"
+sha256_texto: "791e3c895764391a97d223b56c94d4e4d9cd6fdf75a8888e4509e247ebf2ba02"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 12, de 8 de abril de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** Fica declarada nula a seguinte inscrição no CPF:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO Nº</p>    </td>   </tr>   <tr>    <td>    <p>EVERALDO    CORREIA DO NASCIMENTO</p>    </td>    <td>    <p>108.790.656-30</p>    </td>    <td>    <p>10813.001527/2009-97</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| EVERALDO CORREIA DO NASCIMENTO | 108.790.656-30 | 10813.001527/2009-97 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

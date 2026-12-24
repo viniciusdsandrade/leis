@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59706/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59706/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59706"
-sha256_texto: "b8dde854fd8728694622df294ecf1a620e394833080f5e42169dba09c84908af"
+sha256_texto: "29a842131f71d795294a8cb48f6f1c2ffac9c11b97f649b2470dff520fc3504a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo SRRF01 nº 7, de 23 de dezembro de 2014
@@ -27,11 +27,37 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL, no exercí
 
 **Art. 2º** O regime especial aplica-se, exclusivamente, aos produtos abaixo relacionados, os quais são remetidos com suspensão do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Código/Tipi</p>  			</td>  			<td>  				<p>Alíquota</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Filme  				BOPP Transparente</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Filme  				BOPP Metalizado</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Filme  				BOPP Branco</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Filme  				BOPP Pérola/opaco</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Filme  				BOPP Mate/fosco</p>  			</td>  			<td>  				<p>3920.20.19</p>  			</td>  			<td>  				<p>15%</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Código/Tipi | Alíquota |
+| --- | --- | --- |
+| Filme BOPP Transparente | 3920.20.19 | 15% |
+| Filme BOPP Metalizado | 3920.20.19 | 15% |
+| Filme BOPP Branco | 3920.20.19 | 15% |
+| Filme BOPP Pérola/opaco | 3920.20.19 | 15% |
+| Filme BOPP Mate/fosco | 3920.20.19 | 15% |
 
 **Art. 3º** Os produtos constantes do artigo segundo serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados para a industrialização dos produtos a seguir:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tbody>  			<tr>  				<td>  					<p>Descrição  					do Produto</p>  				</td>  				<td>  					<p>Finalidade</p>  				</td>  				<td>  					<p>Código/Tipí</p>  				</td>  				<td>  					<p>Alíquota</p>  				</td>  			</tr>  		</tbody>  		<tbody>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para Salgadinhos</p>  				</td>  				<td>  					<p>Acondicionamento  					de gêneros Alimentícios</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para Café</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para leite em pó</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para Sachês, condimentos e semelhados</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis Sachês molhos</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para massas secas</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para água mineral</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para refrigerantes, sucos e refrescos</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para suplementos alimentares</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíves para farinhasses em geral</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para medicamentos</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis sachês p/açúcar e adoçantes</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para pirulitos, balas e doces</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis p/frutas desidratadas</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para chocolates</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para cereais</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para biscoitos</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para óleos</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p>15%</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Embalagens  					flexíveis para massas e misturas para bolos, pães  					e assemelhados</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  				<td>  					<p>3921.90.90</p>  				</td>  				<td>  					<p><br>  					</p>  				</td>  			</tr>  		</tbody>  	</table>
+| Descrição do Produto | Finalidade | Código/Tipí | Alíquota |
+| --- | --- | --- | --- |
+| Embalagens flexíveis para Salgadinhos | Acondicionamento de gêneros Alimentícios | 3921.90.90 | 15% |
+| Embalagens flexíveis para Café |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para leite em pó |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para Sachês, condimentos e semelhados |  | 3921.90.90 | 15% |
+| Embalagens flexíveis Sachês molhos |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para massas secas |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para água mineral |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para refrigerantes, sucos e refrescos |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para suplementos alimentares |  | 3921.90.90 | 15% |
+| Embalagens flexíves para farinhasses em geral |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para medicamentos |  | 3921.90.90 | 15% |
+| Embalagens flexíveis sachês p/açúcar e adoçantes |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para pirulitos, balas e doces |  | 3921.90.90 | 15% |
+| Embalagens flexíveis p/frutas desidratadas |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para chocolates |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para cereais |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para biscoitos |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para óleos |  | 3921.90.90 | 15% |
+| Embalagens flexíveis para massas e misturas para bolos, pães e assemelhados |  | 3921.90.90 |  |
 
 **Art. 4º** Este ADE não convalida a classificação fiscal, bem como a correspondente alíquota, dos produtos mencionados nos artigos 2º e 3º.
 

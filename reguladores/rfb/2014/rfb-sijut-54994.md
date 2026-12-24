@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54994/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54994/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54994"
-sha256_texto: "b15347905066ef1eaedfdb26b80ade8ee2f67053ae3688330060967a4ad0126f"
+sha256_texto: "85dcffc0e91f93bb32542198e9d87053c83f769bbdd4e9e487dc2482954829df"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/BAU nº 83, de 7 de agosto de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BAURU/SP, tendo em vista a competênc
 
 **Art. 1°** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 2º, § 4º e art. 5º, inciso II da Lei nº 9.964, de 10 de abril de 2000, inadimplência em razão de pagamento de valores irrisórios a título de prestação mensal, de acordo com o entendimento disposto no Parecer PGFN/CDA nº 1.206/2013, as pessoas jurídicas relacionadas no quadro abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.440.937/0001-04  			  			</p>  		</td>  		<td>  			<p>CARLOS  			APARECIDO RUBBO - ME   			</p>  		</td>  		<td>  			<p>13827.720500/2014-01</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 48.440.937/0001-04 | CARLOS APARECIDO RUBBO - ME | 13827.720500/2014-01 |
 
 **Art. 2°** Esta Portaria entra em vigor na data de sua publicação.
 

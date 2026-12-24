@@ -25,21 +25,29 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO (SEI) Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>60314.000249/2019-21</p></td>      <td rowspan="1" colspan="1"><p>LACE SERVIÇOS DE ENGENHARIA E REPRESENTAÇÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>22.483.795/0001-79</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PROCESSO (SEI) Nº | NOME EMPRESARIAL | CNPJ |
+| --- | --- | --- | --- |
+| 1. | 60314.000249/2019-21 | LACE SERVIÇOS DE ENGENHARIA E REPRESENTAÇÃO LTDA | 22.483.795/0001-79 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO (SEI) Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>60314.000249/2019-21</p></td>      <td rowspan="1" colspan="1"><p>OCELLOTT ENGENHARIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>22.483.795/0001-79</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PROCESSO (SEI) Nº | NOME EMPRESARIAL | CNPJ |
+| --- | --- | --- | --- |
+| 1. | 60314.000249/2019-21 | OCELLOTT ENGENHARIA LTDA | 22.483.795/0001-79 |
 
 **Art. 2º** Alterar a Portaria nº 2.666/GM-MD, de 7 de agosto de 2020, publicada no Diário Oficial da União nº 154, de 12 de agosto de 2020, seção 1, página 17, conforme tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO (SEI) Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>SAAB AERONÁUTICA MONTAGENS S.A</p></td>      <td rowspan="1" colspan="1"><p>23.100.444/0001-02</p></td>      <td rowspan="1" colspan="1"><p>60314.000120/2020-57</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | NOME EMPRESARIAL | CNPJ | PROCESSO (SEI) Nº |
+| --- | --- | --- | --- |
+| 5. | SAAB AERONÁUTICA MONTAGENS S.A | 23.100.444/0001-02 | 60314.000120/2020-57 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO (SEI) Nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5.</p></td>      <td rowspan="1" colspan="1"><p>SAAB BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>23.100.444/0001-02</p></td>      <td rowspan="1" colspan="1"><p>60314.000120/2020-57</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | NOME EMPRESARIAL | CNPJ | PROCESSO (SEI) Nº |
+| --- | --- | --- | --- |
+| 5. | SAAB BRASIL LTDA | 23.100.444/0001-02 | 60314.000120/2020-57 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

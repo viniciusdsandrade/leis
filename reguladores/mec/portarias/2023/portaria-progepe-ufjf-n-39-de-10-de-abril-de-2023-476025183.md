@@ -27,7 +27,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 18: Departamento de Fisiologia - Processo nº 23071.903705/2023-47 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIZIA TREVIZANI</p></td>      <td rowspan="1" colspan="1"><p>7,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LAÍS LOPARDI LEAL</p></td>      <td rowspan="1" colspan="1"><p>6,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>AYSLAN BARRA</p></td>      <td rowspan="1" colspan="1"><p>6,66</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIZIA TREVIZANI | 7,51 |
+| 2º | LAÍS LOPARDI LEAL | 6,78 |
+| 3º | AYSLAN BARRA | 6,66 |
 
 2 - Edital nº 36/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +39,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 2.1.1 - Seleção nº 27: Departamento Materno Infantil - Processo nº 23071.906223/2023-49 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LINAVE VIEIRA CAMPOS ROSSITER</p></td>      <td rowspan="1" colspan="1"><p>6,11</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LINAVE VIEIRA CAMPOS ROSSITER | 6,11 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

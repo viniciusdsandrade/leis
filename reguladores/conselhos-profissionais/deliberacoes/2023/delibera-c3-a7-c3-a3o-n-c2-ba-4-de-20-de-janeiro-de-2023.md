@@ -43,7 +43,22 @@ CONSIDERANDO as disposições da Lei Complementar nº 174, de 25 de maio de 2015
 
 **Artigo 4º** - O valor da diária paga pelo Conselho Regional de Farmácia do Estado do Maranhão seguirá o disposto nos incisos seguintes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE DESTINO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA DIÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor e Conselheiro</p></td>      <td rowspan="1" colspan="1"><p>No Estado (MA)</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor e Conselheiro</p></td>      <td rowspan="1" colspan="1"><p>Outro Estado</p></td>      <td rowspan="1" colspan="1"><p>R$550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Farmacêutico Fiscal</p></td>      <td rowspan="1" colspan="1"><p>No Estado (MA)</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Farmacêutico Fiscal</p></td>      <td rowspan="1" colspan="1"><p>Outro Estado</p></td>      <td rowspan="1" colspan="1"><p>R$550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor e Procurador</p></td>      <td rowspan="1" colspan="1"><p>No Estado (MA)</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor e Procurador</p></td>      <td rowspan="1" colspan="1"><p>Outro Estado</p></td>      <td rowspan="1" colspan="1"><p>R$550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor</p></td>      <td rowspan="1" colspan="1"><p>No Estado (MA)</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor</p></td>      <td rowspan="1" colspan="1"><p>Outro Estado</p></td>      <td rowspan="1" colspan="1"><p>R$550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Membro de Comissão</p></td>      <td rowspan="1" colspan="1"><p>No Estado (MA)</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Membro de Comissão</p></td>      <td rowspan="1" colspan="1"><p>Outro Estado</p></td>      <td rowspan="1" colspan="1"><p>R$550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegado Honorário</p></td>      <td rowspan="1" colspan="1"><p>No Estado (MA)</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Delegado Honorário</p></td>      <td rowspan="1" colspan="1"><p>Outro Estado</p></td>      <td rowspan="1" colspan="1"><p>R$550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convidado</p></td>      <td rowspan="1" colspan="1"><p>No Estado (MA)</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Convidado</p></td>      <td rowspan="1" colspan="1"><p>Outro Estado</p></td>      <td rowspan="1" colspan="1"><p>R$550,00</p></td>     </tr>    </tbody>   </table>
+| CARGO | LOCAL DE DESTINO | VALOR DA DIÁRIA |
+| --- | --- | --- |
+| Diretor e Conselheiro | No Estado (MA) | R$350,00 |
+| Diretor e Conselheiro | Outro Estado | R$550,00 |
+| Farmacêutico Fiscal | No Estado (MA) | R$350,00 |
+| Farmacêutico Fiscal | Outro Estado | R$550,00 |
+| Assessor e Procurador | No Estado (MA) | R$350,00 |
+| Assessor e Procurador | Outro Estado | R$550,00 |
+| Servidor | No Estado (MA) | R$350,00 |
+| Servidor | Outro Estado | R$550,00 |
+| Membro de Comissão | No Estado (MA) | R$350,00 |
+| Membro de Comissão | Outro Estado | R$550,00 |
+| Delegado Honorário | No Estado (MA) | R$350,00 |
+| Delegado Honorário | Outro Estado | R$550,00 |
+| Convidado | No Estado (MA) | R$350,00 |
+| Convidado | Outro Estado | R$550,00 |
 
 **§1º** - Quando os beneficiários descritos no inciso II, estiverem acompanhando Diretor ou Conselheiro, receberão diária no mesmo valor da diária de Diretor e Conselheiro.
 

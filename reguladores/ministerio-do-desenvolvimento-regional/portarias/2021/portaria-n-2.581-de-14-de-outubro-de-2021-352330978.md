@@ -43,4 +43,6 @@ ROGÉRIO MARINHO
 
 EMPREENDIMENTO SELECIONADO NO PROCESSO SELETIVO - IN MCIDADES N. 22/2018
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município Beneficiado</p></td>      <td rowspan="1" colspan="1"><p>Carta-consulta</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Joinville</p></td>      <td rowspan="1" colspan="1"><p>2521.2.2909/2020-R</p></td>      <td rowspan="1" colspan="1"><p>Companhia Águas de Joinville</p></td>      <td rowspan="1" colspan="1"><p>Esgotamento Sanitário</p></td>      <td rowspan="1" colspan="1"><p>Implantação de Sistema de Esgotamento Sanitário para atender os bairros Boa Vista e Zona Industrial Tupy</p></td>     </tr>    </tbody>   </table>
+| UF | Município Beneficiado | Carta-consulta | Proponente | Modalidade | Empreendimento |
+| --- | --- | --- | --- | --- | --- |
+| SC | Joinville | 2521.2.2909/2020-R | Companhia Águas de Joinville | Esgotamento Sanitário | Implantação de Sistema de Esgotamento Sanitário para atender os bairros Boa Vista e Zona Industrial Tupy |

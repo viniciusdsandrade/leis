@@ -29,12 +29,25 @@ EROS SILVA SPALLA
 
 Área de Estudo/Disciplina: FÍSICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Milton Lopes de Lana Junior</p></td>      <td rowspan="1" colspan="1"><p>90,00</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Wither Favalessa dos Santos</p></td>      <td rowspan="1" colspan="1"><p>79,70</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Adalberto Deybe Varizi</p></td>      <td rowspan="1" colspan="1"><p>77,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Anderson dos Santos. Paschoa</p></td>      <td rowspan="1" colspan="1"><p>71,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Ramon Sousa da Silva</p></td>      <td rowspan="1" colspan="1"><p>71,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Pierre Marie Antoine Leite Nazé</p></td>      <td rowspan="1" colspan="1"><p>70,90</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 11 | Milton Lopes de Lana Junior | 90,00 | 1° |
+| 10 | Wither Favalessa dos Santos | 79,70 | 2º |
+| 16 | Adalberto Deybe Varizi | 77,20 | 3º |
+| 23 | Anderson dos Santos. Paschoa | 71,80 | 4º |
+| 18 | Ramon Sousa da Silva | 71,00 | 5º |
+| 02 | Pierre Marie Antoine Leite Nazé | 70,90 | 6º |
 
 Área de Estudo/Disciplina: INFORMÁTICA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Matheus Furlani Carretta</p></td>      <td rowspan="1" colspan="1"><p>76,00</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Helba Cirino de Souza Barbosa</p></td>      <td rowspan="1" colspan="1"><p>71,20</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 21 | Matheus Furlani Carretta | 76,00 | 1° |
+| 08 | Helba Cirino de Souza Barbosa | 71,20 | 2° |
 
 Área de Estudo/Disciplina: PORTUGUÊS/INGLÊS - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Cristianne Cardoso Pestana</p></td>      <td rowspan="1" colspan="1"><p>77,40</p></td>      <td rowspan="1" colspan="1"><p>1°</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Caroline Tedesco Santos Passos</p></td>      <td rowspan="1" colspan="1"><p>68,80</p></td>      <td rowspan="1" colspan="1"><p>2°</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Candidato | Nota Final | Classificação |
+| --- | --- | --- | --- |
+| 09 | Cristianne Cardoso Pestana | 77,40 | 1° |
+| 01 | Caroline Tedesco Santos Passos | 68,80 | 2° |

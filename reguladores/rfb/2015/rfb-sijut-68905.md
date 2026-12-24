@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68905/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68905/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68905"
-sha256_texto: "39428ee89c66df44445ef2558a942ef630db229392dc3c281d3290484d1d5653"
+sha256_texto: "f3a6c244e61e0a63126bbba96141334b09fae3f143dcbaa54f9e9164feb55487"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 1488, de 27 de outubro de 2015
@@ -39,7 +39,24 @@ SIGLAS DAS UNIDADES DESCENTRALIZADAS
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Superintendência  			Regional da Receita Federal do Brasil da 3ª RF</p>  		</td>  		<td>  			<p>SRRF03</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>DRF  			– Fortaleza (CE)</p>  		</td>  		<td>  			<p>DRF/FOR</p>  		</td>  	</tr>  	<tr>  		<td rowspan="9">  			<p> </p>  		</td>  		<td>  			<p>ARF  			– Aracati (CE)   			</p>  		</td>  		<td>  			<p>ARF/ATI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Baturité (CE)   			</p>  		</td>  		<td>  			<p>ARF/BTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Caucaia (CE)   			</p>  		</td>  		<td>  			<p>ARF/CAU</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Itapipoca (CE)   			</p>  		</td>  		<td>  			<p>ARF/IPC</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Horizonte (CE)   			</p>  		</td>  		<td>  			<p>ARF/HOR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Maranguape (CE)   			</p>  		</td>  		<td>  			<p>ARF/MAR</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Quixadá (CE)   			</p>  		</td>  		<td>  			<p>ARF/QUI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Quixeramobim (CE)   			</p>  		</td>  		<td>  			<p>ARF/QBM</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ARF  			– Russas (CE)   			</p>  		</td>  		<td>  			<p>ARF/RUS</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>DRF  			- Juazeiro do Norte (CE)</p>  		</td>  		<td>  			<p>DRF/JNE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>ARF  			– Brejo Santo (CE)</p>  		</td>  		<td>  			<p>ARF/BSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>ARF  			– Crato (CE)   			</p>  		</td>  		<td>  			<p>ARF/CTO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>ARF  			– Icó (CE)   			</p>  		</td>  		<td>  			<p>ARF/ICO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>ARF  			– Iguatu (CE)   			</p>  		</td>  		<td>  			<p>ARF/IGU</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Superintendência Regional da Receita Federal do Brasil da 3ª RF</td><td>SRRF03</td></tr>
+<tr><td colspan="2">DRF – Fortaleza (CE)</td><td>DRF/FOR</td></tr>
+<tr><td rowspan="9"></td><td>ARF – Aracati (CE)</td><td>ARF/ATI</td></tr>
+<tr><td>ARF – Baturité (CE)</td><td>ARF/BTE</td></tr>
+<tr><td>ARF – Caucaia (CE)</td><td>ARF/CAU</td></tr>
+<tr><td>ARF – Itapipoca (CE)</td><td>ARF/IPC</td></tr>
+<tr><td>ARF – Horizonte (CE)</td><td>ARF/HOR</td></tr>
+<tr><td>ARF – Maranguape (CE)</td><td>ARF/MAR</td></tr>
+<tr><td>ARF – Quixadá (CE)</td><td>ARF/QUI</td></tr>
+<tr><td>ARF – Quixeramobim (CE)</td><td>ARF/QBM</td></tr>
+<tr><td>ARF – Russas (CE)</td><td>ARF/RUS</td></tr>
+<tr><td colspan="2">DRF - Juazeiro do Norte (CE)</td><td>DRF/JNE</td></tr>
+<tr><td></td><td>ARF – Brejo Santo (CE)</td><td>ARF/BSO</td></tr>
+<tr><td></td><td>ARF – Crato (CE)</td><td>ARF/CTO</td></tr>
+<tr><td></td><td>ARF – Icó (CE)</td><td>ARF/ICO</td></tr>
+<tr><td></td><td>ARF – Iguatu (CE)</td><td>ARF/IGU</td></tr>
+</table>
 
 Art. 2~~º~~. Esta Portaria entra em vigor na data de sua publicação.
 

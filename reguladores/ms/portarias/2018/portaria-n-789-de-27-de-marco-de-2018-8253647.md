@@ -31,7 +31,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde abaixo relacionado como Unidade de Assistência de Alta Complexidade em Neurocirurgia, código da fase 1601, para realizar procedimentos nos seguintes códigos de serviço/classificação - 105/001, 105/002 e 105/003:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO</p></td></tr><tr><td><p>85.131.993/0001-93</p></td><td><p>2379333</p></td><td><p>HOSPITAL SÃO VICENTE DE PAULO-ASSOCIAÇÃO CARIDADE SÃO VICENTE DE PAULO</p></td></tr></table>
+| CNPJ | CNES | ESTABELECIMENTO |
+| --- | --- | --- |
+| 85.131.993/0001-93 | 2379333 | HOSPITAL SÃO VICENTE DE PAULO-ASSOCIAÇÃO CARIDADE SÃO VICENTE DE PAULO |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 779.922,00 (setecentos e setenta e nove mil, novecentos e vinte e dois reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar-MAC do Estado de Santa Catarina.
 

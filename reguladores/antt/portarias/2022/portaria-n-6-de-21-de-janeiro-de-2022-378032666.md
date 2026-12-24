@@ -27,4 +27,18 @@ GILSON GONÇALVES DE MATOS
 
 ## ANEXO I
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="3"><p><strong>Quadro 1:</strong>Relação de trechos onde haverá implantação de rede de fibra óptica ao longo da faixa de domínio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Linha</strong></p></td>      <td rowspan="1" colspan="2"><p>Área de implantação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Estação inicial</p></td>      <td rowspan="1" colspan="1"><p>Estação final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boa Vista Nova - Casa Branca</p></td>      <td rowspan="1" colspan="1"><p>Boa Vista Nova (ZBL)</p></td>      <td rowspan="1" colspan="1"><p>Casa Branca (ZCB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Caldas</p></td>      <td rowspan="1" colspan="1"><p>Aguaí (ZAI)</p></td>      <td rowspan="1" colspan="1"><p>Bauxita (ZBA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Casa Branca - Uberaba</p></td>      <td rowspan="1" colspan="1"><p>Casa Branca (ZCB)</p></td>      <td rowspan="1" colspan="1"><p>Uberaba (ZUB)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Uberaba - Araguari</p></td>      <td rowspan="1" colspan="1"><p>Uberaba (ZUB)</p></td>      <td rowspan="1" colspan="1"><p>Araguari (EAU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Araguari - Roncador Novo</p></td>      <td rowspan="1" colspan="1"><p>Araguari (EAU)</p></td>      <td rowspan="1" colspan="1"><p>Roncador Novo (EPZ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiandira - Posto Eyc</p></td>      <td rowspan="1" colspan="1"><p>Goiandira (EGN)</p></td>      <td rowspan="1" colspan="1"><p>Catalão (ELC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha Catalão - Adm</p></td>      <td rowspan="1" colspan="1"><p>Catalão (ELC)</p></td>      <td rowspan="1" colspan="1"><p>Adm (EAE)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roncador Novo - Brasília</p></td>      <td rowspan="1" colspan="1"><p>Roncador Novo (EPZ)</p></td>      <td rowspan="1" colspan="1"><p>Brasília (EBZ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roncador Novo - Moinho Goiás</p></td>      <td rowspan="1" colspan="1"><p>Roncador Novo (EPZ)</p></td>      <td rowspan="1" colspan="1"><p>Estação Pool (EOO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Anápolis</p></td>      <td rowspan="1" colspan="1"><p>Leopoldo Bulhões (ELB)</p></td>      <td rowspan="1" colspan="1"><p>General Curado (EGA)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="3"><strong>Quadro 1:</strong>Relação de trechos onde haverá implantação de rede de fibra óptica ao longo da faixa de domínio</td></tr>
+<tr><td><strong>Linha</strong></td><td colspan="2">Área de implantação</td></tr>
+<tr><td></td><td>Estação inicial</td><td>Estação final</td></tr>
+<tr><td>Boa Vista Nova - Casa Branca</td><td>Boa Vista Nova (ZBL)</td><td>Casa Branca (ZCB)</td></tr>
+<tr><td>Ramal de Caldas</td><td>Aguaí (ZAI)</td><td>Bauxita (ZBA)</td></tr>
+<tr><td>Casa Branca - Uberaba</td><td>Casa Branca (ZCB)</td><td>Uberaba (ZUB)</td></tr>
+<tr><td>Uberaba - Araguari</td><td>Uberaba (ZUB)</td><td>Araguari (EAU)</td></tr>
+<tr><td>Araguari - Roncador Novo</td><td>Araguari (EAU)</td><td>Roncador Novo (EPZ)</td></tr>
+<tr><td>Goiandira - Posto Eyc</td><td>Goiandira (EGN)</td><td>Catalão (ELC)</td></tr>
+<tr><td>Linha Catalão - Adm</td><td>Catalão (ELC)</td><td>Adm (EAE)</td></tr>
+<tr><td>Roncador Novo - Brasília</td><td>Roncador Novo (EPZ)</td><td>Brasília (EBZ)</td></tr>
+<tr><td>Roncador Novo - Moinho Goiás</td><td>Roncador Novo (EPZ)</td><td>Estação Pool (EOO)</td></tr>
+<tr><td>Ramal de Anápolis</td><td>Leopoldo Bulhões (ELB)</td><td>General Curado (EGA)</td></tr>
+</table>

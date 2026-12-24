@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2987/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2987/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2987"
-sha256_texto: "926fd7855562cb84a921584dd6ec13b14ca44719dc54c2e5f2251f7149f841fd"
+sha256_texto: "0a753a378be00cb88955f822e5da622b72f45ac2f465f30e7350ac0ca964f0f3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 179, de 7 de dezembro de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 9, 10, 13, 14, 15 e
 
 DIA Cr$ 09/12/93 148,43 10/12/93 150,42 13/12/93 152,44 14/12/93 154,48 15/12/93 156,55 16/12/93 158,65
 
-<table>        <tbody>          <tr>            <td>                                  DIA                   Cr$                               09/12/93                148,43                               10/12/93                150,42                               13/12/93                152,44                               14/12/93                154,48                               15/12/93                156,55                               16/12/93                158,65            </td>          </tr>        </tbody>      </table>
+DIA Cr$ 09/12/93 148,43 10/12/93 150,42 13/12/93 152,44 14/12/93 154,48 15/12/93 156,55 16/12/93 158,65
 
 OSIRIS DE AZEVEDO LOPES FILHO

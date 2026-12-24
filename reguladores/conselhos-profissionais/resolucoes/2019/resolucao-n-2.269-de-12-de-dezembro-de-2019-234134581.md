@@ -53,126 +53,361 @@ ANEXO 1ª REFORMULAÇÃO ORÇAMENTÁRIA
 
 CONSELHO REGIONAL DE MEDICINA DO DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>14.549.585,00</p></td><td><p>15.901.515,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>600.000,00</p></td><td><p>600.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>15.149.585,00</p></td><td><p>16.501.515,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>14.549.585,00</p></td><td><p>15.901.515,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>600.000,00</p></td><td><p>600.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>15.149.585,00</p></td><td><p>16.501.515,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 14.549.585,00 | 15.901.515,00 |
+| Receitas de capital | 600.000,00 | 600.000,00 |
+| Total de receitas | 15.149.585,00 | 16.501.515,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 14.549.585,00 | 15.901.515,00 |
+| Despesas de capital | 600.000,00 | 600.000,00 |
+| Total das despesas | 15.149.585,00 | 16.501.515,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>11.694.000,00</p></td><td><p>12.123.384,56</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>11.694.000,00</p></td><td><p>12.123.384,56</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>11.524.000,00</p></td><td><p>11.948.384,56</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>170.000,00</p></td><td><p>175.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>11.694.000,00</p></td><td><p>12.123.384,56</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 11.694.000,00 | 12.123.384,56 |
+| Receitas de capital | 0,00 | 0,00 |
+| Total de receitas | 11.694.000,00 | 12.123.384,56 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 11.524.000,00 | 11.948.384,56 |
+| Despesas de capital | 170.000,00 | 175.000,00 |
+| Total das despesas | 11.694.000,00 | 12.123.384,56 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>46.702.422,50</p></td><td><p>46.702.422,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>8.031.331,64</p></td><td><p>8.031.331,64</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>54.733.754,14</p></td><td><p>54.733.754,14</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>51.856.954,14</p></td><td><p>52.740.954,14</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>2.876.800,00</p></td><td><p>1.992.800,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>54.733.754,14</p></td><td><p>54.733.754,14</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 46.702.422,50 | 46.702.422,50 |
+| Receitas de capital | 8.031.331,64 | 8.031.331,64 |
+| Total de receitas | 54.733.754,14 | 54.733.754,14 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 51.856.954,14 | 52.740.954,14 |
+| Despesas de capital | 2.876.800,00 | 1.992.800,00 |
+| Total das despesas | 54.733.754,14 | 54.733.754,14 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>7.032.713,55</p></td><td><p>8.665.075,77</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>227.286,45</p></td><td><p>816.924,23</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>7.260.000,00</p></td><td><p>9.482.000,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>7.095.000,00</p></td><td><p>9.317.000,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>165.000,00</p></td><td><p>165.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>7.260.000,00</p></td><td><p>9.482.000,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 7.032.713,55 | 8.665.075,77 |
+| Receitas de capital | 227.286,45 | 816.924,23 |
+| Total de receitas | 7.260.000,00 | 9.482.000,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 7.095.000,00 | 9.317.000,00 |
+| Despesas de capital | 165.000,00 | 165.000,00 |
+| Total das despesas | 7.260.000,00 | 9.482.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DA PARAÍBA
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>6.076.168,00</p></td><td><p>6.912.119,52</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>15.000,00</p></td><td><p>15.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>6.091.168,00</p></td><td><p>6.927.119,52</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>5.816.665,00</p></td><td><p>6.752.616,52</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>274.503,00</p></td><td><p>174.503,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>6.091.168,00</p></td><td><p>6.927.119,52</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 6.076.168,00 | 6.912.119,52 |
+| Receitas de capital | 15.000,00 | 15.000,00 |
+| Total de receitas | 6.091.168,00 | 6.927.119,52 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 5.816.665,00 | 6.752.616,52 |
+| Despesas de capital | 274.503,00 | 174.503,00 |
+| Total das despesas | 6.091.168,00 | 6.927.119,52 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PARANÁ
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>27.650.000,00</p></td><td><p>30.493.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>1.422.800,00</p></td><td><p>1.422.800,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>29.072.800,00</p></td><td><p>31.915.800,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>28.828.900,00</p></td><td><p>31.671.900,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>243.900,00</p></td><td><p>243.900,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>29.072.800,00</p></td><td><p>31.915.800,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 27.650.000,00 | 30.493.000,00 |
+| Receitas de capital | 1.422.800,00 | 1.422.800,00 |
+| Total de receitas | 29.072.800,00 | 31.915.800,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 28.828.900,00 | 31.671.900,00 |
+| Despesas de capital | 243.900,00 | 243.900,00 |
+| Total das despesas | 29.072.800,00 | 31.915.800,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>61.104.195,00</p></td><td><p>63.825.195,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>0,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>61.104.195,00</p></td><td><p>63.825.195,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>60.330.755,00</p></td><td><p>63.051.755,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>773.440,00</p></td><td><p>773.440,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>61.104.195,00</p></td><td><p>63.825.195,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 61.104.195,00 | 63.825.195,00 |
+| Receitas de Capital | 0,00 | 0,00 |
+| Total de receitas | 61.104.195,00 | 63.825.195,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 60.330.755,00 | 63.051.755,00 |
+| Despesas de capital | 773.440,00 | 773.440,00 |
+| Total das despesas | 61.104.195,00 | 63.825.195,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>17.761.600,00</p></td><td><p>17.761.600,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>601.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>17.761.600,00</p></td><td><p>18.362.600,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>17.445.600,00</p></td><td><p>18.094.653,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>316.000,00</p></td><td><p>267.947,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>17.761.600,00</p></td><td><p>18.362.600,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 17.761.600,00 | 17.761.600,00 |
+| Receitas de Capital | 0,00 | 601.000,00 |
+| Total de receitas | 17.761.600,00 | 18.362.600,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 17.445.600,00 | 18.094.653,00 |
+| Despesas de capital | 316.000,00 | 267.947,00 |
+| Total das despesas | 17.761.600,00 | 18.362.600,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>162.645.000,00</p></td><td><p>162.645.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>500.000,00</p></td><td><p>20.978.270,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>163.145.000,00</p></td><td><p>183.623.270,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>157.198.100,00</p></td><td><p>163.509.710,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>4.486.900,00</p></td><td><p>18.653.560,00</p></td></tr><tr><td><p>Reserva de Contingência</p></td><td><p>1.460.000,00</p></td><td><p>1.460.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>163.145.000,00</p></td><td><p>183.623.270,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 162.645.000,00 | 162.645.000,00 |
+| Receitas de capital | 500.000,00 | 20.978.270,00 |
+| Total de receitas | 163.145.000,00 | 183.623.270,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 157.198.100,00 | 163.509.710,00 |
+| Despesas de capital | 4.486.900,00 | 18.653.560,00 |
+| Reserva de Contingência | 1.460.000,00 | 1.460.000,00 |
+| Total das despesas | 163.145.000,00 | 183.623.270,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SERGIPE
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>4.263.602,50</p></td><td><p>4.263.602,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>30.000,00</p></td><td><p>1.896.725,06</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>4.293.602,50</p></td><td><p>6.160.327,56</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>4.106.510,00</p></td><td><p>4.106.510,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>187.092,50</p></td><td><p>2.053.817,56</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>4.293.602,50</p></td><td><p>6.160.327,56</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 4.263.602,50 | 4.263.602,50 |
+| Receitas de capital | 30.000,00 | 1.896.725,06 |
+| Total de receitas | 4.293.602,50 | 6.160.327,56 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 4.106.510,00 | 4.106.510,00 |
+| Despesas de capital | 187.092,50 | 2.053.817,56 |
+| Total das despesas | 4.293.602,50 | 6.160.327,56 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE TOCANTINS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>4.061.417,50</p></td><td><p>4.061.417,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>0,00</p></td><td><p>150.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>4.061.417,50</p></td><td><p>4.211.417,50</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>3.972.017,50</p></td><td><p>4.061.417,50</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>89.400,00</p></td><td><p>150.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>4.061.417,50</p></td><td><p>4.211.417,50</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 4.061.417,50 | 4.061.417,50 |
+| Receitas de capital | 0,00 | 150.000,00 |
+| Total de receitas | 4.061.417,50 | 4.211.417,50 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 3.972.017,50 | 4.061.417,50 |
+| Despesas de capital | 89.400,00 | 150.000,00 |
+| Total das despesas | 4.061.417,50 | 4.211.417,50 |
 
 2ª REFORMULAÇÃO ORÇAMENTÁRIA
 
 CONSELHO REGIONAL DE MEDICINA DO DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>15.901.515,00</p></td><td><p>16.356.515,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>600.000,00</p></td><td><p>600.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>16.501.515,00</p></td><td><p>16.956.515,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>15.901.515,00</p></td><td><p>16.356.515,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>600.000,00</p></td><td><p>600.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>16.501.515,00</p></td><td><p>16.956.515,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 15.901.515,00 | 16.356.515,00 |
+| Receitas de capital | 600.000,00 | 600.000,00 |
+| Total de receitas | 16.501.515,00 | 16.956.515,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 15.901.515,00 | 16.356.515,00 |
+| Despesas de capital | 600.000,00 | 600.000,00 |
+| Total das despesas | 16.501.515,00 | 16.956.515,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>12.123.384,56</p></td><td><p>12.123.384,56</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>0,00</p></td><td><p>435.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>12.123.384,56</p></td><td><p>12.558.384,56</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>11.948.384,56</p></td><td><p>12.383.384,56</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>175.000,00</p></td><td><p>175.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>12.123.384,56</p></td><td><p>12.558.384,56</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 12.123.384,56 | 12.123.384,56 |
+| Receitas de capital | 0,00 | 435.000,00 |
+| Total de receitas | 12.123.384,56 | 12.558.384,56 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 11.948.384,56 | 12.383.384,56 |
+| Despesas de capital | 175.000,00 | 175.000,00 |
+| Total das despesas | 12.123.384,56 | 12.558.384,56 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>46.702.422,50</p></td><td><p>46.702.422,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>8.031.331,64</p></td><td><p>13.451.250,02</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>54.733.754,14</p></td><td><p>60.153.672,52</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>52.740.954,14</p></td><td><p>58.063.872,52</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>1.992.800,00</p></td><td><p>2.089.800,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>54.733.754,14</p></td><td><p>60.153.672,52</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 46.702.422,50 | 46.702.422,50 |
+| Receitas de capital | 8.031.331,64 | 13.451.250,02 |
+| Total de receitas | 54.733.754,14 | 60.153.672,52 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 52.740.954,14 | 58.063.872,52 |
+| Despesas de capital | 1.992.800,00 | 2.089.800,00 |
+| Total das despesas | 54.733.754,14 | 60.153.672,52 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PARANÁ
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>30.493.000,00</p></td><td><p>30.493.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>1.422.800,00</p></td><td><p>1.422.800,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>31.915.800,00</p></td><td><p>31.915.800,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>31.671.900,00</p></td><td><p>31.546.900,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>243.900,00</p></td><td><p>368.900,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>31.915.800,00</p></td><td><p>31.915.800,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 30.493.000,00 | 30.493.000,00 |
+| Receitas de capital | 1.422.800,00 | 1.422.800,00 |
+| Total de receitas | 31.915.800,00 | 31.915.800,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 31.671.900,00 | 31.546.900,00 |
+| Despesas de capital | 243.900,00 | 368.900,00 |
+| Total das despesas | 31.915.800,00 | 31.915.800,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>17.761.600,00</p></td><td><p>17.761.600,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>601.000,00</p></td><td><p>601.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>18.362.600,00</p></td><td><p>18.362.600,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>18.094.653,00</p></td><td><p>18.069.653,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>267.947,00</p></td><td><p>292.947,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>18.362.600,00</p></td><td><p>18.362.600,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 17.761.600,00 | 17.761.600,00 |
+| Receitas de capital | 601.000,00 | 601.000,00 |
+| Total de receitas | 18.362.600,00 | 18.362.600,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 18.094.653,00 | 18.069.653,00 |
+| Despesas de capital | 267.947,00 | 292.947,00 |
+| Total das despesas | 18.362.600,00 | 18.362.600,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>162.645.000,00</p></td><td><p>162.645.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>20.978.270,00</p></td><td><p>22.333.720,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>183.623.270,00</p></td><td><p>184.978.720,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>163.509.710,00</p></td><td><p>163.613.801,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>18.653.560,00</p></td><td><p>19.904.919,00</p></td></tr><tr><td><p>Reserva de Contingência</p></td><td><p>1.460.000,00</p></td><td><p>1.460.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>183.623.270,00</p></td><td><p>184.978.720,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 162.645.000,00 | 162.645.000,00 |
+| Receitas de capital | 20.978.270,00 | 22.333.720,00 |
+| Total de receitas | 183.623.270,00 | 184.978.720,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 163.509.710,00 | 163.613.801,00 |
+| Despesas de capital | 18.653.560,00 | 19.904.919,00 |
+| Reserva de Contingência | 1.460.000,00 | 1.460.000,00 |
+| Total das despesas | 183.623.270,00 | 184.978.720,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SERGIPE
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>4.263.602,50</p></td><td><p>5.021.343,75</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>1.896.725,06</p></td><td><p>1.971.725,06</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>6.160.327,56</p></td><td><p>6.993.068,81</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>4.106.510,00</p></td><td><p>4.764.251,25</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>2.053.817,56</p></td><td><p>2.228.817,56</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>6.160.327,56</p></td><td><p>6.993.068,81</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 4.263.602,50 | 5.021.343,75 |
+| Receitas de capital | 1.896.725,06 | 1.971.725,06 |
+| Total de receitas | 6.160.327,56 | 6.993.068,81 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 4.106.510,00 | 4.764.251,25 |
+| Despesas de capital | 2.053.817,56 | 2.228.817,56 |
+| Total das despesas | 6.160.327,56 | 6.993.068,81 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE TOCANTINS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>4.061.417,50</p></td><td><p>4.211.417,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>150.000,00</p></td><td><p>20.500,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>4.211.417,50</p></td><td><p>4.231.917,50</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>4.061.417,50</p></td><td><p>4.211.417,50</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>150.000,00</p></td><td><p>20.500,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>4.211.417,50</p></td><td><p>4.231.917,50</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 4.061.417,50 | 4.211.417,50 |
+| Receitas de capital | 150.000,00 | 20.500,00 |
+| Total de receitas | 4.211.417,50 | 4.231.917,50 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 4.061.417,50 | 4.211.417,50 |
+| Despesas de capital | 150.000,00 | 20.500,00 |
+| Total das despesas | 4.211.417,50 | 4.231.917,50 |
 
 3ª REFORMULAÇÃO ORÇAMENTÁRIA
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>46.702.422,50</p></td><td><p>46.702.422,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>13.451.250,02</p></td><td><p>14.005.089,69</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>60.153.672,52</p></td><td><p>60.707.512,19</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>58.063.872,52</p></td><td><p>58.617.712,19</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>2.089.800,00</p></td><td><p>2.089.800,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>60.153.672,52</p></td><td><p>60.707.512,19</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 46.702.422,50 | 46.702.422,50 |
+| Receitas de capital | 13.451.250,02 | 14.005.089,69 |
+| Total de receitas | 60.153.672,52 | 60.707.512,19 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 58.063.872,52 | 58.617.712,19 |
+| Despesas de capital | 2.089.800,00 | 2.089.800,00 |
+| Total das despesas | 60.153.672,52 | 60.707.512,19 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>17.761.600,00</p></td><td><p>18.632.200,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>601.000,00</p></td><td><p>601.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>18.362.600,00</p></td><td><p>19.233.200,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>18.069.653,00</p></td><td><p>18.940.253,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>292.947,00</p></td><td><p>292.947,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>18.362.600,00</p></td><td><p>19.233.200,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 17.761.600,00 | 18.632.200,00 |
+| Receitas de capital | 601.000,00 | 601.000,00 |
+| Total de receitas | 18.362.600,00 | 19.233.200,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 18.069.653,00 | 18.940.253,00 |
+| Despesas de capital | 292.947,00 | 292.947,00 |
+| Total das despesas | 18.362.600,00 | 19.233.200,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>162.645.000,00</p></td><td><p>164.667.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>22.333.720,00</p></td><td><p>22.333.720,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>184.978.720,00</p></td><td><p>187.000.720,00</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>163.613.801,00</p></td><td><p>163.430.801,00</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>19.904.919,00</p></td><td><p>20.209.919,00</p></td></tr><tr><td><p>Reserva de Contingência</p></td><td><p>1.460.000,00</p></td><td><p>3.360.000,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>184.978.720,00</p></td><td><p>187.000.720,00</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 162.645.000,00 | 164.667.000,00 |
+| Receitas de capital | 22.333.720,00 | 22.333.720,00 |
+| Total de receitas | 184.978.720,00 | 187.000.720,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 163.613.801,00 | 163.430.801,00 |
+| Despesas de capital | 19.904.919,00 | 20.209.919,00 |
+| Reserva de Contingência | 1.460.000,00 | 3.360.000,00 |
+| Total das despesas | 184.978.720,00 | 187.000.720,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO TOCANTINS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>4.211.417,50</p></td><td><p>3.972.017,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>20.500,00</p></td><td><p>259.900,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>4.231.917,50</p></td><td><p>4.231.917,50</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>4.211.417,50</p></td><td><p>3.912.017,50</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>20.500,00</p></td><td><p>319.900,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>4.231.917,50</p></td><td><p>4.231.917,50</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 4.211.417,50 | 3.972.017,50 |
+| Receitas de capital | 20.500,00 | 259.900,00 |
+| Total de receitas | 4.231.917,50 | 4.231.917,50 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 4.211.417,50 | 3.912.017,50 |
+| Despesas de capital | 20.500,00 | 319.900,00 |
+| Total das despesas | 4.231.917,50 | 4.231.917,50 |
 
 4ª REFORMULAÇÃO ORÇAMENTÁRIA
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>46.702.422,50</p></td><td><p>46.702.422,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>14.005.089,69</p></td><td><p>15.158.872,29</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>60.707.512,19</p></td><td><p>61.861.294,79</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>58.617.712,19</p></td><td><p>59.771.494,79</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>2.089.800,00</p></td><td><p>2.089.800,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>60.707.512,19</p></td><td><p>61.861.294,79</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 46.702.422,50 | 46.702.422,50 |
+| Receitas de capital | 14.005.089,69 | 15.158.872,29 |
+| Total de receitas | 60.707.512,19 | 61.861.294,79 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 58.617.712,19 | 59.771.494,79 |
+| Despesas de capital | 2.089.800,00 | 2.089.800,00 |
+| Total das despesas | 60.707.512,19 | 61.861.294,79 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO TOCANTINS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>3.972.017,50</p></td><td><p>4.181.545,96</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>259.900,00</p></td><td><p>150.000,00</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>4.231.917,50</p></td><td><p>4.331.545,96</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>3.912.017,50</p></td><td><p>4.011.645,96</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>319.900,00</p></td><td><p>319.900,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>4.231.917,50</p></td><td><p>4.331.545,96</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 3.972.017,50 | 4.181.545,96 |
+| Receitas de capital | 259.900,00 | 150.000,00 |
+| Total de receitas | 4.231.917,50 | 4.331.545,96 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 3.912.017,50 | 4.011.645,96 |
+| Despesas de capital | 319.900,00 | 319.900,00 |
+| Total das despesas | 4.231.917,50 | 4.331.545,96 |
 
 5ª REFORMULAÇÃO ORÇAMENTÁRIA
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>46.702.422,50</p></td><td><p>46.702.422,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>15.158.872,29</p></td><td><p>15.986.722,52</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>61.861.294,79</p></td><td><p>62.689.145,02</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>59.771.494,79</p></td><td><p>60.599.345,02</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>2.089.800,00</p></td><td><p>2.089.800,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>61.861.294,79</p></td><td><p>62.689.145,02</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 46.702.422,50 | 46.702.422,50 |
+| Receitas de capital | 15.158.872,29 | 15.986.722,52 |
+| Total de receitas | 61.861.294,79 | 62.689.145,02 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 59.771.494,79 | 60.599.345,02 |
+| Despesas de capital | 2.089.800,00 | 2.089.800,00 |
+| Total das despesas | 61.861.294,79 | 62.689.145,02 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO TOCANTINS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>4.181.545,96</p></td><td><p>4.264.625,47</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>150.000,00</p></td><td><p>380.903,85</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>4.331.545,96</p></td><td><p>4.645.529,32</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>4.011.645,96</p></td><td><p>4.325.629,32</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>319.900,00</p></td><td><p>319.900,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>4.331.545,96</p></td><td><p>4.645.529,32</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 4.181.545,96 | 4.264.625,47 |
+| Receitas de capital | 150.000,00 | 380.903,85 |
+| Total de receitas | 4.331.545,96 | 4.645.529,32 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 4.011.645,96 | 4.325.629,32 |
+| Despesas de capital | 319.900,00 | 319.900,00 |
+| Total das despesas | 4.331.545,96 | 4.645.529,32 |
 
 6ª REFORMULAÇÃO ORÇAMENTÁRIA
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>46.702.422,50</p></td><td><p>53.072.422,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>15.986.722,52</p></td><td><p>15.986.722,52</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>62.689.145,02</p></td><td><p>69.059.145,02</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>60.599.345,02</p></td><td><p>66.101.345,32</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>2.089.800,00</p></td><td><p>2.957.800,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>62.689.145,02</p></td><td><p>69.059.145,32</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 46.702.422,50 | 53.072.422,50 |
+| Receitas de capital | 15.986.722,52 | 15.986.722,52 |
+| Total de receitas | 62.689.145,02 | 69.059.145,02 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 60.599.345,02 | 66.101.345,32 |
+| Despesas de capital | 2.089.800,00 | 2.957.800,00 |
+| Total das despesas | 62.689.145,02 | 69.059.145,32 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO TOCANTINS
 
-<table><tr></tr><tr><td><p>Receita</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Receitas correntes</p></td><td><p>4.264.625,47</p></td><td><p>4.799.543,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>380.903,85</p></td><td><p>380.903,85</p></td></tr><tr><td><p>Total de receitas</p></td><td><p>4.645.529,32</p></td><td><p>5.180.447,35</p></td></tr><tr><td><p>Despesas</p></td><td><p>Situação anterior (R$)</p></td><td><p>Situação atual (R$)</p></td></tr><tr><td><p>Despesas correntes</p></td><td><p>4.325.629,32</p></td><td><p>4.860.547,35</p></td></tr><tr><td><p>Despesas de capital</p></td><td><p>319.900,00</p></td><td><p>319.900,00</p></td></tr><tr><td><p>Total das despesas</p></td><td><p>4.645.529,32</p></td><td><p>5.180.447,35</p></td></tr></table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 4.264.625,47 | 4.799.543,50 |
+| Receitas de capital | 380.903,85 | 380.903,85 |
+| Total de receitas | 4.645.529,32 | 5.180.447,35 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 4.325.629,32 | 4.860.547,35 |
+| Despesas de capital | 319.900,00 | 319.900,00 |
+| Total das despesas | 4.645.529,32 | 5.180.447,35 |

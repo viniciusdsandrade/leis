@@ -21,7 +21,9 @@ A SECRETÁRIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a alienação onerosa do domínio útil e constituição de aforamento do bem a seguir discriminado, mediante venda, precedida de licitação, na modalidade concorrência pública eletrônica, nos termos das Leis nos8.666, de 21 de junho de 1993, e Lei 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, no Decreto-Lei nº 9.760, de 05 de setembro de 1946, e nas demais normas aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Natal</p></td>      <td rowspan="1" colspan="1"><p>AV. Governador Silvio Pedroza, S/N - Areia Preta - CEP 59014-100</p></td>      <td rowspan="1" colspan="1"><p>49.438</p></td>      <td rowspan="1" colspan="1"><p>1º Ofício de Registro de Imóveis</p></td>      <td rowspan="1" colspan="1"><p>Terreno murado, sem benfeitorias (domínio útil)</p></td>      <td rowspan="1" colspan="1"><p>548,39 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- |
+| RN | Natal | AV. Governador Silvio Pedroza, S/N - Areia Preta - CEP 59014-100 | 49.438 | 1º Ofício de Registro de Imóveis | Terreno murado, sem benfeitorias (domínio útil) | 548,39 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

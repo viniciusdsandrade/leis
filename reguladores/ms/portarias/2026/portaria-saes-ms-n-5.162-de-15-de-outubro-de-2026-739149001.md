@@ -23,7 +23,9 @@ O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso de suas atribuições
 
 **Art. 1º** Fica habilitado em Regime de Hospital Dia - código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, o estabelecimento a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº LEITOS</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>JUAZEIRO</p></td>      <td rowspan="1" colspan="1"><p>9597573</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO DE OLHOS VALE DO SÃO FRANCISCO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>228222</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO | Nº LEITOS | PROPOSTA SAIPS |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | JUAZEIRO | 9597573 | INSTITUTO DE OLHOS VALE DO SÃO FRANCISCO | MUNICIPAL | 03 | 228222 |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará impacto financeiro ao Estado e/ou Município, conforme dispõe o art. 7º V, 1, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação nº 2, de 28 de setembro de 2017.
 

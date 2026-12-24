@@ -47,4 +47,6 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 CENTROS DE ESPECIALIDADES ODONTOLÓGICAS CREDENCIADOS, POR GESTÃO MUNICIPAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>MUNICIPIO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>IBGE</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CNES</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>TIPO CEO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>GESTÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor mensal</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>SERRA GRANDE</p></td>      <td rowspan="1" colspan="1"><p>251570</p></td>      <td rowspan="1" colspan="1"><p>7764898</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.250,00</p></td>     </tr>    </tbody>   </table>
+| **UF** | **MUNICIPIO** | **IBGE** | **CNES** | **TIPO CEO** | **GESTÃO** | **Valor mensal** |
+| --- | --- | --- | --- | --- | --- | --- |
+| PB | SERRA GRANDE | 251570 | 7764898 | 1 | MUNICIPAL | R$ 8.250,00 |

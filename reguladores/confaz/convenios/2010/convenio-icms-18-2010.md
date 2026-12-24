@@ -31,6 +31,23 @@ C O N V Ê N I O
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>       Item      </p>     </td>     <td>      <p>       DESCRIÇÃO DO PRODUTO      </p>     </td>     <td>      <p>       CLASSIFICAÇÃO NCM/SH      </p>     </td>    </tr><tr><td>      <p>       ...      </p>     </td>     <td>      <p>       ....................................................      </p>     </td>     <td>      <p>               ...............             </p>     </td>    </tr><tr><td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>     <td>      <p>               </p><p></p>           </td>    </tr><tr><td colspan="3">      <p>       IV - MEDICAMENTOS      </p>     </td>    </tr><tr><td>      <p>       ...      </p>     </td>     <td>      <p>       ................................      </p>     </td>     <td>      <p>               ...............        </p><p></p>                  </td>    </tr><tr><td>      <p>       39      </p>     </td>     <td>      <p>       Isotionato de Pentamidina      </p>     </td>     <td>      <p>       3004.90.47      </p>     </td>    </tr><tr><td>      <p>       40      </p>     </td>     <td>      <p>       Tetrahydrobiopterin (BH4)      </p>     </td>     <td>      <p>       3004.90.99      </p>     </td>    </tr><tr><td>      <p>       41      </p>     </td>     <td>      <p>       Miltefosina      </p>     </td>     <td>      <p>       3004.90.95      </p>     </td>    </tr><tr><td>      <p>       42      </p>     </td>     <td>      <p>       Doxiciclina      </p>     </td>     <td>      <p>       3004.20.99      </p>     </td>    </tr><tr><td>      <p>       43      </p>     </td>     <td>      <p>       Pentamidina      </p>     </td>     <td>      <p>       3004.90.47      </p>     </td>    </tr><tr><td>      <p>       44      </p>     </td>     <td>      <p>       Artesunato      </p>     </td>     <td>      <p>       3004.90.59      </p>     </td>    </tr><tr><td>      <p>       ...      </p>     </td>     <td>      <p>       .......................      </p>     </td>     <td>      <p>               ...............             </p>     </td>    </tr><tr><td colspan="3">      <p>       VI - OUTROS      </p>     </td>    </tr><tr><td>      <p>       ...      </p>     </td>     <td>      <p>       ..........      </p>     </td>     <td>      <p>               ...............             </p>     </td>    </tr><tr><td>      <p>       31      </p>     </td>     <td>      <p>       Armadilhas Luminosas      </p>     </td>     <td>      <p>       3926.90.40      </p>     </td>    </tr><tr><td>      <p>       32      </p>     </td>     <td>      <p>       Novaluron      </p>     </td>     <td>      <p>       3808.91.99      </p>     </td>    </tr></table>
+<table>
+<tr><td>Item</td><td>DESCRIÇÃO DO PRODUTO</td><td>CLASSIFICAÇÃO NCM/SH</td></tr>
+<tr><td>...</td><td>....................................................</td><td>...............</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td colspan="3">IV - MEDICAMENTOS</td></tr>
+<tr><td>...</td><td>................................</td><td>...............</td></tr>
+<tr><td>39</td><td>Isotionato de Pentamidina</td><td>3004.90.47</td></tr>
+<tr><td>40</td><td>Tetrahydrobiopterin (BH4)</td><td>3004.90.99</td></tr>
+<tr><td>41</td><td>Miltefosina</td><td>3004.90.95</td></tr>
+<tr><td>42</td><td>Doxiciclina</td><td>3004.20.99</td></tr>
+<tr><td>43</td><td>Pentamidina</td><td>3004.90.47</td></tr>
+<tr><td>44</td><td>Artesunato</td><td>3004.90.59</td></tr>
+<tr><td>...</td><td>.......................</td><td>...............</td></tr>
+<tr><td colspan="3">VI - OUTROS</td></tr>
+<tr><td>...</td><td>..........</td><td>...............</td></tr>
+<tr><td>31</td><td>Armadilhas Luminosas</td><td>3926.90.40</td></tr>
+<tr><td>32</td><td>Novaluron</td><td>3808.91.99</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

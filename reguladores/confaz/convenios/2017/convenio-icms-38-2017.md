@@ -29,7 +29,9 @@ Altera o Convênio ICMS 92/15, que estabelece a sistemática de uniformização 
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6.11</p> </td> <td> <p> 06.006.11</p> </td> <td> <p>2710.19.22</p> </td> <td> <p> Óleo combustível pesado</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 6.11 | 06.006.11 | 2710.19.22 | Óleo combustível pesado |
 
 ”.
 

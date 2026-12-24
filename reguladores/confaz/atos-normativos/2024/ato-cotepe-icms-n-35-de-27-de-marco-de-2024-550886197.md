@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria da Fazenda do Estado da Bahi
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>01.241.994/0004-43</p></td>      <td rowspan="1" colspan="1"><p>049931392</p></td>      <td rowspan="1" colspan="1"><p>TDC DISTRIBUIDORA DE COMBUSTÍVEIS S/A</p></td>      <td rowspan="1" colspan="1"><p>25.03.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>24</td><td>BA</td><td>EAC</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>01.241.994/0004-43</td><td>049931392</td><td>TDC DISTRIBUIDORA DE COMBUSTÍVEIS S/A</td><td>25.03.2024</td></tr>
+</table>
 
 ".
 

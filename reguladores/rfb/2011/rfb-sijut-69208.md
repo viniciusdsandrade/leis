@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69208/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69208/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69208"
-sha256_texto: "f6b2e41e90726148987101c3eaac74c9b0a4924dc42719b6b69644b98ac14b04"
+sha256_texto: "1ec5c8296a8239289b2c3e0d5ef1b74beb17102b21ffc7e1414f3902ce202be7"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SAO nº 105, de 28 de novembro de 2011
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTO ÂNGELO/RS, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, a pedido, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme registrado nos processos administrativos a seguir indicados.
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSOS  			  			</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td rowspan="2">  			<p>97.039.291/0001-63  			  			</p>  		</td>  		<td rowspan="2">  			<p>ENIO  			ALFREDO WROBEL ME   			</p>  		</td>  		<td>  			<p>11030.402035/00-95  			  			</p>  		</td>  		<td rowspan="2">  			<p>23/09/2011  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11030.451832/2001-49  			  			</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>NOME EMPRESARIAL</td><td>PROCESSOS</td><td>DATA DE EFEITO</td></tr>
+<tr><td rowspan="2">97.039.291/0001-63</td><td rowspan="2">ENIO ALFREDO WROBEL ME</td><td>11030.402035/00-95</td><td rowspan="2">23/09/2011</td></tr>
+<tr><td>11030.451832/2001-49</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

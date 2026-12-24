@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Especializada em DRC com Hemodiálise - código 15.04, o estabelecimento de saúde a seguir descrito:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>10869782/004-04</p></td><td><p>2777460</p></td><td><p>HOSP. STO AMARO/STA CASA DE MISERICÓRDIA DO RECIFE - RECIFE/PE</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 10869782/004-04 | 2777460 | HOSP. STO AMARO/STA CASA DE MISERICÓRDIA DO RECIFE - RECIFE/PE |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação - FAEC no montante anual de R$ 12.448.051,32 (doze milhões, quatrocentos e quarenta e oito mil cinquenta e um reais e trinta e dois centavos), ao Estado de Pernambuco, destinado ao custeio da Nefrologia.
 

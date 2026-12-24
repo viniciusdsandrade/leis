@@ -35,4 +35,15 @@ TABELA III
 
 LOCALIDADES OU GUARNIÇÕES SITUADAS EM QUALQUER ÁREA DO TERRITÓRIO NACIONAL, EXCLUÍDAS DA CLASSIFICAÇÃO DE LOCALIDADE OU GUARNIÇÃO ESPECIAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>LOCALIDADES E/OU GUARNIÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>Maceió e Rio Largo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Salvador, Ilhéus, Feira de Santana, Itabuna, Camaçari, Vitória da Conquista e Jequié</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>Brasília e Regiões Administrativas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Goiânia e Anápolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Campo Grande e Jaraguari</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>João Pessoa, Bayeux e Campina Grande</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Recife, Olinda e Jaboatão dos Guararapes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Natal, Parnamirim e São Gonçalo do Amarante, exceto a região definida pelos seguintes limites geográficos:</p><p>Norte - Paralelo 05º 51' 00'' S;</p><p>Sul - Paralelo 05º 53' 15'' S;</p><p>Oeste - Meridiano 035º 16' 57'' W; e</p><p>Leste - Meridiano 035º 15' 36'' W.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>Aracaju</p></td>     </tr>    </tbody>   </table>
+| UF | LOCALIDADES E/OU GUARNIÇÕES |
+| --- | --- |
+| AL | Maceió e Rio Largo |
+| BA | Salvador, Ilhéus, Feira de Santana, Itabuna, Camaçari, Vitória da Conquista e Jequié |
+| CE | Fortaleza |
+| DF | Brasília e Regiões Administrativas |
+| GO | Goiânia e Anápolis |
+| MS | Campo Grande e Jaraguari |
+| PB | João Pessoa, Bayeux e Campina Grande |
+| PE | Recife, Olinda e Jaboatão dos Guararapes |
+| RN | Natal, Parnamirim e São Gonçalo do Amarante, exceto a região definida pelos seguintes limites geográficos:<br>Norte - Paralelo 05º 51' 00'' S;<br>Sul - Paralelo 05º 53' 15'' S;<br>Oeste - Meridiano 035º 16' 57'' W; e<br>Leste - Meridiano 035º 15' 36'' W. |
+| SE | Aracaju |

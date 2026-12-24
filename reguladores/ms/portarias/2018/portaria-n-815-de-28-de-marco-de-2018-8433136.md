@@ -37,7 +37,10 @@ Considerando as documentações apresentadas pelos municípios do Estado de São
 
 **Art. 1º** Ficam habilitados os Serviços Hospitalares de Referência para atenção às pessoas com sofrimento ou transtorno mental e com necessidades de saúde decorrentes do uso de álcool, crack e outras drogas, listados a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>Registro</p></td><td><p>354260</p></td><td><p>5</p></td><td><p>ASSOC DE PROT E ASSIT A MATERNIDADE E A INFANCIA DE REGISTRO</p></td><td><p>2079593</p></td><td><p>Estadual</p></td><td><p>636</p></td><td><p>1812</p></td><td><p>336.606,60</p></td></tr><tr><td><p>SP</p></td><td><p>Igarapava</p></td><td><p>352010</p></td><td><p>10</p></td><td><p>SANTA CASA DE IGARAPAVA</p></td><td><p>2079348</p></td><td><p>Municipal</p></td><td><p>636</p></td><td><p>9563</p></td><td><p>673.213,20</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Registro | 354260 | 5 | ASSOC DE PROT E ASSIT A MATERNIDADE E A INFANCIA DE REGISTRO | 2079593 | Estadual | 636 | 1812 | 336.606,60 |
+| SP | Igarapava | 352010 | 10 | SANTA CASA DE IGARAPAVA | 2079348 | Municipal | 636 | 9563 | 673.213,20 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.009.819,80 (um milhão, nove mil, oitocentos e dezenove reais e oitenta centavos) a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de São Paulo e Município de Igarapava.
 

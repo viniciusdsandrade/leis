@@ -49,8 +49,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>312160</p></td>      <td rowspan="1" colspan="1"><p>DIAMANTINA</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | 312160 | DIAMANTINA | - | MUNICIPAL | CEREST | 82.40 - CEREST REGIONAL |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313950</p></td>      <td rowspan="1" colspan="1"><p>MANHUMIRIM</p></td>      <td rowspan="1" colspan="1"><p>0671320</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST</p></td>      <td rowspan="1" colspan="1"><p>82.40 - CEREST REGIONAL</p></td>      <td rowspan="1" colspan="1"><p>360.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO | VALOR ANUAL<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | 313950 | MANHUMIRIM | 0671320 | MUNICIPAL | CEREST | 82.40 - CEREST REGIONAL | 360.000,00 |

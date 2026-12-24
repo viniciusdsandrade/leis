@@ -23,7 +23,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Sequencial FC</p></td><td><p>Descrição e origem FC</p></td><td><p>Descrição e destino FC</p></td></tr><tr><td><p>1</p></td><td><p>4377</p></td><td><p>FC-01 do Gabinete da Corregedoria - GC</p></td><td><p>FC-01 Coordenadoria de Sistemas e Estatísticas da Primeira Instância- COSIST</p></td></tr></table>
+| Item | Sequencial FC | Descrição e origem FC | Descrição e destino FC |
+| --- | --- | --- | --- |
+| 1 | 4377 | FC-01 do Gabinete da Corregedoria - GC | FC-01 Coordenadoria de Sistemas e Estatísticas da Primeira Instância- COSIST |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

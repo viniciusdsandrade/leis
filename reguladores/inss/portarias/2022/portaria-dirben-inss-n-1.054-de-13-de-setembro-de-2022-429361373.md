@@ -107,14 +107,32 @@ CERTIDÃO ESPECÍFICA DE TEMPO DE CONTRIBUIÇÃO PRESTADO PELO SEGURADO AO
 
 PRÓPRIO ENTE INSTITUIDOR PARA FINS DE COMPENSAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Nº DA CERTIDÃO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>ÓRGÃO EXPEDIDOR:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>NOME DO SERVIDOR:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PIS/PASEP:</p></td>      <td rowspan="1" colspan="1"><p>DATA DE NASCIMENTO:</p></td>      <td rowspan="1" colspan="1"><p>CPF:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADMISSÃO:</p><p></p></td>      <td rowspan="1" colspan="2"><p>CARGO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>FILIAÇÃO: e</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Nº DA CERTIDÃO:</td></tr>
+<tr><td colspan="3">ÓRGÃO EXPEDIDOR:</td></tr>
+<tr><td colspan="2">NOME DO SERVIDOR:</td><td>MATRÍCULA:</td></tr>
+<tr><td>PIS/PASEP:</td><td>DATA DE NASCIMENTO:</td><td>CPF:</td></tr>
+<tr><td>ADMISSÃO:</td><td colspan="2">CARGO:</td></tr>
+<tr><td colspan="3">FILIAÇÃO: e</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO COMPREENDIDO/FILIADO AO RGPS:</p></td>      <td rowspan="1" colspan="1"><p>ANO(S)</p></td>      <td rowspan="1" colspan="1"><p>MÊS(S)</p></td>      <td rowspan="1" colspan="1"><p>DIA(S)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| PERÍODO COMPREENDIDO/FILIADO AO RGPS: | ANO(S) | MÊS(S) | DIA(S) |
+| --- | --- | --- | --- |
+| TOTAL |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DO PROCESSO:</p><p></p></td>      <td rowspan="1" colspan="1"><p>FONTE DE INFORMAÇÃO</p><p>CENTRO DE DIREITOS E REGISTROS</p></td>     </tr>    </tbody>   </table>
+| Nº DO PROCESSO: | FONTE DE INFORMAÇÃO<br>CENTRO DE DIREITOS E REGISTROS |
+| --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CERTIFICO que o(a) interessado(a) conta com o tempo de serviço líquido de _________ dias, correspondendo a ________ ano(s), _________ mês(es), _______ dia(s) de exercício filiado ao Regime Geral de Previdência Social - RGPS, calculado conforme as normas legais do INSS, para fins de Compensação Previdenciária entre o RGPS e os Regimes Próprios de Previdência Social dos Servidores Públicos.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DECLARO que o período certificado foi averbado até 18 de janeiro de 2019 e não foi incluído o tempo de Regime Especial de contribuição em que tinha garantido apenas os benefícios de família, na forma do parágrafo único do art. 3º da Lei nº 3.807, de 26 de agosto de 1960, conforme estabelecido no § 3º do art. 3º do Decreto 10.188, de 20 de dezembro de 2019, sob pena de aplicação das penalidades previstas no art. 299 do Código Penal.</p></td>     </tr>    </tbody>   </table>
+CERTIFICO que o(a) interessado(a) conta com o tempo de serviço líquido de \_\_\_\_\_\_\_\_\_ dias, correspondendo a \_\_\_\_\_\_\_\_ ano(s), \_\_\_\_\_\_\_\_\_ mês(es), \_\_\_\_\_\_\_ dia(s) de exercício filiado ao Regime Geral de Previdência Social - RGPS, calculado conforme as normas legais do INSS, para fins de Compensação Previdenciária entre o RGPS e os Regimes Próprios de Previdência Social dos Servidores Públicos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>OBSERVAÇÕES:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Local e Data</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL PELAS INFORMAÇÕES</p><p>NOME/MATRÍCULA/CARGO:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Carimbo e assinatura do Dirigente</p></td>     </tr>    </tbody>   </table>
+DECLARO que o período certificado foi averbado até 18 de janeiro de 2019 e não foi incluído o tempo de Regime Especial de contribuição em que tinha garantido apenas os benefícios de família, na forma do parágrafo único do art. 3º da Lei nº 3.807, de 26 de agosto de 1960, conforme estabelecido no § 3º do art. 3º do Decreto 10.188, de 20 de dezembro de 2019, sob pena de aplicação das penalidades previstas no art. 299 do Código Penal.
+
+<table>
+<tr></tr>
+<tr><td colspan="2">OBSERVAÇÕES:</td></tr>
+<tr><td colspan="2">Local e Data</td></tr>
+<tr><td>RESPONSÁVEL PELAS INFORMAÇÕES<br>NOME/MATRÍCULA/CARGO:</td><td>Carimbo e assinatura do Dirigente</td></tr>
+</table>
 
 ESTA DECLARAÇÃO NÃO CONTÉM EMENDAS NEM RASURAS

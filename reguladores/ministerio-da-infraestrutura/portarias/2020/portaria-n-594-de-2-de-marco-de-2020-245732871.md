@@ -45,4 +45,18 @@ MARCELLO DA COSTA VIEIRA
 
 Certificação - PPD
 
-<table><tr></tr><tr><td><p>Certificação Ponto de Parada e Descanso - Versão (03/2020)</p></td></tr><tr><td><p>Razão Social / Nome Fantasia</p></td><td><p>CNPJ</p></td><td><p>Município/UF</p></td><td><p>Rodovia</p></td><td><p>km</p></td><td><p>Validade da Certificação</p></td></tr><tr><td><p>POSTO MAGNÓLIA LTDA</p></td><td><p>35.123.447/0014-57</p></td><td><p>TERESINA - PI</p></td><td><p>BR 318</p></td><td><p>0</p></td><td><p>1 ano</p></td></tr><tr><td><p>POSTO MAGNÓLIA 6</p></td><td><p>35.123.447/0006-47</p></td><td><p>AÇAILÂNDIA - MA</p></td><td><p>BR 010</p></td><td><p>1.415</p></td><td><p>1 ano</p></td></tr><tr><td><p>POSTO LIMARQUES</p></td><td><p>11.963.931/0001-01</p></td><td><p>CABROBÓ - PE</p></td><td><p>BR 428</p></td><td><p>10</p></td><td><p>1 ano</p></td></tr><tr><td><p>POSTO MANTRA</p></td><td><p>19.901.933/0001-92</p></td><td><p>CURITIBA - PR</p></td><td><p>BR 376</p></td><td><p>587</p></td><td><p>4 anos</p></td></tr><tr><td><p>REDE DE POSTOS PRESIDENTE - FILIAL MEGA I</p></td><td><p>32.864.795/0009-20</p></td><td><p>NOSSA SENHORA DO SOCORRO - SE</p></td><td><p>BR 101</p></td><td><p>92</p></td><td><p>4 anos</p></td></tr><tr><td><p>POSTO ALVORADA LTDA</p></td><td><p>01.889.905/0001-08</p></td><td><p>GOIATUBA - GO</p></td><td><p>BR 153</p></td><td><p>670</p></td><td><p>1 ano</p></td></tr><tr><td><p>AUTO POSTO M. FRUTAL</p></td><td><p>15.595.376/0001-63</p></td><td><p>FRUTAL - MG</p></td><td><p>BR 153</p></td><td><p>186</p></td><td><p>1 ano</p></td></tr><tr><td><p>AUTO POSTO RODOCHAVES LTDA</p></td><td><p>06.171.272/0001-30</p></td><td><p>ITATIAIUAÇU - MG</p></td><td><p>BR 381</p></td><td><p>547</p></td><td><p>1 ano</p></td></tr><tr><td><p>AUTO POSTO VALE VERDE LTDA</p></td><td><p>02.337.456/0001-77</p></td><td><p>RIO MANSO - MG</p></td><td><p>BR 381</p></td><td><p>547</p></td><td><p>1 ano</p></td></tr><tr><td><p>POSTO SOL DA DUTRA - LTDA</p></td><td><p>06.012.414/0001-17</p></td><td><p>BARRA MANSA - RJ</p></td><td><p>BR 116</p></td><td><p>290</p></td><td><p>1 ano</p></td></tr><tr><td><p>POSTO SOL DA DUTRA - LTDA</p></td><td><p>06.012.414/0002-06</p></td><td><p>PORTO REAL - RJ</p></td><td><p>BR 116</p></td><td><p>296</p></td><td><p>1 ano</p></td></tr><tr><td><p>POSTO SOL DA DUTRA - LTDA</p></td><td><p>06.012.414/0004-60</p></td><td><p>RESENDE - RJ</p></td><td><p>BR116</p></td><td><p>304</p></td><td><p>1 ano</p></td></tr></table>
+| Certificação Ponto de Parada e Descanso - Versão (03/2020) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Razão Social / Nome Fantasia | CNPJ | Município/UF | Rodovia | km | Validade da Certificação |
+| POSTO MAGNÓLIA LTDA | 35.123.447/0014-57 | TERESINA - PI | BR 318 | 0 | 1 ano |
+| POSTO MAGNÓLIA 6 | 35.123.447/0006-47 | AÇAILÂNDIA - MA | BR 010 | 1.415 | 1 ano |
+| POSTO LIMARQUES | 11.963.931/0001-01 | CABROBÓ - PE | BR 428 | 10 | 1 ano |
+| POSTO MANTRA | 19.901.933/0001-92 | CURITIBA - PR | BR 376 | 587 | 4 anos |
+| REDE DE POSTOS PRESIDENTE - FILIAL MEGA I | 32.864.795/0009-20 | NOSSA SENHORA DO SOCORRO - SE | BR 101 | 92 | 4 anos |
+| POSTO ALVORADA LTDA | 01.889.905/0001-08 | GOIATUBA - GO | BR 153 | 670 | 1 ano |
+| AUTO POSTO M. FRUTAL | 15.595.376/0001-63 | FRUTAL - MG | BR 153 | 186 | 1 ano |
+| AUTO POSTO RODOCHAVES LTDA | 06.171.272/0001-30 | ITATIAIUAÇU - MG | BR 381 | 547 | 1 ano |
+| AUTO POSTO VALE VERDE LTDA | 02.337.456/0001-77 | RIO MANSO - MG | BR 381 | 547 | 1 ano |
+| POSTO SOL DA DUTRA - LTDA | 06.012.414/0001-17 | BARRA MANSA - RJ | BR 116 | 290 | 1 ano |
+| POSTO SOL DA DUTRA - LTDA | 06.012.414/0002-06 | PORTO REAL - RJ | BR 116 | 296 | 1 ano |
+| POSTO SOL DA DUTRA - LTDA | 06.012.414/0004-60 | RESENDE - RJ | BR116 | 304 | 1 ano |

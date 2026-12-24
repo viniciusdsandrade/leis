@@ -31,4 +31,11 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>Unidade Federada: ESPÍRITO SANTO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>ES</p></td><td><p>33.000.167/0004-54</p></td><td><p>082.119.36-8</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>2</p></td><td><p>ES</p></td><td><p>33.000.167/0118-12</p></td><td><p>082.472.93-9</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>3</p></td><td><p>ES</p></td><td><p>33.000.167/0114-99</p></td><td><p>082.480.67-2</p></td><td><p>PETROLEO BRASILEIRO S/A - PETROBRAS</p></td></tr><tr><td><p>4</p></td><td><p>ES</p></td><td><p>06.248.349/0004-76</p></td><td><p>082.509.85-9</p></td><td><p>Transportadora Associada de Gás S.A - TAG</p></td></tr><tr><td><p>5</p></td><td><p>ES</p></td><td><p>06.248.349/0031-49</p></td><td><p>082.843.33-3</p></td><td><p>Transportadora Associada de Gás S.A - TAG</p></td></tr></table>
+| Unidade Federada: ESPÍRITO SANTO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | ES | 33.000.167/0004-54 | 082.119.36-8 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 2 | ES | 33.000.167/0118-12 | 082.472.93-9 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 3 | ES | 33.000.167/0114-99 | 082.480.67-2 | PETROLEO BRASILEIRO S/A - PETROBRAS |
+| 4 | ES | 06.248.349/0004-76 | 082.509.85-9 | Transportadora Associada de Gás S.A - TAG |
+| 5 | ES | 06.248.349/0031-49 | 082.843.33-3 | Transportadora Associada de Gás S.A - TAG |

@@ -23,7 +23,11 @@ CONSIDERANDO o que consta dos autos do Processo MDIC/SECEX MDIC/SECEX 52272.0009
 
 **Art. 1°** Aplicar direito**antidumping**provisório, por um prazo de até 6 (seis) meses, às importações brasileiras de chapas de gesso ou de composições à base de gesso revestidas e/ou reforçadas com papel ou cartão, originárias dos Estados Unidos Mexicanos, comumente classificadas no subitem 6809.11.00 da Nomenclatura Comum do Mercosul - NCM, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Provisório (em US$/t)</p></td></tr><tr><td><p>México</p></td><td><p>Panel Rey</p></td><td><p>29,45</p></td></tr><tr><td></td><td><p>USG</p></td><td><p>105,68</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>105,68</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Provisório (em US$/t) |
+| --- | --- | --- |
+| México | Panel Rey | 29,45 |
+|  | USG | 105,68 |
+|  | Demais | 105,68 |
 
 **Art. 2°** Tornar público o cálculo do direito antidumping provisório aplicado, conforme consta do Anexo.
 
@@ -77,6 +81,7 @@ Em relação aos demais exportadores mexicanos não identificados, o direito ant
 
 Ressalte-se que, de forma a permitir a aplicação do direito antidumping provisório pelo prazo de seis meses, de acordo com o disposto no § 8odo art. 66 do Decreto no8.058, de 2013, o direito proposto com base na margem de dumping apurada nesta determinação preliminar e o direito baseado na melhor informação disponível foram calculados aplicando-se um redutor de 10% às respectivas margens de dumping.
 
-<table><tr><td><p>Referência: Processo nº 52100.100595/2018-13</p></td><td><p>SEI nº 0296653</p></td></tr></table>
+| Referência: Processo nº 52100.100595/2018-13 | SEI nº 0296653 |
+| --- | --- |
 
 Criado por Marcelo.Reis, versão 3 por valeria.barbosa em 26/03/2018 16:17:44.

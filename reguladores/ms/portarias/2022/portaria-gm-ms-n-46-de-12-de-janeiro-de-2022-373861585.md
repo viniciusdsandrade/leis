@@ -29,4 +29,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Beneficiário</p></td>      <td rowspan="1" colspan="1"><p>Nº da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Emenda</p></td>      <td rowspan="1" colspan="1"><p>Valor do Parlamentar (R$)</p></td>      <td rowspan="1" colspan="1"><p>Valor Total da Proposta (R$)</p></td>      <td rowspan="1" colspan="1"><p>Funcional Programática</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>Engenheiro Paulo Frontin</p></td>      <td rowspan="1" colspan="1"><p>Fundo Municipal de Saúde de Engenheiro</p><p>Paulo de Frontin</p></td>      <td rowspan="1" colspan="1"><p>12023070000121008</p></td>      <td rowspan="1" colspan="1"><p>41520010</p></td>      <td rowspan="1" colspan="1"><p>399.973,00</p></td>      <td rowspan="1" colspan="1"><p>399.973,00</p></td>      <td rowspan="1" colspan="1"><p>10301501985810033</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Beneficiário | Nº da Proposta | Emenda | Valor do Parlamentar (R$) | Valor Total da Proposta (R$) | Funcional Programática |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Engenheiro Paulo Frontin | Fundo Municipal de Saúde de Engenheiro<br>Paulo de Frontin | 12023070000121008 | 41520010 | 399.973,00 | 399.973,00 | 10301501985810033 |

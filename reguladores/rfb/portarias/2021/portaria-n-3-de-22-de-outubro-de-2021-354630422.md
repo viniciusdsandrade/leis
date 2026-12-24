@@ -23,7 +23,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS, no uso das atribui�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5o da Lei no 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme proposta formalizada constante nos processos administrativos de representação a seguir indicados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>DT. EFEITO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>89.876.114/0001-03</p></td>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO DE APOIO UNIVERSITÁRIO</p></td>      <td rowspan="1" colspan="1"><p>11040.723511/2020-03</p></td>      <td rowspan="1" colspan="1"><p>01/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92.337.294/0001-60</p></td>      <td rowspan="1" colspan="1"><p>IPUBRAS INDÚSTRIA DE POLIURETANOS EIRELI</p></td>      <td rowspan="1" colspan="1"><p>11020.732543/2020-20</p></td>      <td rowspan="1" colspan="1"><p>01/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97.004.964/0001-40</p></td>      <td rowspan="1" colspan="1"><p>PACTUM CONSULTORIA EMPRESARIAL LTDA</p></td>      <td rowspan="1" colspan="1"><p>11080.727365/2021-91</p></td>      <td rowspan="1" colspan="1"><p>01/11/2021</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 89.876.114/0001-03 | FUNDAÇÃO DE APOIO UNIVERSITÁRIO | 11040.723511/2020-03 | 01/11/2021 |
+| 92.337.294/0001-60 | IPUBRAS INDÚSTRIA DE POLIURETANOS EIRELI | 11020.732543/2020-20 | 01/11/2021 |
+| 97.004.964/0001-40 | PACTUM CONSULTORIA EMPRESARIAL LTDA | 11080.727365/2021-91 | 01/11/2021 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

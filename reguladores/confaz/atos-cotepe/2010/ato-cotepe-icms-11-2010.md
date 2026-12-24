@@ -33,7 +33,17 @@ II - o art. 3º:
 
 "Art. 3º A seriação de que trata a cláusula terceira do Convênio ICMS 96/09 , deverá ser observada pelas empresas credenciadas a fabricar o Formulário de Segurança - Impressor Autônomo (FS-IA), conforme abaixo:
 
-<table><tr><td colspan="2">      <p>       Seriação      </p>     </td>     <td rowspan="2">      <p>       Empresa      </p>     </td>     <td rowspan="2">      <p>       CNPJ      </p>     </td>    </tr><tr><td>      <p>       Inicial      </p>     </td>     <td>      <p>       Final      </p>     </td>    </tr><tr><td>      <p>       BA      </p>     </td>     <td>      <p>       BZ      </p>     </td>     <td>      <p>       Casa da Moeda do Brasil      </p>     </td>     <td>      <p>       34.164.319/0005-06      </p>     </td>    </tr><tr><td>      <p>       CA      </p>     </td>     <td>      <p>       CZ      </p>     </td>     <td>      <p>       American Banknote S.A.      </p>     </td>     <td>      <p>       33.113.309/0001-47      </p>     </td>    </tr><tr><td>      <p>       DA      </p>     </td>     <td>      <p>       DZ      </p>     </td>     <td>      <p>       Interprint Ltda.      </p>     </td>     <td>      <p>       42.123.091/0001-00      </p>     </td>    </tr><tr><td>      <p>       EA      </p>     </td>     <td>      <p>       EZ      </p>     </td>     <td>      <p>       Thomas Greg &amp; Sons Ltda.      </p>     </td>     <td>      <p>       03.514.896/0001-15      </p>     </td>    </tr><tr><td>      <p>       FA      </p>     </td>     <td>      <p>       FZ      </p>     </td>     <td>      <p>       Arjo Wiggins Ltda.      </p>     </td>     <td>      <p>       45.943.370/0001-09      </p>     </td>    </tr><tr><td>      <p>       GA      </p>     </td>     <td>      <p>       GZ      </p>     </td>     <td>      <p>       J. Andrade's Indústria e Comércio Gráfico Ltda.      </p>     </td>     <td>      <p>       62.115.217/0001-02      </p>     </td>    </tr><tr><td>      <p>       HA      </p>     </td>     <td>      <p>       HZ      </p>     </td>     <td>      <p>       ICE Cartões Especiais Ltda.      </p>     </td>     <td>      <p>       01.175.647/0001-17      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="2">Seriação</td><td rowspan="2">Empresa</td><td rowspan="2">CNPJ</td></tr>
+<tr><td>Inicial</td><td>Final</td></tr>
+<tr><td>BA</td><td>BZ</td><td>Casa da Moeda do Brasil</td><td>34.164.319/0005-06</td></tr>
+<tr><td>CA</td><td>CZ</td><td>American Banknote S.A.</td><td>33.113.309/0001-47</td></tr>
+<tr><td>DA</td><td>DZ</td><td>Interprint Ltda.</td><td>42.123.091/0001-00</td></tr>
+<tr><td>EA</td><td>EZ</td><td>Thomas Greg &amp; Sons Ltda.</td><td>03.514.896/0001-15</td></tr>
+<tr><td>FA</td><td>FZ</td><td>Arjo Wiggins Ltda.</td><td>45.943.370/0001-09</td></tr>
+<tr><td>GA</td><td>GZ</td><td>J. Andrade's Indústria e Comércio Gráfico Ltda.</td><td>62.115.217/0001-02</td></tr>
+<tr><td>HA</td><td>HZ</td><td>ICE Cartões Especiais Ltda.</td><td>01.175.647/0001-17</td></tr>
+</table>
 
 .".
 
@@ -41,7 +51,17 @@ III - o art. 4º:
 
 "Art. 4º A seriação de que trata a cláusula terceira do Convênio ICMS 96/09, deverá ser observada pelas empresas credenciadas a fabricar o Formulário de Segurança - Documento Auxiliar (FS-DA), a seguir:
 
-<table><tr><td colspan="2">      <p>       Seriação      </p>     </td>     <td rowspan="2">      <p>       Empresa      </p>     </td>     <td rowspan="2">      <p>       CNPJ      </p>     </td>    </tr><tr><td>      <p>       Inicial      </p>     </td>     <td>      <p>       Final      </p>     </td>    </tr><tr><td>      <p>       BA      </p>     </td>     <td>      <p>       BZ      </p>     </td>     <td>      <p>       Casa da Moeda do Brasil      </p>     </td>     <td>      <p>       34.164.319/0005-06      </p>     </td>    </tr><tr><td>      <p>       CA      </p>     </td>     <td>      <p>       CZ      </p>     </td>     <td>      <p>       American Banknote S.A.      </p>     </td>     <td>      <p>       33.113.309/0001-47      </p>     </td>    </tr><tr><td>      <p>       DA      </p>     </td>     <td>      <p>       DZ      </p>     </td>     <td>      <p>       Interprint Ltda.      </p>     </td>     <td>      <p>       42.123.091/0001-00      </p>     </td>    </tr><tr><td>      <p>       EA      </p>     </td>     <td>      <p>       EZ      </p>     </td>     <td>      <p>       Thomas Greg &amp; Sons Ltda.      </p>     </td>     <td>      <p>       03.514.896/0001-15      </p>     </td>    </tr><tr><td>      <p>       FA      </p>     </td>     <td>      <p>       FZ      </p>     </td>     <td>      <p>       Arjo Wiggins Ltda.      </p>     </td>     <td>      <p>       45.943.370/0001-09      </p>     </td>    </tr><tr><td>      <p>       GA      </p>     </td>     <td>      <p>       GZ      </p>     </td>     <td>      <p>       J. Andrade's Indústria e Comércio Gráfico Ltda.      </p>     </td>     <td>      <p>       62.115.217/0001-02      </p>     </td>    </tr><tr><td>      <p>       HA      </p>     </td>     <td>      <p>       HZ      </p>     </td>     <td>      <p>       ICE Cartões Especiais Ltda.      </p>     </td>     <td>      <p>       01.175.647/0001-17      </p>     </td>    </tr></table>
+<table>
+<tr><td colspan="2">Seriação</td><td rowspan="2">Empresa</td><td rowspan="2">CNPJ</td></tr>
+<tr><td>Inicial</td><td>Final</td></tr>
+<tr><td>BA</td><td>BZ</td><td>Casa da Moeda do Brasil</td><td>34.164.319/0005-06</td></tr>
+<tr><td>CA</td><td>CZ</td><td>American Banknote S.A.</td><td>33.113.309/0001-47</td></tr>
+<tr><td>DA</td><td>DZ</td><td>Interprint Ltda.</td><td>42.123.091/0001-00</td></tr>
+<tr><td>EA</td><td>EZ</td><td>Thomas Greg &amp; Sons Ltda.</td><td>03.514.896/0001-15</td></tr>
+<tr><td>FA</td><td>FZ</td><td>Arjo Wiggins Ltda.</td><td>45.943.370/0001-09</td></tr>
+<tr><td>GA</td><td>GZ</td><td>J. Andrade's Indústria e Comércio Gráfico Ltda.</td><td>62.115.217/0001-02</td></tr>
+<tr><td>HA</td><td>HZ</td><td>ICE Cartões Especiais Ltda.</td><td>01.175.647/0001-17</td></tr>
+</table>
 
 "
 

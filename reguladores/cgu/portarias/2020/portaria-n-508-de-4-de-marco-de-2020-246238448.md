@@ -189,4 +189,6 @@ WAGNER DE CAMPOS ROSARIO
 
 ANEXO I - Lista de Materiais de Consumo
 
-<table><tr></tr><tr><td><p>Código¹</p></td><td><p>Descrição do item</p></td><td><p>Quantidade</p></td><td><p>Unidade de medida</p></td><td><p>Valor Total R$²</p></td><td><p>Item Sustentável³</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Obs.:</p><p>¹ Refere-se ao código do Sistema de Catalogação de Material (CATMAT).</p><p>² Somatório do valor em Real dos itens adquiridos no período de 1 ano.</p><p>³ Informar sim ou não.</p></td></tr></table>
+| Código¹ | Descrição do item | Quantidade | Unidade de medida | Valor Total R$² | Item Sustentável³ |
+| --- | --- | --- | --- | --- | --- |
+| Obs.:<br>¹ Refere-se ao código do Sistema de Catalogação de Material (CATMAT).<br>² Somatório do valor em Real dos itens adquiridos no período de 1 ano.<br>³ Informar sim ou não. |  |  |  |  |  |

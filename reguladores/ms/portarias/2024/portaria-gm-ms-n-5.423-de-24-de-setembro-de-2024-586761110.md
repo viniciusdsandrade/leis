@@ -39,4 +39,9 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Itinga do Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210542</p></td>      <td rowspan="1" colspan="1"><p>R$ 81.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Jequitinhonha</p></td>      <td rowspan="1" colspan="1"><p>313580</p></td>      <td rowspan="1" colspan="1"><p>R$ 71.883,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Nova União</p></td>      <td rowspan="1" colspan="1"><p>313660</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.842,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Loanda</p></td>      <td rowspan="1" colspan="1"><p>411350</p></td>      <td rowspan="1" colspan="1"><p>R$ 29.093,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| MA | Itinga do Maranhão | 210542 | R$ 81.300,00 |
+| MG | Jequitinhonha | 313580 | R$ 71.883,00 |
+| MG | Nova União | 313660 | R$ 16.842,00 |
+| PR | Loanda | 411350 | R$ 29.093,00 |

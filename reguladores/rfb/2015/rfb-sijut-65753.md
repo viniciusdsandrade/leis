@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65753/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65753/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65753"
-sha256_texto: "6904f5be9dd24af3286b7287d3e4b2e5b4dd352bade35f50395b14a13ef05ad3"
+sha256_texto: "bea013b51af6376e696d02d27eab359de9880299ed209b70161031c69258c4a0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/COR nº 20, de 2 de julho de 2015
@@ -33,12 +33,41 @@ MAURICIO PEREIRA GOULART
 
 ANEXO ÚNICO - Candidatos Selecionados
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Área  			de Especialização: 1.1 – Minas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>JOSE  			MOUTINHO MOREIRA DA SILVA</p>  		</td>  		<td>  			<p>802.237.028-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>HELIO  			DE SA LEAL</p>  		</td>  		<td>  			<p>426.113.854-91</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Área de Especialização: 1.1 – Minas</td></tr>
+<tr><td>Class.</td><td>Candidato</td><td>CPF</td></tr>
+<tr><td>1</td><td>JOSE MOUTINHO MOREIRA DA SILVA</td><td>802.237.028-20</td></tr>
+<tr><td>2</td><td>HELIO DE SA LEAL</td><td>426.113.854-91</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Área  			de Especialização: 1.2 – Mecânica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>JOSE  			EDUARDO NETO SANTIAGO MONACO</p>  		</td>  		<td>  			<p>035.783.091-17</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Área de Especialização: 1.2 – Mecânica</td></tr>
+<tr><td>Class.</td><td>Candidato</td><td>CPF</td></tr>
+<tr><td>1</td><td>JOSE EDUARDO NETO SANTIAGO MONACO</td><td>035.783.091-17</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Área  			de Especialização: 1.3 – Eletrônica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>ANTONIO  			CARLOS RAMIRES DOS SANTOS</p>  		</td>  		<td>  			<p>927.788.951-91</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>LUIS  			ANDRE COUTO DE BARROS FILHO</p>  		</td>  		<td>  			<p>036.373.271-39</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Área de Especialização: 1.3 – Eletrônica</td></tr>
+<tr><td>Class.</td><td>Candidato</td><td>CPF</td></tr>
+<tr><td>1</td><td>ANTONIO CARLOS RAMIRES DOS SANTOS</td><td>927.788.951-91</td></tr>
+<tr><td>2</td><td>LUIS ANDRE COUTO DE BARROS FILHO</td><td>036.373.271-39</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Área  			de Especialização: 1.5 – Agronomia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>VANIA  			DE OLIVEIRA SABATEL</p>  		</td>  		<td>  			<p>179.790.608-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>PAULO  			CESAR CESTARI JUNIOR</p>  		</td>  		<td>  			<p>975.998.911-53</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Área de Especialização: 1.5 – Agronomia</td></tr>
+<tr><td>Class.</td><td>Candidato</td><td>CPF</td></tr>
+<tr><td>1</td><td>VANIA DE OLIVEIRA SABATEL</td><td>179.790.608-90</td></tr>
+<tr><td>2</td><td>PAULO CESAR CESTARI JUNIOR</td><td>975.998.911-53</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="3">  			<p>Área  			de Especialização: 1.6 – Engenheiros de  			diversas áreas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Class.</p>  		</td>  		<td>  			<p>Candidato</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>JOSE  			EDUARDO CARDOSO LOPES</p>  		</td>  		<td>  			<p>529.687.077-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>RENATO  			EBOLI GONÇALVES FERREIRA</p>  		</td>  		<td>  			<p>528.951.737-53</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>NEY  			PINTO VIANNA FILHO</p>  		</td>  		<td>  			<p>285.501.371-20</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>GERSON  			DA COSTA MELO</p>  		</td>  		<td>  			<p>314.289.591-49</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>FELISBERTO  			GERALDO SANTIAGO</p>  		</td>  		<td>  			<p>253.028.766-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>JOELSON  			PEREIRA DIB</p>  		</td>  		<td>  			<p>130.495.528-16</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>WILSON  			RODRIGUES DOS SANTOS</p>  		</td>  		<td>  			<p>802.451.708-63</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="3">Área de Especialização: 1.6 – Engenheiros de diversas áreas</td></tr>
+<tr><td>Class.</td><td>Candidato</td><td>CPF</td></tr>
+<tr><td>1</td><td>JOSE EDUARDO CARDOSO LOPES</td><td>529.687.077-87</td></tr>
+<tr><td>2</td><td>RENATO EBOLI GONÇALVES FERREIRA</td><td>528.951.737-53</td></tr>
+<tr><td>3</td><td>NEY PINTO VIANNA FILHO</td><td>285.501.371-20</td></tr>
+<tr><td>4</td><td>GERSON DA COSTA MELO</td><td>314.289.591-49</td></tr>
+<tr><td>5</td><td>FELISBERTO GERALDO SANTIAGO</td><td>253.028.766-04</td></tr>
+<tr><td>6</td><td>JOELSON PEREIRA DIB</td><td>130.495.528-16</td></tr>
+<tr><td>7</td><td>WILSON RODRIGUES DOS SANTOS</td><td>802.451.708-63</td></tr>
+</table>

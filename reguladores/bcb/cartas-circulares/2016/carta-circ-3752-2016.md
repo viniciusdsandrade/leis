@@ -64,7 +64,13 @@ Endereço eletrônico para solução de dúvidas sobre a remessa e preenchimento
 
 Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					20.1.7.061-1</p> 			</td> 			<td> 				<p> 					Bancos Comerciais</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					24.1.7.061-7</p> 			</td> 			<td> 				<p> 					Bancos de Investimento</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					26.1.7.061-5</p> 			</td> 			<td> 				<p> 					Bancos Múltiplos</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					38.0.7.041-1</p> 			</td> 			<td> 				<p> 					Caixa Econômica Federal</p> 			</td> 			<td> 				<p> 					(*) (**)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					46.1.7.001-1</p> 			</td> 			<td> 				<p> 					Conglomerados Prudenciais</p> 			</td> 			<td> 				<p> 					(**)</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- |
+| 20.1.7.061-1 | Bancos Comerciais | (\*) (\*\*) |
+| 24.1.7.061-7 | Bancos de Investimento | (\*) (\*\*) |
+| 26.1.7.061-5 | Bancos Múltiplos | (\*) (\*\*) |
+| 38.0.7.041-1 | Caixa Econômica Federal | (\*) (\*\*) |
+| 46.1.7.001-1 | Conglomerados Prudenciais | (\*\*) |
 
 (\*) instituições que possuam Exposição Total, conforme definido na Circular n° 3.748, de 27 de fevereiro de 2015, superior a R$500.000.000.000,00 (quinhentos bilhões de reais), exceto aquelas sob controle societário de pessoas naturais ou jurídicas residentes ou domiciliadas no exterior, nos termos da Resolução nº 4.122, de 2 de agosto de 2012.
 

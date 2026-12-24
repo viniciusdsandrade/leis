@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154263
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154263/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154263"
-sha256_texto: "b79fd653e05776d1a55d711c365cec121d9923cd25d4f2a7d6c34d1b4c6ba33b"
+sha256_texto: "0ea36e825b1232c17c112d3328b0de64d30d1004dd0d8889220a79a7fcf96f08"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Cosit nº 56, de 21 de outubro de 2026
@@ -33,4 +33,22 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td>    <p>Nome do    veículo: Iveco Daily 50MBUS-F-AUT</p>    <p>Capacidade    de transporte: 21 (vinte e uma) pessoas, incluindo o motorista</p>    <p>Tipo de    ignição: por compressão (diesel)</p>    <p>Cilindrada:    3.000 cm³</p>    <p>Marca:    Iveco</p>    </td>   </tr>   <tr>    <td>    <p>Versão:    50MBUS-F-AUT</p>    <p>Modelo:    Daily</p>    <p>Fabricante:    IVG Brasil Ltda.</p>    <p>Ano/modelo:    2026/2027</p>    <p>Volume    interno do habitáculo: 16,8 m³</p>    </td>   </tr>  </table>
+Nome do veículo: Iveco Daily 50MBUS-F-AUT
+
+Capacidade de transporte: 21 (vinte e uma) pessoas, incluindo o motorista
+
+Tipo de ignição: por compressão (diesel)
+
+Cilindrada: 3.000 cm³
+
+Marca: Iveco
+
+Versão: 50MBUS-F-AUT
+
+Modelo: Daily
+
+Fabricante: IVG Brasil Ltda.
+
+Ano/modelo: 2026/2027
+
+Volume interno do habitáculo: 16,8 m³

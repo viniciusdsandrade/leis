@@ -31,4 +31,6 @@ MICHELINE SILVEIRA FORTE
 
 ANEXO (RENOVAÇÃO DE RECONHECIMENTO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de ordem</p></td>      <td rowspan="1" colspan="1"><p>Registro e-MEC</p></td>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Nº vagas totais anuais</p></td>      <td rowspan="1" colspan="1"><p>Mantida</p></td>      <td rowspan="1" colspan="1"><p>Mantenedora</p></td>      <td rowspan="1" colspan="1"><p>Endereço de funcionamento do curso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>202203830</p></td>      <td rowspan="1" colspan="1"><p>ENGENHARIA CIVIL (BACHARELADO)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE SERGIPE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE SERGIPE</p></td>      <td rowspan="1" colspan="1"><p>Rua Café Filho, 260 - Cidade Nova - Estância/SE</p></td>     </tr>    </tbody>   </table>
+| Nº de ordem | Registro e-MEC | Curso | Nº vagas totais anuais | Mantida | Mantenedora | Endereço de funcionamento do curso |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 202203830 | ENGENHARIA CIVIL (BACHARELADO) | 40 | INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE SERGIPE | INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE SERGIPE | Rua Café Filho, 260 - Cidade Nova - Estância/SE |

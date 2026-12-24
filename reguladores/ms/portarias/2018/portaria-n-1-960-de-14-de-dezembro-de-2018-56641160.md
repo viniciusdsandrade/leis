@@ -35,7 +35,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Mossoró</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital da Mulher Parteira Maria Correia</p></td></tr><tr><td><p>CNES</p></td><td><p>6968139</p></td></tr></table>
+| Município | Mossoró |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital da Mulher Parteira Maria Correia |
+| CNES | 6968139 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

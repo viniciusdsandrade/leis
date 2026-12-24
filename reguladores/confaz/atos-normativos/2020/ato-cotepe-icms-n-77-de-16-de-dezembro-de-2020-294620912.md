@@ -27,7 +27,11 @@ CONSIDERANDO a solicitação encaminhada pelo Comando da Aeronáutica do Minist�
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>ALA AVIATION COMÉRCIO DE AERONAVES LTDA</p><p>CNPJ: 16.514.241/0001-99</p><p>IE: 748.199.220.115</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>47</td><td>ALA AVIATION COMÉRCIO DE AERONAVES LTDA<br>CNPJ: 16.514.241/0001-99<br>IE: 748.199.220.115</td></tr>
+</table>
 
 ".
 

@@ -41,7 +41,24 @@ Considerando a Portaria nº 3.992/GM/MS, de 28 de dezembro de 2017, que altera a
 
 **Art. 1º** Fica incluído na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o seguinte procedimento:
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>02.11.02.007-9 - OXIMETRIA DE PULSO (TESTE DO CORAÇÃOZINHO)</p></td></tr><tr><td><p>Descrição:</p></td><td><p>CONSISTE NA AFERIÇÃO DA SATURAÇÃO DE OXIGÊNIO, EM RECÉM-NASCIDO APARENTEMENTE SAUDÁVEL A PARTIR DE 34 SEMANAS DE GESTAÇÃO, NAS PRIMEIRAS 24 A 48 HORAS DE VIDA, POR MEIO DO OXÍMETRO DE PULSO, ANTES DA ALTA DA UINDADE NEONATAL. O OXÍMETRO É COLOCADO EM MEMBRO SUPERIOR DIREITO E EM UM DOS MEMBROS INFERIORES. PARA A ADEQUADA AFERIÇÃO, É NECESSÁRIO QUE O RECÉM-NASCIDO ESTEJA COM AS EXTREMIDADES AQUECIDAS E O MONITOR EVIDENCIE UMA ONDA DE TRAÇADO HOMOGÊNEO. O RESULTADO SERÁ CONSIDERADO ANORMAL CASO QUALQUER MEDIDA DA SPO2 SEJA MENOR QUE 95% OU HOUVER UMA DIFERENÇA IGUAL OU MAIOR QUE 3% ENTRE AS MEDIDAS DO MEMBRO SUPERIOR DIREITO E MEMBRO INFERIOR. CASO HAJA ALTERAÇÃO, UMA NOVA AFERIÇÃO DEVERÁ SER REALIZADA APÓS 1 HORA</p></td></tr><tr><td><p>Complexidade:</p></td><td><p>MC-Média Complexidade</p></td></tr><tr><td><p>Modalidades:</p></td><td><p>Hospitalar e Hospital Dia</p></td></tr><tr><td><p>Instrumento de Registro:</p></td><td><p>AIH (Proced. Secundário)</p></td></tr><tr><td><p>Tipo de Financiamento:</p></td><td><p>06 - Média e Alta Complexidade - MAC</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH: R</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Sexo:</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima:</p></td><td><p>0 mês</p></td></tr><tr><td><p>Idade Máxima:</p></td><td><p>1mês</p></td></tr><tr><td><p>Quantidade Máxima:</p></td><td><p>2</p></td></tr><tr><td><p>CBO:</p></td><td><p></p></td></tr><tr><td><p>Categoria CBO</p></td><td><p>2231-F9 - Médico Residente</p><p>2251-24 - Médico Pediatra</p><p>2235-45 - Enfermeiro</p><p>3222-05-Técnico de enfermagem</p></td></tr><tr><td></td><td><p>2252 - Todos os CBO's da Família;</p></td></tr><tr><td></td><td><p>2252 - Todos os médicos cirúrgicos</p></td></tr></table>
+| Procedimento: | 02.11.02.007-9 - OXIMETRIA DE PULSO (TESTE DO CORAÇÃOZINHO) |
+| --- | --- |
+| Descrição: | CONSISTE NA AFERIÇÃO DA SATURAÇÃO DE OXIGÊNIO, EM RECÉM-NASCIDO APARENTEMENTE SAUDÁVEL A PARTIR DE 34 SEMANAS DE GESTAÇÃO, NAS PRIMEIRAS 24 A 48 HORAS DE VIDA, POR MEIO DO OXÍMETRO DE PULSO, ANTES DA ALTA DA UINDADE NEONATAL. O OXÍMETRO É COLOCADO EM MEMBRO SUPERIOR DIREITO E EM UM DOS MEMBROS INFERIORES. PARA A ADEQUADA AFERIÇÃO, É NECESSÁRIO QUE O RECÉM-NASCIDO ESTEJA COM AS EXTREMIDADES AQUECIDAS E O MONITOR EVIDENCIE UMA ONDA DE TRAÇADO HOMOGÊNEO. O RESULTADO SERÁ CONSIDERADO ANORMAL CASO QUALQUER MEDIDA DA SPO2 SEJA MENOR QUE 95% OU HOUVER UMA DIFERENÇA IGUAL OU MAIOR QUE 3% ENTRE AS MEDIDAS DO MEMBRO SUPERIOR DIREITO E MEMBRO INFERIOR. CASO HAJA ALTERAÇÃO, UMA NOVA AFERIÇÃO DEVERÁ SER REALIZADA APÓS 1 HORA |
+| Complexidade: | MC-Média Complexidade |
+| Modalidades: | Hospitalar e Hospital Dia |
+| Instrumento de Registro: | AIH (Proced. Secundário) |
+| Tipo de Financiamento: | 06 - Média e Alta Complexidade - MAC |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: R | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| Sexo: | Ambos |
+| Idade Mínima: | 0 mês |
+| Idade Máxima: | 1mês |
+| Quantidade Máxima: | 2 |
+| CBO: |  |
+| Categoria CBO | 2231-F9 - Médico Residente<br>2251-24 - Médico Pediatra<br>2235-45 - Enfermeiro<br>3222-05-Técnico de enfermagem |
+|  | 2252 - Todos os CBO's da Família; |
+|  | 2252 - Todos os médicos cirúrgicos |
 
 **Parágrafo único.** A saturação arterial de oxigênio (SatO2) avaliada por oximetria de pulso (POx) é usada na monitorização de recém-nascido (RN). A sua grande vantagem reside na capacidade de permitir uma monitorização da oxigenação sanguínea de um modo não invasivo, de forma instantânea e sem necessidade de calibração. A Oximetria de Pulso (OP) visa a identificação e diagnóstico presuntivo para cardiopatias congênitas críticas. Todos os recém-nascidos devem ser submetidos à oximetria de pulso entre 24 e 48 horas de vida, antes da alta hospitalar. Uma vez detectada qualquer alteração, uma nova aferição deverá ser realizada após 1 hora. Confirmada a alteração, um ecocardiograma com mapeamento de fluxo em cores deverá ser realizado dentro das 24 horas seguintes A Oximetria de Pulso apresenta sensibilidade de 75% e especificidade de 99%. Sendo assim, algumas cardiopatias críticas podem não ser detectadas através dele, principalmente aquelas do tipo coartação de aorta. A realização deste teste não descarta a necessidade de realização de exame físico minucioso e detalhado em todo recém-nascido, antes da alta hospitalar.
 
@@ -67,4 +84,34 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação</p></td><td><p>Nascimento por ocorrência</p></td><td><p>Necessidade do exame (2 a cada 1.000)</p></td><td><p>Consolidado Brasil</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p>Necessidade do exame</p></td><td><p>Valor do procedimento na tabela</p></td><td><p>Valor do impacto</p></td></tr><tr><td><p>ACRE</p></td><td><p>17.676</p></td><td><p>35</p></td><td><p>35</p></td><td><p>39,6</p></td><td><p>1.399,94</p></td></tr><tr><td><p>ALAGOAS</p></td><td><p>51.774</p></td><td><p>104</p></td><td><p>104</p></td><td><p>39,6</p></td><td><p>4.100,50</p></td></tr><tr><td><p>AMAPÁ</p></td><td><p>17.100</p></td><td><p>34</p></td><td><p>34</p></td><td><p>39,6</p></td><td><p>1.354,32</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>79.531</p></td><td><p>159</p></td><td><p>159</p></td><td><p>39,6</p></td><td><p>6.298,86</p></td></tr><tr><td><p>BAHIA</p></td><td><p>204.207</p></td><td><p>408</p></td><td><p>408</p></td><td><p>39,6</p></td><td><p>16.173,19</p></td></tr><tr><td><p>CEARÁ</p></td><td><p>132.721</p></td><td><p>265</p></td><td><p>265</p></td><td><p>39,6</p></td><td><p>10.511,50</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>59.659</p></td><td><p>119</p></td><td><p>119</p></td><td><p>39,6</p></td><td><p>4.724,99</p></td></tr><tr><td><p>ESPÍRITO SANTO</p></td><td><p>56.399</p></td><td><p>113</p></td><td><p>113</p></td><td><p>39,6</p></td><td><p>4.466,80</p></td></tr><tr><td><p>GOIÁS</p></td><td><p>87.673</p></td><td><p>175</p></td><td><p>175</p></td><td><p>39,6</p></td><td><p>6.943,70</p></td></tr><tr><td><p>MARANHÃO</p></td><td><p>115.893</p></td><td><p>232</p></td><td><p>232</p></td><td><p>39,6</p></td><td><p>9.178,73</p></td></tr><tr><td><p>MATO GROSSO</p></td><td><p>56.617</p></td><td><p>113</p></td><td><p>113</p></td><td><p>39,6</p></td><td><p>4.484,07</p></td></tr><tr><td><p>MATO GROSSO DO SUL</p></td><td><p>43.665</p></td><td><p>87</p></td><td><p>87</p></td><td><p>39,6</p></td><td><p>3.458,27</p></td></tr><tr><td><p>MINAS GERAIS</p></td><td><p>267.873</p></td><td><p>536</p></td><td><p>536</p></td><td><p>39,6</p></td><td><p>21.215,54</p></td></tr><tr><td><p>PARÁ</p></td><td><p>141.556</p></td><td><p>283</p></td><td><p>283</p></td><td><p>39,6</p></td><td><p>11.211,24</p></td></tr><tr><td><p>PARAÍBA</p></td><td><p>58.828</p></td><td><p>118</p></td><td><p>118</p></td><td><p>39,6</p></td><td><p>4.659,18</p></td></tr><tr><td><p>PARANÁ</p></td><td><p>160.403</p></td><td><p>321</p></td><td><p>321</p></td><td><p>39,6</p></td><td><p>12.703,92</p></td></tr><tr><td><p>PERNAMBUCO</p></td><td><p>146.209</p></td><td><p>292</p></td><td><p>292</p></td><td><p>39,6</p></td><td><p>11.579,75</p></td></tr><tr><td><p>PIAUÍ</p></td><td><p>51.716</p></td><td><p>103</p></td><td><p>103</p></td><td><p>39,6</p></td><td><p>4.095,91</p></td></tr><tr><td><p>RIO DE JANEIRO</p></td><td><p>237.071</p></td><td><p>474</p></td><td><p>474</p></td><td><p>39,6</p></td><td><p>18.776,02</p></td></tr><tr><td><p>RIO GRANDE DO NORTE</p></td><td><p>49.527</p></td><td><p>99</p></td><td><p>99</p></td><td><p>39,6</p></td><td><p>3.922,54</p></td></tr><tr><td><p>RIO GRANDE DO SUL</p></td><td><p>148.415</p></td><td><p>297</p></td><td><p>297</p></td><td><p>39,6</p></td><td><p>11.754,47</p></td></tr><tr><td><p>RONDÔNIA</p></td><td><p>27.889</p></td><td><p>56</p></td><td><p>56</p></td><td><p>39,6</p></td><td><p>2.208,81</p></td></tr><tr><td><p>RORAÍMA</p></td><td><p>11.409</p></td><td><p>23</p></td><td><p>23</p></td><td><p>39,6</p></td><td><p>903,59</p></td></tr><tr><td><p>SANTA CATARINA</p></td><td><p>97.414</p></td><td><p>195</p></td><td><p>195</p></td><td><p>39,6</p></td><td><p>7.715,19</p></td></tr><tr><td><p>SÃO PAULO</p></td><td><p>635.627</p></td><td><p>1.271</p></td><td><p>1.271</p></td><td><p>39,6</p></td><td><p>50.341,66</p></td></tr><tr><td><p>SERGIPE</p></td><td><p>36.207</p></td><td><p>72</p></td><td><p>72</p></td><td><p>39,6</p></td><td><p>2.867,59</p></td></tr><tr><td><p>TOCANTINS</p></td><td><p>24.609</p></td><td><p>49</p></td><td><p>49</p></td><td><p>39,6</p></td><td><p>1.949,03</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.017.668</p></td><td><p>6.035</p></td><td><p>6.035</p></td><td><p>1.069,20</p></td><td><p>238.999,31</p></td></tr></table>
+| Unidade da Federação | Nascimento por ocorrência | Necessidade do exame (2 a cada 1.000) | Consolidado Brasil |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Necessidade do exame | Valor do procedimento na tabela | Valor do impacto |
+| ACRE | 17.676 | 35 | 35 | 39,6 | 1.399,94 |
+| ALAGOAS | 51.774 | 104 | 104 | 39,6 | 4.100,50 |
+| AMAPÁ | 17.100 | 34 | 34 | 39,6 | 1.354,32 |
+| AMAZONAS | 79.531 | 159 | 159 | 39,6 | 6.298,86 |
+| BAHIA | 204.207 | 408 | 408 | 39,6 | 16.173,19 |
+| CEARÁ | 132.721 | 265 | 265 | 39,6 | 10.511,50 |
+| DISTRITO FEDERAL | 59.659 | 119 | 119 | 39,6 | 4.724,99 |
+| ESPÍRITO SANTO | 56.399 | 113 | 113 | 39,6 | 4.466,80 |
+| GOIÁS | 87.673 | 175 | 175 | 39,6 | 6.943,70 |
+| MARANHÃO | 115.893 | 232 | 232 | 39,6 | 9.178,73 |
+| MATO GROSSO | 56.617 | 113 | 113 | 39,6 | 4.484,07 |
+| MATO GROSSO DO SUL | 43.665 | 87 | 87 | 39,6 | 3.458,27 |
+| MINAS GERAIS | 267.873 | 536 | 536 | 39,6 | 21.215,54 |
+| PARÁ | 141.556 | 283 | 283 | 39,6 | 11.211,24 |
+| PARAÍBA | 58.828 | 118 | 118 | 39,6 | 4.659,18 |
+| PARANÁ | 160.403 | 321 | 321 | 39,6 | 12.703,92 |
+| PERNAMBUCO | 146.209 | 292 | 292 | 39,6 | 11.579,75 |
+| PIAUÍ | 51.716 | 103 | 103 | 39,6 | 4.095,91 |
+| RIO DE JANEIRO | 237.071 | 474 | 474 | 39,6 | 18.776,02 |
+| RIO GRANDE DO NORTE | 49.527 | 99 | 99 | 39,6 | 3.922,54 |
+| RIO GRANDE DO SUL | 148.415 | 297 | 297 | 39,6 | 11.754,47 |
+| RONDÔNIA | 27.889 | 56 | 56 | 39,6 | 2.208,81 |
+| RORAÍMA | 11.409 | 23 | 23 | 39,6 | 903,59 |
+| SANTA CATARINA | 97.414 | 195 | 195 | 39,6 | 7.715,19 |
+| SÃO PAULO | 635.627 | 1.271 | 1.271 | 39,6 | 50.341,66 |
+| SERGIPE | 36.207 | 72 | 72 | 39,6 | 2.867,59 |
+| TOCANTINS | 24.609 | 49 | 49 | 39,6 | 1.949,03 |
+| TOTAL | 3.017.668 | 6.035 | 6.035 | 1.069,20 | 238.999,31 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69220/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69220/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69220"
-sha256_texto: "18e981f8c1b1c727081f039028ac163d737470bab9190d65f6bab837c18c59bf"
+sha256_texto: "8a5c81a96af3dff3894de4a7d929600f45b9e0ad17381057fec649fab0c15838"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SLS nº 2, de 29 de outubro de 2012
@@ -25,7 +25,12 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CIDADE/UF , tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso XI do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – falta de auferimento de receita bruta por nove meses consecutivos, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>  																<col>  																<col>  																<col>  																<col>  																<tr>  																	<td>  																		<p>CNPJ  																		  																		</p>  																	</td>  																	<td>  																		<p>NOME  																		EMPRESARIAL   																		</p>  																	</td>  																	<td>  																		<p>PROCESSO  																		  																		</p>  																	</td>  																	<td>  																		<p>DATA  																		DE EFEITO   																		</p>  																	</td>  																</tr>  																<tr>  																	<td>  																		<p>00.088.854/0001-71  																		  																		</p>  																	</td>  																	<td>  																		<p>NUTRIMIL  																		CONGELADOS LTDA - ME   																		</p>  																	</td>  																	<td>  																		<p>10320.001167/2012-71  																		  																		</p>  																	</td>  																	<td>  																		<p>01/11/2012  																		  																		</p>  																	</td>  																</tr>  																<tr>  																	<td>  																		<p>06.034.870/0001-68  																		  																		</p>  																	</td>  																	<td>  																		<p>DESERT  																		CONSTRUÇÃO MINERAÇÃO  																		LTDA   																		</p>  																	</td>  																	<td>  																		<p>10320.001166/2012-26  																		  																		</p>  																	</td>  																	<td>  																		<p>01/11/2012  																		  																		</p>  																	</td>  																</tr>  																<tr>  																	<td>  																		<p>69.399.822/0001-93  																		  																		</p>  																	</td>  																	<td>  																		<p>VISÃO  																		AUTO PEÇAS LTDA   																		</p>  																	</td>  																	<td>  																		<p>10320.001168/2012-15  																		  																		</p>  																	</td>  																	<td>  																		<p>01/11/2012  																		  																		</p>  																	</td>  																</tr>  																<tr>  																	<td>  																		<p>11.774.163/0001-48  																		  																		</p>  																	</td>  																	<td>  																		<p>ELDORADO  																		AGROPECUÁRIA LTDA   																		</p>  																	</td>  																	<td>  																		<p>10320.001235/2012-00  																		  																		</p>  																	</td>  																	<td>  																		<p>01/11/2012  																		  																		</p>  																	</td>  																</tr>  															</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 00.088.854/0001-71 | NUTRIMIL CONGELADOS LTDA - ME | 10320.001167/2012-71 | 01/11/2012 |
+| 06.034.870/0001-68 | DESERT CONSTRUÇÃO MINERAÇÃO LTDA | 10320.001166/2012-26 | 01/11/2012 |
+| 69.399.822/0001-93 | VISÃO AUTO PEÇAS LTDA | 10320.001168/2012-15 | 01/11/2012 |
+| 11.774.163/0001-48 | ELDORADO AGROPECUÁRIA LTDA | 10320.001235/2012-00 | 01/11/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

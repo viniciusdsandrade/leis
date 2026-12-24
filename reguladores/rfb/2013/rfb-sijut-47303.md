@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47303/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47303/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47303"
-sha256_texto: "8db17250752c0511a8f26fbe4b8ec7f4f83a48227e26daac80b9bebc5bd001bb"
+sha256_texto: "1b7ff2f3105fc5d340948e76a52e343955de5e3990a1a4bd2f81e61cd275db36"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 358, de 23 de outubro de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluído como Ajudante de Despachante Aduaneiro a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>SERGIO DE FREITAS BRITTO </p>    </td>    <td>    <p>403.683.357-04    </p>    </td>    <td>    <p>10074.722861/2013-65    </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| SERGIO DE FREITAS BRITTO | 403.683.357-04 | 10074.722861/2013-65 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.434593/2017-91</p></td><td><p>MICHELLY VALÉRIA DE SOUZA STEGER</p></td><td><p>5200627</p></td><td><p>GO</p></td><td><p>APARECIDA DE GOIÂNIA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.434593/2017-91 | MICHELLY VALÉRIA DE SOUZA STEGER | 5200627 | GO | APARECIDA DE GOIÂNIA |

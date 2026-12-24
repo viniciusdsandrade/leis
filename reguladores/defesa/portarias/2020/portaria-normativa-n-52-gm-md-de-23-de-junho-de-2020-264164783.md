@@ -71,7 +71,12 @@ E-mail:\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 Informe, no quadro abaixo, por ordem de prioridade, para quais Escolas Cívico-Militares (Ecim) listadas no Anexo "E" e/ou para quais tarefas especificadas no Anexo "F" (coordenação nacional/ coordenação regional) deseja ser voluntário para participar do processo seletivo. Observar, rigorosamente, o disposto no § 5º do art. 5º da Portaria Normativa nº 12/GM-MD, de 29 de janeiro de 2020, a seguir transcrito: "O candidato poderá inscrever-se para concorrer às vagas existentes em municípios que estejam localizados somente numa única região metropolitana, conforme o disposto no Anexo E".
 
-<table><tr></tr><tr><td><p>Ordem de Prioridade</p></td><td><p>Nome do município-UF</p></td><td><p>Nome da Ecim ou Tarefa de Coord. Nacional / Coord. Regional</p></td></tr><tr><td><p>1</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Ordem de Prioridade | Nome do município-UF | Nome da Ecim ou Tarefa de Coord. Nacional / Coord. Regional |
+| --- | --- | --- |
+| 1 |  |  |
+| 2 |  |  |
+| 3 |  |  |
+| 4 |  |  |
 
 2\. Formação Acadêmica
 
@@ -89,7 +94,9 @@ Cursos com carga horária igual ou superior a 201 horas/aula - 15 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Sigla</p></td><td><p>Período do Curso</p></td><td><p>Carga Horária</p></td><td><p>OM do Curso</p></td><td><p>Nº e data do Bol. Int da conclusão do curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Sigla | Período do Curso | Carga Horária | OM do Curso | Nº e data do Bol. Int da conclusão do curso | Pontos |
+| --- | --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |  |
 
 2.2 Cursos profissionais militares nas áreas de Administração / Gestão de Pessoas / Psicologia / Assistência Social:
 
@@ -105,7 +112,9 @@ Cursos com carga horária igual ou superior a 201 horas/aula - 7 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Sigla</p></td><td><p>Período do Curso</p></td><td><p>Carga Horária</p></td><td><p>OM do Curso</p></td><td><p>Nº e data do Bol. Int. da conclusão do curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Sigla | Período do Curso | Carga Horária | OM do Curso | Nº e data do Bol. Int. da conclusão do curso | Pontos |
+| --- | --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |  |
 
 2.3 Cursos de formação de nível superior nas áreas de Ensino / Educação:
 
@@ -121,7 +130,9 @@ Cursos de pós-graduação STRICTO SENSU (DOUTORADO) - 17 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Período do Curso</p></td><td><p>Instituição de Ensino do Curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Período do Curso | Instituição de Ensino do Curso | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
 2.4 Cursos de formação de nível superior nas áreas de Administração / Gestão de Pessoas / Psicologia / Assistência Social:
 
@@ -137,7 +148,9 @@ Cursos de pós-graduação STRICTO SENSU (DOUTORADO) - 15 pontos;
 
 Período do curso: citar a data de início e término- DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Período do Curso</p></td><td><p>Instituição de Ensino do Curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Período do Curso | Instituição de Ensino do Curso | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
 3\. Experiência/qualificação profissional Militar
 
@@ -153,7 +166,9 @@ Cargos com duração de 18 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo/função/comissão, sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol./O. Svç designação</p></td><td><p>Nº e data do Bol./O. Svç dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo/função/comissão, sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol./O. Svç designação | Nº e data do Bol./O. Svç dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |
 
 3.2 Cargos de Comando / Chefia / Direção de Departamentos, Divisões, Seções ou Setores de Organizações Militares das Forças Armadas, desde que ligados às áreas de ensino e envolvidos com formação, pós-formação, especialização, treinamento, capacitação e instrução de militares em quaisquer postos ou graduações, incluindo os Colégios Militares:
 
@@ -169,7 +184,9 @@ Cargos com duração de 19 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo/função/comissão, sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol. /O. Svç designação</p></td><td><p>Nº e data do Bol./O. Svç dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo/função/comissão, sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol. /O. Svç designação | Nº e data do Bol./O. Svç dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |
 
 3.3 Cargos de Comando, Direção, Chefia, Coordenação, Supervisão ou Instrutor de Cursos ou Estágios realizados em Organizações Militares das Forças Armadas, desde que ligados às áreas de ensino e envolvidos com formação, pós-formação, especialização, treinamento, capacitação e instrução de militares em quaisquer postos ou graduações, incluindo os Colégios Militares:
 
@@ -185,7 +202,9 @@ Cargos com duração de 19 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol. /O. Svç designação</p></td><td><p>Nº e data do Bol. /O. Svç da dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol. /O. Svç designação | Nº e data do Bol. /O. Svç da dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |
 
 3.4 Cargos de Comando, Direção ou Chefia de Organizações Militares das Forças Armadas (excluindo-se os já citados no item 3.1 desta FI):
 
@@ -199,7 +218,9 @@ Cargos com duração de 18 a 23 meses - 7 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 10 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo/função/comissão, sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol. /O. Svç designação</p></td><td><p>Nº e data do Bol. /O. Svç dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo/função/comissão, sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol. /O. Svç designação | Nº e data do Bol. /O. Svç dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |
 
 4\. Experiência/qualificação profissional Civil
 
@@ -215,7 +236,9 @@ Cargos com duração de 18 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>Nome do Estabelecimento de ensino</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | Nome do Estabelecimento de ensino | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
 4.2 Cargos de Coordenador, Supervisor ou Professor de cursos de Colégios, Escolas, Estabelecimentos ou Instituições de ensino públicas ou privadas
 
@@ -229,9 +252,13 @@ Cargos com duração de 18 a 23 meses - 7 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 10 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>Nome do Estabelecimento de ensino</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | Nome do Estabelecimento de ensino | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
-<table><tr></tr><tr><td><p>PONTUAÇÃO GERAL</p><p>(SOMATÓRIO DAS PONTUAÇÕES DOS ITENS 2.1, 2.2, 2.3, 2.4, 3.1, 3.2, 3.3, 3.4, 4.1 e 4.2)</p></td><td><p></p></td></tr></table>
+PONTUAÇÃO GERAL
+
+(SOMATÓRIO DAS PONTUAÇÕES DOS ITENS 2.1, 2.2, 2.3, 2.4, 3.1, 3.2, 3.3, 3.4, 4.1 e 4.2)
 
 Local; data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_/\_\_\_\_/\_\_\_\_\_
 
@@ -291,7 +318,12 @@ E-mail: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Informe, no quadro abaixo, por ordem de prioridade, para quais Escolas Cívico-Militares (Ecim) listadas no Anexo "E" deseja ser voluntário para participar do processo seletivo. Observar, rigorosamente, o disposto no § 5º do art. 5º da Portaria Normativa nº 12/GM-MD, de 29 de janeiro de 2020, a seguir transcrito: "O candidato poderá inscrever-se para concorrer às vagas existentes em municípios que estejam localizados somente numa única região metropolitana, conforme o disposto no Anexo E".
 
-<table><tr></tr><tr><td><p>Ordem de Prioridade</p></td><td><p>Nome do município-UF</p></td><td><p>Nome da Ecim</p></td></tr><tr><td><p>1</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Ordem de Prioridade | Nome do município-UF | Nome da Ecim |
+| --- | --- | --- |
+| 1 |  |  |
+| 2 |  |  |
+| 3 |  |  |
+| 4 |  |  |
 
 6\. Formação Acadêmica
 
@@ -309,7 +341,9 @@ Cursos com carga horária igual ou superior a 201 horas/aula - 15 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Sigla</p></td><td><p>Período do Curso</p></td><td><p>Carga Horária</p></td><td><p>OM do Curso</p></td><td><p>Nº e data do Bol. Int. da conclusão do curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Sigla | Período do Curso | Carga Horária | OM do Curso | Nº e data do Bol. Int. da conclusão do curso | Pontos |
+| --- | --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |  |
 
 6.2 Cursos profissionais militares nas áreas de Administração / Gestão de Pessoas / Psicologia / Assistência Social:
 
@@ -325,7 +359,9 @@ Cursos com carga horária igual ou superior a 201 horas/aula - 7 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Sigla</p></td><td><p>Período do Curso</p></td><td><p>Carga Horária</p></td><td><p>OM do Curso</p></td><td><p>Nº e data do Bol. Int. da conclusão do curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Sigla | Período do Curso | Carga Horária | OM do Curso | Nº e data do Bol. Int. da conclusão do curso | Pontos |
+| --- | --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |  |
 
 6.3 Cursos de formação de nível superior nas áreas de Ensino / Educação:
 
@@ -341,7 +377,9 @@ Cursos de pós-graduação STRICTO SENSU (DOUTORADO) - 17 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Período do Curso</p></td><td><p>Instituição de Ensino do Curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO TOTAL</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Período do Curso | Instituição de Ensino do Curso | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO TOTAL |  |  |  |
 
 6.4 Cursos de formação de nível superior nas áreas de Administração / Gestão de Pessoas / Psicologia / Assistência Social:
 
@@ -357,7 +395,9 @@ Cursos de pós-graduação STRICTO SENSU (DOUTORADO) - 15 pontos;
 
 Período do curso: citar a data de início e término - DD/MM/AAAA a DD/MM/AAAA
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Período do Curso</p></td><td><p>Instituição de Ensino do Curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO TOTAL</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Período do Curso | Instituição de Ensino do Curso | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO TOTAL |  |  |  |
 
 7\. Experiência/qualificação profissional Militar
 
@@ -375,9 +415,10 @@ Cargos com duração de 19 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo/função/comissão, sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol. /O. Svç designação</p></td><td><p>Nº e data do Bol./O. Svç dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| Nome completo do cargo/função/comissão, sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol. /O. Svç designação | Nº e data do Bol./O. Svç dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
 
-<table><tr></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+PONTUAÇÃO
 
 7.2 Cargos de Comando, Direção, Chefia, Coordenação, Supervisão ou Instrutor de Cursos ou Estágios realizados em Organizações Militares das Forças Armadas, desde que ligados às áreas de ensino e envolvidos com formação, pós-formação, especialização, treinamento, capacitação e instrução de militares em quaisquer postos ou graduações, incluindo os Colégios Militares:
 
@@ -393,7 +434,9 @@ Cargos com duração de 19 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol. /O. Svç designação</p></td><td><p>Nº e data do Bol. /O. Svç dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol. /O. Svç designação | Nº e data do Bol. /O. Svç dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |
 
 8\. Experiência/qualificação profissional Civil
 
@@ -409,7 +452,9 @@ Cargos com duração de 18 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>Nome do Estabelecimento de ensino</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | Nome do Estabelecimento de ensino | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
 8.2 Cargos de Coordenador, Supervisor ou Professor de cursos de Colégios, Escolas, Estabelecimentos ou Instituições de ensino públicas ou privadas
 
@@ -423,9 +468,13 @@ Cargos com duração de 18 a 23 meses - 7 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 10 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>Nome do Estabelecimento de ensino</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | Nome do Estabelecimento de ensino | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
-<table><tr></tr><tr><td><p>PONTUAÇÃO GERAL</p><p>(SOMATÓRIO DAS PONTUAÇÕES DOS ITENS 2.1, 2.2, 2.3, 2.4, 3.1, 3.2, 4.1 e 4.2)</p></td><td><p></p></td></tr></table>
+PONTUAÇÃO GERAL
+
+(SOMATÓRIO DAS PONTUAÇÕES DOS ITENS 2.1, 2.2, 2.3, 2.4, 3.1, 3.2, 4.1 e 4.2)
 
 Local; data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_/\_\_\_\_/\_\_\_\_\_
 
@@ -483,7 +532,12 @@ E-mail: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Informe, no quadro abaixo, por ordem de prioridade, para quais Escolas Cívico-Militares (Ecim) listadas no Anexo "E" e/ou para tarefa na coordenação nacional (especificada no Anexo "F") deseja ser voluntário para participar do processo seletivo. Observar, rigorosamente, o disposto no § 5º do art. 5º da Portaria Normativa nº 12/GM-MD, de 29 de janeiro de 2020, a seguir transcrito: "O candidato poderá inscrever-se para concorrer às vagas existentes em municípios que estejam localizados somente numa única região metropolitana, conforme o disposto no Anexo E".
 
-<table><tr></tr><tr><td><p>Ordem de Prioridade</p></td><td><p>Nome do município-UF</p></td><td><p>Nome da Ecim ou Tarefa na Coord. Nacional</p></td></tr><tr><td><p>1</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p></p></td><td><p></p></td></tr></table>
+| Ordem de Prioridade | Nome do município-UF | Nome da Ecim ou Tarefa na Coord. Nacional |
+| --- | --- | --- |
+| 1 |  |  |
+| 2 |  |  |
+| 3 |  |  |
+| 4 |  |  |
 
 10\. Formação Acadêmica
 
@@ -501,7 +555,9 @@ Cursos com carga horária igual ou superior a 201 horas/aula - 15 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Sigla</p></td><td><p>Período do Curso</p></td><td><p>Carga Horária</p></td><td><p>OM do Curso</p></td><td><p>Nº e data do Bol. Int da conclusão do curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Sigla | Período do Curso | Carga Horária | OM do Curso | Nº e data do Bol. Int da conclusão do curso | Pontos |
+| --- | --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |  |
 
 10.2 Cursos profissionais militares nas áreas de Administração / Gestão de Pessoas / Psicologia / Assistência Social:
 
@@ -517,7 +573,9 @@ Cursos com carga horária igual ou superior a 201 horas/aula - 7 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Sigla</p></td><td><p>Período do Curso</p></td><td><p>Carga Horária</p></td><td><p>OM do Curso</p></td><td><p>Nº e data do Bol. Int. da conclusão do curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Sigla | Período do Curso | Carga Horária | OM do Curso | Nº e data do Bol. Int. da conclusão do curso | Pontos |
+| --- | --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |  |
 
 10.3 Cursos de formação de nível superior nas áreas de Ensino / Educação:
 
@@ -533,7 +591,9 @@ Cursos de pós-graduação STRICTO SENSU (DOUTORADO) - 17 pontos;
 
 Período do curso: citar a data de início e de término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Período do Curso</p></td><td><p>Instituição de Ensino do Curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO TOTAL</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Período do Curso | Instituição de Ensino do Curso | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO TOTAL |  |  |  |
 
 10.4 Cursos de formação de nível superior nas áreas de Administração / Gestão de Pessoas / Psicologia / Assistência Social:
 
@@ -549,7 +609,9 @@ Cursos de pós-graduação STRICTO SENSU (DOUTORADO) - 15 pontos;
 
 Período do curso: citar a data de início e término - DD/MM/AAAA a DD/MM/AAAA.
 
-<table><tr></tr><tr><td><p>Nome completo do curso sem abreviatura</p></td><td><p>Período do Curso</p></td><td><p>Instituição de Ensino do Curso</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO TOTAL</p></td><td><p></p></td></tr></table>
+| Nome completo do curso sem abreviatura | Período do Curso | Instituição de Ensino do Curso | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO TOTAL |  |  |  |
 
 11\. Experiência/qualificação profissional Militar
 
@@ -567,7 +629,9 @@ Cargos com duração de 19 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo/função/comissão, sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol./ O. Svç designação</p></td><td><p>Nº e data do Bol. /O. Svç dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo/função/comissão, sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol./ O. Svç designação | Nº e data do Bol. /O. Svç dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |
 
 11.2 Cargos de Coordenação, Supervisão, Instrutor ou Monitor de Cursos ou Estágios realizados em Organizações Militares das Forças Armadas, desde que ligados às áreas de ensino e envolvidos com formação, pós-formação, especialização, treinamento, capacitação e instrução de militares em quaisquer postos ou graduações, incluindo os Colégios Militares:
 
@@ -583,7 +647,9 @@ Cargos com duração de 19 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>OM vinculada</p></td><td><p>Nº e data do Bol. /O. Svç designação</p></td><td><p>Nº e data do Bol./O. Svç da dispensa</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | OM vinculada | Nº e data do Bol. /O. Svç designação | Nº e data do Bol./O. Svç da dispensa | Pontos |
+| --- | --- | --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |  |  |
 
 12\. Experiência/qualificação profissional Civil
 
@@ -599,7 +665,9 @@ Cargos com duração de 18 a 23 meses - 15 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 20 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>Nome do Estabelecimento de ensino</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | Nome do Estabelecimento de ensino | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
 12.2 Cargos de Coordenador, Supervisor ou Professor de cursos de Colégios, Escolas, Estabelecimentos ou Instituições de ensino públicas ou privadas
 
@@ -613,9 +681,13 @@ Cargos com duração de 18 a 23 meses - 7 pontos;
 
 Cargos com duração igual ou superior a 24 meses - 10 pontos.
 
-<table><tr></tr><tr><td><p>Nome completo do cargo sem abreviatura</p></td><td><p>Período exercido</p></td><td><p>Nome do Estabelecimento de ensino</p></td><td><p>Pontos</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>PONTUAÇÃO</p></td><td><p></p></td></tr></table>
+| Nome completo do cargo sem abreviatura | Período exercido | Nome do Estabelecimento de ensino | Pontos |
+| --- | --- | --- | --- |
+| PONTUAÇÃO |  |  |  |
 
-<table><tr></tr><tr><td><p>PONTUAÇÃO GERAL</p><p>(SOMATÓRIO DAS PONTUAÇÕES DOS ITENS 2.1, 2.2, 2.3, 2.4, 3.1, 3.2, 4.1 e 4.2)</p></td><td><p></p></td></tr></table>
+PONTUAÇÃO GERAL
+
+(SOMATÓRIO DAS PONTUAÇÕES DOS ITENS 2.1, 2.2, 2.3, 2.4, 3.1, 3.2, 4.1 e 4.2)
 
 Local; data: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_/\_\_\_\_/\_\_\_\_\_
 
@@ -647,7 +719,16 @@ CRONOGRAMA DE EVENTOS PARA O PECIM
 
 1 - Oficiais e Praças
 
-<table><tr></tr><tr><td><p>NR</p></td><td><p>EVENTO</p></td><td><p>DATA/PERÍODO</p></td><td><p>RESPONSÁVEL</p></td></tr><tr><td><p>1</p></td><td><p>INSCRIÇÃO DOS CANDIDATOS.</p></td><td><p>DE 13 A 31 DE JULHO</p></td><td><p>CANDIDATOS</p></td></tr><tr><td><p>2</p></td><td><p>ANÁLISE DAS FICHAS DE INSCRIÇÃO DOS MILITARES PARA A SELEÇÃO PRELIMINAR DE CANDIDATOS.</p></td><td><p>ATÉ 7 DE AGOSTO</p></td><td><p>FORÇAS ARMADAS</p></td></tr><tr><td><p>3</p></td><td><p>REMESSA DAS FICHAS DE INSCRIÇÃO DOS CANDIDATOS PRÉ-SELECIONADOS AO MINISTÉRIO DA DEFESA (POR FORÇA ARMADA: ATÉ 3 CANDIDATOS POR VAGA DE OFICIAL E 2 CANDIDATOS POR VAGA DE PRAÇA).</p></td><td><p>ATÉ 11 DE AGOSTO</p></td><td><p>FORÇAS ARMADAS</p></td></tr><tr><td><p>4</p></td><td><p>REUNIÕES PARA SELEÇÃO FINAL DOS MILITARES CANDIDATOS PELO MINISTÉRIO DA DEFESA, PELO MINISTÉRIO DA EDUCAÇÃO E PELAS FORÇAS ARMADAS (DEFINIÇÃO DO CANDIDATO TITULAR E DO SUPLENTE, POR VAGA).</p></td><td><p>DE 13 A 18 DE AGOSTO</p></td><td><p>MINISTÉRIO DA EDUCAÇÃO, MINISTÉRIO DA DEFESA E FORÇAS ARMADAS</p></td></tr><tr><td><p>5</p></td><td><p>INFORMAÇÃO DOS MILITARES SELECIONADOS AO MINISTÉRIO DA EDUCAÇÃO E ÀS FORÇAS ARMADAS.</p></td><td><p>ATÉ 20 DE AGOSTO</p></td><td><p>MINISTÉRIO DA DEFESA</p></td></tr><tr><td><p>6</p></td><td><p>CONTRATAÇÃO DOS MILITARES (DATA DE INÍCIO DA TAREFA: 9 DE SETEMBRO).</p></td><td><p>DE 21 DE AGOSTO A 4 DE SETEMBRO</p></td><td><p>FORÇAS ARMADAS</p></td></tr><tr><td><p>7</p></td><td><p>PUBLICAÇÃO DAS PORTARIAS DE CONTRATAÇÃO DOS MILITARES NO DIÁRIO OFICIAL DA UNIÃO.</p></td><td><p>ATÉ 8 DE SETEMBRO</p></td><td><p>FORÇAS ARMADAS</p></td></tr><tr><td><p>8</p></td><td><p>QUALIFICAÇÃO DOS MILITARES CONTRATADOS.</p></td><td><p>DE 9 A 18 DE SETEMBRO</p></td><td><p>MINISTÉRIO DA EDUCAÇÃO</p></td></tr></table>
+| NR | EVENTO | DATA/PERÍODO | RESPONSÁVEL |
+| --- | --- | --- | --- |
+| 1 | INSCRIÇÃO DOS CANDIDATOS. | DE 13 A 31 DE JULHO | CANDIDATOS |
+| 2 | ANÁLISE DAS FICHAS DE INSCRIÇÃO DOS MILITARES PARA A SELEÇÃO PRELIMINAR DE CANDIDATOS. | ATÉ 7 DE AGOSTO | FORÇAS ARMADAS |
+| 3 | REMESSA DAS FICHAS DE INSCRIÇÃO DOS CANDIDATOS PRÉ-SELECIONADOS AO MINISTÉRIO DA DEFESA (POR FORÇA ARMADA: ATÉ 3 CANDIDATOS POR VAGA DE OFICIAL E 2 CANDIDATOS POR VAGA DE PRAÇA). | ATÉ 11 DE AGOSTO | FORÇAS ARMADAS |
+| 4 | REUNIÕES PARA SELEÇÃO FINAL DOS MILITARES CANDIDATOS PELO MINISTÉRIO DA DEFESA, PELO MINISTÉRIO DA EDUCAÇÃO E PELAS FORÇAS ARMADAS (DEFINIÇÃO DO CANDIDATO TITULAR E DO SUPLENTE, POR VAGA). | DE 13 A 18 DE AGOSTO | MINISTÉRIO DA EDUCAÇÃO, MINISTÉRIO DA DEFESA E FORÇAS ARMADAS |
+| 5 | INFORMAÇÃO DOS MILITARES SELECIONADOS AO MINISTÉRIO DA EDUCAÇÃO E ÀS FORÇAS ARMADAS. | ATÉ 20 DE AGOSTO | MINISTÉRIO DA DEFESA |
+| 6 | CONTRATAÇÃO DOS MILITARES (DATA DE INÍCIO DA TAREFA: 9 DE SETEMBRO). | DE 21 DE AGOSTO A 4 DE SETEMBRO | FORÇAS ARMADAS |
+| 7 | PUBLICAÇÃO DAS PORTARIAS DE CONTRATAÇÃO DOS MILITARES NO DIÁRIO OFICIAL DA UNIÃO. | ATÉ 8 DE SETEMBRO | FORÇAS ARMADAS |
+| 8 | QUALIFICAÇÃO DOS MILITARES CONTRATADOS. | DE 9 A 18 DE SETEMBRO | MINISTÉRIO DA EDUCAÇÃO |
 
 ANEXO E
 
@@ -655,9 +736,41 @@ QUANTITATIVOS MÁXIMOS DE VAGAS PARA CONTRAÇÃO DE MILITARES
 
 PARA AS ESCOLAS CÍVICO-MILITARES (ECIM)
 
-<table><tr></tr><tr><td><p>U.F.</p></td><td><p>MUNICÍPIO</p></td><td><p>NOME DA ESCOLA</p></td><td><p>OF SUP / GESTÃO ESC</p></td><td><p>OF INT-SUB/ GESTÃO EDUC.</p></td><td><p>PR (SO/ST/SGT) / MONITORIA</p></td></tr><tr><td></td><td></td><td></td><td><p>V</p></td><td><p>S</p></td><td><p>M</p></td><td><p>N</p></td><td><p>V</p></td><td><p>S</p></td><td><p>M</p></td><td><p>N</p></td><td><p>V</p></td><td><p>S</p></td><td><p>M</p></td><td><p>N</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>Escola Estadual Professor Nelson Alves Ferreira</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>11</p></td><td><p>3</p></td><td><p>4</p></td><td><p>10</p></td></tr><tr><td></td><td></td><td><p>Escola Estadual Professora Tereza Siqueira Tupinambá</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>14</p></td><td><p>4</p></td><td><p>1</p></td><td><p>17</p></td></tr><tr><td></td><td></td><td><p>Escola Estadual Professor Reinaldo Thompson</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>13</p></td><td><p>4</p></td><td><p>4</p></td><td><p>13</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPÁ</p></td><td><p>Escola Estadual Antônio Ferreira Lima Neto</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>16</p></td><td><p>5</p></td><td><p>0</p></td><td><p>21</p></td></tr><tr><td></td><td></td><td><p>Escola Estadual Antônio Munhoz Lopes</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>16</p></td><td><p>5</p></td><td><p>0</p></td><td><p>21</p></td></tr><tr><td><p>PA</p></td><td><p>BELÉM</p></td><td><p>Liceu Escola de Artes e Ofícios Mestre Raimundo Cardoso</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>14</p></td><td><p>4</p></td><td><p>10</p></td><td><p>8</p></td></tr><tr><td><p>RO</p></td><td><p>PORTO VELHO</p></td><td><p>EEEFM Ulisses Guimarães</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>16</p></td><td><p>5</p></td><td><p>1</p></td><td><p>20</p></td></tr><tr><td><p>RR</p></td><td><p>BOA VISTA</p></td><td><p>Escola Estadual Fagundes Varela</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>13</p></td><td><p>4</p></td><td><p>6</p></td><td><p>11</p></td></tr><tr><td><p>BA</p></td><td><p>F. DE SANTANA</p></td><td><p>Escola Municipal Quinze de Novembro</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>10</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td></tr><tr><td><p>MA</p></td><td><p>SÃO LUÍS</p></td><td><p>Unidade Integrada Duque de Caxias</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>7</p></td><td><p>2</p></td><td><p>0</p></td><td><p>9</p></td></tr><tr><td><p>PB</p></td><td><p>JOÃO PESSOA</p></td><td><p>Caixa Escolar Chico Xavier (Escola Municipal Chico Xavier)</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>6</p></td><td><p>2</p></td><td><p>15</p></td><td><p>0</p></td></tr><tr><td><p>PE</p></td><td><p>J. GUARARAPES</p></td><td><p>Escola Municipal Natividade Saldanha</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>10</p></td><td><p>3</p></td><td><p>16</p></td><td><p>0</p></td></tr><tr><td><p>RN</p></td><td><p>NATAL</p></td><td><p>Escola Municipal Professor Verissimo de Melo</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>14</p></td><td><p>4</p></td><td><p>12</p></td><td><p>6</p></td></tr><tr><td><p>DF</p></td><td><p>SANTA MARIA</p></td><td><p>Centro Educacional 416 de Santa Maria</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>16</p></td><td><p>5</p></td><td><p>5</p></td><td><p>16</p></td></tr><tr><td></td><td><p>GAMA</p></td><td><p>Centro de Ensino Fundamental 05 do Gama</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>11</p></td><td><p>3</p></td><td><p>6</p></td><td><p>8</p></td></tr><tr><td><p>MT</p></td><td><p>CUIABÁ</p></td><td><p>Escola Professora Maria Dimpina Lobo Duarte</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>9</p></td><td><p>3</p></td><td><p>4</p></td><td><p>8</p></td></tr><tr><td><p>MS</p></td><td><p>CORUMBÁ</p></td><td><p>Escola Municipal José de Souza Damy</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>5</p></td><td><p>2</p></td><td><p>14</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>BELO HORIZONTE</p></td><td><p>Escola Estadual Princesa Isabel</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>15</p></td><td><p>5</p></td><td><p>4</p></td><td><p>16</p></td></tr><tr><td></td><td><p>IBIRITÉ</p></td><td><p>Escola Estadual dos Palmares</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>10</p></td><td><p>3</p></td><td><p>4</p></td><td><p>9</p></td></tr><tr><td></td><td><p>BARBACENA</p></td><td><p>Escola Municipal Embaixador Martim Francisco</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>7</p></td><td><p>2</p></td><td><p>8</p></td><td><p>1</p></td></tr><tr><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td><td><p>3ª CRE</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>9</p></td><td><p>3</p></td><td><p>26</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>SOROCABA</p></td><td><p>A SER INFORMADO</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>16</p></td><td><p>5</p></td><td><p>0</p></td><td><p>21</p></td></tr><tr><td><p>PR</p></td><td><p>CURITIBA</p></td><td><p>Colégio Estadual Beatriz Faria Ansay</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>16</p></td><td><p>5</p></td><td><p>5</p></td><td><p>16</p></td></tr></table>
+| U.F. | MUNICÍPIO | NOME DA ESCOLA | OF SUP / GESTÃO ESC | OF INT-SUB/ GESTÃO EDUC. | PR (SO/ST/SGT) / MONITORIA |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | V | S | M | N | V | S | M | N | V | S | M | N |
+| AM | MANAUS | Escola Estadual Professor Nelson Alves Ferreira | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 11 | 3 | 4 | 10 |
+|  |  | Escola Estadual Professora Tereza Siqueira Tupinambá | 1 | 1 | 0 | 2 | 1 | 1 | 0 | 2 | 14 | 4 | 1 | 17 |
+|  |  | Escola Estadual Professor Reinaldo Thompson | 1 | 1 | 0 | 2 | 1 | 1 | 0 | 2 | 13 | 4 | 4 | 13 |
+| AP | MACAPÁ | Escola Estadual Antônio Ferreira Lima Neto | 1 | 1 | 0 | 2 | 1 | 1 | 0 | 2 | 16 | 5 | 0 | 21 |
+|  |  | Escola Estadual Antônio Munhoz Lopes | 1 | 1 | 0 | 2 | 1 | 1 | 0 | 2 | 16 | 5 | 0 | 21 |
+| PA | BELÉM | Liceu Escola de Artes e Ofícios Mestre Raimundo Cardoso | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 14 | 4 | 10 | 8 |
+| RO | PORTO VELHO | EEEFM Ulisses Guimarães | 1 | 1 | 0 | 2 | 1 | 1 | 1 | 1 | 16 | 5 | 1 | 20 |
+| RR | BOA VISTA | Escola Estadual Fagundes Varela | 1 | 1 | 0 | 2 | 1 | 1 | 1 | 1 | 13 | 4 | 6 | 11 |
+| BA | F. DE SANTANA | Escola Municipal Quinze de Novembro | 1 | 1 | 2 | 0 | 1 | 1 | 2 | 0 | 10 | 3 | 5 | 8 |
+| MA | SÃO LUÍS | Unidade Integrada Duque de Caxias | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 7 | 2 | 0 | 9 |
+| PB | JOÃO PESSOA | Caixa Escolar Chico Xavier (Escola Municipal Chico Xavier) | 1 | 1 | 2 | 0 | 1 | 1 | 2 | 0 | 6 | 2 | 15 | 0 |
+| PE | J. GUARARAPES | Escola Municipal Natividade Saldanha | 1 | 1 | 2 | 0 | 1 | 1 | 2 | 0 | 10 | 3 | 16 | 0 |
+| RN | NATAL | Escola Municipal Professor Verissimo de Melo | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 14 | 4 | 12 | 6 |
+| DF | SANTA MARIA | Centro Educacional 416 de Santa Maria | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 16 | 5 | 5 | 16 |
+|  | GAMA | Centro de Ensino Fundamental 05 do Gama | 1 | 1 | 2 | 0 | 1 | 1 | 2 | 0 | 11 | 3 | 6 | 8 |
+| MT | CUIABÁ | Escola Professora Maria Dimpina Lobo Duarte | 1 | 1 | 0 | 2 | 1 | 1 | 2 | 0 | 9 | 3 | 4 | 8 |
+| MS | CORUMBÁ | Escola Municipal José de Souza Damy | 1 | 1 | 0 | 2 | 1 | 1 | 2 | 0 | 5 | 2 | 14 | 0 |
+| MG | BELO HORIZONTE | Escola Estadual Princesa Isabel | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 15 | 5 | 4 | 16 |
+|  | IBIRITÉ | Escola Estadual dos Palmares | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 10 | 3 | 4 | 9 |
+|  | BARBACENA | Escola Municipal Embaixador Martim Francisco | 1 | 1 | 0 | 2 | 1 | 1 | 0 | 2 | 7 | 2 | 8 | 1 |
+| RJ | RIO DE JANEIRO | 3ª CRE | 1 | 1 | 2 | 0 | 1 | 1 | 2 | 0 | 9 | 3 | 26 | 0 |
+| SP | SOROCABA | A SER INFORMADO | 1 | 1 | 0 | 2 | 1 | 1 | 0 | 2 | 16 | 5 | 0 | 21 |
+| PR | CURITIBA | Colégio Estadual Beatriz Faria Ansay | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 16 | 5 | 5 | 16 |
 
-<table><tr></tr><tr><td></td><td><p>COLOMBO</p></td><td><p>Colégio Estadual Vinicius de Moraes</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>14</p></td><td><p>4</p></td><td><p>11</p></td><td><p>7</p></td></tr><tr><td></td><td><p>FOZ DO IGUAÇU</p></td><td><p>Colégio Estadual Tancredo de Almeida Neves</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>15</p></td><td><p>5</p></td><td><p>5</p></td><td><p>15</p></td></tr><tr><td><p>RS</p></td><td><p>URUGUAIANA</p></td><td><p>EMEF Complexo Escolar Elvira Ceratti - CAIC</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>4</p></td><td><p>1</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>SC</p></td><td><p>BIGUAÇU</p></td><td><p>EEB Emérita Duarte Silva e Souza</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>14</p></td><td><p>4</p></td><td><p>2</p></td><td><p>16</p></td></tr><tr><td></td><td><p>ITAJAÍ</p></td><td><p>Escola Básica Melvin Jones</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>9</p></td><td><p>3</p></td><td><p>0</p></td><td><p>12</p></td></tr><tr><td></td><td><p>PALHOÇA</p></td><td><p>EEB Prof. Ângelo Cascaes Tancredo</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>11</p></td><td><p>3</p></td><td><p>4</p></td><td><p>10</p></td></tr><tr><td><p>TOTAIS</p></td><td><p>29</p></td><td><p>29</p></td><td><p>25</p></td><td><p>33</p></td><td><p>29</p></td><td><p>29</p></td><td><p>31</p></td><td><p>27</p></td><td><p>341</p></td><td><p>104</p></td><td><p>176</p></td><td><p>300</p></td></tr></table>
+|  | COLOMBO | Colégio Estadual Vinicius de Moraes | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 14 | 4 | 11 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | FOZ DO IGUAÇU | Colégio Estadual Tancredo de Almeida Neves | 1 | 1 | 0 | 2 | 1 | 1 | 1 | 1 | 15 | 5 | 5 | 15 |
+| RS | URUGUAIANA | EMEF Complexo Escolar Elvira Ceratti - CAIC | 1 | 1 | 0 | 2 | 1 | 1 | 1 | 1 | 4 | 1 | 4 | 1 |
+| SC | BIGUAÇU | EEB Emérita Duarte Silva e Souza | 1 | 1 | 2 | 0 | 1 | 1 | 2 | 0 | 14 | 4 | 2 | 16 |
+|  | ITAJAÍ | Escola Básica Melvin Jones | 1 | 1 | 0 | 2 | 1 | 1 | 0 | 2 | 9 | 3 | 0 | 12 |
+|  | PALHOÇA | EEB Prof. Ângelo Cascaes Tancredo | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 11 | 3 | 4 | 10 |
+| TOTAIS | 29 | 29 | 25 | 33 | 29 | 29 | 31 | 27 | 341 | 104 | 176 | 300 |  |  |
 
 LEGENDA:
 
@@ -679,7 +792,30 @@ ANEXO F
 
 QUANTITATIVOS MÁXIMOS DE VAGAS PARA CONTRAÇÃO DE MILITARES PARA TAREFAS LIGADAS À COORDENAÇÃO NACIONAL E COORDENAÇÃO REGIONAL DO PECIM
 
-<table><tr></tr><tr><td><p>RG</p></td><td><p>U.F.</p></td><td><p>MUNICÍPIO</p></td><td><p>TAREFAS NA COORDENAÇÃO DO PECIM</p></td><td><p>V</p></td><td><p>S</p></td><td><p>M</p></td><td><p>N</p></td></tr><tr><td><p>N</p></td><td><p>Amapá</p></td><td><p>Macapá</p></td><td><p>COORD. REGIONAL - OFICIAL SUPERIOR (Manaus)</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Amazonas</p></td><td><p>Manaus</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Pará</p></td><td><p>Belém</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Rondônia</p></td><td><p>Porto Velho</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Roraima</p></td><td><p>Boa Vista</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>NE</p></td><td><p>Maranhão</p></td><td><p>São Luís</p></td><td><p>COORD. REGIONAL - OFICIAL SUPERIOR (Recife)</p><p></p><p>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO /SUBALTERNO (Natal)</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Pernambuco</p></td><td><p>Recife</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>Rio Grande do Norte</p></td><td><p>Natal</p></td><td></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>CO</p></td><td><p>Distrito Federal</p></td><td><p>Brasília</p></td><td><p>COORD. NACIONAL - OFICIAL SUPERIOR (Brasília)</p><p></p><p>COORD. REGIONAL - OFICIAL SUPERIOR (Brasília)</p></td><td><p>3</p></td><td><p>3</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td></td><td><p>Mato Grosso</p></td><td><p>Cuiabá</p></td><td></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td><p>Mato Grosso do Sul</p></td><td><p>Corumbá</p></td><td></td><td><p>3</p></td><td><p>3</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td></td><td></td><td></td><td><p>AUX. COORD. NACIONAL - PRAÇA (SO/ST/SGT) (Brasília)</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>SE</p></td><td><p>Minas Gerais</p></td><td><p>Belo Horizonte</p></td><td><p>COORD. REGIONAL - OFICIAL SUPERIOR (Belo Horizonte)</p><p></p><p>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Rio de Janeiro)</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td></td><td><p>Rio de Janeiro</p></td><td><p>Rio de Janeiro</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>São Paulo</p></td><td><p>Sorocaba</p></td><td></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>S</p></td><td><p>Paraná</p></td><td><p>Curitiba</p></td><td><p>COORD. REGIONAL - OFICIAL SUPERIOR (Curitiba)</p><p>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Foz do Iguaçu)</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td></td><td></td><td><p>Foz do Iguaçu</p></td><td></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td></td><td><p>Santa Catarina</p></td><td><p>Florianópolis</p></td><td></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td></td><td><p>Rio Grande do Sul</p></td><td><p>Porto Alegre</p></td><td></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td></td><td></td><td></td><td><p>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Florianópolis)</p></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td><p>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Porto Alegre)</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAIS</p></td><td><p>16</p></td><td><p>11</p></td><td><p>18</p></td><td><p>10</p></td></tr></table>
+| RG | U.F. | MUNICÍPIO | TAREFAS NA COORDENAÇÃO DO PECIM | V | S | M | N |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| N | Amapá | Macapá | COORD. REGIONAL - OFICIAL SUPERIOR (Manaus) | 1 | 1 | 0 | 2 |
+|  | Amazonas | Manaus |  |  |  |  |  |
+|  | Pará | Belém |  |  |  |  |  |
+|  | Rondônia | Porto Velho |  |  |  |  |  |
+|  | Roraima | Boa Vista |  |  |  |  |  |
+| NE | Maranhão | São Luís | COORD. REGIONAL - OFICIAL SUPERIOR (Recife)<br>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO /SUBALTERNO (Natal) | 1 | 1 | 1 | 1 |
+|  | Pernambuco | Recife |  |  |  |  |  |
+|  | Rio Grande do Norte | Natal |  | 1 | 0 | 1 | 0 |
+| CO | Distrito Federal | Brasília | COORD. NACIONAL - OFICIAL SUPERIOR (Brasília)<br>COORD. REGIONAL - OFICIAL SUPERIOR (Brasília) | 3 | 3 | 4 | 2 |
+|  | Mato Grosso | Cuiabá |  | 1 | 1 | 1 | 1 |
+|  | Mato Grosso do Sul | Corumbá |  | 3 | 3 | 3 | 3 |
+|  |  |  | AUX. COORD. NACIONAL - PRAÇA (SO/ST/SGT) (Brasília) |  |  |  |  |
+| SE | Minas Gerais | Belo Horizonte | COORD. REGIONAL - OFICIAL SUPERIOR (Belo Horizonte)<br>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Rio de Janeiro) | 1 | 1 | 2 | 0 |
+|  | Rio de Janeiro | Rio de Janeiro |  |  |  |  |  |
+|  | São Paulo | Sorocaba |  | 1 | 0 | 1 | 0 |
+| S | Paraná | Curitiba | COORD. REGIONAL - OFICIAL SUPERIOR (Curitiba)<br>SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Foz do Iguaçu) | 1 | 1 | 1 | 1 |
+|  |  | Foz do Iguaçu |  | 1 | 0 | 1 | 0 |
+|  | Santa Catarina | Florianópolis |  | 1 | 0 | 2 | 0 |
+|  | Rio Grande do Sul | Porto Alegre |  | 1 | 0 | 1 | 0 |
+|  |  |  | SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Florianópolis) |  |  |  |  |
+|  |  |  | SUB-COORD. REGIONAL - OFICIAL INTERMEDIÁRIO/SUBALTERNO (Porto Alegre) |  |  |  |  |
+| TOTAIS | 16 | 11 | 18 | 10 |  |  |  |
 
 LEGENDA:
 

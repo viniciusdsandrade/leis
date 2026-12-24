@@ -37,11 +37,15 @@ Considerando a avaliação da Coordenação-Geral Atenção Especializada - CGAE
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito como tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica - Habilitação - como 05.06
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO DE HABILITAÇÃO</p> 			</td> 			<td> 			<p>CNPJ</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>ESTABELECIMENTO/GESTÃO/MUNICÍPIO/ESTADO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS</p> 			</td> 			<td> 			<p>30.483.212/0002-19</p> 			</td> 			<td> 			<p>9516409</p> 			</td> 			<td> 			<p>SERVICOS DE OLHOS DE UNIAO - SEOMA SERVICOS DE OLHOS E OTORRINO DE MACEIO EIRELI - Gestão Municipal - União dos Palmares/AL NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p> 			</td> 		</tr> 	</tbody> </table>
+| CÓDIGO DE HABILITAÇÃO | CNPJ | CNES | ESTABELECIMENTO/GESTÃO/MUNICÍPIO/ESTADO |
+| --- | --- | --- | --- |
+| 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS | 30.483.212/0002-19 | 9516409 | SERVICOS DE OLHOS DE UNIAO - SEOMA SERVICOS DE OLHOS E OTORRINO DE MACEIO EIRELI - Gestão Municipal - União dos Palmares/AL NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |
 
 **Art. 2º** Fica desabilitado o estabelecimento a seguir descrito como TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA - Habilitação - como 05.06:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>CÓDIGO DE HABILITAÇÃO</p> 			</td> 			<td> 			<p>CNPJ</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>ESTABELECIMENTO/GESTÃO/MUNICÍPIO/ESTADO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS</p> 			</td> 			<td> 			<p>09.314.039/0004-09</p> 			</td> 			<td> 			<p>6849814</p> 			</td> 			<td> 			<p>HOSPITAL UNIAO - IOFAL SERVIÇOS MEDICOS HOSPITALARES LTDA -Gestão Municipal - União dos Palmares/AL.NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA</p> 			</td> 		</tr> 	</tbody> </table>
+| CÓDIGO DE HABILITAÇÃO | CNPJ | CNES | ESTABELECIMENTO/GESTÃO/MUNICÍPIO/ESTADO |
+| --- | --- | --- | --- |
+| 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS | 09.314.039/0004-09 | 6849814 | HOSPITAL UNIAO - IOFAL SERVIÇOS MEDICOS HOSPITALARES LTDA -Gestão Municipal - União dos Palmares/AL.NO ÂMBITO DA POLÍTICA NACIONAL DE ATENÇÃO OFTALMOLÓGICA |
 
 **Parágrafo único.** A habilitação descrita no art. 1º não acarreta impacto financeiro para o Ministério da Saúde.
 

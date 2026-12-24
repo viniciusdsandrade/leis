@@ -53,4 +53,6 @@ GILBERTO OCCHI
 
 UNIDADE MÓVEL (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Número Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>RS</p></td><td><p>São Leopoldo</p></td><td><p>431870</p></td><td><p>9240977</p></td><td><p>Motocicleta</p></td><td><p>25000.474017/2017-87</p></td><td><p>Municipal</p></td><td><p>82.48</p></td><td><p>17330</p></td><td><p>R$ 84.000,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código | Número Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | São Leopoldo | 431870 | 9240977 | Motocicleta | 25000.474017/2017-87 | Municipal | 82.48 | 17330 | R$ 84.000,00 |

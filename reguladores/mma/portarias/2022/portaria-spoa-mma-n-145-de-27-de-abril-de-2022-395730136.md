@@ -21,7 +21,9 @@ O SUBSECRETÁRIO DE PLANEJAMENTO, ORÇAMENTO E ADMINISTRAÇÃO, DO MINISTÉRIO D
 
 **Art. 1º** Alterar o "Limite OBTV para o Convenente" de R$ 89.116,20 para o novo limite de R$ 103.116,20 (cento e três mil, cento e dezesseis reais e vinte centavos), em favor da Associação Para Conservação das Aves do Brasil- SAVE Brasil, referente ao Termo de Fomento nº 900971/2020, firmado com a União, por intermédio do Ministério do Meio Ambiente, com base em prévia análise técnica sobre a necessidade da medida e o montante financeiro envolvido:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convenente (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>Nº Termo de Fomento (Plataforma + Brasil)</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor Limite OBTV para Convenente (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Associação Para Conservação das Aves do Brasil- SAVE Brasil (07.117.000/0001-15)</p></td>      <td rowspan="1" colspan="1"><p>900971/2020</p></td>      <td rowspan="1" colspan="1"><p>02000.001826/2020-73</p></td>      <td rowspan="1" colspan="1"><p>103.116,20</p></td>     </tr>    </tbody>   </table>
+| Convenente (CNPJ) | Nº Termo de Fomento (Plataforma + Brasil) | Processo | Valor Limite OBTV para Convenente (R$) |
+| --- | --- | --- | --- |
+| Associação Para Conservação das Aves do Brasil- SAVE Brasil (07.117.000/0001-15) | 900971/2020 | 02000.001826/2020-73 | 103.116,20 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

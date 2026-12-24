@@ -25,6 +25,23 @@ Esta Portaria entra em vigor na data de sua publicação.
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIM<strong>/SECUND</strong></p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JÚLIA DA SILVA SERAFIM</p></td>      <td rowspan="1" colspan="1"><p>18398</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOMÁS NUNES HOLZSCHUH</p></td>      <td rowspan="1" colspan="1"><p>20307</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JAMILE DE MELO</p></td>      <td rowspan="1" colspan="1"><p>20273</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PAULO HENRIQUE DOS SANTOS CASTRO</p></td>      <td rowspan="1" colspan="1"><p>16112 / 35861</p></td>      <td rowspan="1" colspan="1"><p>RS / SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALDIR NELCI DOS REIS</p></td>      <td rowspan="1" colspan="1"><p>4485</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEANDRO JONAS MORGAN</p></td>      <td rowspan="1" colspan="1"><p>16363</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS SAMPAIO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>13746</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATALIA MEREGALLI ZANCANARO</p></td>      <td rowspan="1" colspan="1"><p>20218</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BENTO MARTINS DE MENEZES BISNETO</p></td>      <td rowspan="1" colspan="1"><p>11242</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIEL ZALTRON</p></td>      <td rowspan="1" colspan="1"><p>19914</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIAGO SILVEIRA DE CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>19780</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THAIS RODRIGUES MACHADO LOPES</p></td>      <td rowspan="1" colspan="1"><p>20194</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAEL NASCENTE MACHADO</p></td>      <td rowspan="1" colspan="1"><p>20270</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LIDIANE DECONTO BALDASSO</p></td>      <td rowspan="1" colspan="1"><p>20089</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JESSICA ALINE SCHULTE</p></td>      <td rowspan="1" colspan="1"><p>20305</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FERNANDO POZZOBON BORTOLUZZI</p></td>      <td rowspan="1" colspan="1"><p>20432</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIM**/SECUND** | UF |
+| --- | --- | --- |
+| JÚLIA DA SILVA SERAFIM | 18398 | RS |
+| TOMÁS NUNES HOLZSCHUH | 20307 | RS |
+| JAMILE DE MELO | 20273 | RS |
+| PAULO HENRIQUE DOS SANTOS CASTRO | 16112 / 35861 | RS / SP |
+| VALDIR NELCI DOS REIS | 4485 | RS |
+| LEANDRO JONAS MORGAN | 16363 | RS |
+| LUCAS SAMPAIO DE SOUZA | 13746 | RS |
+| NATALIA MEREGALLI ZANCANARO | 20218 | RS |
+| BENTO MARTINS DE MENEZES BISNETO | 11242 | RS |
+| GABRIEL ZALTRON | 19914 | RS |
+| TIAGO SILVEIRA DE CARVALHO | 19780 | RS |
+| THAIS RODRIGUES MACHADO LOPES | 20194 | RS |
+| RAFAEL NASCENTE MACHADO | 20270 | RS |
+| LIDIANE DECONTO BALDASSO | 20089 | RS |
+| JESSICA ALINE SCHULTE | 20305 | RS |
+| FERNANDO POZZOBON BORTOLUZZI | 20432 | RS |
 
 Helena Pan Rugeri

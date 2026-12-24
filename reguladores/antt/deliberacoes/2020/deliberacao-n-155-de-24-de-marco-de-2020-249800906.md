@@ -39,4 +39,9 @@ Diretor-GeralEm Exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>INGÁTURISMO E SERVIÇOS LTDA.</p></td><td><p>75.769.265/0001-58</p></td><td><p>0315</p></td></tr><tr><td><p>JOTAMAR COMÉRCIO DE PEÇAS E TRANSPORTES RODOVIÁRIO LTDA.</p></td><td><p>14.378.830/0001-61</p></td><td><p>0316</p></td></tr><tr><td><p>GVM TUR TRANSPORTE RODOVIÁRIO EIRELI</p></td><td><p>05.108.552/0001-31</p></td><td><p>0317</p></td></tr><tr><td><p>FANCOVIG TRANSPORTES COLETIVOS LTDA</p></td><td><p>01.276.767/0001-00</p></td><td><p>0318</p></td></tr></table>
+| RAZÃO SOCIAL | CNPJ | TAR |
+| --- | --- | --- |
+| INGÁTURISMO E SERVIÇOS LTDA. | 75.769.265/0001-58 | 0315 |
+| JOTAMAR COMÉRCIO DE PEÇAS E TRANSPORTES RODOVIÁRIO LTDA. | 14.378.830/0001-61 | 0316 |
+| GVM TUR TRANSPORTE RODOVIÁRIO EIRELI | 05.108.552/0001-31 | 0317 |
+| FANCOVIG TRANSPORTES COLETIVOS LTDA | 01.276.767/0001-00 | 0318 |

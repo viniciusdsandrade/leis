@@ -43,4 +43,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>Portaria de Qualificação</p></td><td><p>Valor mensal a ser suspenso a partir da publicação da Portaria</p></td><td><p>SIPAR</p></td><td><p>Programa de trabalho</p></td></tr><tr><td><p>GO</p></td><td><p>Goiânia</p></td><td><p>520870</p></td><td><p>7304188</p></td><td><p>UPA 24h Porte III</p></td><td><p>Municipal</p></td><td><p>Portaria nº 2.136/GM/MS de 30/09/2014 e alterada pela Portaria nº 2.425/GM/MS de 11/11/2014</p></td><td><p>R$ 250.000,00</p></td><td><p>25000.165918/2014-38</p></td><td><p>10.302.2015.8585.0052</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Gestão | Portaria de Qualificação | Valor mensal a ser suspenso a partir da publicação da Portaria | SIPAR | Programa de trabalho |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Goiânia | 520870 | 7304188 | UPA 24h Porte III | Municipal | Portaria nº 2.136/GM/MS de 30/09/2014 e alterada pela Portaria nº 2.425/GM/MS de 11/11/2014 | R$ 250.000,00 | 25000.165918/2014-38 | 10.302.2015.8585.0052 |

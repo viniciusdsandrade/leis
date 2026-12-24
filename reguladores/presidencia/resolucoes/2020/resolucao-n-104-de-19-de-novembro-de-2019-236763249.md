@@ -43,4 +43,6 @@ Secretária Especial do Programa de Parcerias de Investimentos da Casa Civil da 
 
 ANEXO I - Cronograma
 
-<table><tr></tr><tr><td><p>Novos Estudos</p></td><td><p>Estimativa de finalização de Estudos</p></td><td><p>Estimativa de licitação para contratação de novas concessões</p></td></tr><tr><td><p>BR-155/158/MT/PA</p></td><td><p>1º Semestre de 2021</p></td><td><p>2º Semestre de 2022</p></td></tr></table>
+| Novos Estudos | Estimativa de finalização de Estudos | Estimativa de licitação para contratação de novas concessões |
+| --- | --- | --- |
+| BR-155/158/MT/PA | 1º Semestre de 2021 | 2º Semestre de 2022 |

@@ -39,4 +39,9 @@ LUIZ HENRIQUE MADETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>AM</p></td><td><p>130270</p></td><td><p>Manicoré</p></td></tr><tr><td><p>PE</p></td><td><p>260120</p></td><td><p>Arcoverde</p></td></tr><tr><td><p>PI</p></td><td><p>220196</p></td><td><p>Brasileira</p></td></tr><tr><td><p>SP</p></td><td><p>350450</p></td><td><p>Avaré</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| AM | 130270 | Manicoré |
+| PE | 260120 | Arcoverde |
+| PI | 220196 | Brasileira |
+| SP | 350450 | Avaré |

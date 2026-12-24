@@ -31,7 +31,9 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>GRANCAFE COMERCIO IMPORTACAO E EXPORTACAO DE CAFE LTDA</p></td>      <td rowspan="1" colspan="1"><p>02.239.346/0003-34</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 20 | GRANCAFE COMERCIO IMPORTACAO E EXPORTACAO DE CAFE LTDA | 02.239.346/0003-34 |
 
 ".
 

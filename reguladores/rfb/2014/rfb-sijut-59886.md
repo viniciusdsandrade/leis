@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59886/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59886/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59886"
-sha256_texto: "757cb7a6fa6c781effb4408e94a5d043a52425bffb76d4afe36ca825079ce89f"
+sha256_texto: "498cb9787b0928d2aa375830ce833ce4910254dab8774e12d61fa15497f3cfa4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 19, de 29 de dezembro de 2014
@@ -25,7 +25,9 @@ O Delegado da Receita Federal do Brasil em Santo Ângelo, no uso da atribuição
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PAOLA  			ADRIANA LORO DOMINGUEZ</p>  		</td>  		<td>  			<p>005.987.170-99</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| PAOLA ADRIANA LORO DOMINGUEZ | 005.987.170-99 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

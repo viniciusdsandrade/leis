@@ -39,7 +39,13 @@ NÍVEL D: 24.29
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: CMC Central Médica Cascavel EIRELI / Hospital do Coração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 08.911.792/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2738252</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Carlos de Carvalho, nº 4.191, Bairro: Centro, Cascavel/PR, CEP: 85.807-680.</p></td>     </tr>    </tbody>   </table>
+I - denominação: CMC Central Médica Cascavel EIRELI / Hospital do Coração
+
+II - CNPJ: 08.911.792/0001-68
+
+III - CNES: 2738252
+
+IV - endereço: Rua Carlos de Carvalho, nº 4.191, Bairro: Centro, Cascavel/PR, CEP: 85.807-680.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos em conformidade com o art. 228 e § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -141,7 +141,13 @@ FERNANDO ANTON BASUS BISPO
 
 ## ANEXO I — TABELA DE COMPETÊNCIAS E ALÇADAS PARA ALIENAÇÃO DE IMÓVEIS DA UNIÃO
 
-<table><tr></tr><tr><td><p>TIPO DE ALIENAÇÃO</p></td><td><p>CCA - COMITÊ CENTRAL DE ALIENAÇÃO</p></td><td><p>CEA - COMITÊ ESTADUAL DE ALIENAÇÃO</p></td></tr><tr><td><p>I - Venda</p></td><td><p>Imóvel de qualquer valor</p></td><td><p>-</p></td></tr><tr><td><p>II - Permuta</p></td><td><p>Imóvel de qualquer valor</p></td><td><p>-</p></td></tr><tr><td><p>III- Remição de Aforamento</p></td><td><p>Imóveis cujo valor de avaliação seja superior a R$ 1.000.000,00 (um milhão de reais).</p></td><td><p>Imóveis cujo valor de avaliação seja de até R$ 1.000.000,00 (um milhão de reais).</p></td></tr><tr><td><p>IV - Destinação de imóveis para integralização de cotas de Fundos de Investimento Imobiliário.</p></td><td><p>Imóvel de qualquer valor.</p></td><td><p>-</p></td></tr><tr><td><p>V - Doação</p></td><td><p>Imóvel de qualquer valor.</p></td><td><p>-</p></td></tr></table>
+| TIPO DE ALIENAÇÃO | CCA - COMITÊ CENTRAL DE ALIENAÇÃO | CEA - COMITÊ ESTADUAL DE ALIENAÇÃO |
+| --- | --- | --- |
+| I - Venda | Imóvel de qualquer valor | - |
+| II - Permuta | Imóvel de qualquer valor | - |
+| III- Remição de Aforamento | Imóveis cujo valor de avaliação seja superior a R$ 1.000.000,00 (um milhão de reais). | Imóveis cujo valor de avaliação seja de até R$ 1.000.000,00 (um milhão de reais). |
+| IV - Destinação de imóveis para integralização de cotas de Fundos de Investimento Imobiliário. | Imóvel de qualquer valor. | - |
+| V - Doação | Imóvel de qualquer valor. | - |
 
 ## ANEXO II — REGIMENTO INTERNO DOS COMITÊS DE ALIENAÇÃO DE IMÓVEIS DA UNIÃO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO
 

@@ -63,4 +63,30 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>QUANTIDADE</p></td><td><p>VALOR TOTAL A SER REPASSADO</p></td></tr><tr><td><p>290320</p></td><td><p>BA</p></td><td><p>BARREIRAS</p></td><td><p>3</p></td><td><p>R$ 53.220,00</p></td></tr><tr><td><p>290390</p></td><td><p>BA</p></td><td><p>BOM JESUS DA LAPA</p></td><td><p>1</p></td><td><p>R$ 17.740,00</p></td></tr><tr><td><p>291080</p></td><td><p>BA</p></td><td><p>FEIRA DE SANTANA</p></td><td><p>2</p></td><td><p>R$ 35.480,00</p></td></tr><tr><td><p>292740</p></td><td><p>BA</p></td><td><p>SALVADOR</p></td><td><p>10</p></td><td><p>R$ 177.400,00</p></td></tr><tr><td><p>230440</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>6</p></td><td><p>R$ 106.440,00</p></td></tr><tr><td><p>530010</p></td><td><p>DF</p></td><td><p>BRASÍLIA</p></td><td><p>92</p></td><td><p>R$ 1.632.080,00</p></td></tr><tr><td><p>520110</p></td><td><p>GO</p></td><td><p>ANÁPOLIS</p></td><td><p>2</p></td><td><p>R$ 35.480,00</p></td></tr><tr><td><p>520870</p></td><td><p>GO</p></td><td><p>GOIÂNIA</p></td><td><p>7</p></td><td><p>R$ 124.180,00</p></td></tr><tr><td><p>510340</p></td><td><p>MT</p></td><td><p>CUIABÁ</p></td><td><p>3</p></td><td><p>R$ 53.220,00</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>4</p></td><td><p>R$ 70.960,00</p></td></tr><tr><td><p>312770</p></td><td><p>MG</p></td><td><p>GOVERNADOR VALADARES</p></td><td><p>9</p></td><td><p>R$ 159.660,00</p></td></tr><tr><td><p>317020</p></td><td><p>MG</p></td><td><p>UBERLÂNDIA</p></td><td><p>9</p></td><td><p>R$ 159.660,00</p></td></tr><tr><td><p>411520</p></td><td><p>PR</p></td><td><p>MARINGÁ</p></td><td><p>4</p></td><td><p>R$ 70.960,00</p></td></tr><tr><td><p>260410</p></td><td><p>PE</p></td><td><p>CARUARU</p></td><td><p>9</p></td><td><p>R$ 159.660,00</p></td></tr><tr><td><p>330455</p></td><td><p>RJ</p></td><td><p>RIO DE JANEIRO</p></td><td><p>24</p></td><td><p>R$ 425.760,00</p></td></tr><tr><td><p>330490</p></td><td><p>RJ</p></td><td><p>SÃO GONÇALO</p></td><td><p>9</p></td><td><p>R$ 159.660,00</p></td></tr><tr><td><p>431490</p></td><td><p>RS</p></td><td><p>PORTO ALEGRE</p></td><td><p>8</p></td><td><p>R$ 141.920,00</p></td></tr><tr><td><p>432000</p></td><td><p>RS</p></td><td><p>SAPUCAIA DO SUL</p></td><td><p>1</p></td><td><p>R$ 17.740,00</p></td></tr><tr><td><p>350950</p></td><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>9</p></td><td><p>R$ 159.660,00</p></td></tr><tr><td><p>354140</p></td><td><p>SP</p></td><td><p>PRESIDENTE PRUDENTE</p></td><td><p>1</p></td><td><p>R$ 17.740,00</p></td></tr><tr><td><p>354340</p></td><td><p>SP</p></td><td><p>RIBEIRÃO PRETO</p></td><td><p>1</p></td><td><p>R$ 17.740,00</p></td></tr><tr><td><p>354850</p></td><td><p>SP</p></td><td><p>SANTOS</p></td><td><p>5</p></td><td><p>R$ 88.700,00</p></td></tr><tr><td><p>354870</p></td><td><p>SP</p></td><td><p>SÃO BERNARDO DO CAMPO</p></td><td><p>5</p></td><td><p>R$ 88.700,00</p></td></tr><tr><td><p>355030</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>115</p></td><td><p>R$ 2.040.100,00</p></td></tr><tr><td><p>TOTAL DE MUNICÍPIOS 24</p></td><td><p>339</p></td><td><p>R$ 6.013.860,00</p></td></tr></table>
+| IBGE | UF | Município | QUANTIDADE | VALOR TOTAL A SER REPASSADO |
+| --- | --- | --- | --- | --- |
+| 290320 | BA | BARREIRAS | 3 | R$ 53.220,00 |
+| 290390 | BA | BOM JESUS DA LAPA | 1 | R$ 17.740,00 |
+| 291080 | BA | FEIRA DE SANTANA | 2 | R$ 35.480,00 |
+| 292740 | BA | SALVADOR | 10 | R$ 177.400,00 |
+| 230440 | CE | FORTALEZA | 6 | R$ 106.440,00 |
+| 530010 | DF | BRASÍLIA | 92 | R$ 1.632.080,00 |
+| 520110 | GO | ANÁPOLIS | 2 | R$ 35.480,00 |
+| 520870 | GO | GOIÂNIA | 7 | R$ 124.180,00 |
+| 510340 | MT | CUIABÁ | 3 | R$ 53.220,00 |
+| 500270 | MS | CAMPO GRANDE | 4 | R$ 70.960,00 |
+| 312770 | MG | GOVERNADOR VALADARES | 9 | R$ 159.660,00 |
+| 317020 | MG | UBERLÂNDIA | 9 | R$ 159.660,00 |
+| 411520 | PR | MARINGÁ | 4 | R$ 70.960,00 |
+| 260410 | PE | CARUARU | 9 | R$ 159.660,00 |
+| 330455 | RJ | RIO DE JANEIRO | 24 | R$ 425.760,00 |
+| 330490 | RJ | SÃO GONÇALO | 9 | R$ 159.660,00 |
+| 431490 | RS | PORTO ALEGRE | 8 | R$ 141.920,00 |
+| 432000 | RS | SAPUCAIA DO SUL | 1 | R$ 17.740,00 |
+| 350950 | SP | CAMPINAS | 9 | R$ 159.660,00 |
+| 354140 | SP | PRESIDENTE PRUDENTE | 1 | R$ 17.740,00 |
+| 354340 | SP | RIBEIRÃO PRETO | 1 | R$ 17.740,00 |
+| 354850 | SP | SANTOS | 5 | R$ 88.700,00 |
+| 354870 | SP | SÃO BERNARDO DO CAMPO | 5 | R$ 88.700,00 |
+| 355030 | SP | SÃO PAULO | 115 | R$ 2.040.100,00 |
+| TOTAL DE MUNICÍPIOS 24 | 339 | R$ 6.013.860,00 |  |  |

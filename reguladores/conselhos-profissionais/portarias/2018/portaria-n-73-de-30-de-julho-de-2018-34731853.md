@@ -45,18 +45,34 @@ ANEXO - IV
 
 a)Cargos do grupo - Direção e Assessoramento Superiores - DAS
 
-<table><tr></tr><tr><td><p>Cargos</p></td><td><p>Nível</p></td></tr><tr><td><p>Assessor Contábil</p></td><td><p>DAS 102.1</p></td></tr><tr><td><p>Chefe de Gabinete da Presidência</p></td><td><p>DAS 102 3</p></td></tr><tr><td><p>Procurador Jurídico Autárquico</p></td><td><p>DAS 102.4</p></td></tr></table>
+| Cargos | Nível |
+| --- | --- |
+| Assessor Contábil | DAS 102.1 |
+| Chefe de Gabinete da Presidência | DAS 102 3 |
+| Procurador Jurídico Autárquico | DAS 102.4 |
 
 b)Função Comissionada - FC
 
-<table><tr></tr><tr><td><p>Função</p></td><td><p>DAS-Unitário</p></td></tr><tr><td><p>Coordenador</p></td><td><p>DAS 101.2</p></td></tr><tr><td><p>Coordenador Auxiliar de Administração</p></td><td><p>DAS 101.1</p></td></tr><tr><td><p>Gerente de Administração, Arrecadação e Fiscalização</p></td><td><p>DAS 101.4</p></td></tr></table>
+| Função | DAS-Unitário |
+| --- | --- |
+| Coordenador | DAS 101.2 |
+| Coordenador Auxiliar de Administração | DAS 101.1 |
+| Gerente de Administração, Arrecadação e Fiscalização | DAS 101.4 |
 
 ANEXO - V
 
 a)Tabela de cargos do grupo-Direção e Assessoramento Superiores - DAS
 
-<table><tr></tr><tr><td></td><td><p>Vigência em DAS-Unitário</p></td></tr><tr><td><p>Cargo</p></td><td><p>Até 31/12/2018</p></td><td><p>A partir de 1º/07/2019</p></td><td><p>A partir de 1º/07/2020</p></td></tr><tr><td><p>Chefe de Gabinete da Presidência</p></td><td><p>0,58</p></td><td><p>0,79</p></td><td><p>1,00</p></td></tr><tr><td><p>Procurador Jurídico Autárquico</p></td><td><p>1,00</p></td><td><p>0,79</p></td><td><p>1,00</p></td></tr></table>
+|  | Vigência em DAS-Unitário |  |  |
+| --- | --- | --- | --- |
+| Cargo | Até 31/12/2018 | A partir de 1º/07/2019 | A partir de 1º/07/2020 |
+| Chefe de Gabinete da Presidência | 0,58 | 0,79 | 1,00 |
+| Procurador Jurídico Autárquico | 1,00 | 0,79 | 1,00 |
 
 b)Tabela de gratificação de Função Comissionada - Nível Superior
 
-<table><tr></tr><tr><td></td><td><p>Vigência em DAS-Unitário</p></td></tr><tr><td><p>Cargo</p></td><td><p>Até 31 de dezembro de 2018</p></td><td><p>A partir de 1º de julho de 2019</p></td><td><p>A partir de 1º de julho de 2020</p></td></tr><tr><td><p>Coordenador Auxiliar de Administração</p></td><td><p>0,80</p></td><td><p>0,90</p></td><td><p>1,00</p></td></tr><tr><td><p>Gerente de Administração e Fiscalização</p></td><td><p>1,00</p></td><td><p>1,00</p></td><td><p>1,00</p></td></tr></table>
+|  | Vigência em DAS-Unitário |  |  |
+| --- | --- | --- | --- |
+| Cargo | Até 31 de dezembro de 2018 | A partir de 1º de julho de 2019 | A partir de 1º de julho de 2020 |
+| Coordenador Auxiliar de Administração | 0,80 | 0,90 | 1,00 |
+| Gerente de Administração e Fiscalização | 1,00 | 1,00 | 1,00 |

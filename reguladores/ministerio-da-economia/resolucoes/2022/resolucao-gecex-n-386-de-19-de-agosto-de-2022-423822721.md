@@ -23,7 +23,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Encerrar a investigação com aplicação de direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de éter monobutílico de etilenoglicol (EBMEG), comumente classificadas no subitem 2909.43.10 da Nomenclatura Comum do Mercosul - NCM, originárias da França, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito antidumping definitivo (em US$/t)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>INEOS Chemicals Lavera (ICL) SAS</p></td>      <td rowspan="1" colspan="1"><p>374,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>Demais empresas</p></td>      <td rowspan="1" colspan="1"><p>374,38</p></td>     </tr>    </tbody>   </table>
+| Origem | Produtor/Exportador | Direito antidumping definitivo (em US$/t) |
+| --- | --- | --- |
+| França | INEOS Chemicals Lavera (ICL) SAS | 374,38 |
+| França | Demais empresas | 374,38 |
 
 **Art. 2º** Encerrar a avaliação de interesse público instaurada por meio da Circular Secex nº 47, de 14 de julho de 2021.
 

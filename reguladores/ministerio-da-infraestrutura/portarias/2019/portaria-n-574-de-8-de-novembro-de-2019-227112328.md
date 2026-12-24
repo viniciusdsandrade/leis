@@ -35,4 +35,11 @@ TARCISIO GOMES DE FREITAS
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td><td><p>COORDENADAS GEOGRÁFICAS</p></td></tr><tr><td><p>A</p></td><td><p>LAT. 1'26º22''S LONG 48º29'34''W</p></td></tr><tr><td><p>B</p></td><td><p>LAT. 1'26º21''S LONG 48º29'37''W</p></td></tr><tr><td><p>C</p></td><td><p>LAT. 1'26º18''S LONG 48º29'36''W</p></td></tr><tr><td><p>D</p></td><td><p>LAT. 1'26º19''S LONG 48º29'35''W</p></td></tr><tr><td><p>E</p></td><td><p>LAT. 1'26º20''S LONG 48º29'36''W</p></td></tr><tr><td><p>F</p></td><td><p>LAT. 1'26º19''S LONG 48º29'33''W</p></td></tr></table>
+|  | COORDENADAS GEOGRÁFICAS |
+| --- | --- |
+| A | LAT. 1'26º22''S LONG 48º29'34''W |
+| B | LAT. 1'26º21''S LONG 48º29'37''W |
+| C | LAT. 1'26º18''S LONG 48º29'36''W |
+| D | LAT. 1'26º19''S LONG 48º29'35''W |
+| E | LAT. 1'26º20''S LONG 48º29'36''W |
+| F | LAT. 1'26º19''S LONG 48º29'33''W |

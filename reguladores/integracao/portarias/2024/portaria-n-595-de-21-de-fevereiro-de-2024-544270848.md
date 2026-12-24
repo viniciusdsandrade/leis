@@ -21,11 +21,20 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o estado de calamidade pública nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Pesquisa</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>013</p></td>      <td rowspan="1" colspan="1"><p>15/02/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028629/2024-47</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PE | Pesquisa | Estiagem - 1.4.1.1.0 | 013 | 15/02/2024 | 59051.028629/2024-47 |
 
 **Art. 2º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Brejo da Madre de Deus</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>06/02/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028554/2024-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Cachoeirinha</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>002</p></td>      <td rowspan="1" colspan="1"><p>19/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028569/2024-62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Casinhas</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>22/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028571/2024-31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Jataúba</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>22/01/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028572/2024-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Saloá</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>004</p></td>      <td rowspan="1" colspan="1"><p>01/02/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028628/2024-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Tacaimbó</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>08/02/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.028627/2024-58</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PE | Brejo da Madre de Deus | Estiagem - 1.4.1.1.0 | 04 | 06/02/2024 | 59051.028554/2024-02 |
+| PE | Cachoeirinha | Estiagem - 1.4.1.1.0 | 002 | 19/01/2024 | 59051.028569/2024-62 |
+| PE | Casinhas | Estiagem - 1.4.1.1.0 | 04 | 22/01/2024 | 59051.028571/2024-31 |
+| PE | Jataúba | Estiagem - 1.4.1.1.0 | 12 | 22/01/2024 | 59051.028572/2024-86 |
+| PE | Saloá | Estiagem - 1.4.1.1.0 | 004 | 01/02/2024 | 59051.028628/2024-01 |
+| PE | Tacaimbó | Estiagem - 1.4.1.1.0 | 05 | 08/02/2024 | 59051.028627/2024-58 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

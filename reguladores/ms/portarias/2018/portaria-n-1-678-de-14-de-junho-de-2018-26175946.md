@@ -59,14 +59,39 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I — Municípios com adequação de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>3</p></td><td><p>7</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1300300 | Autazes | 1 |
+| AM | 1300300 | Autazes | 1 |
+| AM | 1300300 | Autazes | 1 |
+| AM | 1300508 | Barreirinha | 1 |
+| AM | 1300508 | Barreirinha | 1 |
+| AM | 1303007 | Nhamundá | 1 |
+| AM | 1303007 | Nhamundá | 1 |
+| Total | - | 3 | 7 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0000007307</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0000007145</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0000007188</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td><td><p>0001570978</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td><td><p>0001605844</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td><td><p>0000013064</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td><td><p>0000013080</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300300 | Autazes | 1 | 0000007307 | 3 | 3 |
+| AM | 1300300 | Autazes | 1 | 0000007145 | 3 | 3 |
+| AM | 1300300 | Autazes | 1 | 0000007188 | 3 | 3 |
+| AM | 1300508 | Barreirinha | 1 | 0001570978 | 4 | 4 |
+| AM | 1300508 | Barreirinha | 1 | 0001605844 | 3 | 3 |
+| AM | 1303007 | Nhamundá | 1 | 0000013064 | 4 | 4 |
+| AM | 1303007 | Nhamundá | 1 | 0000013080 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde*</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico (Enfermagem l)</p></td><td><p>Auxiliar ou Técnico (Saúde Bucal)</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0000007307</p></td><td><p>10*</p></td><td><p>-</p></td><td><p>10</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0000007145</p></td><td><p>-</p></td><td><p>-</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300300</p></td><td><p>Autazes</p></td><td><p>1</p></td><td><p>0000007188</p></td><td><p>-</p></td><td><p>-</p></td><td><p>5</p></td><td><p>-</p></td><td><p>3</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td><td><p>0001570978</p></td><td><p>-</p></td><td><p></p></td><td><p>6</p></td><td><p></p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1300508</p></td><td><p>Barreirinha</p></td><td><p>1</p></td><td><p>0001605844</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td><td><p>0000013064</p></td><td><p>-</p></td><td><p>-</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1303007</p></td><td><p>Nhamundá</p></td><td><p>1</p></td><td><p>000013080</p></td><td><p>5*</p></td><td><p>-</p></td><td><p>11</p></td><td><p>1</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde\* | Microscopista | Auxiliar ou Técnico (Enfermagem l) | Auxiliar ou Técnico (Saúde Bucal) | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1300300 | Autazes | 1 | 0000007307 | 10\* | - | 10 | - | 2 |
+| AM | 1300300 | Autazes | 1 | 0000007145 | - | - | 8 | - | 2 |
+| AM | 1300300 | Autazes | 1 | 0000007188 | - | - | 5 | - | 3 |
+| AM | 1300508 | Barreirinha | 1 | 0001570978 | - |  | 6 |  | 2 |
+| AM | 1300508 | Barreirinha | 1 | 0001605844 | - | - | 4 | - | 2 |
+| AM | 1303007 | Nhamundá | 1 | 0000013064 | - | - | 11 | 1 | 2 |
+| AM | 1303007 | Nhamundá | 1 | 000013080 | 5\* | - | 11 | 1 | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

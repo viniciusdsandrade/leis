@@ -39,9 +39,19 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 12 RS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Associação Hospitalar Beneficente São Vicente de Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.021.062/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2246988</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Teixeira Soares, 808, Centro, Passo Fundo - RS, CEP: 99.010-080.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 12 RS 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Eduardo Ventura, Oftalmologista, CRM 14357 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Paulo Estacia, Oftalmologista, CRM 14337 - RS.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Associação Hospitalar Beneficente São Vicente de Paulo
+
+II - CNPJ: 92.021.062/0001-06
+
+III - CNES: 2246988
+
+IV - Endereço: Rua Teixeira Soares, 808, Centro, Passo Fundo - RS, CEP: 99.010-080.
+
+I - Responsável Técnico: Eduardo Ventura, Oftalmologista, CRM 14357 - RS;
+
+II - Responsável Técnico Substituto: Paulo Estacia, Oftalmologista, CRM 14337 - RS.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos.
 

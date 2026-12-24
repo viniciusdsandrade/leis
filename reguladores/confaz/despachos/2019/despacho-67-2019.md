@@ -26,20 +26,29 @@ I - Não constatado “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>BravusERP Sistemas Eireli - Me</p> <p>Rua Silvio Roberto Bastos, 59, Centro</p> <p>Camboriú/SC</p> <p>CEP: 88.340-461</p> </td> <td> <p>19.533.879/0001-65</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3282019</p> <p>Nome: BRAVUSPDV</p> <p>Versão: 4.0.0.0</p> <p>Código MD5: 4FA37B988072E1DEF32D94EB8AD87A16</p> <p>Data do término da análise: 10/09/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| BravusERP Sistemas Eireli - Me<br>Rua Silvio Roberto Bastos, 59, Centro<br>Camboriú/SC<br>CEP: 88.340-461 | 19.533.879/0001-65 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3282019<br>Nome: BRAVUSPDV<br>Versão: 4.0.0.0<br>Código MD5: 4FA37B988072E1DEF32D94EB8AD87A16<br>Data do término da análise: 10/09/2019 |
 
 b) Pontifícia Universidade Católica de São Paulo – PUC/SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Citel Análise e Programação de Sistemas Ltda</p> <p>Av. Maurílio Biagi, 800, Santa Cruz</p> <p>Ribeirão Preto/SP</p> <p>CEP: 14.020-750</p> </td> <td> <p>51.212.892/0001-25</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0282018R1</p> <p>Nome: PDVCITEL</p> <p>Versão: 4.0.0.0</p> <p>Código MD5: BBE5F1DDF364604D313505EF2267A5BB</p> <p>Data do término da análise: 14/07/2018</p> </td> </tr><tr><td> <p>J N Moura Informatica Ltda</p> <p>R Doutor Aldo Cariani, 733, Vila Santana</p> <p>Araraquara/SP</p> <p>CEP: 14.801-488</p> </td> <td> <p>64.152.986/0001-06</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0302019</p> <p>Nome: PDV MOURA</p> <p>Versão: 1.8</p> <p>Código MD5: 78DB454C65BE62F7DCA9DC542A03DACB</p> <p>Data do término da análise: 05/05/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Citel Análise e Programação de Sistemas Ltda<br>Av. Maurílio Biagi, 800, Santa Cruz<br>Ribeirão Preto/SP<br>CEP: 14.020-750 | 51.212.892/0001-25 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0282018R1<br>Nome: PDVCITEL<br>Versão: 4.0.0.0<br>Código MD5: BBE5F1DDF364604D313505EF2267A5BB<br>Data do término da análise: 14/07/2018 |
+| J N Moura Informatica Ltda<br>R Doutor Aldo Cariani, 733, Vila Santana<br>Araraquara/SP<br>CEP: 14.801-488 | 64.152.986/0001-06 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PSP0302019<br>Nome: PDV MOURA<br>Versão: 1.8<br>Código MD5: 78DB454C65BE62F7DCA9DC542A03DACB<br>Data do término da análise: 05/05/2019 |
 
 c) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Softin Sistemas Ltda</p> <p>Rua Iriru, 847, Saguaçu</p> <p>Joinville/SC</p> <p>CEP: 89.221-515</p> </td> <td> <p>02.951.171/0001-21</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0132019</p> <p>Nome: SIMPS PAF-ECF</p> <p>Versão: 2.10m</p> <p>Código MD5: 5C06E2E4A217EA566355297EFF6B6E67</p> <p>Data do término da análise: 20/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softin Sistemas Ltda<br>Rua Iriru, 847, Saguaçu<br>Joinville/SC<br>CEP: 89.221-515 | 02.951.171/0001-21 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0132019<br>Nome: SIMPS PAF-ECF<br>Versão: 2.10m<br>Código MD5: 5C06E2E4A217EA566355297EFF6B6E67<br>Data do término da análise: 20/08/2019 |
 
 II - Constatado “não conformidade”:
 
 a) Instituto de Tecnologia do Paraná – TECPAR
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>C.G.M. Informática Ltda.</p> <p>Rua Bolívia, 1219, Sala 02, Centro</p> <p>Timbó/SC</p> <p>CEP: 89.120-000</p> </td> <td> <p>03.258.414/0001-03</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082019R1</p> <p>Nome: CGM POSTO</p> <p>Versão: 4.1.000</p> <p>Código MD5: cdaed886cb5539d104cb60e9c4864626</p> <p>Data do término da análise: 30/08/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C.G.M. Informática Ltda.<br>Rua Bolívia, 1219, Sala 02, Centro<br>Timbó/SC<br>CEP: 89.120-000 | 03.258.414/0001-03 | Laudo de Análise Funcional PAF-ECF registrado sob o número: TEC0082019R1<br>Nome: CGM POSTO<br>Versão: 4.1.000<br>Código MD5: cdaed886cb5539d104cb60e9c4864626<br>Data do término da análise: 30/08/2019 |
 
 BRUNO PESSANHA NEGRIS

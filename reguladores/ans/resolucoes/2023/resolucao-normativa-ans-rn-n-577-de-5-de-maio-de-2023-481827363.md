@@ -39,13 +39,18 @@ Diretor-Presidente
 
 ANEXO I DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>SUBGRUPO</p></td>      <td rowspan="1" colspan="1"><p>GRUPO</p></td>      <td rowspan="1" colspan="1"><p>CAPÍTULO</p></td>      <td rowspan="1" colspan="1"><p>OD</p></td>      <td rowspan="1" colspan="1"><p>AMB</p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>DUT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TESTE DE DEFICIÊNCIA DE RECOMBINAÇÃO HOMÓLOGA, HRD (COM DIRETRIZ DE UTILIZAÇÃO)</p></td>      <td rowspan="1" colspan="1"><p>GENÉTICA MOLECULAR</p></td>      <td rowspan="1" colspan="1"><p>GENÉTICA</p></td>      <td rowspan="1" colspan="1"><p>PROCEDIMENTOS DIAGNÓSTICOS E TERAPÊUTICOS</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>AMB</p></td>      <td rowspan="1" colspan="1"><p>HCO</p></td>      <td rowspan="1" colspan="1"><p>HSO</p></td>      <td rowspan="1" colspan="1"><p>REF</p></td>      <td rowspan="1" colspan="1"><p>PAC</p></td>      <td rowspan="1" colspan="1"><p>Nº 160</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO | SUBGRUPO | GRUPO | CAPÍTULO | OD | AMB | HCO | HSO | REF | PAC | DUT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TESTE DE DEFICIÊNCIA DE RECOMBINAÇÃO HOMÓLOGA, HRD (COM DIRETRIZ DE UTILIZAÇÃO) | GENÉTICA MOLECULAR | GENÉTICA | PROCEDIMENTOS DIAGNÓSTICOS E TERAPÊUTICOS |  | AMB | HCO | HSO | REF | PAC | Nº 160 |
 
 ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 64\. TERAPIA ANTINEOPLÁSICA ORAL PARA TRATAMENTO DO CÂNCER
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olaparibe</p></td>      <td rowspan="1" colspan="1"><p>Ovário</p></td>      <td rowspan="1" colspan="1"><p>Em associação a bevacizumabe, para o tratamento de manutenção de pacientes adultas com carcinoma epitelial avançado (estágio FIGO III-IV) de ovário (incluindo trompa de Falópio ou peritoneal primário) com status HRD positivo e que respondem (resposta completa ou parcial) à quimioterapia em primeira linha, baseada em platina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Darolutamida</p></td>      <td rowspan="1" colspan="1"><p>Próstata</p></td>      <td rowspan="1" colspan="1"><p>Em combinação com docetaxel, para o tratamento de pacientes com câncer de próstata metastático hormônio-sensível</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | LOCALIZAÇÃO | INDICAÇÃO |
+| --- | --- | --- |
+| Olaparibe | Ovário | Em associação a bevacizumabe, para o tratamento de manutenção de pacientes adultas com carcinoma epitelial avançado (estágio FIGO III-IV) de ovário (incluindo trompa de Falópio ou peritoneal primário) com status HRD positivo e que respondem (resposta completa ou parcial) à quimioterapia em primeira linha, baseada em platina |
+| Darolutamida | Próstata | Em combinação com docetaxel, para o tratamento de pacientes com câncer de próstata metastático hormônio-sensível |
 
 160\. TESTE DE DEFICIÊNCIA DE RECOMBINAÇÃO HOMÓLOGA, HRD
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51139/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51139/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51139"
-sha256_texto: "c2d05de391692d7f12f07a00e4359ee8e0aa4493eabef555d7b6203e562dc35e"
+sha256_texto: "4254f96855f942219d14be5e409830b5dfc7e4b9de02f563966b35dad5c688ab"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GVS nº 3, de 27 de março de 2014
@@ -41,4 +41,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.604.966/0001-63</p>    </td>    <td>    <p>25.809.591/0001-73</p>    </td>    <td>    <p>71.343.842/0001-94</p>    </td>   </tr>  </table>
+| 02.604.966/0001-63 | 25.809.591/0001-73 | 71.343.842/0001-94 |
+| --- | --- | --- |

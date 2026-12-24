@@ -45,4 +45,30 @@ CLÁUDIA FONSECA BUZZI
 
 ## ANEXO I — QUADRO DEMONSTRATIVO DAS FUNÇÕES GRATIFICADAS (FGs) NA SECRETARIA DE ESTADO DAS RELAÇÕES EXTERIORES
 
-<table><tr></tr><tr><td><p>UNIDADE</p></td><td><p>FG-1</p></td><td><p>FG-2</p></td><td><p>FG-3</p></td><td><p>TOTAL</p></td></tr><tr><td><p>Gabinete</p></td><td><p>14</p></td><td><p>0</p></td><td><p>0</p></td><td><p>14</p></td></tr><tr><td><p>Secretaria Geral</p></td><td><p>5</p></td><td><p>4</p></td><td><p>5</p></td><td><p>14</p></td></tr><tr><td><p>Assessoria Especial de Gestão Estratégica</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>Assessoria Especial de Relações Federativas e com o Congresso Nacional</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>Consultoria Jurídica</p></td><td><p>1</p></td><td><p>0</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>Secretaria de Controle Interno</p></td><td><p>3</p></td><td><p>1</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>Inspetoria-Geral e Ouvidoria do Serviço Exterior</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>Corregedoria do Serviço Exterior</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>Cerimonial</p></td><td><p>1</p></td><td><p>1</p></td><td><p>4</p></td><td><p>6</p></td></tr><tr><td><p>Secretaria de Gestão Administrativa</p></td><td><p>4</p></td><td><p>4</p></td><td><p>2</p></td><td><p>10</p></td></tr><tr><td><p>Departamento de Administração e Logística</p></td><td><p>10</p></td><td><p>15</p></td><td><p>18</p></td><td><p>43</p></td></tr><tr><td><p>Departamento do Serviço Exterior</p></td><td><p>10</p></td><td><p>15</p></td><td><p>18</p></td><td><p>43</p></td></tr><tr><td><p>Departamento de Tecnologia e Gestão de Informação</p></td><td><p>10</p></td><td><p>15</p></td><td><p>18</p></td><td><p>43</p></td></tr><tr><td><p>Secretaria de Assuntos de Soberania Nacional e Cidadania</p></td><td><p>2</p></td><td><p>3</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>Departamento Consular</p></td><td><p>4</p></td><td><p>6</p></td><td><p>7</p></td><td><p>17</p></td></tr><tr><td><p>Departamento de Segurança e Justiça</p></td><td><p>2</p></td><td><p>3</p></td><td><p>3</p></td><td><p>8</p></td></tr><tr><td><p>Secretaria de Negociações Bilaterais na Ásia, Pacífico e Rússia</p></td><td><p>2</p></td><td><p>3</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>Secretaria de Comércio Exterior e Assuntos Econômicos</p></td><td><p>2</p></td><td><p>3</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>Coordenação-Geral da Promoção Comercial</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>Secretaria de Comunicação e Cultura</p></td><td><p>2</p></td><td><p>3</p></td><td><p>0</p></td><td><p>5</p></td></tr><tr><td><p>Instituto Rio Branco</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>4</p></td></tr><tr><td><p>Departamento de Comunicação Social</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>Secretaria de Negociações Bilaterais e Regionais nas Américas</p></td><td><p>2</p></td><td><p>3</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>Secretaria de Negociações Bilaterais no Oriente Médio, Europa e África</p></td><td><p>2</p></td><td><p>3</p></td><td><p>2</p></td><td><p>7</p></td></tr><tr><td><p>TOTAL</p></td><td><p>89</p></td><td><p>87</p></td><td><p>88</p></td><td><p>264</p></td></tr></table>
+| UNIDADE | FG-1 | FG-2 | FG-3 | TOTAL |
+| --- | --- | --- | --- | --- |
+| Gabinete | 14 | 0 | 0 | 14 |
+| Secretaria Geral | 5 | 4 | 5 | 14 |
+| Assessoria Especial de Gestão Estratégica | 1 | 0 | 0 | 1 |
+| Assessoria Especial de Relações Federativas e com o Congresso Nacional | 2 | 0 | 0 | 2 |
+| Consultoria Jurídica | 1 | 0 | 1 | 2 |
+| Secretaria de Controle Interno | 3 | 1 | 0 | 4 |
+| Inspetoria-Geral e Ouvidoria do Serviço Exterior | 1 | 1 | 0 | 2 |
+| Corregedoria do Serviço Exterior | 3 | 0 | 0 | 3 |
+| Cerimonial | 1 | 1 | 4 | 6 |
+| Secretaria de Gestão Administrativa | 4 | 4 | 2 | 10 |
+| Departamento de Administração e Logística | 10 | 15 | 18 | 43 |
+| Departamento do Serviço Exterior | 10 | 15 | 18 | 43 |
+| Departamento de Tecnologia e Gestão de Informação | 10 | 15 | 18 | 43 |
+| Secretaria de Assuntos de Soberania Nacional e Cidadania | 2 | 3 | 2 | 7 |
+| Departamento Consular | 4 | 6 | 7 | 17 |
+| Departamento de Segurança e Justiça | 2 | 3 | 3 | 8 |
+| Secretaria de Negociações Bilaterais na Ásia, Pacífico e Rússia | 2 | 3 | 2 | 7 |
+| Secretaria de Comércio Exterior e Assuntos Econômicos | 2 | 3 | 2 | 7 |
+| Coordenação-Geral da Promoção Comercial | 2 | 1 | 1 | 4 |
+| Secretaria de Comunicação e Cultura | 2 | 3 | 0 | 5 |
+| Instituto Rio Branco | 2 | 1 | 1 | 4 |
+| Departamento de Comunicação Social | 2 | 2 | 0 | 4 |
+| Secretaria de Negociações Bilaterais e Regionais nas Américas | 2 | 3 | 2 | 7 |
+| Secretaria de Negociações Bilaterais no Oriente Médio, Europa e África | 2 | 3 | 2 | 7 |
+| TOTAL | 89 | 87 | 88 | 264 |

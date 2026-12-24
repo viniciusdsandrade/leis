@@ -33,4 +33,7 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>RIO GRANDE DO SUL</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46.</p> 			</td> 			<td> 			<p>AERODINÂMICA AVIAÇÃO AGRÍCOLA LTDA</p>  			<p>CNPJ: 09.438.146/0001-98</p>  			<p>I.E: 039/0152706</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47.</p> 			</td> 			<td> 			<p>TRIEL-HT INDUSTRIAL E PARTICIPAÇÕES S/A.</p>  			<p>CNPJ: 89.422.042/0001-24</p>  			<p>I.E: 039/0002445</p> 			</td> 		</tr> 	</tbody> </table>
+| RIO GRANDE DO SUL |  |
+| --- | --- |
+| 46. | AERODINÂMICA AVIAÇÃO AGRÍCOLA LTDA<br>CNPJ: 09.438.146/0001-98<br>I.E: 039/0152706 |
+| 47. | TRIEL-HT INDUSTRIAL E PARTICIPAÇÕES S/A.<br>CNPJ: 89.422.042/0001-24<br>I.E: 039/0002445 |

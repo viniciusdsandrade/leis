@@ -25,23 +25,43 @@ Altera a Lista Brasileira de Exceções à Tarifa Externa Comum do Mercosul.
 
 I - ficam excluídos os produtos a seguir discriminados:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>0901.21.00</p></td><td><p>-- Não descafeinado</p></td></tr><tr><td><p>1511.90.00</p></td><td><p>Outros</p></td></tr><tr><td><p>3002.13.00</p></td><td><p>-- Produtos imunológicos, não misturados, não apresentados em doses nem acondicionados para venda a retalho</p></td></tr><tr><td><p>3002.20.29</p></td><td><p>Outras</p></td></tr><tr><td><p>3004.90.69</p></td><td><p>Ex 009 - Cloridrato de Ziprazidona</p></td></tr><tr><td><p>3006.30.29</p></td><td><p>Outros</p></td></tr><tr><td><p>3926.90.40</p></td><td><p>Artigos de laboratório ou de farmácia</p></td></tr><tr><td><p>8480.41.00</p></td><td><p>-- Para moldagem por injeção ou por compressão</p></td></tr><tr><td><p>8480.71.00</p></td><td><p>-- Para moldagem por injeção ou por compressão</p></td></tr><tr><td><p>8716.39.00</p></td><td><p>- Outros</p></td></tr><tr><td><p>9021.10.20</p></td><td><p>Artigos e aparelhos para fraturas</p></td></tr></table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 0901.21.00 | -- Não descafeinado |
+| 1511.90.00 | Outros |
+| 3002.13.00 | -- Produtos imunológicos, não misturados, não apresentados em doses nem acondicionados para venda a retalho |
+| 3002.20.29 | Outras |
+| 3004.90.69 | Ex 009 - Cloridrato de Ziprazidona |
+| 3006.30.29 | Outros |
+| 3926.90.40 | Artigos de laboratório ou de farmácia |
+| 8480.41.00 | -- Para moldagem por injeção ou por compressão |
+| 8480.71.00 | -- Para moldagem por injeção ou por compressão |
+| 8716.39.00 | - Outros |
+| 9021.10.20 | Artigos e aparelhos para fraturas |
 
 II - fica incluído, com alíquota do Imposto de Importação de zero por cento, o código 3001.20.90 da Nomenclatura Comum do Mercosul.
 
 III - ficam incluídos no código 3002.15.90 da Nomenclatura Comum do Mercosul, com alíquota do Imposto de Importação de zero por cento, os ex-tarifários conforme descrições a seguir discriminadas:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>3002.15.90</p></td><td><p>Ex 002 - Golimumabe</p></td></tr><tr><td></td><td><p>Ex 003 - Certolizumabe Pegol</p></td></tr><tr><td></td><td><p>Ex 004 - Abatacepte</p></td></tr></table>
+| NCM | DESCRIÇÃO |
+| --- | --- |
+| 3002.15.90 | Ex 002 - Golimumabe |
+|  | Ex 003 - Certolizumabe Pegol |
+|  | Ex 004 - Abatacepte |
 
 IV - fica incluído o código 4805.92.90 da Nomenclatura Comum do Mercosul, por um período de doze meses, com alíquota do Imposto de Importação de dois por cento, conforme descrição do ex-tarifário e quota a seguir discriminadas:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>4805.92.90</p></td><td><p>Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo</p></td><td><p>31.985 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 4805.92.90 | Ex 001 - Papéis próprios para fabricação de placas de gesso acartonado, em rolo | 31.985 toneladas |
 
 V - fica incluído o código 5501.30.00 da Nomenclatura Comum do Mercosul, por um período de doze meses, com alíquota do Imposto de Importação de dois por cento, com uma quota de 6.240 toneladas.
 
 VI - fica incluído o código 7601.10.00 da Nomenclatura Comum do Mercosul, por um período de doze meses, com alíquota do Imposto de Importação de zero por cento, conforme descrição do ex-tarifário e quota a seguir discriminadas:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>7601.10.00</p></td><td><p>Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar</p></td><td><p>282.500 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 7601.10.00 | Ex 001 - Alumínio não ligado, na forma de lingotes padrão, sow ou T-bar | 282.500 toneladas |
 
 **Art. 2º** A Secretaria de Comércio Exterior - Secex do Ministério da Indústria, Comércio Exterior e Serviços - MDIC editará norma complementar, visando estabelecer os critérios de alocação das quotas mencionadas nos incisos IV, V e VI do art. 1º.
 

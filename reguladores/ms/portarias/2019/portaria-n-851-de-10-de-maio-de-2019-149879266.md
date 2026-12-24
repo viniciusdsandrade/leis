@@ -39,7 +39,10 @@ Considerando a Nota Técnica nº 121-SEI/ CGUE/DAHU/SAS, de 27 de março de 2019
 
 **Art. 1º** Fica estabelecida a devolução do repasse do recurso financeiro de custeio mensal, referente as competências de fevereiro de 2016 à agosto de 2018, repassado à Unidade de Pronto Atendimento (UPA 24h, nova) localizada no Município de Angra dos Reis (RJ), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Processo SEI</p></td><td><p>Portaria de Custeio</p></td><td><p>Portaria de qualificação</p></td><td><p>Gestão</p></td><td><p>Valor do incentivo de custeio anual repassado</p></td><td><p>Período de repasse a ser devolvido</p></td></tr><tr><td><p>RJ</p></td><td><p>Angra dos Reis</p></td><td><p>330000</p></td><td><p>6559565</p></td><td><p>25000.011867/2017-78</p></td><td><p>Portaria nº 3.464/GM/MS, de 11 de novembro de 2010</p></td><td><p>-</p></td><td><p>Estadual</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Fevereiro de 2016 a Agosto de 2018</p></td></tr><tr><td></td><td></td><td><p>330010</p></td><td></td><td></td><td><p>-</p></td><td><p>Portaria nº 243/GM/MS, de 19 de fevereiro de 2013</p></td><td><p>Municipal</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Fevereiro de 2016 a Agosto de 2018</p></td></tr></table>
+| UF | Município | IBGE | CNES | Processo SEI | Portaria de Custeio | Portaria de qualificação | Gestão | Valor do incentivo de custeio anual repassado | Período de repasse a ser devolvido |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Angra dos Reis | 330000 | 6559565 | 25000.011867/2017-78 | Portaria nº 3.464/GM/MS, de 11 de novembro de 2010 | - | Estadual | R$ 3.000.000,00 | Fevereiro de 2016 a Agosto de 2018 |
+|  |  | 330010 |  |  | - | Portaria nº 243/GM/MS, de 19 de fevereiro de 2013 | Municipal | R$ 3.000.000,00 | Fevereiro de 2016 a Agosto de 2018 |
 
 **Art. 2º** A Secretaria de Atenção à Saúde adotará os procedimentos junto aos Fundos Estadual de Saúde do Rio de Janeiro e Municipal de Angra dos Reis (RJ), para a devolução dos recursos financeiros repassados, acrescidos da correção monetária prevista em lei, caso ainda não devolvidos, e as providências para a baixa nos sistemas de controle de repasse fundo a fundo do Ministério da Saúde.
 

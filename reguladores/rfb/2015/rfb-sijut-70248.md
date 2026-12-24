@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70248/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70248/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70248"
-sha256_texto: "30381b81721b96d1ec4af1d4589687893e79da682c37780f0f2fb1bdf03a9323"
+sha256_texto: "8a75d95bf6cddd0fec68392a3b3594429ac7dca645c3f8d8380252fc3e875be4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 31, de 9 de dezembro de 2015
@@ -33,6 +33,8 @@ ANEXO ÚNICO
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.646.524/0001-08</p>  			</td>  			<td>  				<p>MONTE  				NEGRO</p>  			</td>  			<td>  				<p>De  				181ml até 375ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>C</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.646.524/0001-08 | MONTE NEGRO | De 181ml até 375ml | 2208.40.00 | C |
 
 .

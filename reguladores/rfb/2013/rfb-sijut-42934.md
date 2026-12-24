@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42934/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42934/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42934"
-sha256_texto: "b4e2c78f5844bc4fb9f47fdc0f3cd212f189184caac2db62beb3684f96c0abc1"
+sha256_texto: "5013b923fca178e2cb030b43cb19f29f375c3fd910842abae52e9c0aae2cd3f7"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRRF08 nº 62, de 12 de junho de 2013
@@ -33,4 +33,55 @@ JOSÉ GUILHERME ANTUNES DE VASCONCELOS
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Numero Familia</p>    </td>    <td>    <p>Delegacia da Receita Federal do Brasil de origem</p>    </td>    <td>    <p>CNPJ básico do contribuinte</p>    </td>   </tr>   <tr>    <td>    <p>138437961526031217032132</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>01.340.937</p>    </td>   </tr>   <tr>    <td>    <p>168573446819121217037243</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>01.340.937</p>    </td>   </tr>   <tr>    <td>    <p>276810928130090913020788</p>    </td>    <td>    <p>Deinf    - São Paulo</p>    </td>    <td>    <p>01.388.967</p>    </td>   </tr>   <tr>    <td>    <p>359395233023031217020367</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>01.714.762</p>    </td>   </tr>   <tr>    <td>    <p>139094455621080917026862</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>02.333.707</p>    </td>   </tr>   <tr>    <td>    <p>222496784227071113034416</p>    </td>    <td>    <p>DRF    - Santos</p>    </td>    <td>    <p>02.476.026</p>    </td>   </tr>   <tr>    <td>    <p>200379474914011113021120</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>02.592.658</p>    </td>   </tr>   <tr>    <td>    <p>226942588725071213022300</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>03.112.879</p>    </td>   </tr>   <tr>    <td>    <p>075899140630111113039325</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>04.548.036</p>    </td>   </tr>   <tr>    <td>    <p>132695416722091113033159</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>04.548.036</p>    </td>   </tr>   <tr>    <td>    <p>187124242719081117029888</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>04.548.036</p>    </td>   </tr>   <tr>    <td>    <p>312946425430091113020814</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>04.548.036</p>    </td>   </tr>   <tr>    <td>    <p>221210270920041217022777</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>04.613.520</p>    </td>   </tr>   <tr>    <td>    <p>304034213619110913028037</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>06.864.377</p>    </td>   </tr>   <tr>    <td>    <p>014748814110071213028432</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>08.769.559</p>    </td>   </tr>   <tr>    <td>    <p>116048359106081013024238</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>08.769.559</p>    </td>   </tr>   <tr>    <td>    <p>210119835606081013023138</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>08.769.559</p>    </td>   </tr>   <tr>    <td>    <p>266315341903081113027811</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>08.769.559</p>    </td>   </tr>   <tr>    <td>    <p>175148076025021113028740</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>08.844.348</p>    </td>   </tr>   <tr>    <td>    <p>364458342022091113020032</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>19.654.466</p>    </td>   </tr>   <tr>    <td>    <p>115295728516051217033110</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>42.274.696</p>    </td>   </tr>   <tr>    <td>    <p>193441932829101113022905</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>42.274.696</p>    </td>   </tr>   <tr>    <td>    <p>340332429927091117023075</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>44.074.367</p>    </td>   </tr>   <tr>    <td>    <p>247083806018110913036003</p>    </td>    <td>    <p>DRF    - Franca</p>    </td>    <td>    <p>44.346.583</p>    </td>   </tr>   <tr>    <td>    <p>335568741818110913020978</p>    </td>    <td>    <p>DRF    - Franca</p>    </td>    <td>    <p>44.346.583</p>    </td>   </tr>   <tr>    <td>    <p>036489464129031013025166</p>    </td>    <td>    <p>DRF    - Limeira</p>    </td>    <td>    <p>49.342.181</p>    </td>   </tr>   <tr>    <td>    <p>196658399222010913030371</p>    </td>    <td>    <p>DRF    - Limeira</p>    </td>    <td>    <p>49.342.181</p>    </td>   </tr>   <tr>    <td>    <p>426066498020091113024259</p>    </td>    <td>    <p>DRF    - Limeira</p>    </td>    <td>    <p>49.342.181</p>    </td>   </tr>   <tr>    <td>    <p>284721167520101017026521</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>60.619.202</p>    </td>   </tr>   <tr>    <td>    <p>321279570020101017036001</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>60.619.202</p>    </td>   </tr>   <tr>    <td>    <p>359010723904051217038664</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>60.840.055</p>    </td>   </tr>   <tr>    <td>    <p>227059834607051217036005</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>61.064.929</p>    </td>   </tr>   <tr>    <td>    <p>327738604503091217020233</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>61.072.393</p>    </td>   </tr>   <tr>    <td>    <p>321678206204061213049057</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>61.256.996</p>    </td>   </tr>   <tr>    <td>    <p>423596403724041213045375</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>61.256.996</p>    </td>   </tr>   <tr>    <td>    <p>167369792230011213033005</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>61.584.223</p>    </td>   </tr>   <tr>    <td>    <p>192519486930011213020377</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>61.584.223</p>    </td>   </tr>   <tr>    <td>    <p>209860510621031217034702</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>61.584.223</p>    </td>   </tr>   <tr>    <td>    <p>045996871131011217022002</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>61.797.924</p>    </td>   </tr>   <tr>    <td>    <p>413889089831031113027619</p>    </td>    <td>    <p>Deinf    - São Paulo</p>    </td>    <td>    <p>62.224.134</p>    </td>   </tr>   <tr>    <td>    <p>298699303018011117025778</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>62.461.140</p>    </td>   </tr>   <tr>    <td>    <p>331643414917071217028334</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>62.461.140</p>    </td>   </tr>   <tr>    <td>    <p>377455750129021213020900</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>62.545.686</p>    </td>   </tr>   <tr>    <td>    <p>406841592320070917028269</p>    </td>    <td>    <p>DRF    - Osasco</p>    </td>    <td>    <p>62.577.929</p>    </td>   </tr>   <tr>    <td>    <p>134772037131011117027040</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>66.970.229</p>    </td>   </tr>   <tr>    <td>    <p>053142696516021213022386</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>69.082.832</p>    </td>   </tr>   <tr>    <td>    <p>321884316425021113020341</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>71.853.097</p>    </td>   </tr>   <tr>    <td>    <p>403606718724081113021920</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>72.907.595</p>    </td>   </tr>   <tr>    <td>    <p>167240075223021113034126</p>    </td>    <td>    <p>Derat    - São Paulo</p>    </td>    <td>    <p>75.315.333</p>    </td>   </tr>   <tr>    <td>    <p>279751391903081117025303</p>    </td>    <td>    <p>DRF    - Barueri</p>    </td>    <td>    <p>88.304.001</p>    </td>   </tr>  </table>
+| Numero Familia | Delegacia da Receita Federal do Brasil de origem | CNPJ básico do contribuinte |
+| --- | --- | --- |
+| 138437961526031217032132 | Derat - São Paulo | 01.340.937 |
+| 168573446819121217037243 | Derat - São Paulo | 01.340.937 |
+| 276810928130090913020788 | Deinf - São Paulo | 01.388.967 |
+| 359395233023031217020367 | DRF - Barueri | 01.714.762 |
+| 139094455621080917026862 | DRF - Barueri | 02.333.707 |
+| 222496784227071113034416 | DRF - Santos | 02.476.026 |
+| 200379474914011113021120 | Derat - São Paulo | 02.592.658 |
+| 226942588725071213022300 | DRF - Barueri | 03.112.879 |
+| 075899140630111113039325 | DRF - Barueri | 04.548.036 |
+| 132695416722091113033159 | DRF - Barueri | 04.548.036 |
+| 187124242719081117029888 | DRF - Barueri | 04.548.036 |
+| 312946425430091113020814 | DRF - Barueri | 04.548.036 |
+| 221210270920041217022777 | Derat - São Paulo | 04.613.520 |
+| 304034213619110913028037 | DRF - Barueri | 06.864.377 |
+| 014748814110071213028432 | Derat - São Paulo | 08.769.559 |
+| 116048359106081013024238 | Derat - São Paulo | 08.769.559 |
+| 210119835606081013023138 | Derat - São Paulo | 08.769.559 |
+| 266315341903081113027811 | Derat - São Paulo | 08.769.559 |
+| 175148076025021113028740 | Derat - São Paulo | 08.844.348 |
+| 364458342022091113020032 | Derat - São Paulo | 19.654.466 |
+| 115295728516051217033110 | DRF - Barueri | 42.274.696 |
+| 193441932829101113022905 | DRF - Barueri | 42.274.696 |
+| 340332429927091117023075 | Derat - São Paulo | 44.074.367 |
+| 247083806018110913036003 | DRF - Franca | 44.346.583 |
+| 335568741818110913020978 | DRF - Franca | 44.346.583 |
+| 036489464129031013025166 | DRF - Limeira | 49.342.181 |
+| 196658399222010913030371 | DRF - Limeira | 49.342.181 |
+| 426066498020091113024259 | DRF - Limeira | 49.342.181 |
+| 284721167520101017026521 | DRF - Barueri | 60.619.202 |
+| 321279570020101017036001 | DRF - Barueri | 60.619.202 |
+| 359010723904051217038664 | Derat - São Paulo | 60.840.055 |
+| 227059834607051217036005 | DRF - Barueri | 61.064.929 |
+| 327738604503091217020233 | Derat - São Paulo | 61.072.393 |
+| 321678206204061213049057 | Derat - São Paulo | 61.256.996 |
+| 423596403724041213045375 | Derat - São Paulo | 61.256.996 |
+| 167369792230011213033005 | Derat - São Paulo | 61.584.223 |
+| 192519486930011213020377 | Derat - São Paulo | 61.584.223 |
+| 209860510621031217034702 | Derat - São Paulo | 61.584.223 |
+| 045996871131011217022002 | DRF - Barueri | 61.797.924 |
+| 413889089831031113027619 | Deinf - São Paulo | 62.224.134 |
+| 298699303018011117025778 | Derat - São Paulo | 62.461.140 |
+| 331643414917071217028334 | Derat - São Paulo | 62.461.140 |
+| 377455750129021213020900 | Derat - São Paulo | 62.545.686 |
+| 406841592320070917028269 | DRF - Osasco | 62.577.929 |
+| 134772037131011117027040 | Derat - São Paulo | 66.970.229 |
+| 053142696516021213022386 | Derat - São Paulo | 69.082.832 |
+| 321884316425021113020341 | Derat - São Paulo | 71.853.097 |
+| 403606718724081113021920 | Derat - São Paulo | 72.907.595 |
+| 167240075223021113034126 | Derat - São Paulo | 75.315.333 |
+| 279751391903081117025303 | DRF - Barueri | 88.304.001 |

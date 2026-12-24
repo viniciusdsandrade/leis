@@ -27,14 +27,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Softer Comércio e Serviços Ltda</p> <p> </p> <p> </p> <p> </p> </td> <td> <p>71.348.031/0001-86</p> <p> </p> <p> </p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1502015, nome: SGI-ECF, versão: 3.0.0.0, código MD-5:</p> <p>7581C352D5077670C1941E20AC63A425</p> <p>* SGI_ECF</p> </td> </tr><tr><td> <p>RG Informática Ltda-ME</p> <p> </p> </td> <td> <p>10.720.590/0001-80</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1882015, nome: AUTOCOM SISTEMAS, versão: 1.0, código MD-5:</p> <p>FF5DE50C310280133D9B8501929116C2 *AUTO</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softer Comércio e Serviços Ltda | 71.348.031/0001-86 | Laudo de Análise Funcional de PAF-ECF número: POL1502015, nome: SGI-ECF, versão: 3.0.0.0, código MD-5:<br>7581C352D5077670C1941E20AC63A425<br>\* SGI\_ECF |
+| RG Informática Ltda-ME | 10.720.590/0001-80 | Laudo de Análise Funcional de PAF-ECF número: POL1882015, nome: AUTOCOM SISTEMAS, versão: 1.0, código MD-5:<br>FF5DE50C310280133D9B8501929116C2 \*AUTO |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul – PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Gestor S.A Tecnologia da Informação</p> </td> <td> <p> </p> <p>04.861.460/0001-65</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0172015, nome: Gestor, versão:</p> <p>15.2.0, código MD-5:</p> <p>27dc4d4236e0dcca830222c95f942e1b</p> <p>*Estoque</p> </td> </tr><tr><td> <p> </p> <p>Safetech Informática Ltda</p> <p> </p> </td> <td> <p> </p> <p>05.771.006/0001-86</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0202015, nome: Varejo Digital, versão: 1.0.19, código MD-5:</p> <p>2ee81ba9e112e31c1255625a9e62abdc</p> <p>*varejo-digital.war</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Gestor S.A Tecnologia da Informação | 04.861.460/0001-65 | Laudo de Análise Funcional de PAF-ECF número: PRS0172015, nome: Gestor, versão:<br>15.2.0, código MD-5:<br>27dc4d4236e0dcca830222c95f942e1b<br>\*Estoque |
+| Safetech Informática Ltda | 05.771.006/0001-86 | Laudo de Análise Funcional de PAF-ECF número: PRS0202015, nome: Varejo Digital, versão: 1.0.19, código MD-5:<br>2ee81ba9e112e31c1255625a9e62abdc<br>\*varejo-digital.war |
 
 3\. Universidade do Sul de Santa Catarina – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>APRESI PRESTACAO DE SERVICOS DE INFORMATICA LTDA - ME</p> <p> </p> </td> <td> <p> </p> <p> </p> <p>00.457.684/0001-55</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNS0112015, nome:</p> <p> FinestSystem FrenteDeCaixa, versão: 6.2, código MD-5: 6789bfb11a1f6a40e0da6832a9756b84 FrenteDeCaixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| APRESI PRESTACAO DE SERVICOS DE INFORMATICA LTDA - ME | 00.457.684/0001-55 | Laudo de Análise Funcional de PAF-ECF número: UNS0112015, nome:<br>FinestSystem FrenteDeCaixa, versão: 6.2, código MD-5: 6789bfb11a1f6a40e0da6832a9756b84 FrenteDeCaixa |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

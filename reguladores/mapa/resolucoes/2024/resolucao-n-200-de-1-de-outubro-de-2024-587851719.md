@@ -23,13 +23,17 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Incluir, na Resolução nº 196, de 20 de setembro de 2024, publicada no Diário Oficial da União de 24 de setembro de 2024, Seção 1, Página 04, por unanimidade na votação, o acolhimento do recurso abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.021436/2022-61</p></td>      <td rowspan="1" colspan="1"><p>Viviane Skorek</p></td>      <td rowspan="1" colspan="1"><p>20220313292</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.021436/2022-61 | Viviane Skorek | 20220313292 | Mais |
 
 **Art. 2º** Excluir o mutuário relacionado no Art. 1º da Resolução nº 197, de 20 de setembro de 2024, publicada no Diário Oficial da União de 24 de setembro de 2024, Seção 1, Página 05.
 
 Art 3º Incluir, na Resolução nº 197, de 20 de setembro de 2024, publicada no Diário Oficial da União de 24 de setembro de 2024, Seção 1, Página 05, por unanimidade na votação, o indeferimento do recurso abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.021646/2022-50</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo Kuffel</p></td>      <td rowspan="1" colspan="1"><p>20211148821</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.021646/2022-50 | Rodrigo Kuffel | 20211148821 | Mais |
 
 **Art. 4º** Excluir o mutuário relacionado no Art. 3º da Resolução nº 196, de 20 de setembro de 2024, publicada no Diário Oficial da União de 24 de setembro de 2024, Seção 1, Página 04.
 

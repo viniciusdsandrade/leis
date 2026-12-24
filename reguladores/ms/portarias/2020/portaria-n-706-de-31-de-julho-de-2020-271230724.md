@@ -37,7 +37,9 @@ RIM: 24.08
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 DF 04</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Luiz Roberto de Sousa Ulisses, nefrologista, CRM 21701.</p></td></tr></table>
+Nº do SNT: 1 01 20 DF 04
+
+VI - membro: Luiz Roberto de Sousa Ulisses, nefrologista, CRM 21701.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 2° da Portaria nº 2.019/SAS/MS, de 24 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de dezembro de 2018, Seção 1, página 429, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 11 18 SP 35</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - membro: Rodrigo Teixeira Santos, oftalmologista, CRM 152738;</p></td></tr></table>
+Nº do SNT 1 11 18 SP 35
+
+IV - membro: Rodrigo Teixeira Santos, oftalmologista, CRM 152738;
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

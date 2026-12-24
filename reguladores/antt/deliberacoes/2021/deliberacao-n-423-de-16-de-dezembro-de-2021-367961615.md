@@ -47,4 +47,19 @@ Diretor-Geral
 
 Quadro 1: PAS transitado em julgado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>PAS TRANSITADOS EM JULGADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>Vencimento GRU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.029114/2014-82</p></td>      <td rowspan="1" colspan="1"><p>R$ 171.288,00</p></td>      <td rowspan="1" colspan="1"><p>24/03/2017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.468097/2016-67</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.000,00</p></td>      <td rowspan="1" colspan="1"><p>16/01/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.468094/2016-23</p></td>      <td rowspan="1" colspan="1"><p>R$ 351.000,00</p></td>      <td rowspan="1" colspan="1"><p>11/02/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.468095/2016-78</p></td>      <td rowspan="1" colspan="1"><p>R$ 351.000,00</p></td>      <td rowspan="1" colspan="1"><p>11/02/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.029111/2014-49</p></td>      <td rowspan="1" colspan="1"><p>R$ 129.480,00</p></td>      <td rowspan="1" colspan="1"><p>26/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.010627/2014-10</p></td>      <td rowspan="1" colspan="1"><p>R$ 174.720,00</p></td>      <td rowspan="1" colspan="1"><p>11/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.010577/2014-71</p></td>      <td rowspan="1" colspan="1"><p>R$ 106.600,00</p></td>      <td rowspan="1" colspan="1"><p>25/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.029112/2014-93</p></td>      <td rowspan="1" colspan="1"><p>R$ 43.160,00</p></td>      <td rowspan="1" colspan="1"><p>29/11/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.471346/2016-00</p></td>      <td rowspan="1" colspan="1"><p>R$ 140.400,00</p></td>      <td rowspan="1" colspan="1"><p>17/09/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50500.010581/2014-39</p></td>      <td rowspan="1" colspan="1"><p>R$ 287.820,00</p></td>      <td rowspan="1" colspan="1"><p>17/01/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.795.468,00</p></td>      <td rowspan="1" colspan="1"><p>----------------------</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">PAS TRANSITADOS EM JULGADO</td></tr>
+<tr><td>Processo</td><td>Valor</td><td>Vencimento GRU</td></tr>
+<tr><td>50500.029114/2014-82</td><td>R$ 171.288,00</td><td>24/03/2017</td></tr>
+<tr><td>50500.468097/2016-67</td><td>R$ 40.000,00</td><td>16/01/2019</td></tr>
+<tr><td>50500.468094/2016-23</td><td>R$ 351.000,00</td><td>11/02/2019</td></tr>
+<tr><td>50500.468095/2016-78</td><td>R$ 351.000,00</td><td>11/02/2019</td></tr>
+<tr><td>50500.029111/2014-49</td><td>R$ 129.480,00</td><td>26/11/2019</td></tr>
+<tr><td>50500.010627/2014-10</td><td>R$ 174.720,00</td><td>11/11/2019</td></tr>
+<tr><td>50500.010577/2014-71</td><td>R$ 106.600,00</td><td>25/11/2019</td></tr>
+<tr><td>50500.029112/2014-93</td><td>R$ 43.160,00</td><td>29/11/2019</td></tr>
+<tr><td>50500.471346/2016-00</td><td>R$ 140.400,00</td><td>17/09/2020</td></tr>
+<tr><td>50500.010581/2014-39</td><td>R$ 287.820,00</td><td>17/01/2020</td></tr>
+<tr><td>Total</td><td>R$ 1.795.468,00</td><td>----------------------</td></tr>
+</table>

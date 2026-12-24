@@ -55,4 +55,7 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 Entes habilitados a receberem recursos federais destinados à execução de obras Fundo a Fundo de construção.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA ORÇAMENTÁRIO</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>ILHEUS</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAUDE DE ILHEUS</p></td>      <td rowspan="1" colspan="1"><p>08663203000121001</p></td>      <td rowspan="1" colspan="1"><p>5.263.000,00</p></td>      <td rowspan="1" colspan="1"><p>0004</p></td>      <td rowspan="1" colspan="1"><p>10302501885350001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1 PROPOSTA(S)</p></td>      <td rowspan="1" colspan="1"><p>5.263.000,00</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | ILHEUS | FUNDO MUNICIPAL DE SAUDE DE ILHEUS | 08663203000121001 | 5.263.000,00 | 0004 | 10302501885350001 |
+|  |  | TOTAL | 1 PROPOSTA(S) | 5.263.000,00 |  |  |

@@ -25,13 +25,17 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 Entes habilitados a receberem recursos federais destinados a aquisição de equipamentos e materiais permanentes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>COD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>RIO DAS PEDRAS</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAÚDE DE RIO DAS PEDRAS</p></td>      <td rowspan="1" colspan="1"><p>12014295000121004</p></td>      <td rowspan="1" colspan="1"><p>30880010</p></td>      <td rowspan="1" colspan="1"><p>249.321,00</p></td>      <td rowspan="1" colspan="1"><p>249.321,00</p></td>      <td rowspan="1" colspan="1"><p>10302501885350035</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | COD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | RIO DAS PEDRAS | FUNDO MUNICIPAL DE SAÚDE DE RIO DAS PEDRAS | 12014295000121004 | 30880010 | 249.321,00 | 249.321,00 | 10302501885350035 |
 
 **Art. 2º** Fica excluída, do Anexo da Portaria GM/MS nº 3.017, de 4 de novembro de 2021, publicada no Diário Oficial da União nº 209, de 8 de novembro de 2021, seção 1, pág. 66, proposta do Município descrito a seguir:
 
 Entes habilitados a receberem recursos federais destinados a aquisição de equipamentos e materiais permanentes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ENTIDADE</p></td>      <td rowspan="1" colspan="1"><p>Nº DA PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>COD. EMENDA</p></td>      <td rowspan="1" colspan="1"><p>VALOR POR PARLAMENTAR (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR TOTAL DA PROPOSTA (R$)</p></td>      <td rowspan="1" colspan="1"><p>FUNCIONAL PROGRAMÁTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>SÃO JOÃO DEL REI</p></td>      <td rowspan="1" colspan="1"><p>FUNDO MUNICIPAL DE SAÚDE DE SÃO JOÃO DEL REI</p></td>      <td rowspan="1" colspan="1"><p>13875318000121008</p></td>      <td rowspan="1" colspan="1"><p>39400001</p></td>      <td rowspan="1" colspan="1"><p>35.929,00</p></td>      <td rowspan="1" colspan="1"><p>35.929,00</p></td>      <td rowspan="1" colspan="1"><p>10302501885350031</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | COD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | SÃO JOÃO DEL REI | FUNDO MUNICIPAL DE SAÚDE DE SÃO JOÃO DEL REI | 13875318000121008 | 39400001 | 35.929,00 | 35.929,00 | 10302501885350031 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70165/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70165/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70165"
-sha256_texto: "1c13562051065fa672e3a4e94422731b8bb1a11417f6c9e87af3b68a9c91e28e"
+sha256_texto: "f035fef7a76eae4f83ced0e5c5b3a36476ac7fd242ec124eebf0a50e639715e5"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 488, de 4 de dezembro de 2015
@@ -27,7 +27,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10768.011867/2003-23</p>  			</td>  			<td>  				<p>02.172.812/0001-40</p>  			</td>  			<td>  				<p>ARMEN  				COMÉRCIO E INDÚSTRIA LTDA</p>  			</td>  		</tr>  	</table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10768.011867/2003-23 | 02.172.812/0001-40 | ARMEN COMÉRCIO E INDÚSTRIA LTDA |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

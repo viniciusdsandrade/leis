@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71311/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71311/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71311"
-sha256_texto: "38cd94422b3cf3be3a3fa32094e72818ca45e7e0f5018d5cd263e980498e417d"
+sha256_texto: "1c47de29524ae175704441830566580fc758c7700c720d70a1bb6018c3f0d98d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 2, de 27 de janeiro de 2016
@@ -27,11 +27,19 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das at
 
 **Art. 2º** Este regime aplica-se, exclusivamente, aos produtos a seguir relacionados, os quais serão remetidos com substituição do IPI pelo SUBSTITUÍDO ao SUBSTITUTO:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PE  			TRANSPARENTE DIVERSAS LARGURAS</p>  		</td>  		<td>  			<p>3920.10.99</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PE  			BRANCO DIVERSAS LARGURAS</p>  		</td>  		<td>  			<p>3920.10.99</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| PE TRANSPARENTE DIVERSAS LARGURAS | 3920.10.99 |
+| PE BRANCO DIVERSAS LARGURAS | 3920.10.99 |
 
 **Art. 3º** Os produtos constantes do artigo 2º serão recebidos pelo SUBSTITUTO com suspensão do IPI e utilizados na industrialização e/ou comercialização dos produtos abaixo:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			LAMINADA METALIZADA IMPRESSA</p>  		</td>  		<td>  			<p>3921.90.19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			LAMINADA IMPRESSA</p>  		</td>  		<td>  			<p>3921.90.19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			MONO CAMADA</p>  		</td>  		<td>  			<p>3920.20.90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BOBINA  			IMPRESSA COM ALUMINIO</p>  		</td>  		<td>  			<p>7607.11.90</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Código TIPI |
+| --- | --- |
+| BOBINA LAMINADA METALIZADA IMPRESSA | 3921.90.19 |
+| BOBINA LAMINADA IMPRESSA | 3921.90.19 |
+| BOBINA MONO CAMADA | 3920.20.90 |
+| BOBINA IMPRESSA COM ALUMINIO | 7607.11.90 |
 
 **Art. 4º** Este Ato Declaratório não convalida a classificação fiscal dos produtos, nem a correspondente alíquota, conforme relacionados pela pleiteante no Termo de Compromisso.
 

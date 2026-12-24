@@ -23,7 +23,21 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO 
 
 **Art. 2º** As atividades de coleta e remessa de material biológico estão autorizadas para equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nicole Marie Gerardo</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Emory University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bryn Tjader Mason Dentinger</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>The University of Utah</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eric Whitney Schmidt</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>The University of Utah</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kendra Caitlin Autumn</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>The University of Utah</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zoe Hill Zimmerman</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Emory University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Theodore Robert Schultz</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Smithsonian Institute</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jacoby Charles Robinson</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>Emory University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Yeffrey Sosa-Calvo</p></td>      <td rowspan="1" colspan="1"><p>Colômbia</p></td>      <td rowspan="1" colspan="1"><p>Smithsonian Institute</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cameron Robert Currie</p></td>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>McMaster University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Craig Douglas Robert Matthews</p></td>      <td rowspan="1" colspan="1"><p>Canadá</p></td>      <td rowspan="1" colspan="1"><p>McMaster University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gaspar Bruner Montero</p></td>      <td rowspan="1" colspan="1"><p>Panamá</p></td>      <td rowspan="1" colspan="1"><p>McMaster University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alexander James Bradshaw</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>The University of Utah</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Madlyn Larson</p></td>      <td rowspan="1" colspan="1"><p>EUA</p></td>      <td rowspan="1" colspan="1"><p>The University of Utah</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Nicole Marie Gerardo | EUA | Emory University |
+| Bryn Tjader Mason Dentinger | EUA | The University of Utah |
+| Eric Whitney Schmidt | EUA | The University of Utah |
+| Kendra Caitlin Autumn | EUA | The University of Utah |
+| Zoe Hill Zimmerman | EUA | Emory University |
+| Theodore Robert Schultz | EUA | Smithsonian Institute |
+| Jacoby Charles Robinson | EUA | Emory University |
+| Yeffrey Sosa-Calvo | Colômbia | Smithsonian Institute |
+| Cameron Robert Currie | Canadá | McMaster University |
+| Craig Douglas Robert Matthews | Canadá | McMaster University |
+| Gaspar Bruner Montero | Panamá | McMaster University |
+| Alexander James Bradshaw | EUA | The University of Utah |
+| Madlyn Larson | EUA | The University of Utah |
 
 **Art. 3º** As atividades de coleta de dados com finalidade científica são autorizadas pelo Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 74585-10 e têm Anuência Prévia do Conselho de Defesa Nacional (CDN) nº 49, publicada no Diário Oficial da União em 12/04/2024, Seção 1, página 4 - ATOS de 12 de abril de 2024, para as seguintes localidades (UF, município e/ou região e coordenadas geográficas):
 

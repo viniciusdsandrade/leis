@@ -33,12 +33,19 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>119323</p></td><td><p>Roda Ziriguibum! 1ª. Edição: Espetáculo infantil</p></td><td><p>Isaura Carolina Teixeira Paulino</p></td><td><p>Circulação do espetáculo Primeiras Canções por 05 municípios do estado de Minas Gerais, num total de 20 apresentações</p></td><td><p>42.680,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 119323 | Roda Ziriguibum! 1ª. Edição: Espetáculo infantil | Isaura Carolina Teixeira Paulino | Circulação do espetáculo Primeiras Canções por 05 municípios do estado de Minas Gerais, num total de 20 apresentações | 42.680,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>134144</p></td><td><p>Vinícius de Moraes: Sem Anos com S</p></td><td><p>Miriam Keiko Hosokawa</p></td><td><p>Homenagem à Obra de Vinícius de Moraes em comemoração ao seu centenário, através do canto vocal, principal foco do espetáculo.</p></td><td><p>98.875,61</p></td></tr><tr><td><p>140168</p></td><td><p>Estação da Música</p></td><td><p>Dotsy M. Santi Rebelatto e Cia LTDA-ME</p></td><td><p>6 dias de oficinas e 2 dias de apresentações musicais, promovendo a interação entre estudantes e professores de música.</p></td><td><p>217.800,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 134144 | Vinícius de Moraes: Sem Anos com S | Miriam Keiko Hosokawa | Homenagem à Obra de Vinícius de Moraes em comemoração ao seu centenário, através do canto vocal, principal foco do espetáculo. | 98.875,61 |
+| 140168 | Estação da Música | Dotsy M. Santi Rebelatto e Cia LTDA-ME | 6 dias de oficinas e 2 dias de apresentações musicais, promovendo a interação entre estudantes e professores de música. | 217.800,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>066604</p></td><td><p>Fica Comigo Esta Noite</p></td><td><p>M.B. Produções Artísticas LTDA - EPP</p></td><td><p>Montagem e apresentação do espetáculo teatral, com realização de temporadas no Rio de Janeiro, São Paulo, e turnê. Serão 155 apresentações.</p></td><td><p>591.040,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 066604 | Fica Comigo Esta Noite | M.B. Produções Artísticas LTDA - EPP | Montagem e apresentação do espetáculo teatral, com realização de temporadas no Rio de Janeiro, São Paulo, e turnê. Serão 155 apresentações. | 591.040,00 |

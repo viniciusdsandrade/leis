@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154187
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154187/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154187"
-sha256_texto: "fe2e6190ddea388454cc8fb4095ff03890b467104949fb4838d9e6a8db251f76"
+sha256_texto: "6b16adbd6846725719ab11f55d5d756cfacadd2865291be1b5f575ac964f2a15"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 143, de 14 de outubro de 2026
@@ -30,38 +30,204 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO ADUANEIRA, no uso da atribuição que lhe
 FELIPE MENDES MORAES  
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td colspan="3" rowspan="1">(Anexo Único do Ato Declaratório Executivo Coana nº 51, de 1º de agosto de 2025)CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="1" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">DHL EXPRESS (USA), INC.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">US943380425</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">DHL EXPRESS (BRAZIL) LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">58.890.252/0001-13</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">(Anexo Único do Ato Declaratório Executivo Coana nº 51, de 1º de agosto de 2025)CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td>AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td>15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td>DHL EXPRESS (USA), INC.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>US943380425</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>DHL EXPRESS (BRAZIL) LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>58.890.252/0001-13</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="5" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="3" rowspan="1">SKYPOSTAL, INC.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">US651134175</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">TRI STAR - SERVICOS LOGISTICOS LTDA.</td><td colspan="1" rowspan="1">SKYPOSTAL SERVICOS DE COURIER LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">35.087.513/0001-66</td><td colspan="1" rowspan="1">53.869.061/0001-56</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="3">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="3">SKYPOSTAL, INC.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="3">US651134175</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>TRI STAR - SERVICOS LOGISTICOS LTDA.</td><td>SKYPOSTAL SERVICOS DE COURIER LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>35.087.513/0001-66</td><td>53.869.061/0001-56</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">SKYPOSTAL, INC.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">US651134175</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">MILE EXPRESS AGENCIAMENTO DE CARGA AEREA LTDA.</td><td colspan="1" rowspan="1">PHOENEX CARGO AGENCIAMENTO DE CARGA AEREA LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">39.844.391/0001-66</td><td colspan="1" rowspan="1">10.257.602/0001-82</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">SKYPOSTAL, INC.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">US651134175</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>MILE EXPRESS AGENCIAMENTO DE CARGA AEREA LTDA.</td><td>PHOENEX CARGO AGENCIAMENTO DE CARGA AEREA LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>39.844.391/0001-66</td><td>10.257.602/0001-82</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">CROSS BORDER HUB LLC.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">US880712888</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">PHOENEX CARGO AGENCIAMENTO DE CARGA AEREA LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">10.257.602/0001-82</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">CROSS BORDER HUB LLC.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">US880712888</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>PHOENEX CARGO AGENCIAMENTO DE CARGA AEREA LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>10.257.602/0001-82</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="5" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="3" rowspan="1">CROSS BORDER HUB LLC.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">US880712888</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">HUB AMERICA LOGISTICA LTDA.</td><td colspan="1" rowspan="1">DAOLU CROSSBORDER SOLUTIONS LTDA.</td><td colspan="1" rowspan="1">BIT HOME INTERMEDIACAO DE NEGOCIOS LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">37.148.594/0001-92</td><td colspan="1" rowspan="1">41.600.287/0001-78</td><td colspan="1" rowspan="1">07.307.931/0001-86</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">34.028.316/0001-03</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="3">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="3">CROSS BORDER HUB LLC.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="3">US880712888</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td>HUB AMERICA LOGISTICA LTDA.</td><td>DAOLU CROSSBORDER SOLUTIONS LTDA.</td><td>BIT HOME INTERMEDIACAO DE NEGOCIOS LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>37.148.594/0001-92</td><td>41.600.287/0001-78</td><td>07.307.931/0001-86</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>34.028.316/0001-03</td><td>34.028.316/0001-03</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="5" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="3" rowspan="1">BRINGER CORPORATION</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">US592283768</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">RLDENCOMENDA EXPRESSA INTERNACIONAL LTDA.</td><td colspan="1" rowspan="1">AIR LINK EXPRESS LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">37.440.102/0001-38</td><td colspan="1" rowspan="1">68.661.933/0001-63</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="3">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="3">BRINGER CORPORATION</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="3">US592283768</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>RLDENCOMENDA EXPRESSA INTERNACIONAL LTDA.</td><td>AIR LINK EXPRESS LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>37.440.102/0001-38</td><td>68.661.933/0001-63</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="5" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">HERCO FREIGHT FORWARDERS, INC.</td><td colspan="1" rowspan="1">ROYALLWAY SUPPLY CHAIN MANAGEMENT LIMITED</td><td colspan="1" rowspan="1">SINOSTAR AGENCIADORA DE CARGAS E LOGISTICA EIRELI</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">US650199556</td><td colspan="1" rowspan="1">HK1862584684</td><td colspan="1" rowspan="1">14.594.398/0001-46</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">34.028.316/0001-03</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="3">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td>HERCO FREIGHT FORWARDERS, INC.</td><td>ROYALLWAY SUPPLY CHAIN MANAGEMENT LIMITED</td><td>SINOSTAR AGENCIADORA DE CARGAS E LOGISTICA EIRELI</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>US650199556</td><td>HK1862584684</td><td>14.594.398/0001-46</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>34.028.316/0001-03</td><td>34.028.316/0001-03</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="3" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="1" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">ROYALLWAY SUPPLY CHAIN MANAGEMENT LIMITED</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">HK1862584684</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">SHENZHEN ANJUN LOGISTICS CO.,LTD.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">CN9144030059073074XQ</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">ANJUN COURIER LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">48.190.561/0001-27</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td>AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td>15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td>ROYALLWAY SUPPLY CHAIN MANAGEMENT LIMITED</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>HK1862584684</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td>SHENZHEN ANJUN LOGISTICS CO.,LTD.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>CN9144030059073074XQ</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>ANJUN COURIER LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>48.190.561/0001-27</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">SHENZHEN ANJUN LOGISTICS CO.,LTD.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">CN9144030059073074XQ</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">ANJUN COURIER LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">48.190.561/0001-27</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">SHENZHEN ANJUN LOGISTICS CO.,LTD.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">CN9144030059073074XQ</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>ANJUN COURIER LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>48.190.561/0001-27</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">SHENZHEN QIANHAI YUNEXPRESS LOGISTICS CO. LTD.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">HK91440300360038336L</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">SHENZHEN ANJUN LOGISTICS CO., LTD.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">CN9144030059073074XQ</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">ANJUN COURIER LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">48.190.561/0001-27</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">SHENZHEN QIANHAI YUNEXPRESS LOGISTICS CO. LTD.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">HK91440300360038336L</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">SHENZHEN ANJUN LOGISTICS CO., LTD.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">CN9144030059073074XQ</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>ANJUN COURIER LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>48.190.561/0001-27</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="5" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="3" rowspan="1">LION ECOMMERCE LOGISTICS LIMITED</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">HK7278235900003224</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td colspan="1" rowspan="1">TEX COURIER S.A.</td><td colspan="1" rowspan="1">J&amp;T EXPRESS BRAZIL LTDA</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">73.939.449/0001-93</td><td colspan="1" rowspan="1">42.584.754/0001.86</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="3">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="3">LION ECOMMERCE LOGISTICS LIMITED</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="3">HK7278235900003224</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS (ECT)</td><td>TEX COURIER S.A.</td><td>J&amp;T EXPRESS BRAZIL LTDA</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>73.939.449/0001-93</td><td>42.584.754/0001.86</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="3" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="1" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">N/A</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1"></td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">TEX COURIER S.A.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">73.939.449/0001-93</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td>AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td>15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td>N/A</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td></td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>TEX COURIER S.A.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>73.939.449/0001-93</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">ASENDIA UK LIMITED</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">GB115109258</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">TEX COURIER S.A.</td><td colspan="1" rowspan="1">MILE EXPRESS AGENCIAMENTO DE CARGA AEREA LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">73.939.449/0001-93</td><td colspan="1" rowspan="1">39.844.391/0001-66</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">ASENDIA UK LIMITED</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">GB115109258</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>TEX COURIER S.A.</td><td>MILE EXPRESS AGENCIAMENTO DE CARGA AEREA LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>73.939.449/0001-93</td><td>39.844.391/0001-66</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="5" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="3" rowspan="1">AUSTRALIA POST GLOBAL ECOMMERCE SOLUTIONS (UK) LIMITED</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="3" rowspan="1">GB254749573</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">TEX COURIER S.A.</td><td colspan="1" rowspan="1">MILE EXPRESS AGENCIAMENTO DE CARGA AEREA LTDA.</td><td colspan="1" rowspan="1">ANJUN COURIER LTDA.</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">73.939.449/0001-93</td><td colspan="1" rowspan="1">39.844.391/0001-66</td><td colspan="1" rowspan="1">48.190.561/0001-27</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="5">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="3">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="3">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="3">AUSTRALIA POST GLOBAL ECOMMERCE SOLUTIONS (UK) LIMITED</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="3">GB254749573</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>TEX COURIER S.A.</td><td>MILE EXPRESS AGENCIAMENTO DE CARGA AEREA LTDA.</td><td>ANJUN COURIER LTDA.</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>73.939.449/0001-93</td><td>39.844.391/0001-66</td><td>48.190.561/0001-27</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">S. F. EXPRESS INTERNATIONAL (SINGAPORE) PTE. LTD</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">SG201417450M</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">ANJUN COURIER LTDA</td><td colspan="1" rowspan="1">CAINIAO EXPRESS LTDA</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">48.190.561/0001-27</td><td colspan="1" rowspan="1">47.148.148/0001-31</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">S. F. EXPRESS INTERNATIONAL (SINGAPORE) PTE. LTD</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">SG201417450M</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>ANJUN COURIER LTDA</td><td>CAINIAO EXPRESS LTDA</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>48.190.561/0001-27</td><td>47.148.148/0001-31</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">MAILATINAMERICA S.A</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">UY215178010015</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">TEX COURIER S.A.</td><td colspan="1" rowspan="1">PHOENEX CARGO AGENCIAMENTO DE CARGA AÉREA LTDA</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">73.939.449/0001-93</td><td colspan="1" rowspan="1">39.844.391/0001-66</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">MAILATINAMERICA S.A</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">UY215178010015</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>TEX COURIER S.A.</td><td>PHOENEX CARGO AGENCIAMENTO DE CARGA AÉREA LTDA</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>73.939.449/0001-93</td><td>39.844.391/0001-66</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="4" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">INTERMEDIÁRIO(S)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="2" rowspan="1">HANGZHOU CAINIAO SUPPLY CHAIN MANAGEMENT CO., LTD</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="2" rowspan="1">91330110MA27YYMU0E</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS</td><td colspan="1" rowspan="1">CAINIAO EXPRESS LTDA</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">34.028.316/0001-03</td><td colspan="1" rowspan="1">47.148.148/0001-31</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="2">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td colspan="2">15.436.940/0001-03</td></tr>
+<tr><td>INTERMEDIÁRIO(S)</td><td>EMPRESA</td><td colspan="2">HANGZHOU CAINIAO SUPPLY CHAIN MANAGEMENT CO., LTD</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td colspan="2">91330110MA27YYMU0E</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>EMPRESA BRASILEIRA DE CORREIOS E TELÉGRAFOS</td><td>CAINIAO EXPRESS LTDA</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>34.028.316/0001-03</td><td>47.148.148/0001-31</td></tr>
+</table>
 
-<table><tr></tr><tr><td colspan="3" rowspan="1">CONTRATOS</td></tr><tr><td colspan="2" rowspan="1">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td colspan="1" rowspan="1">AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr><tr><td colspan="2" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">15.436.940/0001-03</td></tr><tr><td colspan="1" rowspan="1">TRANSPORTADOR (ES)</td><td colspan="1" rowspan="1">EMPRESA</td><td colspan="1" rowspan="1">ANJUN COURIER LTDA</td></tr><tr><td colspan="1" rowspan="1"></td><td colspan="1" rowspan="1">CNPJ/TIN</td><td colspan="1" rowspan="1">48.190.561/0001-27</td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CONTRATOS</td></tr>
+<tr><td colspan="2">EMPRESA DE COMÉRCIO ELETRÔNICO</td><td>AMAZON SERVICOS DE VAREJO DO BRASIL LTDA.</td></tr>
+<tr><td colspan="2">CNPJ/TIN</td><td>15.436.940/0001-03</td></tr>
+<tr><td>TRANSPORTADOR (ES)</td><td>EMPRESA</td><td>ANJUN COURIER LTDA</td></tr>
+<tr><td></td><td>CNPJ/TIN</td><td>48.190.561/0001-27</td></tr>
+</table>

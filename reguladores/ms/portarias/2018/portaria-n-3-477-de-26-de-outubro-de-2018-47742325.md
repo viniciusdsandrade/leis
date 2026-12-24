@@ -53,4 +53,7 @@ GILBERTO OCCHI
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p></p><p>IBGE</p><p></p></td><td><p></p><p>CNES</p><p></p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>PB</p></td><td><p>Serra Branca</p></td><td><p>251550</p></td><td><p>6949924</p></td><td><p>USB</p></td><td><p>25000.143129/2012-84</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>16967</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL/ ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Serra Branca | 251550 | 6949924 | USB | 25000.143129/2012-84 | Municipal | 82.51 | 16967 | R$ 105.528,00 |
+|  | TOTAL/ ANUAL |  |  |  |  |  |  |  | R$ 105.528,00 |

@@ -33,11 +33,28 @@ Considerando a avaliação técnica do Departamento de Gestão e Incorporação 
 
 **Art. 1º** Fica incluído na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o procedimento a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>02.02.10.020-0 - Sequenciamento completo do exoma</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>Consiste no sequenciamento completo do exoma para a investigação etiológica de deficiência intelectual de causa indeterminada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>01 - Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>07 - APAC (Proc. Secundário)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>04 - Fundo de Ações Estratégicas e Compensações (FAEC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sub-Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>040062 - Doenças Raras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO:</p></td>      <td rowspan="1" colspan="1"><p>221105 - Biólogo, 221205 - Biomédico, 223415 - Farmacêutico analista clínico, 225335 - Médico patologista clínico / medicina laboratorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação:</p></td>      <td rowspan="1" colspan="1"><p>145/011 - Exames de genética (Serviço de Diagnóstico por Laboratório Clínico)</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 02.02.10.020-0 - Sequenciamento completo do exoma |
+| --- | --- |
+| Descrição: | Consiste no sequenciamento completo do exoma para a investigação etiológica de deficiência intelectual de causa indeterminada |
+| Modalidade: | 01 - Ambulatorial |
+| Complexidade: | Média complexidade |
+| Instrumento de Registro: | 07 - APAC (Proc. Secundário) |
+| Tipo de Financiamento: | 04 - Fundo de Ações Estratégicas e Compensações (FAEC) |
+| Sub-Tipo de Financiamento: | 040062 - Doenças Raras |
+| Sexo: | Ambos |
+| Quantidade Máxima: | 1 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| CBO: | 221105 - Biólogo, 221205 - Biomédico, 223415 - Farmacêutico analista clínico, 225335 - Médico patologista clínico / medicina laboratorial |
+| Serviço/classificação: | 145/011 - Exames de genética (Serviço de Diagnóstico por Laboratório Clínico) |
 
 **Art. 2º** Fica incluída na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS a compatibilidade a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento</p></td>      <td rowspan="1" colspan="1"><p>Procedimento compatível</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.01.01.020-0 - Avaliação clínica para diagnóstico de doenças raras - Eixo I: 2 - Deficiência intelectual</p></td>      <td rowspan="1" colspan="1"><p>02.02.10.020-0 - Sequenciamento completo do exoma</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Procedimento | Procedimento compatível | Quantidade |
+| --- | --- | --- |
+| 03.01.01.020-0 - Avaliação clínica para diagnóstico de doenças raras - Eixo I: 2 - Deficiência intelectual | 02.02.10.020-0 - Sequenciamento completo do exoma | 1 |
 
 **Art. 3º** A inclusão de que trata o art. 1º não incorrerá em ônus adicional ao orçamento do Ministério da Saúde, considerando que o custeio do procedimento se dará conforme o valor estabelecido para o procedimento 03.01.01.020-0 - Avaliação clínica para diagnóstico de doenças raras - Eixo I: 2 - Deficiência intelectual, com o qual o novo procedimento foi compatibilizado, de acordo com o art. 2º.
 

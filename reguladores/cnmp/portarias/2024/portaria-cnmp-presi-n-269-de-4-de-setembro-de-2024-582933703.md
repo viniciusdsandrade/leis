@@ -27,4 +27,6 @@ PAULO GUSTAVO GONET BRANCO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização em 2023</p><p>(Anexo V da Lei nº 14.535/2023)</p></td>      <td rowspan="1" colspan="1"><p>Provimentos em 2023</p><p>(Cargos efetivos)</p></td>      <td rowspan="1" colspan="1"><p>Saldo da Autorização de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| Autorização em 2023<br>(Anexo V da Lei nº 14.535/2023) | Provimentos em 2023<br>(Cargos efetivos) | Saldo da Autorização de 2023 |
+| --- | --- | --- |
+| 10 | 0 | 10 |

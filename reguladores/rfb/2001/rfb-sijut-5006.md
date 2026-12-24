@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5006/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5006/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5006"
-sha256_texto: "51a38af70666d44e226eba010fbbf553d4f856038a0cba9fb82d2c7ffb80cc72"
+sha256_texto: "3feebfa9aa1e17fa50e6a1013cde2a692614aaa08b9318d5bd3683b7d5ee011b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 58, de 13 de novembro de 2001
@@ -31,4 +31,32 @@ ANEXO ÚNICO
 
 Nome do veículo: Kombi Versão: escolar Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584 cm³ Marca: VW Fabricante: Volkswagen do Brasil Ltda Ano/modelo: 2002 Nome do veículo: Kombi Versão: lotação Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584 cm³ Marca: VW Fabricante: Volkswagen do Brasil Ltda Ano/modelo: 2002
 
-<table>   <tr>    <td>    <p>Nome do veículo: Kombi<br>    Versão: escolar<br>    Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor    Tipo de Ignição: por centelha (gasolina e álcool)<br>    Cilindradas: 1.584 cm³<br>    Marca: VW<br>    Fabricante: Volkswagen do Brasil Ltda<br>    Ano/modelo: 2002</p>    </td>   </tr>   <tr>    <td>    <p>Nome do veículo: Kombi<br>    Versão: lotação<br>    Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor<br>    Tipo de Ignição: por centelha (gasolina e álcool)<br>    Cilindradas: 1.584 cm³<br>    Marca: VW<br>    Fabricante: Volkswagen do Brasil Ltda<br>    Ano/modelo: 2002</p>    </td>   </tr>  </table>
+Nome do veículo: Kombi
+
+Versão: escolar
+
+Capacidade de transporte: 15 (quinze) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda
+
+Ano/modelo: 2002
+
+Nome do veículo: Kombi
+
+Versão: lotação
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda
+
+Ano/modelo: 2002

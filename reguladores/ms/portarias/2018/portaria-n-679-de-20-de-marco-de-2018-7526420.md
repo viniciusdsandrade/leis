@@ -47,4 +47,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Nº Leitos</p></td><td><p>Razão Social</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Habilitação</p></td><td><p>Número proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>Barretos</p></td><td><p>350550</p></td><td><p>20</p></td><td><p>SANTA CASA DE MISERICORDIA DE BARRETOS</p></td><td><p>2092611</p></td><td><p>Municipal</p></td><td><p>0636</p></td><td><p>11067</p></td><td><p>1.346.426,40</p></td></tr></table>
+| UF | Município | Código do IBGE | Nº Leitos | Razão Social | CNES | Gestão | Habilitação | Número proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Barretos | 350550 | 20 | SANTA CASA DE MISERICORDIA DE BARRETOS | 2092611 | Municipal | 0636 | 11067 | 1.346.426,40 |

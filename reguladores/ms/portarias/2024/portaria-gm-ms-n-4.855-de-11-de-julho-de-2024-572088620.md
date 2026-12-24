@@ -39,4 +39,7 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Itacambira</p></td>      <td rowspan="1" colspan="1"><p>313200</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.786,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>São Lourenço da Serra</p></td>      <td rowspan="1" colspan="1"><p>354995</p></td>      <td rowspan="1" colspan="1"><p>R$ 25.487,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| MG | Itacambira | 313200 | R$ 17.786,00 |
+| SP | São Lourenço da Serra | 354995 | R$ 25.487,00 |

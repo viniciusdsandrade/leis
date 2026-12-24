@@ -41,4 +41,8 @@ JOÃO GABBARDO DOS REIS
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Valor mensal a ser restabelecido</p></td><td><p>Valor anual a ser restabelecido</p></td></tr><tr><td><p>PI</p></td><td><p>Picos</p></td><td><p>220800</p></td><td><p>7305915</p></td><td><p>USB</p></td><td><p>25000.110964/2015-81</p></td><td><p>Municipal</p></td><td><p>82.50</p></td><td><p>R$13.125,00</p></td><td><p>R$ 157.500,00</p></td></tr><tr><td><p>PI</p></td><td><p>Picos</p></td><td><p>220800</p></td><td><p>7305923</p></td><td><p>USA</p></td><td><p>25000.110964/2015-81</p></td><td><p>Municipal</p></td><td><p>82.49</p></td><td><p>R$ 38.500,00</p></td><td><p>R$ 462.000,00</p></td></tr><tr><td><p>TOTAL/ANO</p></td><td><p>R$ 51.625,00</p></td><td><p>R$ 619.500,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código de incentivo | Valor mensal a ser restabelecido | Valor anual a ser restabelecido |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | Picos | 220800 | 7305915 | USB | 25000.110964/2015-81 | Municipal | 82.50 | R$13.125,00 | R$ 157.500,00 |
+| PI | Picos | 220800 | 7305923 | USA | 25000.110964/2015-81 | Municipal | 82.49 | R$ 38.500,00 | R$ 462.000,00 |
+| TOTAL/ANO | R$ 51.625,00 | R$ 619.500,00 |  |  |  |  |  |  |  |

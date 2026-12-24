@@ -51,4 +51,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>VALOR</p><p>R$</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>RIO BRANCO</p></td><td><p>HOSPITAL GERAL DE CLINICAS DE RIO BRANCO</p></td><td><p>2001578</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>20</p></td><td><p>480.000,00</p></td><td><p>1.440.000,00</p></td></tr><tr><td><p>AC</p></td><td><p>120000</p></td><td><p>CRUZEIRO DO SUL</p></td><td><p>HOSPITAL REGIONAL DO JURUÁ</p></td><td><p>5336171</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>10</p></td><td><p>480.000,00</p></td><td><p>1.440.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>20</p></td><td><p>30</p></td><td><p>960.000,00</p></td><td><p>2.880.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS) | VALOR<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AC | 120000 | RIO BRANCO | HOSPITAL GERAL DE CLINICAS DE RIO BRANCO | 2001578 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 20 | 480.000,00 | 1.440.000,00 |
+| AC | 120000 | CRUZEIRO DO SUL | HOSPITAL REGIONAL DO JURUÁ | 5336171 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 10 | 480.000,00 | 1.440.000,00 |
+| TOTAL | 20 | 30 | 960.000,00 | 2.880.000,00 |  |  |  |  |  |  |  |

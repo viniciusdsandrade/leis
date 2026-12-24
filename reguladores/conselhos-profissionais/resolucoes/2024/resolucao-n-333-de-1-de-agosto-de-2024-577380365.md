@@ -25,15 +25,36 @@ O CONSELHO REGIONAL DE CONTABILIDADE DE ALAGOA, no uso de suas atribuições leg
 
 TABELA 01 - RELAÇÃO CARGOS EFETIVOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS</p></td>      <td rowspan="1" colspan="1"><p>SALÁRIOS</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Contábil - Contabilidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Desenvolvimento Profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista de Cobrança</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Financeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista Administrativo</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assistente Administrativo</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.500,00</p></td>     </tr>    </tbody>   </table>
+| CARGOS | SALÁRIOS | TOTAL |
+| --- | --- | --- |
+| Analista Contábil - Contabilidade | R$ 3.500,00 | R$ 3.500,00 |
+| Analista de Desenvolvimento Profissional | R$ 3.500,00 | R$ 3.500,00 |
+| Analista de Cobrança | R$ 3.500,00 | R$ 3.500,00 |
+| Analista Financeiro | R$ 3.500,00 | R$ 3.500,00 |
+| Analista Administrativo | R$ 3.500,00 | R$ 3.500,00 |
+| Assistente Administrativo | R$ 3.500,00 | R$ 3.500,00 |
 
 TABELA 02 - RELAÇÃO DE CARGOS COMISSIONADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGOS</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor Executivo</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor de Comunicação</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.930,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Assessor Jurídico</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.000,00</p></td>     </tr>    </tbody>   </table>
+| CARGOS | TOTAL |
+| --- | --- |
+| Diretor Executivo | R$ 7.000,00 |
+| Assessor da Presidência | R$ 3.700,00 |
+| Assessor de Comunicação | R$ 3.930,00 |
+| Assessor Jurídico | R$ 4.000,00 |
 
 TABELA 03 - RELAÇÃO DE FUNÇÕES GRATIFICADAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNÇÕES GRATIFICADAS</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Fiscalização e Registro</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Cobrança</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Contábil</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Financeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Compras</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador Administrativo</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenador de Patrimônio</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,00</p></td>     </tr>    </tbody>   </table>
+| FUNÇÕES GRATIFICADAS | TOTAL |
+| --- | --- |
+| Coordenador de Fiscalização e Registro | R$ 745,00 |
+| Coordenador de Cobrança | R$ 745,00 |
+| Coordenador Contábil | R$ 745,00 |
+| Coordenador Financeiro | R$ 745,00 |
+| Coordenador de Tecnologia da Informação | R$ 745,00 |
+| Coordenador de Compras | R$ 745,00 |
+| Coordenador Administrativo | R$ 745,00 |
+| Coordenador de Patrimônio | R$ 745,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua aprovação.
 

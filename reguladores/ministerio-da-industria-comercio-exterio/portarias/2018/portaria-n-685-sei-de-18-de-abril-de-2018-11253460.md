@@ -23,7 +23,14 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXT
 
 **Art. 1º** Autorizar a cessão onerosa para os bens objeto das autorizações (áreas aquícolas) às pessoas/instituições abaixo listadas, conforme numeração nos referidos Processos, localizadas nos estados de Goiás, Minas Gerais, Paraná e Rio Grande do Norte:
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>CPF/CNPJ</p></td><td><p>ÁREA PLEITEADA</p></td><td><p>LOCALIDADE DA ÁREA</p></td><td><p>VALOR 20 ANOS (R$)</p></td></tr><tr><td><p>Associação dos Piscicultores de Minaçu</p></td><td><p>06.118.736/0001-45</p></td><td><p>4</p></td><td><p>UHE de Cana Brava</p></td><td><p>30.000,00</p></td></tr><tr><td><p>Antônio Carlos Cardoso</p></td><td><p>051.987.398-04</p></td><td><p>9</p></td><td><p>UHE Furnas</p></td><td><p>500,00</p></td></tr><tr><td><p>Clayton Vieira</p></td><td><p>061.238.308-30</p></td><td><p>10</p></td><td><p>UHE Furnas</p></td><td><p>500,00</p></td></tr><tr><td><p>Colônia de Pescadores Z-11</p></td><td><p>02.093.123/0001-40</p></td><td><p>20</p></td><td><p>UHE Itaipu</p></td><td><p>215,20</p></td></tr><tr><td><p>Colônia de Pescadores Z-12</p></td><td><p>77.605.095/0001-00</p></td><td><p>21</p></td><td><p>UHE Itaipu</p></td><td><p>313,40</p></td></tr><tr><td><p>Carlos Nelson Pinheiro Borges</p></td><td><p>108.618.154-91</p></td><td><p>25</p></td><td><p>Estuário do Rio Galinhos</p></td><td><p>52.100,00</p></td></tr></table>
+| NOME | CPF/CNPJ | ÁREA PLEITEADA | LOCALIDADE DA ÁREA | VALOR 20 ANOS (R$) |
+| --- | --- | --- | --- | --- |
+| Associação dos Piscicultores de Minaçu | 06.118.736/0001-45 | 4 | UHE de Cana Brava | 30.000,00 |
+| Antônio Carlos Cardoso | 051.987.398-04 | 9 | UHE Furnas | 500,00 |
+| Clayton Vieira | 061.238.308-30 | 10 | UHE Furnas | 500,00 |
+| Colônia de Pescadores Z-11 | 02.093.123/0001-40 | 20 | UHE Itaipu | 215,20 |
+| Colônia de Pescadores Z-12 | 77.605.095/0001-00 | 21 | UHE Itaipu | 313,40 |
+| Carlos Nelson Pinheiro Borges | 108.618.154-91 | 25 | Estuário do Rio Galinhos | 52.100,00 |
 
 **Art. 2º** A cessão a que se refere o art. 1º destina-se à implantação de unidades produtivas para o cultivo de organismos aquáticos.
 

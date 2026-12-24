@@ -31,7 +31,8 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>3</p> </td> <td> <p>Rumo Malha Central S.A</p> </td> <td> <p>33.572.408/0002-78</p> </td> <td> <p>10.776.769-4</p> </td> <td> <p>Anápolis-GO</p> </td> </tr></tbody></table>
+| 3 | Rumo Malha Central S.A | 33.572.408/0002-78 | 10.776.769-4 | Anápolis-GO |
+| --- | --- | --- | --- | --- |
 
 ”.
 

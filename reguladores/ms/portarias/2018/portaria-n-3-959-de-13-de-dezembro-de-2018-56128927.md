@@ -55,4 +55,7 @@ GILBERTO OCCHI
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td></tr><tr><td><p>SP</p></td><td><p>Mogi Mirim</p></td><td><p>CASA Mogi Mirim</p></td><td><p>Municipal</p></td><td><p>64</p></td><td><p>R$ 8.556,00</p></td></tr><tr><td><p>SP</p></td><td><p>Mogi Mirim</p></td><td><p>CASA Laranjeiras</p></td><td><p>Municipal</p></td><td><p>65</p></td><td><p>R$ 8.556,00</p></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade |
+| --- | --- | --- | --- | --- | --- |
+| SP | Mogi Mirim | CASA Mogi Mirim | Municipal | 64 | R$ 8.556,00 |
+| SP | Mogi Mirim | CASA Laranjeiras | Municipal | 65 | R$ 8.556,00 |

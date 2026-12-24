@@ -41,7 +41,15 @@ RIM: 24.08
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 20 GO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital das Clínicas UFG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 01.567.601/0002-24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2338424</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Primeira Avenida, S/N, Bairro: Setor Leste Universitário, Goiânia/GO, CEP: 74.605-050.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 20 GO 02
+
+I - denominação: Hospital das Clínicas UFG
+
+II - CNPJ: 01.567.601/0002-24
+
+III - CNES: 2338424
+
+IV - endereço: Primeira Avenida, S/N, Bairro: Setor Leste Universitário, Goiânia/GO, CEP: 74.605-050.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +59,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 20 SP 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital e Maternidade Metropolitano / Amico Saúde LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 51.722.957/0125-12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078082</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Marcelina, nº 441, Bairro: Vila Romana, São Paulo/SP, CEP: 05.044-010.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 20 SP 11
+
+I - denominação: Hospital e Maternidade Metropolitano / Amico Saúde LTDA
+
+II - CNPJ: 51.722.957/0125-12
+
+III - CNES: 2078082
+
+IV - endereço: Rua Marcelina, nº 441, Bairro: Vila Romana, São Paulo/SP, CEP: 05.044-010.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -65,7 +81,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 17 CE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional Unimed / Unimed Fortaleza Sociedade Cooperativa Médica LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 05.868.278/0002-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3242587</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Visconde do Rio Branco, n° 4000, Bairro: São João do Tauape, Fortaleza/CE, CEP: 60.055-172.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 17 CE 03
+
+I - denominação: Hospital Regional Unimed / Unimed Fortaleza Sociedade Cooperativa Médica LTDA
+
+II - CNPJ: 05.868.278/0002-80
+
+III - CNES: 3242587
+
+IV - endereço: Avenida Visconde do Rio Branco, n° 4000, Bairro: São João do Tauape, Fortaleza/CE, CEP: 60.055-172.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -73,7 +97,21 @@ RIM: 24.08
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 20 GO 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Valeria Soares Pigozzi Veloso, nefrologista, CRM 6748 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Edna Regina Silva Pereira, nefrologista, CRM 5175 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cinara Barros de Sá, nefrologista, CRM 10454 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Mariana Pigozzi Veloso, nefrologista, CRM 17333 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Rodrigo Rosa de Lima, urologista, CRM 15274 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Nadim Chater, urologista, CRM 4823 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Rodrigo Alexandre Trivelato, urologista, CRM 22949 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 20 GO 04
+
+I - responsável técnico: Valeria Soares Pigozzi Veloso, nefrologista, CRM 6748 - GO;
+
+II - membro: Edna Regina Silva Pereira, nefrologista, CRM 5175 - GO;
+
+III - membro: Cinara Barros de Sá, nefrologista, CRM 10454 - GO;
+
+IV - membro: Mariana Pigozzi Veloso, nefrologista, CRM 17333 - GO;
+
+V - membro: Rodrigo Rosa de Lima, urologista, CRM 15274 - GO;
+
+VI - membro: Nadim Chater, urologista, CRM 4823 - GO;
+
+VII - membro: Rodrigo Alexandre Trivelato, urologista, CRM 22949 - GO.
 
 **Art. 5º** Fica concedida autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -81,7 +119,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Erick Yoshio Wataya, ortopedista e traumatologista, CRM 156728 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 20 SP 34
+
+I - responsável técnico: Erick Yoshio Wataya, ortopedista e traumatologista, CRM 156728 - SP.
 
 **Art. 6º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -93,7 +133,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 CE 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: João Paulo Vasconcelos Leitão, hematologista e hemoterapeuta, CRM 10052-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Beatriz Stela Gomes de Souza Pitombeira Araujo, hematologista e hemoterapeuta, CRM 9486-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Karine Sampaio Nunes Barroso, hematologista e hemoterapeuta, CRM 10785-CE;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Lívia Andrade Gurgel, hematologista e hemoterapeuta, CRM 12591-CE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 CE 03
+
+I - responsável técnico: João Paulo Vasconcelos Leitão, hematologista e hemoterapeuta, CRM 10052-CE;
+
+II - membro: Beatriz Stela Gomes de Souza Pitombeira Araujo, hematologista e hemoterapeuta, CRM 9486-CE;
+
+III - membro: Karine Sampaio Nunes Barroso, hematologista e hemoterapeuta, CRM 10785-CE;
+
+IV - membro: Lívia Andrade Gurgel, hematologista e hemoterapeuta, CRM 12591-CE.
 
 **Art. 7º** Fica concedida renovação de autorização para realizar retirada e transplante de córnea/esclera ao estabelecimento de saúde a seguir identificado:
 
@@ -103,7 +151,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 01 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Complexo Hospital de Clínicas / Universidade Federal do Paraná</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 75.095.679/0002-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2384299</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua General Carneiro, n° 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 01 PR 01
+
+I - denominação: Complexo Hospital de Clínicas / Universidade Federal do Paraná
+
+II - CNPJ: 75.095.679/0002-20
+
+III - CNES: 2384299
+
+IV - endereço: Rua General Carneiro, n° 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.
 
 **Art. 8º** Fica concedida renovação de autorização para realizar retirada e transplante de córnea/esclera à equipe de saúde a seguir identificada:
 
@@ -111,7 +167,17 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Glauco Henrique Reggiani Mello, oftalmologista, CRM 22727 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Crislaine Caroline Serpe, oftalmologista, CRM 24881 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Cinthia Oyama, oftalmologista, CRM 12002 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Maria Cecilia Barros Duarte, oftalmologista, CRM 19675 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Daniel Wasilewski, oftalmologista, CRM 17813 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 PR 05
+
+I - responsável técnico: Glauco Henrique Reggiani Mello, oftalmologista, CRM 22727 - PR;
+
+II - membro: Crislaine Caroline Serpe, oftalmologista, CRM 24881 - PR;
+
+III - membro: Cinthia Oyama, oftalmologista, CRM 12002 - PR;
+
+IV - membro: Maria Cecilia Barros Duarte, oftalmologista, CRM 19675 - PR;
+
+V - membro: Daniel Wasilewski, oftalmologista, CRM 17813 - PR.
 
 **Art. 9º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

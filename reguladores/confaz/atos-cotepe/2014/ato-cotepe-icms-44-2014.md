@@ -43,7 +43,13 @@ II – o Anexo Único:
 
 Informações a serem inseridas no SAT, conforme o § 2º do art. 3º
 
-<table><tbody><tr><td> <p>INFORMAÇÃO</p> </td> <td> <p>TIPO</p> </td> <td> <p>TAMANHO</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>Unidade da federação do estabelecimento</p> </td> <td> <p>Numérico</p> </td> <td> <p>2</p> </td> <td> <p>Conforme codificação:</p> <p> </p> <p>11-Rondônia</p> <p>12-Acre</p> <p>13-Amazonas</p> <p>14-Roraima</p> <p>15-Pará</p> <p>16-Amapá</p> <p>17-Tocantins</p> <p>21-Maranhão</p> <p>22-Piauí</p> <p>23-Ceará</p> <p>24-Rio Grande do Norte</p> <p>25-Paraíba</p> <p>26-Pernambuco</p> <p>27-Alagoas</p> <p>28-Sergipe</p> <p>29-Bahia</p> <p>31-Minas Gerais</p> <p>32-Espírito Santo</p> <p>33-Rio de Janeiro</p> <p>35-São Paulo</p> <p>41-Paraná</p> <p>42-Santa Catarina</p> <p>43-Rio Grande do Sul</p> <p>50-Mato Grosso do Sul</p> <p>51-Mato Grosso</p> <p>52-Goiás</p> <p>53-Distrito Federal</p> </td> </tr><tr><td> <p>CNPJ do estabelecimento</p> </td> <td> <p>Numérico</p> </td> <td> <p>14</p> </td> <td> <p>CNPJ do estabelecimento comercial que fará uso do Equipamento do SAT</p> </td> </tr><tr><td> <p>Código de ativação do equipamento do SAT</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>8 a 32</p> </td> <td> <p>Senha definida pelo contribuinte no software de ativação</p> </td> </tr><tr><td> <p>Confirmação do código de ativação do equipamento do SAT</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>8 a 32</p> </td> <td></td> </tr><tr><td> <p>Tipo de Certificado Digital</p> </td> <td> <p>Numérico</p> </td> <td> <p>1</p> </td> <td> <p>0 (ZERO) - para AC-SAT</p> <p>1 (UM) - para ICP-Brasil”</p> </td> </tr></tbody></table>
+| INFORMAÇÃO | TIPO | TAMANHO | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| Unidade da federação do estabelecimento | Numérico | 2 | Conforme codificação:<br>11-Rondônia<br>12-Acre<br>13-Amazonas<br>14-Roraima<br>15-Pará<br>16-Amapá<br>17-Tocantins<br>21-Maranhão<br>22-Piauí<br>23-Ceará<br>24-Rio Grande do Norte<br>25-Paraíba<br>26-Pernambuco<br>27-Alagoas<br>28-Sergipe<br>29-Bahia<br>31-Minas Gerais<br>32-Espírito Santo<br>33-Rio de Janeiro<br>35-São Paulo<br>41-Paraná<br>42-Santa Catarina<br>43-Rio Grande do Sul<br>50-Mato Grosso do Sul<br>51-Mato Grosso<br>52-Goiás<br>53-Distrito Federal |
+| CNPJ do estabelecimento | Numérico | 14 | CNPJ do estabelecimento comercial que fará uso do Equipamento do SAT |
+| Código de ativação do equipamento do SAT | Alfanumérico | 8 a 32 | Senha definida pelo contribuinte no software de ativação |
+| Confirmação do código de ativação do equipamento do SAT | Alfanumérico | 8 a 32 |  |
+| Tipo de Certificado Digital | Numérico | 1 | 0 (ZERO) - para AC-SAT<br>1 (UM) - para ICP-Brasil” |
 
 “.
 

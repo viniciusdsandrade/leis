@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Zimmermann Comercio de Software Ltda EPP</p> </td> <td> <p> </p> <p>04.549.497./0001-52</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL1092017, nome: RZ_Ecf2, versão: 2.2.0.0, código </p> <p>MD-5:</p> <p>FCAF760D24D58EEF726FBD14C0B75607 *RZ_ECF2</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Zimmermann Comercio de Software Ltda EPP | 04.549.497./0001-52 | Laudo de Análise Funcional de PAF-ECF número: POL1092017, nome: RZ\_Ecf2, versão: 2.2.0.0, código<br>MD-5:<br>FCAF760D24D58EEF726FBD14C0B75607 \*RZ\_ECF2 |
 
 2\. Pontifícia Universidade Católica do Rio Grande do sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Logicbox Automacao Comercial</p> <p>LTDA</p> <p> </p> </td> <td> <p> </p> <p>02.298.414/0001-74</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0162017, nome:</p> <p>LOGIDOC, versão: 4.0.0.0, código </p> <p>MD-5:</p> <p>0d4647493b92fda66a1a894a19b506b3</p> <p>FrentedeCaixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Logicbox Automacao Comercial<br>LTDA | 02.298.414/0001-74 | Laudo de Análise Funcional de PAF-ECF número: PRS0162017, nome:<br>LOGIDOC, versão: 4.0.0.0, código<br>MD-5:<br>0d4647493b92fda66a1a894a19b506b3<br>FrentedeCaixa |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

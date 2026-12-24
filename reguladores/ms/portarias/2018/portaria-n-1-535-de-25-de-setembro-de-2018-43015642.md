@@ -33,7 +33,9 @@ CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 17 DF 02</p></td></tr><tr><td><p>II - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 24328.</p></td></tr></table>
+I - Nº do SNT: 1 11 17 DF 02
+
+II - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 24328.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.160/SAS/MS, de 29 de junho de 2017, publicada no Diário Oficial da União nº 124, de 30 de junho de 2017, seção 1, página 62/63, o membro a seguir:
 
@@ -41,7 +43,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 11 PA 02</p></td></tr><tr><td><p>II - membro: Raissa Tereza Casseb Oliveira, oftalmologista, CRM 11685.</p></td></tr></table>
+I - Nº do SNT: 1 11 11 PA 02
+
+II - membro: Raissa Tereza Casseb Oliveira, oftalmologista, CRM 11685.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.588/SAS/MS, de 9 de novembro de 2016, publicada no Diário Oficial da União nº 218, de 14 de novembro de 2016, seção 1, página 123/124, o membro a seguir:
 
@@ -49,7 +53,9 @@ PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 04 06 RS 08</p></td></tr><tr><td><p>II - membro: Diego Corsetti Mondadori, cirurgião torácico, CRM 34881.</p></td></tr></table>
+I - Nº do SNT: 1 04 06 RS 08
+
+II - membro: Diego Corsetti Mondadori, cirurgião torácico, CRM 34881.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

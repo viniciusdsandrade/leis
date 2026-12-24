@@ -27,7 +27,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Mato
 
 "ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE SUSPENSÃO</p><p>(OPERAÇÃO INTERNA/ INTERESTADUALARMAZENAGEM)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃOESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO/OPERAÇÕES INTERNAS/REMESSA INTERESTADUAL PARA ARMAZENAGEM</p></td>      <td rowspan="1" colspan="1"><p>29.316.596/0006-20</p></td>      <td rowspan="1" colspan="1"><p>28.475.562-1</p></td>      <td rowspan="1" colspan="1"><p>INPASA AGROINDUSTRIAL S/A</p></td>      <td rowspan="1" colspan="1"><p>28.10.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">GOIÁS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO<br>(OPERAÇÃO INTERNA/ INTERESTADUALARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃOESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>5</td><td>MS</td><td>EAC</td><td>IMPORTAÇÃO/OPERAÇÕES INTERNAS/REMESSA INTERESTADUAL PARA ARMAZENAGEM</td><td>29.316.596/0006-20</td><td>28.475.562-1</td><td>INPASA AGROINDUSTRIAL S/A</td><td>28.10.2024</td></tr>
+</table>
 
 ".
 

@@ -23,7 +23,23 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de DERRAMAMENTO DE PRODUTOS QUÍMICOS EM AMBIENTE LACUSTRE, FLUVIAL E MARINHO, COBRADE - 2.2.2.2.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Belmonte</p></td></tr><tr><td><p>02</p></td><td><p>Cairu</p></td></tr><tr><td><p>03</p></td><td><p>Camamu</p></td></tr><tr><td><p>04</p></td><td><p>Canavieiras</p></td></tr><tr><td><p>05</p></td><td><p>Igrapiúna</p></td></tr><tr><td><p>06</p></td><td><p>Ilhéus</p></td></tr><tr><td><p>07</p></td><td><p>Itacaré</p></td></tr><tr><td><p>08</p></td><td><p>Itaparica</p></td></tr><tr><td><p>09</p></td><td><p>Ituberá</p></td></tr><tr><td><p>10</p></td><td><p>Maraú</p></td></tr><tr><td><p>11</p></td><td><p>Nilo Peçanha</p></td></tr><tr><td><p>12</p></td><td><p>Taperoá</p></td></tr><tr><td><p>13</p></td><td><p>Una</p></td></tr><tr><td><p>14</p></td><td><p>Uruçuca</p></td></tr><tr><td><p>15</p></td><td><p>Valença</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Belmonte |
+| 02 | Cairu |
+| 03 | Camamu |
+| 04 | Canavieiras |
+| 05 | Igrapiúna |
+| 06 | Ilhéus |
+| 07 | Itacaré |
+| 08 | Itaparica |
+| 09 | Ituberá |
+| 10 | Maraú |
+| 11 | Nilo Peçanha |
+| 12 | Taperoá |
+| 13 | Una |
+| 14 | Uruçuca |
+| 15 | Valença |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

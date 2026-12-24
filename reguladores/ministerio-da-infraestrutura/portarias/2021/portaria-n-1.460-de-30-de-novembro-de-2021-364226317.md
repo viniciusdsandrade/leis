@@ -35,7 +35,9 @@ MARCELLO DA COSTA VIEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Rio Grande do Sul</p><p>Processo nº 50000031840/2020-44</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Rio Grande do Sul
+
+Processo nº 50000031840/2020-44
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2021
 
@@ -43,12 +45,42 @@ Relação de Empreendimentos
 
 A - Programa de Interligação de Municípios
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><strong><em>A1- Pavimentação de Rodovias</em></strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Rodovia</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Detalhamento do trecho</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Custo (R$1,00)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>ERS-566</p></td>      <td rowspan="1" colspan="1"><p>Alegrete - Maçambará</p></td>      <td rowspan="1" colspan="1"><p>2.707.262,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>ERS-165</p></td>      <td rowspan="1" colspan="1"><p>Cerro Largo - Rolador</p></td>      <td rowspan="1" colspan="1"><p>663.911,32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>ERS-425</p></td>      <td rowspan="1" colspan="1"><p>Nova Bréscia - Coqueiro Baixo (Lote II)</p></td>      <td rowspan="1" colspan="1"><p>378.641,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>ERS-706</p><p>ERS-486</p></td>      <td rowspan="1" colspan="1"><p>Serviços remanescentes Pedro Osório - Entr BRS-293</p><p>CERRITO</p></td>      <td rowspan="1" colspan="1"><p>208.069,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>ERS-305</p></td>      <td rowspan="1" colspan="1"><p>Acesso Crisciumal</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong><em>Subtotal A1</em></strong></p></td>      <td rowspan="1" colspan="1"><p></p><p><strong>4.357.885,04</strong></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p></p><p><strong>A2 - Programa de Conservação Rotineira de Rodovias Estaduais</strong></p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>DIV</p></td>      <td rowspan="1" colspan="1"><p>Rede Pavimentada e Não Pavimentada</p></td>      <td rowspan="1" colspan="1"><p>23.994.849,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong><em>Subtotal A2</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong>23.994.849,96</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Total do Programa A2</strong></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p></p><p><strong><em>A3 - Construção de Obras de Arte Especial</em></strong></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Rodovia</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Detalhamento do trecho</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Custo (R$1,00)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>ERS-426</p></td>      <td rowspan="1" colspan="1"><p>Ponte Severiano de Almeida</p></td>      <td rowspan="1" colspan="1"><p>117.920,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong><em>Subtotal A3</em></strong></p></td>      <td rowspan="1" colspan="1"><p><strong>117.920,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Total do Programa A</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>28.420.655,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><strong><em>A1- Pavimentação de Rodovias</em></strong></td></tr>
+<tr><td colspan="2"><strong>Rodovia</strong></td><td><strong>Detalhamento do trecho</strong></td><td><strong>Custo (R$1,00)</strong></td></tr>
+<tr><td>01</td><td>ERS-566</td><td>Alegrete - Maçambará</td><td>2.707.262,52</td></tr>
+<tr><td>02</td><td>ERS-165</td><td>Cerro Largo - Rolador</td><td>663.911,32</td></tr>
+<tr><td>03</td><td>ERS-425</td><td>Nova Bréscia - Coqueiro Baixo (Lote II)</td><td>378.641,40</td></tr>
+<tr><td>04</td><td>ERS-706<br>ERS-486</td><td>Serviços remanescentes Pedro Osório - Entr BRS-293<br>CERRITO</td><td>208.069,80</td></tr>
+<tr><td>05</td><td>ERS-305</td><td>Acesso Crisciumal</td><td>400.000,00</td></tr>
+<tr><td colspan="3"><strong><em>Subtotal A1</em></strong></td><td><strong>4.357.885,04</strong></td></tr>
+<tr><td colspan="3"><strong>A2 - Programa de Conservação Rotineira de Rodovias Estaduais</strong></td><td></td></tr>
+<tr><td>06</td><td>DIV</td><td>Rede Pavimentada e Não Pavimentada</td><td>23.994.849,96</td></tr>
+<tr><td colspan="3"><strong><em>Subtotal A2</em></strong></td><td><strong>23.994.849,96</strong></td></tr>
+<tr><td colspan="3"><strong>Total do Programa A2</strong></td><td></td></tr>
+<tr><td colspan="4"><strong><em>A3 - Construção de Obras de Arte Especial</em></strong></td></tr>
+<tr><td colspan="2"><strong>Rodovia</strong></td><td><strong>Detalhamento do trecho</strong></td><td><strong>Custo (R$1,00)</strong></td></tr>
+<tr><td>15</td><td>ERS-426</td><td>Ponte Severiano de Almeida</td><td>117.920,00</td></tr>
+<tr><td colspan="3"><strong><em>Subtotal A3</em></strong></td><td><strong>117.920,00</strong></td></tr>
+<tr><td colspan="3"><strong>Total do Programa A</strong></td><td><strong>28.420.655,00</strong></td></tr>
+</table>
 
 B - Programa de Obras Aeroportuárias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p><strong>Serviço</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Custo (R$1,00)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Aeroportos delegados (Passo Fundo, Rio Grande, Caxias do Sul,Erechim, Santa Vitória do Palmar, Carazinho, Torres, SantoÂngelo,Ijuí, Capão da Canoa e Vacaria)</p></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Total do Programa B</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>1.800.000,00</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td><strong>Serviço</strong></td><td><strong>Custo (R$1,00)</strong></td></tr>
+<tr><td>16</td><td>Aeroportos delegados (Passo Fundo, Rio Grande, Caxias do Sul,Erechim, Santa Vitória do Palmar, Carazinho, Torres, SantoÂngelo,Ijuí, Capão da Canoa e Vacaria)</td><td>1.800.000,00</td></tr>
+<tr><td colspan="2"><strong>Total do Programa B</strong></td><td><strong>1.800.000,00</strong></td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="7"><p><strong>(Valores em R$ 1,00)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PROGRAMAS</p></td>      <td rowspan="1" colspan="1"><p>1º TRI</p></td>      <td rowspan="1" colspan="1"><p>2º TRI</p></td>      <td rowspan="1" colspan="1"><p>3º TRI</p></td>      <td rowspan="1" colspan="1"><p>4º TRI</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A.</p></td>      <td rowspan="1" colspan="1"><p>Programa de</p><p>Interligações dos</p><p>Municípios</p></td>      <td rowspan="1" colspan="1"><p>886.136,33</p></td>      <td rowspan="1" colspan="1"><p>902.420,84</p></td>      <td rowspan="1" colspan="1"><p>887.200,98</p></td>      <td rowspan="1" colspan="1"><p>25.764.896,85</p></td>      <td rowspan="1" colspan="1"><p>28.420.655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B.</p></td>      <td rowspan="1" colspan="1"><p>Programa de Obras Aeroportuárias</p></td>      <td rowspan="1" colspan="1"><p>161.300,11</p></td>      <td rowspan="1" colspan="1"><p>55.672,48</p></td>      <td rowspan="1" colspan="1"><p>88.768,00</p></td>      <td rowspan="1" colspan="1"><p>1.494.259,41</p></td>      <td rowspan="1" colspan="1"><p>1.800.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.027.436,44</p></td>      <td rowspan="1" colspan="1"><p>958.093,32</p></td>      <td rowspan="1" colspan="1"><p>975.968,98</p></td>      <td rowspan="1" colspan="1"><p>27.259.156,26</p></td>      <td rowspan="1" colspan="1"><p>30.220.655,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr><td colspan="7"><strong>(Valores em R$ 1,00)</strong></td></tr>
+<tr><td colspan="2">PROGRAMAS</td><td>1º TRI</td><td>2º TRI</td><td>3º TRI</td><td>4º TRI</td><td>Total</td></tr>
+<tr><td>A.</td><td>Programa de<br>Interligações dos<br>Municípios</td><td>886.136,33</td><td>902.420,84</td><td>887.200,98</td><td>25.764.896,85</td><td>28.420.655,00</td></tr>
+<tr><td>B.</td><td>Programa de Obras Aeroportuárias</td><td>161.300,11</td><td>55.672,48</td><td>88.768,00</td><td>1.494.259,41</td><td>1.800.000,00</td></tr>
+<tr><td colspan="2">Total</td><td>1.027.436,44</td><td>958.093,32</td><td>975.968,98</td><td>27.259.156,26</td><td>30.220.655,00</td></tr>
+</table>

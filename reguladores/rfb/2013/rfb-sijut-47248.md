@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47248/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47248/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47248"
-sha256_texto: "97d804dd43de34919a5cdbd14a65e26f7ffc750d6928726daca5983a944f9f7a"
+sha256_texto: "eafd3ec11a4adc61cb04807034dfa634aa49116de91cbe11ad9a308e1898f25c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 357, de 22 de outubro de 2013
@@ -25,7 +25,9 @@ O INSPETOR - CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das at
 
 **Art. 1º** Cancelado o seguinte registro de inscrição de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>ALDYR DE LEMOS RIBEIRO </p>    </td>    <td>    <p>012.994.337-15 </p>    </td>    <td>    <p>10074.721688/2013-88 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| ALDYR DE LEMOS RIBEIRO | 012.994.337-15 | 10074.721688/2013-88 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

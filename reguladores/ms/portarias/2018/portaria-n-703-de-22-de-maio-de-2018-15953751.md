@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 07 PR 03</p></td></tr><tr><td><p>II - Denominação: Hospital de Olhos de Maringá - HOFTALMAR</p></td></tr><tr><td><p>III - CNPJ: 80.899.834/0001-10</p></td></tr><tr><td><p>IV - CNES: 6030750</p></td></tr><tr><td><p>V - Endereço: Avenida Dr. Luiz Teixeira Mendes, n° 2310, Bairro: Zona 5, Maringá/PR, CEP: 87.015-001.</p></td></tr></table>
+I - Nº do SNT 3 51 07 PR 03
+
+II - Denominação: Hospital de Olhos de Maringá - HOFTALMAR
+
+III - CNPJ: 80.899.834/0001-10
+
+IV - CNES: 6030750
+
+V - Endereço: Avenida Dr. Luiz Teixeira Mendes, n° 2310, Bairro: Zona 5, Maringá/PR, CEP: 87.015-001.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de 2 (dois) anos a contar desta publicação.
 

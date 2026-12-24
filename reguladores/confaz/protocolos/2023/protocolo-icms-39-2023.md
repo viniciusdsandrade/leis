@@ -113,9 +113,11 @@ MUNICÍPIO:
 
 **DESCRIÇÃO DO GADO**
 
-<table><tbody><tr><td> <p><strong>ATÉ 12 MESES</strong></p> </td> <td> <p><strong>13 A 24 MESES</strong></p> </td> <td> <p><strong>25 A 36 MESES</strong></p> </td> <td> <p><strong>ACIMA DE 36 MESES</strong></p> </td> </tr></tbody></table>
+| **ATÉ 12 MESES** | **13 A 24 MESES** | **25 A 36 MESES** | **ACIMA DE 36 MESES** |
+| --- | --- | --- | --- |
 
-<table><tbody><tr><td> <p>FÊMEAS</p> </td> <td> <p>MACHOS</p> </td> <td> <p>FÊMEAS</p> </td> <td> <p>MACHOS</p> </td> <td> <p>FÊMEAS</p> </td> <td> <p>MACHOS</p> </td> <td> <p>FÊMEAS</p> </td> <td> <p>MACHOS</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| FÊMEAS | MACHOS | FÊMEAS | MACHOS | FÊMEAS | MACHOS | FÊMEAS | MACHOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 O gado constante da Nota Fiscal nº ................., da qual este documento expedido em 03 (três) vias passa a ser parte integrante, será transferido para o local acima, devendo retornar dentro de ................................................
 

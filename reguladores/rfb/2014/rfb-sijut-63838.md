@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63838/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63838/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63838"
-sha256_texto: "ddeb903a832cf03cad30c056895d3875246feef66f6c194a9a488c9301599823"
+sha256_texto: "d517e34fff34c921694056753e28ba3563291aeef6af9f9cca9d87a5b70399a1"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 78, de 16 de abril de 2014
@@ -25,7 +25,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso I e II do art. 5º da Lei no 9.964, de 10 de abril de 2000, a pessoa jurídica, relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme proposta exarada no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.423.027/0001-19</p>  		</td>  		<td>  			<p>SINDICATO  			DOS AEROVIARIOS NO ESTADO DE SÃO PAULO   			</p>  		</td>  		<td>  			<p>10880.723119/2014-53</p>  		</td>  		<td>  			<p>01/05/14</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 60.423.027/0001-19 | SINDICATO DOS AEROVIARIOS NO ESTADO DE SÃO PAULO | 10880.723119/2014-53 | 01/05/14 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

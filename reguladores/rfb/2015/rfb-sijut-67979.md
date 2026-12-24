@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67979/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67979/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67979"
-sha256_texto: "243369cf3907644ef8ea376332e5e826f04866a284e9ddced6dc273482c43b37"
+sha256_texto: "f9f73237928ed2ecf7c0ee23f1a010caf07390e5c340e584916ab089cd1427ed"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 80, de 16 de setembro de 2015
@@ -25,7 +25,19 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Coabilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações, nos exatos termos da Portaria nº 335, de 09 de setembro de 2014, do Ministério dos Transportes, publicada no D.O.U de 10 de setembro de 2014.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			CKTR BRASIL SERVIÇOS LTDA   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			: 82.502.196/0001-87</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:   			51.230.40977/73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NOME  			DO PROJETO: Projeto área de infraestrutura de transporte  			ferroviário  conforme descrito na Portaria 335, de 09  			de setembro de 2014, de titularidade da empresa VALE S/A, CNPJ  			33.592.510/0001-64, habilitada pelo Ato   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Declaratório  			Executivo da Delegacia da Receita Federal do Brasil de Maiores  			Contribuintes no Rio de Janeiro nº 5, de 2 de fevereiro de  			2015,publicado no DOU de 04 de Fevereiro de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: até 02/10/2015,  			conforme cláusula 8º do Contrato com a empresa  			habilitada   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA : Transportes   			</p>  		</td>  	</tr>  </table>
+EMPRESA: CKTR BRASIL SERVIÇOS LTDA
+
+CNPJ : 82.502.196/0001-87
+
+CEI: 51.230.40977/73
+
+NOME DO PROJETO: Projeto área de infraestrutura de transporte ferroviário conforme descrito na Portaria 335, de 09 de setembro de 2014, de titularidade da empresa VALE S/A, CNPJ 33.592.510/0001-64, habilitada pelo Ato
+
+Declaratório Executivo da Delegacia da Receita Federal do Brasil de Maiores Contribuintes no Rio de Janeiro nº 5, de 2 de fevereiro de 2015,publicado no DOU de 04 de Fevereiro de 2015.
+
+PRAZO ESTIMADO DE EXECUÇÃO: até 02/10/2015, conforme cláusula 8º do Contrato com a empresa habilitada
+
+SETOR DE INFRAESTRUTURA : Transportes
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

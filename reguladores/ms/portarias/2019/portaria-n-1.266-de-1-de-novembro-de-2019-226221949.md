@@ -29,7 +29,11 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 13 RJ 14</p></td></tr><tr><td><p>XX - membro: Carlota de Andrade Santos Lopes da Costa, cirurgiã geral, CRM 5201073826;</p></td></tr><tr><td><p>XXI - membro: Daniel Savoldi Juraski, cirurgião geral, CRM 5201059378.</p></td></tr></table>
+Nº do SNT 1 01 13 RJ 14
+
+XX - membro: Carlota de Andrade Santos Lopes da Costa, cirurgiã geral, CRM 5201073826;
+
+XXI - membro: Daniel Savoldi Juraski, cirurgião geral, CRM 5201059378.
 
 (NR)".
 

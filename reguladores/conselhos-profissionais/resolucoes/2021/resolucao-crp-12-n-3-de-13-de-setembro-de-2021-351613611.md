@@ -71,4 +71,22 @@ RAFAEL FRASSON
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO GT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reconhecimento do campo (potencialidades e dificuldades):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Legislação e projetos de lei correlatos ao tema do GT:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entidades ligadas ao tema</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades propostas pela Plenária:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reuniões realizadas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atividades executadas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vinculação com as deliberações do CNP:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras considerações:</p></td>     </tr>    </tbody>   </table>
+NOME DO GT
+
+Relatório
+
+Reconhecimento do campo (potencialidades e dificuldades):
+
+Legislação e projetos de lei correlatos ao tema do GT:
+
+Entidades ligadas ao tema
+
+Atividades propostas pela Plenária:
+
+Reuniões realizadas:
+
+Atividades executadas:
+
+Vinculação com as deliberações do CNP:
+
+Outras considerações:

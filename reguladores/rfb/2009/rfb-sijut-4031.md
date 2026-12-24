@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4031/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4031/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4031"
-sha256_texto: "17ee899f984e2ca9ffaab00fd2a654edeefa670c8175f58cd05faeb3089a177a"
+sha256_texto: "cf40632932fd8525f5e1c6d7e694ccd72bbedb0688a80f49a8a80b90062361c4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 21, de 4 de maio de 2009
@@ -31,4 +31,34 @@ ANEXO ÚNICO
 
 Nome do veículo: VW 15.190 EOD HD (Carroceria Marcopolo) Versão: escolar Capacidade de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel ou semi diesel) Cilindradas: 4.800 cm³ Marca: VW Fabricante: Volkswagen Caminhões e Ônibus Indústria e Comércio de Veículos Comerciais Ltda Ano/modelo: 2009/2009 Nome do veículo: VW 15.190 EOD Super (Carroceria Caio) Versão: escolar Capacidade de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão (diesel ou semi diesel) Cilindradas: 4.800 cm³ Marca: VW Fabricante: Volkswagen Caminhões e Ônibus Indústria e Comércio de Veículos Comerciais Ltda Ano/modelo: 2009/2009
 
-<table>      <tbody>        <tr>          <td>            <p>Nome             do veículo: VW 15.190 EOD HD (Carroceria Marcopolo)                        </p>            <p>Versão:             escolar                         </p>            <p>Capacidade             de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o             condutor                        </p>            <p>Tipo             de Ignição: por compressão (diesel ou semi diesel)                         </p>            <p>Cilindradas:             4.800 cm³                         </p>            <p>Marca:             VW                        </p>            <p>Fabricante:             Volkswagen Caminhões e Ônibus Indústria e Comércio de Veículos             Comerciais Ltda                        </p>            <p>Ano/modelo:             2009/2009                         </p>          </td>        </tr>        <tr>          <td>            <p>Nome             do veículo: VW 15.190 EOD Super (Carroceria Caio)                        </p>            <p>Versão:             escolar                         </p>            <p>Capacidade             de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o             condutor                        </p>            <p>Tipo             de Ignição: por compressão (diesel ou semi diesel)                         </p>            <p>Cilindradas:             4.800 cm³                         </p>            <p>Marca:             VW                        </p>            <p>Fabricante:             Volkswagen Caminhões e Ônibus Indústria e Comércio de Veículos             Comerciais Ltda                        </p>            <p>Ano/modelo:             2009/2009                         </p>          </td>        </tr>      </tbody>    </table>
+Nome do veículo: VW 15.190 EOD HD (Carroceria Marcopolo)
+
+Versão: escolar
+
+Capacidade de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semi diesel)
+
+Cilindradas: 4.800 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen Caminhões e Ônibus Indústria e Comércio de Veículos Comerciais Ltda
+
+Ano/modelo: 2009/2009
+
+Nome do veículo: VW 15.190 EOD Super (Carroceria Caio)
+
+Versão: escolar
+
+Capacidade de transporte: 58 (cinquenta e oito) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão (diesel ou semi diesel)
+
+Cilindradas: 4.800 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen Caminhões e Ônibus Indústria e Comércio de Veículos Comerciais Ltda
+
+Ano/modelo: 2009/2009

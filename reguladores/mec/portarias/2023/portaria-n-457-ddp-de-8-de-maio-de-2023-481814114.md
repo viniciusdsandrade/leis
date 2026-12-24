@@ -31,7 +31,12 @@ Classe/Denominação/Nível: A/Adjunto A/1
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>THAIS MARIA DA MATA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CHELIN AUSWALDT STECLAN</p></td>      <td rowspan="1" colspan="1"><p>8,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ADRIANO EMANUEL MACHADO</p></td>      <td rowspan="1" colspan="1"><p>8,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ADARLY KROTH</p></td>      <td rowspan="1" colspan="1"><p>7,71</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | THAIS MARIA DA MATA MARTINS | 8,80 |
+| 2º | CHELIN AUSWALDT STECLAN | 8,21 |
+| 3º | ADRIANO EMANUEL MACHADO | 8,12 |
+| 4º | ADARLY KROTH | 7,71 |
 
 Lista de Pessoas com Deficiência:
 

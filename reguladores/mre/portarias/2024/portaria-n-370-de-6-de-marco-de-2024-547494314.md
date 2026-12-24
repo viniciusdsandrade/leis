@@ -21,6 +21,9 @@ O MINISTRO DE ESTADO DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art.
 
 Conceder passaporte diplomático, com base no art. 6.º, § 3.º, do Decreto 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nomes</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>      <td rowspan="1" colspan="1"><p>Orgão</p></td>      <td rowspan="1" colspan="1"><p>Validade do passaporte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Antonio Cezar Peluso</p></td>      <td rowspan="1" colspan="1"><p>Ministro aposentado do STF</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lúcia de Toledo Piza Peluso</p></td>      <td rowspan="1" colspan="1"><p>Cônjuge</p></td>      <td rowspan="1" colspan="1"><p>Supremo Tribunal Federal</p></td>      <td rowspan="1" colspan="1"><p>2 (dois) anos</p></td>     </tr>    </tbody>   </table>
+| Nomes | Função | Orgão | Validade do passaporte |
+| --- | --- | --- | --- |
+| Antonio Cezar Peluso | Ministro aposentado do STF | Supremo Tribunal Federal | 2 (dois) anos |
+| Lúcia de Toledo Piza Peluso | Cônjuge | Supremo Tribunal Federal | 2 (dois) anos |
 
 MAURO VIEIRA

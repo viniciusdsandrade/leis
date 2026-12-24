@@ -39,9 +39,13 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Fundação Dr. Amaral Carvalho</p></td><td><p>CNPJ: 50.753.755/0001-35</p><p>CNES: 2083086</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Fundação Dr. Amaral Carvalho | CNPJ: 50.753.755/0001-35<br>CNES: 2083086 |
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Irmandade de Santa Casa de Misericórdia de São Paulo</p></td><td><p>CNPJ: 62.779.145/0001-90</p><p>CNES: 2688689</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Irmandade de Santa Casa de Misericórdia de São Paulo | CNPJ: 62.779.145/0001-90<br>CNES: 2688689 |
 
 **Art. 2º** Fica recadastrado os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -49,9 +53,13 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Fundação Dr. Amaral Carvalho</p></td><td><p>CNPJ: 50.753.755/0001-35</p><p>CNES: 2083086</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Fundação Dr. Amaral Carvalho | CNPJ: 50.753.755/0001-35<br>CNES: 2083086 |
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Irmandade de Santa Casa de Misericórdia de São Paulo</p></td><td><p>CNPJ: 62.779.145/0001-90</p><p>CNES: 2688689</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Irmandade de Santa Casa de Misericórdia de São Paulo | CNPJ: 62.779.145/0001-90<br>CNES: 2688689 |
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de quatro anos, renováveis por períodos iguais e sucessivos.
 

@@ -27,7 +27,9 @@ A SECRETÁRIA DE COMÉRCIO EXTERIOR SUBSTITUTA, DA SECRETARIA ESPECIAL DE COMÉR
 
 4\. As manifestações deverão ser apresentadas no formato de planilha editável contendo identificação do dispositivo, texto da minuta, redação proposta, justificativa técnica e legal e dados do proponente, conforme o modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do dispositivo</p></td>      <td rowspan="1" colspan="1"><p>Texto atual da minuta</p></td>      <td rowspan="1" colspan="1"><p>Redação Proposta</p></td>      <td rowspan="1" colspan="1"><p>Justificativa Técnica e Legal</p></td>      <td rowspan="1" colspan="1"><p>Dados do proponente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Art.....</p></td>      <td rowspan="1" colspan="1"><p>xxxx</p></td>      <td rowspan="1" colspan="1"><p>xxxx</p></td>      <td rowspan="1" colspan="1"><p>xxxx</p></td>      <td rowspan="1" colspan="1"><p>Nome completo e da instituição que representa, se for o caso</p></td>     </tr>    </tbody>   </table>
+| Identificação do dispositivo | Texto atual da minuta | Redação Proposta | Justificativa Técnica e Legal | Dados do proponente |
+| --- | --- | --- | --- | --- |
+| Art..... | xxxx | xxxx | xxxx | Nome completo e da instituição que representa, se for o caso |
 
 5\. As manifestações deverão ser enviadas por e-mail ao seguinte endereço "sufac.cgfc@economia.gov.br".
 

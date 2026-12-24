@@ -53,8 +53,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td></tr><tr><td><p>230440</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>HOSPITAL GERAL DE FORTALEZA</p></td><td><p>2497654</p></td><td><p>MUNICIPAL</p></td><td><p>03.05 - ATENCAO ESPECIALIZADA AS PESSOAS COM DEFICIÊNCIA AUDITIVA</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 230440 | CE | FORTALEZA | HOSPITAL GERAL DE FORTALEZA | 2497654 | MUNICIPAL | 03.05 - ATENCAO ESPECIALIZADA AS PESSOAS COM DEFICIÊNCIA AUDITIVA |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td></tr><tr><td><p>230440</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>HOSPITAL GERAL DE FORTALEZA</p></td><td><p>2497654</p></td><td><p>MUNICIPAL</p></td><td><p>03.01 - CENTROS/NUCLEOS PARA REALIZAÇÃO DE IMPLANTE COCLEAR</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 230440 | CE | FORTALEZA | HOSPITAL GERAL DE FORTALEZA | 2497654 | MUNICIPAL | 03.01 - CENTROS/NUCLEOS PARA REALIZAÇÃO DE IMPLANTE COCLEAR |

@@ -31,4 +31,6 @@ PAULO CIRILO SANTOS MENDES
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADE</p></td>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>RESULTADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANÁLISE DE INTERESSE FISCAL</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>0,48</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| ANÁLISE DE INTERESSE FISCAL | 1,00 | 0,48 |

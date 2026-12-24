@@ -33,11 +33,18 @@ Classe A, Professor Assistente A, Nível 1 - Regime de Trabalho: 40 horas semana
 
 a) Relação de Candidatos: Ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS KOMAR SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL FRANCA DO COUTO</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>RUAN SOUSA DINIZ</p></td>      <td rowspan="1" colspan="1"><p>7,65</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | DOUGLAS KOMAR SILVA | 7,81 |
+| 2º | GABRIEL FRANCA DO COUTO | 7,69 |
+| 3º | RUAN SOUSA DINIZ | 7,65 |
 
 b) Relação de Candidatos: Pessoa com deficiência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>DOUGLAS KOMAR SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GABRIEL FRANCA DO COUTO</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | DOUGLAS KOMAR SILVA | 7,81 |
+| 2º | GABRIEL FRANCA DO COUTO | 7,69 |
 
 B - CAMPUS GOVERNADOR VALADARES
 
@@ -49,7 +56,10 @@ B - CAMPUS GOVERNADOR VALADARES
 
 Classe A, Professor Assistente A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LAURA BRANDÃO COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ALINE GOMES PEIXOTO</p></td>      <td rowspan="1" colspan="1"><p>7,71</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LAURA BRANDÃO COSTA | 8,13 |
+| 2º | ALINE GOMES PEIXOTO | 7,71 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

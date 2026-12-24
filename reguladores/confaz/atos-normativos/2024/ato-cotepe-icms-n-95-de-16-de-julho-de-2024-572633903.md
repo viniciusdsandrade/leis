@@ -27,7 +27,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>44.250.029/0001-05</p></td>      <td rowspan="1" colspan="1"><p>12.379.63-3</p></td>      <td rowspan="1" colspan="1"><p>CONSÓRCIO ZEMAX-PLANOVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>86</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>39.828.227/0001-65</p></td>      <td rowspan="1" colspan="1"><p>11.902.650</p></td>      <td rowspan="1" colspan="1"><p>NE DRILLING DO BRASIL SERVIÇOS DE PETRÓLEO LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>85</td><td>RJ</td><td>44.250.029/0001-05</td><td>12.379.63-3</td><td>CONSÓRCIO ZEMAX-PLANOVA</td></tr>
+<tr><td>86</td><td>RJ</td><td>39.828.227/0001-65</td><td>11.902.650</td><td>NE DRILLING DO BRASIL SERVIÇOS DE PETRÓLEO LTDA</td></tr>
+</table>
 
 ".
 

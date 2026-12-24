@@ -101,7 +101,12 @@ II - Somatório da contratação no município objeto da proposta inferior a 50%
 
 III - Número máximo de unidades habitacionais por empreendimento isolado, e por agrupamento de empreendimentos, de acordo com o porte populacional do município, devendo cada empreendimento isolado ter viabilidade técnica e econômica de implantação independente dos demais:
 
-<table><tr></tr><tr><td><p>População do município</p></td><td><p>Quantidade de Unidades</p><p>Empreendimento isolado</p></td><td><p>Quantidade de Unidades</p><p>Agrupamento</p></td></tr><tr><td><p>até 20.000 habitantes</p></td><td><p>50</p></td><td><p>200</p></td></tr><tr><td><p>de 20.001 a 50.000 habitantes</p></td><td><p>100</p></td><td><p>400</p></td></tr><tr><td><p>de 50.001 a 100.000 habitantes</p></td><td><p>300</p></td><td><p>1.200</p></td></tr><tr><td><p>mais de 100.000 habitantes</p></td><td><p>500</p></td><td><p>2.000</p></td></tr></table>
+| População do município | Quantidade de Unidades<br>Empreendimento isolado | Quantidade de Unidades<br>Agrupamento |
+| --- | --- | --- |
+| até 20.000 habitantes | 50 | 200 |
+| de 20.001 a 50.000 habitantes | 100 | 400 |
+| de 50.001 a 100.000 habitantes | 300 | 1.200 |
+| mais de 100.000 habitantes | 500 | 2.000 |
 
 IV - Cumprimento das especificações mínimas estabelecidas em ato normativo específico do Ministério das Cidades;
 

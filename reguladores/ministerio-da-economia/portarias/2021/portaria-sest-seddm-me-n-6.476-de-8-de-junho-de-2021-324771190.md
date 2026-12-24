@@ -23,7 +23,12 @@ O SECRETÁRIO SUBSTITUTO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRES
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Valec Engenharia, Construções e Ferrovias S.A. - Valec, em 729 (setecentos e vinte e nove) vagas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>Valec</strong></p></td>      <td rowspan="1" colspan="2"><p><strong>Rede Ferroviária Federal S.A - RFFSA</strong></p></td>      <td rowspan="1" colspan="2"><p><strong>Grupo Executivo de Integração da Política de Transportes - GEIPOT</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quadro Total</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Quadro Permanente</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Anistiados</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quadro</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Anistiados</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Quadro</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Anistiados</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>491</p></td>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>163</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>729</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>Valec</strong></td><td colspan="2"><strong>Rede Ferroviária Federal S.A - RFFSA</strong></td><td colspan="2"><strong>Grupo Executivo de Integração da Política de Transportes - GEIPOT</strong></td><td><strong>Quadro Total</strong></td></tr>
+<tr><td><strong>Quadro Permanente</strong></td><td><strong>Anistiados</strong></td><td><strong>Quadro</strong></td><td><strong>Anistiados</strong></td><td><strong>Quadro</strong></td><td><strong>Anistiados</strong></td><td></td></tr>
+<tr><td>491</td><td>24</td><td>163</td><td>2</td><td>38</td><td>11</td><td>729</td></tr>
+</table>
 
 Parágrafo primeiro - As vagas destinadas aos empregados temporários/readmitidos sob a condição de anistiados ou reintegrados, cujos quantitativos estão especificados nesta Portaria, deverão ser extintas ao término dos contratos de seus atuais ocupantes.
 

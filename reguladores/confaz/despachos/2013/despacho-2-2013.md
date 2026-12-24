@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Plano Sistemas Ltda</p> </td> <td> <p>06.305.740/0001-12</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL5472012, nome: Comercio Express, versão: 6.12.04, código MD-5: A9C7DF7B0A5AB18DB427A6AA53B7382F *ExpressPAFECF</p> </td> </tr><tr><td> <p>Empresa de Desenvolvimento de Sistemas e Suporte Ltda</p> </td> <td> <p>03.941.502/0001-05</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL4852012, nome: SCI-PDV, versão: 5.0.0, código MD-5: 1134a61ceae082f1055ed108b0f65b16*Pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Plano Sistemas Ltda | 06.305.740/0001-12 | Laudo de Análise Funcional de PAF-ECF número POL5472012, nome: Comercio Express, versão: 6.12.04, código MD-5: A9C7DF7B0A5AB18DB427A6AA53B7382F \*ExpressPAFECF |
+| Empresa de Desenvolvimento de Sistemas e Suporte Ltda | 03.941.502/0001-05 | Laudo de Análise Funcional de PAF-ECF número POL4852012, nome: SCI-PDV, versão: 5.0.0, código MD-5: 1134a61ceae082f1055ed108b0f65b16\*Pdv |
 
 2\. Centro Universitário Filadélfia – UniFil
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PoliSoftware do Brasil Ltda</p> </td> <td> <p>05.033.191/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número IFL0822012, nome: POLIPDV, versão: 2.3, código MD-5: fbf5291faf7c989386b61788eaa62a28                                                                                                                                                                                                                                                                                             </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PoliSoftware do Brasil Ltda | 05.033.191/0001-01 | Laudo de Análise Funcional de PAF-ECF número IFL0822012, nome: POLIPDV, versão: 2.3, código MD-5: fbf5291faf7c989386b61788eaa62a28 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

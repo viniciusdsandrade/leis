@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/703/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/703/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "703"
-sha256_texto: "c6ef140c52c61ddc7406879d8662fa3c40435ca2bb8a384a9fd092fa91ef68ae"
+sha256_texto: "7a37b10669a148bbb5e585aa3a75216f8babc756d25758ed321e9e70928856cc"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 8, de 19 de março de 2001
@@ -33,4 +33,4 @@ EVERARDO MACIEL
 
 TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS ------------------------------------------------------------ CLASSE EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA FISCAL ------------------------------------------------------------I CIA. SULAMERICANA ASTRA-SUAVE 31/10/2000 DE TABACOS S.A. FILTRO DE LUXO ASTRA-KINGSIZE FILTER ------------------------------------------------------------ III-R SUDAN-IND. COM. SAMPOERNA A 15/11/2000 DE CIGARROS LTDA. MILD SAMPOERNA A MILD MENTHOL ------------------------------------------------------------
 
-<table>    <tbody>      <tr>        <td>          <div>                    TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS  ------------------------------------------------------------  CLASSE   EMPRESA FABRICANTE      MARCA COMERCIAL    VIGÊNCIA  FISCAL  ------------------------------------------------------------   I       CIA. SULAMERICANA       ASTRA-SUAVE      31/10/2000           DE TABACOS S.A.         FILTRO DE LUXO                                   ASTRA-KINGSIZE                                   FILTER  ------------------------------------------------------------   III-R  SUDAN-IND. COM.          SAMPOERNA A      15/11/2000          DE CIGARROS LTDA.        MILD                                   SAMPOERNA A                                   MILD MENTHOL  ------------------------------------------------------------          </div>        </td>      </tr>    </tbody>  </table>
+TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS ------------------------------------------------------------ CLASSE EMPRESA FABRICANTE MARCA COMERCIAL VIGÊNCIA FISCAL ------------------------------------------------------------ I CIA. SULAMERICANA ASTRA-SUAVE 31/10/2000 DE TABACOS S.A. FILTRO DE LUXO ASTRA-KINGSIZE FILTER ------------------------------------------------------------ III-R SUDAN-IND. COM. SAMPOERNA A 15/11/2000 DE CIGARROS LTDA. MILD SAMPOERNA A MILD MENTHOL ------------------------------------------------------------

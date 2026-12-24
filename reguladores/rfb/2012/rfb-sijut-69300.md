@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69300/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69300/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69300"
-sha256_texto: "da5730060ed41e0219ae7946b54617d2bba7c99257893d70b57e09e45f12944e"
+sha256_texto: "f3ad077b5dbe016b51b4d19ebeaa1020cfefb723bee016ecc07c96dafdf86a22"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/REC nº 5, de 5 de janeiro de 2012
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL EM RECIFE/PE , tendo em vista a competência deleg
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada as hipóteses de exclusão previstas no art. 5º, inciso I, II e XI das pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 01 de fevereiro de 2012, conforme propostas de exclusão da PGFN exaradas nos processos administrativos a seguir indicados.
 
-<table>  											<col>  											<col>  											<col>  											<tr>  												<td>  													<p>CNPJ  													  													</p>  												</td>  												<td>  													<p>NOME  													EMPRESARIAL   													</p>  												</td>  												<td>  													<p>PROCESSO  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>24.402.125/0001-06  													  													</p>  												</td>  												<td>  													<p>BOI  													GORDO LTDA   													</p>  												</td>  												<td>  													<p>12883.003092/2011-31  													  													</p>  												</td>  											</tr>  											<tr>  												<td>  													<p>40.835.704/0001-07  													  													</p>  												</td>  												<td>  													<p>CASA  													DA COSTELA LTDA   													</p>  												</td>  												<td>  													<p>12883.003094/2011-21  													  													</p>  												</td>  											</tr>  										</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 24.402.125/0001-06 | BOI GORDO LTDA | 12883.003092/2011-31 |
+| 40.835.704/0001-07 | CASA DA COSTELA LTDA | 12883.003094/2011-21 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

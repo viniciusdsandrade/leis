@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4475/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4475/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4475"
-sha256_texto: "f01ce2c47c60e97eb80088d0af5d6c25615a42b742e901dcac2ac25acbf52795"
+sha256_texto: "c56606cd8b37296fdef8572954c3f4ebc155ef300702ecfe32ca57044dd96bf8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 34, de 1º de julho de 2005
@@ -31,4 +31,82 @@ ANEXO ÚNICO
 
 Nome do veículo: Citroën Jumper M33M HDI Versão: M33M HDI Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Citroën Jumper C33M D Versão: C33M D Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Citroën Jumper M32M D Versão: M32M D Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Citroën Jumper M32L D Versão: M32L D Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005 Nome do veículo: Citroën Jumper M33L D Versão: M33L D Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Citroën Fabricante: Iveco Fiat do Brasil Ltda. - Brasil Ano/modelo: 2005/2005
 
-<table>    <tbody>      <tr>        <td>          <p>Nome           do veículo: Citroën Jumper M33M HDI</p>        </td>      </tr>      <tr>        <td>          <p>Versão:           M33M HDI</p>        </td>      </tr>      <tr>        <td>          <p>Capacidade           de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor</p>        </td>      </tr>      <tr>        <td>          <p>Tipo           de Ignição: por compressão</p>        </td>      </tr>      <tr>        <td>          <p>Cilindradas:           2.800cm³</p>        </td>      </tr>      <tr>        <td>          <p>Marca:           Citroën</p>        </td>      </tr>      <tr>        <td>          <p>Fabricante:           Iveco Fiat do Brasil Ltda. - Brasil</p>        </td>      </tr>      <tr>        <td>          <p>Ano/modelo:           2005/2005</p>        </td>      </tr>      <tr>        <td>          <p>Nome           do veículo: Citroën Jumper C33M D</p>        </td>      </tr>      <tr>        <td>          <p>Versão:           C33M D</p>        </td>      </tr>      <tr>        <td>          <p>Capacidade           de transporte: 10 (dez) pessoas sentadas, incluindo o condutor</p>        </td>      </tr>      <tr>        <td>          <p>Tipo           de Ignição: por compressão</p>        </td>      </tr>      <tr>        <td>          <p>Cilindradas:           2.800cm³</p>        </td>      </tr>      <tr>        <td>          <p>Marca:           Citroën</p>        </td>      </tr>      <tr>        <td>          <p>Fabricante:           Iveco Fiat do Brasil Ltda. - Brasil</p>        </td>      </tr>      <tr>        <td>          <p>Ano/modelo:           2005/2005</p>        </td>      </tr>      <tr>        <td>          <p>Nome           do veículo: Citroën Jumper M32M D</p>        </td>      </tr>      <tr>        <td>          <p>Versão:           M32M D</p>        </td>      </tr>      <tr>        <td>          <p>Capacidade           de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor</p>        </td>      </tr>      <tr>        <td>          <p>Tipo           de Ignição: por compressão</p>        </td>      </tr>      <tr>        <td>          <p>Cilindradas:           2.800cm³</p>        </td>      </tr>      <tr>        <td>          <p>Marca:           Citroën</p>        </td>      </tr>      <tr>        <td>          <p>Fabricante:           Iveco Fiat do Brasil Ltda. - Brasil</p>        </td>      </tr>      <tr>        <td>          <p>Ano/modelo:           2005/2005</p>        </td>      </tr>      <tr>        <td>          <p>Nome           do veículo: Citroën Jumper M32L D</p>        </td>      </tr>      <tr>        <td>          <p>Versão:           M32L D</p>        </td>      </tr>      <tr>        <td>          <p>Capacidade           de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor</p>        </td>      </tr>      <tr>        <td>          <p>Tipo           de Ignição: por compressão</p>        </td>      </tr>      <tr>        <td>          <p>Cilindradas:           2.800cm³</p>        </td>      </tr>      <tr>        <td>          <p>Marca:           Citroën</p>        </td>      </tr>      <tr>        <td>          <p>Fabricante:           Iveco Fiat do Brasil Ltda. - Brasil</p>        </td>      </tr>      <tr>        <td>          <p>Ano/modelo:           2005/2005</p>        </td>      </tr>      <tr>        <td>          <p>Nome           do veículo: Citroën Jumper M33L D</p>        </td>      </tr>      <tr>        <td>          <p>Versão:           M33L D</p>        </td>      </tr>      <tr>        <td>          <p>Capacidade           de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor</p>        </td>      </tr>      <tr>        <td>          <p>Tipo           de Ignição: por compressão</p>        </td>      </tr>      <tr>        <td>          <p>Cilindradas:           2.800cm³</p>        </td>      </tr>      <tr>        <td>          <p>Marca:           Citroën</p>        </td>      </tr>      <tr>        <td>          <p>Fabricante:           Iveco Fiat do Brasil Ltda. - Brasil</p>        </td>      </tr>      <tr>        <td>          <p>Ano/modelo:           2005/2005</p>        </td>      </tr>    </tbody>  </table>
+Nome do veículo: Citroën Jumper M33M HDI
+
+Versão: M33M HDI
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Citroën Jumper C33M D
+
+Versão: C33M D
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Citroën Jumper M32M D
+
+Versão: M32M D
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Citroën Jumper M32L D
+
+Versão: M32L D
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005
+
+Nome do veículo: Citroën Jumper M33L D
+
+Versão: M33L D
+
+Capacidade de transporte: 16 (dezesseis) pessoas sentadas, incluindo o condutor
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Citroën
+
+Fabricante: Iveco Fiat do Brasil Ltda. - Brasil
+
+Ano/modelo: 2005/2005

@@ -25,7 +25,10 @@ CONSIDERANDO o decidido na 34ª Reunião Plenária, do XVII Plenário do Conselh
 
 **Art. 1º** - Aprovar a Primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 14 ª Região, para o exercício de 2019, conforme o que segue:
 
-<table><tr></tr><tr><td><p>Receitas Correntes</p></td><td><p>R$ 2.436.650,61</p></td><td><p>Despesas Correntes</p></td><td><p>R$ 2.363.343,61</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>R$ 840.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>R$ 913.307,00</p></td></tr><tr><td><p>TOTAL DA RECEITA</p></td><td><p>R$ 3.276.650,61</p></td><td><p>TOTAL DA DESPESA</p></td><td><p>R$ 3.276.650,61</p></td></tr></table>
+| Receitas Correntes | R$ 2.436.650,61 | Despesas Correntes | R$ 2.363.343,61 |
+| --- | --- | --- | --- |
+| Receitas de Capital | R$ 840.000,00 | Despesas de Capital | R$ 913.307,00 |
+| TOTAL DA RECEITA | R$ 3.276.650,61 | TOTAL DA DESPESA | R$ 3.276.650,61 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

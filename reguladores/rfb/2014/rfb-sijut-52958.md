@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52958/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52958/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52958"
-sha256_texto: "1c0d3c25226603c6813cdbb0e77b97976edbd248e37cebde5e5e690e3af2f33a"
+sha256_texto: "65783b324a7b69df81112016dce6c9d8697d4dfd4e8afba20c84f87d8e1e7653"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 12, de 3 de junho de 2014
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1º** Cancelar no Registro de Ajudantes de Despachantes Aduaneiros, EM RAZÃO DE INCLUIR NO REGISTRO DE DESPACHANTES ADUANEIROS, as seguintes inscrições:
 
-<table>  					<col>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>Nº  							REGISTRO</p>  						</td>  						<td>  							<p>NOME</p>  						</td>  						<td>  							<p>CPF</p>  						</td>  						<td>  							<p>PROCESSO</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>7A/04.029</p>  						</td>  						<td>  							<p>GUILHERME  							MENEZES PEREIRA</p>  						</td>  						<td>  							<p>113.743.177-64</p>  						</td>  						<td>  							<p>12466.003194/2007-91</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>7A/04.137</p>  						</td>  						<td>  							<p>VINICIUS  							GUTHYE PEREIRA CASAGRANDE</p>  						</td>  						<td>  							<p>110.522.947-58</p>  						</td>  						<td>  							<p>12466.000122/2008-73</p>  						</td>  					</tr>  				</table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/04.029 | GUILHERME MENEZES PEREIRA | 113.743.177-64 | 12466.003194/2007-91 |
+| 7A/04.137 | VINICIUS GUTHYE PEREIRA CASAGRANDE | 110.522.947-58 | 12466.000122/2008-73 |
 
 **Art. 2º** Incluir no registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>NOME</p>  							</td>  							<td>  								<p>CPF</p>  							</td>  							<td>  								<p>PROCESSO</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>GUILHERME  								MENEZES PEREIRA</p>  							</td>  							<td>  								<p>113.743.177-64</p>  							</td>  							<td>  								<p>12466.720703/2014-73</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>VINICIUS  								GUTHYE PEREIRA CASAGRANDE</p>  							</td>  							<td>  								<p>110.522.947-58</p>  							</td>  							<td>  								<p>10783.720372/2014-53</p>  							</td>  						</tr>  					</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| GUILHERME MENEZES PEREIRA | 113.743.177-64 | 12466.720703/2014-73 |
+| VINICIUS GUTHYE PEREIRA CASAGRANDE | 110.522.947-58 | 10783.720372/2014-53 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

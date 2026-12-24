@@ -39,7 +39,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 52 17 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II -Denominação: Instituto Presbiteriano Mackenzie/ Hospital Universitário Evangélico Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Imaculada Conceição, nº 1.155, Bloco IV, Bairro - Prado Velho, Curitiba/PR, CEP 80.215-901.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 52 17 PR 01
+
+II -Denominação: Instituto Presbiteriano Mackenzie/ Hospital Universitário Evangélico Mackenzie
+
+III - CNPJ: 60.967.551/0021-02
+
+IV - CNES: 0015245
+
+V - Endereço: Rua Imaculada Conceição, nº 1.155, Bloco IV, Bairro - Prado Velho, Curitiba/PR, CEP 80.215-901.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 4 (quatro) anos.
 

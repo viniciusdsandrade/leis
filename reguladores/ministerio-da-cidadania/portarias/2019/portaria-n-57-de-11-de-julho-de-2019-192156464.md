@@ -29,22 +29,34 @@ PEDRO HENRIQUE MACIEL PEIXOTO
 
 Resultado dos recursos interpostos:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Decisão do Recurso</p></td></tr><tr><td><p>on-1794848449</p></td><td><p>CINE.EMA 2019</p></td><td><p>PURI PRODUÇÕES E EVENTOS LTDA ME</p></td><td><p>ES</p></td><td><p>Indeferido. Não qualificado em caráter final.</p></td></tr><tr><td><p>on-287051220</p></td><td><p>3º Metrô - Festival do Cinema Universitário Brasileiro</p></td><td><p>O Quadro Produções Ltda.</p></td><td><p>PR</p></td><td><p>Indeferido. Inabilitado em caráter final.</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Decisão do Recurso |
+| --- | --- | --- | --- | --- |
+| on-1794848449 | CINE.EMA 2019 | PURI PRODUÇÕES E EVENTOS LTDA ME | ES | Indeferido. Não qualificado em caráter final. |
+| on-287051220 | 3º Metrô - Festival do Cinema Universitário Brasileiro | O Quadro Produções Ltda. | PR | Indeferido. Inabilitado em caráter final. |
 
 ## ANEXO II
 
 Projetos qualificados em caráter final:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Categoria aprovada</p></td><td><p>Valor aprovado pela Comissão</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td></tr><tr><td><p>on-305359340</p></td><td><p>CINEFOOT-FESTIVAL DE CINEMA DE FUTEBOL</p></td><td><p>Le Petit Comunicação Visual e Editorial Ltda</p></td><td><p>MG</p></td><td><p>C. R$100.000,00 até R$200.000,00</p></td><td><p>R$ 170.000,00</p></td><td><p>9</p></td><td><p>5</p></td><td><p>5</p></td><td><p>4</p></td><td><p>3</p></td><td><p>26</p></td></tr><tr><td><p>on-1646555154</p></td><td><p>29 Festival Ibero-Americano de Cinema - Cine Ceará</p></td><td><p>A.C.A Teixeira Produções ME</p></td><td><p>CE</p></td><td><p>B. R$200.000,01 até R$400.000,00</p></td><td><p>R$ 400.000,00</p></td><td><p>10</p></td><td><p>8</p></td><td><p>10</p></td><td><p>0</p></td><td><p>7</p></td><td><p>35</p></td></tr><tr><td><p>on-702180140</p></td><td><p>23 Florianópolis Audiovisual Mercosul</p></td><td><p>Muringa Produções Audiovisuais</p></td><td><p>SC</p></td><td><p>B. R$200.000,01 até R$400.000,00</p></td><td><p>R$ 400.000,00</p></td><td><p>10</p></td><td><p>7</p></td><td><p>7</p></td><td><p>4</p></td><td><p>7</p></td><td><p>35</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Categoria aprovada | Valor aprovado pela Comissão | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-305359340 | CINEFOOT-FESTIVAL DE CINEMA DE FUTEBOL | Le Petit Comunicação Visual e Editorial Ltda | MG | C. R$100.000,00 até R$200.000,00 | R$ 170.000,00 | 9 | 5 | 5 | 4 | 3 | 26 |
+| on-1646555154 | 29 Festival Ibero-Americano de Cinema - Cine Ceará | A.C.A Teixeira Produções ME | CE | B. R$200.000,01 até R$400.000,00 | R$ 400.000,00 | 10 | 8 | 10 | 0 | 7 | 35 |
+| on-702180140 | 23 Florianópolis Audiovisual Mercosul | Muringa Produções Audiovisuais | SC | B. R$200.000,01 até R$400.000,00 | R$ 400.000,00 | 10 | 7 | 7 | 4 | 7 | 35 |
 
 ## ANEXO III
 
 Projetos não qualificados em caráter final:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Nota Critério A</p></td><td><p>Nota Critério B</p></td><td><p>Nota Critério C</p></td><td><p>Nota Critério D</p></td><td><p>Nota Critério E</p></td><td><p>Nota Final</p></td><td><p>Motivo da não qualificação</p></td></tr><tr><td><p>on-1794848449</p></td><td><p>CINE.EMA 2019</p></td><td><p>PURI PRODUÇÕES E EVENTOS LTDA ME</p></td><td><p>ES</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>0</p></td><td><p>Projeto não qualificado de acordo com o subitem 1.1 alínea "a"</p></td></tr><tr><td><p>on-1623416789</p></td><td><p>22a EDIÇÃO DO FESTIVAL DE CINEMA BRASILEIRO DE PARIS/ 3º FORUM AUDIOVISUAL FRANÇA-BRASIL</p></td><td><p>MAR BRANCO AUDIOVISUAL LTDA</p></td><td><p>BA</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>0</p></td><td><p>Projeto não qualificado de acordo com o subitem 4.9.</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Nota Critério A | Nota Critério B | Nota Critério C | Nota Critério D | Nota Critério E | Nota Final | Motivo da não qualificação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| on-1794848449 | CINE.EMA 2019 | PURI PRODUÇÕES E EVENTOS LTDA ME | ES | - | - | - | - | - | 0 | Projeto não qualificado de acordo com o subitem 1.1 alínea "a" |
+| on-1623416789 | 22a EDIÇÃO DO FESTIVAL DE CINEMA BRASILEIRO DE PARIS/ 3º FORUM AUDIOVISUAL FRANÇA-BRASIL | MAR BRANCO AUDIOVISUAL LTDA | BA | - | - | - | - | - | 0 | Projeto não qualificado de acordo com o subitem 4.9. |
 
 ## ANEXO IV
 
 Projeto inabilitado:
 
-<table><tr></tr><tr><td><p>Nº de inscrição</p></td><td><p>Nome do Projeto</p></td><td><p>Empresa Proponente</p></td><td><p>UF</p></td><td><p>Observações</p></td></tr><tr><td><p>on-287051220</p></td><td><p>3º Metrô - Festival do Cinema Universitário Brasileiro</p></td><td><p>O Quadro Produções Ltda.</p></td><td><p>PR</p></td><td><p>Não avaliado - já atingiu o limite de propostas estabelecido no subitem 8.17 do edital.</p></td></tr></table>
+| Nº de inscrição | Nome do Projeto | Empresa Proponente | UF | Observações |
+| --- | --- | --- | --- | --- |
+| on-287051220 | 3º Metrô - Festival do Cinema Universitário Brasileiro | O Quadro Produções Ltda. | PR | Não avaliado - já atingiu o limite de propostas estabelecido no subitem 8.17 do edital. |

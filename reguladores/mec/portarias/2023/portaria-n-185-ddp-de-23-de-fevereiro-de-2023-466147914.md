@@ -27,6 +27,11 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Erika Pequeno dos Santos</p></td>      <td rowspan="1" colspan="1"><p>8,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Marcus Vinicius Drissen Silva</p></td>      <td rowspan="1" colspan="1"><p>8,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Patrícia Mônica Campos Mayer Vicente</p></td>      <td rowspan="1" colspan="1"><p>8,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Gabriel Arthur Gerber Andrade</p></td>      <td rowspan="1" colspan="1"><p>8,45</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Erika Pequeno dos Santos | 8,95 |
+| 2º | Marcus Vinicius Drissen Silva | 8,60 |
+| 3º | Patrícia Mônica Campos Mayer Vicente | 8,51 |
+| 4º | Gabriel Arthur Gerber Andrade | 8,45 |
 
 CARLA CERDOTE DA SILVA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52595/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52595"
-sha256_texto: "f84bd5544bdb431159cbf4131f750404af574bb84851873b295d1fd8bae42957"
+sha256_texto: "f80646c44b4305481e3d6c618e94b7f6cea385fa0b667dce74d662f1c24230e7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 74, de 19 de maio de 2014
@@ -25,7 +25,21 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art.1°- Co-habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações posteriores, nos exatos termos da Portaria nº SPDEMME nº 12, de 09 de janeiro de 2014, do Ministério das Minas e Energia, publicada no D.O.U de 13 de janeiro de 2014.
 
-<table>   <tr>    <td>    <p>EMPRESA: CESBE SA ENGENHARIA E EMPREENDIMENTOS  </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ: 76.487.222/0001-42</p>    </td>   </tr>   <tr>    <td>    <p>CEI: 51.221.60574/71 (obra USINA HIDRELÉTRICA    CACHOEIRA CALDEIRÃO).</p>    </td>   </tr>   <tr>    <td>    <p>NOME DO PROJETO: Projeto USINA HIDRELÉTRICA    CACHOEIRA CALDEIRÃO. Usina do tipo Hidrelétrica, com potência instalada    mínima de 219 MW, motorizada com 03 (três) unidades geradoras, e instalações    de transmissão de interesse restrito, conforme descrito na Portaria nº    SPDEMME nº 12, de 09 </p>    </td>   </tr>   <tr>    <td>    <p>de janeiro de 2014, de titularidade da Empresa de    Energia Cachoeira Caldeirão SA, CNPJ 17.200.920/0001-56, habilitada pelo Ato    Declaratório Executivo da Delegacia da Receita Federal do Brasil em Macapá,    nº 2, de 11 de fevereiro de 2014, publicado no DOU de 17 de fevereiro de    2014.</p>    </td>   </tr>   <tr>    <td>    <p>ATO AUTORIZATIVO: Contrato de Concessão nº    001/2013-MME-UHE Cachoeira Caldeirão, celebrado em 29.05.13, Portaria SPDEMME    nº 12, de 09 de janeiro de 2014, DOU de 13.1.2014.</p>    </td>   </tr>   <tr>    <td>    <p>PRAZO ESTIMADO DE EXECUÇÃO: até abril/2016 conforme    cronograma de construção registrado no contrato entre habilitada e    co-habilitada.</p>    </td>   </tr>   <tr>    <td>    <p>SETOR DE INFRAESTRUTURA: Energia Elétrica.</p>    </td>   </tr>  </table>
+EMPRESA: CESBE SA ENGENHARIA E EMPREENDIMENTOS
+
+CNPJ: 76.487.222/0001-42
+
+CEI: 51.221.60574/71 (obra USINA HIDRELÉTRICA CACHOEIRA CALDEIRÃO).
+
+NOME DO PROJETO: Projeto USINA HIDRELÉTRICA CACHOEIRA CALDEIRÃO. Usina do tipo Hidrelétrica, com potência instalada mínima de 219 MW, motorizada com 03 (três) unidades geradoras, e instalações de transmissão de interesse restrito, conforme descrito na Portaria nº SPDEMME nº 12, de 09
+
+de janeiro de 2014, de titularidade da Empresa de Energia Cachoeira Caldeirão SA, CNPJ 17.200.920/0001-56, habilitada pelo Ato Declaratório Executivo da Delegacia da Receita Federal do Brasil em Macapá, nº 2, de 11 de fevereiro de 2014, publicado no DOU de 17 de fevereiro de 2014.
+
+ATO AUTORIZATIVO: Contrato de Concessão nº 001/2013-MME-UHE Cachoeira Caldeirão, celebrado em 29.05.13, Portaria SPDEMME nº 12, de 09 de janeiro de 2014, DOU de 13.1.2014.
+
+PRAZO ESTIMADO DE EXECUÇÃO: até abril/2016 conforme cronograma de construção registrado no contrato entre habilitada e co-habilitada.
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art.2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

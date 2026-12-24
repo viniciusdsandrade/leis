@@ -29,4 +29,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.058075/2017-67</p></td><td><p>JOSÉ RENAN ARRUDA RODRIGUES DOS SANTOS</p></td><td><p>5100330</p></td><td><p>MG</p></td><td><p>BERILO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.058075/2017-67 | JOSÉ RENAN ARRUDA RODRIGUES DOS SANTOS | 5100330 | MG | BERILO |

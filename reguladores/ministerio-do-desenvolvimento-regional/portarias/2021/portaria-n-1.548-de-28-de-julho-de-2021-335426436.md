@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Padre Carvalho</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>431</p></td>      <td rowspan="1" colspan="1"><p>21/06/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.012398/2021-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>São Tomé</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"><p>29/06/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.012338/2021-94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Serra Negra do Norte</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>569</p></td>      <td rowspan="1" colspan="1"><p>07/07/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.012365/2021-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>Pinheiro Preto</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>5480</p></td>      <td rowspan="1" colspan="1"><p>01/06/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011989/2021-67</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Padre Carvalho | Seca - 1.4.1.2.0 | 431 | 21/06/2021 | 59051.012398/2021-15 |
+| RN | São Tomé | Seca - 1.4.1.2.0 | 108 | 29/06/2021 | 59051.012338/2021-94 |
+| RN | Serra Negra do Norte | Seca - 1.4.1.2.0 | 569 | 07/07/2021 | 59051.012365/2021-67 |
+| SC | Pinheiro Preto | Vendaval - 1.3.2.1.5 | 5480 | 01/06/2021 | 59051.011989/2021-67 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

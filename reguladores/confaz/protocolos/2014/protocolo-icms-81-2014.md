@@ -61,27 +61,45 @@ ANEXO ÚNICO
 
 I – CHOCOLATES
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>1806.90</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo igual ou inferior a1 kg, excluídos os achocolatados em pó</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>1806.90</p> </td> <td> <p>Achocolatados em pó, em embalagens de conteúdo igual ou inferior a1 kg</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>1806.90</p> </td> <td> <p>Caixas de bombons contendo cacau, em embalagens de conteúdo igual ou inferior a 1 kg</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>1806.90</p> </td> <td> <p>Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 4 | 1806.90 | Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo igual ou inferior a1 kg, excluídos os achocolatados em pó |
+| 5 | 1806.90 | Achocolatados em pó, em embalagens de conteúdo igual ou inferior a1 kg |
+| 6 | 1806.90 | Caixas de bombons contendo cacau, em embalagens de conteúdo igual ou inferior a 1 kg |
+| 9 | 1806.90 | Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau |
 
 II - SUCOS e BEBIDAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 7 | 2202.90.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos |
 
 V - MOLHOS, TEMPEROS e CONDIMENTOS
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>2103.90.21 2103.90.91</p> </td> <td> <p>Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 3 gramas</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 2 | 2103.90.21 2103.90.91 | Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 3 gramas |
 
 VI - BARRAS DE CEREAIS
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>1806.90</p> <p>1806.31.20 1806.32.20</p> </td> <td> <p>Barra de cereais contendo cacau</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>2106.10.00 2106.90.30 2106.90.90</p> <p> </p> </td> <td> <p>Complementos alimentares compreendendo, entre outros, shakes para ganho ou perda de peso, barras e pós de proteínas, tabletes ou barras de fibras vegetais, suplementos alimentares de vitaminas e minerais em geral, ômega 3 e demais suplementos similares, ainda que em cápsulas; alimento próprio para dieta de nutrição enteral ou oral</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 2 | 1806.90<br>1806.31.20 1806.32.20 | Barra de cereais contendo cacau |
+| 3 | 2106.10.00 2106.90.30 2106.90.90 | Complementos alimentares compreendendo, entre outros, shakes para ganho ou perda de peso, barras e pós de proteínas, tabletes ou barras de fibras vegetais, suplementos alimentares de vitaminas e minerais em geral, ômega 3 e demais suplementos similares, ainda que em cápsulas; alimento próprio para dieta de nutrição enteral ou oral |
 
 VIII – ÓLEOS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>15.09</p> </td> <td> <p>Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 3 | 15.09 | Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros |
 
 XI - OUTROS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>09.02</p> <p>1211.90.90</p> <p>2106.90.90</p> </td> <td> <p>Chá, mesmo aromatizado</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>1701.1 1701.99</p> </td> <td> <p>Açúcar, em embalagens de conteúdo inferior ou igual a 2 kg, exceto açúcar cristal e refinado e as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino ao Estado do Rio de Janeiro)</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>1701.1</p> <p>1701.99</p> </td> <td> <p>Açúcar, em embalagens de conteúdo inferior ou igual a 5 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino aos estados do Paraná, Rio Grande do Sul e Santa Catarina)”</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 5 | 09.02<br>1211.90.90<br>2106.90.90 | Chá, mesmo aromatizado |
+| 8 | 1701.1 1701.99 | Açúcar, em embalagens de conteúdo inferior ou igual a 2 kg, exceto açúcar cristal e refinado e as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino ao Estado do Rio de Janeiro) |
+| 9 | 1701.1<br>1701.99 | Açúcar, em embalagens de conteúdo inferior ou igual a 5 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino aos estados do Paraná, Rio Grande do Sul e Santa Catarina)” |
 
 **Cláusula sexta** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.
 
@@ -95,7 +113,9 @@ onde se lê:
 
 "...XI - OUTROS
 
-<table><tbody><tr><td> <p><br> ITEM</p> </td> <td> <p><br> NCM/SH</p> </td> <td> <p><br> DESCRIÇÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>09.02</p> <p>1211.90.90</p> <p>2106.90.90</p> </td> <td> <p>Chá, mesmo aromatizado</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 5 | 09.02<br>1211.90.90<br>2106.90.90 | Chá, mesmo aromatizado |
 
 ...”;
 
@@ -103,7 +123,9 @@ leia-se:
 
 "...XI - OUTROS
 
-<table><tbody><tr><td> <p><br> ITEM</p> </td> <td> <p><br> NCM/SH</p> </td> <td> <p><br> DESCRIÇÃO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>09.02</p> <p>1211.90.90</p> <p>2106.90.90</p> </td> <td> <p>Chá, mesmo aromatizado</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 6 | 09.02<br>1211.90.90<br>2106.90.90 | Chá, mesmo aromatizado |
 
 ...”.
 

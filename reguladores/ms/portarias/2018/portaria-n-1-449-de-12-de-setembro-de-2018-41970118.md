@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitado o Hospital do Câncer de Londrina/PR no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 03 leitos, em regime de Hospital Dia, nos termos da Portaria de Consolidação n° 2/GM/MS, de 28 de setembro de 2017:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>PR</p></td><td><p>Londrina</p></td><td><p>2577623</p></td><td><p>78.633.088/0001-76</p></td><td><p>Hospital do Câncer de Londrina</p></td><td><p>Dupla</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| PR | Londrina | 2577623 | 78.633.088/0001-76 | Hospital do Câncer de Londrina | Dupla |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará alteração no teto financeiro do Estado e/ou Município.
 

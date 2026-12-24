@@ -25,7 +25,10 @@ A MINISTRA DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 2º** O prazo para execução dos projetos homologados por esta Portaria, expira em 31 de dezembro de 2024, conforme especificado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Parecer Final</p></td>      <td rowspan="1" colspan="1"><p>Prazo de Execução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>25013.000335/2020-61</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>25014.001250/2020-91</p></td>      <td rowspan="1" colspan="1"><p>Aprovado</p></td>      <td rowspan="1" colspan="1"><p>31 de dezembro de 2024</p></td>     </tr>    </tbody>   </table>
+| UF | Processo SEI | Parecer Final | Prazo de Execução |
+| --- | --- | --- | --- |
+| AP | 25013.000335/2020-61 | Aprovado | 31 de dezembro de 2024 |
+| MA | 25014.001250/2020-91 | Aprovado | 31 de dezembro de 2024 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

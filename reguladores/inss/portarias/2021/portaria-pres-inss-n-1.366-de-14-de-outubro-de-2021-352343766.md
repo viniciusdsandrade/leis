@@ -75,4 +75,9 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 CRONOGRAMA PARA REALIZAÇÃO DAS ROTINAS DE COMPROVAÇÃO DE VIDA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Competência de vencimento da comprovação de vida</p></td>      <td rowspan="1" colspan="1"><p>Competência de bloqueio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro/2020 a junho/2021</p></td>      <td rowspan="1" colspan="1"><p>Janeiro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julho e agosto/2021</p></td>      <td rowspan="1" colspan="1"><p>Fevereiro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro e outubro/2021</p></td>      <td rowspan="1" colspan="1"><p>Março/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro e dezembro/2021</p></td>      <td rowspan="1" colspan="1"><p>Abril/2022</p></td>     </tr>    </tbody>   </table>
+| Competência de vencimento da comprovação de vida | Competência de bloqueio |
+| --- | --- |
+| Novembro/2020 a junho/2021 | Janeiro/2022 |
+| Julho e agosto/2021 | Fevereiro/2022 |
+| Setembro e outubro/2021 | Março/2022 |
+| Novembro e dezembro/2021 | Abril/2022 |

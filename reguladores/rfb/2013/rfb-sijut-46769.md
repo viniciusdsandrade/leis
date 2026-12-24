@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46769/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46769/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46769"
-sha256_texto: "41359dfcd5d40e3f392d4a48924d16ae11595886c55c27f2df6c60009c4ec026"
+sha256_texto: "fac0883a7e287a3523cdeec2099f89776e23a831235ac8bde6a32c5b98b67429"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 40, de 29 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Cancelamento, de ofício, do CPF abaixo relacionado, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CPF</p>    </td>    <td>    <p>NOME</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>404.813.875-87</p>    </td>    <td>    <p>JAIR    PAIXÃO DE ASSIS</p>    </td>    <td>    <p>10580.728.687/2012-63</p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 404.813.875-87 | JAIR PAIXÃO DE ASSIS | 10580.728.687/2012-63 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

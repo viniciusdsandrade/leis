@@ -39,4 +39,9 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431490</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL NOSSA SENHORA DA CONCEIÇÃO - SA</p></td>      <td rowspan="1" colspan="1"><p>2237571</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>193801</p></td>      <td rowspan="1" colspan="1"><p>03.05 - ATENÇÃO ESPECIALIZADA AS PESSOAS COM DEFICIÊNCIA AUDITIVA</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>Nº PROPOSTA SAIPS</td><td>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</td><td>VALOR ANUAL</td></tr>
+<tr><td>RS</td><td>431490</td><td>PORTO ALEGRE</td><td>HOSPITAL NOSSA SENHORA DA CONCEIÇÃO - SA</td><td>2237571</td><td>MUNICIPAL</td><td>193801</td><td>03.05 - ATENÇÃO ESPECIALIZADA AS PESSOAS COM DEFICIÊNCIA AUDITIVA</td><td>R$ 0,00</td></tr>
+<tr><td colspan="8">TOTAL</td><td></td></tr>
+</table>

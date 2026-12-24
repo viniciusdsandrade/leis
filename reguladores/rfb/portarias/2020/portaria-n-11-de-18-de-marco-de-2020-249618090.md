@@ -175,4 +175,5 @@ Nestes termos, pede deferimento.
 
 (Telefone com DDD)
 
-<table><tr></tr><tr><td><p>AUTORIZAÇÃO DA RFB</p><p>Assinatura e carimbo:</p><p>Data: ____/____/_____</p></td><td><p>AUTORIZAÇÃO DA ANVISA</p><p>Assinatura e carimbo:</p><p>Data: ____/____/_____</p></td></tr></table>
+| AUTORIZAÇÃO DA RFB<br>Assinatura e carimbo:<br>Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_ | AUTORIZAÇÃO DA ANVISA<br>Assinatura e carimbo:<br>Data: \_\_\_\_/\_\_\_\_/\_\_\_\_\_ |
+| --- | --- |

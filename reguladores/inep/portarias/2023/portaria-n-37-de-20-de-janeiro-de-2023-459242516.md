@@ -27,4 +27,6 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTES APROVADOS NA CONDIÇÃO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nº</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>CÓDIGO DE INSCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>221120210527171</p></td>      <td rowspan="1" colspan="1"><p>NAYLIE TORRES QUINTANA</p></td>     </tr>    </tbody>   </table>
+| **Nº** | **CÓDIGO DE INSCRIÇÃO** | **NOME** |
+| --- | --- | --- |
+| 1 | 221120210527171 | NAYLIE TORRES QUINTANA |

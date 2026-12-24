@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>350950</p></td><td><p>SP</p></td><td><p>CAMPINAS</p></td><td><p>HOSPITAL IRMÃOS PENTEADO E SANTA CASA DE CAMPINAS</p></td><td><p>2022648</p></td><td><p>MUNICIPAL</p></td><td><p>13.785</p></td><td><p>21.02 - CENTRO DE REFERENCIA EM ASSISTÊNCIA A QUEIMADOS - ALTA COMPLEXIDADE</p></td><td><p>1.047.458,40</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 350950 | SP | CAMPINAS | HOSPITAL IRMÃOS PENTEADO E SANTA CASA DE CAMPINAS | 2022648 | MUNICIPAL | 13.785 | 21.02 - CENTRO DE REFERENCIA EM ASSISTÊNCIA A QUEIMADOS - ALTA COMPLEXIDADE | 1.047.458,40 |

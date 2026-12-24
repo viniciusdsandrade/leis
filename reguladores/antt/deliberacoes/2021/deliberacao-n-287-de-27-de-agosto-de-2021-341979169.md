@@ -45,9 +45,27 @@ Estado: Maranhão;
 
 Áreas de Desapropriação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.664.391,082</p></td>      <td rowspan="1" colspan="1"><p>572.588,189</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.664.376,637</p></td>      <td rowspan="1" colspan="1"><p>572.604,102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.664.268,056</p></td>      <td rowspan="1" colspan="1"><p>572.661,256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.664.190,310</p></td>      <td rowspan="1" colspan="1"><p>572.628,662</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>5.296,44 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.664.391,082</td><td>572.588,189</td></tr>
+<tr><td>2</td><td>9.664.376,637</td><td>572.604,102</td></tr>
+<tr><td>3</td><td>9.664.268,056</td><td>572.661,256</td></tr>
+<tr><td>4</td><td>9.664.190,310</td><td>572.628,662</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>5.296,44 m2</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.664.390,137</p></td>      <td rowspan="1" colspan="1"><p>572.506,533</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.664.168,262</p></td>      <td rowspan="1" colspan="1"><p>572.540,681</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.664.239,255</p></td>      <td rowspan="1" colspan="1"><p>572.488,203</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.664.273,803</p></td>      <td rowspan="1" colspan="1"><p>572.485,844</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>5.104,22 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.664.390,137</td><td>572.506,533</td></tr>
+<tr><td>2</td><td>9.664.168,262</td><td>572.540,681</td></tr>
+<tr><td>3</td><td>9.664.239,255</td><td>572.488,203</td></tr>
+<tr><td>4</td><td>9.664.273,803</td><td>572.485,844</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>5.104,22 m2</td></tr>
+</table>
 
 ## ANEXO 2
 
@@ -61,9 +79,27 @@ Estado: Maranhão;
 
 Áreas de Desapropriação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.602.785,784</p></td>      <td rowspan="1" colspan="1"><p>501.644,890</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.602.832,646</p></td>      <td rowspan="1" colspan="1"><p>501.701,387</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.602.868,769</p></td>      <td rowspan="1" colspan="1"><p>501.804,933</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.602.857,475</p></td>      <td rowspan="1" colspan="1"><p>501.834,475</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>3.535,35 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.602.785,784</td><td>501.644,890</td></tr>
+<tr><td>2</td><td>9.602.832,646</td><td>501.701,387</td></tr>
+<tr><td>3</td><td>9.602.868,769</td><td>501.804,933</td></tr>
+<tr><td>4</td><td>9.602.857,475</td><td>501.834,475</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>3.535,35 m2</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.602.719,401</p></td>      <td rowspan="1" colspan="1"><p>501.674,338</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.602.859,337</p></td>      <td rowspan="1" colspan="1"><p>502.047,106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.602.797,969</p></td>      <td rowspan="1" colspan="1"><p>501.969,135</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.602.707,704</p></td>      <td rowspan="1" colspan="1"><p>501.725,258</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>9.707,00 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.602.719,401</td><td>501.674,338</td></tr>
+<tr><td>2</td><td>9.602.859,337</td><td>502.047,106</td></tr>
+<tr><td>3</td><td>9.602.797,969</td><td>501.969,135</td></tr>
+<tr><td>4</td><td>9.602.707,704</td><td>501.725,258</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>9.707,00 m2</td></tr>
+</table>
 
 ## ANEXO 3
 
@@ -77,9 +113,27 @@ Estado: Maranhão;
 
 Áreas de Desapropriação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.450.114,422</p></td>      <td rowspan="1" colspan="1"><p>226.597,776</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.450.393,383</p></td>      <td rowspan="1" colspan="1"><p>226.950,813</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.450.356,807</p></td>      <td rowspan="1" colspan="1"><p>226.958,566</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.450.173,732</p></td>      <td rowspan="1" colspan="1"><p>226.737,698</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>13.795,94 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.450.114,422</td><td>226.597,776</td></tr>
+<tr><td>2</td><td>9.450.393,383</td><td>226.950,813</td></tr>
+<tr><td>3</td><td>9.450.356,807</td><td>226.958,566</td></tr>
+<tr><td>4</td><td>9.450.173,732</td><td>226.737,698</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>13.795,94 m2</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.450.259,677</p></td>      <td rowspan="1" colspan="1"><p>226.639,872</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.450.349,372</p></td>      <td rowspan="1" colspan="1"><p>226.753,146</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.450.342,024</p></td>      <td rowspan="1" colspan="1"><p>226.760,152</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.450.252,018</p></td>      <td rowspan="1" colspan="1"><p>226.645,824</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>309,85 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.450.259,677</td><td>226.639,872</td></tr>
+<tr><td>2</td><td>9.450.349,372</td><td>226.753,146</td></tr>
+<tr><td>3</td><td>9.450.342,024</td><td>226.760,152</td></tr>
+<tr><td>4</td><td>9.450.252,018</td><td>226.645,824</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>309,85 m2</td></tr>
+</table>
 
 ## ANEXO 4
 
@@ -93,9 +147,29 @@ Estado: Maranhão;
 
 Áreas de Desapropriação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.432.631,245</p></td>      <td rowspan="1" colspan="1"><p>193.676,610</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.432.271,904</p></td>      <td rowspan="1" colspan="1"><p>193.487,699</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.432.261,405</p></td>      <td rowspan="1" colspan="1"><p>193.470,906</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.432.512,920</p></td>      <td rowspan="1" colspan="1"><p>193.563,199</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>9.432.656,020</p></td>      <td rowspan="1" colspan="1"><p>193.651,298</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>13.729,84 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.432.631,245</td><td>193.676,610</td></tr>
+<tr><td>2</td><td>9.432.271,904</td><td>193.487,699</td></tr>
+<tr><td>3</td><td>9.432.261,405</td><td>193.470,906</td></tr>
+<tr><td>4</td><td>9.432.512,920</td><td>193.563,199</td></tr>
+<tr><td>5</td><td>9.432.656,020</td><td>193.651,298</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>13.729,84 m2</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.432.557,116</p></td>      <td rowspan="1" colspan="1"><p>193.484,417</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.432.485,969</p></td>      <td rowspan="1" colspan="1"><p>193.453,083</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.432.417,505</p></td>      <td rowspan="1" colspan="1"><p>193.428,609</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.432.414,173</p></td>      <td rowspan="1" colspan="1"><p>193.374,835</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>9.432.428,011</p></td>      <td rowspan="1" colspan="1"><p>193.354,784</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>5.650,00 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.432.557,116</td><td>193.484,417</td></tr>
+<tr><td>2</td><td>9.432.485,969</td><td>193.453,083</td></tr>
+<tr><td>3</td><td>9.432.417,505</td><td>193.428,609</td></tr>
+<tr><td>4</td><td>9.432.414,173</td><td>193.374,835</td></tr>
+<tr><td>5</td><td>9.432.428,011</td><td>193.354,784</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>5.650,00 m2</td></tr>
+</table>
 
 ## ANEXO 5
 
@@ -109,6 +183,28 @@ Estado: Maranhão;
 
 Áreas de Desapropriação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.429.884,638</p></td>      <td rowspan="1" colspan="1"><p>176.970,451</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.429.839,448</p></td>      <td rowspan="1" colspan="1"><p>177.195,083</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.429.849,417</p></td>      <td rowspan="1" colspan="1"><p>177.210,101</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.429.845,877</p></td>      <td rowspan="1" colspan="1"><p>177.236,173</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>9.429.825,192</p></td>      <td rowspan="1" colspan="1"><p>177.250,981</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>9.429.784,851</p></td>      <td rowspan="1" colspan="1"><p>177.502,615</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>9.429.728,840</p></td>      <td rowspan="1" colspan="1"><p>177.512,462</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>9.429.828,840</p></td>      <td rowspan="1" colspan="1"><p>176.846,774</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>38.314,27 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 1</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.429.884,638</td><td>176.970,451</td></tr>
+<tr><td>2</td><td>9.429.839,448</td><td>177.195,083</td></tr>
+<tr><td>3</td><td>9.429.849,417</td><td>177.210,101</td></tr>
+<tr><td>4</td><td>9.429.845,877</td><td>177.236,173</td></tr>
+<tr><td>5</td><td>9.429.825,192</td><td>177.250,981</td></tr>
+<tr><td>6</td><td>9.429.784,851</td><td>177.502,615</td></tr>
+<tr><td>7</td><td>9.429.728,840</td><td>177.512,462</td></tr>
+<tr><td>8</td><td>9.429.828,840</td><td>176.846,774</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>38.314,27 m2</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>ÁREA 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCO</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA Y (N)</p></td>      <td rowspan="1" colspan="1"><p>COORDENADA X(E)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>9.429.805,050</p></td>      <td rowspan="1" colspan="1"><p>176.884,346</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>9.429.727,704</p></td>      <td rowspan="1" colspan="1"><p>177.347,743</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>9.429.699,725</p></td>      <td rowspan="1" colspan="1"><p>177.323,461</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>9.429.746,029</p></td>      <td rowspan="1" colspan="1"><p>176.868,884</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ÁREA TOTAL A DESAPROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>21.194,55 m2</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">ÁREA 2</td></tr>
+<tr><td>MARCO</td><td>COORDENADA Y (N)</td><td>COORDENADA X(E)</td></tr>
+<tr><td>1</td><td>9.429.805,050</td><td>176.884,346</td></tr>
+<tr><td>2</td><td>9.429.727,704</td><td>177.347,743</td></tr>
+<tr><td>3</td><td>9.429.699,725</td><td>177.323,461</td></tr>
+<tr><td>4</td><td>9.429.746,029</td><td>176.868,884</td></tr>
+<tr><td colspan="2">ÁREA TOTAL A DESAPROPRIAR</td><td>21.194,55 m2</td></tr>
+</table>

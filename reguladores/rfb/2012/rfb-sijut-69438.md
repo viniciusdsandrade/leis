@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69438/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69438/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69438"
-sha256_texto: "589279aee5bfc9927886cf8f59634473b260eaf867e900ef43a5c19db02426cf"
+sha256_texto: "33402a1d8025b2beec9f4d8dc3920e36bd7ba5badaa201db36dd526b3889788a"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/RPO nº 74, de 6 de dezembro de 2012
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>54.929.021/0001-15</p>  		</td>  		<td>  			<p>ANDRADE  			AÇUCAR E ALCOOL S/A</p>  		</td>  		<td>  			<p>12915.000578/2008-06</p>  		</td>  		<td>  			<p>01/01/2013</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 54.929.021/0001-15 | ANDRADE AÇUCAR E ALCOOL S/A | 12915.000578/2008-06 | 01/01/2013 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

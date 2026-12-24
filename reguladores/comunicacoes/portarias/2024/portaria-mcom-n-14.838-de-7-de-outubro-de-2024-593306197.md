@@ -23,9 +23,16 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aurora Praes Dias Nunes</p></td>      <td rowspan="1" colspan="1"><p>7.707</p></td>      <td rowspan="1" colspan="1"><p>7.707,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Ângelo de Faria Tavares</p></td>      <td rowspan="1" colspan="1"><p>7.707</p></td>      <td rowspan="1" colspan="1"><p>7.707,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>15.414</p></td>      <td rowspan="1" colspan="1"><p>15.414,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Aurora Praes Dias Nunes | 7.707 | 7.707,00 |
+| José Ângelo de Faria Tavares | 7.707 | 7.707,00 |
+| TOTAL | 15.414 | 15.414,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aurora Praes Dias Nunes</p></td>      <td rowspan="1" colspan="1"><p>Administradora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Ângelo de Faria Tavares</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Aurora Praes Dias Nunes | Administradora |
+| José Ângelo de Faria Tavares | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

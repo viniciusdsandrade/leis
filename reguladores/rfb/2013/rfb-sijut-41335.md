@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41335/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41335/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41335"
-sha256_texto: "15a05e8bce695b79e6e5a2f3a29bbed98f8cae5b69c1d9dce45067787c4365e1"
+sha256_texto: "6cdb7efdca0ad68fbad103daeb980c1789328839e018e1d643e053c44866f02f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 103, de 22 de abril de 2013
@@ -43,4 +43,7 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.426.765/0001-50 </p>    </td>    <td>    <p>03.137.510/0001-01 </p>    </td>    <td>    <p>36.960.953/0001-49 </p>    </td>   </tr>   <tr>    <td colspan="3">    <p>37.483.666/0001-58 </p>    </td>   </tr>  </table>
+<table>
+<tr><td>01.426.765/0001-50</td><td>03.137.510/0001-01</td><td>36.960.953/0001-49</td></tr>
+<tr><td colspan="3">37.483.666/0001-58</td></tr>
+</table>

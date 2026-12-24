@@ -133,13 +133,22 @@ O \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ [Nome da Unidade Da Federação], com sede e fo
 
 1\. Número de óbitos em decorrência da violência letal contra crianças, adolescentes e jovens registrados nos últimos 12 (doze) meses na UF:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de óbitos em decorrência da violência letal contra crianças</p></td>      <td rowspan="1" colspan="1"><p>Número de óbitos em decorrência da violência letal contra adolescentes</p></td>      <td rowspan="1" colspan="1"><p>Número de óbitos em decorrência da violência letal contra jovens</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Número de óbitos em decorrência da violência letal contra crianças | Número de óbitos em decorrência da violência letal contra adolescentes | Número de óbitos em decorrência da violência letal contra jovens |
+| --- | --- | --- |
 
 Indicar a fonte que forneceu os dados acima: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 2\. Preencha a tabela abaixo relacionando as principais causas da violência letal contra crianças, adolescentes e jovens na UF e os respectivos graus de incidência:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU DE INCIDÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>CAUSAS DA VIOLÊNCIA LETAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º Lugar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º Lugar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6º Lugar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7º Lugar</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| GRAU DE INCIDÊNCIA | CAUSAS DA VIOLÊNCIA LETAL |
+| --- | --- |
+| 1º Lugar |  |
+| 2º Lugar |  |
+| 3º Lugar |  |
+| 4º Lugar |  |
+| 5º Lugar |  |
+| 6º Lugar |  |
+| 7º Lugar |  |
 
 Exemplos de causas de violência letal: violência doméstica física, violência sexual, suicídio, tráfico de drogas, homicídio, infanticídio, entre outros.
 
@@ -179,7 +188,8 @@ IV - CATEGORIA DIAMANTE:
 
 Indique na tabela abaixo qual a porcentagem da redução dos índices da violência letal contra crianças, adolescentes e jovens na UF:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓBITOS DECORRENTES</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE REDUÇÃO (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| ÓBITOS DECORRENTES | PERCENTUAL DE REDUÇÃO (%) |
+| --- | --- |
 
 Exemplos de óbitos decorrentes de violência letal: violência doméstica física, violência sexual, suicídio, tráfico de drogas, homicídio, infanticídio, entre outros.
 

@@ -63,4 +63,10 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AL</p></td><td><p>VICOSA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE VICOSA</p></td><td><p>36000212993201800</p></td><td><p>37530001</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250027</p></td></tr><tr><td><p>CE</p></td><td><p>BATURITE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE BATURITE</p></td><td><p>36000212938201800</p></td><td><p>27000009</p></td><td><p>21.210,00</p></td><td><p>21.210,00</p></td><td><p>10122201545250023</p></td></tr><tr><td><p>CE</p></td><td><p>TIANGUA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000212989201800</p></td><td><p>27000009</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250023</p></td></tr><tr><td><p>PR</p></td><td><p>CERRO AZUL</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CERRO AZUL</p></td><td><p>36000212943201800</p></td><td><p>28410011</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>10122201545250041</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4 PROPOSTAS</p></td><td></td><td><p>521.210,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | VICOSA | FUNDO MUNICIPAL DE SAUDE DE VICOSA | 36000212993201800 | 37530001 | 200.000,00 | 200.000,00 | 10122201545250027 |
+| CE | BATURITE | FUNDO MUNICIPAL DE SAUDE DE BATURITE | 36000212938201800 | 27000009 | 21.210,00 | 21.210,00 | 10122201545250023 |
+| CE | TIANGUA | FUNDO MUNICIPAL DE SAUDE | 36000212989201800 | 27000009 | 200.000,00 | 200.000,00 | 10122201545250023 |
+| PR | CERRO AZUL | FUNDO MUNICIPAL DE SAUDE DE CERRO AZUL | 36000212943201800 | 28410011 | 100.000,00 | 100.000,00 | 10122201545250041 |
+| TOTAL | 4 PROPOSTAS |  | 521.210,00 |  |  |  |  |

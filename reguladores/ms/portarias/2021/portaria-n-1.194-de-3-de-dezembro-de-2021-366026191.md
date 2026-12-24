@@ -41,9 +41,27 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 17 RJ 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Copa Star / Rede Dor São Luiz S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 06.047.087/0026-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9065946</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Figueiredo Magalhães, nº 700, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-012.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 17 RJ 16
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 17 RJ 97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Juliane Garcez Musacchio, hematologista e hemoterapeuta, CRM 675261 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Elias Hallack Atta, hematologista e hemoterapeuta, CRM 675067 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Leonardo Gomes Teixeira Leite, hematologista e hemoterapeuta, CRM 699993 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fabio Moore Nucci, hematologista, CRM 536503 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Renata Lyrio Rafael Baptista, hematologista e hemoterapeuta, CRM 759171 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Copa Star / Rede Dor São Luiz S A
+
+II - CNPJ: 06.047.087/0026-97
+
+III - CNES: 9065946
+
+IV - endereço: Rua Figueiredo Magalhães, nº 700, Bairro: Copacabana, Rio de Janeiro/RJ, CEP: 22.031-012.
+
+Nº do SNT: 1 21 17 RJ 97
+
+I - responsável técnico: Juliane Garcez Musacchio, hematologista e hemoterapeuta, CRM 675261 - RJ;
+
+II - membro: Elias Hallack Atta, hematologista e hemoterapeuta, CRM 675067 - RJ;
+
+III - membro: Leonardo Gomes Teixeira Leite, hematologista e hemoterapeuta, CRM 699993 - RJ;
+
+IV - membro: Fabio Moore Nucci, hematologista, CRM 536503 - RJ;
+
+V - membro: Renata Lyrio Rafael Baptista, hematologista e hemoterapeuta, CRM 759171 - RJ.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

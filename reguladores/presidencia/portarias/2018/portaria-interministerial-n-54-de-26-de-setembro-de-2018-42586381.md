@@ -39,4 +39,136 @@ Ministro de Estado do Meio Ambiente
 
 RELAÇÃO DOS MUNICÍPIOS DO ESTADO DO CEARÁ PERTENCENTES À REGIÃO HIDROGRÁFICA DO ATLÂNTICO NORDESTE ORIENTAL EM QUE NÃO HÁ PESCA ALTERNATIVA
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Município</p></td><td><p>UF</p></td></tr><tr><td><p>1</p></td><td><p>Abaiara</p></td><td><p>CE</p></td></tr><tr><td><p>2</p></td><td><p>Acaraú</p></td><td><p>CE</p></td></tr><tr><td><p>3</p></td><td><p>Acopiara</p></td><td><p>CE</p></td></tr><tr><td><p>4</p></td><td><p>Aiuaba</p></td><td><p>CE</p></td></tr><tr><td><p>5</p></td><td><p>Alto Santo</p></td><td><p>CE</p></td></tr><tr><td><p>6</p></td><td><p>Amontada</p></td><td><p>CE</p></td></tr><tr><td><p>7</p></td><td><p>Aquiraz</p></td><td><p>CE</p></td></tr><tr><td><p>8</p></td><td><p>Aracati</p></td><td><p>CE</p></td></tr><tr><td><p>9</p></td><td><p>Aracoiaba</p></td><td><p>CE</p></td></tr><tr><td><p>10</p></td><td><p>Araripe</p></td><td><p>CE</p></td></tr><tr><td><p>11</p></td><td><p>Arneiroz</p></td><td><p>CE</p></td></tr><tr><td><p>12</p></td><td><p>Assaré</p></td><td><p>CE</p></td></tr><tr><td><p>13</p></td><td><p>Aurora</p></td><td><p>CE</p></td></tr><tr><td><p>14</p></td><td><p>Banabuiú</p></td><td><p>CE</p></td></tr><tr><td><p>15</p></td><td><p>Barreira</p></td><td><p>CE</p></td></tr><tr><td><p>16</p></td><td><p>Barro</p></td><td><p>CE</p></td></tr><tr><td><p>17</p></td><td><p>Barroquinha</p></td><td><p>CE</p></td></tr><tr><td><p>18</p></td><td><p>Baturité</p></td><td><p>CE</p></td></tr><tr><td><p>19</p></td><td><p>Beberibe</p></td><td><p>CE</p></td></tr><tr><td><p>20</p></td><td><p>Bela Cruz</p></td><td><p>CE</p></td></tr><tr><td><p>21</p></td><td><p>Boa Viagem</p></td><td><p>CE</p></td></tr><tr><td><p>22</p></td><td><p>Camocim</p></td><td><p>CE</p></td></tr><tr><td><p>23</p></td><td><p>Campos Sales</p></td><td><p>CE</p></td></tr><tr><td><p>24</p></td><td><p>Canindé</p></td><td><p>CE</p></td></tr><tr><td><p>25</p></td><td><p>Capistrano</p></td><td><p>CE</p></td></tr><tr><td><p>26</p></td><td><p>Caridade</p></td><td><p>CE</p></td></tr><tr><td><p>27</p></td><td><p>Cariré</p></td><td><p>CE</p></td></tr><tr><td><p>28</p></td><td><p>Caririaçu</p></td><td><p>CE</p></td></tr><tr><td><p>29</p></td><td><p>Cariús</p></td><td><p>CE</p></td></tr><tr><td><p>30</p></td><td><p>Cascavel</p></td><td><p>CE</p></td></tr><tr><td><p>31</p></td><td><p>Catarina</p></td><td><p>CE</p></td></tr><tr><td><p>32</p></td><td><p>Catunda</p></td><td><p>CE</p></td></tr><tr><td><p>33</p></td><td><p>Caucaia</p></td><td><p>CE</p></td></tr><tr><td><p>34</p></td><td><p>Cedro</p></td><td><p>CE</p></td></tr><tr><td><p>35</p></td><td><p>Chaval</p></td><td><p>CE</p></td></tr><tr><td><p>36</p></td><td><p>Choró</p></td><td><p>CE</p></td></tr><tr><td><p>37</p></td><td><p>Chorozinho</p></td><td><p>CE</p></td></tr><tr><td><p>38</p></td><td><p>Coreaú</p></td><td><p>CE</p></td></tr><tr><td><p>39</p></td><td><p>Crato</p></td><td><p>CE</p></td></tr><tr><td><p>40</p></td><td><p>Cruz</p></td><td><p>CE</p></td></tr><tr><td><p>41</p></td><td><p>Deputado Irapuan Pinheiro</p></td><td><p>CE</p></td></tr><tr><td><p>42</p></td><td><p>Ererê</p></td><td><p>CE</p></td></tr><tr><td><p>43</p></td><td><p>Eusébio</p></td><td><p>CE</p></td></tr><tr><td><p>44</p></td><td><p>Farias Brito</p></td><td><p>CE</p></td></tr><tr><td><p>45</p></td><td><p>Forquilha</p></td><td><p>CE</p></td></tr><tr><td><p>46</p></td><td><p>Fortaleza</p></td><td><p>CE</p></td></tr><tr><td><p>47</p></td><td><p>Fortim</p></td><td><p>CE</p></td></tr><tr><td><p>48</p></td><td><p>Frecheirinha</p></td><td><p>CE</p></td></tr><tr><td><p>49</p></td><td><p>General Sampaio</p></td><td><p>CE</p></td></tr><tr><td><p>50</p></td><td><p>Granja</p></td><td><p>CE</p></td></tr><tr><td><p>51</p></td><td><p>Granjeiro</p></td><td><p>CE</p></td></tr><tr><td><p>52</p></td><td><p>Guaiúba</p></td><td><p>CE</p></td></tr><tr><td><p>53</p></td><td><p>Hidrolândia</p></td><td><p>CE</p></td></tr><tr><td><p>54</p></td><td><p>Horizonte</p></td><td><p>CE</p></td></tr><tr><td><p>55</p></td><td><p>Ibaretama</p></td><td><p>CE</p></td></tr><tr><td><p>56</p></td><td><p>Ibiapina</p></td><td><p>CE</p></td></tr><tr><td><p>57</p></td><td><p>Ibicuitinga</p></td><td><p>CE</p></td></tr><tr><td><p>58</p></td><td><p>Icapuí</p></td><td><p>CE</p></td></tr><tr><td><p>59</p></td><td><p>Icó</p></td><td><p>CE</p></td></tr><tr><td><p>60</p></td><td><p>Iguatu</p></td><td><p>CE</p></td></tr><tr><td><p>61</p></td><td><p>Independência</p></td><td><p>CE</p></td></tr><tr><td><p>62</p></td><td><p>Ipaporanga</p></td><td><p>CE</p></td></tr><tr><td><p>63</p></td><td><p>Ipu</p></td><td><p>CE</p></td></tr><tr><td><p>64</p></td><td><p>Iracema</p></td><td><p>CE</p></td></tr><tr><td><p>65</p></td><td><p>Irauçuba</p></td><td><p>CE</p></td></tr><tr><td><p>66</p></td><td><p>Itaiçaba</p></td><td><p>CE</p></td></tr><tr><td><p>67</p></td><td><p>Itaitinga</p></td><td><p>CE</p></td></tr><tr><td><p>68</p></td><td><p>Itapagé</p></td><td><p>CE</p></td></tr><tr><td><p>69</p></td><td><p>Itapipoca</p></td><td><p>CE</p></td></tr><tr><td><p>70</p></td><td><p>Itapiúna</p></td><td><p>CE</p></td></tr><tr><td><p>71</p></td><td><p>Itarema</p></td><td><p>CE</p></td></tr><tr><td><p>72</p></td><td><p>Itatira</p></td><td><p>CE</p></td></tr><tr><td><p>73</p></td><td><p>Jaguaretama</p></td><td><p>CE</p></td></tr><tr><td><p>74</p></td><td><p>Jaguaribara</p></td><td><p>CE</p></td></tr><tr><td><p>75</p></td><td><p>Jaguaribe</p></td><td><p>CE</p></td></tr><tr><td><p>76</p></td><td><p>Jijoca de Jericoacoara</p></td><td><p>CE</p></td></tr><tr><td><p>77</p></td><td><p>Juazeiro do Norte</p></td><td><p>CE</p></td></tr><tr><td><p>78</p></td><td><p>Jucás</p></td><td><p>CE</p></td></tr><tr><td><p>79</p></td><td><p>Lavras da Mangabeira</p></td><td><p>CE</p></td></tr><tr><td><p>80</p></td><td><p>Limoeiro do Norte</p></td><td><p>CE</p></td></tr><tr><td><p>81</p></td><td><p>Madalena</p></td><td><p>CE</p></td></tr><tr><td><p>82</p></td><td><p>Maracanaú</p></td><td><p>CE</p></td></tr><tr><td><p>83</p></td><td><p>Maranguape</p></td><td><p>CE</p></td></tr><tr><td><p>84</p></td><td><p>Marco</p></td><td><p>CE</p></td></tr><tr><td><p>85</p></td><td><p>Massapê</p></td><td><p>CE</p></td></tr><tr><td><p>86</p></td><td><p>Milagres</p></td><td><p>CE</p></td></tr><tr><td><p>87</p></td><td><p>Miraíma</p></td><td><p>CE</p></td></tr><tr><td><p>88</p></td><td><p>Morada Nova</p></td><td><p>CE</p></td></tr><tr><td><p>89</p></td><td><p>Moraújo</p></td><td><p>CE</p></td></tr><tr><td><p>90</p></td><td><p>Mucambo</p></td><td><p>CE</p></td></tr><tr><td><p>91</p></td><td><p>Nova Russas</p></td><td><p>CE</p></td></tr><tr><td><p>92</p></td><td><p>Ocara</p></td><td><p>CE</p></td></tr><tr><td><p>93</p></td><td><p>Orós</p></td><td><p>CE</p></td></tr><tr><td><p>94</p></td><td><p>Pacajus</p></td><td><p>CE</p></td></tr><tr><td><p>95</p></td><td><p>Pacatuba</p></td><td><p>CE</p></td></tr><tr><td><p>96</p></td><td><p>Palmácia</p></td><td><p>CE</p></td></tr><tr><td><p>97</p></td><td><p>Paracuru</p></td><td><p>CE</p></td></tr><tr><td><p>98</p></td><td><p>Paraipaba</p></td><td><p>CE</p></td></tr><tr><td><p>99</p></td><td><p>Parambu</p></td><td><p>CE</p></td></tr><tr><td><p>100</p></td><td><p>Paramoti</p></td><td><p>CE</p></td></tr><tr><td><p>101</p></td><td><p>Pedra Branca</p></td><td><p>CE</p></td></tr><tr><td><p>102</p></td><td><p>Pentecoste</p></td><td><p>CE</p></td></tr><tr><td><p>103</p></td><td><p>Pindoretama</p></td><td><p>CE</p></td></tr><tr><td><p>104</p></td><td><p>Piquet Carneiro</p></td><td><p>CE</p></td></tr><tr><td><p>105</p></td><td><p>Pires Ferreira</p></td><td><p>CE</p></td></tr><tr><td><p>106</p></td><td><p>Potiretama</p></td><td><p>CE</p></td></tr><tr><td><p>107</p></td><td><p>Quiterianópolis</p></td><td><p>CE</p></td></tr><tr><td><p>108</p></td><td><p>Quixadá</p></td><td><p>CE</p></td></tr><tr><td><p>109</p></td><td><p>Quixelô</p></td><td><p>CE</p></td></tr><tr><td><p>110</p></td><td><p>Quixeramobim</p></td><td><p>CE</p></td></tr><tr><td><p>111</p></td><td><p>Redenção</p></td><td><p>CE</p></td></tr><tr><td><p>112</p></td><td><p>Russas</p></td><td><p>CE</p></td></tr><tr><td><p>113</p></td><td><p>Saboeiro</p></td><td><p>CE</p></td></tr><tr><td><p>114</p></td><td><p>Santana do Acaraú</p></td><td><p>CE</p></td></tr><tr><td><p>115</p></td><td><p>Santa Quitéria</p></td><td><p>CE</p></td></tr><tr><td><p>116</p></td><td><p>São Gonçalo do Amarante</p></td><td><p>CE</p></td></tr><tr><td><p>117</p></td><td><p>São Luís do Curu</p></td><td><p>CE</p></td></tr><tr><td><p>118</p></td><td><p>Senador Pompeu</p></td><td><p>CE</p></td></tr><tr><td><p>119</p></td><td><p>Senador Sá</p></td><td><p>CE</p></td></tr><tr><td><p>120</p></td><td><p>Sobral</p></td><td><p>CE</p></td></tr><tr><td><p>121</p></td><td><p>Solonópole</p></td><td><p>CE</p></td></tr><tr><td><p>122</p></td><td><p>Tamboril</p></td><td><p>CE</p></td></tr><tr><td><p>123</p></td><td><p>Tarrafas</p></td><td><p>CE</p></td></tr><tr><td><p>124</p></td><td><p>Tauá</p></td><td><p>CE</p></td></tr><tr><td><p>125</p></td><td><p>Tejuçuoca</p></td><td><p>CE</p></td></tr><tr><td><p>126</p></td><td><p>Trairi</p></td><td><p>CE</p></td></tr><tr><td><p>127</p></td><td><p>Umirim</p></td><td><p>CE</p></td></tr><tr><td><p>128</p></td><td><p>Uruburetama</p></td><td><p>CE</p></td></tr><tr><td><p>129</p></td><td><p>Uruoca</p></td><td><p>CE</p></td></tr><tr><td><p>130</p></td><td><p>Varjota</p></td><td><p>CE</p></td></tr><tr><td><p>131</p></td><td><p>Várzea Alegre</p></td><td><p>CE</p></td></tr></table>
+| Nº | Município | UF |
+| --- | --- | --- |
+| 1 | Abaiara | CE |
+| 2 | Acaraú | CE |
+| 3 | Acopiara | CE |
+| 4 | Aiuaba | CE |
+| 5 | Alto Santo | CE |
+| 6 | Amontada | CE |
+| 7 | Aquiraz | CE |
+| 8 | Aracati | CE |
+| 9 | Aracoiaba | CE |
+| 10 | Araripe | CE |
+| 11 | Arneiroz | CE |
+| 12 | Assaré | CE |
+| 13 | Aurora | CE |
+| 14 | Banabuiú | CE |
+| 15 | Barreira | CE |
+| 16 | Barro | CE |
+| 17 | Barroquinha | CE |
+| 18 | Baturité | CE |
+| 19 | Beberibe | CE |
+| 20 | Bela Cruz | CE |
+| 21 | Boa Viagem | CE |
+| 22 | Camocim | CE |
+| 23 | Campos Sales | CE |
+| 24 | Canindé | CE |
+| 25 | Capistrano | CE |
+| 26 | Caridade | CE |
+| 27 | Cariré | CE |
+| 28 | Caririaçu | CE |
+| 29 | Cariús | CE |
+| 30 | Cascavel | CE |
+| 31 | Catarina | CE |
+| 32 | Catunda | CE |
+| 33 | Caucaia | CE |
+| 34 | Cedro | CE |
+| 35 | Chaval | CE |
+| 36 | Choró | CE |
+| 37 | Chorozinho | CE |
+| 38 | Coreaú | CE |
+| 39 | Crato | CE |
+| 40 | Cruz | CE |
+| 41 | Deputado Irapuan Pinheiro | CE |
+| 42 | Ererê | CE |
+| 43 | Eusébio | CE |
+| 44 | Farias Brito | CE |
+| 45 | Forquilha | CE |
+| 46 | Fortaleza | CE |
+| 47 | Fortim | CE |
+| 48 | Frecheirinha | CE |
+| 49 | General Sampaio | CE |
+| 50 | Granja | CE |
+| 51 | Granjeiro | CE |
+| 52 | Guaiúba | CE |
+| 53 | Hidrolândia | CE |
+| 54 | Horizonte | CE |
+| 55 | Ibaretama | CE |
+| 56 | Ibiapina | CE |
+| 57 | Ibicuitinga | CE |
+| 58 | Icapuí | CE |
+| 59 | Icó | CE |
+| 60 | Iguatu | CE |
+| 61 | Independência | CE |
+| 62 | Ipaporanga | CE |
+| 63 | Ipu | CE |
+| 64 | Iracema | CE |
+| 65 | Irauçuba | CE |
+| 66 | Itaiçaba | CE |
+| 67 | Itaitinga | CE |
+| 68 | Itapagé | CE |
+| 69 | Itapipoca | CE |
+| 70 | Itapiúna | CE |
+| 71 | Itarema | CE |
+| 72 | Itatira | CE |
+| 73 | Jaguaretama | CE |
+| 74 | Jaguaribara | CE |
+| 75 | Jaguaribe | CE |
+| 76 | Jijoca de Jericoacoara | CE |
+| 77 | Juazeiro do Norte | CE |
+| 78 | Jucás | CE |
+| 79 | Lavras da Mangabeira | CE |
+| 80 | Limoeiro do Norte | CE |
+| 81 | Madalena | CE |
+| 82 | Maracanaú | CE |
+| 83 | Maranguape | CE |
+| 84 | Marco | CE |
+| 85 | Massapê | CE |
+| 86 | Milagres | CE |
+| 87 | Miraíma | CE |
+| 88 | Morada Nova | CE |
+| 89 | Moraújo | CE |
+| 90 | Mucambo | CE |
+| 91 | Nova Russas | CE |
+| 92 | Ocara | CE |
+| 93 | Orós | CE |
+| 94 | Pacajus | CE |
+| 95 | Pacatuba | CE |
+| 96 | Palmácia | CE |
+| 97 | Paracuru | CE |
+| 98 | Paraipaba | CE |
+| 99 | Parambu | CE |
+| 100 | Paramoti | CE |
+| 101 | Pedra Branca | CE |
+| 102 | Pentecoste | CE |
+| 103 | Pindoretama | CE |
+| 104 | Piquet Carneiro | CE |
+| 105 | Pires Ferreira | CE |
+| 106 | Potiretama | CE |
+| 107 | Quiterianópolis | CE |
+| 108 | Quixadá | CE |
+| 109 | Quixelô | CE |
+| 110 | Quixeramobim | CE |
+| 111 | Redenção | CE |
+| 112 | Russas | CE |
+| 113 | Saboeiro | CE |
+| 114 | Santana do Acaraú | CE |
+| 115 | Santa Quitéria | CE |
+| 116 | São Gonçalo do Amarante | CE |
+| 117 | São Luís do Curu | CE |
+| 118 | Senador Pompeu | CE |
+| 119 | Senador Sá | CE |
+| 120 | Sobral | CE |
+| 121 | Solonópole | CE |
+| 122 | Tamboril | CE |
+| 123 | Tarrafas | CE |
+| 124 | Tauá | CE |
+| 125 | Tejuçuoca | CE |
+| 126 | Trairi | CE |
+| 127 | Umirim | CE |
+| 128 | Uruburetama | CE |
+| 129 | Uruoca | CE |
+| 130 | Varjota | CE |
+| 131 | Várzea Alegre | CE |

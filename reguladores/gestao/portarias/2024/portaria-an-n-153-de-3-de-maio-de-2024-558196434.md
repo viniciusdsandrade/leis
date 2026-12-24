@@ -31,7 +31,12 @@ I - Ter, no mínimo, dois e no máximo, três caracteres alfabéticos.
 
 II - Os caracteres serão apostos antes da codificação numérica dos instrumentos de gestão de documentos e deverão observar o seguinte formato:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>XYZ.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subclasse</p></td>      <td rowspan="1" colspan="1"><p>XYZ.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>XYZ.112</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subgrupos</p></td>      <td rowspan="1" colspan="1"><p>XYZ.112.1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>XYZ.112.11</p></td>     </tr>    </tbody>   </table>
+| Classe | XYZ.100 |
+| --- | --- |
+| Subclasse | XYZ.110 |
+| Grupo | XYZ.112 |
+| Subgrupos | XYZ.112.1 |
+|  | XYZ.112.11 |
 
 **Art. 2º** O disposto nesta portaria alcançará a todos os instrumentos de gestão de documentos relativos às atividades-fim a serem aprovados pelo Arquivo Nacional.
 
@@ -45,4 +50,53 @@ JEAN MARCEL CAUM CAMOLEZE
 
 CARACTERES ALFABÉTICOS PARA IDENTIFICAR OS INSTRUMENTOS DE GESTÃO DE DOCUMENTOS RELATIVOS ÀS ATIVIDADES-FIM QUE JÁ FORAM APROVADOS PELO ARQUIVO NACIONAL.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumentos de gestão de documentos aprovados</p></td>      <td rowspan="1" colspan="1"><p>Caracteres alfabéticos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Advocacia Geral da União</p></td>      <td rowspan="1" colspan="1"><p>AGU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência Brasileira de Inteligência</p></td>      <td rowspan="1" colspan="1"><p>ABI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência Nacional da Aviação Civil</p></td>      <td rowspan="1" colspan="1"><p>AAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência Nacional de Águas</p></td>      <td rowspan="1" colspan="1"><p>ANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência Nacional de Energia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>AEE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência Nacional de Telecomunicações</p></td>      <td rowspan="1" colspan="1"><p>ANT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência Nacional de Transportes Terrestres</p></td>      <td rowspan="1" colspan="1"><p>ATT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agência Nacional de Vigilância Sanitária</p></td>      <td rowspan="1" colspan="1"><p>AVS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arquivo Nacional</p></td>      <td rowspan="1" colspan="1"><p>ANB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autoridade Pública Olímpica</p></td>      <td rowspan="1" colspan="1"><p>APO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco Central do Brasil</p></td>      <td rowspan="1" colspan="1"><p>BCB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco da Amazônia</p></td>      <td rowspan="1" colspan="1"><p>BAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco do Nordeste do Brasil</p></td>      <td rowspan="1" colspan="1"><p>BNB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco Nacional de Desenvolvimento Econômico Social</p></td>      <td rowspan="1" colspan="1"><p>DES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td>      <td rowspan="1" colspan="1"><p>CEF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Casa da Moeda do Brasil</p></td>      <td rowspan="1" colspan="1"><p>CMB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Comissão de Valores Mobiliários</p></td>      <td rowspan="1" colspan="1"><p>CVM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselho Nacional de Desenvolvimento Científico e Tecnológico</p></td>      <td rowspan="1" colspan="1"><p>DCT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselhos de Fiscalização Profissional</p></td>      <td rowspan="1" colspan="1"><p>CFP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Controladoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>CGU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento de Polícia Rodoviária Federal</p></td>      <td rowspan="1" colspan="1"><p>PRF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento Nacional de Infraestrutura de Transportes</p></td>      <td rowspan="1" colspan="1"><p>DIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa Brasileira de Correios e Telégrafos</p></td>      <td rowspan="1" colspan="1"><p>ECT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa Brasileira de Infraestrutura Aeroportuária</p></td>      <td rowspan="1" colspan="1"><p>EIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa de Pesquisa Energética</p></td>      <td rowspan="1" colspan="1"><p>EPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa de Portos do Brasil S.A.</p></td>      <td rowspan="1" colspan="1"><p>EPB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empresa Gestora de Ativos</p></td>      <td rowspan="1" colspan="1"><p>EGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Escola de Administração Fazendária</p></td>      <td rowspan="1" colspan="1"><p>EAF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Casa de Rui Barbosa</p></td>      <td rowspan="1" colspan="1"><p>CRB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Nacional de Saúde</p></td>      <td rowspan="1" colspan="1"><p>FNS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Nacional do Índio</p></td>      <td rowspan="1" colspan="1"><p>FNI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Oswaldo Cruz</p></td>      <td rowspan="1" colspan="1"><p>FOC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundo Nacional de Desenvolvimento da Educação</p></td>      <td rowspan="1" colspan="1"><p>FDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituições Federais de Ensino Superior</p></td>      <td rowspan="1" colspan="1"><p>IFE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto Brasileiro de Museus</p></td>      <td rowspan="1" colspan="1"><p>IBM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituto Nacional do Seguro Social</p></td>      <td rowspan="1" colspan="1"><p>ISS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Ciência, Tecnologia e Inovações</p><p>Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>CTI</p><p>DEF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Fazenda</p></td>      <td rowspan="1" colspan="1"><p>FAZ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>JSP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Mulher, Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>MFD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>SAU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>MAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério do Planejamento, Desenvolvimento e Gestão</p></td>      <td rowspan="1" colspan="1"><p>PDG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Museu de Astronomia e Ciências Afins</p></td>      <td rowspan="1" colspan="1"><p>AST</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portos Públicos Federais</p></td>      <td rowspan="1" colspan="1"><p>PPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Procuradoria-Geral da Fazenda Nacional</p></td>      <td rowspan="1" colspan="1"><p>PGF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria da Receita Federal do Brasil</p></td>      <td rowspan="1" colspan="1"><p>RFB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Superintendência de Seguros Privados</p></td>      <td rowspan="1" colspan="1"><p>SSP</p></td>     </tr>    </tbody>   </table>
+| Instrumentos de gestão de documentos aprovados | Caracteres alfabéticos |
+| --- | --- |
+| Advocacia Geral da União | AGU |
+| Agência Brasileira de Inteligência | ABI |
+| Agência Nacional da Aviação Civil | AAC |
+| Agência Nacional de Águas | ANA |
+| Agência Nacional de Energia Elétrica | AEE |
+| Agência Nacional de Telecomunicações | ANT |
+| Agência Nacional de Transportes Terrestres | ATT |
+| Agência Nacional de Vigilância Sanitária | AVS |
+| Arquivo Nacional | ANB |
+| Autoridade Pública Olímpica | APO |
+| Banco Central do Brasil | BCB |
+| Banco da Amazônia | BAM |
+| Banco do Nordeste do Brasil | BNB |
+| Banco Nacional de Desenvolvimento Econômico Social | DES |
+| Caixa Econômica Federal | CEF |
+| Casa da Moeda do Brasil | CMB |
+| Comissão de Valores Mobiliários | CVM |
+| Conselho Nacional de Desenvolvimento Científico e Tecnológico | DCT |
+| Conselhos de Fiscalização Profissional | CFP |
+| Controladoria-Geral da União | CGU |
+| Departamento de Polícia Rodoviária Federal | PRF |
+| Departamento Nacional de Infraestrutura de Transportes | DIT |
+| Empresa Brasileira de Correios e Telégrafos | ECT |
+| Empresa Brasileira de Infraestrutura Aeroportuária | EIA |
+| Empresa de Pesquisa Energética | EPE |
+| Empresa de Portos do Brasil S.A. | EPB |
+| Empresa Gestora de Ativos | EGA |
+| Escola de Administração Fazendária | EAF |
+| Fundação Casa de Rui Barbosa | CRB |
+| Fundação Nacional de Saúde | FNS |
+| Fundação Nacional do Índio | FNI |
+| Fundação Oswaldo Cruz | FOC |
+| Fundo Nacional de Desenvolvimento da Educação | FDE |
+| Instituições Federais de Ensino Superior | IFE |
+| Instituto Brasileiro de Museus | IBM |
+| Instituto Nacional do Seguro Social | ISS |
+| Ministério da Ciência, Tecnologia e Inovações<br>Ministério da Defesa | CTI<br>DEF |
+| Ministério da Fazenda | FAZ |
+| Ministério da Justiça e Segurança Pública | JSP |
+| Ministério da Mulher, Família e dos Direitos Humanos | MFD |
+| Ministério da Saúde | SAU |
+| Ministério do Meio Ambiente | MAM |
+| Ministério do Planejamento, Desenvolvimento e Gestão | PDG |
+| Museu de Astronomia e Ciências Afins | AST |
+| Portos Públicos Federais | PPF |
+| Procuradoria-Geral da Fazenda Nacional | PGF |
+| Secretaria da Receita Federal do Brasil | RFB |
+| Superintendência de Seguros Privados | SSP |

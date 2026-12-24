@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>GO</p></td><td><p>Ceres</p></td><td><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td><td><p>105</p></td><td><p>28/05/2020</p></td><td><p>59051.008946/2020-13</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| GO | Ceres | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 105 | 28/05/2020 | 59051.008946/2020-13 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,14 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 Art 1º Negar, por maioria na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.012810/2021-57</p></td>      <td rowspan="1" colspan="1"><p>Claudino Costella</p></td>      <td rowspan="1" colspan="1"><p>20201000042</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.012758/2021-39</p></td>      <td rowspan="1" colspan="1"><p>Gilmar Martins</p></td>      <td rowspan="1" colspan="1"><p>20201570128</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.012848/2021-20</p></td>      <td rowspan="1" colspan="1"><p>Leonilde Maria Cappellari</p></td>      <td rowspan="1" colspan="1"><p>20201312668</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.012682/2021-41</p></td>      <td rowspan="1" colspan="1"><p>Marcia Eliane Dallek</p></td>      <td rowspan="1" colspan="1"><p>20201548245</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>21066.012878/2021-36</p></td>      <td rowspan="1" colspan="1"><p>Nilson Reichert</p></td>      <td rowspan="1" colspan="1"><p>20201303183</p></td>      <td rowspan="1" colspan="1"><p>Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>21066.012768/2021-74</p></td>      <td rowspan="1" colspan="1"><p>Rafael Magalhaes Zambon</p></td>      <td rowspan="1" colspan="1"><p>20210131731</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.012810/2021-57 | Claudino Costella | 20201000042 | Mais |
+| 2 | 21066.012758/2021-39 | Gilmar Martins | 20201570128 | Mais |
+| 3 | 21066.012848/2021-20 | Leonilde Maria Cappellari | 20201312668 | Mais |
+| 4 | 21066.012682/2021-41 | Marcia Eliane Dallek | 20201548245 | Mais |
+| 5 | 21066.012878/2021-36 | Nilson Reichert | 20201303183 | Tradicional |
+| 6 | 21066.012768/2021-74 | Rafael Magalhaes Zambon | 20210131731 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

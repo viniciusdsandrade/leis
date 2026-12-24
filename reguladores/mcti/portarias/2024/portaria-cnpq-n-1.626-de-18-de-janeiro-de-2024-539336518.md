@@ -23,7 +23,17 @@ O Presidente do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO 
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Martha Monica Muñoz</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Yale University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Madeline Moon Hanscom</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Cornell University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jeffrey Robert Miles</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Cornell University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Shubham Sharma</p></td>      <td rowspan="1" colspan="1"><p>Índia</p></td>      <td rowspan="1" colspan="1"><p>Yale University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arata Honda</p></td>      <td rowspan="1" colspan="1"><p>Japão</p></td>      <td rowspan="1" colspan="1"><p>Yale University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nathalie Marie Alomar</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Yale University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Henry Camarillo</p></td>      <td rowspan="1" colspan="1"><p>Estados Unidos</p></td>      <td rowspan="1" colspan="1"><p>Yale University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saúl Filemon Domínguez Guerrero</p></td>      <td rowspan="1" colspan="1"><p>México</p></td>      <td rowspan="1" colspan="1"><p>Yale University</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabela Elisa Hernández Rodriguez</p></td>      <td rowspan="1" colspan="1"><p>República Dominicana</p></td>      <td rowspan="1" colspan="1"><p>Yale University</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Martha Monica Muñoz | Estados Unidos | Yale University |
+| Madeline Moon Hanscom | Estados Unidos | Cornell University |
+| Jeffrey Robert Miles | Estados Unidos | Cornell University |
+| Shubham Sharma | Índia | Yale University |
+| Arata Honda | Japão | Yale University |
+| Nathalie Marie Alomar | Estados Unidos | Yale University |
+| Henry Camarillo | Estados Unidos | Yale University |
+| Saúl Filemon Domínguez Guerrero | México | Yale University |
+| Isabela Elisa Hernández Rodriguez | República Dominicana | Yale University |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para a Área de Relevante Interesse Ecológico do Projeto de Dinâmica Biológica de Fragmentos Florestais - ARIE-PDBFF, no município de Manaus, AM, nas coordenadas geográficas 2°,418651 S / 59°,844793 W, com autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO Nº 89933-1.
 

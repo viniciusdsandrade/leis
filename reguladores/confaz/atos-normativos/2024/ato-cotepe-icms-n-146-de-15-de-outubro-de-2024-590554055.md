@@ -27,7 +27,9 @@ O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Polític
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11.1.</p></td>      <td rowspan="1" colspan="1"><p>SubGT Recepção e Tratamento de dados da Marinha do Brasil</p></td>      <td rowspan="1" colspan="1"><p>Debater, promover estudos, propor normas e trocar experiências sobre recepção e tratamento dos dados com a Marinha do Brasil com a participação de seus representantes, Ministério da Fazenda, Procuradoria-Geral da Fazenda Nacional - PGFN - e Fundação Instituto de Pesquisas Econômicas - FIPE.</p></td>     </tr>    </tbody>   </table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 11.1. | SubGT Recepção e Tratamento de dados da Marinha do Brasil | Debater, promover estudos, propor normas e trocar experiências sobre recepção e tratamento dos dados com a Marinha do Brasil com a participação de seus representantes, Ministério da Fazenda, Procuradoria-Geral da Fazenda Nacional - PGFN - e Fundação Instituto de Pesquisas Econômicas - FIPE. |
 
 ".
 

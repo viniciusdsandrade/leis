@@ -35,4 +35,18 @@ CÂMARA DOS DEPUTADOS
 
 CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2020
 
-<table><tr><td></td><td><p>R$1,00</p></td></tr><tr><td><p>MÊS</p></td><td><p>OUTRAS DESPESAS CORRENTES E INVESTIMENTOS</p></td></tr><tr><td><p>Janeiro</p></td><td><p>102.862.000,00</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>205.724.000,00</p></td></tr><tr><td><p>Até março</p></td><td><p>308.586.000,00</p></td></tr><tr><td><p>Até abril</p></td><td><p>410.395.000,00</p></td></tr><tr><td><p>Até maio</p></td><td><p>512.204.000,00</p></td></tr><tr><td><p>Até junho</p></td><td><p>614.013.000,00</p></td></tr><tr><td><p>Até julho</p></td><td><p>715.822.000,00</p></td></tr><tr><td><p>Até agosto</p></td><td><p>817.631.000,00</p></td></tr><tr><td><p>Até setembro</p></td><td><p>919.440.000,00</p></td></tr><tr><td><p>Até outubro</p></td><td><p>1.021.249.000,00</p></td></tr><tr><td><p>Até novembro</p></td><td><p>1.123.058.000,00</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>1.224.869.394,00</p></td></tr></table>
+|  | R$1,00 |
+| --- | --- |
+| MÊS | OUTRAS DESPESAS CORRENTES E INVESTIMENTOS |
+| Janeiro | 102.862.000,00 |
+| Até fevereiro | 205.724.000,00 |
+| Até março | 308.586.000,00 |
+| Até abril | 410.395.000,00 |
+| Até maio | 512.204.000,00 |
+| Até junho | 614.013.000,00 |
+| Até julho | 715.822.000,00 |
+| Até agosto | 817.631.000,00 |
+| Até setembro | 919.440.000,00 |
+| Até outubro | 1.021.249.000,00 |
+| Até novembro | 1.123.058.000,00 |
+| Até dezembro | 1.224.869.394,00 |

@@ -165,8 +165,45 @@ CAMILO SOBREIRA DE SANTANA
 
 QUADRO I - Áreas relativas ao grau de Bacharel
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Área de Avaliação do Enade</p></td>      <td rowspan="1" colspan="2"><p>Rótulo da Cine Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agronomia</p></td>      <td rowspan="1" colspan="1"><p>0811A04</p></td>      <td rowspan="1" colspan="1"><p>Agronomia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arquitetura e Urbanismo</p></td>      <td rowspan="1" colspan="1"><p>0731A02</p></td>      <td rowspan="1" colspan="1"><p>Arquitetura e Urbanismo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biomedicina</p></td>      <td rowspan="1" colspan="1"><p>0914B01</p></td>      <td rowspan="1" colspan="1"><p>Biomedicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enfermagem</p></td>      <td rowspan="1" colspan="1"><p>0913E01</p></td>      <td rowspan="1" colspan="1"><p>Enfermagem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Ambiental</p></td>      <td rowspan="1" colspan="1"><p>0712E01</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Ambiental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>0712E02</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Ambiental e Sanitária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Civil</p></td>      <td rowspan="1" colspan="1"><p>0732E01</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Civil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia de Alimentos</p></td>      <td rowspan="1" colspan="1"><p>0721E01</p></td>      <td rowspan="1" colspan="1"><p>Engenharia de Alimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia de Computação I</p></td>      <td rowspan="1" colspan="1"><p>0714E04</p></td>      <td rowspan="1" colspan="1"><p>Engenharia de Computação (DCN Engenharia)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia de Controle e Automação</p></td>      <td rowspan="1" colspan="1"><p>0714E05</p></td>      <td rowspan="1" colspan="1"><p>Engenharia de Controle e Automação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia de Produção</p></td>      <td rowspan="1" colspan="1"><p>0725E02</p></td>      <td rowspan="1" colspan="1"><p>Engenharia de Produção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Elétrica</p></td>      <td rowspan="1" colspan="1"><p>0713E05</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Elétrica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Florestal</p></td>      <td rowspan="1" colspan="1"><p>0821E01</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Florestal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Mecânica</p></td>      <td rowspan="1" colspan="1"><p>0715E02</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Mecânica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Engenharia Química</p></td>      <td rowspan="1" colspan="1"><p>0711E05</p></td>      <td rowspan="1" colspan="1"><p>Engenharia Química</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Farmácia</p></td>      <td rowspan="1" colspan="1"><p>0916F01</p></td>      <td rowspan="1" colspan="1"><p>Farmácia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fisioterapia</p></td>      <td rowspan="1" colspan="1"><p>0915F01</p></td>      <td rowspan="1" colspan="1"><p>Fisioterapia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fonoaudiologia</p></td>      <td rowspan="1" colspan="1"><p>0915F02</p></td>      <td rowspan="1" colspan="1"><p>Fonoaudiologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Medicina</p></td>      <td rowspan="1" colspan="1"><p>0912M01</p></td>      <td rowspan="1" colspan="1"><p>Medicina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Medicina Veterinária</p></td>      <td rowspan="1" colspan="1"><p>0841M01</p></td>      <td rowspan="1" colspan="1"><p>Medicina Veterinária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nutrição</p></td>      <td rowspan="1" colspan="1"><p>0915N01</p></td>      <td rowspan="1" colspan="1"><p>Nutrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Odontologia</p></td>      <td rowspan="1" colspan="1"><p>0911O01</p></td>      <td rowspan="1" colspan="1"><p>Odontologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Zootecnia</p></td>      <td rowspan="1" colspan="1"><p>0811Z01</p></td>      <td rowspan="1" colspan="1"><p>Zootecnia</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Área de Avaliação do Enade</td><td colspan="2">Rótulo da Cine Brasil</td></tr>
+<tr><td></td><td>Código</td><td>Nome</td></tr>
+<tr><td>Agronomia</td><td>0811A04</td><td>Agronomia</td></tr>
+<tr><td>Arquitetura e Urbanismo</td><td>0731A02</td><td>Arquitetura e Urbanismo</td></tr>
+<tr><td>Biomedicina</td><td>0914B01</td><td>Biomedicina</td></tr>
+<tr><td>Enfermagem</td><td>0913E01</td><td>Enfermagem</td></tr>
+<tr><td>Engenharia Ambiental</td><td>0712E01</td><td>Engenharia Ambiental</td></tr>
+<tr><td></td><td>0712E02</td><td>Engenharia Ambiental e Sanitária</td></tr>
+<tr><td>Engenharia Civil</td><td>0732E01</td><td>Engenharia Civil</td></tr>
+<tr><td>Engenharia de Alimentos</td><td>0721E01</td><td>Engenharia de Alimentos</td></tr>
+<tr><td>Engenharia de Computação I</td><td>0714E04</td><td>Engenharia de Computação (DCN Engenharia)</td></tr>
+<tr><td>Engenharia de Controle e Automação</td><td>0714E05</td><td>Engenharia de Controle e Automação</td></tr>
+<tr><td>Engenharia de Produção</td><td>0725E02</td><td>Engenharia de Produção</td></tr>
+<tr><td>Engenharia Elétrica</td><td>0713E05</td><td>Engenharia Elétrica</td></tr>
+<tr><td>Engenharia Florestal</td><td>0821E01</td><td>Engenharia Florestal</td></tr>
+<tr><td>Engenharia Mecânica</td><td>0715E02</td><td>Engenharia Mecânica</td></tr>
+<tr><td>Engenharia Química</td><td>0711E05</td><td>Engenharia Química</td></tr>
+<tr><td>Farmácia</td><td>0916F01</td><td>Farmácia</td></tr>
+<tr><td>Fisioterapia</td><td>0915F01</td><td>Fisioterapia</td></tr>
+<tr><td>Fonoaudiologia</td><td>0915F02</td><td>Fonoaudiologia</td></tr>
+<tr><td>Medicina</td><td>0912M01</td><td>Medicina</td></tr>
+<tr><td>Medicina Veterinária</td><td>0841M01</td><td>Medicina Veterinária</td></tr>
+<tr><td>Nutrição</td><td>0915N01</td><td>Nutrição</td></tr>
+<tr><td>Odontologia</td><td>0911O01</td><td>Odontologia</td></tr>
+<tr><td>Zootecnia</td><td>0811Z01</td><td>Zootecnia</td></tr>
+</table>
 
 QUADRO II- Áreas relativas ao grau de Tecnólogo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Área de Avaliação do Enade</p></td>      <td rowspan="1" colspan="2"><p>Rótulo Cine Brasil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agronegócio</p></td>      <td rowspan="1" colspan="1"><p>0811A03</p></td>      <td rowspan="1" colspan="1"><p>Agronegócio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estética e Cosmética</p></td>      <td rowspan="1" colspan="1"><p>1012E01</p></td>      <td rowspan="1" colspan="1"><p>Estética e Cosmética</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão Ambiental</p></td>      <td rowspan="1" colspan="1"><p>0712G01</p></td>      <td rowspan="1" colspan="1"><p>Gestão Ambiental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>0413G11</p></td>      <td rowspan="1" colspan="1"><p>Gestão Hospitalar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Radiologia</p></td>      <td rowspan="1" colspan="1"><p>0914R01</p></td>      <td rowspan="1" colspan="1"><p>Radiologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segurança no Trabalho</p></td>      <td rowspan="1" colspan="1"><p>1022S01</p></td>      <td rowspan="1" colspan="1"><p>Segurança no Trabalho</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Área de Avaliação do Enade</td><td colspan="2">Rótulo Cine Brasil</td></tr>
+<tr><td></td><td>Código</td><td>Nome</td></tr>
+<tr><td>Agronegócio</td><td>0811A03</td><td>Agronegócio</td></tr>
+<tr><td>Estética e Cosmética</td><td>1012E01</td><td>Estética e Cosmética</td></tr>
+<tr><td>Gestão Ambiental</td><td>0712G01</td><td>Gestão Ambiental</td></tr>
+<tr><td>Gestão Hospitalar</td><td>0413G11</td><td>Gestão Hospitalar</td></tr>
+<tr><td>Radiologia</td><td>0914R01</td><td>Radiologia</td></tr>
+<tr><td>Segurança no Trabalho</td><td>1022S01</td><td>Segurança no Trabalho</td></tr>
+</table>

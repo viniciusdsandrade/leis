@@ -29,7 +29,12 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> <p> </p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>SHELL BRASIL PETRÓLEO LTDA</p> </td> <td> <p>10.456.016/0051-26</p> </td> <td> <p>87333248</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL LTDA</p> </td> <td> <p>02.461.767/0013-87</p> </td> <td> <p>87430723</p> </td> </tr><tr><td> <p>TOTALENERGIES EP BRASIL LTDA</p> </td> <td> <p>02.461.767/0014-68</p> </td> <td> <p>12403593</p> </td> </tr><tr><td> <p>QP BRASIL LTDA</p> </td> <td> <p>15.916.060/0003-98</p> </td> <td> <p>12.399.944</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| SHELL BRASIL PETRÓLEO LTDA | 10.456.016/0051-26 | 87333248 |
+| TOTALENERGIES EP BRASIL LTDA | 02.461.767/0013-87 | 87430723 |
+| TOTALENERGIES EP BRASIL LTDA | 02.461.767/0014-68 | 12403593 |
+| QP BRASIL LTDA | 15.916.060/0003-98 | 12.399.944 |
 
 ”;
 

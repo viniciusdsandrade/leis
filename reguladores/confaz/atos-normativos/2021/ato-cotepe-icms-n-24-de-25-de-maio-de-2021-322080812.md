@@ -29,7 +29,19 @@ Considerando a solicitação recebida da Secretaria de Fazenda do Estado de Serg
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SERGIPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0577-23</p></td>      <td rowspan="1" colspan="1"><p>27.050.998-4</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0081-96</p></td>      <td rowspan="1" colspan="1"><p>27.125.119-0</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0063-04</p></td>      <td rowspan="1" colspan="1"><p>27.125.124-7</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>07.457.961/0001-79</p></td>      <td rowspan="1" colspan="1"><p>27.118.964-9</p></td>      <td rowspan="1" colspan="1"><p>ALTERA PIRANEMA SERVIÇOS DE PETRÓLEO LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>11.230.625/0005-90</p></td>      <td rowspan="1" colspan="1"><p>27.099.325-8</p></td>      <td rowspan="1" colspan="1"><p>MAHA ENERGY BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>40.278.681/0018-17</p></td>      <td rowspan="1" colspan="1"><p>27.134.623-0</p></td>      <td rowspan="1" colspan="1"><p>TRANSOCEAN BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>27.596.568/0011-45</p></td>      <td rowspan="1" colspan="1"><p>27.070.023-4</p></td>      <td rowspan="1" colspan="1"><p>SIEM OFFSHORE DO BRASIL SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>07.035.044/0001-04</p></td>      <td rowspan="1" colspan="1"><p>27.147.988-4</p></td>      <td rowspan="1" colspan="1"><p>BORETS DO BRASIL SERVIÇOS LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SERGIPE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>SE</td><td>33.000.167/0577-23</td><td>27.050.998-4</td><td>PETROLEO BRASILEIRO S/A</td></tr>
+<tr><td>2</td><td>SE</td><td>33.000.167/0081-96</td><td>27.125.119-0</td><td>PETROLEO BRASILEIRO S/A</td></tr>
+<tr><td>3</td><td>SE</td><td>33.000.167/0063-04</td><td>27.125.124-7</td><td>PETROLEO BRASILEIRO S/A</td></tr>
+<tr><td>4</td><td>SE</td><td>07.457.961/0001-79</td><td>27.118.964-9</td><td>ALTERA PIRANEMA SERVIÇOS DE PETRÓLEO LTDA</td></tr>
+<tr><td>5</td><td>SE</td><td>11.230.625/0005-90</td><td>27.099.325-8</td><td>MAHA ENERGY BRASIL LTDA</td></tr>
+<tr><td>6</td><td>SE</td><td>40.278.681/0018-17</td><td>27.134.623-0</td><td>TRANSOCEAN BRASIL LTDA</td></tr>
+<tr><td>7</td><td>SE</td><td>27.596.568/0011-45</td><td>27.070.023-4</td><td>SIEM OFFSHORE DO BRASIL SA</td></tr>
+<tr><td>8</td><td>SE</td><td>07.035.044/0001-04</td><td>27.147.988-4</td><td>BORETS DO BRASIL SERVIÇOS LTDA</td></tr>
+</table>
 
 ".
 

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.042934/2017-04</p></td><td><p>IDALMIS TELLES SANCHEZ</p></td><td><p>3502848</p></td><td><p>SP</p></td><td><p>ARARIN</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.042934/2017-04 | IDALMIS TELLES SANCHEZ | 3502848 | SP | ARARIN |

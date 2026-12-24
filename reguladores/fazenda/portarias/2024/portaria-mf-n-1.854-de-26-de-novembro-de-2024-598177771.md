@@ -29,7 +29,12 @@ FERNANDO HADDAD
 
 ANEXO IRedução no Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46000 Ministério da Gestão e da Inovação em Serviços Públicos</p></td>      <td rowspan="1" colspan="1"><p>3.500</p></td>      <td rowspan="1" colspan="1"><p>3.500</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>46000 Ministério da Gestão e da Inovação em Serviços Públicos</td><td>3.500</td><td>3.500</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -41,7 +46,12 @@ ANEXO IRedução no Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 V
 
 ANEXO IIAcréscimo ao Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20000 Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>3.500</p></td>      <td rowspan="1" colspan="1"><p>3.500</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>20000 Presidência da República</td><td>3.500</td><td>3.500</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

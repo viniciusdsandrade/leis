@@ -41,4 +41,7 @@ MAÍRA BATISTA BOTELHO
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RESOLUÇÃO CIB/CE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 46/2022</p></td>      <td rowspan="1" colspan="1"><p>FORTALEZA/CE</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>HEMOCE - CENTRO DE HEMATOLOGIA E HEMOTERAPIA DO CEARÁ, CNES: 2479958</p></td>      <td rowspan="1" colspan="1"><p>3.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>APARECIDA DE GOIÂNIA/GO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE IMUNOLOGIA DE TRANSPLANTES DE GOIÁS - HLAGYN, CNES: 3781453</p></td>      <td rowspan="1" colspan="1"><p>4.073</p></td>     </tr>    </tbody>   </table>
+| RESOLUÇÃO CIB/CE | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 46/2022 | FORTALEZA/CE | ESTADUAL | HEMOCE - CENTRO DE HEMATOLOGIA E HEMOTERAPIA DO CEARÁ, CNES: 2479958 | 3.500 |
+|  | APARECIDA DE GOIÂNIA/GO | MUNICIPAL | LABORATÓRIO DE IMUNOLOGIA DE TRANSPLANTES DE GOIÁS - HLAGYN, CNES: 3781453 | 4.073 |

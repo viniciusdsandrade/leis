@@ -25,7 +25,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Mestrado Acadêmico em Metrologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mayane Ribeiro de Faria Henrique</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Mayane Ribeiro de Faria Henrique | DCT-7A 100% |
 
 **Art. 2º** A bolsa terá vigência de 2 (dois) meses, a contar de abril/2022, para cumprimento do cronograma de atividades dos cursos, condicionada à disponibilidade orçamentária e financeira.
 

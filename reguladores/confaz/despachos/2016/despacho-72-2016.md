@@ -27,10 +27,18 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SENIOR SISTEMAS S/A</p> </td> <td> <p>80.680.093/0001-81</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0452016, nome: SENIOR PONTO DE VENDA, versão: 1.2.1, código MD5:</p> <p>E7328DF5B91F765CDF458760E8A264E1 *SENIORPDV</p> </td> </tr><tr><td> <p>SENIOR SISTEMAS S/A</p> </td> <td> <p>80.680.093/0001-81</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0462016, nome: SENIOR PONTO DE VENDA, versão: 1.2.1, código MD5:</p> <p>405A1006BE0C937A0CADAFAC4C50DAEA *SENIORPDV</p> </td> </tr><tr><td> <p>EXCLAIM TECNOLOGIA EM INFORMÁTICA LTDA</p> </td> <td> <p>05.537.538/0001-53</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0312016R1, nome: Frente de Caixa, versão: 2.0.0.12, código MD5:</p> <p>CE92AA4E9B9CB6652EFB2137A2A20945 *FRENTE_CAIXA</p> </td> </tr><tr><td> <p>PONTEWARE INFORMÁTICA LTDA</p> </td> <td> <p>00.243.582/0001-37</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0492016, nome: ECFMAX, versão: 1.8, código MD5: D992A6D04A8AFB466000E83D303BAEB1 *ECFMAX</p> </td> </tr><tr><td> <p>KA SOLUTION TECNOLOGIA EM SOFTWARE LTDA</p> </td> <td> <p>71.966.436/0001-88</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0512016, nome: Kalunga - Módulo Caixa ECF, versão: 3.00.00, código MD5:</p> <p>82DFF14FC29AA05EE02C1A9107DA213F *KA_LOJA_ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SENIOR SISTEMAS S/A | 80.680.093/0001-81 | Laudo de Análise Funcional PAF-ECF número: POL0452016, nome: SENIOR PONTO DE VENDA, versão: 1.2.1, código MD5:<br>E7328DF5B91F765CDF458760E8A264E1 \*SENIORPDV |
+| SENIOR SISTEMAS S/A | 80.680.093/0001-81 | Laudo de Análise Funcional PAF-ECF número: POL0462016, nome: SENIOR PONTO DE VENDA, versão: 1.2.1, código MD5:<br>405A1006BE0C937A0CADAFAC4C50DAEA \*SENIORPDV |
+| EXCLAIM TECNOLOGIA EM INFORMÁTICA LTDA | 05.537.538/0001-53 | Laudo de Análise Funcional PAF-ECF número: POL0312016R1, nome: Frente de Caixa, versão: 2.0.0.12, código MD5:<br>CE92AA4E9B9CB6652EFB2137A2A20945 \*FRENTE\_CAIXA |
+| PONTEWARE INFORMÁTICA LTDA | 00.243.582/0001-37 | Laudo de Análise Funcional PAF-ECF número: POL0492016, nome: ECFMAX, versão: 1.8, código MD5: D992A6D04A8AFB466000E83D303BAEB1 \*ECFMAX |
+| KA SOLUTION TECNOLOGIA EM SOFTWARE LTDA | 71.966.436/0001-88 | Laudo de Análise Funcional PAF-ECF número: POL0512016, nome: Kalunga - Módulo Caixa ECF, versão: 3.00.00, código MD5:<br>82DFF14FC29AA05EE02C1A9107DA213F \*KA\_LOJA\_ECF |
 
 2\. Pontifícia Universidade católica do Rio Grande do Sul – PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TWCOM DESENVOLVIMENTO DE SISTEMAS</p> </td> <td> <p>05.698.647/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0042016, nome: PAFTW, versão: 2.03, código MD5: 1fbfb9e36ba47e856923c8a38570a91f</p> <p>*paftw</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TWCOM DESENVOLVIMENTO DE SISTEMAS | 05.698.647/0001-52 | Laudo de Análise Funcional PAF-ECF número: PRS0042016, nome: PAFTW, versão: 2.03, código MD5: 1fbfb9e36ba47e856923c8a38570a91f<br>\*paftw |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

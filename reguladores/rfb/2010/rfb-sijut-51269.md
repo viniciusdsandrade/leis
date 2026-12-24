@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51269/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51269/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51269"
-sha256_texto: "f584cc5087b3473bff8336ad1372f0a5d675587eeb728c4c2b7fa955754fa624"
+sha256_texto: "ad1306bbd91a4e0bb45addb4c42f83ce31304a337dfdca124bc53d777677dea9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 21, de 10 de novembro de 2010
@@ -25,7 +25,11 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO SECRETARIA DA RECEITA FEDERAL DO BRASIL, no u
 
 **Art. 1º** O enquadramento fiscal de marcas de cigarro da empresa AMERICAN BLEND IMPORTAÇÃO, EXPORTAÇÃO, INDÚSTRIA E COMÉRCIO DE TABACOS LTDA., CNPJ nº 08.751.352/0002-71, é o constante da seguinte tabela:
 
-<table>   <tr>    <td>    <p>Classe Fiscal</p>    </td>    <td>    <p>Embalagem</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Versão</p>    </td>    <td>    <p>Vigência</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>Maço</p>    </td>    <td>    <p>Calipso</p>    </td>    <td>    <p>King Size Filter Cigarettes</p>    </td>    <td>    <p>3/11/2010</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>Maço</p>    </td>    <td>    <p>Nebraska</p>    </td>    <td>    <p>Filtro    branco</p>    </td>    <td>    <p>3/11/2010</p>    </td>   </tr>   <tr>    <td>    <p>I</p>    </td>    <td>    <p>Maço</p>    </td>    <td>    <p>Prado</p>    </td>    <td>    <p>Filtro    branco de luxo</p>    </td>    <td>    <p>3/11/2010</p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| I | Maço | Calipso | King Size Filter Cigarettes | 3/11/2010 |
+| I | Maço | Nebraska | Filtro branco | 3/11/2010 |
+| I | Maço | Prado | Filtro branco de luxo | 3/11/2010 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 219, inciso III, do Decreto nº 7.212, de 2010.
 

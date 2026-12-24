@@ -33,13 +33,17 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Oncologia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Irmandade da Santa Casa de Misericórdia de Cataguases/ Cataguases/MG</p></td>      <td rowspan="1" colspan="1"><p>2098911</p></td>      <td rowspan="1" colspan="1"><p>19.529.478/0001-31</p></td>      <td rowspan="1" colspan="1"><p>17.06</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Oncologia</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Município/UF | CNES | CNPJ | Código da Habilitação | Tipo de Habilitação |
+| --- | --- | --- | --- | --- |
+| Irmandade da Santa Casa de Misericórdia de Cataguases/ Cataguases/MG | 2098911 | 19.529.478/0001-31 | 17.06 | Unidade de Assistência de Alta Complexidade em Oncologia |
 
 **Parágrafo único.** Fica excluído o código de habilitação 17.06 - Unidade de Assistência de Alta Complexidade em Oncologia, do estabelecimento acima citado.
 
 **Art. 2º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Assistência de Alta Complexidade em Oncologia:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Código da Habilitação</p></td>      <td rowspan="1" colspan="1"><p>Tipo de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital Santa Casa de Patrocínio / Patrocínio /MG</p></td>      <td rowspan="1" colspan="1"><p>2209195</p></td>      <td rowspan="1" colspan="1"><p>23.406.564/0001-24</p></td>      <td rowspan="1" colspan="1"><p>17.06</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Oncologia</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Município/UF | CNES | CNPJ | Código da Habilitação | Tipo de Habilitação |
+| --- | --- | --- | --- | --- |
+| Hospital Santa Casa de Patrocínio / Patrocínio /MG | 2209195 | 23.406.564/0001-24 | 17.06 | Unidade de Assistência de Alta Complexidade em Oncologia |
 
 **Art. 3º** Fica estabelecido a dedução de recurso no Limite Financeiro Anual de Média e Alta Complexidade do Município de Cataguases/MG, IBGE 311530, no montante de R$ 294.041,74 (duzentos e noventa e quatro mil, quarenta e um reais e setenta e quatro centavos), concedido por meio da Portaria GM/MS nº 2.410, de 25 de agosto de 2010.
 

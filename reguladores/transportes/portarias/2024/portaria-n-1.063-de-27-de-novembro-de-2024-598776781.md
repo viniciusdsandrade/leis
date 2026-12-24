@@ -35,7 +35,9 @@ VIVIANE ESSE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Paraíba</p><p>7.Processo nº 50000.032696/2023-14</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Paraíba
+
+7.Processo nº 50000.032696/2023-14
 
 3ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2024
 
@@ -43,8 +45,21 @@ Programa de Pavimentação Asfáltica de Rodovia
 
 Relação dos Empreendimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Item</strong></p></td>      <td rowspan="1" colspan="1"><p>Rodovia e Trecho</p></td>      <td rowspan="1" colspan="1"><p>Extensão (km)</p></td>      <td rowspan="1" colspan="1"><p>Prev. Conclusão</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Implantação e pavimentação das rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</p></td>      <td rowspan="1" colspan="1"><p>20,83</p></td>      <td rowspan="1" colspan="1"><p>Obra em andamento</p></td>      <td rowspan="1" colspan="1"><p>2.093.842,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Pavimentação da Rodovia PB-378, Trecho: Manaíra/Divisa PB/PE</p></td>      <td rowspan="1" colspan="1"><p>8,76</p></td>      <td rowspan="1" colspan="1"><p>Obra em andamento</p></td>      <td rowspan="1" colspan="1"><p>3.145.008,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>5.238.851,23</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Item</strong></td><td>Rodovia e Trecho</td><td>Extensão (km)</td><td>Prev. Conclusão</td><td>Valor</td></tr>
+<tr><td>1</td><td>Implantação e pavimentação das rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</td><td>20,83</td><td>Obra em andamento</td><td>2.093.842,80</td></tr>
+<tr><td>2</td><td>Pavimentação da Rodovia PB-378, Trecho: Manaíra/Divisa PB/PE</td><td>8,76</td><td>Obra em andamento</td><td>3.145.008,43</td></tr>
+<tr><td colspan="4">Total</td><td>5.238.851,23</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Implantação e pavimentação das rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.093.842,80</p></td>      <td rowspan="1" colspan="1"><p>2.093.842,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pavimentação da Rodovia PB-378, Trecho: Manaíra/Divisa PB/PE</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.145.008,43</p></td>      <td rowspan="1" colspan="1"><p>3.145.008,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Totais</p></td>      <td rowspan="1" colspan="1"><p>5.238.851,23</p></td>      <td rowspan="1" colspan="1"><p>5.238.851,23</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>Implantação e pavimentação das rodovias PB-033 e PB-035 - Trecho: Praia de Campina/Rio Tinto</td><td>-</td><td>-</td><td>-</td><td>2.093.842,80</td><td>2.093.842,80</td></tr>
+<tr><td>Pavimentação da Rodovia PB-378, Trecho: Manaíra/Divisa PB/PE</td><td>-</td><td>-</td><td>-</td><td>3.145.008,43</td><td>3.145.008,43</td></tr>
+<tr><td colspan="4">Totais</td><td>5.238.851,23</td><td>5.238.851,23</td></tr>
+</table>

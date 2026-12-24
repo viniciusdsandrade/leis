@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56180/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56180/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56180"
-sha256_texto: "b6145f6dfef2b4b6f4bb74cfa61b793fec320e420541e6b80aa03db20b1c8562"
+sha256_texto: "835c3838709330e23f98faadce30f35c1f4114e2ff4aa7edda3d256b0ef85434"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 235, de 11 de setembro de 2014
@@ -25,7 +25,11 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVI
 
 **Artigo 1º** – Autorizar o fornecimento de 10.800 (dez mil e oitocentos) selos de controle de IPI, cor amarelo, tipo Uíque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa AURORA BEBIDAS E ALIMENTOS FINOS LTDA, CNPJ 61.296.646/0001-52, para os produtos e quantidades abaixo informados:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto:</p>  			</td>  			<td>  				<p>Código  				Tipi:   				</p>  			</td>  			<td>  				<p>Alíquota:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Embalagem  				metálica - Latas</p>  			</td>  			<td>  				<p>7310.21.10</p>  			</td>  			<td>  				<p>10%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Embalagem  				metálica - Baldes de capacidade inferior a 50 litros</p>  			</td>  			<td>  				<p>7310.21.90</p>  			</td>  			<td>  				<p>10%</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Tampas  				metálicas para Embalagens metálicas</p>  			</td>  			<td>  				<p>8309.90.00</p>  			</td>  			<td>  				<p>0%</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto: | Código Tipi: | Alíquota: |
+| --- | --- | --- |
+| Embalagem metálica - Latas | 7310.21.10 | 10% |
+| Embalagem metálica - Baldes de capacidade inferior a 50 litros | 7310.21.90 | 10% |
+| Tampas metálicas para Embalagens metálicas | 8309.90.00 | 0% |
 
 **Art. 2º** O presente Ato Declaratórios Executivo entra em vigor na data de sua publicação.
 

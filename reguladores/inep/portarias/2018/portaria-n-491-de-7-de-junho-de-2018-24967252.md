@@ -27,4 +27,25 @@ MARIÂNGELA ABRÃO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>NOME</p></td></tr><tr><td><p>979.842.999-00</p></td><td><p>Alessandro Filla Rosaneli</p></td></tr><tr><td><p>859.717.159-68</p></td><td><p>Alexandre Francisco De Andrade</p></td></tr><tr><td><p>008.177.813-90</p></td><td><p>Ana Paula Marques De Souza</p></td></tr><tr><td><p>073.354.888-18</p></td><td><p>Arlene Moreno De Castro</p></td></tr><tr><td><p>109.555.808-03</p></td><td><p>Cláudia Maria De Moraes Santos Marcon</p></td></tr><tr><td><p>475.305.374-15</p></td><td><p>Fernando Antonio Pedrosa Fidelis</p></td></tr><tr><td><p>034.701.688-06</p></td><td><p>Geraldo Jose Lombardi De Souza</p></td></tr><tr><td><p>007.032.489-10</p></td><td><p>Isabela Quaglia Marques</p></td></tr><tr><td><p>377.032.500-15</p></td><td><p>Jane Laner Cardoso</p></td></tr><tr><td><p>600.662.700-06</p></td><td><p>Jucelino Cortez</p></td></tr><tr><td><p>113.498.687-44</p></td><td><p>Leonardo De Figueiredo Vilela</p></td></tr><tr><td><p>049.431.818-05</p></td><td><p>Marco Antonio Nicotari</p></td></tr><tr><td><p>482.216.195-15</p></td><td><p>Marivaldina Bulcao Dos Santos</p></td></tr><tr><td><p>684.467.993-91</p></td><td><p>Nayana Pinheiro Machado De Freitas Coelho</p></td></tr><tr><td><p>098.694.437-88</p></td><td><p>Pablo Augusto Panêtto De Morais</p></td></tr><tr><td><p>018.338.625-62</p></td><td><p>Priscilla Teixeira Ceo Frisso</p></td></tr><tr><td><p>256.288.498-12</p></td><td><p>Roberto Kupper Jorge</p></td></tr><tr><td><p>008.036.314-80</p></td><td><p>Thiago Deiglis De Lima Rufino</p></td></tr><tr><td><p>059.075.878-06</p></td><td><p>Vanda Dos Santos Silva</p></td></tr><tr><td><p>007.176.620-04</p></td><td><p>William Zanella</p></td></tr></table>
+| CPF | NOME |
+| --- | --- |
+| 979.842.999-00 | Alessandro Filla Rosaneli |
+| 859.717.159-68 | Alexandre Francisco De Andrade |
+| 008.177.813-90 | Ana Paula Marques De Souza |
+| 073.354.888-18 | Arlene Moreno De Castro |
+| 109.555.808-03 | Cláudia Maria De Moraes Santos Marcon |
+| 475.305.374-15 | Fernando Antonio Pedrosa Fidelis |
+| 034.701.688-06 | Geraldo Jose Lombardi De Souza |
+| 007.032.489-10 | Isabela Quaglia Marques |
+| 377.032.500-15 | Jane Laner Cardoso |
+| 600.662.700-06 | Jucelino Cortez |
+| 113.498.687-44 | Leonardo De Figueiredo Vilela |
+| 049.431.818-05 | Marco Antonio Nicotari |
+| 482.216.195-15 | Marivaldina Bulcao Dos Santos |
+| 684.467.993-91 | Nayana Pinheiro Machado De Freitas Coelho |
+| 098.694.437-88 | Pablo Augusto Panêtto De Morais |
+| 018.338.625-62 | Priscilla Teixeira Ceo Frisso |
+| 256.288.498-12 | Roberto Kupper Jorge |
+| 008.036.314-80 | Thiago Deiglis De Lima Rufino |
+| 059.075.878-06 | Vanda Dos Santos Silva |
+| 007.176.620-04 | William Zanella |

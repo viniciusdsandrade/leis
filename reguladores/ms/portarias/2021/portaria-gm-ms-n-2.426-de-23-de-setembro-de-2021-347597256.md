@@ -49,12 +49,18 @@ RODRIGO OTAVIO MOREIRA DA CRUZ
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO A SER SUPRIMIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280440</p></td>      <td rowspan="1" colspan="1"><p>NEÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE NEÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>2421534</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>82.12 PORTA DE ENTRADA HOSPITALAR GERAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DE INCENTIVO A SER SUPRIMIDO |
+| --- | --- | --- | --- | --- | --- | --- |
+| SE | 280440 | NEÓPOLIS | HOSPITAL DE NEÓPOLIS | 2421534 | ESTADUAL | 82.12 PORTA DE ENTRADA HOSPITALAR GERAL |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO A SER INSERIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280570</p></td>      <td rowspan="1" colspan="1"><p>PROPRIÁ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DE PROPRIÁ</p></td>      <td rowspan="1" colspan="1"><p>3559629</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>82.12 PORTA DE ENTRADA HOSPITALAR GERAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DE INCENTIVO A SER INSERIDO |
+| --- | --- | --- | --- | --- | --- | --- |
+| SE | 280570 | PROPRIÁ | HOSPITAL REGIONAL DE PROPRIÁ | 3559629 | ESTADUAL | 82.12 PORTA DE ENTRADA HOSPITALAR GERAL |
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INCENTIVO A SER INSERIDO</p></td>      <td rowspan="1" colspan="1"><p>CUSTEIO TOTAL ANUAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280570</p></td>      <td rowspan="1" colspan="1"><p>PROPRIÁ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL DE PROPRIÁ</p></td>      <td rowspan="1" colspan="1"><p>3559629</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>82.12 PORTA DE ENTRADA HOSPITALAR GERAL</p></td>      <td rowspan="1" colspan="1"><p>1.200.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DE INCENTIVO A SER INSERIDO | CUSTEIO TOTAL ANUAL (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280570 | PROPRIÁ | HOSPITAL REGIONAL DE PROPRIÁ | 3559629 | ESTADUAL | 82.12 PORTA DE ENTRADA HOSPITALAR GERAL | 1.200.000,00 |

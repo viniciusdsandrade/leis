@@ -33,4 +33,14 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso</p></td>      <td rowspan="1" colspan="1"><p>Código do curso</p></td>      <td rowspan="1" colspan="1"><p>Ato Autorizativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>17965</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 2067, de 31 de outubro de 1997</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direito, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1387053</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 570, de 22 de agosto de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Enfermagem, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1354406</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 50, de 26 de janeiro de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fisioterapia, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1387051</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 606, de 26 de janeiro de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gestão de Recursos humanos, tecnológico</p></td>      <td rowspan="1" colspan="1"><p>1261074</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 241, de 5 de março de 2015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Letras, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>112812</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 394, de 28 de maio de 2008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nutrição, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1387048</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 570, de 22 de agosto de 2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pedagogia, licenciatura</p></td>      <td rowspan="1" colspan="1"><p>46940</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 137, de 1º de fevereiro de 2001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Psicologia, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>1387052</p></td>      <td rowspan="1" colspan="1"><p>Portaria nº 786, de 1º de novembro de 2018</p></td>     </tr>    </tbody>   </table>
+| Curso | Código do curso | Ato Autorizativo |
+| --- | --- | --- |
+| Administração, bacharelado | 17965 | Portaria nº 2067, de 31 de outubro de 1997 |
+| Direito, bacharelado | 1387053 | Portaria nº 570, de 22 de agosto de 2018 |
+| Enfermagem, bacharelado | 1354406 | Portaria nº 50, de 26 de janeiro de 2018 |
+| Fisioterapia, bacharelado | 1387051 | Portaria nº 606, de 26 de janeiro de 2018 |
+| Gestão de Recursos humanos, tecnológico | 1261074 | Portaria nº 241, de 5 de março de 2015 |
+| Letras, licenciatura | 112812 | Portaria nº 394, de 28 de maio de 2008 |
+| Nutrição, bacharelado | 1387048 | Portaria nº 570, de 22 de agosto de 2018 |
+| Pedagogia, licenciatura | 46940 | Portaria nº 137, de 1º de fevereiro de 2001 |
+| Psicologia, bacharelado | 1387052 | Portaria nº 786, de 1º de novembro de 2018 |

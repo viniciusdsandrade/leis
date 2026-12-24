@@ -37,7 +37,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 00 PR 07</p></td></tr><tr><td><p>I - denominação: Hospital Universitário Evangélico Mackenzie</p></td></tr><tr><td><p>II - CNPJ: 60.967.551/0021-02</p></td></tr><tr><td><p>III - CNES: 0015245</p></td></tr><tr><td><p>IV - endereço: Augusto Stellfeld, n° 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.</p></td></tr></table>
+Nº do SNT: 2 01 00 PR 07
+
+I - denominação: Hospital Universitário Evangélico Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Augusto Stellfeld, n° 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730-150.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,21 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 10 PR 01</p></td></tr><tr><td><p>I - responsável técnico: Carolina Maria Pozzi, nefrologista, CRM 19705;</p></td></tr><tr><td><p>II - membro: Miguel Carlos Riella, nefrologista, CRM 2370;</p></td></tr><tr><td><p>III - membro: Paulo Eduardo Diethich Jaworski, urologista, CRM 23663;</p></td></tr><tr><td><p>IV - membro: Murilo Minoru Murata, urologista, CRM 23816;</p></td></tr><tr><td><p>V - membro: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;</p></td></tr><tr><td><p>VI - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;</p></td></tr><tr><td><p>VII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704;</p></td></tr></table>
+Nº do SNT: 1 01 10 PR 01
+
+I - responsável técnico: Carolina Maria Pozzi, nefrologista, CRM 19705;
+
+II - membro: Miguel Carlos Riella, nefrologista, CRM 2370;
+
+III - membro: Paulo Eduardo Diethich Jaworski, urologista, CRM 23663;
+
+IV - membro: Murilo Minoru Murata, urologista, CRM 23816;
+
+V - membro: Fábio Porto Silveira, cirurgião geral e do aparelho digestivo, CRM 19570;
+
+VI - membro: Fábio Silveira, cirurgião geral e do aparelho digestivo, CRM 20009;
+
+VII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704;
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

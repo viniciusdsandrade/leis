@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor do</p><p>repasse anual</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>GO</p></td><td><p>Santa Helena de Goiás</p></td><td><p>521930</p></td><td><p>9362185</p></td><td><p>Opção IV</p></td><td><p>82.68</p></td><td><p>25000.105690/2018-51</p></td><td><p>R$ 1.644.000,00</p></td><td><p>Municipal</p></td><td><p>21490</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | NUP SEI | Valor do<br>repasse anual | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Santa Helena de Goiás | 521930 | 9362185 | Opção IV | 82.68 | 25000.105690/2018-51 | R$ 1.644.000,00 | Municipal | 21490 |

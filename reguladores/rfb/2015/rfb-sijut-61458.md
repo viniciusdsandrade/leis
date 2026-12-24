@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61458/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61458/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61458"
-sha256_texto: "25408431e74506bdf511b5fd830827aac8e5b9c8dcecea87fdab09432a836fb6"
+sha256_texto: "ff0b271de925cf6ed321c9a5575dd27043731c5c5f1cbd96f9ba446431689cd9"
 baixado_em: "2026-10-20"
 ---
 # Portaria SRRF01 nº 80, de 26 de fevereiro de 2015
@@ -33,4 +33,16 @@ JOSÉ OLESKOVICZ
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Número  			PerDcomp</p>  		</td>  		<td>  			<p>DRF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>403019083831011213040029</p>  		</td>  		<td>  			<p>DRF  			– Cuiabá</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>344403714814011317042969</p>  		</td>  		<td>  			<p>DRF  			- Dourados</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>063756858028081413543620</p>  		</td>  		<td>  			<p>DRF  			– Goiânia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>175209706523041413025502</p>  		</td>  		<td>  			<p>DRF  			– Goiânia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>421408371922081413039546</p>  		</td>  		<td>  			<p>DRF  			– Goiânia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>131943518825051113030907</p>  		</td>  		<td>  			<p>DRF  			– Goiânia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>228875118020071213570959</p>  		</td>  		<td>  			<p>DRF  			– Goiânia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>349179753319071213573099</p>  		</td>  		<td>  			<p>DRF  			– Goiânia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>389758549120071213571103</p>  		</td>  		<td>  			<p>DRF  			– Goiânia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>074233248102121013045096</p>  		</td>  		<td>  			<p>DRF  			– Palmas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>263949342220051413040878</p>  		</td>  		<td>  			<p>DRF  			- Palmas</p>  		</td>  	</tr>  </table>
+| Número PerDcomp | DRF |
+| --- | --- |
+| 403019083831011213040029 | DRF – Cuiabá |
+| 344403714814011317042969 | DRF - Dourados |
+| 063756858028081413543620 | DRF – Goiânia |
+| 175209706523041413025502 | DRF – Goiânia |
+| 421408371922081413039546 | DRF – Goiânia |
+| 131943518825051113030907 | DRF – Goiânia |
+| 228875118020071213570959 | DRF – Goiânia |
+| 349179753319071213573099 | DRF – Goiânia |
+| 389758549120071213571103 | DRF – Goiânia |
+| 074233248102121013045096 | DRF – Palmas |
+| 263949342220051413040878 | DRF - Palmas |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143368
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143368/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143368"
-sha256_texto: "112f696c4fd9df3f419d10a583173b4d5f4b3c127b61642951de2c219bff26f2"
+sha256_texto: "e0ba1ae8e4827d8b0939e8b8b4602392c275dec592d53289b8c4faf98840d244"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 128, de 7 de julho de 1989
@@ -25,7 +25,13 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO no uso de suas atribuições, tendo em 
 
 DECLARA que o valor diário do BTN Fiscal, no período de 04 a 10 de julho de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>04/07/89</p>    </td>    <td>    <p>1,6358</p>    </td>   </tr>   <tr>    <td>    <p>05/07/89</p>    </td>    <td>    <p>1,6532</p>    </td>   </tr>   <tr>    <td>    <p>06/07/89</p>    </td>    <td>    <p>1,6707</p>    </td>   </tr>   <tr>    <td>    <p>07/07/89</p>    </td>    <td>    <p>1,6885</p>    </td>   </tr>   <tr>    <td>    <p>10/07/89</p>    </td>    <td>    <p>1,7077</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 04/07/89 | 1,6358 |
+| 05/07/89 | 1,6532 |
+| 06/07/89 | 1,6707 |
+| 07/07/89 | 1,6885 |
+| 10/07/89 | 1,7077 |
 
 SANDRO MARTINS SILVA
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53612/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53612/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53612"
-sha256_texto: "db0360e569f9ccffce4d238ad2e563673e5c63408722afae7fd52712d5d290c0"
+sha256_texto: "5749110e9b9a91d2c08b433c7dfd47b842d1e942a735d7a9202d2e66dab72abd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 15, de 27 de junho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1º** Cancelar no Registro de Despachantes Aduaneiros, A PEDIDO, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7D/01.560</p>  		</td>  		<td>  			<p>MAX  			WILLIAM MARTINS</p>  		</td>  		<td>  			<p>009.627.397-66</p>  		</td>  		<td>  			<p>12466.721722/2014-17</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7D/01.560 | MAX WILLIAM MARTINS | 009.627.397-66 | 12466.721722/2014-17 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

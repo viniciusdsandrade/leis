@@ -31,7 +31,9 @@ CONVÊNIO
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>Docetaxel, seus hidratos ou seus sais</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 43 | Docetaxel, seus hidratos ou seus sais |
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2406/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2406/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2406"
-sha256_texto: "27240438ee4ec377758bcf9dc25d96b2c6f8a738acab31998178631f6ade77f9"
+sha256_texto: "4a79284cd649ab554f0d1bc92349c2607df06fca20ddd5a1e35af6eca4725788"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 83, de 25 de junho de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 28 de junho de 1993:
 
 DIA Cr$ 28/06/93 31.398,27
 
-<table>        <tbody>          <tr>            <td>                            DIA                 Cr$                             28/06/93            31.398,27                </td>          </tr>        </tbody>      </table>
+DIA Cr$ 28/06/93 31.398,27
 
 OSIRIS DE AZEVEDO LOPES FILHO

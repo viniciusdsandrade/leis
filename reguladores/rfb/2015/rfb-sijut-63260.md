@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63260/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63260/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63260"
-sha256_texto: "e75029aeee3f4d811ecf51129ebde13dc78fcdedf0794725d3bfe55370bb1415"
+sha256_texto: "0684cf7a54b693bce33b72fa90c7327392bbb3f27cf468a71d7b2958459db5e7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOZ nº 74, de 13 de abril de 2015
@@ -25,6 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU-PR, no uso das atribui
 
 Art. Único. Cancela as Certidões Conjuntas Positivas com Efeitos de Negativas de Débitos relativos a Tributos Federais e à Dívida Ativa da União descritas abaixo, emitidas indevidamente em favor do contribuinte EPPO SANEAMENTO AMBIENTAL E OBRAS LTDA, CNPJ 01.059.631/0001-49.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Código  			de Controle</p>  		</td>  		<td>  			<p>Tipo</p>  		</td>  		<td>  			<p>Data  			e Hora de Emissão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3BB8.3A87.ADE8.C786</p>  		</td>  		<td>  			<p>Pos/Neg</p>  		</td>  		<td>  			<p>26/03/2015  			às 09:30:28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CCC8.5A6F.DA42.6762</p>  		</td>  		<td>  			<p>Pos/Neg</p>  		</td>  		<td>  			<p>25/03/2015  			às 17:02:01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1140.F8FA.44E5.53AC</p>  		</td>  		<td>  			<p>Pos/Neg</p>  		</td>  		<td>  			<p>25/03/2015  			às 16:55:50</p>  		</td>  	</tr>  </table>
+| Código de Controle | Tipo | Data e Hora de Emissão |
+| --- | --- | --- |
+| 3BB8.3A87.ADE8.C786 | Pos/Neg | 26/03/2015 às 09:30:28 |
+| CCC8.5A6F.DA42.6762 | Pos/Neg | 25/03/2015 às 17:02:01 |
+| 1140.F8FA.44E5.53AC | Pos/Neg | 25/03/2015 às 16:55:50 |
 
 RAFAEL RODRIGUES DOLZAN

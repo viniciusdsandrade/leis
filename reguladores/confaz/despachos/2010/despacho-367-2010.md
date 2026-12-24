@@ -29,7 +29,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações -FINATEL
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Dia System Informática Ltda    </p>   </td>   <td>    <p>     01.029.570/0001-77    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  INA0402010, nome: DiaPAF, versão: V04.30, código MD-5:  e568faa0f7c15521e627d7a3a2240f4e    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dia System Informática Ltda | 01.029.570/0001-77 | Laudo de Análise Funcional de PAF-ECF número INA0402010, nome: DiaPAF, versão: V04.30, código MD-5: e568faa0f7c15521e627d7a3a2240f4e |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

@@ -29,4 +29,8 @@ ANEXO I À PORTARIA Nº 109, DE 20 DE MAIO DE 2021
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÁSSIO RICARDO PEITER</p></td>      <td rowspan="1" colspan="1"><p>5489</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LEONARDO TRENTIN CHAVES</p></td>      <td rowspan="1" colspan="1"><p>17319</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAURÍCIO IDALGO</p></td>      <td rowspan="1" colspan="1"><p>19028</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| CÁSSIO RICARDO PEITER | 5489 | RS |
+| LEONARDO TRENTIN CHAVES | 17319 | RS |
+| MAURÍCIO IDALGO | 19028 | RS |

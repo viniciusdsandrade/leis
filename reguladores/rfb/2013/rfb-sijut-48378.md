@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48378/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48378/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48378"
-sha256_texto: "174245beaf38f42650d45a4c7937f1d8dc27f846bddf6f76880030e8a3033369"
+sha256_texto: "0401f824e40a121e0b4a8e0a88b9c4b541f4095ce3f28842f07247d82d797120"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 65, de 4 de dezembro de 2013
@@ -43,4 +43,4 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>72.703.721/0001-79</p>    </td>   </tr>  </table>
+72.703.721/0001-79

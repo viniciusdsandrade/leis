@@ -21,7 +21,11 @@ A Presidente do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Re
 
 **Art. 1º** O ANEXO I da Instrução Normativa nº 11, de 13 de abril de 2018, passa a vigorar acrescido das seguintes descrições de atividades:
 
-<table><tr></tr><tr><td><p>CATEGORIA</p></td><td><p>CÓDIGO</p></td><td><p>DESCRIÇÃO</p></td><td><p>PESSOA JURÍDICA</p></td><td><p>PESSOA FÍSICA</p></td></tr><tr><td><p>Atividades sujeitas a controle e fiscalização ambiental não relacionadas no Anexo VIII da Lei nº 6.938/1981</p></td><td><p>21 - 27</p></td><td><p>Porte e uso de motosserra - Lei nº 12.651/2012: art. 69, § 1º</p></td><td><p>Sim</p></td><td><p>Sim</p></td></tr><tr><td></td><td><p>21 - 28</p></td><td><p>Conversão de sistema de Gás Natural - Resolução CONAMA nº 291/2001</p></td><td><p>Sim</p></td><td><p>Não</p></td></tr><tr><td></td><td><p>21 - 73</p></td><td><p>Comercialização de motosserra - Lei nº 12.651/2012: art. 69</p></td><td><p>Sim</p></td><td><p>Não</p></td></tr></table>
+| CATEGORIA | CÓDIGO | DESCRIÇÃO | PESSOA JURÍDICA | PESSOA FÍSICA |
+| --- | --- | --- | --- | --- |
+| Atividades sujeitas a controle e fiscalização ambiental não relacionadas no Anexo VIII da Lei nº 6.938/1981 | 21 - 27 | Porte e uso de motosserra - Lei nº 12.651/2012: art. 69, § 1º | Sim | Sim |
+|  | 21 - 28 | Conversão de sistema de Gás Natural - Resolução CONAMA nº 291/2001 | Sim | Não |
+|  | 21 - 73 | Comercialização de motosserra - Lei nº 12.651/2012: art. 69 | Sim | Não |
 
 **Art. 2º** Esta Instrução Normativa entra em vigor na data de sua publicação.
 

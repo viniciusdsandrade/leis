@@ -47,10 +47,18 @@ MÁRCIO LUIZ FRANÇA GOMES
 
 ## ANEXO I — MONTANTE DE RECURSOS DISPONÍVEL PARA RESSARCIMENTO DO DESCONTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO FINANCEIRA</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE RECURSOS PARA RESSARCIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banco do Brasil</p></td>      <td rowspan="1" colspan="1"><p>R$ 450.000.000,00 (quatrocentos e cinquenta milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td>      <td rowspan="1" colspan="1"><p>R$ 250.000.000,00 (duzentos e cinquenta milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Banrisul</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.000.000,00 (tinta milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sicredi</p></td>      <td rowspan="1" colspan="1"><p>R$ 200.000.000,00 (duzentos milhões de reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sicoob</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.000.000,00 (setenta milhões de reais)</p></td>     </tr>    </tbody>   </table>
+| INSTITUIÇÃO FINANCEIRA | LIMITE DE RECURSOS PARA RESSARCIMENTO |
+| --- | --- |
+| Banco do Brasil | R$ 450.000.000,00 (quatrocentos e cinquenta milhões de reais) |
+| Caixa Econômica Federal | R$ 250.000.000,00 (duzentos e cinquenta milhões de reais) |
+| Banrisul | R$ 30.000.000,00 (tinta milhões de reais) |
+| Sicredi | R$ 200.000.000,00 (duzentos milhões de reais) |
+| Sicoob | R$ 70.000.000,00 (setenta milhões de reais) |
 
 ## ANEXO II — RELAÇÃO INDIVIDUALIZADA DOS DESCONTOS CONCEDIDOS
 
 PROGRAMA NACIONAL DE APOIO ÀS MICROEMPRESAS E EMPRESAS DE PEQUENO PORTE - PRONAMPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL ou NOME DO BENEFICIÁRIO</p></td>      <td rowspan="1" colspan="1"><p>CNPJ ou CPF DO BENEFICIÁRIO</p></td>      <td rowspan="1" colspan="1"><p>LIMITE DE FATURAMENTO DO MUTUÁRIO</p></td>      <td rowspan="1" colspan="1"><p>SIGLA UF DO CNPJ</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO DO CNPJ</p></td>      <td rowspan="1" colspan="1"><p>VALOR DE CADA OPERAÇÃO CONTRATADA</p></td>      <td rowspan="1" colspan="1"><p>DATA DA CONCESSÃO DO BENEFÍCIO/CONTRATAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DO DESCONTO CONCEDIDO (R$)</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE DESCONTO CONCEDIDO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Até 360.000,00 ou Maior que R$ 360.000,00</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL ou NOME DO BENEFICIÁRIO | CNPJ ou CPF DO BENEFICIÁRIO | LIMITE DE FATURAMENTO DO MUTUÁRIO | SIGLA UF DO CNPJ | MUNICÍPIO DO CNPJ | VALOR DE CADA OPERAÇÃO CONTRATADA | DATA DA CONCESSÃO DO BENEFÍCIO/CONTRATAÇÃO | VALOR DO DESCONTO CONCEDIDO (R$) | PERCENTUAL DE DESCONTO CONCEDIDO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Até 360.000,00 ou Maior que R$ 360.000,00 |  |  |  |  |  |  |

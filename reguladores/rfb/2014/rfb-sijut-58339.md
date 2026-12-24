@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58339/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58339/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58339"
-sha256_texto: "5166777d47ac15c229dd5b356f24c8840423ba5484f1f3a0292bd79130401e9d"
+sha256_texto: "e2a35ee82d871dd98a604e8f67579450a3c88119dcf615eb92bdf9178df45738"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 10, de 17 de novembro de 2014
@@ -25,7 +25,9 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROCK  			LANE TRAJANO   			</p>  		</td>  		<td>  			<p>405.889.557-87  			  			</p>  		</td>  		<td>  			<p>11131.721347/2014-24  			  			</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ROCK LANE TRAJANO | 405.889.557-87 | 11131.721347/2014-24 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro retromencionado deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

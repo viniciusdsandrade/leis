@@ -31,7 +31,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p></td><td><p>Até Jul</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>20000 Presidência da República</p></td><td><p>104.876</p></td><td><p>104.876</p></td><td><p>104.876</p></td><td><p>104.876</p></td><td><p>104.876</p></td><td><p>104.876</p></td></tr><tr><td><p>36000 Ministério da Saúde</p></td><td><p>667.000</p></td><td><p>667.000</p></td><td><p>667.000</p></td><td><p>667.000</p></td><td><p>667.000</p></td><td><p>667.000</p></td></tr><tr><td><p>Total</p></td><td><p>771.876</p></td><td><p>771.876</p></td><td><p>771.876</p></td><td><p>771.876</p></td><td><p>771.876</p></td><td><p>771.876</p></td></tr></table>
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Jul | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- | --- |
+| 20000 Presidência da República | 104.876 | 104.876 | 104.876 | 104.876 | 104.876 | 104.876 |
+| 36000 Ministério da Saúde | 667.000 | 667.000 | 667.000 | 667.000 | 667.000 | 667.000 |
+| Total | 771.876 | 771.876 | 771.876 | 771.876 | 771.876 | 771.876 |
 
 1.Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

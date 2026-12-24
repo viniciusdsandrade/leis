@@ -27,18 +27,26 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INGRESSO.COM LTDA.</p> </td> <td> <p>00.860.640/0001-71</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2892013, nome: Arena, versão: 02.00.132601, código: MD-5: 24FB3AF3A0BFFA541571D648D2E38274 *Ingresso.PDV.UI</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INGRESSO.COM LTDA. | 00.860.640/0001-71 | Laudo de Análise Funcional de PAF-ECF número: POL2892013, nome: Arena, versão: 02.00.132601, código: MD-5: 24FB3AF3A0BFFA541571D648D2E38274 \*Ingresso.PDV.UI |
 
 2\. Instituto de Tecnologia Don Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SYSTEMGLASS SISTEMAS INTELIGENTES LTDA. -  ME</p> </td> <td> <p>07.995.623/0001-90</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0132013, nome: SystemGlass TEF/ECF, versão: 1.728.9.1, código: MD-5: EBC892EF2700E84B059BC3216387064C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SYSTEMGLASS SISTEMAS INTELIGENTES LTDA. - ME | 07.995.623/0001-90 | Laudo de Análise Funcional de PAF-ECF número: TEC0132013, nome: SystemGlass TEF/ECF, versão: 1.728.9.1, código: MD-5: EBC892EF2700E84B059BC3216387064C |
 
 3\. Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>UNISYS BRASIL LTDA.</p> </td> <td> <p>33.426.420/0009-40</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0302013, nome: TPLinux_AT, versão: AT.7.c00, código: MD-5: bb04bb392be65d0b982d1025de1ecbc3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| UNISYS BRASIL LTDA. | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número: INA0302013, nome: TPLinux\_AT, versão: AT.7.c00, código: MD-5: bb04bb392be65d0b982d1025de1ecbc3 |
 
 4\. Fundação Educacional Serra dos órgãos - FESO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>COMPNET  INFORMÁTICA EDUCACIONAL LTDA.</p> </td> <td> <p>00.567.809/0001-08</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FSO03222013, nome: EMPRESA CERTA APLICATIVO DE AUTOMAÇÃO COMERCIAL, versão: 02.01, código: MD-5: b6e38a1ec505988f5b9df578aeeed8c5</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| COMPNET INFORMÁTICA EDUCACIONAL LTDA. | 00.567.809/0001-08 | Laudo de Análise Funcional de PAF-ECF número: FSO03222013, nome: EMPRESA CERTA APLICATIVO DE AUTOMAÇÃO COMERCIAL, versão: 02.01, código: MD-5: b6e38a1ec505988f5b9df578aeeed8c5 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

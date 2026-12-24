@@ -27,7 +27,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 79: Departamento de Ciências Farmacêuticas - Processo nº 23071.936350/2024-53 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MAYARA RODRIGUES BRANDÃO DE PAIVA</p></td>      <td rowspan="1" colspan="1"><p>8,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JÚLIA SCHERER SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>CAROLINE DOHANIK DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,72</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MAYARA RODRIGUES BRANDÃO DE PAIVA | 8,63 |
+| 2º | JÚLIA SCHERER SANTOS | 7,69 |
+| 3º | CAROLINE DOHANIK DA SILVA | 6,72 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

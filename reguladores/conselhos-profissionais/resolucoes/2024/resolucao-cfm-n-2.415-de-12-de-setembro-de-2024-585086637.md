@@ -83,7 +83,15 @@ d) no caso de revogação do parcelamento, e havendo crédito remanescente, ser�
 
 **Art. 12.** A anuidade de pessoa jurídica para o exercício de 2025, seja matriz, seja filial, dentro ou fora do estado, com vencimento até o dia 31 de janeiro de 2025, será cobrada de acordo com as seguintes classes de capital social:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixas</p></td>      <td rowspan="1" colspan="1"><p>Capital social</p></td>      <td rowspan="1" colspan="1"><p>Valor da anuidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 902,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 50.000,00 e até R$ 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.804,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 200.000,00 e até R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.706,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 500.000,00 e até R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.608,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 1.000.000,00 e até R$ 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.510,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 2.000.000,00 e até R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.412,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.216,00</p></td>     </tr>    </tbody>   </table>
+| Faixas | Capital social | Valor da anuidade |
+| --- | --- | --- |
+| 1ª | Até R$ 50.000,00 | R$ 902,00 |
+| 2ª | Acima de R$ 50.000,00 e até R$ 200.000,00 | R$ 1.804,00 |
+| 3ª | Acima de R$ 200.000,00 e até R$ 500.000,00 | R$ 2.706,00 |
+| 4ª | Acima de R$ 500.000,00 e até R$ 1.000.000,00 | R$ 3.608,00 |
+| 5ª | Acima de R$ 1.000.000,00 e até R$ 2.000.000,00 | R$ 4.510,00 |
+| 6ª | Acima de R$ 2.000.000,00 e até R$ 10.000.000,00 | R$ 5.412,00 |
+| 7ª | Acima de R$ 10.000.000,00 | R$ 7.216,00 |
 
 **Art. 13.** Fica autorizado o parcelamento da anuidade do exercício vigente em até cinco vezes, sem desconto, apenas uma vez no exercício.
 
@@ -137,7 +145,11 @@ II - juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro ra
 
 **Art. 20.** Os valores das taxas de serviços a serem cobrados de pessoas físicas para o exercício de 2025, que deverão ser quitados integralmente, ficam fixados da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Incisos</p></td>      <td rowspan="1" colspan="1"><p>Taxa de pessoa física</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Taxa de inscrição ou reinscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 128,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Expedição de carteira</p></td>      <td rowspan="1" colspan="1"><p>R$ 128,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Expedição de cédula de identidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 128,00</p></td>     </tr>    </tbody>   </table>
+| Incisos | Taxa de pessoa física | Valor |
+| --- | --- | --- |
+| I | Taxa de inscrição ou reinscrição | R$ 128,00 |
+| II | Expedição de carteira | R$ 128,00 |
+| III | Expedição de cédula de identidade | R$ 128,00 |
 
 **Parágrafo único.** O registro das especialidades do médico oriundo de outro Conselho Regional de Medicina ocorrerá após a conclusão de sua inscrição, em procedimento simplificado e sem cobrança de taxa.
 
@@ -145,7 +157,11 @@ II - juros de 1% (um por cento) ao mês, calculados de acordo com a regra pro ra
 
 **Art. 21.** Os valores das taxas de serviços a serem cobrados de pessoas jurídicas para o exercício de 2025, que deverão ser quitados integralmente, ficam fixados da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Incisos</p></td>      <td rowspan="1" colspan="1"><p>Taxa de pessoa jurídica</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Taxa de inscrição ou reinscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.170,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Certificado ou renovação de certificado</p></td>      <td rowspan="1" colspan="1"><p>R$ 163,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Alteração contratual</p></td>      <td rowspan="1" colspan="1"><p>R$ 163,00</p></td>     </tr>    </tbody>   </table>
+| Incisos | Taxa de pessoa jurídica | Valor |
+| --- | --- | --- |
+| I | Taxa de inscrição ou reinscrição | R$ 1.170,00 |
+| II | Certificado ou renovação de certificado | R$ 163,00 |
+| III | Alteração contratual | R$ 163,00 |
 
 **§ 1°** O valor referente à taxa de Renovação de Certificado, conforme inciso II do caput deste artigo, será lançado juntamente com a anuidade devida pela pessoa jurídica, estabelecida no art. 12 desta Resolução.
 

@@ -141,16 +141,35 @@ BRUNO FUNCHAL
 
 ## ANEXO I
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Equivalência</p></td><td rowspan="1" colspan="1"><p>Agências Reguladoras</p></td></tr><tr><td rowspan="1" colspan="1"><p>Natureza Especial (NE)</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-6</p></td><td rowspan="1" colspan="1"><p>CD I e CD II</p></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-5</p></td><td rowspan="1" colspan="1"><p>CGE I</p></td></tr></table>
+| Equivalência | Agências Reguladoras |
+| --- | --- |
+| Natureza Especial (NE) |  |
+| DAS-6 | CD I e CD II |
+| DAS-5 | CGE I |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Equivalência</p></td><td rowspan="1" colspan="2"><p>Poder Legislativo</p></td><td rowspan="1" colspan="1"><p>Poder Judiciário</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Câmara dos Deputados</p></td><td rowspan="1" colspan="1"><p>Senado Federal</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Natureza Especial (NE)</p></td><td rowspan="1" colspan="1"><p>FC-06</p></td><td rowspan="1" colspan="1"><p>FC - 05</p></td><td rowspan="1" colspan="1"><p>CJ-4</p></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-6</p></td><td rowspan="1" colspan="1"><p>CNE - 07 e FC -05</p></td><td rowspan="1" colspan="1"><p>SF-02 e 03 / FC-04</p></td><td rowspan="1" colspan="1"><p>CJ-3</p></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-5</p></td><td rowspan="1" colspan="1"><p>CNE-09, SP-24 e 25 e FC-04</p></td><td rowspan="1" colspan="1"><p>SF-01 e AP-12 / FC-03</p></td><td rowspan="1" colspan="1"><p>CJ-2</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>Equivalência</td><td colspan="2">Poder Legislativo</td><td>Poder Judiciário</td></tr>
+<tr><td></td><td>Câmara dos Deputados</td><td>Senado Federal</td><td></td></tr>
+<tr><td>Natureza Especial (NE)</td><td>FC-06</td><td>FC - 05</td><td>CJ-4</td></tr>
+<tr><td>DAS-6</td><td>CNE - 07 e FC -05</td><td>SF-02 e 03 / FC-04</td><td>CJ-3</td></tr>
+<tr><td>DAS-5</td><td>CNE-09, SP-24 e 25 e FC-04</td><td>SF-01 e AP-12 / FC-03</td><td>CJ-2</td></tr>
+</table>
 
 ## ANEXO III
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Equivalência</p></td><td rowspan="1" colspan="1"><p>Instituições Federais de Ensino</p></td></tr><tr><td rowspan="1" colspan="1"><p>Natureza Especial (NE)</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-6</p></td><td rowspan="1" colspan="1"><p>CD 1</p></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-5</p></td><td rowspan="1" colspan="1"><p>CD 2</p></td></tr></table>
+| Equivalência | Instituições Federais de Ensino |
+| --- | --- |
+| Natureza Especial (NE) |  |
+| DAS-6 | CD 1 |
+| DAS-5 | CD 2 |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Equivalência</p></td><td rowspan="1" colspan="1"><p>Ministério Público da União</p></td></tr><tr><td rowspan="1" colspan="1"><p>Natureza Especial (NE)</p></td><td rowspan="1" colspan="1"><p>Secretário-Geral do MPU</p></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-6</p></td><td rowspan="1" colspan="1"><p>CC-07</p></td></tr><tr><td rowspan="1" colspan="1"><p>DAS-5</p></td><td rowspan="1" colspan="1"><p>CC-06</p></td></tr></table>
+| Equivalência | Ministério Público da União |
+| --- | --- |
+| Natureza Especial (NE) | Secretário-Geral do MPU |
+| DAS-6 | CC-07 |
+| DAS-5 | CC-06 |

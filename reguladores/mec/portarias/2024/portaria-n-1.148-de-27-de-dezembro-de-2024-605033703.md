@@ -53,7 +53,13 @@ Foi disponibilizada no Portal de Convênios a relação dos convênios operacion
 
 Quadro 1: Distribuição dos convênios do FNDE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convênios</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa A sem ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa A com ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa B sem ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa B com ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não elegível</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| Convênios | Quantidade |
+| --- | --- |
+| Elegíveis Faixa A sem ocorrência em trilha | 90 |
+| Elegíveis Faixa A com ocorrência em trilha | 26 |
+| Elegíveis Faixa B sem ocorrência em trilha | 37 |
+| Elegíveis Faixa B com ocorrência em trilha | 8 |
+| Não elegível | 3 |
 
 Visando subsidiar a tomada de decisão da Presidente do FNDE quanto aos limites de tolerância ao risco para atender ao art. 4º da Portaria Conjunta nº 41/2023, procedeu-se à estimativa do custo da análise de uma prestação de contas, conforme a seguir explicitado.
 
@@ -63,7 +69,15 @@ A metodologia para o cálculo dos limites de tolerância ao risco apresenta o qu
 
 Quadro 2: Intervalos de nota de risco
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Intervalo de risco</p></td>      <td rowspan="1" colspan="1"><p>Início</p></td>      <td rowspan="1" colspan="1"><p>Fim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,4)</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;0,4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,5)</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,6)</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;0,6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,7)</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;0,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,8)</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;0,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 0,9)</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;0,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>[0,0 a 1]</p></td>      <td rowspan="1" colspan="1"><p>&gt;= 0,0</p></td>      <td rowspan="1" colspan="1"><p>&lt;=1,0</p></td>     </tr>    </tbody>   </table>
+| Intervalo de risco | Início | Fim |
+| --- | --- | --- |
+| [0,0 a 0,4) | &gt;= 0,0 | &lt;0,4 |
+| [0,0 a 0,5) | &gt;= 0,0 | &lt;0,5 |
+| [0,0 a 0,6) | &gt;= 0,0 | &lt;0,6 |
+| [0,0 a 0,7) | &gt;= 0,0 | &lt;0,7 |
+| [0,0 a 0,8) | &gt;= 0,0 | &lt;0,8 |
+| [0,0 a 0,9) | &gt;= 0,0 | &lt;0,9 |
+| [0,0 a 1] | &gt;= 0,0 | &lt;=1,0 |
 
 O Ministério da Educação - MEC realizou um projeto, que consta no Relatório de Análise do Custo do Processo de Prestação de Contas do FNDE (Processo nº 23034.034234/2024-44), com o objetivo de determinar o custo de análise da prestação de contas - PC dos principais programas do FNDE e o impacto que seria gerado no passivo pelo arquivamento das prestações de contas com valores inferiores ao custo de análise.
 
@@ -77,19 +91,36 @@ Nesse sentido, classificaram-se as transferências da relação de convênios pa
 
 Quadro 3: Custo unitário da análise por modelo de complexidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa (Modelo de Complexidade)</p></td>      <td rowspan="1" colspan="1"><p>Custo Unitário da Análise</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caminho da Escola (menor complexidade)</p></td>      <td rowspan="1" colspan="1"><p>R$ 18.397,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras (maior complexidade)</p></td>      <td rowspan="1" colspan="1"><p>R$ 30.178,45</p></td>     </tr>    </tbody>   </table>
+| Programa (Modelo de Complexidade) | Custo Unitário da Análise |
+| --- | --- |
+| Caminho da Escola (menor complexidade) | R$ 18.397,57 |
+| Obras (maior complexidade) | R$ 30.178,45 |
 
 Desse modo, após apuração dos 164 convênios constantes na Planilha de Convênios FNDE, foi possível apresentar a seguinte classificação:
 
 Quadro 4: Quantitativos de convênios por modelo de complexidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Convênios</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Menor Complexidade</p></td>      <td rowspan="1" colspan="1"><p>Maior Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa A sem ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa A com ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa B sem ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Elegíveis Faixa B com ocorrência em trilha</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não elegíveis</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>    </tbody>   </table>
+| Convênios | Quantidade | Menor Complexidade | Maior Complexidade |
+| --- | --- | --- | --- |
+| Elegíveis Faixa A sem ocorrência em trilha | 90 | 5 | 85 |
+| Elegíveis Faixa A com ocorrência em trilha | 26 | 4 | 22 |
+| Elegíveis Faixa B sem ocorrência em trilha | 37 | - | 37 |
+| Elegíveis Faixa B com ocorrência em trilha | 8 | - | 8 |
+| Não elegíveis | 3 | - | 3 |
 
 A fim de estipular um valor único para o custo das análises das transferências apresentadas na Planilha de Convênios do FNDE, com base nos modelos de complexidade (mais complexo e menos complexo) e na quantidade de convênios em cada categoria, foi considerado o custo médio de análise como o valor gasto em cada avaliação. Esse cálculo, apresentado no quadro abaixo, corresponde à média ponderada do custo de análise referente a esses instrumentos, utilizando os valores de 2016 obtidos no estudo do MEC, conforme quadro 3, e atualizando-os monetariamente para o ano de 2024, utilizando o Índice de Preços ao Consumidor Amplo (IPCA), tal como demonstrado no quadro abaixo:
 
 Quadro 5: Custo médio de análise dos instrumentos na Planilha de Convênios FNDE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Modelo de Complexidade</p></td>      <td rowspan="1" colspan="1"><p>Quantidade</p></td>      <td rowspan="1" colspan="1"><p>Custo Unitário da Análise</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Caminho da Escola (menor complexidade)</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.917,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Obras (maior complexidade)</p></td>      <td rowspan="1" colspan="1"><p>157</p></td>      <td rowspan="1" colspan="1"><p>R$ 44.154,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="3"><p>Custo Médio de Análise = Média Ponderada dos Custos dos Modelos de Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="3"><p>R$ 43.418,54*</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>A</td><td>B</td><td>C</td></tr>
+<tr><td>1</td><td>Modelo de Complexidade</td><td>Quantidade</td><td>Custo Unitário da Análise</td></tr>
+<tr><td>2</td><td>Caminho da Escola (menor complexidade)</td><td>7</td><td>R$ 26.917,58</td></tr>
+<tr><td>3</td><td>Obras (maior complexidade)</td><td>157</td><td>R$ 44.154,25</td></tr>
+<tr><td>4</td><td colspan="3">Custo Médio de Análise = Média Ponderada dos Custos dos Modelos de Complexidade</td></tr>
+<tr><td>5</td><td colspan="3">R$ 43.418,54*</td></tr>
+</table>
 
 \*Foi utilizada a seguinte fórmula no Excel: =SOMARPRODUTO(B2:B3;C2:C3)/SOMA(B2:B3)
 
@@ -99,7 +130,11 @@ Atinente ao impacto desse arquivamento, o estudo realizado pelo MEC explana que 
 
 Quadro 6: Impacto do arquivamento das PCs com valores de repasse inferiores ao custo de análise
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Caminho da Escola</p></td>      <td rowspan="1" colspan="1"><p>Obras</p></td>      <td rowspan="1" colspan="1"><p>Total dos Programas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Volume do Passivo</p></td>      <td rowspan="1" colspan="1"><p>3.607</p></td>      <td rowspan="1" colspan="1"><p>17.354</p></td>      <td rowspan="1" colspan="1"><p>144.012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Inferior ao Valor do Custo Médio Padrão</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>1.702</p></td>      <td rowspan="1" colspan="1"><p>24.501</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>% Inferior ao Valor do Custo Médio Total</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>9,81%</p></td>      <td rowspan="1" colspan="1"><p>17,01%</p></td>     </tr>    </tbody>   </table>
+|  | Caminho da Escola | Obras | Total dos Programas |
+| --- | --- | --- | --- |
+| Volume do Passivo | 3.607 | 17.354 | 144.012 |
+| Quantidade Inferior ao Valor do Custo Médio Padrão | 0 | 1.702 | 24.501 |
+| % Inferior ao Valor do Custo Médio Total | 0 | 9,81% | 17,01% |
 
 Quanto ao custo de oportunidade (CO), que é uma das variáveis quantitativas a ser calculada pelo órgão concedente, ele pode ser representado pela disponibilidade das áreas que não estão envolvidas nos processos de análise informatizada, o que permite que elas se concentrem nas demais atividades igualmente importantes, como as relacionadas ao diagnóstico do cumprimento das metas do Plano Nacional de Educação vigente, o acompanhamento contínuo das políticas públicas, o desenvolvimento e fortalecimento da Ciência de Dados no âmbito do FNDE, e o atendimento das demandas internas e externas de forma mais ágil, priorizando aquelas com maior potencial de causar prejuízos ao erário.
 

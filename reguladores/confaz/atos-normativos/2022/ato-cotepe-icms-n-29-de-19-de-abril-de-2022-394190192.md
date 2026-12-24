@@ -25,7 +25,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Sant
 
 **Art. 1º** O campo referente ao Estado de Santa Catarina, com os itens 1 e 2, fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 3, de 13 de janeiro de 2022, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DO TTD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>02.003.402/0046-77</p></td>      <td rowspan="1" colspan="1"><p>ADM DO BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>1º.01.2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>02.914.460/0327-88</p></td>      <td rowspan="1" colspan="1"><p>SEARA ALIMENTOS LTDA</p></td>      <td rowspan="1" colspan="1"><p>1º.04.2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: SANTA CATARINA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DO TTD</td></tr>
+<tr><td>1</td><td>SC</td><td>02.003.402/0046-77</td><td>ADM DO BRASIL LTDA</td><td>1º.01.2022</td></tr>
+<tr><td>2</td><td>SC</td><td>02.914.460/0327-88</td><td>SEARA ALIMENTOS LTDA</td><td>1º.04.2022</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

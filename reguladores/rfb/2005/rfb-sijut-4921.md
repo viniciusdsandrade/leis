@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4921/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4921/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4921"
-sha256_texto: "cf0592e2fa9f4419856481fbba03769628373cb5f14d8d42c0fcf8338de0c8a1"
+sha256_texto: "32d5ab8184ea9be023fe79dbebb301ae8f56547e8287efd182aef6ddefda6341"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 53, de 9 de setembro de 2005
@@ -27,6 +27,10 @@ Artigo único. Os produtos relacionados neste Ato Declaratório Executivo, para 
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 04691736000104 Kualytá De 671 a 1000 2208.90.00 L 04805395000150 Pingos del Plata De 671 a 1000 2208.90.00 L 95820676000138 Leão 16 De 671 a 1000 2208.90.00 L
 
-<table>    <tbody>      <tr>        <td>          <p><strong>CNPJ</strong></p>        </td>        <td>          <p><strong>MARCA           COMERCIAL</strong></p>        </td>        <td>          <p><strong>CAPACIDADE</strong></p>          <p><strong>(mililitros)</strong></p>        </td>        <td>          <p><strong>CÓDIGO</strong></p>          <p><strong>TIPI</strong></p>        </td>        <td>          <p><strong>ENQUADRAMENTO</strong></p>          <p><strong>(letra)</strong></p>        </td>      </tr>      <tr>        <td>          <p>04691736000104</p>        </td>        <td>          <p>Kualytá</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2208.90.00</p>        </td>        <td>          <p>L</p>        </td>      </tr>      <tr>        <td>          <p>04805395000150</p>        </td>        <td>          <p>Pingos           del Plata</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2208.90.00</p>        </td>        <td>          <p>L</p>        </td>      </tr>      <tr>        <td>          <p>95820676000138</p>        </td>        <td>          <p>Leão           16</p>        </td>        <td>          <p>De           671 a 1000</p>        </td>        <td>          <p>2208.90.00</p>        </td>        <td>          <p>L</p>        </td>      </tr>    </tbody>  </table>
+| **CNPJ** | **MARCA COMERCIAL** | **CAPACIDADE**<br>**(mililitros)** | **CÓDIGO**<br>**TIPI** | **ENQUADRAMENTO**<br>**(letra)** |
+| --- | --- | --- | --- | --- |
+| 04691736000104 | Kualytá | De 671 a 1000 | 2208.90.00 | L |
+| 04805395000150 | Pingos del Plata | De 671 a 1000 | 2208.90.00 | L |
+| 95820676000138 | Leão 16 | De 671 a 1000 | 2208.90.00 | L |
 
 PAULO RICARDO DE SOUZA CARDOSO

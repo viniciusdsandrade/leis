@@ -57,4 +57,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 MUNICÍPIO BENEFICIADO COM VALOR DE TRANSFERÊNCIA EM PARCELA ÚNICA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>DECRETO PUBLICADO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA PARCELA DE REFERÊNCIA FEVEREIRO/ 2022</p></td>      <td rowspan="1" colspan="1"><p>VALOR TRANSFERIDO EM PARCELA ÚNICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>PETRÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>330390</p></td>      <td rowspan="1" colspan="1"><p>DECRETO N° 033, DE 15 DE FEVEREIRO DE 2022/</p><p>PORTARIA SEDEC/MDR N°395, DE 16 DE FEVEREIRO DE 2022</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.743.166,38</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.486.332,76</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | DECRETO PUBLICADO | VALOR DA PARCELA DE REFERÊNCIA FEVEREIRO/ 2022 | VALOR TRANSFERIDO EM PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- |
+| RIO DE JANEIRO | PETRÓPOLIS | 330390 | DECRETO N° 033, DE 15 DE FEVEREIRO DE 2022/<br>PORTARIA SEDEC/MDR N°395, DE 16 DE FEVEREIRO DE 2022 | R$ 1.743.166,38 | R$ 3.486.332,76 |

@@ -33,4 +33,9 @@ EDSON FIEL FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>DATA DE EFEITOS DA EXCLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13.438.395/0001-50</p></td>      <td rowspan="1" colspan="1"><p>ESCOLA SOL NASCENTE LTDA</p></td>      <td rowspan="1" colspan="1"><p>18050.004684/2008-54</p></td>      <td rowspan="1" colspan="1"><p>01/08/2019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14.831.731/0001-01</p></td>      <td rowspan="1" colspan="1"><p>SANTOS &amp; ALMEIDA SUPERMERCADO LTDA</p></td>      <td rowspan="1" colspan="1"><p>10271.055752/2002-95</p></td>      <td rowspan="1" colspan="1"><p>03/02/2020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41.989.716/0001-40</p></td>      <td rowspan="1" colspan="1"><p>HOTEL SAN REMO LTDA</p></td>      <td rowspan="1" colspan="1"><p>35031.000494/2004-81</p></td>      <td rowspan="1" colspan="1"><p>01/02/2018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42.395.251/0001-62</p></td>      <td rowspan="1" colspan="1"><p>P&amp;A GRAFICA E EDITORA LTDA</p></td>      <td rowspan="1" colspan="1"><p>18050.004675/2008-63</p></td>      <td rowspan="1" colspan="1"><p>01/09/2020</p></td>     </tr>    </tbody>   </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITOS DA EXCLUSÃO |
+| --- | --- | --- | --- |
+| 13.438.395/0001-50 | ESCOLA SOL NASCENTE LTDA | 18050.004684/2008-54 | 01/08/2019 |
+| 14.831.731/0001-01 | SANTOS &amp; ALMEIDA SUPERMERCADO LTDA | 10271.055752/2002-95 | 03/02/2020 |
+| 41.989.716/0001-40 | HOTEL SAN REMO LTDA | 35031.000494/2004-81 | 01/02/2018 |
+| 42.395.251/0001-62 | P&amp;A GRAFICA E EDITORA LTDA | 18050.004675/2008-63 | 01/09/2020 |

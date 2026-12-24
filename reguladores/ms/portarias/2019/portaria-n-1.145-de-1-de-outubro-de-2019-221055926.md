@@ -31,7 +31,10 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento a a seguir, como Unidade de Assistência de Alta Complexidade em Nefrologia com Hemodiálise e Unidade de Assistência de Alta Complexidade em Nefrologia com Diálise peritoneal, com a exclusão dos códigos de habilitação 15.04 e 15.05.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Gestão</p></td><td><p>Tipo de habilitação</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td></tr><tr><td><p>SP</p></td><td><p>SÃO ROQUE</p></td><td><p>MUNICIPAL</p></td><td><p>UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE (CÓD. 15.04)</p></td><td><p>7055080</p></td><td><p>CENTRO MÉDICO E NEFROLÓGICO - CEMENE</p></td></tr><tr><td></td><td></td><td></td><td><p>E UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM DIÁLISE PERITONEAL (CÓD. 15.05).</p><p></p></td><td></td><td></td></tr></table>
+| UF | Município | Gestão | Tipo de habilitação | CNES | Estabelecimento |
+| --- | --- | --- | --- | --- | --- |
+| SP | SÃO ROQUE | MUNICIPAL | UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM HEMODIÁLISE (CÓD. 15.04) | 7055080 | CENTRO MÉDICO E NEFROLÓGICO - CEMENE |
+|  |  |  | E UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM NEFROLOGIA COM DIÁLISE PERITONEAL (CÓD. 15.05). |  |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação
 

@@ -35,7 +35,10 @@ Ampliação de limite de empenho e movimentação financeira
 
 Em Reais
 
-<table><tr></tr><tr><td><p>Projeto/Atividade</p></td><td><p>Natureza de Despesa</p></td><td><p>Fonte</p></td><td><p>Valor</p></td></tr><tr><td><p>01.032.0550.4018.0001- Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</p></td><td><p>4.4.90.00</p></td><td><p>0100</p></td><td><p>9.248,00</p></td></tr><tr><td><p>Total</p></td><td><p>9.248,00</p></td></tr></table>
+| Projeto/Atividade | Natureza de Despesa | Fonte | Valor |
+| --- | --- | --- | --- |
+| 01.032.0550.4018.0001- Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais) | 4.4.90.00 | 0100 | 9.248,00 |
+| Total | 9.248,00 |  |  |
 
 ## ANEXO II
 
@@ -47,7 +50,12 @@ Demonstrativo da dotação orçamentária aprovada na LOA 2019 e limitação de 
 
 "Em Reais
 
-<table><tr></tr><tr><td><p>Ação</p></td><td><p>Natureza de Despesa</p></td><td><p>Dotação Autorizada</p></td><td><p>Limitação de Empenho e Movimentação Financeira</p></td></tr><tr><td><p>01.032.0550.4018.0001- Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</p></td><td><p>4.4.90.00</p></td><td><p>22.951.335,00</p></td><td><p>16.159,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>22.951.335,00</p></td><td><p>16.159,00</p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UNIDADE ORÇAMENTÁRIA</p></td><td><p>Dotação Total Autorizada</p></td><td><p>Limitação de Empenho e Movimentação Financeira</p></td></tr><tr><td><p>TRIBUNAL DE CONTAS DA UNIÃO</p></td><td><p>2.233.179.976,00</p></td><td><p>16.159,00</p></td></tr></table>
+| Ação | Natureza de Despesa | Dotação Autorizada | Limitação de Empenho e Movimentação Financeira |
+| --- | --- | --- | --- |
+| 01.032.0550.4018.0001- Fiscalização da Aplicação dos Recursos Públicos Federais- PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais) | 4.4.90.00 | 22.951.335,00 | 16.159,00 |
+| TOTAL | 22.951.335,00 | 16.159,00 |  |
+| UNIDADE ORÇAMENTÁRIA | Dotação Total Autorizada | Limitação de Empenho e Movimentação Financeira |  |
+| TRIBUNAL DE CONTAS DA UNIÃO | 2.233.179.976,00 | 16.159,00 |  |
 
 ## ANEXO III
 
@@ -57,4 +65,18 @@ Demonstrativo da dotação orçamentária aprovada na LOA 2019 e limitação de 
 
 Em Reais
 
-<table><tr></tr><tr><td><p>Mês</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>Outras Despesas Correntes e Capital</p></td><td><p>Total Mensal</p></td></tr><tr><td><p>Janeiro</p></td><td><p>157.949.211,00</p></td><td><p>6.719.458,00</p></td><td><p>164.668.669,00</p></td></tr><tr><td><p>Fevereiro</p></td><td><p>157.949.211,00</p></td><td><p>29.444.082,00</p></td><td><p>187.393.293,00</p></td></tr><tr><td><p>Março</p></td><td><p>157.949.211,00</p></td><td><p>24.507.324,00</p></td><td><p>182.456.535,00</p></td></tr><tr><td><p>Abril</p></td><td><p>162.393.656,00</p></td><td><p>24.879.047,00</p></td><td><p>187.272.703,00</p></td></tr><tr><td><p>Maio</p></td><td><p>162.393.656,00</p></td><td><p>24.879.047,00</p></td><td><p>187.272.703,00</p></td></tr><tr><td><p>Junho</p></td><td><p>181.473.462,00</p></td><td><p>24.878.816,00</p></td><td><p>206.352.278,00</p></td></tr><tr><td><p>Julho</p></td><td><p>159.213.688,00</p></td><td><p>24.878.816,00</p></td><td><p>184.092.504,00</p></td></tr><tr><td><p>Agosto</p></td><td><p>159.213.688,00</p></td><td><p>24.878.479,00</p></td><td><p>184.092.167,00</p></td></tr><tr><td><p>Setembro</p></td><td><p>159.213.688,00</p></td><td><p>24.878.477,00</p></td><td><p>184.092.165,00</p></td></tr><tr><td><p>Outubro</p></td><td><p>165.380.354,00</p></td><td><p>18.714.893,00</p></td><td><p>184.095.247,00</p></td></tr><tr><td><p>Novembro</p></td><td><p>165.380.354,00</p></td><td><p>18.714.893,00</p></td><td><p>184.095.247,00</p></td></tr><tr><td><p>Dezembro</p></td><td><p>165.380.319,00</p></td><td><p>28.714.884,00</p></td><td><p>194.095.203,00</p></td></tr><tr><td><p>Total</p></td><td><p>1.953.890.498,00</p></td><td><p>276.088.216,00</p></td><td><p>2.229.978.714,00</p></td></tr></table>
+| Mês | Pessoal e Encargos Sociais | Outras Despesas Correntes e Capital | Total Mensal |
+| --- | --- | --- | --- |
+| Janeiro | 157.949.211,00 | 6.719.458,00 | 164.668.669,00 |
+| Fevereiro | 157.949.211,00 | 29.444.082,00 | 187.393.293,00 |
+| Março | 157.949.211,00 | 24.507.324,00 | 182.456.535,00 |
+| Abril | 162.393.656,00 | 24.879.047,00 | 187.272.703,00 |
+| Maio | 162.393.656,00 | 24.879.047,00 | 187.272.703,00 |
+| Junho | 181.473.462,00 | 24.878.816,00 | 206.352.278,00 |
+| Julho | 159.213.688,00 | 24.878.816,00 | 184.092.504,00 |
+| Agosto | 159.213.688,00 | 24.878.479,00 | 184.092.167,00 |
+| Setembro | 159.213.688,00 | 24.878.477,00 | 184.092.165,00 |
+| Outubro | 165.380.354,00 | 18.714.893,00 | 184.095.247,00 |
+| Novembro | 165.380.354,00 | 18.714.893,00 | 184.095.247,00 |
+| Dezembro | 165.380.319,00 | 28.714.884,00 | 194.095.203,00 |
+| Total | 1.953.890.498,00 | 276.088.216,00 | 2.229.978.714,00 |

@@ -43,4 +43,53 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO DE ALOCAÇÃO TEMPORÁRIA</p></td>      <td rowspan="1" colspan="1"><p>NOME PARTICIPANTE DO PMMB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMARGOSA/BA</p></td>      <td rowspan="1" colspan="1"><p>Alynne Rodrigues Ferreira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANGICAL/BA</p></td>      <td rowspan="1" colspan="1"><p>Josefina Martins de Araújo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANGICAL/BA</p></td>      <td rowspan="1" colspan="1"><p>Mariane Cristina de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APUAREMA/BA</p></td>      <td rowspan="1" colspan="1"><p>Miguel Angel Anez Parada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BELMONTE/BA</p></td>      <td rowspan="1" colspan="1"><p>Josiene da Costa Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BELMONTE/BA</p></td>      <td rowspan="1" colspan="1"><p>Isac Marques da Silva Filho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CANAVIEIRAS/BA</p></td>      <td rowspan="1" colspan="1"><p>Elias de Jesus Junior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARINHANHA/BA</p></td>      <td rowspan="1" colspan="1"><p>Glauber de Abreu Chaves</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATOLÂNDIA/BA</p></td>      <td rowspan="1" colspan="1"><p>Márcio Victor Viana Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COTEGIPE/BA</p></td>      <td rowspan="1" colspan="1"><p>Samuel Edson Tonini da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DÁRIO MEIRA/BA</p></td>      <td rowspan="1" colspan="1"><p>Udevânia Madeira de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DÁRIO MEIRA/BA</p></td>      <td rowspan="1" colspan="1"><p>Eder Rômulo Soares Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GANDÚ/BA</p></td>      <td rowspan="1" colspan="1"><p>Amanda Laurien Martins Soares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GANDÚ/BA</p></td>      <td rowspan="1" colspan="1"><p>Estela Maria Mota Oleiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUARATINGA/BA</p></td>      <td rowspan="1" colspan="1"><p>Marcus Vinícius Barros de Carvalho+A20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IGRAPIÚNA/BA</p></td>      <td rowspan="1" colspan="1"><p>Elaine Assunta Erlo Gomez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IGRAPIÚNA/BA</p></td>      <td rowspan="1" colspan="1"><p>Evelyn da Silva Vieira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IPIAÚ/BA</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Carlos Rebouças da Cunha</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITARANTIM/BA</p></td>      <td rowspan="1" colspan="1"><p>Ana Karina de Souza Vargens</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITAMBÉ/BA</p></td>      <td rowspan="1" colspan="1"><p>Tatiane Ferreira dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITAMBÉ/BA</p></td>      <td rowspan="1" colspan="1"><p>Ana Jamilly Abrantes dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITAJUÍPE/BA</p></td>      <td rowspan="1" colspan="1"><p>Ariane Clara Marques dos Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITAJUÍPE/BA</p></td>      <td rowspan="1" colspan="1"><p>Núbia Ferreira Marques</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITAMARAJÚ/BA</p></td>      <td rowspan="1" colspan="1"><p>Aylanne Pereira Carvalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITAMARAJÚ/BA</p></td>      <td rowspan="1" colspan="1"><p>Rita Cândida Scagliusi de Morais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITABUNA/BA</p></td>      <td rowspan="1" colspan="1"><p>Daisy da Cruz Barbosa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IBICUÍ/BA</p></td>      <td rowspan="1" colspan="1"><p>Fabrini Alves Moreira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IBICARAÍ/TAPEROÁ/BA</p></td>      <td rowspan="1" colspan="1"><p>Karen Júlia Mansilla Rivero</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ILHÉUS/BA</p></td>      <td rowspan="1" colspan="1"><p>Karina Cristina Gabriel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JIQUIRIÇÁ/BA</p></td>      <td rowspan="1" colspan="1"><p>Lidiane Cristina Kehl</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUCURUÇÚ</p></td>      <td rowspan="1" colspan="1"><p>Luciana Tobias de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JUCURUÇÚ</p></td>      <td rowspan="1" colspan="1"><p>Jaqueline Fonseca da Silva Lobo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEDEIROS NETO/BA</p></td>      <td rowspan="1" colspan="1"><p>Maria de Fátima Mendes Miranda Ferreira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUCUGÊ/BA</p></td>      <td rowspan="1" colspan="1"><p>Cintia de Jesus Cordeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUQUÉM DE S.FRANCISCO/BA</p></td>      <td rowspan="1" colspan="1"><p>Thiago da Silva Freitas Teixeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRADO/BA</p></td>      <td rowspan="1" colspan="1"><p>Alessandra Silva do Nascimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PRADO/BA</p></td>      <td rowspan="1" colspan="1"><p>Jamayra dos Santos da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARATINGA/BA</p></td>      <td rowspan="1" colspan="1"><p>Luciana Trois Pelicioli</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARATINGA/BA</p></td>      <td rowspan="1" colspan="1"><p>Daiane Guerreiro do Amaral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PIRAÍ DO NORTE/BA</p></td>      <td rowspan="1" colspan="1"><p>Dinamara da Silva Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RIACHO DE SANTANA/BA</p></td>      <td rowspan="1" colspan="1"><p>Geovânia Mandira de Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TEOLÂNDIA/BA</p></td>      <td rowspan="1" colspan="1"><p>Josefa de Oliveira Aquino Delgado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TEOLÂNDIA/BA</p></td>      <td rowspan="1" colspan="1"><p>Claudiomar José Ribeiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UBAÍRA/BA</p></td>      <td rowspan="1" colspan="1"><p>Hermann Hoffman Venicius Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>WANDERLEY/BA</p></td>      <td rowspan="1" colspan="1"><p>Stenio Camilo Gomes Machado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DSEI/BA-IBOTIRAMA</p></td>      <td rowspan="1" colspan="1"><p>Genilson do Nascimento Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DSEI/BA-IBOTIRAMA</p></td>      <td rowspan="1" colspan="1"><p>Érica de Souza Moreira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DSEI/BA-IBOTIRAMA</p></td>      <td rowspan="1" colspan="1"><p>Laércio Santos Conceição</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIO DE ALOCAÇÃO TEMPORÁRIA | NOME PARTICIPANTE DO PMMB |
+| --- | --- |
+| AMARGOSA/BA | Alynne Rodrigues Ferreira |
+| ANGICAL/BA | Josefina Martins de Araújo |
+| ANGICAL/BA | Mariane Cristina de Oliveira |
+| APUAREMA/BA | Miguel Angel Anez Parada |
+| BELMONTE/BA | Josiene da Costa Souza |
+| BELMONTE/BA | Isac Marques da Silva Filho |
+| CANAVIEIRAS/BA | Elias de Jesus Junior |
+| CARINHANHA/BA | Glauber de Abreu Chaves |
+| CATOLÂNDIA/BA | Márcio Victor Viana Santos |
+| COTEGIPE/BA | Samuel Edson Tonini da Silva |
+| DÁRIO MEIRA/BA | Udevânia Madeira de Oliveira |
+| DÁRIO MEIRA/BA | Eder Rômulo Soares Silva |
+| GANDÚ/BA | Amanda Laurien Martins Soares |
+| GANDÚ/BA | Estela Maria Mota Oleiro |
+| GUARATINGA/BA | Marcus Vinícius Barros de Carvalho+A20 |
+| IGRAPIÚNA/BA | Elaine Assunta Erlo Gomez |
+| IGRAPIÚNA/BA | Evelyn da Silva Vieira |
+| IPIAÚ/BA | Alexandre Carlos Rebouças da Cunha |
+| ITARANTIM/BA | Ana Karina de Souza Vargens |
+| ITAMBÉ/BA | Tatiane Ferreira dos Santos |
+| ITAMBÉ/BA | Ana Jamilly Abrantes dos Santos |
+| ITAJUÍPE/BA | Ariane Clara Marques dos Santos |
+| ITAJUÍPE/BA | Núbia Ferreira Marques |
+| ITAMARAJÚ/BA | Aylanne Pereira Carvalho |
+| ITAMARAJÚ/BA | Rita Cândida Scagliusi de Morais |
+| ITABUNA/BA | Daisy da Cruz Barbosa |
+| IBICUÍ/BA | Fabrini Alves Moreira |
+| IBICARAÍ/TAPEROÁ/BA | Karen Júlia Mansilla Rivero |
+| ILHÉUS/BA | Karina Cristina Gabriel |
+| JIQUIRIÇÁ/BA | Lidiane Cristina Kehl |
+| JUCURUÇÚ | Luciana Tobias de Oliveira |
+| JUCURUÇÚ | Jaqueline Fonseca da Silva Lobo |
+| MEDEIROS NETO/BA | Maria de Fátima Mendes Miranda Ferreira |
+| MUCUGÊ/BA | Cintia de Jesus Cordeiro |
+| MUQUÉM DE S.FRANCISCO/BA | Thiago da Silva Freitas Teixeira |
+| PRADO/BA | Alessandra Silva do Nascimento |
+| PRADO/BA | Jamayra dos Santos da Silva |
+| PARATINGA/BA | Luciana Trois Pelicioli |
+| PARATINGA/BA | Daiane Guerreiro do Amaral |
+| PIRAÍ DO NORTE/BA | Dinamara da Silva Santos |
+| RIACHO DE SANTANA/BA | Geovânia Mandira de Oliveira |
+| TEOLÂNDIA/BA | Josefa de Oliveira Aquino Delgado |
+| TEOLÂNDIA/BA | Claudiomar José Ribeiro |
+| UBAÍRA/BA | Hermann Hoffman Venicius Santos |
+| WANDERLEY/BA | Stenio Camilo Gomes Machado |
+| DSEI/BA-IBOTIRAMA | Genilson do Nascimento Silva |
+| DSEI/BA-IBOTIRAMA | Érica de Souza Moreira |
+| DSEI/BA-IBOTIRAMA | Laércio Santos Conceição |

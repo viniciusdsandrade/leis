@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39623/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39623/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39623"
-sha256_texto: "82f391ae714f0318a05cf9fcf530766fdfe37ea57a1ee5d562a6cd5e2bbe63f2"
+sha256_texto: "028cd68d4227ff8828267a0135ca2a47fa1a244f3ad67293c778dd9dce7957d8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 80, de 19 de fevereiro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>76.645.506/0001-10 </p>    </td>    <td>    <p>76.989.300/0001-07 </p>    </td>    <td>    <p>82.293.366/0001-60 </p>    </td>   </tr>  </table>
+| 76.645.506/0001-10 | 76.989.300/0001-07 | 82.293.366/0001-60 |
+| --- | --- | --- |

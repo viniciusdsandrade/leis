@@ -21,11 +21,17 @@ O Reitor Substituto do Instituto Federal de Educação, Ciência e Tecnologia do
 
 I. EXTINGUIR, da Estrutura Organizacional do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - IFAM/campus Manaus Centro, a Coordenação, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Multimeios</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | CÓDIGO |
+| --- | --- |
+| Coordenação de Multimeios | FG-02 |
 
 II. CRIAR, na estrutura organizacional do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - IFAM/campus Manaus Centro, a Coordenação e os Núcleos, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Geral de Comunicação e Eventos - CGCE</p></td>      <td rowspan="1" colspan="1"><p>Diretoria Geral</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Comunicação e Eventos</p></td>      <td rowspan="1" colspan="1"><p>CGCE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Multimeios</p></td>      <td rowspan="1" colspan="1"><p>CGCE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação Geral de Comunicação e Eventos - CGCE | Diretoria Geral | FG-02 |
+| Núcleo de Comunicação e Eventos | CGCE | S/F |
+| Núcleo de Multimeios | CGCE | S/F |
 
 III. Esta Portaria entra em vigor na data de sua publicação.
 

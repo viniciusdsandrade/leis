@@ -55,4 +55,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Leitos de UTI, adulto tipo III</p></td><td><p>Valor anual</p></td></tr><tr><td><p>SP</p></td><td><p>352930</p></td><td><p>Matão</p></td><td><p>Hospital Carlos Fernando Malzoni Matão</p></td><td><p>2090961</p></td><td><p>Estadual</p></td><td><p>08</p></td><td><p>914.240,32</p></td></tr></table>
+| UF | IBGE | Município | Estabelecimento | CNES | Gestão | Leitos de UTI, adulto tipo III | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 352930 | Matão | Hospital Carlos Fernando Malzoni Matão | 2090961 | Estadual | 08 | 914.240,32 |

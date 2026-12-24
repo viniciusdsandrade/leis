@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Opção</p></td><td><p>CÓD</p></td><td><p>Valor Anual R$</p></td><td><p>Gestão</p></td></tr><tr><td><p>RS</p></td><td><p>Carazinho</p></td><td><p>430470</p></td><td><p>9461787</p></td><td><p>III</p></td><td><p>82.41</p></td><td><p>1.200.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Opção | CÓD | Valor Anual R$ | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Carazinho | 430470 | 9461787 | III | 82.41 | 1.200.000,00 | Municipal |

@@ -37,7 +37,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 02 PR 17</p></td></tr><tr><td><p>II - denominação: Hospital Evangélico de Londrina/Associação Evangélica Beneficente de Londrina</p></td></tr><tr><td><p>III - CNPJ: 78.613.841/0001-61</p></td></tr><tr><td><p>IV - CNES: 2550792</p></td></tr><tr><td><p>V - endereço: Avenida Bandeirantes, nº 618, Bairro: JD Londrilar, Londrina/PR, CEP: 86.015-900.</p></td></tr></table>
+I - Nº do SNT: 2 01 02 PR 17
+
+II - denominação: Hospital Evangélico de Londrina/Associação Evangélica Beneficente de Londrina
+
+III - CNPJ: 78.613.841/0001-61
+
+IV - CNES: 2550792
+
+V - endereço: Avenida Bandeirantes, nº 618, Bairro: JD Londrilar, Londrina/PR, CEP: 86.015-900.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e alogênico não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -49,7 +57,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 17 PR 02</p></td></tr><tr><td><p>II - denominação: Hospital Infantil Pequeno Príncipe/ Associação Hospitalar de Proteção a Infancia Dr. Raul Carneiro</p></td></tr><tr><td><p>III - CNPJ: 76.591.569/0001-30</p></td></tr><tr><td><p>IV - CNES: 0015563</p></td></tr><tr><td><p>V - endereço: Rua Desembargador Motta, nº 1070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.</p></td></tr></table>
+I - Nº do SNT: 2 21 17 PR 02
+
+II - denominação: Hospital Infantil Pequeno Príncipe/ Associação Hospitalar de Proteção a Infancia Dr. Raul Carneiro
+
+III - CNPJ: 76.591.569/0001-30
+
+IV - CNES: 0015563
+
+V - endereço: Rua Desembargador Motta, nº 1070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -57,7 +73,21 @@ RIM: 24.08
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 02 PR 14</p></td></tr><tr><td><p>II - responsável técnico: Abel Esteves Soares, nefrologista, CRM 12733;</p></td></tr><tr><td><p>III - membro: Anuar Michel Matni, nefrologista, CRM 1875;</p></td></tr><tr><td><p>IV - membro: Frederico de Carvalho Fraga, urologista, CRM 14837;</p></td></tr><tr><td><p>V - membro: Horário Alvarenga Moreira, urologista, CRM 12085;</p></td></tr><tr><td><p>VI - membro: Marco Aurelio de Freitas Rodrigues, urologista, CRM 7702;</p></td></tr><tr><td><p>VII - membro: Nicola Mortati Neto, urologista, CRM 11952;</p></td></tr><tr><td><p>VIII - membro: Vinicius Daher A. Delfino, nefrologista, CRM 9331.</p></td></tr></table>
+I - Nº do SNT: 1 01 02 PR 14
+
+II - responsável técnico: Abel Esteves Soares, nefrologista, CRM 12733;
+
+III - membro: Anuar Michel Matni, nefrologista, CRM 1875;
+
+IV - membro: Frederico de Carvalho Fraga, urologista, CRM 14837;
+
+V - membro: Horário Alvarenga Moreira, urologista, CRM 12085;
+
+VI - membro: Marco Aurelio de Freitas Rodrigues, urologista, CRM 7702;
+
+VII - membro: Nicola Mortati Neto, urologista, CRM 11952;
+
+VIII - membro: Vinicius Daher A. Delfino, nefrologista, CRM 9331.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -69,7 +99,25 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 17 PR 01</p></td></tr><tr><td><p>II - responsável técnico: Cilmara Kuwahara, cancerologista, CRM 23300;</p></td></tr><tr><td><p>III - membro: Euripides Ferreira, hematologista, CRM 1722;</p></td></tr><tr><td><p>IV - membro: Carmem Maria Sales Bonfim, cancerologista, CRM 11616;</p></td></tr><tr><td><p>V - membro: Ana Luiza de Melo Rodrigues, cancerologista, CRM 26062;</p></td></tr><tr><td><p>VI - membro: Fernanda Moreira de Lara Benini, cancerologista, CRM 28873;</p></td></tr><tr><td><p>VII - membro: Gisele Loth, hematologista, CRM 21578;</p></td></tr><tr><td><p>VIII - membro: Suelen Roberta Renoste, cancerologista, CRM 27298;</p></td></tr><tr><td><p>IX - membro: Polliany Roberta Dorini Pelegrina, cancerologista, CRM 39671;</p></td></tr><tr><td><p>X - membro: Adriana Mello Rodrigues, hematologista, CRM 32718.</p></td></tr></table>
+I - Nº do SNT: 1 21 17 PR 01
+
+II - responsável técnico: Cilmara Kuwahara, cancerologista, CRM 23300;
+
+III - membro: Euripides Ferreira, hematologista, CRM 1722;
+
+IV - membro: Carmem Maria Sales Bonfim, cancerologista, CRM 11616;
+
+V - membro: Ana Luiza de Melo Rodrigues, cancerologista, CRM 26062;
+
+VI - membro: Fernanda Moreira de Lara Benini, cancerologista, CRM 28873;
+
+VII - membro: Gisele Loth, hematologista, CRM 21578;
+
+VIII - membro: Suelen Roberta Renoste, cancerologista, CRM 27298;
+
+IX - membro: Polliany Roberta Dorini Pelegrina, cancerologista, CRM 39671;
+
+X - membro: Adriana Mello Rodrigues, hematologista, CRM 32718.
 
 **Art. 5°** As renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

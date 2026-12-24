@@ -25,6 +25,9 @@ baixado_em: 2026-11-28
 
 Nº 183 - O SecretárioExecutivo do Conselho Nacional de Política Fazendária- CONFAZ , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 03de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>           <strong>       DENOMINAÇÃO       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       ENDEREÇO       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           TRIO INFORMATICA LTDA ME      </p><p></p>            </td>   <td>    <p>           06.048.097/0001-99      </p><p></p>            </td>   <td>    <p>           Rua Cassiterita 1129      </p><p></p>             <p>           Santa Inês      </p><p></p>             <p>           Belo Horizonte – MG      </p><p></p>             <p>           CEP: 31.080-150      </p><p></p>            </td>  </tr><tr><td>    <p>           CRISTIANO MENCHICK RUI      </p><p></p>            </td>   <td>    <p>           10.593.169/0001-56      </p><p></p>            </td>   <td>    <p>           Av. Rio Verde nº 345, Sala  2-1      </p><p></p>             <p>           Centro      </p><p></p>             <p>           Montividiu - GO      </p><p></p>             <p>           CEP: 75.915-000      </p><p></p>            </td>  </tr></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| TRIO INFORMATICA LTDA ME | 06.048.097/0001-99 | Rua Cassiterita 1129<br>Santa Inês<br>Belo Horizonte – MG<br>CEP: 31.080-150 |
+| CRISTIANO MENCHICK RUI | 10.593.169/0001-56 | Av. Rio Verde nº 345, Sala 2-1<br>Centro<br>Montividiu - GO<br>CEP: 75.915-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

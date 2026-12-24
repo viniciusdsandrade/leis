@@ -61,4 +61,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AP</p></td><td><p>MACAPA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA</p></td><td><p>18604334000119015</p></td><td><p>11350005</p></td><td><p>1.042.000,00</p></td><td><p>1.042.000,00</p></td><td><p>10301201585810016</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>1.042.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AP | MACAPA | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA | 18604334000119015 | 11350005 | 1.042.000,00 | 1.042.000,00 | 10301201585810016 |
+| TOTAL | 1 PROPOSTAS |  | 1.042.000,00 |  |  |  |  |

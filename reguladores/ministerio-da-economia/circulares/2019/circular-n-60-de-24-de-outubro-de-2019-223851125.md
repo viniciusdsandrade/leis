@@ -21,7 +21,13 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA ECONOMIA, nos
 
 1\. Tornar públicos os prazos que servirão de parâmetro para o restante da referida revisão, iniciada por intermédio da Circular SECEX no40, de 28 de junho de 2019, publicada no D.O.U. de 1ode julho de 2019:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art.59</p></td><td><p>Encerramento da fase probatória da investigação</p></td><td><p>10 de janeiro de 2020</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>30 de janeiro de 2020</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>02 de março de 2020</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td><p>23 de março de 2020</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição, pela SDCOM, do parecer de determinação final</p></td><td><p>13 de abril de 2020</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da investigação | 10 de janeiro de 2020 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 30 de janeiro de 2020 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 02 de março de 2020 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 23 de março de 2020 |
+| art. 63 | Expedição, pela SDCOM, do parecer de determinação final | 13 de abril de 2020 |
 
 2\. Acolher o Parecer SEI nº 2.772/2019/ME, de 23 de outubro de 2019, elaborado pela Subsecretaria de Defesa Comercial e Interesse Público desta Secretaria de Comércio Exterior, e integrar suas considerações à decisão do item 3 desta Circular, inclusive como sua motivação.
 
@@ -69,7 +75,12 @@ Por meio da Circular SECEX nº 4, de 8 de janeiro de 2013, publicada no Diário 
 
 Uma vez comprovada a prática de dumping e o dano à indústria doméstica decorrente de tal prática, a investigação foi encerrada, por meio da Resolução CAMEX nº 46, de 3 de julho de 2014, publicada no D.O.U. de 4 de julho de 2014, com a imposição de direito antidumping definitivo às importações brasileiras de vidros para linha fria, originárias da China, conforme quadro a seguir.
 
-<table><tr></tr><tr><td><p>País</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (US$/m²)</p></td><td><p>Direito Antidumping Definitivo (Ad valorem)</p></td></tr><tr><td><p>China</p></td><td><p>Jiangsu Xiuqiang Glasswork Co., Ltd.</p></td><td><p>2,74</p></td><td><p>47,4%</p></td></tr><tr><td></td><td><p>Suzhou Huadong Coating Glass Co., Ltd.</p></td><td><p>5,45</p></td><td><p>85,6%</p></td></tr><tr><td></td><td><p>Arda Zhejiang Electric Co.,Ltd., Changshu Goldenvale Glass Product Co.,Ltd., China National Heavy Duty Truck Group Co.,Ltd., Fuzhou Maxofei Electrical Appliances Co., Ltd., Guangdong Midea Microwave And Electrical Appliances Manufact, Hangzhou Bojue Trade Co Ltd., Hexad Industries Corporation Ltd., Hunan Sunward Intelligent Machinery Co., Ltd., Lanxiang Building Materials And Indiustrial Equipments (Hk), Lpa Co., Ltd, Modernet Ithalat Ihracat Pazarlama Ve Dis Ticaret Limited Si, Northglass (Hongkong) Industrial Co., Ltd., Qingdao Globalstar Glass Co.,Ltd., Qingdao Jinyu Glass Products Co., Ltd., Shandong Yaohua Glass Co., Ltd., Timetech Glass Co.,Ltd, Wuxi Dali Hoisting Machinery Co., Ltd., Zhangjiang Zaofa Safety Glass Co., Ltd.</p></td><td><p>2,74</p></td><td><p>47,4%</p></td></tr><tr><td></td><td><p>Demais</p></td><td><p>5,45</p></td><td><p>85,6%</p></td></tr></table>
+| País | Produtor/Exportador | Direito Antidumping Definitivo (US$/m²) | Direito Antidumping Definitivo (Ad valorem) |
+| --- | --- | --- | --- |
+| China | Jiangsu Xiuqiang Glasswork Co., Ltd. | 2,74 | 47,4% |
+|  | Suzhou Huadong Coating Glass Co., Ltd. | 5,45 | 85,6% |
+|  | Arda Zhejiang Electric Co.,Ltd., Changshu Goldenvale Glass Product Co.,Ltd., China National Heavy Duty Truck Group Co.,Ltd., Fuzhou Maxofei Electrical Appliances Co., Ltd., Guangdong Midea Microwave And Electrical Appliances Manufact, Hangzhou Bojue Trade Co Ltd., Hexad Industries Corporation Ltd., Hunan Sunward Intelligent Machinery Co., Ltd., Lanxiang Building Materials And Indiustrial Equipments (Hk), Lpa Co., Ltd, Modernet Ithalat Ihracat Pazarlama Ve Dis Ticaret Limited Si, Northglass (Hongkong) Industrial Co., Ltd., Qingdao Globalstar Glass Co.,Ltd., Qingdao Jinyu Glass Products Co., Ltd., Shandong Yaohua Glass Co., Ltd., Timetech Glass Co.,Ltd, Wuxi Dali Hoisting Machinery Co., Ltd., Zhangjiang Zaofa Safety Glass Co., Ltd. | 2,74 | 47,4% |
+|  | Demais | 5,45 | 85,6% |
 
 Cumpre esclarecer que, nos termos do Parecer DECOM nº 12, de 7 de abril de 2014, as margens de dumping absolutas apuradas na investigação original de defesa comercial foram, a depender da empresa, de US$ 5,93/m2 e US$ 7,23/m2, equivalentes a margens relativas de 102,5% e 113,6%, respectivamente.
 
@@ -135,19 +146,35 @@ A análise de produtos similares de outras origens busca verificar a disponibili
 
 Considerando não dispor de dados acerca da produção mundial do produto, a SDCOM buscou, inicialmente, avaliar a existência de fontes alternativas, inicialmente, com base nos maiores exportadores mundiais do produto SH 700719, conforme o quadro abaixo:
 
-<table><tr></tr><tr><td><p>País exportador</p></td><td><p>Quantidade exportada (ton)</p></td><td><p>Participação nas exportações mundiais (%)</p></td></tr><tr><td><p>China</p></td><td><p>1.751.831</p></td><td><p>84,6%</p></td></tr><tr><td><p>Alemanha</p></td><td><p>94.327</p></td><td><p>4,6%</p></td></tr><tr><td><p>Turquia</p></td><td><p>61.453</p></td><td><p>3,0%</p></td></tr><tr><td><p>Polônia</p></td><td><p>47.764</p></td><td><p>2,3%</p></td></tr><tr><td><p>Malásia</p></td><td><p>39.171</p></td><td><p>1,9%</p></td></tr><tr><td><p>Itália</p></td><td><p>38.717</p></td><td><p>1,9%</p></td></tr><tr><td><p>Hong Kong</p></td><td><p>37.439</p></td><td><p>1,8%</p></td></tr></table>
+| País exportador | Quantidade exportada (ton) | Participação nas exportações mundiais (%) |
+| --- | --- | --- |
+| China | 1.751.831 | 84,6% |
+| Alemanha | 94.327 | 4,6% |
+| Turquia | 61.453 | 3,0% |
+| Polônia | 47.764 | 2,3% |
+| Malásia | 39.171 | 1,9% |
+| Itália | 38.717 | 1,9% |
+| Hong Kong | 37.439 | 1,8% |
 
 Em relação às exportações mundiais do produto em 2018, observa-se que a origem gravada China responde por cerca de 84,6% das exportações mundiais do produto (ao se considerar os maiores exportadores), enquanto as demais origens não gravadas - com destaque para Alemanha (4,6%), Turquia (3,0%), Polônia (2,3%), Malásia (1,9%), Itália (1,9%) e Hong Kong (1,8%) - totalizam cerca 15,4% de exportações não gravadas entre os maiores exportadores.
 
 Adicionalmente, com o intuito de avaliar o perfil dos maiores exportadores listados acima, buscou-se também identificar as importações de tais origens com base no fluxo de comércio (exportações - importações) dos principais países exportadores no nível do produto (SH6), conforme quadro 3 a seguir:
 
-<table><tr></tr><tr><td><p>País exportador</p></td><td><p>Valor (U$ mil)</p></td></tr><tr><td><p>Alemanha</p></td><td><p>145.316</p></td></tr><tr><td><p>China</p></td><td><p>85.235</p></td></tr><tr><td><p>Itália</p></td><td><p>62.622</p></td></tr><tr><td><p>Polônia</p></td><td><p>57.220</p></td></tr><tr><td><p>Turquia</p></td><td><p>29.073</p></td></tr><tr><td><p>Hong Kong</p></td><td><p>- 98.403</p></td></tr><tr><td><p>Malásia</p></td><td><p>- 104.055</p></td></tr></table>
+| País exportador | Valor (U$ mil) |
+| --- | --- |
+| Alemanha | 145.316 |
+| China | 85.235 |
+| Itália | 62.622 |
+| Polônia | 57.220 |
+| Turquia | 29.073 |
+| Hong Kong | - 98.403 |
+| Malásia | - 104.055 |
 
 Das origens não gravadas, Alemanha, Itália, Polônia e Turquia têm perfil de exportação bem definido, uma vez que apresentaram superávits na comercialização de vidros para linha fria em 2018. Outras origens não gravadas, como Hong Kong e Malásia, apresentaram déficit no saldo entre exportações e importações no mesmo ano.
 
 No exame de possíveis fontes alternativas, há ainda que se observar o perfil das importações brasileiras. Os quadros a seguir apresentam o volume das importações de P1 a P10 em m2 em termos absolutos e em termos de participação relativa nas importações totais.
 
-<table><tr><td><p>[CONFIDENCIAL]</p></td></tr></table>
+[CONFIDENCIAL]
 
 Antes de adentrar à análise dos dados acima, vale ressaltar que, diferentemente do exame acerca dos principais exportadores, que foi feita com base na quantidade em toneladas, os dados de importação estão apresentados em quantidade de metros quadrados. Contudo, caso se decida que há elementos preliminares para prosseguir com a análise e para determinar a abertura de avaliação de interesse público, pretende-se aprofundar nos fatores de conversão da unidade de análise dos dados.
 
@@ -159,7 +186,7 @@ Já o volume importado de outras origens oscilou durante todo o período de revi
 
 Aqui vale destacar que, conforme exposto no Quadro 5 abaixo, ainda que tenha havido um crescimento na participação das importações de outras origens, a China permanece sendo líder absoluta na fonte das importações brasileiras, representando sempre cerca de [CONFIDENCIAL] das importações totais brasileiras.
 
-<table><tr><td><p>[CONFIDENCIAL]</p></td></tr></table>
+[CONFIDENCIAL]
 
 Nesse sentido, veja-se que as importações chinesas representaram, em relação às importações totais brasileiras de vidros da linha fria, [CONFIDENCIAL] em P6, [CONFIDENCIAL] em P7, [CONFIDENCIAL] em P8 [CONFIDENCIAL] em P9 e [CONFIDENCIAL] em P10.
 
@@ -175,7 +202,7 @@ Da mesma forma, o cenário mais recente indica que, mesmo com a aplicação da m
 
 Para aprofundar ainda mais o exame da existência de possíveis fontes alternativas do produto, também é válido verificar a evolução dos preços cobrados por cada origem exportadora para o Brasil, conforme mostra o quadro abaixo.
 
-<table><tr><td><p>[CONFIDENCIAL]</p></td></tr></table>
+[CONFIDENCIAL]
 
 De P1 a P5, o preço médio das importações brasileiras de vidros para linha fria originárias da China apresentou uma trajetória inversa ao histórico do volume importado daquele país. Com efeito, o preço médio do vidro importado da China caiu [CONFIDENCIAL], enquanto o volume importado deste país cresceu [CONFIDENCIAL] entre P1 e P5.
 
@@ -215,7 +242,22 @@ Destaque-se ainda que não foram identificados elementos que apontem a existênc
 
 O subitem referente ao produto em análise é objeto das seguintes preferências tarifárias, concedidas pelo Brasil/Mercosul, que reduzem a alíquota do Imposto de Importação incidente sobre o produto:
 
-<table><tr></tr><tr><td><p>País/Bloco</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Mercosul</p></td><td><p>ACE-18: Mercosul</p></td><td><p>100%</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 14: Brasil-Argentina</p></td><td><p>100%</p></td></tr><tr><td><p>Bolívia</p></td><td><p>ACE36: Mercosul-Bolívia</p></td><td><p>100%</p></td></tr><tr><td><p>Chile</p></td><td><p>ACE 35: Mercosul-Chile</p></td><td><p>100%</p></td></tr><tr><td><p>Colômbia</p></td><td><p>ACE59: Mercosul-Colômbia</p></td><td><p>100%</p></td></tr><tr><td><p>Cuba</p></td><td><p>ACE 62: Cuba-Brasil</p></td><td><p>0%</p></td></tr><tr><td><p>Equador</p></td><td><p>ACE 59: Mercosul-Equador</p></td><td><p>100%</p></td></tr><tr><td><p>Egito</p></td><td><p>ALC-Egito</p></td><td><p>20%</p></td></tr><tr><td><p>Israel</p></td><td><p>ALC: Mercosul-Israel</p></td><td><p>100%</p></td></tr><tr><td><p>México</p></td><td><p>ACE55: México-Brasil</p></td><td><p>20%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>APTR04: Paraguai-Brasil</p></td><td><p>100%</p></td></tr><tr><td><p>Peru</p></td><td><p>ACE 58: Mercosul-Peru</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 02: Brasil - Uruguai</p></td><td><p>100%</p></td></tr><tr><td><p>Venezuela</p></td><td><p>ACE 69: Mercosul-Venezuela</p></td><td><p>100%</p></td></tr></table>
+| País/Bloco | Base Legal | Preferência Tarifária |
+| --- | --- | --- |
+| Mercosul | ACE-18: Mercosul | 100% |
+| Argentina | ACE 14: Brasil-Argentina | 100% |
+| Bolívia | ACE36: Mercosul-Bolívia | 100% |
+| Chile | ACE 35: Mercosul-Chile | 100% |
+| Colômbia | ACE59: Mercosul-Colômbia | 100% |
+| Cuba | ACE 62: Cuba-Brasil | 0% |
+| Equador | ACE 59: Mercosul-Equador | 100% |
+| Egito | ALC-Egito | 20% |
+| Israel | ALC: Mercosul-Israel | 100% |
+| México | ACE55: México-Brasil | 20% |
+| Paraguai | APTR04: Paraguai-Brasil | 100% |
+| Peru | ACE 58: Mercosul-Peru | 100% |
+| Uruguai | ACE 02: Brasil - Uruguai | 100% |
+| Venezuela | ACE 69: Mercosul-Venezuela | 100% |
 
 Dentre os países aos quais foram concedidas preferências tarifárias, nenhum passou a ser origem alternativa para as importações de vidros para uso em eletrodomésticos em linha fria.
 
@@ -245,7 +287,7 @@ c) Altamente concentrados: HHI acima de 2.500.
 
 No caso em análise, o índice HHI foi calculado de forma mais ampla, englobando a participação da indústria doméstica, de outros produtores nacionais, das importações da China e de outros países exportadores ao Brasil (de forma agrupada). Ressalte-se, contudo, que ainda não há registro da quantidade segregada de outros produtores nacionais com vistas a delimitar de forma mais apurada a participação no mercado por empresa no Brasil, conforme mostra o quadro abaixo.
 
-<table><tr><td><p>[CONFIDENCIAL]</p></td></tr></table>
+[CONFIDENCIAL]
 
 Como é possível verificar, o mercado é altamente concentrado ao longo de todo o período de análise (P1 a P10), mantendo níveis superiores a 2.500 pontos (em específico, entre 3.000 e 6.000 pontos).
 

@@ -21,7 +21,10 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS no uso d
 
 **Art. 1º** Remanejar as Funções Comissionadas, abaixo relacionadas, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Origem</p></td><td><p>Destino</p></td></tr><tr><td><p>01</p></td><td><p>01 (uma) FC-02 do Núcleo Permanente de Gestão de Metas do Segundo Grau- NUPMETAS2 (seq. 5386)</p></td><td><p>01 (uma) FC-02 do Núcleo de Gerenciamento de Precedentes- NUGEP</p></td></tr><tr><td><p>02</p></td><td><p>01 (uma) FC-02 do Núcleo Permanente de Gestão de Metas do Segundo Grau- NUPMETAS2 (seq. 4087)</p></td><td><p>01 (uma) FC-02 do Núcleo de Gerenciamento de Precedentes- NUGEP</p></td></tr></table>
+| Item | Origem | Destino |
+| --- | --- | --- |
+| 01 | 01 (uma) FC-02 do Núcleo Permanente de Gestão de Metas do Segundo Grau- NUPMETAS2 (seq. 5386) | 01 (uma) FC-02 do Núcleo de Gerenciamento de Precedentes- NUGEP |
+| 02 | 01 (uma) FC-02 do Núcleo Permanente de Gestão de Metas do Segundo Grau- NUPMETAS2 (seq. 4087) | 01 (uma) FC-02 do Núcleo de Gerenciamento de Precedentes- NUGEP |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

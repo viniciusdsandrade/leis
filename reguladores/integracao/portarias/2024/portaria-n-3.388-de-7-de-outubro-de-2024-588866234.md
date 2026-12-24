@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Curuá</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>706</p></td>      <td rowspan="1" colspan="1"><p>27/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037869/2024-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Porto de Moz</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>045</p></td>      <td rowspan="1" colspan="1"><p>25/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.037870/2024-67</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PA | Curuá | Estiagem - 1.4.1.1.0 | 706 | 27/09/2024 | 59051.037869/2024-32 |
+| PA | Porto de Moz | Estiagem - 1.4.1.1.0 | 045 | 25/09/2024 | 59051.037870/2024-67 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

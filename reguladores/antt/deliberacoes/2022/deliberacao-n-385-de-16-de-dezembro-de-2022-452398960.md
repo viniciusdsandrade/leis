@@ -27,10 +27,17 @@ RAFAEL VITALE RODRIGUES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>2025</p></td>      <td rowspan="1" colspan="1"><p>2026</p></td>      <td rowspan="1" colspan="1"><p>2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco Inicial - Rondonópolis</p></td>      <td rowspan="1" colspan="1"><p>20.503.527.400</p></td>      <td rowspan="1" colspan="1"><p>21.663.860.000</p></td>      <td rowspan="1" colspan="1"><p>22.670.528.500</p></td>      <td rowspan="1" colspan="1"><p>23.669.841.900</p></td>      <td rowspan="1" colspan="1"><p>24.671.203.300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>20.503.527.400</p></td>      <td rowspan="1" colspan="1"><p>21.663.860.000</p></td>      <td rowspan="1" colspan="1"><p>22.670.528.500</p></td>      <td rowspan="1" colspan="1"><p>23.669.841.900</p></td>      <td rowspan="1" colspan="1"><p>24.671.203.300</p></td>     </tr>    </tbody>   </table>
+| Trecho | 2023 | 2024 | 2025 | 2026 | 2027 |
+| --- | --- | --- | --- | --- | --- |
+| Marco Inicial - Rondonópolis | 20.503.527.400 | 21.663.860.000 | 22.670.528.500 | 23.669.841.900 | 24.671.203.300 |
+| Total | 20.503.527.400 | 21.663.860.000 | 22.670.528.500 | 23.669.841.900 | 24.671.203.300 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Segmentos</p></td>      <td rowspan="1" colspan="1"><p>Extensão (km)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco Inicial - Rondonópolis</p></td>      <td rowspan="1" colspan="1"><p>Marco Inicial (TMI) - Rondonópolis (TRO)</p></td>      <td rowspan="1" colspan="1"><p>735,349</p></td>     </tr>    </tbody>   </table>
+| Trecho | Segmentos | Extensão (km) |
+| --- | --- | --- |
+| Marco Inicial - Rondonópolis | Marco Inicial (TMI) - Rondonópolis (TRO) | 735,349 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>2025</p></td>      <td rowspan="1" colspan="1"><p>2026</p></td>      <td rowspan="1" colspan="1"><p>2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>4,70</p></td>      <td rowspan="1" colspan="1"><p>4,57</p></td>      <td rowspan="1" colspan="1"><p>4,44</p></td>      <td rowspan="1" colspan="1"><p>4,32</p></td>      <td rowspan="1" colspan="1"><p>4,20</p></td>     </tr>    </tbody>   </table>
+| Ano | 2023 | 2024 | 2025 | 2026 | 2027 |
+| --- | --- | --- | --- | --- | --- |
+| Meta | 4,70 | 4,57 | 4,44 | 4,32 | 4,20 |

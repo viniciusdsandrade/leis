@@ -21,7 +21,9 @@ O PRESIDENTE SUBSTITUTO DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAI
 
 **Art. 1º** Credenciar como Postos Aplicadores do exame para obtenção do Certificado de Proficiência em Língua Portuguesa para Estrangeiros - Celpe-Bras, as seguintes instituições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo SEI</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23036.004489/2022-09</p></td>      <td rowspan="1" colspan="1"><p>Université Bordeaux Montaigne</p></td>      <td rowspan="1" colspan="1"><p>Prof. Dra. Ilana Heineberg</p></td>      <td rowspan="1" colspan="1"><p>Domaine Universitaire, F33607, Pessac Cedex, França</p></td>     </tr>    </tbody>   </table>
+| Processo SEI | Instituição | Responsável | Endereço |
+| --- | --- | --- | --- |
+| 23036.004489/2022-09 | Université Bordeaux Montaigne | Prof. Dra. Ilana Heineberg | Domaine Universitaire, F33607, Pessac Cedex, França |
 
 **Art. 2º** O prazo de credenciamento como posto aplicador não expira, desde que o posto atue em pelo menos uma edição do Celpe-Bras a cada 03 (três) anos.
 

@@ -23,9 +23,17 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laila Farias Haickel</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>25.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nagib Haickel Neto</p></td>      <td rowspan="1" colspan="1"><p>12.500</p></td>      <td rowspan="1" colspan="1"><p>12.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pillar Peres Haickel</p></td>      <td rowspan="1" colspan="1"><p>12.500</p></td>      <td rowspan="1" colspan="1"><p>12.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>50.000</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Laila Farias Haickel | 25.000 | 25.000,00 |
+| Nagib Haickel Neto | 12.500 | 12.500,00 |
+| Pillar Peres Haickel | 12.500 | 12.500,00 |
+| TOTAL | 50.000 | 50.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laila Farias Haickel</p></td>      <td rowspan="1" colspan="1"><p>Administradora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nagib Haickel Neto</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Laila Farias Haickel | Administradora |
+| Nagib Haickel Neto | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

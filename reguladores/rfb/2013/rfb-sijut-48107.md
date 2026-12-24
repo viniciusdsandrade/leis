@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48107/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48107/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48107"
-sha256_texto: "8817c17e0dfb6c6679d21d79ef2a8f81b64efc50e0423c535325ea0cb8dd4318"
+sha256_texto: "0fe3520000948dc39e831e4eedd52c3d166682c778eba82d1dcbbc93f331f96a"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/REC nº 345, de 26 de novembro de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estarem configuradas as hipóteses de exclusão previstas nos incisos II e XI do art. 5o da Lei no 9.964, de 10 de abril de 2000 - Inadimplemento, por três meses consecutivos ou seis alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e contribuições abrangidas pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 e falta de auferimento de receita bruta por nove meses consecutivos, respectivamente - a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>10.611.077/0001-51 </p>    </td>    <td>    <p>ECOTEC ECONOMIA E TECNOLOGIA    LTDA </p>    </td>    <td>    <p>14770.720.087/2013-51 </p>    </td>    <td>    <p>01/12/2013 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 10.611.077/0001-51 | ECOTEC ECONOMIA E TECNOLOGIA LTDA | 14770.720.087/2013-51 | 01/12/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

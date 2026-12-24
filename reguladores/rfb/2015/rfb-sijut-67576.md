@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67576/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67576/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67576"
-sha256_texto: "51ff7f4b482aeb23db02309178ac5e7e4545f01f7df2dbb12f0fd50937a1ffa7"
+sha256_texto: "c56ce4a05f0c8cebb0fe297686f165697b0b48f48ef8d724eee31dacabfd30fe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 51, de 2 de setembro de 2015
@@ -25,7 +25,10 @@ O CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DRF/SJC/SP, no u
 
 **Art.1º** Declarar a NULIDADE das inscrições no Cadastro de Pessoas Físicas (CPF) abaixo identificadas, com efeitos retroativos à data de inscrição, por ter sido constatada a existência de fraude no ato da inscrição.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>DATA  			DE INSCRIÇÃO</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODRIGO  			SANTOS DA ROCHA</p>  		</td>  		<td>  			<p>417.301.138-50</p>  		</td>  		<td>  			<p>21/05/2009</p>  		</td>  		<td>  			<p>13884.722065/2011-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RICARDO  			SANTIAGO PEREIRA</p>  		</td>  		<td>  			<p>414.614.648-89</p>  		</td>  		<td>  			<p>20/02/2009</p>  		</td>  		<td>  			<p>16062.720194/2011-30</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CPF | DATA DE INSCRIÇÃO | PROCESSO |
+| --- | --- | --- | --- |
+| RODRIGO SANTOS DA ROCHA | 417.301.138-50 | 21/05/2009 | 13884.722065/2011-14 |
+| RICARDO SANTIAGO PEREIRA | 414.614.648-89 | 20/02/2009 | 16062.720194/2011-30 |
 
 **Art.2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação
 

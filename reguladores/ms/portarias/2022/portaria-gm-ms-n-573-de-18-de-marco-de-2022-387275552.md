@@ -51,8 +51,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210005</p><p></p></td>      <td rowspan="1" colspan="1"><p>AÇAILÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>CLINICA DE NEFROLOGIA DE AÇAILÂNDIA</p></td>      <td rowspan="1" colspan="1"><p>7965214</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ-DIALÍTICO)</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA DESABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MA | 210005 | AÇAILÂNDIA | CLINICA DE NEFROLOGIA DE AÇAILÂNDIA | 7965214 | ESTADUAL | 15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ-DIALÍTICO) |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>210910</p></td>      <td rowspan="1" colspan="1"><p>PRESIDENTE DUTRA</p></td>      <td rowspan="1" colspan="1"><p>POLICLÍNICA DE PRESIDENTE DUTRA</p></td>      <td rowspan="1" colspan="1"><p>0409642</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ-</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| MA | 210910 | PRESIDENTE DUTRA | POLICLÍNICA DE PRESIDENTE DUTRA | 0409642 | ESTADUAL | 15.06 - ATENÇÃO ESPECIALIZADA EM DRC NOS ESTAGIOS 4 E 5 (PRÉ- |

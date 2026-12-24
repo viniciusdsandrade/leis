@@ -47,4 +47,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Estabelecimento</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355030</p></td>      <td rowspan="1" colspan="1"><p>SÃO PAULO</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO CEMA DE OFTALMOLOGIA E OTORRINOLARINGOLOGIA</p></td>      <td rowspan="1" colspan="1"><p>2091550</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>164134</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.857.177,62</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | Município | Estabelecimento | CNES | GESTÃO | PROPOSTA SAIPS | VALOR ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 355030 | SÃO PAULO | INSTITUTO CEMA DE OFTALMOLOGIA E OTORRINOLARINGOLOGIA | 2091550 | MUNICIPAL | 164134 | R$ 1.857.177,62 |

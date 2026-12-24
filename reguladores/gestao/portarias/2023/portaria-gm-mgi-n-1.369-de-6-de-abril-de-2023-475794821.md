@@ -51,6 +51,11 @@ ESTHER DWECK
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Escolaridade</p></td>      <td rowspan="1" colspan="1"><p>Vagas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Analista em Ciência e Tecnologia</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>296</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pesquisador</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnologista</p></td>      <td rowspan="1" colspan="1"><p>Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>265</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>814</p></td>     </tr>    </tbody>   </table>
+| Cargo | Escolaridade | Vagas |
+| --- | --- | --- |
+| Analista em Ciência e Tecnologia | Nível Superior | 296 |
+| Pesquisador | Nível Superior | 253 |
+| Tecnologista | Nível Superior | 265 |
+| Total | - | 814 |
 
 Referência: Processo nº 12100.102117/2022-00.

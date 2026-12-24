@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>NOVOS (R$)</p></td><td><p>QUALIFICADOS (R$)</p></td><td><p>TOTAL DE LEITOS</p></td><td><p></p><p>620.500,00</p></td></tr><tr><td><p>MG</p></td><td><p>310000</p></td><td><p>LUZ</p></td><td><p>HOSPITAL SENHORA APARECIDA DE LUZ</p></td><td><p>2144166</p></td><td><p>ESTADUAL</p></td><td><p>82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA</p></td><td><p>4</p></td><td><p>4</p></td><td><p>8</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>372.300,00</p></td><td><p>248.200,00</p></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | LEITOS DE ENFERMARIA DE RETAGUARDA | VALOR ANUAL (R$) |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | NOVOS (R$) | QUALIFICADOS (R$) | TOTAL DE LEITOS | 620.500,00 |
+| MG | 310000 | LUZ | HOSPITAL SENHORA APARECIDA DE LUZ | 2144166 | ESTADUAL | 82.15 - ENFERMARIA CLÍNICA DE RETAGUARDA | 4 | 4 | 8 |  |
+| TOTAL | 372.300,00 | 248.200,00 |  |  |  |  |  |  |  |  |

@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CIDADE / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL R$</p></td><td><p>VALOR MENSAL R$</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>Brasília / Distrito Federal</p></td><td><p>Estadual</p></td><td><p>Distrito Federal</p></td><td><p>Ambulatorial</p></td><td><p>III</p></td><td><p>Portaria nº 2.975/GM/MS, de 21/12/2012 (DOU de 24/12/2012)</p></td><td><p>7049188</p></td><td><p>334.800,00</p></td><td><p>27.900,00</p><p></p></td></tr></table>
+| UF | IBGE | CIDADE / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL R$ | VALOR MENSAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | Brasília / Distrito Federal | Estadual | Distrito Federal | Ambulatorial | III | Portaria nº 2.975/GM/MS, de 21/12/2012 (DOU de 24/12/2012) | 7049188 | 334.800,00 | 27.900,00 |

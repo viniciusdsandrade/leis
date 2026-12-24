@@ -49,4 +49,70 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS COM ALTERAÇÃO DE MODALIDADE DAS EQUIPES DE SAÚDE BUCAL
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>eSB -Credenciadas antes da alteração de Modalidade</p></td><td><p>eSB - Situação após Portaria de Alteração de Modalidade</p></td></tr><tr><td></td><td></td><td></td><td><p>ESB 1</p></td><td><p>ESB 2</p></td><td><p>ESB 1</p></td><td><p>ESB 2</p></td></tr><tr><td><p>290800</p></td><td><p>BA</p></td><td><p>COARACI</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td></tr><tr><td><p>292900</p></td><td><p>BA</p></td><td><p>SAO FELIX</p></td><td><p>3</p></td><td><p>3</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>231300</p></td><td><p>CE</p></td><td><p>SOLONOPOLE</p></td><td><p>6</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td></tr><tr><td><p>320150</p></td><td><p>ES</p></td><td><p>COLATINA</p></td><td><p>19</p></td><td><p>0</p></td><td><p>17</p></td><td><p>2</p></td></tr><tr><td><p>520490</p></td><td><p>GO</p></td><td><p>CAMPOS BELOS</p></td><td><p>4</p></td><td><p>3</p></td><td><p>6</p></td><td><p>1</p></td></tr><tr><td><p>520850</p></td><td><p>GO</p></td><td><p>GOIANDIRA</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>520890</p></td><td><p>GO</p></td><td><p>GOIAS</p></td><td><p>9</p></td><td><p>1</p></td><td><p>10</p></td><td><p>0</p></td></tr><tr><td><p>521000</p></td><td><p>GO</p></td><td><p>INHUMAS</p></td><td><p>14</p></td><td><p>1</p></td><td><p>15</p></td><td><p>0</p></td></tr><tr><td><p>521090</p></td><td><p>GO</p></td><td><p>ITAPACI</p></td><td><p>4</p></td><td><p>2</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>310240</p></td><td><p>MG</p></td><td><p>ALVORADA DE MINAS</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>310370</p></td><td><p>MG</p></td><td><p>ARAPONGA</p></td><td><p>4</p></td><td><p>0</p></td><td><p>3</p></td><td><p>1</p></td></tr><tr><td><p>310570</p></td><td><p>MG</p></td><td><p>BARRA LONGA</p></td><td><p>1</p></td><td><p>2</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>311340</p></td><td><p>MG</p></td><td><p>CARATINGA</p></td><td><p>2</p></td><td><p>11</p></td><td><p>8</p></td><td><p>5</p></td></tr><tr><td><p>311420</p></td><td><p>MG</p></td><td><p>CARMO DO CAJURU</p></td><td><p>4</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td><p>311547</p></td><td><p>MG</p></td><td><p>CATUTI</p></td><td><p>0</p></td><td><p>3</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>311880</p></td><td><p>MG</p></td><td><p>CORACAO DE JESUS</p></td><td><p>10</p></td><td><p>1</p></td><td><p>9</p></td><td><p>2</p></td></tr><tr><td><p>312270</p></td><td><p>MG</p></td><td><p>DOM SILVERIO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>312380</p></td><td><p>MG</p></td><td><p>ENGENHEIRO NAVARRO</p></td><td><p>5</p></td><td><p>0</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>312733</p></td><td><p>MG</p></td><td><p>GAMELEIRAS</p></td><td><p>3</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>312780</p></td><td><p>MG</p></td><td><p>GRAO MOGOL</p></td><td><p>5</p></td><td><p>0</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>312960</p></td><td><p>MG</p></td><td><p>IBIAI</p></td><td><p>1</p></td><td><p>2</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>313535</p></td><td><p>MG</p></td><td><p>JAPONVAR</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>4</p></td></tr><tr><td><p>313640</p></td><td><p>MG</p></td><td><p>JOAQUIM FELICIO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313650</p></td><td><p>MG</p></td><td><p>JORDANIA</p></td><td><p>3</p></td><td><p>2</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>313680</p></td><td><p>MG</p></td><td><p>JURAMENTO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>313950</p></td><td><p>MG</p></td><td><p>MANHUMIRIM</p></td><td><p>4</p></td><td><p>4</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>314545</p></td><td><p>MG</p></td><td><p>OLHOS-D'AGUA</p></td><td><p>1</p></td><td><p>2</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>314630</p></td><td><p>MG</p></td><td><p>PADRE PARAISO</p></td><td><p>7</p></td><td><p>0</p></td><td><p>6</p></td><td><p>1</p></td></tr><tr><td><p>315240</p></td><td><p>MG</p></td><td><p>POTE</p></td><td><p>6</p></td><td><p>0</p></td><td><p>5</p></td><td><p>1</p></td></tr><tr><td><p>315510</p></td><td><p>MG</p></td><td><p>RIO DO PRADO</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>315670</p></td><td><p>MG</p></td><td><p>SABARA</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p>315790</p></td><td><p>MG</p></td><td><p>SANTA MARGARIDA</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>315910</p></td><td><p>MG</p></td><td><p>SANTANA DOS MONTES</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p>316340</p></td><td><p>MG</p></td><td><p>SAO JOSE DO GOIABAL</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p>316610</p></td><td><p>MG</p></td><td><p>SENHORA DO PORTO</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>316920</p></td><td><p>MG</p></td><td><p>TOMBOS</p></td><td><p>3</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td></tr><tr><td><p>317065</p></td><td><p>MG</p></td><td><p>VARGEM GRANDE DO RIO PARDO</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p>317115</p></td><td><p>MG</p></td><td><p>VERMELHO NOVO</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>500085</p></td><td><p>MS</p></td><td><p>ANGELICA</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td></tr><tr><td><p>500190</p></td><td><p>MS</p></td><td><p>BATAGUASSU</p></td><td><p>6</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td></tr><tr><td><p>500790</p></td><td><p>MS</p></td><td><p>SIDROLANDIA</p></td><td><p>13</p></td><td><p>2</p></td><td><p>15</p></td><td><p>0</p></td></tr><tr><td><p>510268</p></td><td><p>MT</p></td><td><p>CAMPOS DE JULIO</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>510835</p></td><td><p>MT</p></td><td><p>VALE DE SAO DOMINGOS</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p>251230</p></td><td><p>PB</p></td><td><p>PRINCESA ISABEL</p></td><td><p>9</p></td><td><p>2</p></td><td><p>4</p></td><td><p>7</p></td></tr><tr><td><p>220400</p></td><td><p>PI</p></td><td><p>FRANCINOPOLIS</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td></tr><tr><td><p>220440</p></td><td><p>PI</p></td><td><p>GILBUES</p></td><td><p>3</p></td><td><p>2</p></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td><p>220735</p></td><td><p>PI</p></td><td><p>PAJEU DO PIAUI</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>410480</p></td><td><p>PR</p></td><td><p>CASCAVEL</p></td><td><p>20</p></td><td><p>18</p></td><td><p>38</p></td><td><p>0</p></td></tr><tr><td><p>410530</p></td><td><p>PR</p></td><td><p>CEU AZUL</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>410630</p></td><td><p>PR</p></td><td><p>CORBELIA</p></td><td><p>2</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>410940</p></td><td><p>PR</p></td><td><p>GUARAPUAVA</p></td><td><p>23</p></td><td><p>4</p></td><td><p>27</p></td><td><p>0</p></td></tr><tr><td><p>411160</p></td><td><p>PR</p></td><td><p>IVATUBA</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>411670</p></td><td><p>PR</p></td><td><p>NOVA AURORA</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>411850</p></td><td><p>PR</p></td><td><p>PATO BRANCO</p></td><td><p>9</p></td><td><p>1</p></td><td><p>10</p></td><td><p>0</p></td></tr><tr><td><p>411900</p></td><td><p>PR</p></td><td><p>PEROLA D'OESTE</p></td><td><p>0</p></td><td><p>3</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>412796</p></td><td><p>PR</p></td><td><p>TURVO</p></td><td><p>3</p></td><td><p>2</p></td><td><p>5</p></td><td><p>0</p></td></tr><tr><td><p>330452</p></td><td><p>RJ</p></td><td><p>RIO DAS OSTRAS</p></td><td><p>2</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td></tr><tr><td><p>431455</p></td><td><p>RS</p></td><td><p>PIRAPO</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>280370</p></td><td><p>SE</p></td><td><p>MACAMBIRA</p></td><td><p>2</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td></tr><tr><td><p>351500</p></td><td><p>SP</p></td><td><p>EMBU DAS ARTES</p></td><td><p>1</p></td><td><p>7</p></td><td><p>3</p></td><td><p>5</p></td></tr><tr><td><p>353190</p></td><td><p>SP</p></td><td><p>MORRO AGUDO</p></td><td><p>4</p></td><td><p>2</p></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td><p>170130</p></td><td><p>TO</p></td><td><p>ARAGOMINAS</p></td><td><p>3</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>171500</p></td><td><p>TO</p></td><td><p>NOVA ROSALANDIA</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>TOTAL</p></td><td><p>244</p></td><td><p>116</p></td><td><p>291</p></td><td><p>69</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | eSB -Credenciadas antes da alteração de Modalidade | eSB - Situação após Portaria de Alteração de Modalidade |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | ESB 1 | ESB 2 | ESB 1 | ESB 2 |
+| 290800 | BA | COARACI | 2 | 2 | 4 | 0 |
+| 292900 | BA | SAO FELIX | 3 | 3 | 4 | 2 |
+| 231300 | CE | SOLONOPOLE | 6 | 1 | 7 | 0 |
+| 320150 | ES | COLATINA | 19 | 0 | 17 | 2 |
+| 520490 | GO | CAMPOS BELOS | 4 | 3 | 6 | 1 |
+| 520850 | GO | GOIANDIRA | 0 | 2 | 1 | 1 |
+| 520890 | GO | GOIAS | 9 | 1 | 10 | 0 |
+| 521000 | GO | INHUMAS | 14 | 1 | 15 | 0 |
+| 521090 | GO | ITAPACI | 4 | 2 | 3 | 3 |
+| 310240 | MG | ALVORADA DE MINAS | 0 | 2 | 1 | 1 |
+| 310370 | MG | ARAPONGA | 4 | 0 | 3 | 1 |
+| 310570 | MG | BARRA LONGA | 1 | 2 | 2 | 1 |
+| 311340 | MG | CARATINGA | 2 | 11 | 8 | 5 |
+| 311420 | MG | CARMO DO CAJURU | 4 | 1 | 5 | 0 |
+| 311547 | MG | CATUTI | 0 | 3 | 1 | 2 |
+| 311880 | MG | CORACAO DE JESUS | 10 | 1 | 9 | 2 |
+| 312270 | MG | DOM SILVERIO | 2 | 0 | 1 | 1 |
+| 312380 | MG | ENGENHEIRO NAVARRO | 5 | 0 | 4 | 1 |
+| 312733 | MG | GAMELEIRAS | 3 | 0 | 2 | 1 |
+| 312780 | MG | GRAO MOGOL | 5 | 0 | 2 | 3 |
+| 312960 | MG | IBIAI | 1 | 2 | 2 | 1 |
+| 313535 | MG | JAPONVAR | 1 | 3 | 0 | 4 |
+| 313640 | MG | JOAQUIM FELICIO | 2 | 0 | 1 | 1 |
+| 313650 | MG | JORDANIA | 3 | 2 | 4 | 1 |
+| 313680 | MG | JURAMENTO | 2 | 0 | 1 | 1 |
+| 313950 | MG | MANHUMIRIM | 4 | 4 | 3 | 5 |
+| 314545 | MG | OLHOS-D'AGUA | 1 | 2 | 2 | 1 |
+| 314630 | MG | PADRE PARAISO | 7 | 0 | 6 | 1 |
+| 315240 | MG | POTE | 6 | 0 | 5 | 1 |
+| 315510 | MG | RIO DO PRADO | 2 | 0 | 1 | 1 |
+| 315670 | MG | SABARA | 0 | 2 | 2 | 0 |
+| 315790 | MG | SANTA MARGARIDA | 2 | 3 | 4 | 1 |
+| 315910 | MG | SANTANA DOS MONTES | 0 | 2 | 2 | 0 |
+| 316340 | MG | SAO JOSE DO GOIABAL | 1 | 1 | 2 | 0 |
+| 316610 | MG | SENHORA DO PORTO | 1 | 1 | 0 | 2 |
+| 316920 | MG | TOMBOS | 3 | 1 | 4 | 0 |
+| 317065 | MG | VARGEM GRANDE DO RIO PARDO | 0 | 2 | 2 | 0 |
+| 317115 | MG | VERMELHO NOVO | 1 | 0 | 0 | 1 |
+| 500085 | MS | ANGELICA | 2 | 2 | 4 | 0 |
+| 500190 | MS | BATAGUASSU | 6 | 1 | 7 | 0 |
+| 500790 | MS | SIDROLANDIA | 13 | 2 | 15 | 0 |
+| 510268 | MT | CAMPOS DE JULIO | 1 | 1 | 0 | 2 |
+| 510835 | MT | VALE DE SAO DOMINGOS | 1 | 1 | 2 | 0 |
+| 251230 | PB | PRINCESA ISABEL | 9 | 2 | 4 | 7 |
+| 220400 | PI | FRANCINOPOLIS | 1 | 1 | 2 | 0 |
+| 220440 | PI | GILBUES | 3 | 2 | 5 | 0 |
+| 220735 | PI | PAJEU DO PIAUI | 2 | 0 | 1 | 1 |
+| 410480 | PR | CASCAVEL | 20 | 18 | 38 | 0 |
+| 410530 | PR | CEU AZUL | 0 | 1 | 1 | 0 |
+| 410630 | PR | CORBELIA | 2 | 1 | 1 | 2 |
+| 410940 | PR | GUARAPUAVA | 23 | 4 | 27 | 0 |
+| 411160 | PR | IVATUBA | 1 | 0 | 0 | 1 |
+| 411670 | PR | NOVA AURORA | 0 | 1 | 1 | 0 |
+| 411850 | PR | PATO BRANCO | 9 | 1 | 10 | 0 |
+| 411900 | PR | PEROLA D'OESTE | 0 | 3 | 2 | 1 |
+| 412796 | PR | TURVO | 3 | 2 | 5 | 0 |
+| 330452 | RJ | RIO DAS OSTRAS | 2 | 2 | 4 | 0 |
+| 431455 | RS | PIRAPO | 0 | 1 | 1 | 0 |
+| 280370 | SE | MACAMBIRA | 2 | 1 | 3 | 0 |
+| 351500 | SP | EMBU DAS ARTES | 1 | 7 | 3 | 5 |
+| 353190 | SP | MORRO AGUDO | 4 | 2 | 6 | 0 |
+| 170130 | TO | ARAGOMINAS | 3 | 0 | 2 | 1 |
+| 171500 | TO | NOVA ROSALANDIA | 2 | 0 | 1 | 1 |
+| TOTAL | 244 | 116 | 291 | 69 |  |  |

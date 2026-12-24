@@ -27,18 +27,30 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Pedro Rodrigues EPP</p> </td> <td> <p>07.042.372/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3202013, nome: PHLight, versão: 4.0.0, código:             MD-5: E62852924983FC7</p> <p>E17A613E533B5D7BA *MODULO PDV</p> </td> </tr><tr><td> <p>SWFAST Tecnologia em Software Ltda - EPP</p> <p> </p> </td> <td> <p>14.732.712/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3172013, nome: SWFAST PDV, versão: 17.0, código:             MD-5: 79FE15A74C91439ACE084F981CFDEF8A *SWFAST</p> </td> </tr><tr><td> <p>Integra Automação e Controle Ltda</p> </td> <td> <p>07.121.081/0001-27</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3002013, nome: INTPAF, versão: 2.0, código:             MD-5: 8C7204062B7F59928767E6295126C0EF *INTPAF</p> </td> </tr><tr><td> <p>Branco Sistemas de Informática Ltda</p> <p> </p> </td> <td> <p>00.559.442/0001-72</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2942013, nome: PLENO, versão: 1.0, código:             MD-5: 6F76954043C810C33F615F242F00B188 * PLENO</p> <p> </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Pedro Rodrigues EPP | 07.042.372/0001-20 | Laudo de Análise Funcional de PAF-ECF número: POL3202013, nome: PHLight, versão: 4.0.0, código: MD-5: E62852924983FC7<br>E17A613E533B5D7BA \*MODULO PDV |
+| SWFAST Tecnologia em Software Ltda - EPP | 14.732.712/0001-00 | Laudo de Análise Funcional de PAF-ECF número: POL3172013, nome: SWFAST PDV, versão: 17.0, código: MD-5: 79FE15A74C91439ACE084F981CFDEF8A \*SWFAST |
+| Integra Automação e Controle Ltda | 07.121.081/0001-27 | Laudo de Análise Funcional de PAF-ECF número: POL3002013, nome: INTPAF, versão: 2.0, código: MD-5: 8C7204062B7F59928767E6295126C0EF \*INTPAF |
+| Branco Sistemas de Informática Ltda | 00.559.442/0001-72 | Laudo de Análise Funcional de PAF-ECF número: POL2942013, nome: PLENO, versão: 1.0, código: MD-5: 6F76954043C810C33F615F242F00B188 \* PLENO |
 
 2\. Instituto Federal de Educação, Ciência e Tecnologia da Paraíba - IPB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Neus Tecnologia da Informação Ltda</p> </td> <td> <p>04.815.773/0001-87</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IPB0092013, nome: PDV NEUS, versão: 2.0.0, código:             MD-5: 81BF5E05F8AD8BB8119F1583A259531C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Neus Tecnologia da Informação Ltda | 04.815.773/0001-87 | Laudo de Análise Funcional de PAF-ECF número: IPB0092013, nome: PDV NEUS, versão: 2.0.0, código: MD-5: 81BF5E05F8AD8BB8119F1583A259531C |
 
 3\. Universidade Potiguar - UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TEC - SOFT Informática Ltda.</p> </td> <td> <p>35.643.899/0001-45</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número UNP0982013, nome: POSTO ON-LINE PDV, versão: 2.2.00, código MD-5:  b44a780f4335a61ff1663ec485696032*postoonlinepdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TEC - SOFT Informática Ltda. | 35.643.899/0001-45 | Laudo de Análise Funcional de PAF-ECF número UNP0982013, nome: POSTO ON-LINE PDV, versão: 2.2.00, código MD-5: b44a780f4335a61ff1663ec485696032\*postoonlinepdv |
 
 4\. Fundação Percival Farquhar - UNIVALE - FPF
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Dmis Desenvolvimento Manutenção e Implantação de Softwares Ltda</p> </td> <td> <p>11.657.820/0001-77</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FPF0162013, nome: FISCAL DMIS oft, versão: 1.0, código MD-5: ebad607671248553c73dda15f54ec956</p> </td> </tr><tr><td> <p>Net Business Ltda</p> </td> <td> <p>08.982.133/0001-12</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FPF0152013, nome: PAF NETBUSINESS, versão: 5.0.0.1, código MD-5: 6f370afc0296cc9c2afb803ddd82d4df</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dmis Desenvolvimento Manutenção e Implantação de Softwares Ltda | 11.657.820/0001-77 | Laudo de Análise Funcional de PAF-ECF número: FPF0162013, nome: FISCAL DMIS oft, versão: 1.0, código MD-5: ebad607671248553c73dda15f54ec956 |
+| Net Business Ltda | 08.982.133/0001-12 | Laudo de Análise Funcional de PAF-ECF número: FPF0152013, nome: PAF NETBUSINESS, versão: 5.0.0.1, código MD-5: 6f370afc0296cc9c2afb803ddd82d4df |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

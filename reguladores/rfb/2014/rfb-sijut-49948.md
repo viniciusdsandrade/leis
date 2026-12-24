@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49948/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49948/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49948"
-sha256_texto: "5f1e09ee7a2490220891791899017903066ace0d71dc0cff5ae23194bf2bb3cd"
+sha256_texto: "4c945d028573154532cf7144ef9f14fd017c9b23fb60a2f31dab95f6f2760ea3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 5, de 11 de fevereiro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 **Art.1º** Incluir no Registro de Ajudante de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo nº </p>    </td>   </tr>   <tr>    <td>    <p>SIMONE APARECIDA SILVA    MELGAÇO </p>    </td>    <td>    <p>147.065.738-40 </p>    </td>    <td>    <p>13839.721516/2013-11 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| SIMONE APARECIDA SILVA MELGAÇO | 147.065.738-40 | 13839.721516/2013-11 |
 
 **Art. 2º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

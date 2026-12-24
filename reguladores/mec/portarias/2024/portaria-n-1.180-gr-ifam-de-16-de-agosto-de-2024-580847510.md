@@ -21,14 +21,23 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** EXTINGUIR na estrutura organizacional do Campus Manaus Zona Leste do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso de Administração - EJA</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | CÓDIGO |
+| --- | --- |
+| Coordenação do Curso de Administração - EJA | FCC |
 
 **Art. 2º** CRIAR na estrutura organizacional do Campus Manaus Zona Leste, do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Programa de Pós-Graduação<em>Stricto Sensu</em>de Mestrado em Ciências Veterinárias</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino de Graduação e Pós-Graduação</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação do Programa de Pós-Graduação*Stricto Sensu*de Mestrado em Ciências Veterinárias | Departamento de Ensino de Graduação e Pós-Graduação | FCC |
 
 **Art. 3º** ALTERAR na estrutura organizacional do Campus Manaus Zona Leste do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DE</p></td>      <td rowspan="1" colspan="1"><p>Coordenação do Curso de Administração - Integrado</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PARA</p></td>      <td rowspan="1" colspan="1"><p>Coordenação do Curso Técnico em Administração</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">NOMENCLATURA</td><td>CÓDIGO</td></tr>
+<tr><td>DE</td><td>Coordenação do Curso de Administração - Integrado</td><td>FCC</td></tr>
+<tr><td>PARA</td><td>Coordenação do Curso Técnico em Administração</td><td>FCC</td></tr>
+</table>
 
 MARIA FRANCISCA MORAIS DE LIMA

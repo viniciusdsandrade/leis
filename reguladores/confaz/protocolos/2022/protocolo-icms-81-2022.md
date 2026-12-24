@@ -129,10 +129,18 @@ Nota Fiscal para o ENCOMENDANTE, sem destaque do valor do ICMS, exceto em relaç
 
 ## ANEXO I — ESTABELECIMENTO ENCOMENDANTE (TOCANTINS)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>CJ SELECTA S.A.</p> </td> <td> <p>LAGOA DA CONFUSÃO</p> </td> <td> <p>29.525.797-0</p> </td> <td> <p>00.969.790/0025-95</p> </td> </tr><tr><td colspan="4"> <p>Rod. TO-225, KM 91, Zona Suburbana, Lagoa da Confusão -TO, CEP: 77.493-000</p> </td> </tr></tbody></table>
+<table>
+<tr><td>RAZÃO SOCIAL</td><td>MUNICÍPIO</td><td>INSCRIÇÃO ESTADUAL</td><td>CNPJ</td></tr>
+<tr><td>CJ SELECTA S.A.</td><td>LAGOA DA CONFUSÃO</td><td>29.525.797-0</td><td>00.969.790/0025-95</td></tr>
+<tr><td colspan="4">Rod. TO-225, KM 91, Zona Suburbana, Lagoa da Confusão -TO, CEP: 77.493-000</td></tr>
+</table>
 
 ## ANEXO II — ESTABELECIMENTO INDUSTRIALIZADOR (MINAS GERAIS)
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>MUNICÍPIO</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>CJ SELECTA S.A.</p> </td> <td> <p>ARAGUARI</p> </td> <td> <p>0035.193694.00-64</p> </td> <td> <p>00.969.790/0005-41</p> </td> </tr><tr><td colspan="4"> <p>Rodovia MG 029, KM 2,6, s/n, Distrito Industrial – Araguari/MG – CEP 38.446-306</p> </td> </tr></tbody></table>
+<table>
+<tr><td>RAZÃO SOCIAL</td><td>MUNICÍPIO</td><td>INSCRIÇÃO ESTADUAL</td><td>CNPJ</td></tr>
+<tr><td>CJ SELECTA S.A.</td><td>ARAGUARI</td><td>0035.193694.00-64</td><td>00.969.790/0005-41</td></tr>
+<tr><td colspan="4">Rodovia MG 029, KM 2,6, s/n, Distrito Industrial – Araguari/MG – CEP 38.446-306</td></tr>
+</table>
 
 Minas Gerais - Gustavo de Oliveira Barbosa, Tocantins - Júlio Edstron Secundino Santos.

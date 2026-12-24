@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 17 DF 01</p></td></tr><tr><td><p>II - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo, CRM 20096.</p></td></tr></table>
+I - Nº do SNT 1 02 17 DF 01
+
+II - membro: Gabriel Oliveira Nunes Cajá, cirurgião do aparelho digestivo, CRM 20096.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 79/SAS/MS, de 22 de janeiro de 2019, publicada no Diário Oficial da União nº 18, de 25 de janeiro de 2019, Seção 1, página 34 o membro a seguir:
 
@@ -43,7 +45,9 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 09 PR 05</p></td></tr><tr><td><p>II - membro: Sandra Lucia Schuler, gastroenterologista, CRM 8506.</p></td></tr></table>
+I - Nº do SNT 1 02 09 PR 05
+
+II - membro: Sandra Lucia Schuler, gastroenterologista, CRM 8506.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

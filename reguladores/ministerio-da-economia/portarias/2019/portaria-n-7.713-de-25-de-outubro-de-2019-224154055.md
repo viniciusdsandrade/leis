@@ -33,4 +33,10 @@ AMPLIAÇÃO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>10.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>10.000.000</p></td></tr><tr><td><p>54000</p></td><td><p>Ministério do Turismo</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.200.000</p></td><td><p>3.200.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>10.000.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.200.000</p></td><td><p>13.200.000</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 53000 | Ministério do Desenvolvimento Regional | 10.000.000 | 0 | 0 | 0 | 10.000.000 |
+| 54000 | Ministério do Turismo | 0 | 0 | 0 | 3.200.000 | 3.200.000 |
+|  | TOTAL | 10.000.000 | 0 | 0 | 3.200.000 | 13.200.000 |

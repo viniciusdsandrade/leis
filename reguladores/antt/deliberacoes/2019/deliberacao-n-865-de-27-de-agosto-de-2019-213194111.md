@@ -31,6 +31,24 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>TKU</p></td></tr><tr><td></td><td><p>2019</p></td><td><p>2020</p></td><td><p>2021</p></td><td><p>2022</p></td></tr><tr><td><p>Linha Tronco Norte</p></td><td><p>6.639.413.223</p></td><td><p>6.726.130.127</p></td><td><p>7.934.138.095</p></td><td><p>8.103.712.383</p></td></tr><tr><td><p>Linha Tronco Sul</p></td><td><p>139.570.771</p></td><td><p>139.522.469</p></td><td><p>141.716.008</p></td><td><p>143.963.545</p></td></tr><tr><td><p>Ramal Ponta da Madeira</p></td><td><p>78.369.032</p></td><td><p>79.540.543</p></td><td><p>96.010.547</p></td><td><p>98.309.266</p></td></tr></table>
+| Trecho | TKU |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | 2019 | 2020 | 2021 | 2022 |
+| Linha Tronco Norte | 6.639.413.223 | 6.726.130.127 | 7.934.138.095 | 8.103.712.383 |
+| Linha Tronco Sul | 139.570.771 | 139.522.469 | 141.716.008 | 143.963.545 |
+| Ramal Ponta da Madeira | 78.369.032 | 79.540.543 | 96.010.547 | 98.309.266 |
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>Segmentos</p></td><td><p>Extensão (km)</p></td></tr><tr><td><p>Linha Tronco Norte</p></td><td><p>Ponta da Madeira (QPM) - Virador de Vagões Minério (QVV)</p></td><td><p>8,000</p></td></tr><tr><td></td><td><p>Ponta da Madeira (QPM) - Rosário (QRO)</p></td><td><p>39,000</p></td></tr><tr><td></td><td><p>Rosário (QRO) - Santa Inês (QSI)</p></td><td><p>174,000</p></td></tr><tr><td></td><td><p>Santa Inês (QSI) - Nova Vida (QNV)</p></td><td><p>171,000</p></td></tr><tr><td></td><td><p>Nova Vida (QNV) - Açailândia (QAL)</p></td><td><p>129,000</p></td></tr><tr><td><p>Linha Tronco Sul</p></td><td><p>Açailândia (QAL) - Marabá (QMA)</p></td><td><p>225,000</p></td></tr><tr><td></td><td><p>Marabá (QMA) - Serra Leste (QSL)</p></td><td><p>93,342</p></td></tr><tr><td></td><td><p>Serra Lesta (QSL) - Entroncamento Serra Sul (QRS)</p></td><td><p>28,075</p></td></tr><tr><td></td><td><p>Entroncamento Serra Sul (QRS) - Paraupebas (QPA)</p></td><td><p>1,583</p></td></tr><tr><td><p>Ramal Ponta da Madeira</p></td><td><p>Itaqui Intercâmbio (A99) - Ponta da Madeira Cobre (QCO)</p></td><td><p>1,000</p></td></tr><tr><td></td><td><p>Itaqui Intercâmbio (A99) - Ponta da Madeira Pêra do Píer (QPI)</p></td><td><p>2,700</p></td></tr><tr><td></td><td><p>Ponta da Madeira (QPM) - Pombinho (APB)</p></td><td><p>7,000</p></td></tr></table>
+| Trecho | Segmentos | Extensão (km) |
+| --- | --- | --- |
+| Linha Tronco Norte | Ponta da Madeira (QPM) - Virador de Vagões Minério (QVV) | 8,000 |
+|  | Ponta da Madeira (QPM) - Rosário (QRO) | 39,000 |
+|  | Rosário (QRO) - Santa Inês (QSI) | 174,000 |
+|  | Santa Inês (QSI) - Nova Vida (QNV) | 171,000 |
+|  | Nova Vida (QNV) - Açailândia (QAL) | 129,000 |
+| Linha Tronco Sul | Açailândia (QAL) - Marabá (QMA) | 225,000 |
+|  | Marabá (QMA) - Serra Leste (QSL) | 93,342 |
+|  | Serra Lesta (QSL) - Entroncamento Serra Sul (QRS) | 28,075 |
+|  | Entroncamento Serra Sul (QRS) - Paraupebas (QPA) | 1,583 |
+| Ramal Ponta da Madeira | Itaqui Intercâmbio (A99) - Ponta da Madeira Cobre (QCO) | 1,000 |
+|  | Itaqui Intercâmbio (A99) - Ponta da Madeira Pêra do Píer (QPI) | 2,700 |
+|  | Ponta da Madeira (QPM) - Pombinho (APB) | 7,000 |

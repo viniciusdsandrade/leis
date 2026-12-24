@@ -35,4 +35,8 @@ INÁCIO BENTO DE MORAIS JÚNIOR
 
 seleção de propostas REFROTA17- pró-transporte - setor privado
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Rápido D'Oeste Ltda.</p></td><td><p>Aquisição de 20 ônibus</p></td><td><p>Caixa Econômica Federal</p></td><td><p>6.156.000,00</p></td><td><p>Ribeirão Preto/SP</p></td><td><p>80140.000171/2018-19</p></td></tr><tr><td><p>Auto Viação ABC S.A.</p></td><td><p>Aquisição de 25 ônibus</p></td><td><p>Banco Mercedes-Benz do Brasil S.A.</p></td><td><p>9.523.750,00</p></td><td><p>São Gonçalo, Niterói e Rio de Janeiro/RJ</p></td><td><p>80140.000179/2018-77</p></td></tr><tr><td><p>Viação Mauá S.A.</p></td><td><p>Aquisição de 30 ônibus</p></td><td><p>Banco Mercedes-Benz do Brasil S.A.</p></td><td><p>11.428.500,00</p></td><td><p>São Gonçalo/RJ</p></td><td><p>80140.000181/2018-46</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Rápido D'Oeste Ltda. | Aquisição de 20 ônibus | Caixa Econômica Federal | 6.156.000,00 | Ribeirão Preto/SP | 80140.000171/2018-19 |
+| Auto Viação ABC S.A. | Aquisição de 25 ônibus | Banco Mercedes-Benz do Brasil S.A. | 9.523.750,00 | São Gonçalo, Niterói e Rio de Janeiro/RJ | 80140.000179/2018-77 |
+| Viação Mauá S.A. | Aquisição de 30 ônibus | Banco Mercedes-Benz do Brasil S.A. | 11.428.500,00 | São Gonçalo/RJ | 80140.000181/2018-46 |

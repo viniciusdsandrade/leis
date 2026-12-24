@@ -27,4 +27,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>N° DA PROPOSTA</p></td><td><p>COD. EMENDA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMATICA</p></td></tr><tr><td><p>RJ</p></td><td><p>ARRAIAL DO CABO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE DE ARRAIAL DO CABO</p></td><td><p>11144705000117701</p></td><td><p></p><p>37560010</p></td><td><p>R$ 195.168,00</p></td><td><p>10301201585810033</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | N° DA PROPOSTA | COD. EMENDA | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMATICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | ARRAIAL DO CABO | FUNDO MUNICIPAL DE SAÚDE DE ARRAIAL DO CABO | 11144705000117701 | 37560010 | R$ 195.168,00 | 10301201585810033 |

@@ -27,4 +27,6 @@ MANUEL FERNANDO PALACIOS DA CUNHA E MELO
 
 ## ANEXO I — RESULTADO FINAL - PARTICIPANTE APROVADO NA CONDIÇÃO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>221120210539887</p></td>      <td rowspan="1" colspan="1"><p>JONATHAN FRANÇA VARGAS</p></td>     </tr>    </tbody>   </table>
+| Nº | CÓDIGO DE INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 1 | 221120210539887 | JONATHAN FRANÇA VARGAS |

@@ -31,7 +31,9 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Assistente A, Nível 1 - Regime de Trabalho: 40 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CLOVIS DA SILVA MELO JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>7,11</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CLOVIS DA SILVA MELO JUNIOR | 7,11 |
 
 B - CAMPUS GOVERNADOR VALADARES
 
@@ -43,7 +45,10 @@ B - CAMPUS GOVERNADOR VALADARES
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LAÍS RANI SALES OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO CUSTÓDIO DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>7,16</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LAÍS RANI SALES OLIVEIRA | 7,70 |
+| 2º | LEONARDO CUSTÓDIO DE LIMA | 7,16 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

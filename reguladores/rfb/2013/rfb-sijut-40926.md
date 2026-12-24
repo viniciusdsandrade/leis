@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40926/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40926/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40926"
-sha256_texto: "8c2c7e04adaad0ae50831ecc0ffb1445a9362f16773d14ba23eed463cf56258a"
+sha256_texto: "2b8b86aef83ba1ef8787955fc23f4569e94527c75a4357238cfe9b3557087db6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 2, de 19 de fevereiro de 2013
@@ -31,6 +31,8 @@ O Delegado da Receita Federal do Brasil em Joaçaba - Santa Catarina, no uso das
 
 **Art. 4º** Este ato entra em vigor na data de sua publicação.
 
-<table>   <tr>    <td>    <p>Pessoa Jurídica </p>    </td>    <td>    <p>CNPJ N.º </p>    </td>   </tr>   <tr>    <td>    <p>ANALICE CHIELA - ME </p>    </td>    <td>    <p>12.343.365/0001-06 </p>    </td>   </tr>  </table>
+| Pessoa Jurídica | CNPJ N.º |
+| --- | --- |
+| ANALICE CHIELA - ME | 12.343.365/0001-06 |
 
 OTTO MARESCH

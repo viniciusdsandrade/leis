@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55376/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55376"
-sha256_texto: "a3fe028c686be625daec90844376725e76de750d1d7328571769a1fbfc0bdfcc"
+sha256_texto: "5445c10efebbee18123e27484f8a7947e3f583d40b6c77ac4ec5d93ec21a06c7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 141, de 6 de agosto de 2014
@@ -25,7 +25,9 @@ A Delegada Adjunta da Receita Federal em Cuiabá-MT, no uso da atribuição que 
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELIANE  			CRISTINA BASTOS</p>  		</td>  		<td>  			<p>892.897.061-04</p>  		</td>  		<td>  			<p>10960.720145/2014-30</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ELIANE CRISTINA BASTOS | 892.897.061-04 | 10960.720145/2014-30 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação
 

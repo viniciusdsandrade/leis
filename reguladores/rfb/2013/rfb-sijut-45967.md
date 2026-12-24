@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45967/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45967/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45967"
-sha256_texto: "8671b6af1455ae8619fea68a40f6b21d278b57e102b768ae673c1ee7e183d78e"
+sha256_texto: "0ce2177b4f0ba40978441806d66eaa9198f5cc4dc75fc5e24c15c00052707c24"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 200, de 12 de setembro de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 194.160 (cento e noventa e quatro mil) selos para uísque importação amarelo, código 9829-14, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td>    <p>2.400</p>    </td>    <td>    <p>400</p>    </td>    <td>    <p>Johnnie    Walker Blue Label </p>    </td>    <td>    <p>Uísque escocês acondicionado em caixas de 6 garrafas    de 750 ml 40 GL idade acima de  12    anos.</p>    </td>   </tr>   <tr>    <td>    <p>6.000</p>    </td>    <td>    <p>1.000</p>    </td>    <td>    <p>Johnnie    Walker Platinum</p>    </td>    <td>    <p>Uísque    escocês acondicionado em caixas de 6 garrafas de 750 ml 40 GL idade acima de    12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>33.000</p>    </td>    <td>    <p>5.500</p>    </td>    <td>    <p>Johnnie    Walker Gold Label Reserve</p>    </td>    <td>    <p>Uísque escocês acondicionado em caixas de 6 garrafas    de 750 ml 40 GL idade acima de 12 anos.</p>    </td>   </tr>   <tr>    <td>    <p>152.760</p>    </td>    <td>    <p>12.730</p>    </td>    <td>    <p>White    Horse Fine Old Scotch Whisky</p>    </td>    <td>    <p>Uísque    escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 8    anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 2.400 | 400 | Johnnie Walker Blue Label | Uísque escocês acondicionado em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 6.000 | 1.000 | Johnnie Walker Platinum | Uísque escocês acondicionado em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 33.000 | 5.500 | Johnnie Walker Gold Label Reserve | Uísque escocês acondicionado em caixas de 6 garrafas de 750 ml 40 GL idade acima de 12 anos. |
+| 152.760 | 12.730 | White Horse Fine Old Scotch Whisky | Uísque escocês acondicionado em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

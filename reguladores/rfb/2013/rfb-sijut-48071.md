@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48071/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48071/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48071"
-sha256_texto: "977b286439675e6a5a9fdb9a60d65b293eac41fd801bdc863536f715324d22b6"
+sha256_texto: "c0a6d5172419c7609dfc0159da412fb5b096a88dc68919aa9644e0b89cf33432"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 47, de 25 de novembro de 2013
@@ -41,4 +41,11 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>04.054.081/0001-63 </p>    </td>    <td>    <p>DU TIROLLI LIMAO </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>04.054.081/0001-63 </p>    </td>    <td>    <p>DU TIROLLI LIMAO </p>    </td>    <td>    <p>De 181 até 375 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>04.054.081/0001-63 </p>    </td>    <td>    <p>DU TIROLLI AMENDOIM </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>04.054.081/0001-63 </p>    </td>    <td>    <p>DU TIROLLI AMENDOIM </p>    </td>    <td>    <p>De 181 até 375 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>04.054.081/0001-63 </p>    </td>    <td>    <p>DU TIROLLI UVA </p>    </td>    <td>    <p>De 671 até 1000 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>04.054.081/0001-63 </p>    </td>    <td>    <p>DU TIROLLI UVA </p>    </td>    <td>    <p>De 181 até 375 </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 04.054.081/0001-63 | DU TIROLLI LIMAO | De 671 até 1000 | 2208.90.00 | M |
+| 04.054.081/0001-63 | DU TIROLLI LIMAO | De 181 até 375 | 2208.90.00 | J |
+| 04.054.081/0001-63 | DU TIROLLI AMENDOIM | De 671 até 1000 | 2208.90.00 | M |
+| 04.054.081/0001-63 | DU TIROLLI AMENDOIM | De 181 até 375 | 2208.90.00 | J |
+| 04.054.081/0001-63 | DU TIROLLI UVA | De 671 até 1000 | 2208.90.00 | M |
+| 04.054.081/0001-63 | DU TIROLLI UVA | De 181 até 375 | 2208.90.00 | J |

@@ -35,7 +35,9 @@ CONSIDERANDO a Nota Técnica n° 145/2023-CGSNT/DAET/SAES/MS, constante no NUP/S
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 00 RS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Pileggi Castro, cirurgião geral e pediátrico, CRM 31552 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 00 RS 01
+
+I - responsável técnico: Gustavo Pileggi Castro, cirurgião geral e pediátrico, CRM 31552 - RS.
 
 **Parágrafo único.** Paulo Roberto Reichert, cirurgião geral, CRM 14489 - RS passa a atuar como membro da referida equipe de transplante.
 
@@ -43,7 +45,9 @@ RIO GRANDE DO SUL
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 17 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ruy Fernando Kuenzer Caetano da Silva, cirurgião geral e torácico, CRM 22680 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 17 PR 05
+
+I - responsável técnico: Ruy Fernando Kuenzer Caetano da Silva, cirurgião geral e torácico, CRM 22680 - PR.
 
 **Parágrafo único.** Daniel Bruno Takizawa, pneumologista, CRM 32334 - PR será excluído da referida equipe de transplante.
 

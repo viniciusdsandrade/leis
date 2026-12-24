@@ -41,4 +41,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>SIPAR</p></td><td><p>VALOR ANUAL DE RENOVAÇÃO R$</p></td><td><p>GESTÃO</p></td><td><p>PROPOSTA</p></td></tr><tr><td><p>PR</p></td><td><p>São José dos Pinhais</p></td><td><p>412550</p></td><td><p>6849636</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.105318/2015-00</p></td><td><p>3.000.000,00</p></td><td><p>Municipal</p></td><td><p>98952</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CNES | CUSTEIO | CÓDIGO DE INCENTIVO | SIPAR | VALOR ANUAL DE RENOVAÇÃO R$ | GESTÃO | PROPOSTA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | São José dos Pinhais | 412550 | 6849636 | Opção VIII | 82.03 | 25000.105318/2015-00 | 3.000.000,00 | Municipal | 98952 |

@@ -21,7 +21,13 @@ A SECRETÁRIA DE INTEGRIDADE PÚBLICA, no exercício das atribuições previstas
 
 **Art. 1º** Prorrogar o período de inscrição e participação no 13º Concurso de Desenho e Redação, promovido pela Controladoria-Geral da União - CGU, alterando o item 9.1 do Regulamento aprovado pela Portaria nº 1.153, de 23 de abril de 2024, que passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Responsável</p></td>      <td rowspan="1" colspan="1"><p>Atividade</p></td>      <td rowspan="1" colspan="1"><p>Período</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGU</p></td>      <td rowspan="1" colspan="1"><p>Abertura do Sistema Eletrônico para inscrição e envio dos trabalhos</p></td>      <td rowspan="1" colspan="1"><p>23/04/24 a 30/09/24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESCOLA</p></td>      <td rowspan="1" colspan="1"><p>Realização de trabalhos (Desenho, Redação e Plano de Mobilização), seleção e envio de trabalhos (1ª Etapa)</p></td>      <td rowspan="1" colspan="1"><p>23/04/24 a 30/09/24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGU</p></td>      <td rowspan="1" colspan="1"><p>Processamento dos trabalhos enviados no sistema e julgamento pela Comissão Julgadora (2ª Etapa)</p></td>      <td rowspan="1" colspan="1"><p>01/10/24 a 31/01/25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGU</p></td>      <td rowspan="1" colspan="1"><p>Publicação do resultado do 13º CDR</p></td>      <td rowspan="1" colspan="1"><p>Até 14/02/25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGU</p></td>      <td rowspan="1" colspan="1"><p>Entrega da premiação</p></td>      <td rowspan="1" colspan="1"><p>Até 31/04/2025</p></td>     </tr>    </tbody>   </table>
+| Responsável | Atividade | Período |
+| --- | --- | --- |
+| CGU | Abertura do Sistema Eletrônico para inscrição e envio dos trabalhos | 23/04/24 a 30/09/24 |
+| ESCOLA | Realização de trabalhos (Desenho, Redação e Plano de Mobilização), seleção e envio de trabalhos (1ª Etapa) | 23/04/24 a 30/09/24 |
+| CGU | Processamento dos trabalhos enviados no sistema e julgamento pela Comissão Julgadora (2ª Etapa) | 01/10/24 a 31/01/25 |
+| CGU | Publicação do resultado do 13º CDR | Até 14/02/25 |
+| CGU | Entrega da premiação | Até 31/04/2025 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da publicação.
 

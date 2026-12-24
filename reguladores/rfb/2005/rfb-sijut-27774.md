@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27774/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27774/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27774"
-sha256_texto: "5e03e21cb57f9373861729b8ebf61d5ec2ecd7264b9984955079266868ae56d9"
+sha256_texto: "7896d714610a8b4d7091beda42b2101336d0ff181969990971366c006f8936b1"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 435, de 27 de dezembro de 2005
@@ -29,7 +29,9 @@ Valores em R$ Milhões
 
 PERÍODO META GIFA PRO LABORE ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META até novembro/2005 284.233 297.641 105%
 
-<table>   <tbody><tr>    <td>    <p>PERÍODO</p>      </td>    <td>     <p>META GIFA    PRO LABORE</p>      </td>    <td>    <p>ARRECADAÇÃO    EFETIVA</p>      </td>    <td>    <p>ÍNDICE    REALIZAÇÃO DA META</p>       </td>    </tr>   <tr>    <td>    <p>até novembro/2005</p>      </td>    <td>    <p>284.233</p>       </td>    <td>    <p>297.641</p>      </td>    <td>    <p>105%</p>            </td>    </tr>  </tbody></table>
+| PERÍODO | META GIFA PRO LABORE | ARRECADAÇÃO EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| até novembro/2005 | 284.233 | 297.641 | 105% |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -25,6 +25,8 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 Nº 088 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>RAM INFORMATICA LTDA</p> </td> <td> <p>04.333.303/0001-87</p> </td> <td> <p>Rua Engenheiro Benjamim de Oliveira, nº 169A</p> <p>Esplanada</p> <p>Divinopolis - MG</p> <p>CEP: 35.501-001</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| RAM INFORMATICA LTDA | 04.333.303/0001-87 | Rua Engenheiro Benjamim de Oliveira, nº 169A<br>Esplanada<br>Divinopolis - MG<br>CEP: 35.501-001 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

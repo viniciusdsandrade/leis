@@ -23,7 +23,18 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidades</p></td>      <td rowspan="1" colspan="1"><p>Datas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aracajú / SE</p></td>      <td rowspan="1" colspan="1"><p>17 e 18 de julho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recife / PE</p></td>      <td rowspan="1" colspan="1"><p>19 a 21 de julho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arapiraca / AL</p></td>      <td rowspan="1" colspan="1"><p>07 e 08 de agosto de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maceió / AL</p></td>      <td rowspan="1" colspan="1"><p>09 e 10 de agosto de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belo Horizonte / MG</p></td>      <td rowspan="1" colspan="1"><p>21 a 24 de agosto de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foz do Iguaçu / PR</p></td>      <td rowspan="1" colspan="1"><p>29 e 30 de agosto de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campina Grande / PB</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de setembro de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Pessoa / PB</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de setembro de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sobral / CE</p></td>      <td rowspan="1" colspan="1"><p>25 e 26 de setembro de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fortaleza / CE</p></td>      <td rowspan="1" colspan="1"><p>27 e 28 de setembro de 2023</p></td>     </tr>    </tbody>   </table>
+| Unidades | Datas |
+| --- | --- |
+| Aracajú / SE | 17 e 18 de julho de 2023 |
+| Recife / PE | 19 a 21 de julho de 2023 |
+| Arapiraca / AL | 07 e 08 de agosto de 2023 |
+| Maceió / AL | 09 e 10 de agosto de 2023 |
+| Belo Horizonte / MG | 21 a 24 de agosto de 2023 |
+| Foz do Iguaçu / PR | 29 e 30 de agosto de 2023 |
+| Campina Grande / PB | 11 e 12 de setembro de 2023 |
+| João Pessoa / PB | 13 e 14 de setembro de 2023 |
+| Sobral / CE | 25 e 26 de setembro de 2023 |
+| Fortaleza / CE | 27 e 28 de setembro de 2023 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

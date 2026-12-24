@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66775/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66775/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66775"
-sha256_texto: "1ab7f591b4e7206c6a17e57a04993d8373f291ae01be9023be5443bcc0e6ad22"
+sha256_texto: "c35f698538f36f135d9d436c81a39f3342b0bf68489e8519db5d2af4743f636a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LFS nº 1, de 31 de julho de 2015
@@ -41,8 +41,13 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ de pessoa jurídica excluída
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>00.825.209/0001-94</p>  			</td>  			<td>  				<p>01.167.446/0001-78</p>  			</td>  			<td>  				<p>01.430.898/0001-09</p>  			</td>  			<td>  				<p>03.253.578/0001-48</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.546.854/0001-66</p>  			</td>  			<td>  				<p>03.651.358/0001-72</p>  			</td>  			<td>  				<p>03.935.967/0001-53</p>  			</td>  			<td>  				<p>03.994.334/0001-16</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>14.918.973/0001-19</p>  			</td>  			<td>  				<p>15.233.232/0001-67</p>  			</td>  			<td>  				<p>15.633.522/0001-06</p>  			</td>  			<td>  				<p>15.657.133/0001-02</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>16.382.665/0001-47</p>  			</td>  			<td>  				<p>34.121.749/0001-09</p>  			</td>  			<td>  				<p>XX.XXX.XXX/XXXX-XX</p>  			</td>  			<td>  				<p>XX.XXX.XXX/XXXX-XX</p>  			</td>  		</tr>  	</table>
+| 00.825.209/0001-94 | 01.167.446/0001-78 | 01.430.898/0001-09 | 03.253.578/0001-48 |
+| --- | --- | --- | --- |
+| 03.546.854/0001-66 | 03.651.358/0001-72 | 03.935.967/0001-53 | 03.994.334/0001-16 |
+| 14.918.973/0001-19 | 15.233.232/0001-67 | 15.633.522/0001-06 | 15.657.133/0001-02 |
+| 16.382.665/0001-47 | 34.121.749/0001-09 | XX.XXX.XXX/XXXX-XX | XX.XXX.XXX/XXXX-XX |
 
 CPF de pessoa física excluída
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>006.037.325-34</p>  			</td>  			<td>  				<p>XXX.XXX.XXX-XX</p>  			</td>  			<td>  				<p>XXX.XXX.XXX-XX</p>  			</td>  			<td>  				<p>XXX.XXX.XXX-XX</p>  			</td>  		</tr>  	</table>
+| 006.037.325-34 | XXX.XXX.XXX-XX | XXX.XXX.XXX-XX | XXX.XXX.XXX-XX |
+| --- | --- | --- | --- |

@@ -25,11 +25,21 @@ uso de suas atribuições que lhe confere o inciso X e XVI do artigo 10, da Lei 
 
 Conselho Regional de Biomedicina - 4ª Região
 
-<table><tr></tr><tr><td><p>2ª Reformulação Orçamentária - Exercício 2018</p></td></tr><tr><td></td><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>Receitas e Despesas Correntes</p></td><td><p>1.790.538,43</p></td><td><p>1.695.138,43</p></td></tr><tr><td><p>Receitas e Despesas de Capital</p></td><td><p>851.000,00</p></td><td><p>946.400,00</p></td></tr><tr><td><p>Total</p></td><td><p>2.641.538,43</p></td><td><p>2.641.538,43</p></td></tr></table>
+| 2ª Reformulação Orçamentária - Exercício 2018 |  |  |
+| --- | --- | --- |
+|  | Receita | Despesa |
+| Receitas e Despesas Correntes | 1.790.538,43 | 1.695.138,43 |
+| Receitas e Despesas de Capital | 851.000,00 | 946.400,00 |
+| Total | 2.641.538,43 | 2.641.538,43 |
 
 Conselho Regional de Biomedicina - 5ª Região
 
-<table><tr></tr><tr><td><p>2ª Reformulação Orçamentária - Exercício 2018</p></td></tr><tr><td></td><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>Receitas e Despesas Correntes</p></td><td><p>1.770.952,00</p></td><td><p>1.835.952,00</p></td></tr><tr><td><p>Receitas e Despesas de Capital</p></td><td><p>156.800,00</p></td><td><p>91,800,00</p></td></tr><tr><td><p>Total</p></td><td><p>1.927.752,00</p></td><td><p>1.927.752,00</p></td></tr></table>
+| 2ª Reformulação Orçamentária - Exercício 2018 |  |  |
+| --- | --- | --- |
+|  | Receita | Despesa |
+| Receitas e Despesas Correntes | 1.770.952,00 | 1.835.952,00 |
+| Receitas e Despesas de Capital | 156.800,00 | 91,800,00 |
+| Total | 1.927.752,00 | 1.927.752,00 |
 
 Silvio José Cecchi
 
@@ -47,7 +57,12 @@ O CONSELHO FEDERAL DE BIOMEDICINA - CFBM, no uso de suas atribuições que lhe c
 
 Conselho Federal de Biomedicina
 
-<table><tr></tr><tr><td><p>2ª Reformulação Orçamentária - Exercício 2018</p></td></tr><tr><td></td><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>Receitas e Despesas Correntes</p></td><td><p>5.662.537,53</p></td><td><p>5.393.234,84</p></td></tr><tr><td><p>Receitas e Despesas de Capital</p></td><td><p>30.697,31</p></td><td><p>300.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>5.693.234,84</p></td><td><p>5.693.234,84</p></td></tr></table>
+| 2ª Reformulação Orçamentária - Exercício 2018 |  |  |
+| --- | --- | --- |
+|  | Receita | Despesa |
+| Receitas e Despesas Correntes | 5.662.537,53 | 5.393.234,84 |
+| Receitas e Despesas de Capital | 30.697,31 | 300.000,00 |
+| Total | 5.693.234,84 | 5.693.234,84 |
 
 Silvio José Cecchi
 

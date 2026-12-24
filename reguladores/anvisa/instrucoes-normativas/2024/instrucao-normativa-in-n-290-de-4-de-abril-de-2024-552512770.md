@@ -121,7 +121,13 @@ DECLARAÇÃO DE AVALIAÇÃO DA ELEGIBILIDADE DE ANÁLISE DE PETIÇÕES DE DISPOS
 
 A empresa XXXXXXXX, CNPJ XXXXXXXXXXXX, solicita análise da petição de número de expediente XXXXXXXXXX, por meio de procedimento otimizado de análise, conforme indicado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Autoridade(s) Reguladora(s) que aprovaram/autorizaram o dispositivo médico para o qual está sendo feito o pedido de avaliação pela via otimizada:</p></td>      <td rowspan="1" colspan="1"><p></p><p></p><p></p><p></p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AREE de referência:</p></td>      <td rowspan="1" colspan="1"><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome(s) do(s) dispositivos(s), conforme regularizado(s) pela AREE:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicações de uso conforme aprovado pela AREE (em português):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Autoridade(s) Reguladora(s) que aprovaram/autorizaram o dispositivo médico para o qual está sendo feito o pedido de avaliação pela via otimizada:
+
+AREE de referência:
+
+Nome(s) do(s) dispositivos(s), conforme regularizado(s) pela AREE:
+
+Indicações de uso conforme aprovado pela AREE (em português):
 
 Estou ciente que a Anvisa poderá, de acordo com avaliação técnica das informações prestadas, adotar a via ordinária de análise.
 

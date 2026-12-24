@@ -25,7 +25,13 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 128 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 3de abril de 2009, torna público que está habilitado a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) oseguinte estabelecimento:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     CRIATIVA COMPONENTES E PERIFÉRICOS DE COMPUTADORES LTDA    </p>   </td>   <td>    <p>     05.833.821/0001-22    </p>   </td>   <td>    <p>     Avenida 85, Nº 1853, Qd 50, Lt 11/20 Sala 1 - Setor Marista    </p>    <p>     Goiânia - GO    </p>    <p>     CEP: 74.160-100    </p>   </td>  </tr><tr><td>    <p>     POWERPC LTDA    </p>   </td>   <td>    <p>     06.697.988/0001-76    </p>   </td>   <td>    <p>     Avenida Augusto de Lima, 655    </p>    <p>     Loja 06 - Centro    </p>    <p>                      Belo Horizonte - MG    </p>    <p>     CEP: 30.190-000    </p>   </td>  </tr><tr><td>    <p>     VIA-TECH COMERCIO E SERVIÇOS LTDA    </p>   </td>   <td>    <p>     10.507.095/0001-98    </p>   </td>   <td>    <p>     Rua Bela Vista, 867 - Brasília    </p>    <p>     Arapiraca - AL    </p>    <p>     CEP: 57.313-180    </p>   </td>  </tr><tr><td>    <p>     NAVI TRANSPORTES E LOGISTICAS LTDA    </p>   </td>   <td>    <p>     98.131.051/0002-08    </p>   </td>   <td>    <p>     Rua Alfredo Braga de Carvalho 424    </p>    <p>     Varginha - MG    </p>    <p>     CEP: 37.062-440    </p>   </td>  </tr><tr><td>    <p>     MICROPLAN E AUTOCOM LTDA ME    </p>   </td>   <td>    <p>     05.136.419/0001-99    </p>   </td>   <td>    <p>     Rua João Pinheiro, 33 - Centro    </p>    <p>     Caratinga - MG    </p>    <p>     CEP: 35.300-037    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| CRIATIVA COMPONENTES E PERIFÉRICOS DE COMPUTADORES LTDA | 05.833.821/0001-22 | Avenida 85, Nº 1853, Qd 50, Lt 11/20 Sala 1 - Setor Marista<br>Goiânia - GO<br>CEP: 74.160-100 |
+| POWERPC LTDA | 06.697.988/0001-76 | Avenida Augusto de Lima, 655<br>Loja 06 - Centro<br>Belo Horizonte - MG<br>CEP: 30.190-000 |
+| VIA-TECH COMERCIO E SERVIÇOS LTDA | 10.507.095/0001-98 | Rua Bela Vista, 867 - Brasília<br>Arapiraca - AL<br>CEP: 57.313-180 |
+| NAVI TRANSPORTES E LOGISTICAS LTDA | 98.131.051/0002-08 | Rua Alfredo Braga de Carvalho 424<br>Varginha - MG<br>CEP: 37.062-440 |
+| MICROPLAN E AUTOCOM LTDA ME | 05.136.419/0001-99 | Rua João Pinheiro, 33 - Centro<br>Caratinga - MG<br>CEP: 35.300-037 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

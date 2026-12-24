@@ -41,7 +41,11 @@ INTRODUÇÃO E ANTECEDENTES
 
 Tabela 1 - Alíquotas e preços ad valorem da medida antidumping, valores de 2016
 
-<table><tr></tr><tr><td><p><strong>Origem</strong></p></td><td><p><strong>Produtor/ Exportador</strong></p></td><td><p><strong>Alíquota específica</strong></p><p><strong>aplicada (em US$/t)</strong></p></td><td><p><strong>Alíquota específica (em R$/t)</strong></p></td><td><p><strong>Preço em R$ em 2016</strong></p></td><td><p><strong>Preço CIF internado em R$</strong></p></td><td><p><strong>Alíquota ad valorem</strong></p><p><strong>equivalente</strong></p></td></tr><tr><td><p><strong>China</strong></p></td><td><p>Todas as empresas</p></td><td><p>536,52</p></td><td><p>1.871,65</p></td><td><p>2.439,00</p></td><td><p>4.707,00</p></td><td><p>40%</p></td></tr><tr><td><p><strong>México</strong></p></td><td><p>RHI Refmex S.A. de C.V.</p></td><td><p>277,66</p></td><td><p>968,62</p></td><td><p>4.562,00</p></td><td><p>7.804,00</p></td><td><p>12%</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>370,54</p></td><td><p>1.292,63</p></td><td><p>4.562,00</p></td><td><p>7.804,00</p></td><td><p>17%</p></td></tr></table>
+| **Origem** | **Produtor/ Exportador** | **Alíquota específica**<br>**aplicada (em US$/t)** | **Alíquota específica (em R$/t)** | **Preço em R$ em 2016** | **Preço CIF internado em R$** | **Alíquota ad valorem**<br>**equivalente** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **China** | Todas as empresas | 536,52 | 1.871,65 | 2.439,00 | 4.707,00 | 40% |
+| **México** | RHI Refmex S.A. de C.V. | 277,66 | 968,62 | 4.562,00 | 7.804,00 | 12% |
+|  | Demais empresas | 370,54 | 1.292,63 | 4.562,00 | 7.804,00 | 17% |
 
 *Fonte: Resolução da CAMEX nº 107, de 18 de dezembro de 2013, e Resolução nº 56, de 19 de junho de 2015 e*https://www.trademap.org/*. Informações fornecidas pela Magnesita no pleito de avaliação de interesse público.*
 
@@ -57,7 +61,11 @@ DO PRODUTO OBJETO
 
 **Tabela 2 - Código na Nomenclatura Comum do Mercosul (NCM) e descrição do produto**
 
-<table><tr></tr><tr><td><p><strong>Código</strong></p></td><td><p><strong>Descrição do Produto</strong></p></td></tr><tr><td><p>6902.10.18</p></td><td><p>Produtos cerâmicos / Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes. / Contendo, em peso, mais de 50% dos elementos Mg, Ca ou Cr, tomados isoladamente ou em conjunto, expressos em MgO, CaO ou Cr2O3/ Magnesianos ou a base de óxido de cromo. / Outros tijolos.</p></td></tr><tr><td><p>6902.10.19</p></td><td><p>Produtos cerâmicos / Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes. / Contendo, em peso, mais de 50% dos elementos Mg, Ca ou Cr, tomados isoladamente ou em conjunto, expressos em MgO, CaO ou Cr2O3/ Magnesianos ou a base de óxido de cromo. / Outros.</p></td></tr><tr><td><p>6815.99.19</p></td><td><p>Obras de pedra, gesso, cimento, amianto, mica ou de matérias semelhantes - Obras de pedra ou de outras matérias minerais (incluídas as fibras de carbono e suas obras e as obras de turfa), não especificadas nem compreendidas em outras posições - Outras obras: - Outras - Eletrofundidas - Outras</p></td></tr></table>
+| **Código** | **Descrição do Produto** |
+| --- | --- |
+| 6902.10.18 | Produtos cerâmicos / Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes. / Contendo, em peso, mais de 50% dos elementos Mg, Ca ou Cr, tomados isoladamente ou em conjunto, expressos em MgO, CaO ou Cr2O3/ Magnesianos ou a base de óxido de cromo. / Outros tijolos. |
+| 6902.10.19 | Produtos cerâmicos / Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes. / Contendo, em peso, mais de 50% dos elementos Mg, Ca ou Cr, tomados isoladamente ou em conjunto, expressos em MgO, CaO ou Cr2O3/ Magnesianos ou a base de óxido de cromo. / Outros. |
+| 6815.99.19 | Obras de pedra, gesso, cimento, amianto, mica ou de matérias semelhantes - Obras de pedra ou de outras matérias minerais (incluídas as fibras de carbono e suas obras e as obras de turfa), não especificadas nem compreendidas em outras posições - Outras obras: - Outras - Eletrofundidas - Outras |
 
 *Fonte: Informações fornecidas pela Magnesita no pleito de avaliação de interesse público.*
 
@@ -79,7 +87,18 @@ DOS PRODUTOS AFETADOS
 
 **Tabela 3 - Lista de produtos afetados**
 
-<table><tr></tr><tr><td></td><td><p><strong>Nome comercial ou marca</strong></p></td><td><p><strong>Código da Nomenclatura Comum do Mercosul (NCM)</strong></p></td><td><p><strong>Nome técnico ou científico</strong></p></td></tr><tr><td><p><strong>PLANOS</strong></p></td><td><p>Placas de Aço</p></td><td><p>72.07.xx.xx</p></td><td><p>Produtos semimanufaturados de ferro ou aço não ligado.</p></td></tr><tr><td></td><td><p>Bq, BQD</p></td><td><p>72.08.xx.xx</p></td><td><p>Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a</p><p>600 mm, laminados a quente, não folheados ou chapeados, nem revestidos.</p></td></tr><tr><td></td><td><p>Laminado, Galvanizado, Aluminizado, Oleados etc.</p></td><td><p>72.10.xx.xx</p></td><td><p>Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a</p><p>600 mm, folheados ou chapeados, ou revestidos</p></td></tr><tr><td></td><td><p>Bq, BQD</p></td><td><p>72.11.xx.xx</p></td><td><p>Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, não folheados ou chapeados, nem revestidos.</p></td></tr><tr><td></td><td><p>Galvanizados, decapados, aluminizados</p></td><td><p>72.12.xx.xx</p></td><td><p>Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, folheados ou chapeados, ou revestidos.</p></td></tr><tr><td></td><td><p>Laminados a frio, não folheados nem chapeados, nem revestidos.</p></td><td><p>72.09.xx.xx</p></td><td><p>Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm, laminados a frio, não folheados ou chapeados, nem revestidos.</p></td></tr><tr><td></td><td><p>Placas de Aço</p></td><td><p>72.24.xx.xx</p></td><td><p>Produtos semimanufaturados de outras ligas de aço.</p></td></tr><tr><td></td><td><p>Laminados a Quente (BQ, BQD); Laminados a Frio (BF); e Laminados Revestidos (galvanizados, aluminizados, ...)</p></td><td><p>72.25.xx.xx</p></td><td><p>Produtos laminados planos, de outras ligas de aço, de largura igual ou superior a 600 mm</p></td></tr><tr><td><p><strong>FIOS</strong></p></td><td><p>Fio Máquina</p></td><td><p>72.13.xx.xx</p></td><td><p>Fio-máquina de ferro ou aço não ligado</p></td></tr><tr><td></td><td><p>Steel Cord em geral</p></td><td><p>72.14.xx.xx</p></td><td><p>Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas, estiradas ouextrudadas, a quente, incluindo as que tenham sido submetidas a torção apóslaminagem.</p></td></tr></table>
+|  | **Nome comercial ou marca** | **Código da Nomenclatura Comum do Mercosul (NCM)** | **Nome técnico ou científico** |
+| --- | --- | --- | --- |
+| **PLANOS** | Placas de Aço | 72.07.xx.xx | Produtos semimanufaturados de ferro ou aço não ligado. |
+|  | Bq, BQD | 72.08.xx.xx | Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a<br>600 mm, laminados a quente, não folheados ou chapeados, nem revestidos. |
+|  | Laminado, Galvanizado, Aluminizado, Oleados etc. | 72.10.xx.xx | Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a<br>600 mm, folheados ou chapeados, ou revestidos |
+|  | Bq, BQD | 72.11.xx.xx | Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, não folheados ou chapeados, nem revestidos. |
+|  | Galvanizados, decapados, aluminizados | 72.12.xx.xx | Produtos laminados planos, de ferro ou aço não ligado, de largura inferior a 600 mm, folheados ou chapeados, ou revestidos. |
+|  | Laminados a frio, não folheados nem chapeados, nem revestidos. | 72.09.xx.xx | Produtos laminados planos, de ferro ou aço não ligado, de largura igual ou superior a 600 mm, laminados a frio, não folheados ou chapeados, nem revestidos. |
+|  | Placas de Aço | 72.24.xx.xx | Produtos semimanufaturados de outras ligas de aço. |
+|  | Laminados a Quente (BQ, BQD); Laminados a Frio (BF); e Laminados Revestidos (galvanizados, aluminizados, ...) | 72.25.xx.xx | Produtos laminados planos, de outras ligas de aço, de largura igual ou superior a 600 mm |
+| **FIOS** | Fio Máquina | 72.13.xx.xx | Fio-máquina de ferro ou aço não ligado |
+|  | Steel Cord em geral | 72.14.xx.xx | Barras de ferro ou aço não ligado, simplesmente forjadas, laminadas, estiradas ouextrudadas, a quente, incluindo as que tenham sido submetidas a torção apóslaminagem. |
 
 *Fonte: Informações fornecidas pela ArcelorMittal no pleito de avaliação de interesse público.*
 
@@ -91,7 +110,26 @@ Mercado Internacional
 
 **Tabela 4 - Exportações de refratários, por fonte:**
 
-<table><tr></tr><tr><td><p><strong>Fonte</strong></p></td><td><p><strong>Valor exportado em 2016 (U$S mil)</strong></p></td><td><p><strong>Balança comercial em 2016 (U$S mil)</strong></p></td><td><p><strong>Quant. exportada em 2016</strong></p></td><td><p><strong>Preço médio US$/t</strong></p></td><td><p><strong>Crescimento anual preço médio (US$/t) entre 2012 e 2016</strong></p></td><td><p><strong>Crescimento anual em quantidade (t) entre 2012 e 2016</strong></p></td><td><p><strong>Participação nas exportações mundiais</strong></p></td></tr><tr><td><p><strong>China</strong></p></td><td><p>603.307</p></td><td><p>591.633</p></td><td><p>857.654</p></td><td><p>703</p></td><td><p>-10%</p></td><td><p>-7%</p></td><td><p>42%</p></td></tr><tr><td><p><strong>Alemanha</strong></p></td><td><p>213.796</p></td><td><p>176.763</p></td><td><p>214.930</p></td><td><p>995</p></td><td><p>-9%</p></td><td><p>-3%</p></td><td><p>15%</p></td></tr><tr><td><p><strong>Áustria</strong></p></td><td><p>179.054</p></td><td><p>139.351</p></td><td><p>132.313</p></td><td><p>1.353</p></td><td><p>-9%</p></td><td><p>-5%</p></td><td><p>13%</p></td></tr><tr><td><p><strong>EUA</strong></p></td><td><p>68.059</p></td><td><p>-21.654</p></td><td><p>63</p></td><td><p>1.080.302</p></td><td><p>-2%</p></td><td><p>-75%</p></td><td><p>5%</p></td></tr><tr><td><p><strong>França</strong></p></td><td><p>61.062</p></td><td><p>33.586</p></td><td><p>98.789</p></td><td><p>618</p></td><td><p>-5%</p></td><td><p>3%</p></td><td><p>4%</p></td></tr><tr><td><p><strong>Polônia</strong></p></td><td><p>46.708</p></td><td><p>39.130</p></td><td><p>54.902</p></td><td><p>851</p></td><td><p>3%</p></td><td><p>6%</p></td><td><p>3%</p></td></tr><tr><td><p><strong>Brasil</strong></p></td><td><p>42.302</p></td><td><p>29.695</p></td><td><p>42.197</p></td><td><p>1.002</p></td><td><p>4%</p></td><td><p>8%</p></td><td><p>3%</p></td></tr><tr><td><p><strong>Turquia</strong></p></td><td><p>31.351</p></td><td><p>6.560</p></td><td><p>37.219</p></td><td><p>842</p></td><td><p>-14%</p></td><td><p>-13%</p></td><td><p>2%</p></td></tr><tr><td><p><strong>Rússia</strong></p></td><td><p>26.850</p></td><td><p>-71</p></td><td><p>30.496</p></td><td><p>880</p></td><td><p>-13%</p></td><td><p>-12%</p></td><td><p>2%</p></td></tr><tr><td><p><strong>Eslováquia</strong></p></td><td><p>25.305</p></td><td><p>23.130</p></td><td><p>29.923</p></td><td><p>846</p></td><td><p>-1%</p></td><td><p>4%</p></td><td><p>2%</p></td></tr><tr><td><p><strong>Espanha</strong></p></td><td><p>25.180</p></td><td><p>10.453</p></td><td><p>23.199</p></td><td><p>1.085</p></td><td><p>6%</p></td><td><p>12%</p></td><td><p>2%</p></td></tr><tr><td><p><strong>Itália</strong></p></td><td><p>17.118</p></td><td><p>-7.855</p></td><td><p>12.946</p></td><td><p>1.322</p></td><td><p>-16%</p></td><td><p>-14%</p></td><td><p>1%</p></td></tr><tr><td><p><strong>Índia</strong></p></td><td><p>14.456</p></td><td><p>-48.310</p></td><td><p>21.407</p></td><td><p>675</p></td><td><p>2%</p></td><td><p>-20%</p></td><td><p>1%</p></td></tr><tr><td><p><strong>Canadá</strong></p></td><td><p>9.081</p></td><td><p>-25.060</p></td><td><p>5.160</p></td><td><p>1.760</p></td><td><p>-6%</p></td><td><p>-1%</p></td><td><p>1%</p></td></tr><tr><td><p><strong>México</strong></p></td><td><p>9.015</p></td><td><p>-41.458</p></td><td><p>6.853</p></td><td><p>1.315</p></td><td><p>-17%</p></td><td><p>-18%</p></td><td><p>1%</p></td></tr><tr><td><p><strong>Japão</strong></p></td><td><p>8.477</p></td><td><p>-31.612</p></td><td><p>3.991</p></td><td><p>2.124</p></td><td><p>-22%</p></td><td><p>-9%</p></td><td><p>1%</p></td></tr><tr><td><p><strong>Coréia</strong></p></td><td><p>7.357</p></td><td><p>-88.361</p></td><td><p>4.651</p></td><td><p>1.582</p></td><td><p>6%</p></td><td><p>6%</p></td><td><p>1%</p></td></tr><tr><td><p><strong>Mundo</strong></p></td><td><p><strong>1.430.928</strong></p></td><td><p><strong>192.086</strong></p></td><td><p><strong>1.628.911</strong></p></td><td><p><strong>878</strong></p></td><td><p><strong>-9%</strong></p></td><td><p><strong>-6%</strong></p></td><td><p><strong>100%</strong></p></td></tr></table>
+| **Fonte** | **Valor exportado em 2016 (U$S mil)** | **Balança comercial em 2016 (U$S mil)** | **Quant. exportada em 2016** | **Preço médio US$/t** | **Crescimento anual preço médio (US$/t) entre 2012 e 2016** | **Crescimento anual em quantidade (t) entre 2012 e 2016** | **Participação nas exportações mundiais** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **China** | 603.307 | 591.633 | 857.654 | 703 | -10% | -7% | 42% |
+| **Alemanha** | 213.796 | 176.763 | 214.930 | 995 | -9% | -3% | 15% |
+| **Áustria** | 179.054 | 139.351 | 132.313 | 1.353 | -9% | -5% | 13% |
+| **EUA** | 68.059 | -21.654 | 63 | 1.080.302 | -2% | -75% | 5% |
+| **França** | 61.062 | 33.586 | 98.789 | 618 | -5% | 3% | 4% |
+| **Polônia** | 46.708 | 39.130 | 54.902 | 851 | 3% | 6% | 3% |
+| **Brasil** | 42.302 | 29.695 | 42.197 | 1.002 | 4% | 8% | 3% |
+| **Turquia** | 31.351 | 6.560 | 37.219 | 842 | -14% | -13% | 2% |
+| **Rússia** | 26.850 | -71 | 30.496 | 880 | -13% | -12% | 2% |
+| **Eslováquia** | 25.305 | 23.130 | 29.923 | 846 | -1% | 4% | 2% |
+| **Espanha** | 25.180 | 10.453 | 23.199 | 1.085 | 6% | 12% | 2% |
+| **Itália** | 17.118 | -7.855 | 12.946 | 1.322 | -16% | -14% | 1% |
+| **Índia** | 14.456 | -48.310 | 21.407 | 675 | 2% | -20% | 1% |
+| **Canadá** | 9.081 | -25.060 | 5.160 | 1.760 | -6% | -1% | 1% |
+| **México** | 9.015 | -41.458 | 6.853 | 1.315 | -17% | -18% | 1% |
+| **Japão** | 8.477 | -31.612 | 3.991 | 2.124 | -22% | -9% | 1% |
+| **Coréia** | 7.357 | -88.361 | 4.651 | 1.582 | 6% | 6% | 1% |
+| **Mundo** | **1.430.928** | **192.086** | **1.628.911** | **878** | **-9%** | **-6%** | **100%** |
 
 *\*Fonte: https://www.trademap.org/*
 
@@ -101,7 +139,15 @@ Mercado Internacional
 
 **Tabela 5 - Preços de refratários básicos: comparação entre produto nacional e importado**
 
-<table><tr></tr><tr><td><p><strong>Origens</strong></p></td><td><p><strong>Preço FOB em R$</strong></p></td><td><p><strong>Preço CIF em R$</strong></p></td><td><p><strong>Preço Internado em R$</strong></p></td><td><p><strong>Quanto o preço de importação é mais caro que o preço nacional</strong></p></td></tr><tr><td><p><strong>China</strong></p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>7%</p></td></tr><tr><td><p><strong>China com medida</strong></p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>55%</p></td></tr><tr><td><p><strong>EUA</strong></p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>79%</p></td></tr><tr><td><p><strong>Alemanha</strong></p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>37%</p></td></tr><tr><td><p><strong>México</strong></p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>77%</p></td></tr><tr><td><p><strong>México com medida</strong></p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>106%</p></td></tr><tr><td><p><strong>Brasil (preço EXW para efeitos comparativos)</strong></p></td><td><p><strong>[RESTRITO]</strong></p></td><td><p></p></td></tr></table>
+| **Origens** | **Preço FOB em R$** | **Preço CIF em R$** | **Preço Internado em R$** | **Quanto o preço de importação é mais caro que o preço nacional** |
+| --- | --- | --- | --- | --- |
+| **China** | [RESTRITO] | [RESTRITO] | [RESTRITO] | 7% |
+| **China com medida** | [RESTRITO] | [RESTRITO] | [RESTRITO] | 55% |
+| **EUA** | [RESTRITO] | [RESTRITO] | [RESTRITO] | 79% |
+| **Alemanha** | [RESTRITO] | [RESTRITO] | [RESTRITO] | 37% |
+| **México** | [RESTRITO] | [RESTRITO] | [RESTRITO] | 77% |
+| **México com medida** | [RESTRITO] | [RESTRITO] | [RESTRITO] | 106% |
+| **Brasil (preço EXW para efeitos comparativos)** | **[RESTRITO]** |  |  |  |
 
 *Fonte:*https://www.trademap.org/*e informações fornecidas pela Magnesita no pleito de avaliação de interesse público.*
 
@@ -109,7 +155,10 @@ Mercado Internacional
 
 **Tabela 6 - Preço médio FOB da tonelada de refratários dos maiores países exportadores do mundo**
 
-<table><tr></tr><tr><td><p><strong>Preço médio</strong></p></td><td><p><strong>2013</strong></p></td><td><p><strong>2014</strong></p></td><td><p><strong>2015</strong></p></td><td><p><strong>2016</strong></p></td><td><p><strong>2017</strong></p></td><td><p><strong>Crescimento do preço médio entre 2013 a 2017</strong></p></td></tr><tr><td><p><strong>R$/t</strong></p></td><td><p>2.849</p></td><td><p>3.006</p></td><td><p>3.912</p></td><td><p>3.892</p></td><td><p>3.630</p></td><td><p>27%</p></td></tr><tr><td><p><strong>US$/t</strong></p></td><td><p>1.352</p></td><td><p>1.307</p></td><td><p>1.217</p></td><td><p>1.149</p></td><td><p>1.138</p></td><td><p>-16%</p></td></tr></table>
+| **Preço médio** | **2013** | **2014** | **2015** | **2016** | **2017** | **Crescimento do preço médio entre 2013 a 2017** |
+| --- | --- | --- | --- | --- | --- | --- |
+| **R$/t** | 2.849 | 3.006 | 3.912 | 3.892 | 3.630 | 27% |
+| **US$/t** | 1.352 | 1.307 | 1.217 | 1.149 | 1.138 | -16% |
 
 *Fonte: https://www.trademap.org/*
 
@@ -127,7 +176,22 @@ Mercado Nacional
 
 **Tabela 7 - Importações brasileiras de refratários básicos, em toneladas, de 2013 a 2017**
 
-<table><tr></tr><tr><td><p><strong>Origem das exportações para o Brasil</strong></p></td><td><p><strong>2013</strong></p><p><strong>(t)</strong></p></td><td><p><strong>2014</strong></p><p><strong>(t)</strong></p></td><td><p><strong>2015</strong></p><p><strong>(t)</strong></p></td><td><p><strong>2016</strong></p><p><strong>(t)</strong></p></td><td><p><strong>2017</strong></p><p><strong>(t)</strong></p></td><td><p><strong>Variação de 2013 a 2017 (t)</strong></p></td><td><p><strong>Variação de 2013 a 2017(%)</strong></p></td></tr><tr><td><p><strong>China</strong></p></td><td><p>31.198</p></td><td><p>10.718</p></td><td><p>19.120</p></td><td><p>5.726</p></td><td><p>1.652</p></td><td><p>-29.546</p></td><td><p>-95%</p></td></tr><tr><td><p><strong>Eua</strong></p></td><td><p>6.022</p></td><td><p>5.326</p></td><td><p>4.783</p></td><td><p>3.779</p></td><td><p>6.586</p></td><td><p>564</p></td><td><p>9%</p></td></tr><tr><td><p><strong>Alemanha</strong></p></td><td><p>2.979</p></td><td><p>6.698</p></td><td><p>5.009</p></td><td><p>2.530</p></td><td><p>3.403</p></td><td><p>424</p></td><td><p>14%</p></td></tr><tr><td><p><strong>Áustria</strong></p></td><td><p>2.280</p></td><td><p>4.821</p></td><td><p>6.729</p></td><td><p>3.310</p></td><td><p>2.626</p></td><td><p>346</p></td><td><p>15%</p></td></tr><tr><td><p><strong>Índia</strong></p></td><td><p>1.166</p></td><td><p>2.613</p></td><td><p>2.315</p></td><td><p>1.231</p></td><td><p>456</p></td><td><p>-710</p></td><td><p>-61%</p></td></tr><tr><td><p><strong>México</strong></p></td><td><p>3.135</p></td><td><p>90</p></td><td><p>44</p></td><td><p>40</p></td><td><p>57</p></td><td><p>-3.078</p></td><td><p>-98%</p></td></tr><tr><td><p><strong>Dinamarca</strong></p></td><td><p>1.067</p></td><td><p>1.289</p></td><td><p>36</p></td><td><p>0</p></td><td><p>783</p></td><td><p>-284</p></td><td><p>-27%</p></td></tr><tr><td><p><strong>Japão</strong></p></td><td><p>1.015</p></td><td><p>120</p></td><td><p>463</p></td><td><p>552</p></td><td><p>759</p></td><td><p>-256</p></td><td><p>-25%</p></td></tr><tr><td><p><strong>Coréia</strong></p></td><td><p>428</p></td><td><p>153</p></td><td><p>0</p></td><td><p>1.206</p></td><td><p>917</p></td><td><p>489</p></td><td><p>114%</p></td></tr><tr><td><p><strong>Espanha</strong></p></td><td><p>550</p></td><td><p>342</p></td><td><p>462</p></td><td><p>425</p></td><td><p>207</p></td><td><p>-343</p></td><td><p>-62%</p></td></tr><tr><td><p><strong>Portugal</strong></p></td><td><p>1.507</p></td><td><p>82</p></td><td><p>83</p></td><td><p>55</p></td><td><p>20</p></td><td><p>-1.487</p></td><td><p>-99%</p></td></tr><tr><td><p><strong>França</strong></p></td><td><p>234</p></td><td><p>118</p></td><td><p>184</p></td><td><p>258</p></td><td><p>418</p></td><td><p>184</p></td><td><p>79%</p></td></tr><tr><td><p><strong>Itália</strong></p></td><td><p>193</p></td><td><p>114</p></td><td><p>297</p></td><td><p>294</p></td><td><p>303</p></td><td><p>110</p></td><td><p>57%</p></td></tr><tr><td><p><strong>Mundo</strong></p></td><td><p><strong>51.924</strong></p></td><td><p><strong>33.084</strong></p></td><td><p><strong>40.153</strong></p></td><td><p><strong>19.451</strong></p></td><td><p><strong>18.601</strong></p></td><td><p><strong>-33.323</strong></p></td><td><p><strong>-64%</strong></p></td></tr></table>
+| **Origem das exportações para o Brasil** | **2013**<br>**(t)** | **2014**<br>**(t)** | **2015**<br>**(t)** | **2016**<br>**(t)** | **2017**<br>**(t)** | **Variação de 2013 a 2017 (t)** | **Variação de 2013 a 2017(%)** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **China** | 31.198 | 10.718 | 19.120 | 5.726 | 1.652 | -29.546 | -95% |
+| **Eua** | 6.022 | 5.326 | 4.783 | 3.779 | 6.586 | 564 | 9% |
+| **Alemanha** | 2.979 | 6.698 | 5.009 | 2.530 | 3.403 | 424 | 14% |
+| **Áustria** | 2.280 | 4.821 | 6.729 | 3.310 | 2.626 | 346 | 15% |
+| **Índia** | 1.166 | 2.613 | 2.315 | 1.231 | 456 | -710 | -61% |
+| **México** | 3.135 | 90 | 44 | 40 | 57 | -3.078 | -98% |
+| **Dinamarca** | 1.067 | 1.289 | 36 | 0 | 783 | -284 | -27% |
+| **Japão** | 1.015 | 120 | 463 | 552 | 759 | -256 | -25% |
+| **Coréia** | 428 | 153 | 0 | 1.206 | 917 | 489 | 114% |
+| **Espanha** | 550 | 342 | 462 | 425 | 207 | -343 | -62% |
+| **Portugal** | 1.507 | 82 | 83 | 55 | 20 | -1.487 | -99% |
+| **França** | 234 | 118 | 184 | 258 | 418 | 184 | 79% |
+| **Itália** | 193 | 114 | 297 | 294 | 303 | 110 | 57% |
+| **Mundo** | **51.924** | **33.084** | **40.153** | **19.451** | **18.601** | **-33.323** | **-64%** |
 
 *Fonte: https://www.trademap.org/*
 
@@ -135,7 +199,14 @@ Mercado Nacional
 
 **Tabela 8 - Mercado brasileiro de refratários (toneladas)**
 
-<table><tr></tr><tr><td><p><strong>Ano</strong></p></td><td><p><strong>Produção Nacional</strong></p></td><td><p><strong>Consumo Nacional</strong></p></td><td><p><strong>Exportações</strong></p></td><td><p><strong>Importações</strong></p></td><td><p><strong>% das importações no consumo nacional</strong></p></td></tr><tr><td><p><strong>2013</strong></p></td><td><p>128.787</p></td><td><p>106.700</p></td><td><p>43.890</p></td><td><p>21.803</p></td><td><p>20%</p></td></tr><tr><td><p><strong>2014</strong></p></td><td><p>128.752</p></td><td><p>101.300</p></td><td><p>46.240</p></td><td><p>18.789</p></td><td><p>19%</p></td></tr><tr><td><p><strong>2015</strong></p></td><td><p>116.450</p></td><td><p>90.200</p></td><td><p>48.259</p></td><td><p>22.008</p></td><td><p>24%</p></td></tr><tr><td><p><strong>2016</strong></p></td><td><p>135.016</p></td><td><p>86.633</p></td><td><p>59.177</p></td><td><p>10.794</p></td><td><p>12%</p></td></tr><tr><td><p><strong>2017</strong></p></td><td><p>141.333</p></td><td><p>91.350</p></td><td><p>56.731</p></td><td><p>6.748</p></td><td><p>7%</p></td></tr><tr><td><p><strong>Variação de 2013 para 2017</strong></p></td><td><p><strong>10%</strong></p></td><td><p><strong>-14%</strong></p></td><td><p><strong>29%</strong></p></td><td><p><strong>-69%</strong></p></td><td></td></tr></table>
+| **Ano** | **Produção Nacional** | **Consumo Nacional** | **Exportações** | **Importações** | **% das importações no consumo nacional** |
+| --- | --- | --- | --- | --- | --- |
+| **2013** | 128.787 | 106.700 | 43.890 | 21.803 | 20% |
+| **2014** | 128.752 | 101.300 | 46.240 | 18.789 | 19% |
+| **2015** | 116.450 | 90.200 | 48.259 | 22.008 | 24% |
+| **2016** | 135.016 | 86.633 | 59.177 | 10.794 | 12% |
+| **2017** | 141.333 | 91.350 | 56.731 | 6.748 | 7% |
+| **Variação de 2013 para 2017** | **10%** | **-14%** | **29%** | **-69%** |  |
 
 *Fonte: Informações de produção e consumo nacional fornecidas pela Magnesita no pleito de avaliação de interesse público e informações de exportação e importações adquiridos no site https://www.trademap.org/ .*
 
@@ -147,7 +218,11 @@ Mercado Nacional
 
 **Tabela 9 -Produção nacional de refratários básicos**
 
-<table><tr></tr><tr><td><p>Player</p></td><td><p>Volume (kt)</p></td><td><p>Participação</p></td></tr><tr><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr><tr><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Player | Volume (kt) | Participação |
+| --- | --- | --- |
+| [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| [RESTRITO] | [RESTRITO] | [RESTRITO] |
+| [RESTRITO] | [RESTRITO] | [RESTRITO] |
 
 *Fonte: Magnesita. Baseado nas informações fornecidas pelas Partes para as suas próprias fábricas e na inteligência de mercado das Partes relacionada às fábricas de seus concorrentes.*
 

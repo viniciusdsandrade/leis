@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64085/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64085/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64085"
-sha256_texto: "6a2bcf3e02ae81690e1d5e2453e06b4057f5bfffd2fb14f7ffa417952ad07eba"
+sha256_texto: "72859a68feaaf8961db24760e4bd8ecda59d30019bd1a886b0fdb2c67570a8e5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 52, de 12 de maio de 2015
@@ -25,7 +25,15 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da com
 
 **Art. 1º** Habilitar a pessoa jurídica abaixo identificada no Regime Especial de Tributação do Programa Nacional de Banda Larga para Implantação de Redes de Telecomunicações (REPNBL-Redes) instituído pelos arts. 28 a 33 da Lei nº 12.715, de 2012.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: Algar Celular S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			05.835.916/0001-85</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto: Projeto Ger4ção 3G - Franca</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Autorização do Projeto: Portaria nº  			1.690, de 16 de abril de 2015, do Departamento de Indústria,  			Ciência e Tecnologia do Ministério das Comunicações,  			publicada no DOU de 23 de abril de 2015, seção 1,  			pág. 41.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  		</td>  	</tr>  </table>
+Nome Empresarial: Algar Celular S/A
+
+CNPJ: 05.835.916/0001-85
+
+Nome do Projeto: Projeto Ger4ção 3G - Franca
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 1.690, de 16 de abril de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 23 de abril de 2015, seção 1, pág. 41.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

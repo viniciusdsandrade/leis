@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63477/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63477/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63477"
-sha256_texto: "2fe9bb829173f3b39e26a501a9caa51189e5ae7c91f12635afc548c51bcc93fe"
+sha256_texto: "e25b1186f5467bc336c2309996e76a97576f832c5d97bafa8695d4e74352a43c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 28, de 22 de abril de 2015
@@ -27,7 +27,23 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NITERÓI, no exercício das atribuiç
 
 **Art. 2º** A habilitação acima concedida fica vinculada ao projeto aprovado pela Portaria nº 207, de 08/08/2014, da Secretaria de Planejamento e Desenvolvimento Energético do Ministério de Minas e Energia (SPDEMME), publicada no DOU nº 152, Seção I, páginas 66/67, em 11/08/2014, e RESOLUÇÃO AUTORIZATIVA nº 5.157, do DIRETOR-GERAL DA ANEEL, de 7 de abril de 2015, publicada no DOU nº 71, Seção I, página 62, de 15 de abril de 2015.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular:  ENEL GREEN POWER SALTO APIACÁS  			S.A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			17.832.065/0001-04</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Matrícula  			CEI: 51.223.90587/77</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de Infraestrutura: Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do Projeto:  UHE Salto Apiacás</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Tipo:  			Usina Hidrelétrica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ato  			Autorizativo: Portaria SPDEMME Nº 207, de 08/08/2014,  			publicada no DOU nº 152, Seção I, páginas  			66/67, em 11/08/2014, e RESOLUÇÃO AUTORIZATIVA do  			DIRETOR-GERAL DA ANEEL nº 5.157, de 7/04/2015, publicada no  			DOU nº 71, Seção I, página 62, de  			15/04/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Localização:  			Município de Alta Floresta, Estado de Mato Grosso</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado de execução:  1º/março/2014  			a 1º/agosto/2016</p>  		</td>  	</tr>  </table>
+Pessoa Jurídica Titular: ENEL GREEN POWER SALTO APIACÁS S.A
+
+CNPJ: 17.832.065/0001-04
+
+Matrícula CEI: 51.223.90587/77
+
+Setor de Infraestrutura: Energia
+
+Nome do Projeto: UHE Salto Apiacás
+
+Tipo: Usina Hidrelétrica
+
+Ato Autorizativo: Portaria SPDEMME Nº 207, de 08/08/2014, publicada no DOU nº 152, Seção I, páginas 66/67, em 11/08/2014, e RESOLUÇÃO AUTORIZATIVA do DIRETOR-GERAL DA ANEEL nº 5.157, de 7/04/2015, publicada no DOU nº 71, Seção I, página 62, de 15/04/2015
+
+Localização: Município de Alta Floresta, Estado de Mato Grosso
+
+Prazo estimado de execução: 1º/março/2014 a 1º/agosto/2016
 
 **Art. 3º** Os benefícios do REIDI poderão ser usufruídos nas aquisições e importações realizadas no período de 05 (cinco) anos, contados da data da habilitação da pessoa jurídica, titular do projeto de infraestrutura (art. 5º da Lei nº 11.488/2007 c/c art. 3º do Decreto nº 6.144/2007).
 

@@ -31,4 +31,6 @@ ANTONIO BARRA TORRES
 
 RELAÇÃO DE CONTRATO SUB-ROGADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p><p></p></td>      <td rowspan="1" colspan="1"><p>UASG</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº. Contrato</p><p></p></td>      <td rowspan="1" colspan="1"><p>Fornecedor</p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p></p></td>      <td rowspan="1" colspan="1"><p>Objeto</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p><p></p></td>      <td rowspan="1" colspan="1"><p>253011</p><p></p></td>      <td rowspan="1" colspan="1"><p>Termo de Cessão nº CCRACT-BH AIRPORT 3041/2020</p><p></p></td>      <td rowspan="1" colspan="1"><p>CONCESSIONÁRIA DO AEROPORTO INTERNACIONAL DE CONFINS S.A.</p><p></p></td>      <td rowspan="1" colspan="1"><p>19.674.909/0001-53</p><p></p></td>      <td rowspan="1" colspan="1"><p>Cessão de uso de área aeroportuária no Aeroporto Internacional de Confins</p><p></p></td>     </tr>    </tbody>   </table>
+| Estado | UASG | Nº. Contrato | Fornecedor | CNPJ | Objeto |
+| --- | --- | --- | --- | --- | --- |
+| Minas Gerais | 253011 | Termo de Cessão nº CCRACT-BH AIRPORT 3041/2020 | CONCESSIONÁRIA DO AEROPORTO INTERNACIONAL DE CONFINS S.A. | 19.674.909/0001-53 | Cessão de uso de área aeroportuária no Aeroporto Internacional de Confins |

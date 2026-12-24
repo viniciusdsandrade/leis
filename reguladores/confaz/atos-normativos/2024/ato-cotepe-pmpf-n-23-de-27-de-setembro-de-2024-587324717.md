@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>QAV</p></td>      <td rowspan="1" colspan="1"><p>AEHC</p></td>      <td rowspan="1" colspan="1"><p>GNV</p></td>      <td rowspan="1" colspan="1"><p>GNI</p></td>      <td rowspan="1" colspan="2"><p>ÓLEO COMBUSTÍVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ m³)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>(R$/ Kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>2,4456</p></td>      <td rowspan="1" colspan="1"><p>**4,3500</p></td>      <td rowspan="1" colspan="1"><p>**4,7000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ITEM</td><td>UF</td><td>QAV</td><td>AEHC</td><td>GNV</td><td>GNI</td><td colspan="2">ÓLEO COMBUSTÍVEL</td></tr>
+<tr><td></td><td></td><td>(R$/ litro)</td><td>(R$/ litro)</td><td>(R$/ m³)</td><td>(R$/ m³)</td><td>(R$/ litro)</td><td>(R$/ Kg)</td></tr>
+<tr><td>19</td><td>RJ</td><td>2,4456</td><td>**4,3500</td><td>**4,7000</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
 
 ".
 

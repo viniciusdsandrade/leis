@@ -131,7 +131,8 @@ O certificado será concedido após a validação do plano de trabalho pelo coor
 
 Brasília, DF, de de .
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>______________________</p><p>Coordenador do projeto</p><p>Nome e assinatura</p><p>Data</p></td>      <td rowspan="1" colspan="1"><p>_____________________</p><p>Prestador de Serviço Voluntário</p><p>Nome e assinatura</p><p>Data</p></td>     </tr>    </tbody>   </table>
+| \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Coordenador do projeto<br>Nome e assinatura<br>Data | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_<br>Prestador de Serviço Voluntário<br>Nome e assinatura<br>Data |
+| --- | --- |
 
 ## ANEXO II — INFORMAÇÕES NECESSÁRIAS AO PLANO DE TRABALHO
 

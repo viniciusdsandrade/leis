@@ -137,7 +137,12 @@ Práticas desenvolvidas por Governos estaduais, municipais e do Distrito Federal
 
 5.1 - Ao realizar a inscrição da prática, será necessário classificá-la em uma das seguintes categorias, cuja descrição encontra-se abaixo:
 
-<table><tr></tr><tr><td><p>CATEGORIA</p></td><td><p>DESCRIÇÃO</p></td></tr><tr><td><p>Governos</p></td><td><p>Práticas desenvolvidas pela administração direta ou indireta dos estados, Distrito Federal e municípios.</p></td></tr><tr><td><p>Organizaçõescom Fins Lucrativos</p></td><td><p>Práticas desenvolvidas por setor produtivo e outras organizações da sociedade, com fins lucrativos.</p></td></tr><tr><td><p>Organizaçõessem Fins Lucrativos</p></td><td><p>Práticas desenvolvidas por organizações da sociedade, sem fins lucrativos.</p></td></tr><tr><td><p>Instituições de Ensino, Pesquisa e Extensão</p></td><td><p>Práticas desenvolvidas por instituições de ensino, pesquisa e extensão públicas e privadas.</p></td></tr></table>
+| CATEGORIA | DESCRIÇÃO |
+| --- | --- |
+| Governos | Práticas desenvolvidas pela administração direta ou indireta dos estados, Distrito Federal e municípios. |
+| Organizaçõescom Fins Lucrativos | Práticas desenvolvidas por setor produtivo e outras organizações da sociedade, com fins lucrativos. |
+| Organizaçõessem Fins Lucrativos | Práticas desenvolvidas por organizações da sociedade, sem fins lucrativos. |
+| Instituições de Ensino, Pesquisa e Extensão | Práticas desenvolvidas por instituições de ensino, pesquisa e extensão públicas e privadas. |
 
 6\. DO PROCESSO DE INSCRIÇÃO DAS PRÁTICAS
 
@@ -183,7 +188,19 @@ Etapa III - Seleção final: o Júri realizará, a partir do resultado da etapa 
 
 7.2 - No processo de avaliação das práticas serão considerados os seguintes critérios:
 
-<table><tr></tr><tr><td><p>CRITÉRIOS</p></td></tr><tr><td><p>Resultados gerados.</p></td></tr><tr><td><p>Participação dos beneficiários.</p></td></tr><tr><td><p>Replicabilidade.</p></td></tr><tr><td><p>Existência de parcerias.</p></td></tr><tr><td><p>Convergência com políticas públicas vigentes.</p></td></tr><tr><td><p>Aderência aos Objetivos de Desenvolvimento Sustentável.</p></td></tr></table>
+CRITÉRIOS
+
+Resultados gerados.
+
+Participação dos beneficiários.
+
+Replicabilidade.
+
+Existência de parcerias.
+
+Convergência com políticas públicas vigentes.
+
+Aderência aos Objetivos de Desenvolvimento Sustentável.
 
 7.2.1- O detalhamento dos critérios de avaliação consta do Guia de Apresentação da Prática, disponível no portal www.odsbrasil.gov.br.
 
@@ -221,4 +238,14 @@ Etapa III - Seleção final: o Júri realizará, a partir do resultado da etapa 
 
 10 - DO CRONOGRAMA DA 1ª EDIÇÃO DO PRÊMIO ODS BRASIL
 
-<table><tr></tr><tr><td><p>DATA</p></td><td><p>ATIVIDADE</p></td></tr><tr><td><p>01/03/2018</p></td><td><p>Publicação Decreto Presidencial nº 9.295, de 28/02/2018 de criação do Prêmio ODS Brasil.</p></td></tr><tr><td><p>04/05/2018</p></td><td><p>Publicação de Portaria de Regulamento do Prêmio.</p></td></tr><tr><td><p>07/05/2018</p></td><td><p>Abertura das Inscrições.</p></td></tr><tr><td><p>29/06/2018</p></td><td><p>Encerramento das Inscrições.</p></td></tr><tr><td><p>Julho</p></td><td><p>Publicação no portal ODS Brasil das práticas inscritas.</p><p>Pré-seleção das práticas inscritas.</p><p>Publicação das práticas pré-selecionadas no portal ODS Brasil.</p></td></tr><tr><td><p>Agostoe Setembro</p></td><td><p>Seleção das Práticas finalistas pelo Comitê Técnico.</p></td></tr><tr><td><p>Outubro</p></td><td><p>Formação do Júri do Prêmio</p></td></tr><tr><td><p>Novembro</p></td><td><p>Publicação das finalistas no Portal ODS Brasil.</p><p>Realização da Reunião do Júri.</p><p>Divulgação do resultado final do Prêmio.</p></td></tr><tr><td><p>Dezembro</p></td><td><p>Realização da Cerimônia de Premiação</p></td></tr></table>
+| DATA | ATIVIDADE |
+| --- | --- |
+| 01/03/2018 | Publicação Decreto Presidencial nº 9.295, de 28/02/2018 de criação do Prêmio ODS Brasil. |
+| 04/05/2018 | Publicação de Portaria de Regulamento do Prêmio. |
+| 07/05/2018 | Abertura das Inscrições. |
+| 29/06/2018 | Encerramento das Inscrições. |
+| Julho | Publicação no portal ODS Brasil das práticas inscritas.<br>Pré-seleção das práticas inscritas.<br>Publicação das práticas pré-selecionadas no portal ODS Brasil. |
+| Agostoe Setembro | Seleção das Práticas finalistas pelo Comitê Técnico. |
+| Outubro | Formação do Júri do Prêmio |
+| Novembro | Publicação das finalistas no Portal ODS Brasil.<br>Realização da Reunião do Júri.<br>Divulgação do resultado final do Prêmio. |
+| Dezembro | Realização da Cerimônia de Premiação |

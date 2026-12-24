@@ -29,13 +29,32 @@ Considerando a avaliação técnica do Departamento de Promoção à Saúde (DEP
 
 **Art. 1º** Fica incluído na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, o procedimento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO:</p></td>      <td rowspan="1" colspan="1"><p>01.01.04.011-3 DISPENSAÇÃO DE SUPLEMENTO DE FERRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>01.01.04.006-7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE EM AÇÃO PREVENTIVA DE SUPLEMENTAÇÃO DE FERRO BASEADA NO PROGRAMA NACIONAL DE SUPLEMENTAÇÃO DE FERRO (PNSF) PARA AS CRIANÇAS DE 6 A 24 MESES DE IDADE, GESTANTES E MULHERES NO PÓS-PARTO E/OU PÓS-ABORTO. AS SUPLEMENTAÇÕES DEVEM SER REGISTRADAS NA CADERNETA DA CRIANÇA E NA CADERNETA DA GESTANTE E FICHA PERINATAL. AS CONDUTAS DEVEM SEGUIR O MANUAL DO PROGRAMA VIGENTE.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Atenção Básica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade:</p></td>      <td rowspan="1" colspan="1"><p>Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>10- e-SUS APS (Atenção Primária à Saúde)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Atenção Básica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial</p><p>Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor SH</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor SP</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total Hospitalar</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>05 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>49 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria de CBO:</p></td>      <td rowspan="1" colspan="1"><p>2231 - Médicos</p><p>2235 - Enfermeiros</p><p>2237 - Nutricionistas</p><p>2251 - Médicos Clínicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2252 - Médicos em Especialidades Cirúrgicas</p><p>2253 - Médicos em Medicina Diagnóstica e Terapêutica</p><p>3222 - Técnicos e auxiliares de enfermagem</p><p>2234 - Farmacêuticos</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO: | 01.01.04.011-3 DISPENSAÇÃO DE SUPLEMENTO DE FERRO |
+| --- | --- |
+| Origem | 01.01.04.006-7 |
+| DESCRIÇÃO: | CONSISTE EM AÇÃO PREVENTIVA DE SUPLEMENTAÇÃO DE FERRO BASEADA NO PROGRAMA NACIONAL DE SUPLEMENTAÇÃO DE FERRO (PNSF) PARA AS CRIANÇAS DE 6 A 24 MESES DE IDADE, GESTANTES E MULHERES NO PÓS-PARTO E/OU PÓS-ABORTO. AS SUPLEMENTAÇÕES DEVEM SER REGISTRADAS NA CADERNETA DA CRIANÇA E NA CADERNETA DA GESTANTE E FICHA PERINATAL. AS CONDUTAS DEVEM SEGUIR O MANUAL DO PROGRAMA VIGENTE. |
+| Complexidade: | Atenção Básica |
+| Modalidade: | Ambulatorial |
+| Instrumento de Registro: | 10- e-SUS APS (Atenção Primária à Saúde) |
+| Tipo de Financiamento: | Atenção Básica |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial<br>Total: | R$ 0,00 |
+| Valor SH | R$ 0,00 |
+| Valor SP | R$ 0,00 |
+| Valor Total Hospitalar | R$ 0,00 |
+| Sexo: | Ambos |
+| Idade Mínima: | 05 meses |
+| Idade Máxima: | 49 anos |
+| Categoria de CBO: | 2231 - Médicos<br>2235 - Enfermeiros<br>2237 - Nutricionistas<br>2251 - Médicos Clínicos |
+|  | 2252 - Médicos em Especialidades Cirúrgicas<br>2253 - Médicos em Medicina Diagnóstica e Terapêutica<br>3222 - Técnicos e auxiliares de enfermagem<br>2234 - Farmacêuticos |
 
 **Art. 2º** Fica excluído o Procedimento 01.01.04.006-7 - Aplicação de Suplementos de Micronutrientes da Tabela de Procedimentos, Medicamentos e Órteses, Próteses e Materiais Especiais do SUSS.
 
 **Art. 3º** Fica alterado, na Tabela de Procedimentos do SUS, os atributos do procedimento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÕES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.01.04.010-5</p></td>      <td rowspan="1" colspan="1"><p>Dispensação de Suplemento de Ácido Fólico</p></td>      <td rowspan="1" colspan="1"><p>Alterar sexo para: Feminino</p><p>Idade mínima: 09 anos</p><p>Idade máxima: 60 anos</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | NOME | ALTERAÇÕES |
+| --- | --- | --- |
+| 01.01.04.010-5 | Dispensação de Suplemento de Ácido Fólico | Alterar sexo para: Feminino<br>Idade mínima: 09 anos<br>Idade máxima: 60 anos |
 
 **Art. 4º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde - CGSI/DRAC/SAES/MS a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS - SIGTAP e o Repositório de Terminologias em Saúde - RTS, conforme disposições desta Portaria.
 

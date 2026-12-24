@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Rio 
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>RIO GRANDE DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>RS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>04.958.554/0005-80</p> </td> <td> <p>091/0351422</p> </td> <td> <p>BLUEWAY TRADING IMPORTAÇÃO E EXPORTAÇÃO S.A.</p> </td> <td> <p>1º.06.2023</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>RS</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO E SAÍDAS</p> </td> <td> <p>20.058.453/0001-86</p> </td> <td> <p>053/0022435</p> </td> <td> <p>CANEX BIOENERGIA LTDA</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>RIO GRANDE DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>6</td><td>RS</td><td>EAC</td><td>IMPORTAÇÃO</td><td>04.958.554/0005-80</td><td>091/0351422</td><td>BLUEWAY TRADING IMPORTAÇÃO E EXPORTAÇÃO S.A.</td><td>1º.06.2023</td></tr>
+<tr><td>7</td><td>RS</td><td>EAC</td><td>IMPORTAÇÃO E SAÍDAS</td><td>20.058.453/0001-86</td><td>053/0022435</td><td>CANEX BIOENERGIA LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 

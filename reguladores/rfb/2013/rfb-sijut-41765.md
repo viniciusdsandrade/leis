@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41765/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41765/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41765"
-sha256_texto: "d671c93b68b8dcec8de0b10654ced6767c7f2ff21b87266bab286ccb80c74feb"
+sha256_texto: "144d62e3d087f0177a565d9325da157a5e1c52a4434e62d0534699929af64827"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 7, de 25 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Restabelecimento do cadastro abaixo, em decorrência da revogação do ato que determinou sua nulidade:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>02.712.304/0001-07 </p>    </td>    <td>    <p>DICOMP COMÉRCIO DE PRODUTOS INDUSTRIAIS LTDA </p>    </td>    <td>    <p>10580.006567/2007-44 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 02.712.304/0001-07 | DICOMP COMÉRCIO DE PRODUTOS INDUSTRIAIS LTDA | 10580.006567/2007-44 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

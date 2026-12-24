@@ -27,7 +27,27 @@ ANEXO 10 DO ANEXO I
 
 QUADRO 1 FÓRMULA PARA CÁLCULO DO MELD
 
-<table><tr></tr><tr><td><p>MELD Na= MELD calculado - Na sérico- [0.025 × MELD calculado × (140 - Na sérico)] + 140 e arredondar para valor inteiro.</p><p>MELD calculado= 0,957 × Loge (creatinina mg/dl)</p><p>+0,378 × Loge (bilirrubina mg/dl)</p><p>+1,120 × Loge (INR)</p></td></tr><tr><td><p>+0,643</p><p>×10 e arredondar para valor inteiro</p><p>1. Caso o valor de Na sérico seja inferior a 125mEq/L, será considerado 125mEq/L e caso o valor de Na sérico seja superior a 140mEq/L, será considerado 140mEq/L, para efeito do cálculo do MELD.</p><p>2. Caso os valores de laboratório sejam menores que 1,0, considerar 1,0;</p></td></tr><tr><td><p>3. Caso o valor da creatinina seja maior que 4,0mg/dl, será considerada 4,0mg/dl para efeito do MELD calculado;</p><p>4. Nos casos dos pacientes inscritos para transplante de fígado isolado, que realizaram diálise 2 ou mais vezes na última semana, informar ainda o valor da creatinina antes de iniciar a diálise. Se a creatinina pré-diálise for ³2,5 mg/dl, será considerada a creatinina de 4,0mg/dl para efeito do MELD calculado; caso a creatinina pré-diálise for &lt; 2,5mg/dl, será considerado o maior valor da creatinina informada na atualização do MELD calcula do ou pré-diálise;</p></td></tr><tr><td><p>5. Nos receptores potenciais em uso de dicumarínico, até 6 dias antes da coletada amostra para o MELD calculado, e que tenham valor de INR calculado &gt; 2,0 será considerado o valor de 2,0 de INR para efeito do MELD calculado.</p></td></tr></table>
+MELD Na= MELD calculado - Na sérico- [0.025 × MELD calculado × (140 - Na sérico)] + 140 e arredondar para valor inteiro.
+
+MELD calculado= 0,957 × Loge (creatinina mg/dl)
+
++0,378 × Loge (bilirrubina mg/dl)
+
++1,120 × Loge (INR)
+
++0,643
+
+×10 e arredondar para valor inteiro
+
+1. Caso o valor de Na sérico seja inferior a 125mEq/L, será considerado 125mEq/L e caso o valor de Na sérico seja superior a 140mEq/L, será considerado 140mEq/L, para efeito do cálculo do MELD.
+
+2. Caso os valores de laboratório sejam menores que 1,0, considerar 1,0;
+
+3. Caso o valor da creatinina seja maior que 4,0mg/dl, será considerada 4,0mg/dl para efeito do MELD calculado;
+
+4. Nos casos dos pacientes inscritos para transplante de fígado isolado, que realizaram diálise 2 ou mais vezes na última semana, informar ainda o valor da creatinina antes de iniciar a diálise. Se a creatinina pré-diálise for ³2,5 mg/dl, será considerada a creatinina de 4,0mg/dl para efeito do MELD calculado; caso a creatinina pré-diálise for &lt; 2,5mg/dl, será considerado o maior valor da creatinina informada na atualização do MELD calcula do ou pré-diálise;
+
+5. Nos receptores potenciais em uso de dicumarínico, até 6 dias antes da coletada amostra para o MELD calculado, e que tenham valor de INR calculado &gt; 2,0 será considerado o valor de 2,0 de INR para efeito do MELD calculado.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

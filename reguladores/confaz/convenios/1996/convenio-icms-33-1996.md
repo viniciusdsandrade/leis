@@ -98,7 +98,26 @@ CONVÊNIO
 
 **Cláusula primeira** Ficam os Estados da Bahia, Rio de Janeiro, Paraná, São Paulo, Pernambuco, Minas Gerais, Santa Catarina, Espírito Santo e Rio Grande do Sul autorizados a reduzir a base de cálculo do ICMS nas operações internas com ferros e aços não planos, classificados nos códigos da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, abaixo indicados, de tal forma que a incidência do imposto resulte na aplicação do percentual de, no mínimo, 12% (doze por cento) sobre o valor da operação.
 
-<table><tbody><tr><td> <p>CLASSIFICAÇÃO NBM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>7213</p> </td> <td> <p>FIO-MÁQUINA DE FERRO OU AÇOS NÃO LIGADOS</p> </td> </tr><tr><td> <p>10.0000</p> </td> <td> <p>Dentados, com nervuras, sulcos ou relevos, obtidos durante a laminagem. </p> </td> </tr><tr><td> <p>20.0100</p> </td> <td> <p>de aços para tornear, de seção circular.</p> </td> </tr><tr><td> <p>7214</p> </td> <td> <p>BARRAS DE FERRO OU AÇOS NÃO LIGADOS, SIMPLESMENTE FORJADAS, LAMINADAS, ESTIRADAS OU EXTRUDADAS, A QUENTE, INCLUÍDAS AS QUE TENHAM SIDO SUBMETIDAS A TORÇÃO APÓS A LAMINAGEM.</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Dentadas, com nervuras, sulcos ou relevos, obtidos durante a laminagem, ou torcidas após a laminagem.</p> </td> </tr><tr><td> <p>0100</p> </td> <td> <p>de menos de 0,25% de carbono.</p> </td> </tr><tr><td> <p>0200</p> </td> <td> <p>de 0,25% ou mais, mas menos de 0,6% de carbono.</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>Outras, contendo, em peso, menos de 0,25% de carbono</p> </td> </tr><tr><td> <p>0100</p> </td> <td> <p>de seção circular.</p> </td> </tr><tr><td> <p>9900</p> </td> <td> <p>Outras</p> </td> </tr><tr><td> <p>7216</p> </td> <td> <p>PERFIS DE FERRO OU AÇOS NÃO LIGADOS</p> </td> </tr><tr><td> <p>21.0000</p> </td> <td> <p>perfis em L, simplesmente laminados, estirados ou extrudados, a quente, de altura inferior a 80 mm</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>perfis em U, simplesmente laminados, estirados ou extrudados, a quente, de altura igual ou superior a 80 mm.</p> </td> </tr><tr><td> <p>0100</p> </td> <td> <p>de altura igual ou superior a 80mm, mas não superior a 200mm.</p> </td> </tr><tr><td> <p>0200</p> </td> <td> <p>de altura superior a 200mm.</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>perfis em I, simplesmente laminados, estirados ou extrudados, a quente, de altura igual ou superior a 80 mm.</p> </td> </tr><tr><td> <p>0100</p> </td> <td> <p>de altura igual ou superior a 80mm, mas não superior a 200mm.</p> </td> </tr><tr><td> <p>0200</p> </td> <td> <p>de altura superior a 200 mm.</p> </td> </tr></tbody></table>
+| CLASSIFICAÇÃO NBM/SH | DESCRIÇÃO |
+| --- | --- |
+| 7213 | FIO-MÁQUINA DE FERRO OU AÇOS NÃO LIGADOS |
+| 10.0000 | Dentados, com nervuras, sulcos ou relevos, obtidos durante a laminagem. |
+| 20.0100 | de aços para tornear, de seção circular. |
+| 7214 | BARRAS DE FERRO OU AÇOS NÃO LIGADOS, SIMPLESMENTE FORJADAS, LAMINADAS, ESTIRADAS OU EXTRUDADAS, A QUENTE, INCLUÍDAS AS QUE TENHAM SIDO SUBMETIDAS A TORÇÃO APÓS A LAMINAGEM. |
+| 20 | Dentadas, com nervuras, sulcos ou relevos, obtidos durante a laminagem, ou torcidas após a laminagem. |
+| 0100 | de menos de 0,25% de carbono. |
+| 0200 | de 0,25% ou mais, mas menos de 0,6% de carbono. |
+| 40 | Outras, contendo, em peso, menos de 0,25% de carbono |
+| 0100 | de seção circular. |
+| 9900 | Outras |
+| 7216 | PERFIS DE FERRO OU AÇOS NÃO LIGADOS |
+| 21.0000 | perfis em L, simplesmente laminados, estirados ou extrudados, a quente, de altura inferior a 80 mm |
+| 31 | perfis em U, simplesmente laminados, estirados ou extrudados, a quente, de altura igual ou superior a 80 mm. |
+| 0100 | de altura igual ou superior a 80mm, mas não superior a 200mm. |
+| 0200 | de altura superior a 200mm. |
+| 32 | perfis em I, simplesmente laminados, estirados ou extrudados, a quente, de altura igual ou superior a 80 mm. |
+| 0100 | de altura igual ou superior a 80mm, mas não superior a 200mm. |
+| 0200 | de altura superior a 200 mm. |
 
 **Parágrafo único.** Os Estados signatários poderão, ainda, dispensar a anulação do crédito de que trata o inciso II artigo 32 do anexo único do Convênio ICM 66/88, de 14 de dezembro de 1988, em relação às operações referidas nesta cláusula.
 

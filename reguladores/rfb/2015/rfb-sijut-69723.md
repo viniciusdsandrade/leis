@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69723/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69723/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69723"
-sha256_texto: "0d3fe09d94a494c7bd80b75f8a36f6e21b9d4ba944bbfb43aa9af6cd12606452"
+sha256_texto: "f1af4e4f2a5de144ecd6234187c0da671915d43c41686514fed6bcf1c237a491"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPR nº 4, de 19 de novembro de 2015
@@ -25,11 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JI-PARANÁ – RO, no uso das atribui
 
 Art. 1~~º~~ A nulidade do ato cadastral da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da empresa abaixo relacionada por vício no ato cadastral, conforme disposto no inciso II do art. 33 da Instrução Normativa RFB n° 1.470, de 30 de maio de 2014, com data retroativa ao termo inicial de vigência do ato cadastral declarado nulo (data de sua inscrição):
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Nome  				do Contribuinte</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Processo  				Administrativo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>J  				P NOBRES EIRELI</p>  			</td>  			<td>  				<p>16.515.614/0001-46</p>  			</td>  			<td>  				<p>10183.72545/2014-97</p>  			</td>  		</tr>  	</table>
+| Nome do Contribuinte | CNPJ | Processo Administrativo |
+| --- | --- | --- |
+| J P NOBRES EIRELI | 16.515.614/0001-46 | 10183.72545/2014-97 |
 
 Art. 2~~º~~ A exclusão de pessoa física do quadro societário da empresa abaixo relacionada por vício no ato cadastral, conforme disposto no inciso II do art. 33 da Instrução Normativa RFB n° 1.470, de 30 de maio de 2014, com data retroativa ao termo inicial de vigência do ato cadastral declarado nulo (data de sua inscrição):
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Razão  				Social</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Sócio</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Processo  				Administrativo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Dupladora  				de Veículos da Amazônia Ltda</p>  			</td>  			<td>  				<p>34.468.215/0001-53</p>  			</td>  			<td>  				<p>Rosana  				Aparecida da Silva Moretti</p>  			</td>  			<td>  				<p>033.907.258-06</p>  			</td>  			<td>  				<p>10283.000184/2005-55</p>  			</td>  		</tr>  	</table>
+| Razão Social | CNPJ | Sócio | CPF | Processo Administrativo |
+| --- | --- | --- | --- | --- |
+| Dupladora de Veículos da Amazônia Ltda | 34.468.215/0001-53 | Rosana Aparecida da Silva Moretti | 033.907.258-06 | 10283.000184/2005-55 |
 
 Art. 3~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no DOU.
 

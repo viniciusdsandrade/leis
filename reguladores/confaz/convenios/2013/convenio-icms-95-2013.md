@@ -33,7 +33,10 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>72</p> </td> <td> <p>Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo.</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>72.1</p> </td> <td> <p>Codificadoras de anéis coloridos</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>72.2</p> </td> <td> <p>Revisoras</p> </td> <td> <p>8543.70.99</p> </td> </tr></tbody></table>
+| 72 | Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo. |  |
+| --- | --- | --- |
+| 72.1 | Codificadoras de anéis coloridos | 8543.70.99 |
+| 72.2 | Revisoras | 8543.70.99 |
 
 ”.
 
@@ -49,7 +52,10 @@ No Convênio ICMS 95/13, de 26 de julho de 2013, publicado no DOU de 31 de julho
 
 "
 
-<table><tbody><tr><td> <p>70</p> </td> <td> <p>Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo.</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>70.1</p> </td> <td> <p>Codificadoras de anéis coloridos</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>70.2</p> </td> <td> <p>Revisoras</p> </td> <td> <p>8543.70.99</p> </td> </tr></tbody></table>
+| 70 | Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo. |  |
+| --- | --- | --- |
+| 70.1 | Codificadoras de anéis coloridos | 8543.70.99 |
+| 70.2 | Revisoras | 8543.70.99 |
 
 "...
 
@@ -57,7 +63,10 @@ No Convênio ICMS 95/13, de 26 de julho de 2013, publicado no DOU de 31 de julho
 
 "
 
-<table><tbody><tr><td> <p>72</p> </td> <td> <p>Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo.</p> </td> <td> <p>  </p><p></p> </td> </tr><tr><td> <p>72.1</p> </td> <td> <p>Codificadoras de anéis coloridos</p> </td> <td> <p>8543.70.99</p> </td> </tr><tr><td> <p>72.2</p> </td> <td> <p>Revisoras</p> </td> <td> <p>8543.70.99</p> </td> </tr></tbody></table>
+| 72 | Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo. |  |
+| --- | --- | --- |
+| 72.1 | Codificadoras de anéis coloridos | 8543.70.99 |
+| 72.2 | Revisoras | 8543.70.99 |
 
 "...
 

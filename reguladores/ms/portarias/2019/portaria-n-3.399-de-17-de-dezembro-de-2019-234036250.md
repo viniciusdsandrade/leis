@@ -29,7 +29,9 @@ Considerando a documentação inserida na Proposta SAIPS nº 100.345 e a corresp
 
 **Art. 1º** Ficam habilitados os leitos da Unidade Coronariana - UCO, Tipo II, do estabelecimento descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL LEITOS UCO HABILITADOS SUS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>MT</p></td><td><p>510340</p></td><td><p>CUIABÁ</p></td><td><p>HOSPITAL GERAL - ASSOCIAÇÃO DE PROTEÇÃO À MATERNIDADE E À INFÂNCIA DE CUIABÁ</p></td><td><p>2659107</p></td><td><p>MUNICIPAL</p></td><td><p>100.345</p></td><td><p>II</p></td><td><p>26.08 - UTI CORONARIANA</p></td><td><p>6</p></td><td><p>6</p></td><td><p>1.576.800,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL LEITOS UCO HABILITADOS SUS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510340 | CUIABÁ | HOSPITAL GERAL - ASSOCIAÇÃO DE PROTEÇÃO À MATERNIDADE E À INFÂNCIA DE CUIABÁ | 2659107 | MUNICIPAL | 100.345 | II | 26.08 - UTI CORONARIANA | 6 | 6 | 1.576.800,00 |
 
 **Parágrafo único.** A referida unidade de saúde poderá ser submetida à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IX, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de sua habilitação.
 

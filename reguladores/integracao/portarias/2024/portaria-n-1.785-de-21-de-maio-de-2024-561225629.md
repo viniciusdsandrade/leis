@@ -21,11 +21,17 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer o estado de calamidade pública nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Nova Santa Rita</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>14/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033532/2024-56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Pareci Novo</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.295</p></td>      <td rowspan="1" colspan="1"><p>03/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033410/2024-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Parobé</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>019</p></td>      <td rowspan="1" colspan="1"><p>01/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033113/2024-14</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Nova Santa Rita | Chuvas Intensas - 1.3.2.1.4 | 39 | 14/05/2024 | 59051.033532/2024-56 |
+| RS | Pareci Novo | Chuvas Intensas - 1.3.2.1.4 | 2.295 | 03/05/2024 | 59051.033410/2024-60 |
+| RS | Parobé | Chuvas Intensas - 1.3.2.1.4 | 019 | 01/05/2024 | 59051.033113/2024-14 |
 
 **Art. 2º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Santa Maria do Herval</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>330</p></td>      <td rowspan="1" colspan="1"><p>13/05/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.033470/2024-82</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Santa Maria do Herval | Chuvas Intensas - 1.3.2.1.4 | 330 | 13/05/2024 | 59051.033470/2024-82 |
 
 **Art. 3º** Esta portaria entra em vigor na data de sua publicação.
 

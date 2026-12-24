@@ -29,4 +29,13 @@ HINDENBURGO CHATEAUBRIAND PEREIRA DINIZ FILHO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>34000 - MINISTÉRIO PÚBLICO DA UNIÃO</p><p>CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2024</p><p>PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>PESSOAL E ENCARGOS</p><p>SOCIAIS</p></td>      <td rowspan="1" colspan="2"><p>OUTRAS DESPESAS COR-</p><p>RENTES E DE CAPITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ATÉ NOVEMBRO</p><p>ATÉ DEZEMBRO</p></td>      <td rowspan="1" colspan="1"><p>7.565.286.612</p><p>7.691.562.713</p></td>      <td rowspan="1" colspan="2"><p>1.659.254.073</p><p>1.691.108.003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">34000 - MINISTÉRIO PÚBLICO DA UNIÃO<br>CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2024<br>PESSOAL E ENCARGOS SOCIAIS / OUTRAS DESPESAS CORRENTES E DE CAPITAL</td></tr>
+<tr><td colspan="4"></td></tr>
+<tr><td colspan="4">R$1,00</td></tr>
+<tr><td>MÊS</td><td>PESSOAL E ENCARGOS<br>SOCIAIS</td><td colspan="2">OUTRAS DESPESAS COR-<br>RENTES E DE CAPITAL</td></tr>
+<tr><td>ATÉ NOVEMBRO<br>ATÉ DEZEMBRO</td><td>7.565.286.612<br>7.691.562.713</td><td colspan="2">1.659.254.073<br>1.691.108.003</td></tr>
+<tr><td colspan="4">Nota: Esta programação não contém créditos especiais reabertos, e poderá sofrer alterações em função de serviços extraordinários, férias, sentenças judiciais, despesas de exercícios anteriores, limitação de empenho ou créditos adicionais.</td></tr>
+<tr><td colspan="4"></td></tr>
+</table>

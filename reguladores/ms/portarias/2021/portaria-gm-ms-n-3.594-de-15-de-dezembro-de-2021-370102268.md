@@ -43,4 +43,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL PORTARIA Nº 1.721/GM/MS/2012</p></td>      <td rowspan="1" colspan="1"><p>ACRÉSCIMO ANUAL (RECURSOS NOVOS)</p></td>      <td rowspan="1" colspan="1"><p>TOTAL VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220390</p></td>      <td rowspan="1" colspan="1"><p>Floriano</p></td>      <td rowspan="1" colspan="1"><p>6970419</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>CAPSad III</p></td>      <td rowspan="1" colspan="1"><p>R$ 339.660,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 605.940,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 945.600,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | TIPO | VALOR ANUAL PORTARIA Nº 1.721/GM/MS/2012 | ACRÉSCIMO ANUAL (RECURSOS NOVOS) | TOTAL VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | 220390 | Floriano | 6970419 | Municipal | CAPSad III | R$ 339.660,00 | R$ 605.940,00 | R$ 945.600,00 |

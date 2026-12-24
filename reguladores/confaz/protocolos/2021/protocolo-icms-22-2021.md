@@ -29,7 +29,9 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>FPSO Pioneiro de Libra</p> </td> <td> <p>19.233.194/0002-84 </p> </td> <td> <p>87.394.018</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| FPSO Pioneiro de Libra | 19.233.194/0002-84 | 87.394.018 |
 
 ”.
 

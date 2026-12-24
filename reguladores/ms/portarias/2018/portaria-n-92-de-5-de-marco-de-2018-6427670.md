@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.078014/2014-73</p></td><td><p>Yanisleidy Denis Menendez</p></td><td></td><td><p>3101010</p></td><td><p>MG</p></td><td><p>Campos Gerais</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.078014/2014-73 | Yanisleidy Denis Menendez | 3101010 | MG | Campos Gerais |

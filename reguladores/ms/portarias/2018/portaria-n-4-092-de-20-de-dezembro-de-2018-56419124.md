@@ -27,7 +27,8 @@ Considerando que o Município de Sumaré (SP) alterou o Cadastro Nacional de Est
 
 **Art. 1º** Fica excluído, do Anexo da Portaria nº 3.064/GM/MS, de 21 de setembro de 2018, o Centro de Especialidades Odontológicas - CEO a seguir relacionado:
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>SUMARÉ</p></td><td><p>AMBULATÓRIO DE ESPECIALIDADES</p></td><td><p>2057980</p></td><td><p>MUNICIPAL</p></td><td><p>2</p></td><td><p>11.000,00</p></td><td><p>2.200,00</p></td><td><p></p></td><td><p>N° 989/GM/MS, 16/05/08</p></td><td><p>Nº 1.341/GM/MS, 13/06/12</p></td><td><p>N°677/GM/MS, 03/06/15</p></td></tr></table>
+| SP | 355240 | SUMARÉ | AMBULATÓRIO DE ESPECIALIDADES | 2057980 | MUNICIPAL | 2 | 11.000,00 | 2.200,00 | N° 989/GM/MS, 16/05/08 | Nº 1.341/GM/MS, 13/06/12 | N°677/GM/MS, 03/06/15 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

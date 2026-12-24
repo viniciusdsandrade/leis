@@ -71,8 +71,20 @@ Presidente do Conselho
 
 Tabela I - faixas de radiofrequências abaixo de 1 GHz
 
-<table><tr></tr><tr><td><p>Faixa</p></td><td><p>Subfaixa</p></td><td><p>Total (MHz)</p></td></tr><tr><td><p>450 MHz</p></td><td><p>451-458 MHz / 461-468 MHz</p></td><td><p>14</p></td></tr><tr><td><p>700 MHz</p></td><td><p>703-748 MHz / 758-803 MHz</p></td><td><p>90</p></td></tr><tr><td><p>850 MHz</p></td><td><p>806-821 MHz / 851-866 MHz</p><p>824-849 MHz / 869-894 MHz</p></td><td><p>80</p></td></tr><tr><td><p>900 MHz</p></td><td><p>898,5-901 MHz / 943,5-946 MHz</p><p>907,5-915 MHz / 952,5-960 MHz</p></td><td><p>20</p></td></tr><tr><td><p></p></td><td><p>Somatório das subfaixas abaixo de 1 GHz</p></td><td><p>204</p></td></tr></table>
+| Faixa | Subfaixa | Total (MHz) |
+| --- | --- | --- |
+| 450 MHz | 451-458 MHz / 461-468 MHz | 14 |
+| 700 MHz | 703-748 MHz / 758-803 MHz | 90 |
+| 850 MHz | 806-821 MHz / 851-866 MHz<br>824-849 MHz / 869-894 MHz | 80 |
+| 900 MHz | 898,5-901 MHz / 943,5-946 MHz<br>907,5-915 MHz / 952,5-960 MHz | 20 |
+|  | Somatório das subfaixas abaixo de 1 GHz | 204 |
 
 Tabela II - faixas de radiofrequências entre 1 GHz e 3 GHz
 
-<table><tr></tr><tr><td><p>Faixa</p></td><td><p>Subfaixa</p></td><td><p>Total (MHz)</p></td></tr><tr><td><p>1,8 GHz</p></td><td><p>1710-1785 MHz</p><p>1805-1850 MHz</p><p>1850-1880 MHz</p></td><td><p>150</p></td></tr><tr><td><p>2,1 GHz</p></td><td><p>1885-1900 MHz</p><p>1920-1980 MHz</p><p>2110-2170 MHz</p></td><td><p>135</p></td></tr><tr><td><p>2,3 GHz</p></td><td><p>2300-2400 MHz</p></td><td><p>100</p></td></tr><tr><td><p>2,5 GHz</p></td><td><p>2500-2690 MHz</p></td><td><p>190</p></td></tr><tr><td><p></p></td><td><p>Somatório das subfaixas entre 1 GHz e 3 GHz</p></td><td><p>575</p></td></tr></table>
+| Faixa | Subfaixa | Total (MHz) |
+| --- | --- | --- |
+| 1,8 GHz | 1710-1785 MHz<br>1805-1850 MHz<br>1850-1880 MHz | 150 |
+| 2,1 GHz | 1885-1900 MHz<br>1920-1980 MHz<br>2110-2170 MHz | 135 |
+| 2,3 GHz | 2300-2400 MHz | 100 |
+| 2,5 GHz | 2500-2690 MHz | 190 |
+|  | Somatório das subfaixas entre 1 GHz e 3 GHz | 575 |

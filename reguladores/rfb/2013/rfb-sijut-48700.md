@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48700/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48700/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48700"
-sha256_texto: "30270c1fd88d7f1006ed7b725ee1b60cf0db2f84086165f0542686492530e215"
+sha256_texto: "e8acd20a639ba31b39b603334c4a319569357d3a9cf205654e96aad0ddc84380"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 151, de 17 de dezembro de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso das atribui�
 
 **Art. 1º** - O CANCELAMENTO das inscrições abaixo especificadas, no Cadastro Pessoa Física, por DECISÃO ADMINISTRATIVA, devido à atribuição de mais de um número de inscrição a uma mesma pessoa física.
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO Nº </p>    </td>    <td>    <p>TITULAR </p>    </td>    <td>    <p>CPF </p>    </td>   </tr>   <tr>    <td>    <p>12448.730919/2013-84 </p>    </td>    <td>    <p>RONALDO PIRES CAETANO </p>    </td>    <td>    <p>035.002.607-64 </p>    </td>   </tr>   <tr>    <td>    <p>10730.731259/2013-38 </p>    </td>    <td>    <p>RONALDO CAITANNO PIRES </p>    </td>    <td>    <p>031.446.137-03 </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO Nº | TITULAR | CPF |
+| --- | --- | --- |
+| 12448.730919/2013-84 | RONALDO PIRES CAETANO | 035.002.607-64 |
+| 10730.731259/2013-38 | RONALDO CAITANNO PIRES | 031.446.137-03 |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

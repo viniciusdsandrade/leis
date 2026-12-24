@@ -23,7 +23,185 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de ESTIAGEM, COBRADE: 1.4.1.1.0, a emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Água Branca</p></td></tr><tr><td><p>02</p></td><td><p>Aguiar</p></td></tr><tr><td><p>03</p></td><td><p>Alagoa Grande</p></td></tr><tr><td><p>04</p></td><td><p>Alagoa Nova</p></td></tr><tr><td><p>05</p></td><td><p>Alcantil</p></td></tr><tr><td><p>06</p></td><td><p>Algodão de Jandaíra</p></td></tr><tr><td><p>07</p></td><td><p>Amparo</p></td></tr><tr><td><p>08</p></td><td><p>Aparecida</p></td></tr><tr><td><p>09</p></td><td><p>Arara</p></td></tr><tr><td><p>10</p></td><td><p>Araruna</p></td></tr><tr><td><p>11</p></td><td><p>Areia</p></td></tr><tr><td><p>12</p></td><td><p>Areia de Baraúnas</p></td></tr><tr><td><p>13</p></td><td><p>Areial</p></td></tr><tr><td><p>14</p></td><td><p>Aroeiras</p></td></tr><tr><td><p>15</p></td><td><p>Assunção</p></td></tr><tr><td><p>16</p></td><td><p>Bananeiras</p></td></tr><tr><td><p>17</p></td><td><p>Baraúna</p></td></tr><tr><td><p>18</p></td><td><p>Barra de Santana</p></td></tr><tr><td><p>19</p></td><td><p>Barra de Santa Rosa</p></td></tr><tr><td><p>20</p></td><td><p>Barra de São Miguel</p></td></tr><tr><td><p>21</p></td><td><p>Belém do Brejo do Cruz</p></td></tr><tr><td><p>22</p></td><td><p>Bernardino Batista</p></td></tr><tr><td><p>23</p></td><td><p>Boa Ventura</p></td></tr><tr><td><p>24</p></td><td><p>Boa Vista</p></td></tr><tr><td><p>25</p></td><td><p>Bom Jesus</p></td></tr><tr><td><p>26</p></td><td><p>Bom Sucesso</p></td></tr><tr><td><p>27</p></td><td><p>Bonito de Santa Fé</p></td></tr><tr><td><p>28</p></td><td><p>Boqueirão</p></td></tr><tr><td><p>29</p></td><td><p>Brejo do Cruz</p></td></tr><tr><td><p>30</p></td><td><p>Brejo dos Santos</p></td></tr><tr><td><p>31</p></td><td><p>Cabaceiras</p></td></tr><tr><td><p>32</p></td><td><p>Cachoeira dos Índios</p></td></tr><tr><td><p>33</p></td><td><p>Cacimba de Areia</p></td></tr><tr><td><p>34</p></td><td><p>Cacimba de Dentro</p></td></tr><tr><td><p>35</p></td><td><p>Cacimbas</p></td></tr><tr><td><p>36</p></td><td><p>Cajazeiras</p></td></tr><tr><td><p>37</p></td><td><p>Cajazeirinhas</p></td></tr><tr><td><p>38</p></td><td><p>Camalaú</p></td></tr><tr><td><p>39</p></td><td><p>Campina Grande</p></td></tr><tr><td><p>40</p></td><td><p>Caraúbas</p></td></tr><tr><td><p>41</p></td><td><p>Carrapateira</p></td></tr><tr><td><p>42</p></td><td><p>Casserengue</p></td></tr><tr><td><p>43</p></td><td><p>Catingueira</p></td></tr><tr><td><p>44</p></td><td><p>Catolé do Rocha</p></td></tr><tr><td><p>45</p></td><td><p>Caturité</p></td></tr><tr><td><p>46</p></td><td><p>Conceição</p></td></tr><tr><td><p>47</p></td><td><p>Condado</p></td></tr><tr><td><p>48</p></td><td><p>Congo</p></td></tr><tr><td><p>49</p></td><td><p>Coremas</p></td></tr><tr><td><p>50</p></td><td><p>Coxixola</p></td></tr><tr><td><p>51</p></td><td><p>Cubati</p></td></tr><tr><td><p>52</p></td><td><p>Cuité</p></td></tr><tr><td><p>53</p></td><td><p>Curral Velho</p></td></tr><tr><td><p>54</p></td><td><p>Damião</p></td></tr><tr><td><p>55</p></td><td><p>Desterro</p></td></tr><tr><td><p>56</p></td><td><p>Diamante</p></td></tr><tr><td><p>57</p></td><td><p>Dona Inês</p></td></tr><tr><td><p>58</p></td><td><p>Emas</p></td></tr><tr><td><p>59</p></td><td><p>Esperança</p></td></tr><tr><td><p>60</p></td><td><p>Fagundes</p></td></tr><tr><td><p>61</p></td><td><p>Frei Martinho</p></td></tr><tr><td><p>62</p></td><td><p>Gado Bravo</p></td></tr><tr><td><p>63</p></td><td><p>Gurinhém</p></td></tr><tr><td><p>64</p></td><td><p>Gurjão</p></td></tr><tr><td><p>65</p></td><td><p>Ibiara</p></td></tr><tr><td><p>66</p></td><td><p>Igaracy</p></td></tr><tr><td><p>67</p></td><td><p>Imaculada</p></td></tr><tr><td><p>68</p></td><td><p>Ingá</p></td></tr><tr><td><p>69</p></td><td><p>Itabaiana</p></td></tr><tr><td><p>70</p></td><td><p>Itaporanga</p></td></tr><tr><td><p>71</p></td><td><p>Itatuba</p></td></tr><tr><td><p>72</p></td><td><p>Jericó</p></td></tr><tr><td><p>73</p></td><td><p>Joca Claudino</p></td></tr><tr><td><p>74</p></td><td><p>Juarez Távora</p></td></tr><tr><td><p>75</p></td><td><p>Juazeirinho</p></td></tr><tr><td><p>76</p></td><td><p>Junco do Seridó</p></td></tr><tr><td><p>77</p></td><td><p>Juru</p></td></tr><tr><td><p>78</p></td><td><p>Lagoa</p></td></tr><tr><td><p>79</p></td><td><p>Lagoa Seca</p></td></tr><tr><td><p>80</p></td><td><p>Lastro</p></td></tr><tr><td><p>81</p></td><td><p>Livramento</p></td></tr><tr><td><p>82</p></td><td><p>Mãe D`Água</p></td></tr><tr><td><p>83</p></td><td><p>Malta</p></td></tr><tr><td><p>84</p></td><td><p>Manaíra</p></td></tr><tr><td><p>85</p></td><td><p>Marizópolis</p></td></tr><tr><td><p>86</p></td><td><p>Massaranduba</p></td></tr><tr><td><p>87</p></td><td><p>Matinhas</p></td></tr><tr><td><p>88</p></td><td><p>Mato Grosso</p></td></tr><tr><td><p>89</p></td><td><p>Maturéia</p></td></tr><tr><td><p>90</p></td><td><p>Mogeiro</p></td></tr><tr><td><p>91</p></td><td><p>Montadas</p></td></tr><tr><td><p>92</p></td><td><p>Monte Horebe</p></td></tr><tr><td><p>93</p></td><td><p>Monteiro</p></td></tr><tr><td><p>94</p></td><td><p>Natuba</p></td></tr><tr><td><p>95</p></td><td><p>Nazarezinho</p></td></tr><tr><td><p>96</p></td><td><p>Nova Floresta</p></td></tr><tr><td><p>97</p></td><td><p>Nova Olinda</p></td></tr><tr><td><p>98</p></td><td><p>Nova Palmeira</p></td></tr><tr><td><p>99</p></td><td><p>Olho D`Água</p></td></tr><tr><td><p>100</p></td><td><p>Olivedos</p></td></tr><tr><td><p>101</p></td><td><p>Ouro Velho</p></td></tr><tr><td><p>102</p></td><td><p>Parari</p></td></tr><tr><td><p>103</p></td><td><p>Passagem</p></td></tr><tr><td><p>104</p></td><td><p>Patos</p></td></tr><tr><td><p>105</p></td><td><p>Paulista</p></td></tr><tr><td><p>106</p></td><td><p>Pedra Branca</p></td></tr><tr><td><p>107</p></td><td><p>Pedra Lavrada</p></td></tr><tr><td><p>108</p></td><td><p>Piancó</p></td></tr><tr><td><p>109</p></td><td><p>Picuí</p></td></tr><tr><td><p>110</p></td><td><p>Pilões</p></td></tr><tr><td><p>111</p></td><td><p>Pocinhos</p></td></tr><tr><td><p>112</p></td><td><p>Poço Dantas</p></td></tr><tr><td><p>113</p></td><td><p>Poço de José de Moura</p></td></tr><tr><td><p>114</p></td><td><p>Pombal</p></td></tr><tr><td><p>115</p></td><td><p>Prata</p></td></tr><tr><td><p>116</p></td><td><p>Princesa Isabel</p></td></tr><tr><td><p>117</p></td><td><p>Puxinanã</p></td></tr><tr><td><p>118</p></td><td><p>Queimadas</p></td></tr><tr><td><p>119</p></td><td><p>Quixabá</p></td></tr><tr><td><p>120</p></td><td><p>Remígio</p></td></tr><tr><td><p>121</p></td><td><p>Riachão</p></td></tr><tr><td><p>122</p></td><td><p>Riachão do Bacamarte</p></td></tr><tr><td><p>123</p></td><td><p>Riacho de Santo Antônio</p></td></tr><tr><td><p>124</p></td><td><p>Riacho dos Cavalos</p></td></tr><tr><td><p>125</p></td><td><p>Salgadinho</p></td></tr><tr><td><p>126</p></td><td><p>Salgado de São Félix</p></td></tr><tr><td><p>127</p></td><td><p>Santa Cecília</p></td></tr><tr><td><p>128</p></td><td><p>Santa Cruz</p></td></tr><tr><td><p>129</p></td><td><p>Santa Helena</p></td></tr><tr><td><p>130</p></td><td><p>Santa Inês</p></td></tr><tr><td><p>131</p></td><td><p>Santa Luzia</p></td></tr><tr><td><p>132</p></td><td><p>Santana de Mangueira</p></td></tr><tr><td><p>133</p></td><td><p>Santana dos Garrotes</p></td></tr><tr><td><p>134</p></td><td><p>Santa Teresinha</p></td></tr><tr><td><p>135</p></td><td><p>Santo André</p></td></tr><tr><td><p>136</p></td><td><p>São Bentinho</p></td></tr><tr><td><p>137</p></td><td><p>São Bento</p></td></tr><tr><td><p>138</p></td><td><p>São Domingos</p></td></tr><tr><td><p>139</p></td><td><p>São Domingos do Cariri</p></td></tr><tr><td><p>140</p></td><td><p>São Francisco</p></td></tr><tr><td><p>141</p></td><td><p>São João do Cariri</p></td></tr><tr><td><p>142</p></td><td><p>São João do Rio do Peixe</p></td></tr><tr><td><p>143</p></td><td><p>São João do Tigre</p></td></tr><tr><td><p>144</p></td><td><p>São José da Lagoa Tapada</p></td></tr><tr><td><p>145</p></td><td><p>São José de Caiana</p></td></tr><tr><td><p>146</p></td><td><p>São José de Espinharas</p></td></tr><tr><td><p>147</p></td><td><p>São José de Piranhas</p></td></tr><tr><td><p>148</p></td><td><p>São José de Princesa</p></td></tr><tr><td><p>149</p></td><td><p>São José do Bonfim</p></td></tr><tr><td><p>150</p></td><td><p>São José do Brejo do Cruz</p></td></tr><tr><td><p>151</p></td><td><p>São José do Sabugi</p></td></tr><tr><td><p>152</p></td><td><p>São José dos Cordeiros</p></td></tr><tr><td><p>153</p></td><td><p>São José dos Ramos</p></td></tr><tr><td><p>154</p></td><td><p>São Mamede</p></td></tr><tr><td><p>155</p></td><td><p>São Sebastião de Lagoa de Roça</p></td></tr><tr><td><p>156</p></td><td><p>São Sebastião do Umbuzeiro</p></td></tr><tr><td><p>157</p></td><td><p>São Vicente do Seridó</p></td></tr><tr><td><p>158</p></td><td><p>Serra Branca</p></td></tr><tr><td><p>159</p></td><td><p>Serra Grande</p></td></tr><tr><td><p>160</p></td><td><p>Serra Redonda</p></td></tr><tr><td><p>161</p></td><td><p>Solânea</p></td></tr><tr><td><p>162</p></td><td><p>Soledade</p></td></tr><tr><td><p>163</p></td><td><p>Sossêgo</p></td></tr><tr><td><p>164</p></td><td><p>Sousa</p></td></tr><tr><td><p>165</p></td><td><p>Sumé</p></td></tr><tr><td><p>166</p></td><td><p>Tacima</p></td></tr><tr><td><p>167</p></td><td><p>Taperoá</p></td></tr><tr><td><p>168</p></td><td><p>Tavares</p></td></tr><tr><td><p>169</p></td><td><p>Teixeira</p></td></tr><tr><td><p>170</p></td><td><p>Tenório</p></td></tr><tr><td><p>171</p></td><td><p>Triunfo</p></td></tr><tr><td><p>172</p></td><td><p>Uiraúna</p></td></tr><tr><td><p>173</p></td><td><p>Umbuzeiro</p></td></tr><tr><td><p>174</p></td><td><p>Várzea</p></td></tr><tr><td><p>175</p></td><td><p>Vieirópolis</p></td></tr><tr><td><p>176</p></td><td><p>Vista Serrana</p></td></tr><tr><td><p>177</p></td><td><p>Zabelê</p></td></tr></table>
+| Nº | MUNICÍPIOS |
+| --- | --- |
+| 01 | Água Branca |
+| 02 | Aguiar |
+| 03 | Alagoa Grande |
+| 04 | Alagoa Nova |
+| 05 | Alcantil |
+| 06 | Algodão de Jandaíra |
+| 07 | Amparo |
+| 08 | Aparecida |
+| 09 | Arara |
+| 10 | Araruna |
+| 11 | Areia |
+| 12 | Areia de Baraúnas |
+| 13 | Areial |
+| 14 | Aroeiras |
+| 15 | Assunção |
+| 16 | Bananeiras |
+| 17 | Baraúna |
+| 18 | Barra de Santana |
+| 19 | Barra de Santa Rosa |
+| 20 | Barra de São Miguel |
+| 21 | Belém do Brejo do Cruz |
+| 22 | Bernardino Batista |
+| 23 | Boa Ventura |
+| 24 | Boa Vista |
+| 25 | Bom Jesus |
+| 26 | Bom Sucesso |
+| 27 | Bonito de Santa Fé |
+| 28 | Boqueirão |
+| 29 | Brejo do Cruz |
+| 30 | Brejo dos Santos |
+| 31 | Cabaceiras |
+| 32 | Cachoeira dos Índios |
+| 33 | Cacimba de Areia |
+| 34 | Cacimba de Dentro |
+| 35 | Cacimbas |
+| 36 | Cajazeiras |
+| 37 | Cajazeirinhas |
+| 38 | Camalaú |
+| 39 | Campina Grande |
+| 40 | Caraúbas |
+| 41 | Carrapateira |
+| 42 | Casserengue |
+| 43 | Catingueira |
+| 44 | Catolé do Rocha |
+| 45 | Caturité |
+| 46 | Conceição |
+| 47 | Condado |
+| 48 | Congo |
+| 49 | Coremas |
+| 50 | Coxixola |
+| 51 | Cubati |
+| 52 | Cuité |
+| 53 | Curral Velho |
+| 54 | Damião |
+| 55 | Desterro |
+| 56 | Diamante |
+| 57 | Dona Inês |
+| 58 | Emas |
+| 59 | Esperança |
+| 60 | Fagundes |
+| 61 | Frei Martinho |
+| 62 | Gado Bravo |
+| 63 | Gurinhém |
+| 64 | Gurjão |
+| 65 | Ibiara |
+| 66 | Igaracy |
+| 67 | Imaculada |
+| 68 | Ingá |
+| 69 | Itabaiana |
+| 70 | Itaporanga |
+| 71 | Itatuba |
+| 72 | Jericó |
+| 73 | Joca Claudino |
+| 74 | Juarez Távora |
+| 75 | Juazeirinho |
+| 76 | Junco do Seridó |
+| 77 | Juru |
+| 78 | Lagoa |
+| 79 | Lagoa Seca |
+| 80 | Lastro |
+| 81 | Livramento |
+| 82 | Mãe D\`Água |
+| 83 | Malta |
+| 84 | Manaíra |
+| 85 | Marizópolis |
+| 86 | Massaranduba |
+| 87 | Matinhas |
+| 88 | Mato Grosso |
+| 89 | Maturéia |
+| 90 | Mogeiro |
+| 91 | Montadas |
+| 92 | Monte Horebe |
+| 93 | Monteiro |
+| 94 | Natuba |
+| 95 | Nazarezinho |
+| 96 | Nova Floresta |
+| 97 | Nova Olinda |
+| 98 | Nova Palmeira |
+| 99 | Olho D\`Água |
+| 100 | Olivedos |
+| 101 | Ouro Velho |
+| 102 | Parari |
+| 103 | Passagem |
+| 104 | Patos |
+| 105 | Paulista |
+| 106 | Pedra Branca |
+| 107 | Pedra Lavrada |
+| 108 | Piancó |
+| 109 | Picuí |
+| 110 | Pilões |
+| 111 | Pocinhos |
+| 112 | Poço Dantas |
+| 113 | Poço de José de Moura |
+| 114 | Pombal |
+| 115 | Prata |
+| 116 | Princesa Isabel |
+| 117 | Puxinanã |
+| 118 | Queimadas |
+| 119 | Quixabá |
+| 120 | Remígio |
+| 121 | Riachão |
+| 122 | Riachão do Bacamarte |
+| 123 | Riacho de Santo Antônio |
+| 124 | Riacho dos Cavalos |
+| 125 | Salgadinho |
+| 126 | Salgado de São Félix |
+| 127 | Santa Cecília |
+| 128 | Santa Cruz |
+| 129 | Santa Helena |
+| 130 | Santa Inês |
+| 131 | Santa Luzia |
+| 132 | Santana de Mangueira |
+| 133 | Santana dos Garrotes |
+| 134 | Santa Teresinha |
+| 135 | Santo André |
+| 136 | São Bentinho |
+| 137 | São Bento |
+| 138 | São Domingos |
+| 139 | São Domingos do Cariri |
+| 140 | São Francisco |
+| 141 | São João do Cariri |
+| 142 | São João do Rio do Peixe |
+| 143 | São João do Tigre |
+| 144 | São José da Lagoa Tapada |
+| 145 | São José de Caiana |
+| 146 | São José de Espinharas |
+| 147 | São José de Piranhas |
+| 148 | São José de Princesa |
+| 149 | São José do Bonfim |
+| 150 | São José do Brejo do Cruz |
+| 151 | São José do Sabugi |
+| 152 | São José dos Cordeiros |
+| 153 | São José dos Ramos |
+| 154 | São Mamede |
+| 155 | São Sebastião de Lagoa de Roça |
+| 156 | São Sebastião do Umbuzeiro |
+| 157 | São Vicente do Seridó |
+| 158 | Serra Branca |
+| 159 | Serra Grande |
+| 160 | Serra Redonda |
+| 161 | Solânea |
+| 162 | Soledade |
+| 163 | Sossêgo |
+| 164 | Sousa |
+| 165 | Sumé |
+| 166 | Tacima |
+| 167 | Taperoá |
+| 168 | Tavares |
+| 169 | Teixeira |
+| 170 | Tenório |
+| 171 | Triunfo |
+| 172 | Uiraúna |
+| 173 | Umbuzeiro |
+| 174 | Várzea |
+| 175 | Vieirópolis |
+| 176 | Vista Serrana |
+| 177 | Zabelê |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

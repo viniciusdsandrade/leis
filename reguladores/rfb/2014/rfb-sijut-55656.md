@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55656/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55656/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55656"
-sha256_texto: "3f246bba520e17251e29fdf9c6b1ba35d1a19e4bdce40fc3eba1ebf875765350"
+sha256_texto: "c25f9e7c37645bde675863de7544d9a23dce70659a4391f27b376837d5e6eac7"
 baixado_em: "2026-10-20"
 ---
 # Portaria RFB nº 1610, de 29 de agosto de 2014
@@ -27,7 +27,13 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 Anexo IX - Chefes de Equipe
 
-<table>   <tr>    <td>    <p>Região Fiscal</p>    </td>    <td>    <p>Unidades</p>    </td>    <td>    <p>Categoria</p>    </td>    <td>    <p>Cargo/Função</p>    </td>    <td>    <p>Quantidade</p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>10ª</p>    </td>    <td rowspan="4">    <p>DRF - Porto Alegre (RS)</p>    </td>    <td>    <p>EAC</p>    </td>    <td>    <p>FG-1</p>    </td>    <td>    <p>9</p>    </td>   </tr>   <tr>    <td>    <p>EAT</p>    </td>    <td>    <p>FG-1</p>    </td>    <td>    <p>5</p>    </td>   </tr>   <tr>    <td>    <p>EFI</p>    </td>    <td>    <p>FG-1</p>    </td>    <td>    <p>9</p>    </td>   </tr>   <tr>    <td>    <p>EGP</p>    </td>    <td>    <p>FG-1</p>    </td>    <td>    <p>1</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades</td><td>Categoria</td><td>Cargo/Função</td><td>Quantidade</td></tr>
+<tr><td rowspan="4">10ª</td><td rowspan="4">DRF - Porto Alegre (RS)</td><td>EAC</td><td>FG-1</td><td>9</td></tr>
+<tr><td>EAT</td><td>FG-1</td><td>5</td></tr>
+<tr><td>EFI</td><td>FG-1</td><td>9</td></tr>
+<tr><td>EGP</td><td>FG-1</td><td>1</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

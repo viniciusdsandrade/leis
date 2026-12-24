@@ -265,10 +265,19 @@ Delegado da Alfândega da RFB de Corumbá
 
 ## ANEXO I — RECINTOS AUTORIZADOS DA ACI CORUMBÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Recinto</p></td>      <td rowspan="1" colspan="1"><p>CNPJ/NIF</p></td>      <td rowspan="1" colspan="1"><p>Localização</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Posto Fronteiriço da ESDRAS</p></td>      <td rowspan="1" colspan="1"><p>00.394.460/0068-59</p></td>      <td rowspan="1" colspan="1"><p>Localizado na fronteira geográfica de ambos os países, delimitado de acordo com o ADE SRRF01 No. 18 de 25/06/2002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Puerto Seco AGESA LTDA (Armazens Gerais Alfandegados de MS Ltda.)</p></td>      <td rowspan="1" colspan="1"><p>24.629.230/0001-82</p></td>      <td rowspan="1" colspan="1"><p>Quilómetro 4,5 da estrada Ramón Gomes, delimitada de acordo com o ADE SRRF01 N° 23 de 10/03/1998</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSAÇO (Transportes Nacionais e Internacionais LTDA)</p></td>      <td rowspan="1" colspan="1"><p>03.835.426/0003-15</p></td>      <td rowspan="1" colspan="1"><p>Delimitado de acordo com o ADE SRRF01 nº 07 de 08/12/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Fluvial GRANEL QUÍMICA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>44.983.435/0004-11</p></td>      <td rowspan="1" colspan="1"><p>Delimitado de acordo com o ADE SRRF01 N° 01 de 29/08/2019</p></td>     </tr>    </tbody>   </table>
+| Recinto | CNPJ/NIF | Localização |
+| --- | --- | --- |
+| Posto Fronteiriço da ESDRAS | 00.394.460/0068-59 | Localizado na fronteira geográfica de ambos os países, delimitado de acordo com o ADE SRRF01 No. 18 de 25/06/2002 |
+| Puerto Seco AGESA LTDA (Armazens Gerais Alfandegados de MS Ltda.) | 24.629.230/0001-82 | Quilómetro 4,5 da estrada Ramón Gomes, delimitada de acordo com o ADE SRRF01 N° 23 de 10/03/1998 |
+| TRANSAÇO (Transportes Nacionais e Internacionais LTDA) | 03.835.426/0003-15 | Delimitado de acordo com o ADE SRRF01 nº 07 de 08/12/2022 |
+| Porto Fluvial GRANEL QUÍMICA LTDA. | 44.983.435/0004-11 | Delimitado de acordo com o ADE SRRF01 N° 01 de 29/08/2019 |
 
 ## ANEXO II — HORÁRIO DE FUNCIONAMENTO DA ACI CORUMBÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RECINTO</p></td>      <td rowspan="1" colspan="1"><p>DIAS</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AGESA, TRANSAÇO E GRANEL QUÍMICA</p></td>      <td rowspan="1" colspan="1"><p>Segunda a Sexta</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Sábado</p></td>      <td rowspan="1" colspan="1"><p>08:30 às 16:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESDRAS</p></td>      <td rowspan="1" colspan="1"><p>Segunda a Segunda</p></td>      <td rowspan="1" colspan="1"><p>05:00 às 21:00</p></td>     </tr>    </tbody>   </table>
+| RECINTO | DIAS | HORÁRIO |
+| --- | --- | --- |
+| AGESA, TRANSAÇO E GRANEL QUÍMICA | Segunda a Sexta | 07:30 às 17:30 |
+|  | Sábado | 08:30 às 16:30 |
+| ESDRAS | Segunda a Segunda | 05:00 às 21:00 |
 
 \*Hora do país anfitrião

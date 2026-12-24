@@ -47,6 +47,15 @@ Redação original, efeitos até 11.04.21
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p>CONTRIBUINTES DE ICMS ATIVOS DOS ESTADOS E DO DISTRITO FEDERAL.</p> </td> </tr><tr><td> <p>UF:</p> </td> <td> <p>MÊS DE REFERÊNCIA/ANO:</p> </td> </tr><tr><td> <p>TIPOS DE REGIME</p> </td> <td> <p>*QUANTIDADES</p> </td> </tr><tr><td> <p>1. SIMPLES NACIONAL</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2. DÉBITO/CRÉDITO</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3. PRODUTOR RURAL</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>4. OUTROS</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>TOTAL</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">CONTRIBUINTES DE ICMS ATIVOS DOS ESTADOS E DO DISTRITO FEDERAL.</td></tr>
+<tr><td>UF:</td><td>MÊS DE REFERÊNCIA/ANO:</td></tr>
+<tr><td>TIPOS DE REGIME</td><td>*QUANTIDADES</td></tr>
+<tr><td>1. SIMPLES NACIONAL</td><td></td></tr>
+<tr><td>2. DÉBITO/CRÉDITO</td><td></td></tr>
+<tr><td>3. PRODUTOR RURAL</td><td></td></tr>
+<tr><td>4. OUTROS</td><td></td></tr>
+<tr><td>TOTAL</td><td></td></tr>
+</table>
 
 \* informações a serem preenchidas.

@@ -27,7 +27,14 @@ CONSIDERANDO a solicitação recebida da Secretaria da Tributação do Estado do
 
 **Art. 1º** Os itens 16 a 18 ficam acrescidos no campo referente ao Estado do Rio Grande do Norte do Anexo Único do Ato COTEPE/ICMS nº 5, de 10 de janeiro de 2020, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO GRANDE DO NORTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>33.443.860/0003-10</p></td>      <td rowspan="1" colspan="1"><p>20.577.868-2</p></td>      <td rowspan="1" colspan="1"><p>3R MACAU S.A.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>16.328.932/0012-50</p></td>      <td rowspan="1" colspan="1"><p>20.281.901-9</p></td>      <td rowspan="1" colspan="1"><p>HALLIBURTON PRODUTOS LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>16.328.932/0013-31</p></td>      <td rowspan="1" colspan="1"><p>20.282.301-9</p></td>      <td rowspan="1" colspan="1"><p>HALLIBURTON PRODUTOS LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO GRANDE DO NORTE</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>16</td><td>RN</td><td>33.443.860/0003-10</td><td>20.577.868-2</td><td>3R MACAU S.A.</td></tr>
+<tr><td>17</td><td>RN</td><td>16.328.932/0012-50</td><td>20.281.901-9</td><td>HALLIBURTON PRODUTOS LTDA</td></tr>
+<tr><td>18</td><td>RN</td><td>16.328.932/0013-31</td><td>20.282.301-9</td><td>HALLIBURTON PRODUTOS LTDA</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

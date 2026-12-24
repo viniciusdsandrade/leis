@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69750/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69750/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69750"
-sha256_texto: "d01de666ec4be7ab211819d3cfb675c3f4b71d22f475cbb7ea5493651b8c524e"
+sha256_texto: "6e1680d675470fed7d12b028f92e7e1d1674e57c04d6f8234122e19c743ab0c3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 215, de 20 de novembro de 2015
@@ -29,7 +29,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Classificação  				Fiscal</p>  			</td>  			<td>  				<p>Tipo  				do Recipiente</p>  			</td>  			<td>  				<p>Capacidade  				do Recipiente</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Licor  				de Grappa Fino</p>  			</td>  			<td>  				<p>Pretinha</p>  			</td>  			<td>  				<p>2208.70.00</p>  			</td>  			<td>  				<p>retornável</p>  			</td>  			<td>  				<p>375  				ml</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Licor de Grappa Fino | Pretinha | 2208.70.00 | retornável | 375 ml |
 
 ”
 

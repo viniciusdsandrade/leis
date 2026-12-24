@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72234/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72234/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72234"
-sha256_texto: "3fb25bf2209da47a32ce1b3870807428a2646ea2f41a0061c622a3813b96c8fb"
+sha256_texto: "92519a6520a500c311927f0174002127a8cae0f4b56dd9d4e39e3f1627a2fb83"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 8, de 8 de março de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EULER  			DE OLIVEIRA PAULA</p>  		</td>  		<td>  			<p>834.536.362-87</p>  		</td>  		<td>  			<p>12266.723300/2015-13</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| EULER DE OLIVEIRA PAULA | 834.536.362-87 | 12266.723300/2015-13 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

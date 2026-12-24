@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52974/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52974/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52974"
-sha256_texto: "978ac55a069e5fcb3c1971bec8ceaac1ce5852f415ad7b90c0d269c7df103a30"
+sha256_texto: "cf03e9e18e82ed1486655c14a87d235ed5931bb6dcf8fc1a0db535736e750043"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 165, de 21 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISC
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>KINSBERG COM. IMP. E EXP. DE TECIDOS LTDA</p>    </td>    <td>    <p>46.515.532/0001-62</p>    </td>    <td>    <p>19515.720255/2014-24</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| KINSBERG COM. IMP. E EXP. DE TECIDOS LTDA | 46.515.532/0001-62 | 19515.720255/2014-24 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 18, de 25 de março de 2014, publicado no DOU nº 64, de 03 de abril de 2014, pág. 120, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

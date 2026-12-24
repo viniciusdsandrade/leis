@@ -33,7 +33,10 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td colspan="2"> <p>REFINARIAS</p> </td> <td> <p>Limites máximos de Crédito Presumido</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>REMAN - AM</p> </td> <td> <p>5,00%</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">REFINARIAS</td><td>Limites máximos de Crédito Presumido</td></tr>
+<tr><td>13</td><td>REMAN - AM</td><td>5,00%</td></tr>
+</table>
 
 ”.
 

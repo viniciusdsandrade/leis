@@ -27,7 +27,11 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 72: Departamento de Direito Público Material - Processo nº 23071.931570/2024-91 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NATÁLIA SALES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>PAULO GOMES FERREIRA FILHO</p></td>      <td rowspan="1" colspan="1"><p>7,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>IAN FERNANDES DE CASTILHOS</p></td>      <td rowspan="1" colspan="1"><p>6,81</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | NATÁLIA SALES DE OLIVEIRA | 7,79 |
+| 2º | PAULO GOMES FERREIRA FILHO | 7,05 |
+| 3º | IAN FERNANDES DE CASTILHOS | 6,81 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

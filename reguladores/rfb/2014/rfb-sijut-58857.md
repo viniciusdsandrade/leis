@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58857/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58857/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58857"
-sha256_texto: "7991c603e2d980469b7b40a9370c896488f185054c8b23888dbf005d7e961c5a"
+sha256_texto: "6581d17c05d0f6e4f185a550899e25750e9768869df0d06c225e67233295003d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 26, de 27 de novembro de 2014
@@ -25,11 +25,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 1º** Incluída no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEANDRO  			DO NASCIMENTO SILVA</p>  		</td>  		<td>  			<p>004.084.360-26</p>  		</td>  		<td>  			<p>11065.723944/2014-24</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| LEANDRO DO NASCIMENTO SILVA | 004.084.360-26 | 11065.723944/2014-24 |
 
 **Art. 2º** Cancelada a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº.  			REGISTRO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEANDRO  			DO NASCIMENTO SILVA</p>  		</td>  		<td>  			<p>004.084.360-26</p>  		</td>  		<td>  			<p>10A.03.114</p>  		</td>  	</tr>  </table>
+| NOME | CPF | Nº. REGISTRO |
+| --- | --- | --- |
+| LEANDRO DO NASCIMENTO SILVA | 004.084.360-26 | 10A.03.114 |
 
 **Art. 3º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

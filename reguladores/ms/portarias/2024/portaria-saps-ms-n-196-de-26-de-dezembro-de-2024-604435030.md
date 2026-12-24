@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141951/2023-63</p></td>      <td rowspan="1" colspan="1"><p>XXX.121.866-XX</p></td>      <td rowspan="1" colspan="1"><p>ANNE MURIELE FAGUNDES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>3105992</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>MURIAÉ</p></td>      <td rowspan="1" colspan="1"><p>08/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141951/2023-63 | XXX.121.866-XX | ANNE MURIELE FAGUNDES PEREIRA | 3105992 | MG | MURIAÉ | 08/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.141951/2023-63</p></td>      <td rowspan="1" colspan="1"><p>XXX.121.866-XX</p></td>      <td rowspan="1" colspan="1"><p>ANNE MURIELE FAGUNDES PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>3105992</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>JANUÁRIA</p></td>      <td rowspan="1" colspan="1"><p>25/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.141951/2023-63 | XXX.121.866-XX | ANNE MURIELE FAGUNDES PEREIRA | 3105992 | MG | JANUÁRIA | 25/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

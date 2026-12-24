@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53363/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53363/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53363"
-sha256_texto: "75308111d131632be62e5dc7479b98238846cbb310073f02c9ce497ad8989dfe"
+sha256_texto: "aca68da9ab2da0665687c7c6cf6352b801ef2b209a8e9a103351a8134a89edce"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 41, de 11 de junho de 2014
@@ -41,4 +41,8 @@ Relação de NI de contribuintes excluídos do Parcelamento Excepcional.
 
 Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento inferior ao fixado (recolhimento parcial).
 
-<table>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.239.201/0001-59</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>71.824.098/0001-40</p>  		</td>  	</tr>  </table>
+CNPJ
+
+43.239.201/0001-59
+
+71.824.098/0001-40

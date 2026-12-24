@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 1º** Fica alterado o atributo "quantidade máxima" do procedimento 06.04.32.011-6 Natalizumabe 300mg (por frasco-ampola), pertencente ao Componente Especializado da Assistência Farmacêutica (CEAF), na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCEDIMENTO:</p></td>      <td rowspan="1" colspan="1"><p>06.04.32.011-6 NATALIZUMABE 300MG (POR FRASCO-AMPOLA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUANTIDADE MÁXIMA</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>    </tbody>   </table>
+| PROCEDIMENTO: | 06.04.32.011-6 NATALIZUMABE 300MG (POR FRASCO-AMPOLA) |
+| --- | --- |
+| QUANTIDADE MÁXIMA | 02 |
 
 **Art. 2º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS (SIGTAP) e o Repositório de Terminologias em Saúde (RTS), e os Sistemas de Informação Ambulatorial e Hospitalar (SIA/SUS e SIH/SUS), com vistas a implantar as alterações definidas nesta Portaria.
 

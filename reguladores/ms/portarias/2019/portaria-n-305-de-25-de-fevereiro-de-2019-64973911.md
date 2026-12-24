@@ -29,7 +29,16 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado/alterado, o número de leitos da Unidade de Tratamento Intensivo Neonatal - UTIN Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Santa Catarina</p></td></tr><tr><td><p>Município</p></td><td><p>Joinville</p></td></tr><tr><td><p>Estabelecimento</p></td><td><p>Hospital Infantil Dr. Jeser Amarante Faria</p></td></tr><tr><td><p>Gestão</p></td><td><p>Municipal</p></td></tr><tr><td><p>CNES</p></td><td><p>6048692</p></td></tr><tr><td><p>Proposta SAIPS</p></td><td><p>59.057</p></td></tr><tr><td><p>Tipo de Leito e Código de Habilitação</p></td><td><p>ADULTO - Cód. 26.01</p></td></tr><tr><td><p>Leitos Novos SUS</p></td><td><p>13</p></td></tr><tr><td><p>Total leitos Habilitados SUS</p></td><td><p>20</p></td></tr></table>
+| UF | Santa Catarina |
+| --- | --- |
+| Município | Joinville |
+| Estabelecimento | Hospital Infantil Dr. Jeser Amarante Faria |
+| Gestão | Municipal |
+| CNES | 6048692 |
+| Proposta SAIPS | 59.057 |
+| Tipo de Leito e Código de Habilitação | ADULTO - Cód. 26.01 |
+| Leitos Novos SUS | 13 |
+| Total leitos Habilitados SUS | 20 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos no Título IV, da Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

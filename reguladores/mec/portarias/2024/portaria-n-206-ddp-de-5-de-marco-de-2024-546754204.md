@@ -29,10 +29,16 @@ Nº de Vagas: 01 (uma)
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luiz Guilherme Augsburger</p></td>      <td rowspan="1" colspan="1"><p>8,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Lurian Endo Gonzaga</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Graziele Regina de Amorim Arraes</p></td>      <td rowspan="1" colspan="1"><p>7,57</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Luiz Guilherme Augsburger | 8,84 |
+| 2º | Lurian Endo Gonzaga | 7,93 |
+| 3º | Graziele Regina de Amorim Arraes | 7,57 |
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Lurian Endo Gonzaga</p></td>      <td rowspan="1" colspan="1"><p>7,93</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Lurian Endo Gonzaga | 7,93 |
 
 CARLA CERDOTE DA SILVA

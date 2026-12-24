@@ -105,10 +105,51 @@ GEORGE SOARES
 
 ## ANEXO I — QUADRO DEMONSTRATIVO DE GSISTE DOS ÓRGÃOS DO SISTEMA DE PLANEJAMENTO E DE ORÇAMENTO FEDERAL
 
-<table><tr></tr><tr><td><p>ÓRGÃO</p></td><td><p>QUANTITATIVO DE GSISTE</p></td></tr><tr><td></td><td><p>NÍVEL SUPERIOR</p></td><td><p>NÍVEL INTERMEDIÁRIO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>Órgão Central1</p></td><td><p>9</p></td><td><p>12</p></td><td><p>21</p></td></tr><tr><td><p>Órgãos Setoriais e Seccionais</p></td><td><p>217</p></td><td><p>163</p></td><td><p>380</p></td></tr><tr><td><p>TOTAL</p></td><td><p>226</p></td><td><p>175</p></td><td><p>401</p></td></tr></table>
+| ÓRGÃO | QUANTITATIVO DE GSISTE |  |  |
+| --- | --- | --- | --- |
+|  | NÍVEL SUPERIOR | NÍVEL INTERMEDIÁRIO | TOTAL |
+| Órgão Central1 | 9 | 12 | 21 |
+| Órgãos Setoriais e Seccionais | 217 | 163 | 380 |
+| TOTAL | 226 | 175 | 401 |
 
 1 Quantitativo máximo de servidores aos quais poderá ser concedida GSISTE no órgão central, incluídos servidores no Gabinete do Ministro e na Secretaria-Executiva do Ministério ao qual o órgão central esteja vinculado, conforme o Anexo III do Decreto no 9.058, de 25 de maio de 2017.
 
 ## ANEXO II — QUANTITATIVO DE GSISTE DISTRIBUÍDAS AOS ÓRGÃOS DO SISTEMA DE PLANEJAMENTO E DE ORÇAMENTO FEDERAL
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Órgão Central</p></td><td><p>Órgão Setorial</p></td><td><p>Distribuição Total</p></td></tr><tr><td></td><td><p>NS</p></td><td><p>NI</p></td><td><p>NS</p></td><td><p>NI</p></td><td><p>NS</p></td><td><p>NI</p></td></tr><tr><td><p>Presidência da República</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Economia</p></td><td><p>9</p></td><td><p>12</p></td><td><p>16</p></td><td><p>12</p></td><td><p>25</p></td><td><p>24</p></td></tr><tr><td><p>Ministério da Educação</p></td><td><p>-</p></td><td><p>-</p></td><td><p>5</p></td><td><p>3</p></td><td><p>5</p></td><td><p>3</p></td></tr><tr><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério de Minas e Energia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>11</p></td><td><p>8</p></td><td><p>11</p></td><td><p>8</p></td></tr><tr><td><p>Ministério das Relações Exteriores</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Saúde</p></td><td><p>-</p></td><td><p>-</p></td><td><p>7</p></td><td><p>5</p></td><td><p>7</p></td><td><p>5</p></td></tr><tr><td><p>Controladoria-Geral da União</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Infraestrutura</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério do Meio Ambiente</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Defesa</p></td><td><p>-</p></td><td><p>-</p></td><td><p>9</p></td><td><p>7</p></td><td><p>9</p></td><td><p>7</p></td></tr><tr><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério do Turismo</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Cidadania</p></td><td><p>-</p></td><td><p>-</p></td><td><p>14</p></td><td><p>10</p></td><td><p>14</p></td><td><p>10</p></td></tr><tr><td><p>Gabinete da Vice-Presidência da República</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Advocacia-Geral da União</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Ministério da Mulher, da Família e dos Direitos Humanos</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4</p></td><td><p>2</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>Superintendência do Desenvolvimento da Amazônia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>36</p></td><td><p>33</p></td><td><p>36</p></td><td><p>33</p></td></tr><tr><td><p>Superintendência do Desenvolvimento do Nordeste</p></td><td><p>-</p></td><td><p>-</p></td><td><p>43</p></td><td><p>47</p></td><td><p>43</p></td><td><p>47</p></td></tr><tr><td><p>Conselho Administrativo de Defesa Econômica</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Águas</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional do Cinema</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Telecomunicações</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional do Petróleo, Gás Natural e Biocombustíveis</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Energia Elétrica</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Mineração</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Vigilância Sanitária</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Saúde Suplementar</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Transportes Terrestres</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Transportes Aquaviários</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Agência Nacional de Aviação Civil</p></td><td><p>-</p></td><td><p>-</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>Total Geral</p></td><td><p>9</p></td><td><p>12</p></td><td><p>217</p></td><td><p>163</p></td><td><p>226</p></td><td><p>175</p></td></tr></table>
+| Órgão | Órgão Central | Órgão Setorial | Distribuição Total |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | NS | NI | NS | NI | NS | NI |
+| Presidência da República | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Agricultura, Pecuária e Abastecimento | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Ciência, Tecnologia, Inovações e Comunicações | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Economia | 9 | 12 | 16 | 12 | 25 | 24 |
+| Ministério da Educação | - | - | 5 | 3 | 5 | 3 |
+| Ministério da Justiça e Segurança Pública | - | - | 4 | 2 | 4 | 2 |
+| Ministério de Minas e Energia | - | - | 11 | 8 | 11 | 8 |
+| Ministério das Relações Exteriores | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Saúde | - | - | 7 | 5 | 7 | 5 |
+| Controladoria-Geral da União | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Infraestrutura | - | - | 4 | 2 | 4 | 2 |
+| Ministério do Meio Ambiente | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Defesa | - | - | 9 | 7 | 9 | 7 |
+| Ministério do Desenvolvimento Regional | - | - | 4 | 2 | 4 | 2 |
+| Ministério do Turismo | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Cidadania | - | - | 14 | 10 | 14 | 10 |
+| Gabinete da Vice-Presidência da República | - | - | 4 | 2 | 4 | 2 |
+| Advocacia-Geral da União | - | - | 4 | 2 | 4 | 2 |
+| Ministério da Mulher, da Família e dos Direitos Humanos | - | - | 4 | 2 | 4 | 2 |
+| Superintendência do Desenvolvimento da Amazônia | - | - | 36 | 33 | 36 | 33 |
+| Superintendência do Desenvolvimento do Nordeste | - | - | 43 | 47 | 43 | 47 |
+| Conselho Administrativo de Defesa Econômica | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Águas | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional do Cinema | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Telecomunicações | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional do Petróleo, Gás Natural e Biocombustíveis | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Energia Elétrica | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Mineração | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Vigilância Sanitária | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Saúde Suplementar | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Transportes Terrestres | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Transportes Aquaviários | - | - | 2 | 1 | 2 | 1 |
+| Agência Nacional de Aviação Civil | - | - | 2 | 1 | 2 | 1 |
+| Total Geral | 9 | 12 | 217 | 163 | 226 | 175 |

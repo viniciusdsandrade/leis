@@ -23,7 +23,12 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Acatar, por unanimidade na votação, os recursos abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.025664/2023-91</p></td>      <td rowspan="1" colspan="1"><p>Adelar Antonio Konzen</p></td>      <td rowspan="1" colspan="1"><p>20221725113</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>21066.024122/2023-00</p></td>      <td rowspan="1" colspan="1"><p>Edenilson Antonio Sczcepanik</p></td>      <td rowspan="1" colspan="1"><p>20221198718</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>21066.035144/2024-78</p></td>      <td rowspan="1" colspan="1"><p>Idair Berlatto</p></td>      <td rowspan="1" colspan="1"><p>20240019146</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>21066.026184/2023-48</p></td>      <td rowspan="1" colspan="1"><p>Paulo Afonso Betinelli</p></td>      <td rowspan="1" colspan="1"><p>20221362979</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref. Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.025664/2023-91 | Adelar Antonio Konzen | 20221725113 | Mais |
+| 2 | 21066.024122/2023-00 | Edenilson Antonio Sczcepanik | 20221198718 | Mais |
+| 3 | 21066.035144/2024-78 | Idair Berlatto | 20240019146 | Mais |
+| 4 | 21066.026184/2023-48 | Paulo Afonso Betinelli | 20221362979 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

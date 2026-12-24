@@ -29,4 +29,10 @@ DIANA GUIMARÃES AZIN
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Nome da Entidade</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>      <td rowspan="1" colspan="1"><p>Nº do Processo</p></td>      <td rowspan="1" colspan="1"><p>Nota Técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>22.391.007/0001-14</p></td>      <td rowspan="1" colspan="1"><p>COLEGIO PROVIDENCIA</p></td>      <td rowspan="1" colspan="1"><p>Mariana/MG</p></td>      <td rowspan="1" colspan="1"><p>23000.032832/2020-42</p></td>      <td rowspan="1" colspan="1"><p>362/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>48.640.742/0001-08</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO EDUCACIONAL PROFESSORA MARIA DO CARMO ARRUDA TOLEDO</p></td>      <td rowspan="1" colspan="1"><p>Campinas/SP</p></td>      <td rowspan="1" colspan="1"><p>23000.028676/2019-81</p></td>      <td rowspan="1" colspan="1"><p>371/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>37.174.034/0001-02</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO EURO-AMERICANO DE EDUCACAO, CIENCIA E TECNOLOGIA S.A</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>      <td rowspan="1" colspan="1"><p>23000.016031/2021-11</p></td>      <td rowspan="1" colspan="1"><p>355/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CNPJ</td><td>Nome da Entidade</td><td>Local</td><td>Nº do Processo</td><td>Nota Técnica</td></tr>
+<tr><td>1</td><td>22.391.007/0001-14</td><td>COLEGIO PROVIDENCIA</td><td>Mariana/MG</td><td>23000.032832/2020-42</td><td>362/2022</td></tr>
+<tr><td>2</td><td>48.640.742/0001-08</td><td>INSTITUTO EDUCACIONAL PROFESSORA MARIA DO CARMO ARRUDA TOLEDO</td><td>Campinas/SP</td><td>23000.028676/2019-81</td><td>371/2022</td></tr>
+<tr><td>3</td><td>37.174.034/0001-02</td><td>INSTITUTO EURO-AMERICANO DE EDUCACAO, CIENCIA E TECNOLOGIA S.A</td><td>Brasília/DF</td><td>23000.016031/2021-11</td><td>355/2022</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69468/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69468/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69468"
-sha256_texto: "2f48686a226fdf0cadf4e8c55ed1be36779dd21fddd039afe6e64cccc0c9e6ba"
+sha256_texto: "b97b83f5b64ba2b62c7c924779df5e7ff0c527617384cc94667409fb94b2b8d9"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/BAU nº 20, de 20 de março de 2012
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.991.487/0001-97  			  			</p>  		</td>  		<td>  			<p>EDUARDO  			DA SILVA MATERIAIS DE CONSTRUÇÃO LTDA   			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL |
+| --- | --- |
+| 44.991.487/0001-97 | EDUARDO DA SILVA MATERIAIS DE CONSTRUÇÃO LTDA |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação, com efeitos a partir de 20 de março de 2012.
 

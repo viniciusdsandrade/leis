@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51978/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51978"
-sha256_texto: "ccca54da7b6e57630124240675f493765d716a5e4c780dd622658924ce757a59"
+sha256_texto: "6afa4e921feb037ade811810b9a6b8bc7d5a7d9d733fcc6c9b5d127f7e1af070"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 16, de 24 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Nulidade da empresa abaixo relacionada, em razão de multiplicidade de inscrição:
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>RAZÃO SOCIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>08.620.782/0001-73</p>    </td>    <td>    <p>MIRIAM EVENTOS LTDA - ME</p>    </td>    <td>    <p>10580.726.001/2011-19</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 08.620.782/0001-73 | MIRIAM EVENTOS LTDA - ME | 10580.726.001/2011-19 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

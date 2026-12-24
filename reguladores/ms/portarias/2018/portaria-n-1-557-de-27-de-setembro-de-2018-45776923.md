@@ -35,7 +35,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Município</p></td><td><p>Franco da Rocha</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital de Clínicas de Franco da Rocha</p></td></tr><tr><td><p>CNES</p></td><td><p>2092107</p></td></tr></table>
+| Município | Franco da Rocha |
+| --- | --- |
+| Estabelecimento de Saúde | Hospital de Clínicas de Franco da Rocha |
+| CNES | 2092107 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

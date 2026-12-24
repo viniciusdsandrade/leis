@@ -49,10 +49,36 @@ BELLINE SANTANA
 
 FORMULÁRIO RELATIVO A PLEITO DE DISPENSA DE PARTICIPAÇÃO OBRIGATÓRIA NA HIPÓTESE DE A INSTITUIÇÃO OFERTAR CONTAS DE LIVRE MOVIMENTAÇÃO APENAS A UM CONJUNTO ESPECÍFICO E LIMITADO DE CLIENTES PESSOA NATURAL (RESOLUÇÃO BCB Nº 295, DE 2023, ART. 2º, INCISO I)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>OPEN FINANCE - PLEITO DE DISPENSA DE PARTICIPAÇÃO OBRIGATÓRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>A. Informações sobre a instituição interessada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da instituição interessada</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefones de contato relativos a esse pleito</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mails relativos a esse pleito</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>B. Informações sobre o pleito de dispensa de participação obrigatória do Open Finance</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1. Breve descrição do modelo de negócio da instituição, abordando a justificativa do pleito de dispensa e a forma de relacionamento com os clientes.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2. Detalhamento de todas as contas ativas da instituição, em relação à especificidade ou à limitação aplicável aos clientes pessoa natural.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">OPEN FINANCE - PLEITO DE DISPENSA DE PARTICIPAÇÃO OBRIGATÓRIA</td></tr>
+<tr><td colspan="2">A. Informações sobre a instituição interessada</td></tr>
+<tr><td>Nome da instituição interessada</td><td></td></tr>
+<tr><td>CNPJ</td><td></td></tr>
+<tr><td>Telefones de contato relativos a esse pleito</td><td></td></tr>
+<tr><td>E-mails relativos a esse pleito</td><td></td></tr>
+<tr><td colspan="2">B. Informações sobre o pleito de dispensa de participação obrigatória do Open Finance</td></tr>
+<tr><td colspan="2">1. Breve descrição do modelo de negócio da instituição, abordando a justificativa do pleito de dispensa e a forma de relacionamento com os clientes.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">2. Detalhamento de todas as contas ativas da instituição, em relação à especificidade ou à limitação aplicável aos clientes pessoa natural.</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>
 
 ## ANEXO II
 
 FORMULÁRIO RELATIVO A PLEITO DE DISPENSA DE PARTICIPAÇÃO OBRIGATÓRIA NA HIPÓTESE DE A INSTITUIÇÃO NÃO DISPONIBILIZAR AOS CLIENTES ACESSO A CANAIS ELETRÔNICOS PARA MOVIMENTAÇÃO DE SUAS CONTAS, EXCETO EM SITUAÇÕES DE CONTINGÊNCIA (RESOLUÇÃO BCB Nº 295, DE 2023, ART. 2º, INCISO II)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>OPEN FINANCE - PLEITO DE DISPENSA DE PARTICIPAÇÃO OBRIGATÓRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>A. Informações sobre a instituição interessada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome da instituição interessada</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefones de contato relativos a esse pleito</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-mails relativos a esse pleito</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>B. Informações sobre o pleito de dispensa de participação obrigatória do Open Finance</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>1. Breve descrição do modelo de negócio da instituição, abordando a justificativa do pleito de dispensa e a forma de relacionamento com os clientes.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>2. Levantamento de todas as contas ativas da instituição, com detalhamento em relação à quantidade de contas aptas a realizar transferência apenas por lote ou arquivo ou a realizar transferência por meio manual em regime de contingência e estatística de ocorrências nos últimos 12 meses.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">OPEN FINANCE - PLEITO DE DISPENSA DE PARTICIPAÇÃO OBRIGATÓRIA</td></tr>
+<tr><td colspan="2">A. Informações sobre a instituição interessada</td></tr>
+<tr><td>Nome da instituição interessada</td><td></td></tr>
+<tr><td>CNPJ</td><td></td></tr>
+<tr><td>Telefones de contato relativos a esse pleito</td><td></td></tr>
+<tr><td>E-mails relativos a esse pleito</td><td></td></tr>
+<tr><td colspan="2">B. Informações sobre o pleito de dispensa de participação obrigatória do Open Finance</td></tr>
+<tr><td colspan="2">1. Breve descrição do modelo de negócio da instituição, abordando a justificativa do pleito de dispensa e a forma de relacionamento com os clientes.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">2. Levantamento de todas as contas ativas da instituição, com detalhamento em relação à quantidade de contas aptas a realizar transferência apenas por lote ou arquivo ou a realizar transferência por meio manual em regime de contingência e estatística de ocorrências nos últimos 12 meses.</td></tr>
+<tr><td colspan="2"></td></tr>
+</table>

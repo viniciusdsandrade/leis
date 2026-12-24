@@ -29,11 +29,23 @@ CONSIDERANDO o parecer favorável da Câmara de Controle Interno do CRCCE, resol
 
 **Art. 1º** Abrir crédito adicional suplementar ao Orçamento do Conselho Regional de Contabilidade do Ceará para o exercício financeiro de 2019 no valor de R$ 87.000,00 (oitenta e sete mil reais) decorrente do excesso de arrecadação proveniente do saldo positivo das diferenças acumuladas, entre a receita prevista e a realizada no período de janeiro a 27 de novembro de 2019 conforme demonstrado:
 
-<table><tr></tr><tr><td><p>RUBRICA</p></td><td><p>DESCRIÇÃO</p></td><td><p>SUPLEMENTAÇÃO</p></td></tr><tr><td><p>6.2.1.1.01.01.001</p></td><td><p>PROFISSIONAIS</p></td><td><p>87.000,00</p></td></tr><tr><td></td><td><p>TOTAL SUPLEMENTAÇÃO</p></td><td><p>87.000,00</p></td></tr></table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.2.1.1.01.01.001 | PROFISSIONAIS | 87.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 87.000,00 |
 
 **Art. 2º** O recurso da abertura do crédito adicional será utilizado para suplementar a seguinte dotação:
 
-<table><tr></tr><tr><td><p>RUBRICA</p></td><td><p>DESCRIÇÃO</p></td><td><p>SUPLEMENTAÇÃO</p></td></tr><tr><td><p>6.3.1.1.01.03.003</p></td><td><p>PLANO DE SAUDE</p></td><td><p>17.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.032</p></td><td><p>SERVIÇOS DE ENERGIA ELÉTRICA</p></td><td><p>5.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.033</p></td><td><p>SERVIÇOS DE ÁGUA E ESGOTO</p></td><td><p>4.000,00</p></td></tr><tr><td><p>6.3.1.3.02.01.040</p></td><td><p>PUBLICAÇÕES TÉCNICAS</p></td><td><p>3.000,00</p></td></tr><tr><td><p>6.3.1.6.01.02.001</p></td><td><p>COTA PARTE</p></td><td><p>30.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.003</p></td><td><p>DESPESAS DE EXERCÍCIOS ANTERIORES</p></td><td><p>22.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.004</p></td><td><p>DESPESAS MIÚDAS DE PRONTO PAGAMENTO</p></td><td><p>6.000,00</p></td></tr><tr><td></td><td><p>TOTAL SUPLEMENTAÇÃO</p></td><td><p>87.000,00</p></td></tr></table>
+| RUBRICA | DESCRIÇÃO | SUPLEMENTAÇÃO |
+| --- | --- | --- |
+| 6.3.1.1.01.03.003 | PLANO DE SAUDE | 17.000,00 |
+| 6.3.1.3.02.01.032 | SERVIÇOS DE ENERGIA ELÉTRICA | 5.000,00 |
+| 6.3.1.3.02.01.033 | SERVIÇOS DE ÁGUA E ESGOTO | 4.000,00 |
+| 6.3.1.3.02.01.040 | PUBLICAÇÕES TÉCNICAS | 3.000,00 |
+| 6.3.1.6.01.02.001 | COTA PARTE | 30.000,00 |
+| 6.3.1.9.01.01.003 | DESPESAS DE EXERCÍCIOS ANTERIORES | 22.000,00 |
+| 6.3.1.9.01.01.004 | DESPESAS MIÚDAS DE PRONTO PAGAMENTO | 6.000,00 |
+|  | TOTAL SUPLEMENTAÇÃO | 87.000,00 |
 
 **Art. 3º** Esta resolução entra em vigor na data de sua assinatura.
 

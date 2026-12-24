@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62721/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62721/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62721"
-sha256_texto: "581894a282bb39b395cc655c1cd4452337f1dd4edc275eb274b8c54ff78e29c2"
+sha256_texto: "7bf8656994e3e77dc856556f73d73dbeeffc8e8ab464ed9c8d44ff54de3e4606"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJR nº 7, de 27 de março de 2015
@@ -37,6 +37,21 @@ SERGIO LUIZ ALVES
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p><strong>MINISTÉRIO  			DA FAZENDA </strong>  			</p>  			<p><strong>SECRETARIA  			DA RECEITA FEDERAL DO BRASIL</strong></p>  			<p><strong>IPI  			Solicitação de Enquadramento de Bebida </strong>  			</p>  		</td>  		<td>  			<p><strong>Data:  			27/03/2015 </strong>  			</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p> </p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p><strong>Atendimento  			- Relação de ADE - Detalhes </strong>  			</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td><strong>MINISTÉRIO DA FAZENDA</strong><br><strong>SECRETARIA DA RECEITA FEDERAL DO BRASIL</strong><br><strong>IPI Solicitação de Enquadramento de Bebida</strong></td><td><strong>Data: 27/03/2015</strong></td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2"><strong>Atendimento - Relação de ADE - Detalhes</strong></td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="6">  			<p>08107  			- DRF-SAO JOSE DO RIO PRETO</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 000007</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Ano:  			  			</p>  		</td>  		<td colspan="4">  			<p> 2015</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Data  			de Criação do ADE:   			</p>  		</td>  		<td colspan="4">  			<p> 27/03/2015</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Número  			ADE de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td colspan="2">  			<p>Data  			de Publicação no DOU:   			</p>  		</td>  		<td colspan="4">  			<p> 0</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td colspan="2">  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUAD  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.051.124/0001-62</p>  		</td>  		<td colspan="2">  			<p>SANTO  			MARIO OURO - PORCELANA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.051.124/0001-62</p>  		</td>  		<td colspan="2">  			<p>LICOR  			CREME DE DOCE DE LEITE - ENGENHO SANTO MARIO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>53.051.124/0001-62</p>  		</td>  		<td colspan="2">  			<p>MARIULA  			- BEBIDA ALCOÓLICA MISTA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="6">08107 - DRF-SAO JOSE DO RIO PRETO</td></tr>
+<tr><td colspan="2">Número ADE:</td><td colspan="4">000007</td></tr>
+<tr><td colspan="2">Ano:</td><td colspan="4">2015</td></tr>
+<tr><td colspan="2">Data de Criação do ADE:</td><td colspan="4">27/03/2015</td></tr>
+<tr><td colspan="2">Número ADE de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td colspan="2">Data de Publicação no DOU:</td><td colspan="4">0</td></tr>
+<tr><td>CNPJ</td><td colspan="2">MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUAD (letra)</td></tr>
+<tr><td>53.051.124/0001-62</td><td colspan="2">SANTO MARIO OURO - PORCELANA</td><td>De 376ml até 670ml</td><td>2208.40.00</td><td>N</td></tr>
+<tr><td>53.051.124/0001-62</td><td colspan="2">LICOR CREME DE DOCE DE LEITE - ENGENHO SANTO MARIO</td><td>De 376ml até 670ml</td><td>2208.70.00</td><td>P</td></tr>
+<tr><td>53.051.124/0001-62</td><td colspan="2">MARIULA - BEBIDA ALCOÓLICA MISTA</td><td>De 376ml até 670ml</td><td>2208.90.00</td><td>L</td></tr>
+</table>

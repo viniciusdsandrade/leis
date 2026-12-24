@@ -21,7 +21,11 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>CE</p></td><td><p>Antonina do Norte</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>018</p></td><td><p>10/10/2019</p></td><td><p>59051.007657/2019-63</p></td></tr><tr><td><p>RS</p></td><td><p>Soledade</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>12.862</p></td><td><p>13/11/2019</p></td><td><p>59051.007662/2019-76</p></td></tr><tr><td><p>SE</p></td><td><p>Poço Redondo</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>027</p></td><td><p>20/11/2019</p></td><td><p>59051.007663/2019-11</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| CE | Antonina do Norte | Estiagem - 1.4.1.1.0 | 018 | 10/10/2019 | 59051.007657/2019-63 |
+| RS | Soledade | Enxurradas - 1.2.2.0.0 | 12.862 | 13/11/2019 | 59051.007662/2019-76 |
+| SE | Poço Redondo | Seca - 1.4.1.2.0 | 027 | 20/11/2019 | 59051.007663/2019-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

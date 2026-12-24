@@ -39,7 +39,9 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 BA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Jefferson Olmedo Torres, oftalmologista, CRM: 7648 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 BA 02
+
+VI - membro: Jefferson Olmedo Torres, oftalmologista, CRM: 7648 - BA.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 10, da Portaria SAES/MS nº 835, de 11 de julho de 2019, publicada no Diário Oficial da União nº 136, de 17 de julho de 2019, seção 1, páginas 41 a 43, o membro a seguir:
 
@@ -47,7 +49,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 PE 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Roberta de Ventura Urbano Lima, oftalmologista, CRM: 14941 - PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 17 PE 01
+
+III - membro: Roberta de Ventura Urbano Lima, oftalmologista, CRM: 14941 - PE.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 10, da Portaria SAES/MS nº 303, de 7 de março de 2019, publicada no Diário Oficial da União nº 50, de 14 de março de 2019, seção 1, página 93, o membro a seguir:
 
@@ -55,7 +59,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PIAUÍ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 02 PI 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Jordan Alves Dantas Eulálio Leite, oftalmologista, CRM: 6319-PI.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 02 PI 01
+
+IV - membro: Jordan Alves Dantas Eulálio Leite, oftalmologista, CRM: 6319-PI.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada pelo art. 8º, da Portaria SAES/MS nº 516, de 30 de agosto de 2022, publicada no Diário Oficial da União nº 166, de 31 de agosto de 2022, seção 1, página 192 a 196, os membros a seguir:
 
@@ -63,7 +69,11 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 10 RJ 23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXV - membro: Maria Eduarda Baptista Monachesi, cirurgia geral, CRM 5201135333 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVI - membro: Camila Vitoria Garcia Kyt, cirurgia geral, CRM 5201122878 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 10 RJ 23
+
+XXV - membro: Maria Eduarda Baptista Monachesi, cirurgia geral, CRM 5201135333 - RJ;
+
+XXVI - membro: Camila Vitoria Garcia Kyt, cirurgia geral, CRM 5201122878 - RJ.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada pelo art. 12, da Portaria SAES/MS nº 986, de 19 de agosto de 2019, publicada no Diário Oficial da União nº 162, de 22 de agosto de 2019, seção 1, página 103 e 104, os membros a seguir:
 
@@ -71,7 +81,11 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 11 RJ 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Maria Eduarda Baptista Monachesi, cirurgia geral, CRM 5201135333 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Camila Vitoria Garcia Kyt, cirurgia geral, CRM 5201122878 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 11 RJ 06
+
+XI - membro: Maria Eduarda Baptista Monachesi, cirurgia geral, CRM 5201135333 - RJ;
+
+XII - membro: Camila Vitoria Garcia Kyt, cirurgia geral, CRM 5201122878 - RJ.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pelo art. 13, da Portaria SAES/MS nº 51, de 14 de fevereiro de 2022, publicada no Diário Oficial da União nº 33, de 16 de fevereiro de 2022, seção 1, página 125 e 126, o membro a seguir:
 
@@ -79,7 +93,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 07 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Amadeu Davoglio Lorga, ortopedista e traumatologista, CRM 13812 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 07 SC 02
+
+V - membro: Amadeu Davoglio Lorga, ortopedista e traumatologista, CRM 13812 - SC.
 
 **Art. 7º** Esta Portaria entra em vigor na data de sua publicação.
 

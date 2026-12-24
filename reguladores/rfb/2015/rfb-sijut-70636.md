@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70636/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70636/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70636"
-sha256_texto: "e69c57cfeb757c3362c577d5265bcb152a513e68e2f50fd2cf0b0294f1cbaf54"
+sha256_texto: "26d247ba4df42b6913f61ee059c14258869da3306f2948e3d58bbb71398458a1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VCP nº 22, de 23 de dezembro de 2015
@@ -27,7 +27,15 @@ O Inspetor-Chefe Substituto da Alfândega da Receita Federal do Brasil no Aeropo
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DENNIS  				RODRIGO CAVASSAM</p>  			</td>  			<td>  				<p>341.776.238-30</p>  			</td>  			<td>  				<p>10831.724431/2015-21</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>EDUARDO  				AUGUSTO CERQUEIRA BURCKAUSER</p>  			</td>  			<td>  				<p>866.550.438-91</p>  			</td>  			<td>  				<p>10831.724529/2015-88</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GABRIELLY  				RENATA FRANCO</p>  			</td>  			<td>  				<p>439.473.498-31</p>  			</td>  			<td>  				<p>10831.724533/2015-46</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LUCAS  				FERNANDO LOPES</p>  			</td>  			<td>  				<p>398.017.978-86</p>  			</td>  			<td>  				<p>10831.724530/2015-11</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MANOEL  				IRINEU TORRES DE OLIVEIRA NETTO</p>  			</td>  			<td>  				<p>420.691.778-74</p>  			</td>  			<td>  				<p>10831.724712/2015-83</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VANESSA  				FERNANDES DA SILVA</p>  			</td>  			<td>  				<p>453.868.158-06</p>  			</td>  			<td>  				<p>10831.724430/2015-86</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VICTOR  				FREITAS ZANCO</p>  			</td>  			<td>  				<p>464.138.378-29</p>  			</td>  			<td>  				<p>10831.724713/2015-28</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| DENNIS RODRIGO CAVASSAM | 341.776.238-30 | 10831.724431/2015-21 |
+| EDUARDO AUGUSTO CERQUEIRA BURCKAUSER | 866.550.438-91 | 10831.724529/2015-88 |
+| GABRIELLY RENATA FRANCO | 439.473.498-31 | 10831.724533/2015-46 |
+| LUCAS FERNANDO LOPES | 398.017.978-86 | 10831.724530/2015-11 |
+| MANOEL IRINEU TORRES DE OLIVEIRA NETTO | 420.691.778-74 | 10831.724712/2015-83 |
+| VANESSA FERNANDES DA SILVA | 453.868.158-06 | 10831.724430/2015-86 |
+| VICTOR FREITAS ZANCO | 464.138.378-29 | 10831.724713/2015-28 |
 
 **Art. 2º** Este ato entrará em vigor na data de sua publicação no Diário Oficial da União. Os profissionais ora nomeados deverão realizar os procedimentos de inclusão no sistema informatizado de que trata a Instrução Normativa RFB 1.273/2012, publicada no DOU de 08/06/2012.
 

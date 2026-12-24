@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55329/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55329/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55329"
-sha256_texto: "9a6e6830fc7cac046b50cb0b8ed56c0c9744ea2af8bb643135399f6bac74e990"
+sha256_texto: "399896257e96578b3365d0d61173f4dfd6c9b8fb8d6c9fad6554958963564a81"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 132, de 19 de agosto de 2014
@@ -27,7 +27,10 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 2.160 (dois mil e cento e sessenta) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Cabanas do Castanheiro Casa Agrícola Ltda, localizado na Estrada Municipal 324, Castanheiro do Sul 5130-035, Douro, Portugal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto </p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Doc</p>  		</td>  		<td>  			<p>Gambozinos</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>14,5%</p>  		</td>  		<td>  			<p>1.980</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Fino Resereva   			</p>  		</td>  		<td>  			<p>Gambozinos</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>14,5%</p>  		</td>  		<td>  			<p>180</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino Doc | Gambozinos | 750 ml | 2011 | 14,5% | 1.980 |
+| Vinho Tinto Fino Resereva | Gambozinos | 750 ml | 2011 | 14,5% | 180 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

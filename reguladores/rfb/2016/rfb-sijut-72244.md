@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72244/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72244"
-sha256_texto: "3ee16a55f811e20971acc0a8d53f6d2837474a87dec94f241763f4e9b3168c9d"
+sha256_texto: "4a95ff961ca5659e0a99de077552c4c35b610977968c586fae9fde79396a0fc4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/DCA nº 1, de 9 de março de 2016
@@ -27,7 +27,9 @@ O INSPETOR CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL, no uso da competência
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ELMIR  			DALPIAZ</p>  		</td>  		<td>  			<p>492.087.489-87</p>  		</td>  		<td>  			<p>10926.720046/2016-36</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ELMIR DALPIAZ | 492.087.489-87 | 10926.720046/2016-36 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

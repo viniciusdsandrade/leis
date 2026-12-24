@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51409/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51409/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51409"
-sha256_texto: "31cd2d24789c9e6ff6b2625a028499577b1ef9f0ab13de0c0e1d017348383414"
+sha256_texto: "6a4c192e87aba62f65a1c3bb75a0d56c6884d501e63268add9d41eb0de2ac6ca"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 60, de 4 de abril de 2014
@@ -25,7 +25,11 @@ O CHEFE DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 **Artigo 1º** – Autorizar o fornecimento de 1.740 (um mil, setecentos e quarenta) selos de controle código TIPI 2208.30, cor amarelo, tipo Uísque, para produto estrangeiro a ser selado no exterior, ao estabelecimento da empresa INTERFOOD IMPORTAÇÃO LTDA, CNPJ 36.357.994/0002-26, para os produtos e quantidades abaixo informados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Qtde de Caixas</p>    </td>    <td>    <p>Total de Un.</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY    LAPHROAIG QUARTER</p>    </td>    <td>    <p>Caixas com 6 garrafas de 700 ml</p>    </td>    <td>    <p>40 caixas</p>    </td>    <td>    <p>240</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY LAPHROAIG 10 ANOS</p>    </td>    <td>    <p>Caixas com 12 garrafas de 750 ml</p>    </td>    <td>    <p>100 caixas</p>    </td>    <td>    <p>1.200</p>    </td>   </tr>   <tr>    <td>    <p>WHISKY LAPHROAIG 18 ANOS</p>    </td>    <td>    <p>Caixas com 6 garrafas de 750 ml</p>    </td>    <td>    <p> 50 caixas</p>    </td>    <td>    <p>300</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY LAPHROAIG QUARTER | Caixas com 6 garrafas de 700 ml | 40 caixas | 240 |
+| WHISKY LAPHROAIG 10 ANOS | Caixas com 12 garrafas de 750 ml | 100 caixas | 1.200 |
+| WHISKY LAPHROAIG 18 ANOS | Caixas com 6 garrafas de 750 ml | 50 caixas | 300 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

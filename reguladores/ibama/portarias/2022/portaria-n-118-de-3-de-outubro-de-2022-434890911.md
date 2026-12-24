@@ -161,15 +161,51 @@ Nesse contexto, detalham-se essas etapas nos quadros 1, 2 e 3:
 
 Quadro 1. Etapa A - Custos de transação (diagnóstico, negociações, planejamento etc.).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Custo de oportunidade (valor que seria recebido pelo uso alternativo, mais o benefício direto da conservação da área);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Maior ou menor grau de dificuldade de acesso à área a ser recuperada;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Análise e avaliação do cenário (na área e no entorno desta), determinante para a definição do método de recuperação);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Elaboração do diagnóstico da área a ser recuperada e de seu entorno (identificações, avaliações, mapeamentos, caracterizações, estudos, análises, relatórios, cadastros, editais, mobilizações e engajamentos);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Seleção dos métodos e técnicas a serem empregados na recuperação da área;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Elaboração do projeto de recuperação por técnicos habilitados;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Negociações locais por lobbying ou por pressões sociais;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Custos de contratação, de informação, de negociação e de decisão; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Custos de resolução de conflitos.</p></td>     </tr>    </tbody>   </table>
+a) Custo de oportunidade (valor que seria recebido pelo uso alternativo, mais o benefício direto da conservação da área);
+
+b) Maior ou menor grau de dificuldade de acesso à área a ser recuperada;
+
+c) Análise e avaliação do cenário (na área e no entorno desta), determinante para a definição do método de recuperação);
+
+d) Elaboração do diagnóstico da área a ser recuperada e de seu entorno (identificações, avaliações, mapeamentos, caracterizações, estudos, análises, relatórios, cadastros, editais, mobilizações e engajamentos);
+
+e) Seleção dos métodos e técnicas a serem empregados na recuperação da área;
+
+f) Elaboração do projeto de recuperação por técnicos habilitados;
+
+g) Negociações locais por lobbying ou por pressões sociais;
+
+h) Custos de contratação, de informação, de negociação e de decisão; e
+
+i) Custos de resolução de conflitos.
 
 Quadro 2. Etapa B - Custos operacionais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Necessidade de cercamento para isolamento da área: disponibilidade, quantidade e preço unitário e total de materiais a serem empregados na confecção da cerca (arame, mourões, esticadores, balancins etc.);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Realização de coleta e de análises física e química de solo em laboratório;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Disponibilidade, quantidade e preço unitário e total de mudas e sementes de espécies nativas, exóticas e de adubação verde;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Disponibilidade, quantidade e preço unitário e total de insumos diversos (corretivos de acidez do solo, adubos químicos, adubos orgânicos, formicida, cupinicida, herbicida, combustível para roçadeiras e veículos etc.);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Disponibilidade, quantidade e preço unitário e total de ferramentas e equipamentos diversos (cavadeiras, enxadas, enxadões, foices, plantadeiras, roçadeiras etc.);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Disponibilidade, quantidade e preço unitário e total de equipamentos de proteção individual (EPI);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>g) Disponibilidade/necessidade e preço unitário e total de veículos, maquinário e implementos diversos (automóveis, caminhões, tratores, carretinhas, subsoladores, arados, grades, sulcadores, escarificadores etc.);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>h) Necessidade, tipo, quantidade e frequência de uso de equipamentos empregados para irrigação de mudas;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i) Disponibilidade, frequência, quantidade e preço unitário da mão-de-obra empregada para as atividades de implantação (confecção de aceiros; preparo do solo; locação, coroamento e abertura de covas ou berços; distribuição de insumos; semeadura; plantio de mudas etc.) e de manutenção (combate às formigas cortadeiras, capina e roçagem, replantios, adubação de cobertura etc.);</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>j) Disponibilidade, quantidade, transporte (transposição), aplicação de<em>top soil</em>e de galharia (na nucleação) e respectivos preços unitários e totais, quando for o caso; e</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>k) Outros custos operacionais.</p></td>     </tr>    </tbody>   </table>
+a) Necessidade de cercamento para isolamento da área: disponibilidade, quantidade e preço unitário e total de materiais a serem empregados na confecção da cerca (arame, mourões, esticadores, balancins etc.);
+
+b) Realização de coleta e de análises física e química de solo em laboratório;
+
+c) Disponibilidade, quantidade e preço unitário e total de mudas e sementes de espécies nativas, exóticas e de adubação verde;
+
+d) Disponibilidade, quantidade e preço unitário e total de insumos diversos (corretivos de acidez do solo, adubos químicos, adubos orgânicos, formicida, cupinicida, herbicida, combustível para roçadeiras e veículos etc.);
+
+e) Disponibilidade, quantidade e preço unitário e total de ferramentas e equipamentos diversos (cavadeiras, enxadas, enxadões, foices, plantadeiras, roçadeiras etc.);
+
+f) Disponibilidade, quantidade e preço unitário e total de equipamentos de proteção individual (EPI);
+
+g) Disponibilidade/necessidade e preço unitário e total de veículos, maquinário e implementos diversos (automóveis, caminhões, tratores, carretinhas, subsoladores, arados, grades, sulcadores, escarificadores etc.);
+
+h) Necessidade, tipo, quantidade e frequência de uso de equipamentos empregados para irrigação de mudas;
+
+i) Disponibilidade, frequência, quantidade e preço unitário da mão-de-obra empregada para as atividades de implantação (confecção de aceiros; preparo do solo; locação, coroamento e abertura de covas ou berços; distribuição de insumos; semeadura; plantio de mudas etc.) e de manutenção (combate às formigas cortadeiras, capina e roçagem, replantios, adubação de cobertura etc.);
+
+j) Disponibilidade, quantidade, transporte (transposição), aplicação de*top soil*e de galharia (na nucleação) e respectivos preços unitários e totais, quando for o caso; e
+
+k) Outros custos operacionais.
 
 Quadro 3. Etapa C - Custos de monitoramento da recuperação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Monitoramento, avaliação e consequente confecção de relatórios, ou seja, administração do projeto por técnico(s) habilitado(s); gerenciamento. Os valores dependerão do período dedicado a essas atividades (02, 03, 04 ou mais anos) e do cenário inicialmente identificado (pouco, médio ou alto potencial de regeneração).</p></td>     </tr>    </tbody>   </table>
+a) Monitoramento, avaliação e consequente confecção de relatórios, ou seja, administração do projeto por técnico(s) habilitado(s); gerenciamento. Os valores dependerão do período dedicado a essas atividades (02, 03, 04 ou mais anos) e do cenário inicialmente identificado (pouco, médio ou alto potencial de regeneração).
 
 Conforme definido por Williamson (1985), os custos de transação (Etapa A) nada mais são que o dispêndio de recursos econômicos para planejar, adaptar e monitorar as interações entre os agentes, garantindo que o cumprimento dos termos contratuais se faça de maneira satisfatória para as partes envolvidas e compatível com a sua funcionalidade econômica. A medição de custos de transação é intrinsicamente complexa, na medida em que há uma gama bastante ampla de custos e partes envolvidas.
 
@@ -243,7 +279,10 @@ Apresenta-se, no Quadro 4, a chave para guiar a escolha da modalidade de recuper
 
 Quadro 4. Chave de decisões para adoção de método e técnicas de recuperação ambiental, por meio de recomposição da vegetação nativa, a serem utilizados como custo mínimo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Áreas:</p><p>a) Com presença de vegetação regenerante abundante com alta diversidade; ou</p><p>b) Próximas a remanescentes de vegetação nativa com alta diversidade e densidade.</p></td>      <td rowspan="1" colspan="1"><p>2. Áreas:</p><p>a) Com alguma presença de vegetação regenerante, próximas a remanescentes de vegetação nativa; ou</p><p>b) Sem regenerantes ou sem vegetação nativa próxima.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.1. Ausência de espécies invasoras ou hiperdominantes: restauração passiva.</p></td>      <td rowspan="1" colspan="1"><p>2.1. Alta ou média densidade de indivíduos regenerantes.</p><p>2.1.1. Necessidade de aumento da cobertura vegetal nativa: restauração assistida por meio da condução da regeneração natural ou restauração ativa por meio de nucleação.</p><p>2.1.2. Necessidade de aumento da diversidade: restauração ativa por meio da semeadura direta ou plantio de mudas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.2. Presença de espécies invasoras ou hiperdominantes: restauração assistida por meio da condução da regeneração natural.</p></td>      <td rowspan="1" colspan="1"><p>2.2. Baixa densidade ou ausência de indivíduos regenerantes: restauração ativa por meio da semeadura direta ou plantio de mudas.</p></td>     </tr>    </tbody>   </table>
+| 1. Áreas:<br>a) Com presença de vegetação regenerante abundante com alta diversidade; ou<br>b) Próximas a remanescentes de vegetação nativa com alta diversidade e densidade. | 2. Áreas:<br>a) Com alguma presença de vegetação regenerante, próximas a remanescentes de vegetação nativa; ou<br>b) Sem regenerantes ou sem vegetação nativa próxima. |
+| --- | --- |
+| 1.1. Ausência de espécies invasoras ou hiperdominantes: restauração passiva. | 2.1. Alta ou média densidade de indivíduos regenerantes.<br>2.1.1. Necessidade de aumento da cobertura vegetal nativa: restauração assistida por meio da condução da regeneração natural ou restauração ativa por meio de nucleação.<br>2.1.2. Necessidade de aumento da diversidade: restauração ativa por meio da semeadura direta ou plantio de mudas. |
+| 1.2. Presença de espécies invasoras ou hiperdominantes: restauração assistida por meio da condução da regeneração natural. | 2.2. Baixa densidade ou ausência de indivíduos regenerantes: restauração ativa por meio da semeadura direta ou plantio de mudas. |
 
 Fonte: Adaptado de "Em dia com a natureza: manual para projetos de recuperação da vegetação nativa", 2021 - Ibama.
 
@@ -261,27 +300,76 @@ Assim, considerando-se os dados e informações coletados referentes ao período
 
 Tabela 1. Estimativa de custos mínimos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Amazônia.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA AMAZÔNIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final) / hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p>R$15.170,17/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p>R$6.010,33/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p>R$1.745,75/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA AMAZÔNIA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo (valor médio final) / hectare</td></tr>
+<tr><td>Plantio de mudas</td><td>R$15.170,17/ha.</td></tr>
+<tr><td>Semeadura direta</td><td>R$6.010,33/ha.</td></tr>
+<tr><td>Condução da regeneração natural</td><td>R$1.745,75/ha.</td></tr>
+</table>
 
 Tabela 2. Estimativa de custos mínimos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Mata Atlântica.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA MATA ATLÂNTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final) / hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nucleação</p></td>      <td rowspan="1" colspan="1"><p>R$24.302,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas (inclusa nucleação)</p></td>      <td rowspan="1" colspan="1"><p>R$19.382,87/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas (desconsiderada a nucleação)</p></td>      <td rowspan="1" colspan="1"><p>R$17.743,17/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p>----------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p>R$1.521,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA MATA ATLÂNTICA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo (valor médio final) / hectare</td></tr>
+<tr><td>Nucleação</td><td>R$24.302,00/ha.</td></tr>
+<tr><td>Plantio de mudas (inclusa nucleação)</td><td>R$19.382,87/ha.</td></tr>
+<tr><td>Plantio de mudas (desconsiderada a nucleação)</td><td>R$17.743,17/ha.</td></tr>
+<tr><td>Semeadura direta</td><td>----------</td></tr>
+<tr><td>Condução da regeneração natural</td><td>R$1.521,00/ha.</td></tr>
+</table>
 
 Tabela 3. Estimativa de custos mínimos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Cerrado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA CERRADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final) / hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (formações florestais)</p></td>      <td rowspan="1" colspan="1"><p>R$15.106,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (formações savânicas)</p></td>      <td rowspan="1" colspan="1"><p>R$16.132,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (formações florestais)</p></td>      <td rowspan="1" colspan="1"><p>R$17.948,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (formações savânicas)</p></td>      <td rowspan="1" colspan="1"><p>R$15.561,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural (formações florestais)</p></td>      <td rowspan="1" colspan="1"><p>R$2.905,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural (formações savânicas)</p></td>      <td rowspan="1" colspan="1"><p>R$1.580,50/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA CERRADO</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo (valor médio final) / hectare</td></tr>
+<tr><td>Plantio total de mudas (formações florestais)</td><td>R$15.106,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (formações savânicas)</td><td>R$16.132,50/ha.</td></tr>
+<tr><td>Semeadura direta (formações florestais)</td><td>R$17.948,50/ha.</td></tr>
+<tr><td>Semeadura direta (formações savânicas)</td><td>R$15.561,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural (formações florestais)</td><td>R$2.905,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural (formações savânicas)</td><td>R$1.580,50/ha.</td></tr>
+</table>
 
 Tabela 4. Estimativa de custos mínimos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Caatinga.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA CAATINGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final) / hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p>R$20.860,75/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p>----------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p>R$1.536,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA CAATINGA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo (valor médio final) / hectare</td></tr>
+<tr><td>Plantio de mudas</td><td>R$20.860,75/ha.</td></tr>
+<tr><td>Semeadura direta</td><td>----------</td></tr>
+<tr><td>Condução da regeneração natural</td><td>R$1.536,00/ha.</td></tr>
+</table>
 
 Tabela 5. Estimativa de custos mínimos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Pampa.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA PAMPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final) / hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas (formações florestais)</p></td>      <td rowspan="1" colspan="1"><p>R$14.796,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (formações florestais)</p></td>      <td rowspan="1" colspan="1"><p>R$19.394,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (formações campestres)</p></td>      <td rowspan="1" colspan="1"><p>R$23.008,25/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural (formações florestais)</p></td>      <td rowspan="1" colspan="1"><p>R$2.137,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural (formações campestres)</p></td>      <td rowspan="1" colspan="1"><p>R$2.090,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA PAMPA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo (valor médio final) / hectare</td></tr>
+<tr><td>Plantio de mudas (formações florestais)</td><td>R$14.796,50/ha.</td></tr>
+<tr><td>Semeadura direta (formações florestais)</td><td>R$19.394,00/ha.</td></tr>
+<tr><td>Semeadura direta (formações campestres)</td><td>R$23.008,25/ha.</td></tr>
+<tr><td>Condução da regeneração natural (formações florestais)</td><td>R$2.137,50/ha.</td></tr>
+<tr><td>Condução da regeneração natural (formações campestres)</td><td>R$2.090,00/ha.</td></tr>
+</table>
 
 Tabela 6. Estimativa de custos mínimos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Pantanal.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA PANTANAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final) / hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p>R$18.347,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p>R$29.334,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p>R$981,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA PANTANAL</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo (valor médio final) / hectare</td></tr>
+<tr><td>Plantio de mudas</td><td>R$18.347,00/ha.</td></tr>
+<tr><td>Semeadura direta</td><td>R$29.334,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural</td><td>R$981,00/ha.</td></tr>
+</table>
 
 4.3. Consideração acerca do uso dos valores de recuperação ambiental apresentados
 
@@ -503,50 +591,380 @@ Processo administrativo SEI nº 02001.018583/2019-69
 
 Tabela 1. Levantamento bibliográfico dos custos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Amazônia.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA AMAZÔNIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custos/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silva<em>et al</em>., 2016 - Restauração ecológica (b)</p></td>      <td rowspan="1" colspan="1"><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total</p></td>      <td rowspan="1" colspan="1"><p>R$26.403,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração assistida</p></td>      <td rowspan="1" colspan="1"><p>R$1.478,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração passiva</p></td>      <td rowspan="1" colspan="1"><p>R$224,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura</p></td>      <td rowspan="1" colspan="1"><p>R$9.889,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de recuperação e de cercamento: 01 ano</p></td>      <td rowspan="1" colspan="1"><p>R$8.572,33/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de recuperação e de cercamento: 03 anos</p></td>      <td rowspan="1" colspan="1"><p>R$9.604,68/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Schosler, D.S.; Schosler, E.; Arantes, C.A., 2013 - Recuperação de área degradada (II)</p></td>      <td rowspan="1" colspan="1"><p></p><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p>R$4.000,00/ha.: sem cercamento, com manutenção.</p><p>R$7.000,00/ha.: com cercamento, com manutenção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Semeadura direta (mecanizada)</p></td>      <td rowspan="1" colspan="1"><p>R$1.715,65/ha.: sem cercamento, com manutenção.</p><p>R$3.325,50/ha.: com cercamento, com manutenção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil. Ministério do Meio Ambiente, 2017 - Recuperação da vegetação nativa no Brasil (d)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$7.430,00/ha.</p><p>CAD: R$17.492,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$1.642,00/ha.</p><p>CAD: R$2.385,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$180,00/ha.</p><p>CAD: R$180,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$2.258,00/ha.</p><p>CAD: R$9.116,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$3.191,00/ha.</p><p>CAD: R$6.937,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$1.120,00/ha.</p><p>CAD: R$3.743,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>The Nature Conservancy (TNC) e Embrapa, 2016 - Restauração da Vegetação Nativa (e)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio convencional de mudas e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$6.646,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta em linhas de plantio e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$2.395,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta a lanço e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$2.515,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA AMAZÔNIA</td></tr>
+<tr><td>Técnica</td><td>Custos/hectare</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Silva<em>et al</em>., 2016 - Restauração ecológica (b)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio total</td><td>R$26.403,00/ha.</td></tr>
+<tr><td>Regeneração assistida</td><td>R$1.478,00/ha.</td></tr>
+<tr><td>Regeneração passiva</td><td>R$224,00/ha.</td></tr>
+<tr><td>Semeadura</td><td>R$9.889,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Custos de recuperação e de cercamento: 01 ano</td><td>R$8.572,33/ha.</td></tr>
+<tr><td>Custos de recuperação e de cercamento: 03 anos</td><td>R$9.604,68/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Schosler, D.S.; Schosler, E.; Arantes, C.A., 2013 - Recuperação de área degradada (II)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio de mudas</td><td>R$4.000,00/ha.: sem cercamento, com manutenção.<br>R$7.000,00/ha.: com cercamento, com manutenção.</td></tr>
+<tr><td>Semeadura direta (mecanizada)</td><td>R$1.715,65/ha.: sem cercamento, com manutenção.<br>R$3.325,50/ha.: com cercamento, com manutenção.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente, 2017 - Recuperação da vegetação nativa no Brasil (d)</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$7.430,00/ha.<br>CAD: R$17.492,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$1.642,00/ha.<br>CAD: R$2.385,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$180,00/ha.<br>CAD: R$180,00/ha.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos (implantação + manutenção)</td><td>CAF: R$2.258,00/ha.<br>CAD: R$9.116,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$3.191,00/ha.<br>CAD: R$6.937,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$1.120,00/ha.<br>CAD: R$3.743,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>The Nature Conservancy (TNC) e Embrapa, 2016 - Restauração da Vegetação Nativa (e)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Plantio convencional de mudas e Manutenção</td><td>R$6.646,50/ha.</td></tr>
+<tr><td>Semeadura direta em linhas de plantio e Manutenção</td><td>R$2.395,00/ha.</td></tr>
+<tr><td>Semeadura direta a lanço e Manutenção</td><td>R$2.515,00/ha.</td></tr>
+</table>
 
 Tabela 2. Levantamento bibliográfico dos custos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Mata Atlântica.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA MATA ATLÂNTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custos/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</p></td>      <td rowspan="1" colspan="1"><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total</p></td>      <td rowspan="1" colspan="1"><p>R$21.433,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração assistida</p></td>      <td rowspan="1" colspan="1"><p>R$1.414,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração passiva</p></td>      <td rowspan="1" colspan="1"><p>R$228,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 01 ano</p></td>      <td rowspan="1" colspan="1"><p>R$8.975,79/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 03 anos</p></td>      <td rowspan="1" colspan="1"><p>R$11.331,23/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mendes, M.P., 2018 - Custos e Benefícios da Recuperação Ambiental (A)</p></td>      <td rowspan="1" colspan="1"><p>Cercamento: R$2.905,00/ha. + Recuperação propriamente dita: R$14.362,00/ha. = R$17.267,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Moraes, L.F.D.<em>et al.</em>, 2013 - Manual técnico para a restauração de áreas degradadas (B)</p></td>      <td rowspan="1" colspan="1"><p>Implantação: R$2.130,00/ha. + Manutenção: R$3.830,00/ha. Portanto: Total = R$5.960,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bareta, S.L.S., 2016 - Estratégias para restauração ambiental (C)</p></td>      <td rowspan="1" colspan="1"><p>R$24.302,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>May, P.H.; Neto, F.C.V.; Pozo, O.V.C., 2000 - Valoração Econômica da Biodiversidade (D)</p></td>      <td rowspan="1" colspan="1"><p>U$6.400,00/ha. Atualizado em 29/04/2022: R$31.680,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil. Ministério do Meio Ambiente, 2017 - Recuperação da vegetação nativa no Brasil (d)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$7.788,00/ha.</p><p>CAD: R$21.271,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$316,00/ha.</p><p>CAD: R$2.940,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Não foram listados itens de custo.</p><p>CAD: R$185,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Técnica não descrita para o Bioma.</p><p>CAD: Técnica não descrita para o Bioma.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$3.655,00/ha.</p><p>CAD: R$12.723,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$537,00/ha.</p><p>CAD: R$6.309,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundação Renova, 2019 - PG-27-Programa de Recuperação de Nascentes da Bacia do Rio Doce (E)</p></td>      <td rowspan="1" colspan="1"><p>R$39.140,08/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA MATA ATLÂNTICA</td></tr>
+<tr><td>Técnica</td><td>Custos/hectare</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio total</td><td>R$21.433,00/ha.</td></tr>
+<tr><td>Regeneração assistida</td><td>R$1.414,00/ha.</td></tr>
+<tr><td>Regeneração passiva</td><td>R$228,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Custos recuperação e cercamento: 01 ano</td><td>R$8.975,79/ha.</td></tr>
+<tr><td>Custos recuperação e cercamento: 03 anos</td><td>R$11.331,23/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Mendes, M.P., 2018 - Custos e Benefícios da Recuperação Ambiental (A)</td><td>Cercamento: R$2.905,00/ha. + Recuperação propriamente dita: R$14.362,00/ha. = R$17.267,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Moraes, L.F.D.<em>et al.</em>, 2013 - Manual técnico para a restauração de áreas degradadas (B)</td><td>Implantação: R$2.130,00/ha. + Manutenção: R$3.830,00/ha. Portanto: Total = R$5.960,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Bareta, S.L.S., 2016 - Estratégias para restauração ambiental (C)</td><td>R$24.302,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>May, P.H.; Neto, F.C.V.; Pozo, O.V.C., 2000 - Valoração Econômica da Biodiversidade (D)</td><td>U$6.400,00/ha. Atualizado em 29/04/2022: R$31.680,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente, 2017 - Recuperação da vegetação nativa no Brasil (d)</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$7.788,00/ha.<br>CAD: R$21.271,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$316,00/ha.<br>CAD: R$2.940,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: Não foram listados itens de custo.<br>CAD: R$185,00/ha.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos (implantação + manutenção)</td><td>CAF: Técnica não descrita para o Bioma.<br>CAD: Técnica não descrita para o Bioma.</td></tr>
+<tr><td>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$3.655,00/ha.<br>CAD: R$12.723,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$537,00/ha.<br>CAD: R$6.309,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Fundação Renova, 2019 - PG-27-Programa de Recuperação de Nascentes da Bacia do Rio Doce (E)</td><td>R$39.140,08/ha.</td></tr>
+</table>
 
 Tabela 3. Levantamento bibliográfico dos custos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Cerrado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA CERRADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custos/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Almeida, A.N.*, 2017 - Gestão de Áreas Degradadas (1)</p></td>      <td rowspan="1" colspan="1"><p>R$50.000,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Menis, F.T.; Dorigan, C.J., 2016 - Custos da Recuperação de Área Degradada (2)</p></td>      <td rowspan="1" colspan="1"><p></p><p>R$60.120,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEMA-DF, 2017 - Plano Recupera Cerrado (3)</p></td>      <td rowspan="1" colspan="1"><p>----------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>Topsoil</em>(implantação; manutenção; monitoramento = 2 anos)</p></td>      <td rowspan="1" colspan="1"><p>R$30.000,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas (implantação; manutenção; monitoramento = 2 anos)</p></td>      <td rowspan="1" colspan="1"><p>R$28.200,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Restauração passiva (implantação; manutenção; monitoramento = 2 anos)</p></td>      <td rowspan="1" colspan="1"><p>R$3.455,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (implantação; manutenção; monitoramento = 3 anos)</p></td>      <td rowspan="1" colspan="1"><p>R$3.286,00 a R$9.000,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SAF biodiverso (implantação; manutenção; monitoramento = 2 anos)</p></td>      <td rowspan="1" colspan="1"><p>R$17.989,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pellizzaro, K.; Schmidt, I., 2016 - Técnica de semeadura direta para recuperação (4)</p></td>      <td rowspan="1" colspan="1"><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta / DF e Goiás</p></td>      <td rowspan="1" colspan="1"><p>R$5.000,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas / DF e Goiás</p></td>      <td rowspan="1" colspan="1"><p>R$22.000,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Romacheli, R.A.; Spinola, C.M., 2011 - Valoração econômica para o Cerrado Típico (5)</p></td>      <td rowspan="1" colspan="1"><p></p><p>R$7.037,58/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério Público do Estado de Mato Grosso do Sul, 2017 - NT: Orientações para Valoração de Dano Ambiental (a)</p></td>      <td rowspan="1" colspan="1"><p></p><p>R$12.727,69/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</p></td>      <td rowspan="1" colspan="1"><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total</p></td>      <td rowspan="1" colspan="1"><p>R$24.719,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração passiva</p></td>      <td rowspan="1" colspan="1"><p>R$224,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura</p></td>      <td rowspan="1" colspan="1"><p>R$36.103,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 01 ano</p></td>      <td rowspan="1" colspan="1"><p>R$9.112,84/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 03 anos</p></td>      <td rowspan="1" colspan="1"><p>R$10.990,37/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Schosler, D.S.; Schosler, E.; Arantes, C.A., 2013 - Recuperação de área degradada (II)</p></td>      <td rowspan="1" colspan="1"><p></p><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p>R$4.000,00/ha.: sem cercamento, com manutenção.</p><p>R$7.000,00/ha.: com cercamento, com manutenção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Semeadura direta (mecanizada)</p></td>      <td rowspan="1" colspan="1"><p>R$1.715,65/ha.: sem cercamento, com manutenção.</p><p>R$3.325,50/ha.: com cercamento, com manutenção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lara, C.L., 2016 - Custo para Recuperação de Área Degradada: Caso Bisnau (6)</p></td>      <td rowspan="1" colspan="1"><p>R$68.981,95/ha. Custo para 30/11/2016 pelo IGP-DI.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recuperação de cascalheira [implantação + manutenção + monitoramento = 06 anos] / Autor: Rodrigues (2016) (6.1)</p></td>      <td rowspan="1" colspan="1"><p>R$54.546,29/ha. Custo para 30/11/2016 pelo IGP-DI.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recuperação de APP com retirada de edificações / Autor: Borges<em>et al.</em>(2011) / (sem informações sobre implantação + manutenção) (6.2)</p></td>      <td rowspan="1" colspan="1"><p>R$47.856,72/ha. Custo para 30/11/2016 pelo IGP-DI.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recuperação área degradada rio Bisnau / Autor: Empresa Junior Embragea (2016) / (sem informações sobre implantação + manutenção) (6.3)</p></td>      <td rowspan="1" colspan="1"><p>R$24.849,41/ha. Custo para 30/11/2016 pelo IGP-DI.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recuperação nascente / Menor custo mão de obra e mudas / Autor: Oliveira (2012) / (sem informações sobre implantação + manutenção) (6.4)</p></td>      <td rowspan="1" colspan="1"><p>R$22.005,49/ha. Custo para 30/11/2016 pelo IGP-DI.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recuperação APP / Sem gastos com cercamento e profissionais / Autor: Almada<em>et al.</em>(2016) / (sem informações sobre implantação + manutenção) (6.5)</p></td>      <td rowspan="1" colspan="1"><p>R$6.396,00/ha. Custo para 30/11/2016 pelo IGP-DI.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</p></td>      <td rowspan="1" colspan="1"><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Cerrado - formações florestais</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$8.095,00/ha.</p><p>CAD: R$22.117,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$1.522,00/ha.</p><p>CAD: R$3.188,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção]</p></td>      <td rowspan="1" colspan="1"><p>CAF: Não foram listados itens de custo.</p><p>CAD: R$180,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos [implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$8.618,00/ha.</p><p>CAD: R$27.279,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$3.400,00/ha.</p><p>CAD: R$13.772,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$299,00/ha.</p><p>CAD: R$10.131,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>The Nature Conservancy (TNC) e Embrapa - Restauração da Vegetação Nativa, 2016 (e)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio convencional de mudas e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$6.646,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta em linhas de plantio e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$2.395,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta a lanço e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$2.515,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</p></td>      <td rowspan="1" colspan="1"><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Cerrado - formações savânicas</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$11.177,00/ha.</p><p>CAD: R$21.088,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$1.522,00/ha.</p><p>CAD: R$1.639,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Não foram listados itens de custo.</p><p>CAD: R$178,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$8.618,00/ha.</p><p>CAD: R$22.504,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/enriquecimento (mudas): 03 anos [implantação + manutenção]</p></td>      <td rowspan="1" colspan="1"><p>CAF: Técnica não descrita para o Bioma.</p><p>CAD: Técnica não descrita para o Bioma.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$299,00/ha.</p><p>CAD: R$4.812,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cava, M.G.B.; Isernhagen, I.; Mendonça, A.H.; Durigan, G., 2016 - Comparação de técnicas para restauração do Cerrado (7)</p></td>      <td rowspan="1" colspan="1"><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas: implantação + 02 anos de manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$3.300,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura em linhas: implantação + 02 anos de manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$2.100,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura a lanço: sem manejo pós-plantio</p></td>      <td rowspan="1" colspan="1"><p>R$1.900,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural assistida: implantação + 02 anos de manutenção</p></td>      <td rowspan="1" colspan="1"><p>R$200,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Restauração passiva: nenhum tipo de intervenção</p></td>      <td rowspan="1" colspan="1"><p>R$00,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA CERRADO</td></tr>
+<tr><td>Técnica</td><td>Custos/hectare</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Almeida, A.N.*, 2017 - Gestão de Áreas Degradadas (1)</td><td>R$50.000,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Menis, F.T.; Dorigan, C.J., 2016 - Custos da Recuperação de Área Degradada (2)</td><td>R$60.120,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>SEMA-DF, 2017 - Plano Recupera Cerrado (3)</td><td>----------------------------------------------------------</td></tr>
+<tr><td><em>Topsoil</em>(implantação; manutenção; monitoramento = 2 anos)</td><td>R$30.000,00/ha.</td></tr>
+<tr><td>Plantio de mudas (implantação; manutenção; monitoramento = 2 anos)</td><td>R$28.200,00/ha.</td></tr>
+<tr><td>Restauração passiva (implantação; manutenção; monitoramento = 2 anos)</td><td>R$3.455,00/ha.</td></tr>
+<tr><td>Semeadura direta (implantação; manutenção; monitoramento = 3 anos)</td><td>R$3.286,00 a R$9.000,00/ha.</td></tr>
+<tr><td>SAF biodiverso (implantação; manutenção; monitoramento = 2 anos)</td><td>R$17.989,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Pellizzaro, K.; Schmidt, I., 2016 - Técnica de semeadura direta para recuperação (4)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Semeadura direta / DF e Goiás</td><td>R$5.000,00/ha.</td></tr>
+<tr><td>Plantio de mudas / DF e Goiás</td><td>R$22.000,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Romacheli, R.A.; Spinola, C.M., 2011 - Valoração econômica para o Cerrado Típico (5)</td><td>R$7.037,58/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Ministério Público do Estado de Mato Grosso do Sul, 2017 - NT: Orientações para Valoração de Dano Ambiental (a)</td><td>R$12.727,69/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio total</td><td>R$24.719,00/ha.</td></tr>
+<tr><td>Regeneração passiva</td><td>R$224,00/ha.</td></tr>
+<tr><td>Semeadura</td><td>R$36.103,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Custos recuperação e cercamento: 01 ano</td><td>R$9.112,84/ha.</td></tr>
+<tr><td>Custos recuperação e cercamento: 03 anos</td><td>R$10.990,37/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Schosler, D.S.; Schosler, E.; Arantes, C.A., 2013 - Recuperação de área degradada (II)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio de mudas</td><td>R$4.000,00/ha.: sem cercamento, com manutenção.<br>R$7.000,00/ha.: com cercamento, com manutenção.</td></tr>
+<tr><td>Semeadura direta (mecanizada)</td><td>R$1.715,65/ha.: sem cercamento, com manutenção.<br>R$3.325,50/ha.: com cercamento, com manutenção.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Lara, C.L., 2016 - Custo para Recuperação de Área Degradada: Caso Bisnau (6)</td><td>R$68.981,95/ha. Custo para 30/11/2016 pelo IGP-DI.</td></tr>
+<tr><td>Recuperação de cascalheira [implantação + manutenção + monitoramento = 06 anos] / Autor: Rodrigues (2016) (6.1)</td><td>R$54.546,29/ha. Custo para 30/11/2016 pelo IGP-DI.</td></tr>
+<tr><td>Recuperação de APP com retirada de edificações / Autor: Borges<em>et al.</em>(2011) / (sem informações sobre implantação + manutenção) (6.2)</td><td>R$47.856,72/ha. Custo para 30/11/2016 pelo IGP-DI.</td></tr>
+<tr><td>Recuperação área degradada rio Bisnau / Autor: Empresa Junior Embragea (2016) / (sem informações sobre implantação + manutenção) (6.3)</td><td>R$24.849,41/ha. Custo para 30/11/2016 pelo IGP-DI.</td></tr>
+<tr><td>Recuperação nascente / Menor custo mão de obra e mudas / Autor: Oliveira (2012) / (sem informações sobre implantação + manutenção) (6.4)</td><td>R$22.005,49/ha. Custo para 30/11/2016 pelo IGP-DI.</td></tr>
+<tr><td>Recuperação APP / Sem gastos com cercamento e profissionais / Autor: Almada<em>et al.</em>(2016) / (sem informações sobre implantação + manutenção) (6.5)</td><td>R$6.396,00/ha. Custo para 30/11/2016 pelo IGP-DI.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Cerrado - formações florestais</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$8.095,00/ha.<br>CAD: R$22.117,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$1.522,00/ha.<br>CAD: R$3.188,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção]</td><td>CAF: Não foram listados itens de custo.<br>CAD: R$180,00/ha.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos [implantação + manutenção)</td><td>CAF: R$8.618,00/ha.<br>CAD: R$27.279,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$3.400,00/ha.<br>CAD: R$13.772,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$299,00/ha.<br>CAD: R$10.131,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>The Nature Conservancy (TNC) e Embrapa - Restauração da Vegetação Nativa, 2016 (e)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Plantio convencional de mudas e Manutenção</td><td>R$6.646,50/ha.</td></tr>
+<tr><td>Semeadura direta em linhas de plantio e Manutenção</td><td>R$2.395,00/ha.</td></tr>
+<tr><td>Semeadura direta a lanço e Manutenção</td><td>R$2.515,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Cerrado - formações savânicas</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$11.177,00/ha.<br>CAD: R$21.088,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$1.522,00/ha.<br>CAD: R$1.639,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: Não foram listados itens de custo.<br>CAD: R$178,00/ha.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos (implantação + manutenção)</td><td>CAF: R$8.618,00/ha.<br>CAD: R$22.504,00/ha.</td></tr>
+<tr><td>Adensamento/enriquecimento (mudas): 03 anos [implantação + manutenção]</td><td>CAF: Técnica não descrita para o Bioma.<br>CAD: Técnica não descrita para o Bioma.</td></tr>
+<tr><td>Adensamento/enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$299,00/ha.<br>CAD: R$4.812,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Cava, M.G.B.; Isernhagen, I.; Mendonça, A.H.; Durigan, G., 2016 - Comparação de técnicas para restauração do Cerrado (7)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Plantio de mudas: implantação + 02 anos de manutenção</td><td>R$3.300,00/ha.</td></tr>
+<tr><td>Semeadura em linhas: implantação + 02 anos de manutenção</td><td>R$2.100,00/ha.</td></tr>
+<tr><td>Semeadura a lanço: sem manejo pós-plantio</td><td>R$1.900,00/ha.</td></tr>
+<tr><td>Regeneração natural assistida: implantação + 02 anos de manutenção</td><td>R$200,00/ha.</td></tr>
+<tr><td>Restauração passiva: nenhum tipo de intervenção</td><td>R$00,00/ha.</td></tr>
+</table>
 
 Tabela 4. Levantamento bibliográfico dos custos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Caatinga.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA CAATINGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custos/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</p></td>      <td rowspan="1" colspan="1"><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total</p></td>      <td rowspan="1" colspan="1"><p>R$28.144,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração assistida</p></td>      <td rowspan="1" colspan="1"><p>R$1.683,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração passiva</p></td>      <td rowspan="1" colspan="1"><p>R$00,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 01 ano</p></td>      <td rowspan="1" colspan="1"><p>R$6.909,89/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 03 anos</p></td>      <td rowspan="1" colspan="1"><p>R$7.793,01/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resende, A.S.; Chaer, G.M., 2010 - Recuperação de áreas degradadas por extração de piçarra na Caatinga (I)</p></td>      <td rowspan="1" colspan="1"><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos por valor mínimo (mão de obra + insumos)</p></td>      <td rowspan="1" colspan="1"><p>R$6.210,90/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos por valor máximo (mão de obra + insumos)</p></td>      <td rowspan="1" colspan="1"><p>R$14.471,76/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$7.207,00/ha.</p><p>CAD: R$19.948,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$257,00/ha.</p><p>CAD: R$2.521,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Não foram listados itens de custo.</p><p>CAD: R$181,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Técnica não descrita para o Bioma.</p><p>CAD: Técnica não descrita para o Bioma.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$3.848,00/ha.</p><p>CAD: R$12.846,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$1.069,00/ha.</p><p>CAD: R$8.191,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA CAATINGA</td></tr>
+<tr><td>Técnica</td><td>Custos/hectare</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio total</td><td>R$28.144,00/ha.</td></tr>
+<tr><td>Regeneração assistida</td><td>R$1.683,00/ha.</td></tr>
+<tr><td>Regeneração passiva</td><td>R$00,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Custos recuperação e cercamento: 01 ano</td><td>R$6.909,89/ha.</td></tr>
+<tr><td>Custos recuperação e cercamento: 03 anos</td><td>R$7.793,01/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Resende, A.S.; Chaer, G.M., 2010 - Recuperação de áreas degradadas por extração de piçarra na Caatinga (I)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Custos por valor mínimo (mão de obra + insumos)</td><td>R$6.210,90/ha.</td></tr>
+<tr><td>Custos por valor máximo (mão de obra + insumos)</td><td>R$14.471,76/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$7.207,00/ha.<br>CAD: R$19.948,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$257,00/ha.<br>CAD: R$2.521,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: Não foram listados itens de custo.<br>CAD: R$181,00/ha.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos (implantação + manutenção)</td><td>CAF: Técnica não descrita para o Bioma.<br>CAD: Técnica não descrita para o Bioma.</td></tr>
+<tr><td>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$3.848,00/ha.<br>CAD: R$12.846,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$1.069,00/ha.<br>CAD: R$8.191,00/ha.</td></tr>
+</table>
 
 Tabela 5. Levantamento bibliográfico dos custos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Pampa.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA PAMPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custos/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</p></td>      <td rowspan="1" colspan="1"><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-Semeadura</p></td>      <td rowspan="1" colspan="1"><p>R$27.469,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 01 ano</p></td>      <td rowspan="1" colspan="1"><p>R$9.322,19/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 03 anos</p></td>      <td rowspan="1" colspan="1"><p>R$11.975,81/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Schosler, D.S.; Schosler, E.; Arantes, C.A., 2013 - Recuperação de área degradada (II)</p></td>      <td rowspan="1" colspan="1"><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p>R$4.000,00/ha.: sem cercamento, com manutenção.</p><p>R$7.000,00/ha.: com cercamento, com manutenção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Semeadura direta (mecanizada)</p></td>      <td rowspan="1" colspan="1"><p>R$1.715,65/ha.: sem cercamento, com manutenção.</p><p>R$3.325,50/ha.: com cercamento, com manutenção.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</p></td>      <td rowspan="1" colspan="1"><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Pampa - formações florestais</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$6.959,00/ha.</p><p>CAD: R$22.634,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$1.646,00/ha.</p><p>CAD: R$2.629,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$181,00/ha.</p><p>CAD: R$181,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$12.935,00/ha.</p><p>CAD: R$25.853,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/enriquecimento (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$3.398,00/ha.</p><p>CAD: R$11.511,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$619,00/ha.</p><p>CAD: R$8.128,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</p></td>      <td rowspan="1" colspan="1"><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Pampa - formações campestres</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Técnica não descrita para o Bioma.</p><p>CAD: Técnica não descrita para o Bioma.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Não foram listados itens de custo.</p><p>CAD: R$2.090,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Técnica não descrita para o Bioma.</p><p>CAD: Técnica não descrita para o Bioma.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$12.145,00/ha.</p><p>CAD: R$24.950,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (mudas): 03 anos [implantação + manutenção]</p></td>      <td rowspan="1" colspan="1"><p>CAF: Técnica não descrita para o Bioma.</p><p>CAD: Técnica não descrita para o Bioma.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$379,00/ha.</p><p>CAD: R$6.365,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA PAMPA</td></tr>
+<tr><td>Técnica</td><td>Custos/hectare</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>-Semeadura</td><td>R$27.469,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Custos recuperação e cercamento: 01 ano</td><td>R$9.322,19/ha.</td></tr>
+<tr><td>Custos recuperação e cercamento: 03 anos</td><td>R$11.975,81/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Schosler, D.S.; Schosler, E.; Arantes, C.A., 2013 - Recuperação de área degradada (II)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio de mudas</td><td>R$4.000,00/ha.: sem cercamento, com manutenção.<br>R$7.000,00/ha.: com cercamento, com manutenção.</td></tr>
+<tr><td>Semeadura direta (mecanizada)</td><td>R$1.715,65/ha.: sem cercamento, com manutenção.<br>R$3.325,50/ha.: com cercamento, com manutenção.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Pampa - formações florestais</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$6.959,00/ha.<br>CAD: R$22.634,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$1.646,00/ha.<br>CAD: R$2.629,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$181,00/ha.<br>CAD: R$181,00/ha.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos (implantação + manutenção)</td><td>CAF: R$12.935,00/ha.<br>CAD: R$25.853,00/ha.</td></tr>
+<tr><td>Adensamento/enriquecimento (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$3.398,00/ha.<br>CAD: R$11.511,00/ha.</td></tr>
+<tr><td>Adensamento/enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$619,00/ha.<br>CAD: R$8.128,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Pampa - formações campestres</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: Técnica não descrita para o Bioma.<br>CAD: Técnica não descrita para o Bioma.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: Não foram listados itens de custo.<br>CAD: R$2.090,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: Técnica não descrita para o Bioma.<br>CAD: Técnica não descrita para o Bioma.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos (implantação + manutenção)</td><td>CAF: R$12.145,00/ha.<br>CAD: R$24.950,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (mudas): 03 anos [implantação + manutenção]</td><td>CAF: Técnica não descrita para o Bioma.<br>CAD: Técnica não descrita para o Bioma.</td></tr>
+<tr><td>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$379,00/ha.<br>CAD: R$6.365,00/ha.</td></tr>
+</table>
 
 Tabela 6. Levantamento bibliográfico dos custos de recuperação ambiental por meio de recomposição da vegetação nativa de áreas no Bioma Pantanal.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA PANTANAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custos/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</p></td>      <td rowspan="1" colspan="1"><p>(sem informações implantação + manutenção)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total</p></td>      <td rowspan="1" colspan="1"><p>R$23.207,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração passiva</p></td>      <td rowspan="1" colspan="1"><p>R$227,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura</p></td>      <td rowspan="1" colspan="1"><p>R$36.243,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</p></td>      <td rowspan="1" colspan="1"><p></p><p>---------------------------------------------------------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 01 ano</p></td>      <td rowspan="1" colspan="1"><p>R$10.053,60/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos recuperação e cercamento: 03 anos</p></td>      <td rowspan="1" colspan="1"><p>R$11.909,05/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.</p><p>CAD: Condições Ambientais Desfavoráveis.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$5.773,00/ha.</p><p>CAD: R$21.201,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$316,00/ha.</p><p>CAD: R$1.646,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regeneração natural: 05 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: Técnica não descrita para o Bioma.</p><p>CAD: Técnica não descrita para o Bioma.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total (sementes): 2,5 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$16.358,00/ha.</p><p>CAD: R$28.492,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$2.221,00/ha.</p><p>CAD: R$10.473,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</p></td>      <td rowspan="1" colspan="1"><p>CAF: R$379,00/ha.</p><p>CAD: R$8.003,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA PANTANAL</td></tr>
+<tr><td>Técnica</td><td>Custos/hectare</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Silva<em>et al.</em>, 2016 - Restauração ecológica (b)</td><td>(sem informações implantação + manutenção)</td></tr>
+<tr><td>Plantio total</td><td>R$23.207,00/ha.</td></tr>
+<tr><td>Regeneração passiva</td><td>R$227,00/ha.</td></tr>
+<tr><td>Semeadura</td><td>R$36.243,00/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Young, C. E. F. (coord.), 2016 - Recuperação florestal (c)</td><td>---------------------------------------------------------</td></tr>
+<tr><td>Custos recuperação e cercamento: 01 ano</td><td>R$10.053,60/ha.</td></tr>
+<tr><td>Custos recuperação e cercamento: 03 anos</td><td>R$11.909,05/ha.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>Brasil. Ministério do Meio Ambiente - Recuperação da vegetação nativa no Brasil, 2017 (d)</td><td>CAF: Condições Ambientais Favoráveis ao desenvolvimento da vegetação nativa.<br>CAD: Condições Ambientais Desfavoráveis.</td></tr>
+<tr><td>Plantio total (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$5.773,00/ha.<br>CAD: R$21.201,00/ha.</td></tr>
+<tr><td>Condução da regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: R$316,00/ha.<br>CAD: R$1.646,00/ha.</td></tr>
+<tr><td>Regeneração natural: 05 anos (implantação + manutenção)</td><td>CAF: Técnica não descrita para o Bioma.<br>CAD: Técnica não descrita para o Bioma.</td></tr>
+<tr><td>Plantio total (sementes): 2,5 anos (implantação + manutenção)</td><td>CAF: R$16.358,00/ha.<br>CAD: R$28.492,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (mudas): 03 anos (implantação + manutenção)</td><td>CAF: R$2.221,00/ha.<br>CAD: R$10.473,00/ha.</td></tr>
+<tr><td>Adensamento/Enriquecimento (sementes): 03 anos (implantação + manutenção)</td><td>CAF: R$379,00/ha.<br>CAD: R$8.003,00/ha.</td></tr>
+</table>
 
 ## ANEXO II — MEMÓRIA DE CÁLCULO DA ESTIMATIVA DOS CUSTOS DE RECUPERAÇÃO AMBIENTAL POR MEIO DE RECOMPOSIÇÃO DA VEGETAÇÃO NATIVA POR BIOMA A PARTIR DE LEVANTAMENTO BIBLIOGRÁFICO
 
 Tabela 1. Memória de cálculo dos custos mínimos em função das atividades de recuperação ambiental por meio de recomposição da vegetação nativa para o Bioma Amazônia.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA AMAZÔNIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (b)</p></td>      <td rowspan="1" colspan="1"><p>R$26.403,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (d)</p></td>      <td rowspan="1" colspan="1"><p>R$12.461,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (e)</p></td>      <td rowspan="1" colspan="1"><p>R$6.646,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para plantio total de mudas)</p></td>      <td rowspan="1" colspan="1"><p>R$15.170,17/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (b)</p></td>      <td rowspan="1" colspan="1"><p>R$9.889,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (d)</p></td>      <td rowspan="1" colspan="1"><p>R$5.687,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (e)</p></td>      <td rowspan="1" colspan="1"><p>R$2.455,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para semeadura direta)</p></td>      <td rowspan="1" colspan="1"><p>R$6.010,33/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução (b)</p></td>      <td rowspan="1" colspan="1"><p>R$1.478,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução (d)</p></td>      <td rowspan="1" colspan="1"><p>R$2.013,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para condução da regeneração natural)</p></td>      <td rowspan="1" colspan="1"><p>R$1.745,75/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA AMAZÔNIA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo/hectare</td></tr>
+<tr><td>Plantio de mudas</td><td></td></tr>
+<tr><td>Plantio total de mudas (b)</td><td>R$26.403,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (d)</td><td>R$12.461,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (e)</td><td>R$6.646,50/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para plantio total de mudas)</td><td>R$15.170,17/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Semeadura direta</td><td></td></tr>
+<tr><td>Semeadura direta (b)</td><td>R$9.889,00/ha.</td></tr>
+<tr><td>Semeadura direta (d)</td><td>R$5.687,00/ha.</td></tr>
+<tr><td>Semeadura direta (e)</td><td>R$2.455,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para semeadura direta)</td><td>R$6.010,33/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Condução da regeneração natural</td><td></td></tr>
+<tr><td>Condução (b)</td><td>R$1.478,00/ha.</td></tr>
+<tr><td>Condução (d)</td><td>R$2.013,50/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para condução da regeneração natural)</td><td>R$1.745,75/ha.</td></tr>
+</table>
 
 Tabela 2. Memória de cálculo dos custos mínimos em função das atividades de recuperação ambiental por meio de recomposição da vegetação nativa para o Bioma Mata Atlântica.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA MATA ATLÂNTICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (b)</p></td>      <td rowspan="1" colspan="1"><p>R$21.433,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (A)</p></td>      <td rowspan="1" colspan="1"><p>R$17.267,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nucleação (C)</p></td>      <td rowspan="1" colspan="1"><p>R$24.302,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (d)</p></td>      <td rowspan="1" colspan="1"><p>R$14.529,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para plantio total de mudas)</p></td>      <td rowspan="1" colspan="1"><p>R$19.382,87/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final, desconsiderada a nucleação)</p></td>      <td rowspan="1" colspan="1"><p>R$17.743,17/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo</p></td>      <td rowspan="1" colspan="1"><p>----------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução (b)</p></td>      <td rowspan="1" colspan="1"><p>R$1.414,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução (d)</p></td>      <td rowspan="1" colspan="1"><p>R$1.628,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para condução da regeneração natural)</p></td>      <td rowspan="1" colspan="1"><p>R$1.521,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA MATA ATLÂNTICA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo/hectare</td></tr>
+<tr><td>Plantio de mudas</td><td></td></tr>
+<tr><td>Plantio total de mudas (b)</td><td>R$21.433,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (A)</td><td>R$17.267,00/ha.</td></tr>
+<tr><td>Nucleação (C)</td><td>R$24.302,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (d)</td><td>R$14.529,50/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para plantio total de mudas)</td><td>R$19.382,87/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final, desconsiderada a nucleação)</td><td>R$17.743,17/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Semeadura direta</td><td></td></tr>
+<tr><td>Custo mínimo</td><td>----------</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Condução da regeneração natural</td><td></td></tr>
+<tr><td>Condução (b)</td><td>R$1.414,00/ha.</td></tr>
+<tr><td>Condução (d)</td><td>R$1.628,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para condução da regeneração natural)</td><td>R$1.521,00/ha.</td></tr>
+</table>
 
 Tabela 3. Memória de cálculo dos custos mínimos em função das atividades de recuperação ambiental por meio de recomposição da vegetação nativa para o Bioma Cerrado.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA CERRADO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (3)</p></td>      <td rowspan="1" colspan="1"><p>R$28.200,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (4)</p></td>      <td rowspan="1" colspan="1"><p>R$22.000,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (a)</p></td>      <td rowspan="1" colspan="1"><p>R$12.727,69/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (b)</p></td>      <td rowspan="1" colspan="1"><p>R$24.719,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (6.3)</p></td>      <td rowspan="1" colspan="1"><p>R$24.849,41/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (6.4)</p></td>      <td rowspan="1" colspan="1"><p>R$22.005,49/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para plantio total de mudas) - Formações Florestais (d)</p></td>      <td rowspan="1" colspan="1"><p>R$15.106,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para plantio total de mudas) - Formações Savânicas (d)</p></td>      <td rowspan="1" colspan="1"><p>R$16.132,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (3)</p></td>      <td rowspan="1" colspan="1"><p>R$6.143,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (4)</p></td>      <td rowspan="1" colspan="1"><p>R$5.000,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (b)</p></td>      <td rowspan="1" colspan="1"><p>R$36.103,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para semeadura direta) - Formações Florestais (d)</p></td>      <td rowspan="1" colspan="1"><p>R$17.948,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para semeadura direta) - Formações Savânicas (d)</p></td>      <td rowspan="1" colspan="1"><p>R$15.561,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução (3)</p></td>      <td rowspan="1" colspan="1"><p>R$3.455,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução - Formações florestais (d)</p></td>      <td rowspan="1" colspan="1"><p>R$2.355,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final condução da regeneração - Formações florestais - Final)</p></td>      <td rowspan="1" colspan="1"><p>R$2.905,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo [(d) condução regeneração - formações savânicas - Final]</p></td>      <td rowspan="1" colspan="1"><p>R$1.580,50/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA CERRADO</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo/hectare</td></tr>
+<tr><td>Plantio de mudas</td><td></td></tr>
+<tr><td>Plantio total de mudas (3)</td><td>R$28.200,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (4)</td><td>R$22.000,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (a)</td><td>R$12.727,69/ha.</td></tr>
+<tr><td>Plantio total de mudas (b)</td><td>R$24.719,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (6.3)</td><td>R$24.849,41/ha.</td></tr>
+<tr><td>Plantio total de mudas (6.4)</td><td>R$22.005,49/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Custo mínimo (valor médio final para plantio total de mudas) - Formações Florestais (d)</td><td>R$15.106,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para plantio total de mudas) - Formações Savânicas (d)</td><td>R$16.132,50/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Semeadura direta</td><td></td></tr>
+<tr><td>Semeadura direta (3)</td><td>R$6.143,00/ha.</td></tr>
+<tr><td>Semeadura direta (4)</td><td>R$5.000,00/ha.</td></tr>
+<tr><td>Semeadura direta (b)</td><td>R$36.103,00/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Custo mínimo (valor médio final para semeadura direta) - Formações Florestais (d)</td><td>R$17.948,50/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para semeadura direta) - Formações Savânicas (d)</td><td>R$15.561,00/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Condução da regeneração natural</td><td></td></tr>
+<tr><td>Condução (3)</td><td>R$3.455,00/ha.</td></tr>
+<tr><td>Condução - Formações florestais (d)</td><td>R$2.355,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final condução da regeneração - Formações florestais - Final)</td><td>R$2.905,00/ha.</td></tr>
+<tr><td>Custo mínimo [(d) condução regeneração - formações savânicas - Final]</td><td>R$1.580,50/ha.</td></tr>
+</table>
 
 Tabela 4. Memória de cálculo dos custos mínimos em função das atividades de recuperação ambiental por meio de recomposição da vegetação nativa para o Bioma Caatinga.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA CAATINGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (b)</p></td>      <td rowspan="1" colspan="1"><p>R$28.144,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (d)</p></td>      <td rowspan="1" colspan="1"><p>R$13.577,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para plantio total de mudas)</p></td>      <td rowspan="1" colspan="1"><p>R$20.860,75/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (somente semeadura direta: sem informações)</p></td>      <td rowspan="1" colspan="1"><p>----------</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução (b)</p></td>      <td rowspan="1" colspan="1"><p>R$1.683,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução (d)</p></td>      <td rowspan="1" colspan="1"><p>R$1.389,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para condução da regeneração natural)</p></td>      <td rowspan="1" colspan="1"><p>R$1.536,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA CAATINGA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo/hectare</td></tr>
+<tr><td>Plantio de mudas</td><td></td></tr>
+<tr><td>Plantio total de mudas (b)</td><td>R$28.144,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (d)</td><td>R$13.577,50/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para plantio total de mudas)</td><td>R$20.860,75/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Semeadura direta</td><td></td></tr>
+<tr><td>Custo mínimo (somente semeadura direta: sem informações)</td><td>----------</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Condução da regeneração natural</td><td></td></tr>
+<tr><td>Condução (b)</td><td>R$1.683,00/ha.</td></tr>
+<tr><td>Condução (d)</td><td>R$1.389,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para condução da regeneração natural)</td><td>R$1.536,00/ha.</td></tr>
+</table>
 
 Tabela 5. Memória de cálculo dos custos mínimos em função das atividades de recuperação ambiental por meio de recomposição da vegetação nativa para o Bioma Pampa.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA PAMPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo [(d) Plantio total de mudas (formações florestais)]</p></td>      <td rowspan="1" colspan="1"><p>R$14.796,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo [(d) semeadura direta (formações florestais)]</p></td>      <td rowspan="1" colspan="1"><p>R$19.394,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (formações campestres) (d)</p></td>      <td rowspan="1" colspan="1"><p>R$18.547,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (formações campestres) (b)</p></td>      <td rowspan="1" colspan="1"><p>R$27.469,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para semeadura direta formações campestres)</p></td>      <td rowspan="1" colspan="1"><p>R$23.008,25/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo [(d) condução regeneração - formações florestais]</p></td>      <td rowspan="1" colspan="1"><p>R$2.137,50/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo [(d) Condução regeneração - Formações campestres]</p></td>      <td rowspan="1" colspan="1"><p>R$2.090,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA PAMPA</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo/hectare</td></tr>
+<tr><td>Plantio de mudas</td><td></td></tr>
+<tr><td>Custo mínimo [(d) Plantio total de mudas (formações florestais)]</td><td>R$14.796,50/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Semeadura direta</td><td></td></tr>
+<tr><td>Custo mínimo [(d) semeadura direta (formações florestais)]</td><td>R$19.394,00/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Semeadura direta (formações campestres) (d)</td><td>R$18.547,50/ha.</td></tr>
+<tr><td>Semeadura direta (formações campestres) (b)</td><td>R$27.469,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para semeadura direta formações campestres)</td><td>R$23.008,25/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Condução da regeneração natural</td><td></td></tr>
+<tr><td>Custo mínimo [(d) condução regeneração - formações florestais]</td><td>R$2.137,50/ha.</td></tr>
+<tr><td>Custo mínimo [(d) Condução regeneração - Formações campestres]</td><td>R$2.090,00/ha.</td></tr>
+</table>
 
 Tabela 6. Memória de cálculo dos custos mínimos em função das atividades de recuperação ambiental por meio de recomposição da vegetação nativa para o Bioma Pantanal.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BIOMA PANTANAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnica</p></td>      <td rowspan="1" colspan="1"><p>Custo mínimo/hectare</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio de mudas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (b)</p></td>      <td rowspan="1" colspan="1"><p>R$23.207,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Plantio total de mudas (d)</p></td>      <td rowspan="1" colspan="1"><p>R$13.487,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para plantio total de mudas)</p></td>      <td rowspan="1" colspan="1"><p>R$18.347,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (b)</p></td>      <td rowspan="1" colspan="1"><p>R$36.243,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semeadura direta (d)</p></td>      <td rowspan="1" colspan="1"><p>R$22.425,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo (valor médio final para semeadura direta)</p></td>      <td rowspan="1" colspan="1"><p>R$29.334,00/ha.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Condução da regeneração natural</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo mínimo [(d) condução da regeneração natural]</p></td>      <td rowspan="1" colspan="1"><p>R$981,00/ha.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BIOMA PANTANAL</td></tr>
+<tr><td>Técnica</td><td>Custo mínimo/hectare</td></tr>
+<tr><td>Plantio de mudas</td><td></td></tr>
+<tr><td>Plantio total de mudas (b)</td><td>R$23.207,00/ha.</td></tr>
+<tr><td>Plantio total de mudas (d)</td><td>R$13.487,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para plantio total de mudas)</td><td>R$18.347,00/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Semeadura direta</td><td></td></tr>
+<tr><td>Semeadura direta (b)</td><td>R$36.243,00/ha.</td></tr>
+<tr><td>Semeadura direta (d)</td><td>R$22.425,00/ha.</td></tr>
+<tr><td>Custo mínimo (valor médio final para semeadura direta)</td><td>R$29.334,00/ha.</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Condução da regeneração natural</td><td></td></tr>
+<tr><td>Custo mínimo [(d) condução da regeneração natural]</td><td>R$981,00/ha.</td></tr>
+</table>

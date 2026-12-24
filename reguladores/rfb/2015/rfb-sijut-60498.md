@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60498/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60498/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60498"
-sha256_texto: "2192a973e9f01ac5ed6a89f33be2ae34f12ca8f78abdf1e9506fe78c62da66c7"
+sha256_texto: "b40578650f739946f27f26993a1587b5e6f10f0603c3eeef3014bed2499385c0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 13, de 20 de janeiro de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSÉ  			BENTO MARTINS</p>  		</td>  		<td>  			<p>082.273.959-37</p>  		</td>  		<td>  			<p>11089.720003/2015-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>JOSÉ  			BENTO MARTINS</p>  		</td>  		<td>  			<p>088.480.169-10</p>  		</td>  		<td>  			<p>11089.720003/2015-41</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| JOSÉ BENTO MARTINS | 082.273.959-37 | 11089.720003/2015-41 |
+| JOSÉ BENTO MARTINS | 088.480.169-10 | 11089.720003/2015-41 |
 
 ARTHUR CEZAR ROCHA CAZELLA

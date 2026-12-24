@@ -27,7 +27,10 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS:
 
 **Art. 1º** Fica habilitada a unidade de saúde a seguir; no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 20 leitos, em regime de Hospital Dia:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SP</p><p></p></td><td><p>Campinas</p></td><td><p>2081482</p></td><td><p>50.046.887/0001-27</p><p></p></td><td><p>Centro Infantil de Investigações</p></td><td><p>Estadual</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>Hematológicas Dr. Domingos A. Boldrini</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Campinas | 2081482 | 50.046.887/0001-27 | Centro Infantil de Investigações | Estadual |
+|  |  |  |  | Hematológicas Dr. Domingos A. Boldrini |  |
 
 **Art. 2º** A habilitação concedida por meio desta Portaria não acarretará alteração no teto financeiro do Estado e/ou município.
 

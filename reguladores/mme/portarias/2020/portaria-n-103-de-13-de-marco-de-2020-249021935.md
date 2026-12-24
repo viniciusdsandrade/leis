@@ -159,14 +159,47 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Talvani Hipólito Nolasco Filho</p></td><td><p>CPF: 947.793.335-04</p></td></tr><tr><td><p>Representante legal: Leoze Lobo Maia Junior</p></td><td><p>CPF: 019.815.749-56</p></td></tr><tr><td><p>Responsável técnico: Talvani Hipólito Nolasco Filho</p></td><td><p>CPF: 947.793.335-04</p></td></tr><tr><td><p>Contador: Leonardo José Fonseca</p></td><td><p>CPF: 048.084.889-06</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>100.080.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>17.400.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.520.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>120.000.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>90.840.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>16.920.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.520.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>110.280.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2024 a 1º de janeiro de 2025.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Talvani Hipólito Nolasco Filho | CPF: 947.793.335-04 |
+| Representante legal: Leoze Lobo Maia Junior | CPF: 019.815.749-56 |
+| Responsável técnico: Talvani Hipólito Nolasco Filho | CPF: 947.793.335-04 |
+| Contador: Leonardo José Fonseca | CPF: 048.084.889-06 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 100.080.000,00 |
+| Serviços | 17.400.000,00 |
+| Outros | 2.520.000,00 |
+| Total (1) | 120.000.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 90.840.000,00 |
+| Serviços | 16.920.000,00 |
+| Outros | 2.520.000,00 |
+| Total (2) | 110.280.000,00 |
+| Período de execução do projeto: De 1º de janeiro de 2024 a 1º de janeiro de 2025. |  |
 
 ## ANEXO Ii
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Statkraft Energias Renováveis S.A.</p><p>Ventos de Santa Eugênia Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>00.622.416/0001-41</p><p>15.674.494/0001-67</p></td><td><p>Participação</p><p>99,99%</p><p>0,01%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Statkraft Energias Renováveis S.A.<br>Ventos de Santa Eugênia Energias Renováveis S.A. | CNPJ<br>00.622.416/0001-41<br>15.674.494/0001-67 | Participação<br>99,99%<br>0,01% |
 
 ## ANEXO Iii
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Eugênia 01</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>811.516</p></td><td><p>8.739.227</p></td></tr><tr><td><p>2</p></td><td><p>811.476</p></td><td><p>8.739.036</p></td></tr><tr><td><p>3</p></td><td><p>811.436</p></td><td><p>8.738.844</p></td></tr><tr><td><p>4</p></td><td><p>811.377</p></td><td><p>8.738.658</p></td></tr><tr><td><p>5</p></td><td><p>811.344</p></td><td><p>8.738.466</p></td></tr><tr><td><p>6</p></td><td><p>811.299</p></td><td><p>8.738.276</p></td></tr><tr><td><p>7</p></td><td><p>811.153</p></td><td><p>8.738.035</p></td></tr><tr><td><p>8</p></td><td><p>811.155</p></td><td><p>8.737.832</p></td></tr><tr><td><p>9</p></td><td><p>811.202</p></td><td><p>8.737.616</p></td></tr><tr><td><p>10</p></td><td><p>811.251</p></td><td><p>8.737.401</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de Santa Eugênia 01 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 811.516 | 8.739.227 |
+| 2 | 811.476 | 8.739.036 |
+| 3 | 811.436 | 8.738.844 |
+| 4 | 811.377 | 8.738.658 |
+| 5 | 811.344 | 8.738.466 |
+| 6 | 811.299 | 8.738.276 |
+| 7 | 811.153 | 8.738.035 |
+| 8 | 811.155 | 8.737.832 |
+| 9 | 811.202 | 8.737.616 |
+| 10 | 811.251 | 8.737.401 |
 
 Fuso/Datum: 23S/SIRGAS2000.

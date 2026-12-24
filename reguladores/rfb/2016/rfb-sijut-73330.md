@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73330/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73330/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73330"
-sha256_texto: "d552a38c68abca32a7f0e2fa5e27d02ded1f1357ec10961a753a3bb043c61ac0"
+sha256_texto: "bb5e3e27c04a5e557fe80b75ec7229f2210a14b3644ed5e97bf0c887bdbebbe6"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 1, de 26 de abril de 2016
@@ -29,6 +29,8 @@ Art. 2~~º~~ São considerados inidôneos, em termos tributários, os documentos
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADA</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>DATA  			DA INAPTIDÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VENEZZIA  			IMPORTACAO E EXPORTACAO LTDA – ME</p>  		</td>  		<td>  			<p>07.865.601/0001-06</p>  		</td>  		<td>  			<p>07/12/2010</p>  		</td>  	</tr>  </table>
+| INTERESSADA | CNPJ | DATA DA INAPTIDÃO |
+| --- | --- | --- |
+| VENEZZIA IMPORTACAO E EXPORTACAO LTDA – ME | 07.865.601/0001-06 | 07/12/2010 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ

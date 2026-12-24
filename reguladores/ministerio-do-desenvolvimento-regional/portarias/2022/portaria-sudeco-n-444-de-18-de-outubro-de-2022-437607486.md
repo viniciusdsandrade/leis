@@ -49,7 +49,15 @@ III - Gratificação de Desempenho de Atividade de Infraestrutura (GDAIE), devid
 
 **§ 2º** A pontuação a ser atribuída aos servidores a título de avaliação institucional corresponderá ao índice de cumprimento das metas institucionais globais, observando os seguintes intervalos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Percentual alcançado na Avaliação de Desempenho Institucional</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igual ou superior a 75%</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 65% a 74,99%</p></td>      <td rowspan="1" colspan="1"><p>75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 55% a 64,99%</p></td>      <td rowspan="1" colspan="1"><p>65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 45% a 54,99%</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 35% a 44,99%</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 25% a 34,99%</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inferior a 25%</p></td>      <td rowspan="1" colspan="1"><p>25</p></td>     </tr>    </tbody>   </table>
+| Percentual alcançado na Avaliação de Desempenho Institucional | Pontos |
+| --- | --- |
+| Igual ou superior a 75% | 80 |
+| De 65% a 74,99% | 75 |
+| De 55% a 64,99% | 65 |
+| De 45% a 54,99% | 55 |
+| De 35% a 44,99% | 45 |
+| De 25% a 34,99% | 35 |
+| Inferior a 25% | 25 |
 
 #### CAPÍTULO IV — DA AVALIAÇÃO DE DESEMPENHO INDIVIDUAL
 
@@ -159,16 +167,126 @@ NELSON VIEIRA FRAGA FILHO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="10"><p><strong>ANEXO III - PLANO DE TRABALHO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Ciclo de Avaliação:</p></td>      <td rowspan="1" colspan="7"><p>Unidade de Avaliação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Identificação do Avaliador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Nome:</p></td>      <td rowspan="1" colspan="3"><p>SIAPE:</p></td>      <td rowspan="1" colspan="4"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo Efetivo:</p></td>      <td rowspan="1" colspan="3"><p>E-mail:</p></td>      <td rowspan="1" colspan="4"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Cargo ou Função Comissionada Executiva Ocupada (CCE/FCE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Identificação da Equipe de Trabalho (replicar dados para cada servidor que compõe a equipe de trabalho)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Servidor:</p></td>      <td rowspan="1" colspan="3"><p>SIAPE:</p></td>      <td rowspan="1" colspan="4"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo Efetivo:</p></td>      <td rowspan="1" colspan="3"><p>E-mail:</p></td>      <td rowspan="1" colspan="4"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Ocupa Cargo ou Função Comissionada Executiva (CCE/FCE)?</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Gratificação a que faz jus: ( ) GDPGPE ( ) GDACE ( ) GDAIE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Metas Intermediárias da Unidade de Avaliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DA META INTERMEDIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>FÓRMULA DE CÁLCULO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE MEDIDA</p></td>      <td rowspan="1" colspan="1"><p>FONTE DE INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>META PREVISTA (A)</p></td>      <td rowspan="1" colspan="1"><p>META ATINGIDA (B)</p></td>      <td rowspan="1" colspan="2"><p>RESULTADO [(B/A)*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Ações mais representativas da Unidade de Avaliação e atividades, projetos ou processos em que se desdobram essas ações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Metas Individuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIDOR</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA META INTERMEDIÁRIA</p></td>      <td rowspan="1" colspan="1"><p>META DE DESEMPENHO INDIVIDUAL</p></td>      <td rowspan="1" colspan="1"><p>INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>FÓRMULA DE CÁLCULO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE DE MEDIDA</p></td>      <td rowspan="1" colspan="1"><p>META PREVISTA (a)</p></td>      <td rowspan="1" colspan="1"><p>APURAÇÃO PARCIAL*</p></td>      <td rowspan="1" colspan="1"><p>META ATINGIDA (b)</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAL DE ATENDIMENTO (c)</p><p>(c)=(b)/(a)x60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>MÉDIA DO PERCENTUAL DE ATINGIMENTO DE METAS (Somatório da coluna "c"/total de metas):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Assinatura do Servidor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="10"><p>Assinatura do Avaliador:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="10"><strong>ANEXO III - PLANO DE TRABALHO</strong></td></tr>
+<tr><td colspan="3">Ciclo de Avaliação:</td><td colspan="7">Unidade de Avaliação:</td></tr>
+<tr><td colspan="10">Identificação do Avaliador</td></tr>
+<tr><td colspan="3">Nome:</td><td colspan="3">SIAPE:</td><td colspan="4">Lotação:</td></tr>
+<tr><td colspan="3">Cargo Efetivo:</td><td colspan="3">E-mail:</td><td colspan="4">Telefone:</td></tr>
+<tr><td colspan="10">Cargo ou Função Comissionada Executiva Ocupada (CCE/FCE):</td></tr>
+<tr><td colspan="10">Identificação da Equipe de Trabalho (replicar dados para cada servidor que compõe a equipe de trabalho)</td></tr>
+<tr><td colspan="3">Servidor:</td><td colspan="3">SIAPE:</td><td colspan="4">Lotação:</td></tr>
+<tr><td colspan="3">Cargo Efetivo:</td><td colspan="3">E-mail:</td><td colspan="4">Telefone:</td></tr>
+<tr><td colspan="10">Ocupa Cargo ou Função Comissionada Executiva (CCE/FCE)?</td></tr>
+<tr><td colspan="10">Gratificação a que faz jus: ( ) GDPGPE ( ) GDACE ( ) GDAIE</td></tr>
+<tr><td colspan="10">Metas Intermediárias da Unidade de Avaliação</td></tr>
+<tr><td>CÓDIGO</td><td>DESCRIÇÃO DA META INTERMEDIÁRIA</td><td>INDICADOR</td><td>FÓRMULA DE CÁLCULO</td><td>UNIDADE DE MEDIDA</td><td>FONTE DE INFORMAÇÃO</td><td>META PREVISTA (A)</td><td>META ATINGIDA (B)</td><td colspan="2">RESULTADO [(B/A)*</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td colspan="2"></td></tr>
+<tr><td colspan="10">Ações mais representativas da Unidade de Avaliação e atividades, projetos ou processos em que se desdobram essas ações:</td></tr>
+<tr><td colspan="10">Metas Individuais</td></tr>
+<tr><td>SERVIDOR</td><td>CÓDIGO DA META INTERMEDIÁRIA</td><td>META DE DESEMPENHO INDIVIDUAL</td><td>INDICADOR</td><td>FÓRMULA DE CÁLCULO</td><td>UNIDADE DE MEDIDA</td><td>META PREVISTA (a)</td><td>APURAÇÃO PARCIAL*</td><td>META ATINGIDA (b)</td><td>PERCENTUAL DE ATENDIMENTO (c)<br>(c)=(b)/(a)x60</td></tr>
+<tr><td colspan="10">MÉDIA DO PERCENTUAL DE ATINGIMENTO DE METAS (Somatório da coluna "c"/total de metas):</td></tr>
+<tr><td colspan="10">Assinatura do Servidor:</td></tr>
+<tr><td colspan="10">Assinatura do Avaliador:</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>ANEXO VI - PEDIDO DE RECONSIDERAÇÃO OU RECURSO</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciclo de Avaliação:</p></td>      <td rowspan="1" colspan="2"><p>Unidade de Avaliação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Identificação da Chefia imediata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Identificação do servidor avaliado</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="1"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Gratificação a que faz jus: ( ) GDPGPE ( ) GDACE ( ) GDAIE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Tipo de Pedido (Marque um X em uma das opções abaixo)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Pedido de Reconsideração</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Recurso</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Avaliação a ser considerada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Chefia imediata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Equipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) CAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Objeto do Pedido com Justificativa Fundamentada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Fatores:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Metas:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) Outros:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Servidor Avaliado:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>ANEXO VI - PEDIDO DE RECONSIDERAÇÃO OU RECURSO</strong></td></tr>
+<tr><td>Ciclo de Avaliação:</td><td colspan="2">Unidade de Avaliação:</td></tr>
+<tr><td colspan="3">Identificação da Chefia imediata</td></tr>
+<tr><td>Nome:</td><td>SIAPE:</td><td>Lotação:</td></tr>
+<tr><td>Cargo efetivo:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</td></tr>
+<tr><td colspan="2">Identificação do servidor avaliado</td><td></td></tr>
+<tr><td>Servidor:</td><td>SIAPE:</td><td>Lotação:</td></tr>
+<tr><td>Cargo efetivo:</td><td>E-mail:</td><td>Telefone:</td></tr>
+<tr><td colspan="3">Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</td></tr>
+<tr><td colspan="3">Gratificação a que faz jus: ( ) GDPGPE ( ) GDACE ( ) GDAIE</td></tr>
+<tr><td colspan="3">Tipo de Pedido (Marque um X em uma das opções abaixo)</td></tr>
+<tr><td colspan="3">( ) Pedido de Reconsideração</td></tr>
+<tr><td colspan="3">( ) Recurso</td></tr>
+<tr><td colspan="3">Avaliação a ser considerada</td></tr>
+<tr><td colspan="3">( ) Chefia imediata</td></tr>
+<tr><td colspan="3">( ) Equipe</td></tr>
+<tr><td colspan="3">( ) CAD</td></tr>
+<tr><td colspan="3">Objeto do Pedido com Justificativa Fundamentada</td></tr>
+<tr><td colspan="3">( ) Fatores:</td></tr>
+<tr><td colspan="3">( ) Metas:</td></tr>
+<tr><td colspan="3">( ) Outros:</td></tr>
+<tr><td colspan="3">Assinatura Servidor Avaliado:</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p><strong>ANEXO VII - REVISÃO/REPACTUAÇÃO DE METAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciclo de Avaliação:</p></td>      <td rowspan="1" colspan="3"><p>Unidade de Avaliação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Identificação da chefia imediata (Quando Revisão/Repactuação da Meta Individual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="2"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="2"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Identificação do servidor avaliado (Quando Revisão/Repactuação da Meta Individual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor:</p></td>      <td rowspan="1" colspan="2"><p>SIAPE:</p></td>      <td rowspan="1" colspan="1"><p>Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="2"><p>E-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Gratificação a que faz jus: ( ) GDPGPE ( ) GDACE ( ) GDAIE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Identificação da Unidade de Avaliação (Quando Revisão/Repactuação da Meta Global ou Intermediária)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome completo do responsável pela UA:</p></td>      <td rowspan="1" colspan="2"><p>SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo efetivo:</p></td>      <td rowspan="1" colspan="2"><p>Cargo ou Função comissionada:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail:</p></td>      <td rowspan="1" colspan="2"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Tipo de Avaliação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Meta Global</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Meta Intermediária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>( ) Meta Individual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Revisão/Repactuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Descrição da Meta</p></td>      <td rowspan="1" colspan="2"><p>Justificativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Observações: Pontos positivos e negativos, sugestões de melhoria:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Assinatura Servidor Avaliado (Quando Revisão/Repactuação da Meta Individual)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Assinatura Avaliador (Quando Revisão/Repactuação da Meta Individual/Intermediária)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Assinatura Superintendente (Quando Revisão/Repactuação da Meta Global)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4"><strong>ANEXO VII - REVISÃO/REPACTUAÇÃO DE METAS</strong></td></tr>
+<tr><td>Ciclo de Avaliação:</td><td colspan="3">Unidade de Avaliação:</td></tr>
+<tr><td colspan="4">Identificação da chefia imediata (Quando Revisão/Repactuação da Meta Individual)</td></tr>
+<tr><td>Nome:</td><td colspan="2">SIAPE:</td><td>Lotação:</td></tr>
+<tr><td>Cargo efetivo:</td><td colspan="2">E-mail:</td><td>Telefone:</td></tr>
+<tr><td colspan="4">Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</td></tr>
+<tr><td colspan="4">Identificação do servidor avaliado (Quando Revisão/Repactuação da Meta Individual)</td></tr>
+<tr><td>Servidor:</td><td colspan="2">SIAPE:</td><td>Lotação:</td></tr>
+<tr><td>Cargo efetivo:</td><td colspan="2">E-mail:</td><td>Telefone:</td></tr>
+<tr><td colspan="4">Cargo ou Função comissionada Executiva ocupada (CCE/FCE):</td></tr>
+<tr><td colspan="4">Gratificação a que faz jus: ( ) GDPGPE ( ) GDACE ( ) GDAIE</td></tr>
+<tr><td colspan="4">Identificação da Unidade de Avaliação (Quando Revisão/Repactuação da Meta Global ou Intermediária)</td></tr>
+<tr><td colspan="2">Nome completo do responsável pela UA:</td><td colspan="2">SIAPE:</td></tr>
+<tr><td colspan="2">Cargo efetivo:</td><td colspan="2">Cargo ou Função comissionada:</td></tr>
+<tr><td colspan="2">E-mail:</td><td colspan="2">Telefone:</td></tr>
+<tr><td colspan="4">Tipo de Avaliação</td></tr>
+<tr><td colspan="4">( ) Meta Global</td></tr>
+<tr><td colspan="4">( ) Meta Intermediária</td></tr>
+<tr><td colspan="4">( ) Meta Individual</td></tr>
+<tr><td colspan="4">Revisão/Repactuação</td></tr>
+<tr><td colspan="2">Descrição da Meta</td><td colspan="2">Justificativa</td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td colspan="4">Observações: Pontos positivos e negativos, sugestões de melhoria:</td></tr>
+<tr><td colspan="4">Assinatura Servidor Avaliado (Quando Revisão/Repactuação da Meta Individual)</td></tr>
+<tr><td colspan="4">Assinatura Avaliador (Quando Revisão/Repactuação da Meta Individual/Intermediária)</td></tr>
+<tr><td colspan="4">Assinatura Superintendente (Quando Revisão/Repactuação da Meta Global)</td></tr>
+</table>
 
 ## ANEXO IV
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>ANEXO VIII -</strong>FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - GDAIE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Ciclo de avaliação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo Efetivo:</p></td>      <td rowspan="1" colspan="1"><p>Cargo ou Função Comissionada (CCE/FCE):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>e-mail:</p></td>      <td rowspan="1" colspan="1"><p>Telefone:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Unidade de Avaliação:</p></td>      <td rowspan="1" colspan="1"><p>Sigra da UA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Unidade de Lotação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>GRAU DE AFERIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0-2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-4</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5-6</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7-8</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9-10</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>AVALIAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FATORES</p></td>      <td rowspan="1" colspan="1"><p>Autoavaliação (a)</p></td>      <td rowspan="1" colspan="1"><p>Avaliação da Chefia (b)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>NOTA (0 a 10)</p></td>      <td rowspan="1" colspan="1"><p>NOTA (0 a 10)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - Capacidade técnica: demonstra conhecimentos técnicos e habilidades profissionais compatíveis com as tarefas desempenhadas nos processos inerentes às rotinas de trabalho do seu campo de atuação, aplica oportunamente o conhecimento adquirido para melhoria do desempenho pessoal e da equipe.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2 - Trabalho em equipe: capacidade de colocar-se à disposição da equipe de trabalho, proativamente, de respeitar a diversidade de conhecimentos e valores, talentos e personalidades, de preservar os relacionamentos e a abertura aos debates e a capacidade de agregação. Cooperação técnica e operacional com a equipe, atenção, cortesia e compromisso com as demandas, visando à harmonia e ao melhor desempenho da equipe, inclusive nas situações conflitantes.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3 - Comprometimento com o trabalho: capacidade de envolvimento com as atividades pelas quais é responsável, cumprindo suas atribuições com zelo e dentro do prazo determinado, tem foco no resultado final, tem predisposição para ação e para o esforço em prol da instituição.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4 - Cumprimento das normas de procedimentos e de conduta: conhece e cumpre as normas gerais da estrutura e funcionamento do órgão e da Administração Pública, bem como os regulamentos vigentes na área de atuação, demonstra postura orientada por princípios e regras de senso comum, observando o padrão de conduta ética.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOTA FINAL DA AVALIAÇÃO DE DESEMPENHO</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>=[(MÉDIA(A)*27,5%)+(MÉDIA(B)*72,5%)]*4</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Observações: Pontos positivos e negativos, sugestões de melhorias.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) CONCORDO com a avaliação.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>( ) NÃO CONCORDO com a avaliação e solicitarei ao avaliador pedido de reconsideração devidamente justificado, no prazo de até cinco dias a contar da data de ciência.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Servidor Avaliado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Chefia Imediata</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Testemunha 1 (No caso de recusa de assinatura pelo avaliado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Assinatura Testemunha 2 (No caso de recusa de assinatura pelo avaliado)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3"><strong>ANEXO VIII -</strong>FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - GDAIE</td></tr>
+<tr><td colspan="3">Ciclo de avaliação:</td></tr>
+<tr><td colspan="2">Nome:</td><td>SIAPE:</td></tr>
+<tr><td colspan="2">Cargo Efetivo:</td><td>Cargo ou Função Comissionada (CCE/FCE):</td></tr>
+<tr><td colspan="2">e-mail:</td><td>Telefone:</td></tr>
+<tr><td colspan="2">Unidade de Avaliação:</td><td>Sigra da UA:</td></tr>
+<tr><td colspan="3">Unidade de Lotação:</td></tr>
+<tr><td colspan="3">GRAU DE AFERIÇÃO</td></tr>
+<tr><td>0-2</td><td></td><td></td></tr>
+<tr><td>3-4</td><td></td><td></td></tr>
+<tr><td>5-6</td><td></td><td></td></tr>
+<tr><td>7-8</td><td></td><td></td></tr>
+<tr><td>9-10</td><td></td><td></td></tr>
+<tr><td colspan="3">AVALIAÇÃO</td></tr>
+<tr><td>FATORES</td><td>Autoavaliação (a)</td><td>Avaliação da Chefia (b)</td></tr>
+<tr><td></td><td>NOTA (0 a 10)</td><td>NOTA (0 a 10)</td></tr>
+<tr><td>1 - Capacidade técnica: demonstra conhecimentos técnicos e habilidades profissionais compatíveis com as tarefas desempenhadas nos processos inerentes às rotinas de trabalho do seu campo de atuação, aplica oportunamente o conhecimento adquirido para melhoria do desempenho pessoal e da equipe.</td><td></td><td></td></tr>
+<tr><td>2 - Trabalho em equipe: capacidade de colocar-se à disposição da equipe de trabalho, proativamente, de respeitar a diversidade de conhecimentos e valores, talentos e personalidades, de preservar os relacionamentos e a abertura aos debates e a capacidade de agregação. Cooperação técnica e operacional com a equipe, atenção, cortesia e compromisso com as demandas, visando à harmonia e ao melhor desempenho da equipe, inclusive nas situações conflitantes.</td><td></td><td></td></tr>
+<tr><td>3 - Comprometimento com o trabalho: capacidade de envolvimento com as atividades pelas quais é responsável, cumprindo suas atribuições com zelo e dentro do prazo determinado, tem foco no resultado final, tem predisposição para ação e para o esforço em prol da instituição.</td><td></td><td></td></tr>
+<tr><td>4 - Cumprimento das normas de procedimentos e de conduta: conhece e cumpre as normas gerais da estrutura e funcionamento do órgão e da Administração Pública, bem como os regulamentos vigentes na área de atuação, demonstra postura orientada por princípios e regras de senso comum, observando o padrão de conduta ética.</td><td></td><td></td></tr>
+<tr><td>NOTA FINAL DA AVALIAÇÃO DE DESEMPENHO</td><td colspan="2"></td></tr>
+<tr><td>=[(MÉDIA(A)*27,5%)+(MÉDIA(B)*72,5%)]*4</td><td colspan="2"></td></tr>
+<tr><td colspan="3">Observações: Pontos positivos e negativos, sugestões de melhorias.</td></tr>
+<tr><td colspan="3">( ) CONCORDO com a avaliação.</td></tr>
+<tr><td colspan="3">( ) NÃO CONCORDO com a avaliação e solicitarei ao avaliador pedido de reconsideração devidamente justificado, no prazo de até cinco dias a contar da data de ciência.</td></tr>
+<tr><td colspan="3">Assinatura Servidor Avaliado</td></tr>
+<tr><td colspan="3">Assinatura Chefia Imediata</td></tr>
+<tr><td colspan="3">Assinatura Testemunha 1 (No caso de recusa de assinatura pelo avaliado)</td></tr>
+<tr><td colspan="3">Assinatura Testemunha 2 (No caso de recusa de assinatura pelo avaliado)</td></tr>
+</table>

@@ -29,7 +29,13 @@ Autorizar, com as ressalvas estipuladas, a preparação do Programa, nos seguint
 
 3\. Garantidor: República Federativa do Brasil
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>4. Entidade Financiadora:</strong>Agência Francesa de Desenvolvimento - AFD e Banco Internacional para Reconstrução e Desenvolvimento</p><p>(BIRD)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>5. Valor do Empréstimo:</strong>até EUR 51.840.000,00 - Agência Francesa de Desenvolvimento - AFD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até EUR 77.760.000,00 - Banco Internacional para Reconstrução e Desenvolvimento - BIRD</p></td>     </tr>    </tbody>   </table>
+**4. Entidade Financiadora:**Agência Francesa de Desenvolvimento - AFD e Banco Internacional para Reconstrução e Desenvolvimento
+
+(BIRD)
+
+**5. Valor do Empréstimo:**até EUR 51.840.000,00 - Agência Francesa de Desenvolvimento - AFD
+
+até EUR 77.760.000,00 - Banco Internacional para Reconstrução e Desenvolvimento - BIRD
 
 6\. Valor da Contrapartida: no mínimo 20% do total do Programa a ser contratado com cada Entidade Financiadora
 

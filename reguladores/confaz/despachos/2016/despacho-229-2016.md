@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Pontifícia Universidade Católica do Rio Grande do Sul – PRS.
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DREAM TECNOLOGIA LTDA </p> </td> <td> <p>73.759.417/0001-06</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0312016,</p> <p>nome: COMMERCE DREAM versão: 11, código MD-5: ff494bba8cf5328a12d2688515cab4e9 *Commerce_FC</p> </td> </tr><tr><td> <p>GD INFORMATICA LTDA</p> </td> <td> <p>02.301.388/0001-96</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número PRS0292016,</p> <p>nome: PAF GD versão: 3.65  </p> <p>códigoMD-5: 84743c48816fd5b217b72818687c20ad *PAF.</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DREAM TECNOLOGIA LTDA | 73.759.417/0001-06 | Laudo de Análise Funcional de PAF-ECF número: PRS0312016,<br>nome: COMMERCE DREAM versão: 11, código MD-5: ff494bba8cf5328a12d2688515cab4e9 \*Commerce\_FC |
+| GD INFORMATICA LTDA | 02.301.388/0001-96 | Laudo de Análise Funcional de PAF-ECF número PRS0292016,<br>nome: PAF GD versão: 3.65<br>códigoMD-5: 84743c48816fd5b217b72818687c20ad \*PAF. |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

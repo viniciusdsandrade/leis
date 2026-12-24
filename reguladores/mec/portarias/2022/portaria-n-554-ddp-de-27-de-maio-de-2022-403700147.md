@@ -27,6 +27,9 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Nádia Cristina de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Virgilio Gavicho Uarrota</p></td>      <td rowspan="1" colspan="1"><p>7,88</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Nádia Cristina de Oliveira | 8,88 |
+| 2º | Virgilio Gavicho Uarrota | 7,88 |
 
 ELIETE WARQUEN BAHIA COSTA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47710/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47710/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47710"
-sha256_texto: "791e4fe72d4563b5cb3547b13ceb08dbe88d96716bf9ed25d2f0758a948d6bc5"
+sha256_texto: "19059bc57981475015b7c8bf3be2d799154ec70d67995df6d661cbbfce1d315f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOI nº 76, de 8 de novembro de 2013
@@ -37,4 +37,6 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p> CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>72.565.765/0001-80</p>    </td>    <td>    <p>RAIZOV    ICEVDK</p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2208.90.00    Ex 02</p>    </td>    <td>    <p>E</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 72.565.765/0001-80 | RAIZOV ICEVDK | De 181ml até 375ml | 2208.90.00 Ex 02 | E |

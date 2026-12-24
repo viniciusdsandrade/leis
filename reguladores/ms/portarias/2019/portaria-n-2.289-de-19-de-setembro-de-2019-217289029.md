@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>410765</p></td><td><p>PR</p></td><td><p>FAZENDA RIO GRANDE</p></td><td><p>7535643</p></td><td><p>MUNICIPAL</p></td><td><p>73034</p></td><td><p>V</p></td><td><p>82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V</p></td><td><p>R$ 1.500.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 410765 | PR | FAZENDA RIO GRANDE | 7535643 | MUNICIPAL | 73034 | V | 82.02 - QUALIFICAÇÃO UPA 24H NOVA OPÇAO V | R$ 1.500.000,00 |

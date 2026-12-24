@@ -61,11 +61,20 @@ Não são indicadas para o cultivo:
 
 3\. TABELA DE PERÍODOS DE SEMEADURA
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>1</p></td><td><p>2</p></td><td><p>3</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>7</p></td><td><p>8</p></td><td><p>9</p></td><td><p>10</p></td><td><p>11</p></td><td><p>12</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>28</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td></tr><tr><td><p>Meses</p></td><td><p>Janeiro</p></td><td><p>Fevereiro</p></td><td><p>Março</p></td><td><p>Abril</p></td></tr></table>
+| Períodos | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>28 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 |
+| Meses | Janeiro | Fevereiro | Março | Abril |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>13</p></td><td><p>14</p></td><td><p>15</p></td><td><p>16</p></td><td><p>17</p></td><td><p>18</p></td><td><p>19</p></td><td><p>20</p></td><td><p>21</p></td><td><p>22</p></td><td><p>23</p></td><td><p>24</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Maio</p></td><td><p>Junho</p></td><td><p>Julho</p></td><td><p>Agosto</p></td></tr></table>
+| Períodos | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Maio | Junho | Julho | Agosto |  |  |  |  |  |  |  |  |
 
-<table><tr></tr><tr><td><p>Períodos</p></td><td><p>25</p></td><td><p>26</p></td><td><p>27</p></td><td><p>28</p></td><td><p>29</p></td><td><p>30</p></td><td><p>31</p></td><td><p>32</p></td><td><p>33</p></td><td><p>34</p></td><td><p>35</p></td><td><p>36</p></td></tr><tr><td><p>Datas</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>30</p></td><td><p>1º</p><p>a</p><p>10</p></td><td><p>11</p><p>a</p><p>20</p></td><td><p>21</p><p>a</p><p>31</p></td></tr><tr><td><p>Meses</p></td><td><p>Setembro</p></td><td><p>Outubro</p></td><td><p>Novembro</p></td><td><p>Dezembro</p></td></tr></table>
+| Períodos | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Datas | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>30 | 1º<br>a<br>10 | 11<br>a<br>20 | 21<br>a<br>31 |
+| Meses | Setembro | Outubro | Novembro | Dezembro |  |  |  |  |  |  |  |  |
 
 4\. CULTIVARES INDICADAS
 
@@ -103,18 +112,1779 @@ Notas:
 
 5\. RELAÇÃO DOS MUNICÍPIOS APTOS AO CULTIVO E PERÍODOS INDICADOS PARA SEMEADURA
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I</p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Adamantina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Adolfo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aguaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas da Prata</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Águas de Lindóia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas de Santa Bárbara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas de São Pedro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Agudos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alambari</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alfredo Marcondes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Altair</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Altinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alto Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alumínio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvares Florence</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvares Machado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvaro de Carvalho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alvinlândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Americana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Américo Brasiliense</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Américo de Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Amparo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Analândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Andradina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Angatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Anhembi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Anhumas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aparecida</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aparecida d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Apiaí</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Araçariguama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araçatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araçoiaba da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aramina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arandu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arapeí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araraquara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arco-Íris</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arealva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Areias</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Areiópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ariranha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Artur Nogueira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arujá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aspásia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Assis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Atibaia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Auriflama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avanhandava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avaré</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bady Bassitt</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Balbinos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bálsamo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bananal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barão de Antonina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barbosa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bariri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barra Bonita</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barra do Chapéu</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Barra do Turvo</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Barretos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barrinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barueri</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Bastos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Batatais</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bauru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bebedouro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bento de Abreu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bernardino de Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bertioga</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Bilac</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Birigui</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boa Esperança do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bocaina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bofete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boituva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bom Jesus dos Perdões</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bom Sucesso de Itararé</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Borá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boracéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Borborema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Borebi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Botucatu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bragança Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Braúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brejo Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brodowski</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brotas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buritama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buritizal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cabrália Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cabreúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caçapava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cachoeira Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caconde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cafelândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caiabu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caiuá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cajati</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Cajobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cajuru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campina do Monte Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campinas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campo Limpo Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campos Novos Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cananéia</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Canas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cândido Mota</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cândido Rodrigues</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Canitar</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capão Bonito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capela do Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capivari</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cardoso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Casa Branca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cássia dos Coqueiros</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Castilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Catanduva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Catiguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cedral</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cerqueira César</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cerquilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cesário Lange</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Charqueada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Chavantes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Clementina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Colina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Colômbia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Conchal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Conchas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cordeirópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Coroados</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Coronel Macedo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Corumbataí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cosmópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cosmorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cravinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cristais Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cruzália</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cruzeiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cunha</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Descalvado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dirce Reis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Divinolândia</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Dobrada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dois Córregos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dolcinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dourado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dracena</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Duartina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dumont</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Echaporã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Eldorado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Elias Fausto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Elisiário</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Embaúba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Emilianópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Engenheiro Coelho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Espírito Santo do Pinhal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Espírito Santo do Turvo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estiva Gerbi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estrela d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estrela do Norte</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Euclides da Cunha Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fartura</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernando Prestes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernandópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Flora Rica</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Floreal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Flórida Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Florínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Franca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gabriel Monteiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gália</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Garça</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gastão Vidigal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gavião Peixoto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>General Salgado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Getulina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Glicério</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaiçara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaimbê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaíra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guapiaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guapiara</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Guará</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaraçaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaraci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guarani d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guarantã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guararapes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guararema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaratinguetá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guareí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guariba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guatapará</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guzolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Herculândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Holambra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Hortolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iacanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iacri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iaras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibaté</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibirá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibirarema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO GRUPO I |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Adamantina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Adolfo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aguaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas da Prata | 28 a 34 | 28 a 34 | 28 a 34 |
+| Águas de Lindóia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas de Santa Bárbara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas de São Pedro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Agudos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alambari | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alfredo Marcondes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Altair | 28 a 36 | 28 a 36 | 28 a 36 |
+| Altinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alto Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alumínio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvares Florence | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvares Machado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvaro de Carvalho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alvinlândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Americana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Américo Brasiliense | 28 a 36 | 28 a 36 | 28 a 36 |
+| Américo de Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Amparo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Analândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Andradina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Angatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Anhembi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Anhumas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aparecida | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aparecida d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Apiaí | 28 a 34 | 28 a 34 | 28 a 34 |
+| Araçariguama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araçatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araçoiaba da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aramina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arandu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arapeí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araraquara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arco-Íris | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arealva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Areias | 28 a 36 | 28 a 36 | 28 a 36 |
+| Areiópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ariranha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Artur Nogueira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arujá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aspásia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Assis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Atibaia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Auriflama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avanhandava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avaré | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bady Bassitt | 28 a 36 | 28 a 36 | 28 a 36 |
+| Balbinos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bálsamo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bananal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barão de Antonina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barbosa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bariri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barra Bonita | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barra do Chapéu | 28 a 34 | 28 a 34 | 28 a 34 |
+| Barra do Turvo | 28 a 34 | 28 a 34 | 28 a 34 |
+| Barretos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barrinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barueri | 28 a 35 | 28 a 35 | 28 a 35 |
+| Bastos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Batatais | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bauru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bebedouro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bento de Abreu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bernardino de Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bertioga | 28 a 35 | 28 a 35 | 28 a 35 |
+| Bilac | 28 a 36 | 28 a 36 | 28 a 36 |
+| Birigui | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boa Esperança do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bocaina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bofete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boituva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bom Jesus dos Perdões | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bom Sucesso de Itararé | 28 a 34 | 28 a 34 | 28 a 34 |
+| Borá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boracéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Borborema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Borebi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Botucatu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bragança Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Braúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brejo Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brodowski | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brotas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buritama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buritizal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cabrália Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cabreúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caçapava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cachoeira Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caconde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cafelândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caiabu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caiuá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cajati | 28 a 35 | 28 a 35 | 28 a 35 |
+| Cajobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cajuru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campina do Monte Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campinas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campo Limpo Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campos Novos Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cananéia | 28 a 35 | 28 a 35 | 28 a 35 |
+| Canas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cândido Mota | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cândido Rodrigues | 28 a 36 | 28 a 36 | 28 a 36 |
+| Canitar | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capão Bonito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capela do Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capivari | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cardoso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Casa Branca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cássia dos Coqueiros | 28 a 36 | 28 a 36 | 28 a 36 |
+| Castilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Catanduva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Catiguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cedral | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cerqueira César | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cerquilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cesário Lange | 28 a 36 | 28 a 36 | 28 a 36 |
+| Charqueada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Chavantes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Clementina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Colina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Colômbia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Conchal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Conchas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cordeirópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Coroados | 28 a 36 | 28 a 36 | 28 a 36 |
+| Coronel Macedo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Corumbataí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cosmópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cosmorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cravinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cristais Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cruzália | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cruzeiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cunha | 28 a 34 | 28 a 34 | 28 a 34 |
+| Descalvado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dirce Reis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Divinolândia | 28 a 34 | 28 a 34 | 28 a 34 |
+| Dobrada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dois Córregos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dolcinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dourado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dracena | 28 a 36 | 28 a 36 | 28 a 36 |
+| Duartina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dumont | 28 a 36 | 28 a 36 | 28 a 36 |
+| Echaporã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Eldorado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Elias Fausto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Elisiário | 28 a 36 | 28 a 36 | 28 a 36 |
+| Embaúba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Emilianópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Engenheiro Coelho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Espírito Santo do Pinhal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Espírito Santo do Turvo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estiva Gerbi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estrela d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estrela do Norte | 28 a 36 | 28 a 36 | 28 a 36 |
+| Euclides da Cunha Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fartura | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernando Prestes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernandópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Flora Rica | 28 a 36 | 28 a 36 | 28 a 36 |
+| Floreal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Flórida Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Florínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Franca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gabriel Monteiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gália | 28 a 36 | 28 a 36 | 28 a 36 |
+| Garça | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gastão Vidigal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gavião Peixoto | 28 a 36 | 28 a 36 | 28 a 36 |
+| General Salgado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Getulina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Glicério | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaiçara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaimbê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaíra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guapiaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guapiara | 28 a 34 | 28 a 34 | 28 a 34 |
+| Guará | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaraçaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaraci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guarani d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guarantã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guararapes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guararema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaratinguetá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guareí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guariba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guatapará | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guzolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Herculândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Holambra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Hortolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iacanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iacri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iaras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibaté | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibirá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibirarema | 28 a 36 | 28 a 36 | 28 a 36 |
 
-<table><tr><td><p>Ibitinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Icém</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iepê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igaraçu do Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igarapava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igaratá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iguape</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ilha Comprida</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ilha Solteira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indaiatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indiana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indiaporã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Inúbia Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipaussu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iperó</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipeúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipiguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iporanga</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ipuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iracemápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Irapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Irapuru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaberá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itajobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaóca</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Itapetininga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapeva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapirapuã Paulista</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Itápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapura</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itararé</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itatiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itatinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itirapina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itirapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itupeva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ituverava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaborandi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaboticabal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jacareí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jacupiranga</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Jaguariúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jales</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jambeiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jardinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jarinu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaú</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jeriquara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>João Ramalho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>José Bonifácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Júlio Mesquita</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jumirim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jundiaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Junqueirópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lagoinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Laranjal Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lavínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lavrinhas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Leme</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lençóis Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Limeira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lindóia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lins</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lorena</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lourdes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Louveira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lucélia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lucianópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Luís Antônio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Luiziânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lupércio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lutécia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macaubal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macedônia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Magda</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mairinque</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Manduri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marabá Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Maracaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marapoama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mariápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marília</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Martinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Matão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mendonça</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Meridiano</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mesópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Miguelópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mineiros do Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mira Estrela</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirandópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirante do Paranapanema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirassol</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirassolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mococa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mogi Guaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Moji Mirim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mombuca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monções</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Alegre do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Aprazível</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Azul Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Castelo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Mor</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monteiro Lobato</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Morro Agudo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Morungaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Motuca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Murutinga do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nantes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Narandiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Natividade da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Neves Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nhandeara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nipoã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Aliança</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Campina</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Nova Canaã Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Castilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Europa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Granada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Guataporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Independência</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Luzitânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Odessa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Novais</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Novo Horizonte</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nuporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ocauçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Óleo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Olímpia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Onda Verde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Oriente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Orindiúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Orlândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Oscar Bressane</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Osvaldo Cruz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ourinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ouro Verde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ouroeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pacaembu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palestina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmares Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmeira d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmital</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Panorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paraguaçu Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paraíso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paranapanema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paranapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Parapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pardinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pariquera-Açu</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Parisi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Patrocínio Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulicéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulistânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulo de Faria</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pederneiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedranópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedregulho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedreira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedrinhas Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Penápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pereira Barreto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pereiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piacatu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piedade</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pilar do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pindamonhangaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pindorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pinhalzinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piquerobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piquete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piracicaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piraju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirajuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirangi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirapora do Bom Jesus</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirapozinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirassununga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piratininga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pitangueiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Planalto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Platina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Poloni</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pompéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pongaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontalinda</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontes Gestal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Populina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porangaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porto Feliz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porto Ferreira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Potim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Potirendaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pracinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pradópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pratânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Alves</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Bernardes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Epitácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Prudente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Venceslau</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Promissão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quadra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quatá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Queiroz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Queluz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quintana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rafard</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rancharia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Redenção da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Regente Feijó</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Reginópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Registro</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Restinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeira</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ribeirão Bonito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão Branco</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ribeirão Corrente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão dos Índios</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão Grande</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ribeirão Pires</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ribeirão Preto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rifaina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rincão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rio Claro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rio das Pedras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Riolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Riversul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rosana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Roseira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rubiácea</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rubinéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sabino</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sagres</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sales</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sales Oliveira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salmourão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Saltinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto de Pirapora</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto Grande</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sandovalina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Adélia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Albertina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Bárbara d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Branca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Clara d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz da Conceição</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz da Esperança</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz das Palmeiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz do Rio Pardo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Ernestina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Fé do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Gertrudes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Isabel</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Lúcia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Maria da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Mercedes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rita d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rita do Passa Quatro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rosa de Viterbo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Salete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santana da Ponte Pensa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Anastácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio da Alegria</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio de Posse</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio do Aracanguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio do Jardim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Expedito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santópolis do Aguapeí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Carlos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Francisco</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João da Boa Vista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João das Duas Pontes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João de Iracema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João do Pau d`Alho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Joaquim da Barra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José da Bela Vista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Barreiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Rio Pardo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Rio Preto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| Ibitinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| --- | --- | --- | --- |
+| Icém | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iepê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igaraçu do Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igarapava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igaratá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iguape | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ilha Comprida | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ilha Solteira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Indaiatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Indiana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Indiaporã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Inúbia Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipaussu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iperó | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipeúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipiguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iporanga | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ipuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iracemápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Irapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Irapuru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaberá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itajobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaóca | 28 a 35 | 28 a 35 | 28 a 35 |
+| Itapetininga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapeva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapirapuã Paulista | 28 a 34 | 28 a 34 | 28 a 34 |
+| Itápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapura | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itararé | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itatiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itatinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itirapina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itirapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itupeva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ituverava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaborandi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaboticabal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jacareí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jacupiranga | 28 a 35 | 28 a 35 | 28 a 35 |
+| Jaguariúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jales | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jambeiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jardinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jarinu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaú | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jeriquara | 28 a 36 | 28 a 36 | 28 a 36 |
+| João Ramalho | 28 a 36 | 28 a 36 | 28 a 36 |
+| José Bonifácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Júlio Mesquita | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jumirim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jundiaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Junqueirópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lagoinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Laranjal Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lavínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lavrinhas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Leme | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lençóis Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Limeira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lindóia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lins | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lorena | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lourdes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Louveira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lucélia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lucianópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Luís Antônio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Luiziânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lupércio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lutécia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macaubal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macedônia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Magda | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mairinque | 28 a 36 | 28 a 36 | 28 a 36 |
+| Manduri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marabá Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Maracaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marapoama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mariápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marília | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Martinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Matão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mendonça | 28 a 36 | 28 a 36 | 28 a 36 |
+| Meridiano | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mesópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Miguelópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mineiros do Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mira Estrela | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirandópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirante do Paranapanema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirassol | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirassolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mococa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mogi Guaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Moji Mirim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mombuca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monções | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Alegre do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Aprazível | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Azul Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Castelo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Mor | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monteiro Lobato | 28 a 36 | 28 a 36 | 28 a 36 |
+| Morro Agudo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Morungaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Motuca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Murutinga do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nantes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Narandiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Natividade da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Neves Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nhandeara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nipoã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Aliança | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Campina | 28 a 34 | 28 a 34 | 28 a 34 |
+| Nova Canaã Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Castilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Europa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Granada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Guataporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Independência | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Luzitânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Odessa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Novais | 28 a 36 | 28 a 36 | 28 a 36 |
+| Novo Horizonte | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nuporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ocauçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Óleo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Olímpia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Onda Verde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Oriente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Orindiúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Orlândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Oscar Bressane | 28 a 36 | 28 a 36 | 28 a 36 |
+| Osvaldo Cruz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ourinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ouro Verde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ouroeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pacaembu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palestina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmares Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmeira d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmital | 28 a 36 | 28 a 36 | 28 a 36 |
+| Panorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paraguaçu Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paraíso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paranapanema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paranapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Parapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pardinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pariquera-Açu | 28 a 35 | 28 a 35 | 28 a 35 |
+| Parisi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Patrocínio Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulicéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulistânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulo de Faria | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pederneiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedranópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedregulho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedreira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedrinhas Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Penápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pereira Barreto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pereiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piacatu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piedade | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pilar do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pindamonhangaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pindorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pinhalzinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piquerobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piquete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piracicaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piraju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirajuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirangi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirapora do Bom Jesus | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirapozinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirassununga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piratininga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pitangueiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Planalto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Platina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Poloni | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pompéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pongaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontalinda | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontes Gestal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Populina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porangaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porto Feliz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porto Ferreira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Potim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Potirendaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pracinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pradópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pratânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Alves | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Bernardes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Epitácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Prudente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Venceslau | 28 a 36 | 28 a 36 | 28 a 36 |
+| Promissão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quadra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quatá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Queiroz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Queluz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quintana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rafard | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rancharia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Redenção da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Regente Feijó | 28 a 36 | 28 a 36 | 28 a 36 |
+| Reginópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Registro | 28 a 35 | 28 a 35 | 28 a 35 |
+| Restinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeira | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ribeirão Bonito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão Branco | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ribeirão Corrente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão dos Índios | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão Grande | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ribeirão Pires | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ribeirão Preto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rifaina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rincão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rio Claro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rio das Pedras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Riolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Riversul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rosana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Roseira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rubiácea | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rubinéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sabino | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sagres | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sales | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sales Oliveira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salmourão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Saltinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto de Pirapora | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto Grande | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sandovalina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Adélia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Albertina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Bárbara d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Branca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Clara d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz da Conceição | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz da Esperança | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz das Palmeiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz do Rio Pardo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Ernestina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Fé do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Gertrudes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Isabel | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Lúcia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Maria da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Mercedes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rita d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rita do Passa Quatro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rosa de Viterbo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Salete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santana da Ponte Pensa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Anastácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio da Alegria | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio de Posse | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio do Aracanguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio do Jardim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Expedito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santópolis do Aguapeí | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Carlos | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Francisco | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João da Boa Vista | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João das Duas Pontes | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João de Iracema | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João do Pau d\`Alho | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Joaquim da Barra | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José da Bela Vista | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Barreiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Rio Pardo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Rio Preto | 28 a 36 | 28 a 36 | 28 a 36 |
 
-<table><tr><td><p>São José dos Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Luís do Paraitinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Manuel</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Miguel Arcanjo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Pedro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Pedro do Turvo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Roque</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Sebastião da Grama</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>São Simão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sarapuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sarutaiá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sebastianópolis do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serra Azul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serra Negra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serrana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sertãozinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sete Barras</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Severínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Silveiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Socorro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sorocaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sud Mennucci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sumaré</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Suzanápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tabapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tabatinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taciba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taguaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taiaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taiúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tambaú</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tanabi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tapiratiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquaral</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquaritinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquarituba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquarivaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tarabai</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tarumã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tatuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taubaté</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tejupá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Teodoro Sampaio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Terra Roxa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Timburi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Torre de Pedra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Torrinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Trabiju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tremembé</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Três Fronteiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tuiuti</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tupã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tupi Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Turiúba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Turmalina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ubarana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ubirajara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Uchoa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>União Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Urânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Uru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Urupês</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valentim Gentil</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valparaíso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vargem Grande do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Várzea Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vera Cruz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vinhedo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Viradouro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vista Alegre do Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vitória Brasil</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Votorantim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Votuporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Zacarias</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| São José dos Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| --- | --- | --- | --- |
+| São Luís do Paraitinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Manuel | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Miguel Arcanjo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Pedro | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Pedro do Turvo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Roque | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Sebastião da Grama | 28 a 34 | 28 a 34 | 28 a 34 |
+| São Simão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sarapuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sarutaiá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sebastianópolis do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serra Azul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serra Negra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serrana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sertãozinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sete Barras | 28 a 35 | 28 a 35 | 28 a 35 |
+| Severínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Silveiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Socorro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sorocaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sud Mennucci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sumaré | 28 a 36 | 28 a 36 | 28 a 36 |
+| Suzanápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tabapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tabatinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taciba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taguaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taiaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taiúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tambaú | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tanabi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tapiratiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquaral | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquaritinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquarituba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquarivaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tarabai | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tarumã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tatuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taubaté | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tejupá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Teodoro Sampaio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Terra Roxa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Timburi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Torre de Pedra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Torrinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Trabiju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tremembé | 28 a 36 | 28 a 36 | 28 a 36 |
+| Três Fronteiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tuiuti | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tupã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tupi Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Turiúba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Turmalina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ubarana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ubirajara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Uchoa | 28 a 36 | 28 a 36 | 28 a 36 |
+| União Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Urânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Uru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Urupês | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valentim Gentil | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valparaíso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vargem Grande do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Várzea Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vera Cruz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vinhedo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Viradouro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vista Alegre do Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vitória Brasil | 28 a 36 | 28 a 36 | 28 a 36 |
+| Votorantim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Votuporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Zacarias | 28 a 36 | 28 a 36 | 28 a 36 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO<strong>GRUPO II</strong></p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Adamantina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Adolfo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aguaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas da Prata</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Águas de Lindóia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas de Santa Bárbara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas de São Pedro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Agudos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alambari</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alfredo Marcondes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Altair</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Altinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alto Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alumínio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvares Florence</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvares Machado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvaro de Carvalho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alvinlândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Americana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Américo Brasiliense</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Américo de Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Amparo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Analândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Andradina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Angatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Anhembi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Anhumas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aparecida</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aparecida d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Apiaí</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Araçariguama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araçatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araçoiaba da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aramina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arandu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arapeí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araraquara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arco-Íris</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arealva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Areias</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Areiópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ariranha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Artur Nogueira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arujá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aspásia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Assis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Atibaia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Auriflama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avanhandava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avaré</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bady Bassitt</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Balbinos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bálsamo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bananal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barão de Antonina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barbosa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bariri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barra Bonita</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barra do Chapéu</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Barra do Turvo</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Barretos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barrinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barueri</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Bastos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Batatais</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bauru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bebedouro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bento de Abreu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bernardino de Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bertioga</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Bilac</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Birigui</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boa Esperança do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bocaina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bofete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boituva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bom Jesus dos Perdões</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bom Sucesso de Itararé</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Borá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boracéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Borborema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Borebi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Botucatu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bragança Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Braúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brejo Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brodowski</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brotas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buritama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buritizal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cabrália Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cabreúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caçapava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cachoeira Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caconde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cafelândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caiabu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caiuá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cajati</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Cajobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cajuru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campina do Monte Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campinas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campo Limpo Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campos Novos Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cananéia</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Canas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cândido Mota</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cândido Rodrigues</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Canitar</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capão Bonito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capela do Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capivari</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cardoso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Casa Branca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cássia dos Coqueiros</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Castilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Catanduva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Catiguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cedral</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cerqueira César</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cerquilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cesário Lange</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Charqueada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Chavantes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Clementina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Colina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Colômbia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Conchal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Conchas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cordeirópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Coroados</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Coronel Macedo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Corumbataí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cosmópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cosmorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cravinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cristais Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cruzália</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cruzeiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cunha</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Descalvado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dirce Reis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Divinolândia</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Dobrada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dois Córregos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dolcinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dourado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dracena</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Duartina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dumont</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Echaporã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Eldorado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Elias Fausto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Elisiário</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Embaúba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Emilianópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Engenheiro Coelho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Espírito Santo do Pinhal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Espírito Santo do Turvo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estiva Gerbi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estrela d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estrela do Norte</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Euclides da Cunha Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fartura</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernando Prestes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernandópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Flora Rica</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Floreal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Flórida Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Florínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Franca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gabriel Monteiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gália</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Garça</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gastão Vidigal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gavião Peixoto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>General Salgado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Getulina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Glicério</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaiçara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaimbê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaíra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guapiaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guapiara</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Guará</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaraçaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaraci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guarani d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guarantã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guararapes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guararema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaratinguetá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guareí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guariba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guatapará</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guzolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Herculândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Holambra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Hortolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iacanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iacri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iaras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibaté</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibirá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibirarema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibitinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Icém</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iepê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igaraçu do Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igarapava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igaratá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iguape</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ilha Comprida</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ilha Solteira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indaiatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO**GRUPO II** |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Adamantina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Adolfo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aguaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas da Prata | 28 a 34 | 28 a 34 | 28 a 34 |
+| Águas de Lindóia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas de Santa Bárbara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas de São Pedro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Agudos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alambari | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alfredo Marcondes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Altair | 28 a 36 | 28 a 36 | 28 a 36 |
+| Altinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alto Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alumínio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvares Florence | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvares Machado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvaro de Carvalho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alvinlândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Americana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Américo Brasiliense | 28 a 36 | 28 a 36 | 28 a 36 |
+| Américo de Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Amparo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Analândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Andradina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Angatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Anhembi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Anhumas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aparecida | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aparecida d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Apiaí | 28 a 34 | 28 a 34 | 28 a 34 |
+| Araçariguama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araçatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araçoiaba da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aramina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arandu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arapeí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araraquara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arco-Íris | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arealva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Areias | 28 a 36 | 28 a 36 | 28 a 36 |
+| Areiópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ariranha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Artur Nogueira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arujá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aspásia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Assis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Atibaia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Auriflama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avanhandava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avaré | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bady Bassitt | 28 a 36 | 28 a 36 | 28 a 36 |
+| Balbinos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bálsamo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bananal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barão de Antonina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barbosa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bariri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barra Bonita | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barra do Chapéu | 28 a 34 | 28 a 34 | 28 a 34 |
+| Barra do Turvo | 28 a 34 | 28 a 34 | 28 a 34 |
+| Barretos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barrinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barueri | 28 a 35 | 28 a 35 | 28 a 35 |
+| Bastos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Batatais | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bauru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bebedouro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bento de Abreu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bernardino de Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bertioga | 28 a 35 | 28 a 35 | 28 a 35 |
+| Bilac | 28 a 36 | 28 a 36 | 28 a 36 |
+| Birigui | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boa Esperança do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bocaina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bofete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boituva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bom Jesus dos Perdões | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bom Sucesso de Itararé | 28 a 34 | 28 a 34 | 28 a 34 |
+| Borá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boracéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Borborema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Borebi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Botucatu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bragança Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Braúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brejo Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brodowski | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brotas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buritama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buritizal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cabrália Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cabreúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caçapava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cachoeira Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caconde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cafelândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caiabu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caiuá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cajati | 28 a 35 | 28 a 35 | 28 a 35 |
+| Cajobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cajuru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campina do Monte Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campinas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campo Limpo Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campos Novos Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cananéia | 28 a 35 | 28 a 35 | 28 a 35 |
+| Canas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cândido Mota | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cândido Rodrigues | 28 a 36 | 28 a 36 | 28 a 36 |
+| Canitar | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capão Bonito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capela do Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capivari | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cardoso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Casa Branca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cássia dos Coqueiros | 28 a 36 | 28 a 36 | 28 a 36 |
+| Castilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Catanduva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Catiguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cedral | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cerqueira César | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cerquilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cesário Lange | 28 a 36 | 28 a 36 | 28 a 36 |
+| Charqueada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Chavantes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Clementina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Colina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Colômbia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Conchal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Conchas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cordeirópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Coroados | 28 a 36 | 28 a 36 | 28 a 36 |
+| Coronel Macedo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Corumbataí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cosmópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cosmorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cravinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cristais Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cruzália | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cruzeiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cunha | 28 a 34 | 28 a 34 | 28 a 34 |
+| Descalvado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dirce Reis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Divinolândia | 28 a 34 | 28 a 34 | 28 a 34 |
+| Dobrada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dois Córregos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dolcinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dourado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dracena | 28 a 36 | 28 a 36 | 28 a 36 |
+| Duartina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dumont | 28 a 36 | 28 a 36 | 28 a 36 |
+| Echaporã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Eldorado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Elias Fausto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Elisiário | 28 a 36 | 28 a 36 | 28 a 36 |
+| Embaúba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Emilianópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Engenheiro Coelho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Espírito Santo do Pinhal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Espírito Santo do Turvo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estiva Gerbi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estrela d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estrela do Norte | 28 a 36 | 28 a 36 | 28 a 36 |
+| Euclides da Cunha Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fartura | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernando Prestes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernandópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Flora Rica | 28 a 36 | 28 a 36 | 28 a 36 |
+| Floreal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Flórida Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Florínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Franca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gabriel Monteiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gália | 28 a 36 | 28 a 36 | 28 a 36 |
+| Garça | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gastão Vidigal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gavião Peixoto | 28 a 36 | 28 a 36 | 28 a 36 |
+| General Salgado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Getulina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Glicério | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaiçara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaimbê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaíra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guapiaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guapiara | 28 a 34 | 28 a 34 | 28 a 34 |
+| Guará | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaraçaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaraci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guarani d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guarantã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guararapes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guararema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaratinguetá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guareí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guariba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guatapará | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guzolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Herculândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Holambra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Hortolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iacanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iacri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iaras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibaté | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibirá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibirarema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibitinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Icém | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iepê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igaraçu do Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igarapava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igaratá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iguape | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ilha Comprida | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ilha Solteira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Indaiatuba | 28 a 36 | 28 a 36 | 28 a 36 |
 
-<table><tr><td><p>Indiana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indiaporã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Inúbia Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipaussu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iperó</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipeúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipiguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iporanga</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ipuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iracemápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Irapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Irapuru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaberá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itajobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaóca</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Itapetininga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapeva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapirapuã Paulista</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Itápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapura</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itararé</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itatiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itatinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itirapina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itirapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itupeva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ituverava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaborandi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaboticabal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jacareí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jacupiranga</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Jaguariúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jales</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jambeiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jardinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jarinu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaú</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jeriquara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>João Ramalho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>José Bonifácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Júlio Mesquita</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jumirim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jundiaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Junqueirópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lagoinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Laranjal Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lavínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lavrinhas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Leme</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lençóis Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Limeira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lindóia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lins</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lorena</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lourdes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Louveira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lucélia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lucianópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Luís Antônio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Luiziânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lupércio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lutécia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macaubal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macedônia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Magda</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mairinque</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Manduri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marabá Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Maracaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marapoama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mariápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marília</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Martinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Matão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mendonça</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Meridiano</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mesópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Miguelópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mineiros do Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mira Estrela</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirandópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirante do Paranapanema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirassol</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirassolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mococa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mogi Guaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Moji Mirim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mombuca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monções</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Alegre do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Aprazível</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Azul Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Castelo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Mor</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monteiro Lobato</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Morro Agudo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Morungaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Motuca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Murutinga do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nantes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Narandiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Natividade da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Neves Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nhandeara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nipoã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Aliança</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Campina</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Nova Canaã Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Castilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Europa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Granada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Guataporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Independência</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Luzitânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Odessa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Novais</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Novo Horizonte</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nuporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ocauçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Óleo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Olímpia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Onda Verde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Oriente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Orindiúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Orlândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Oscar Bressane</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Osvaldo Cruz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ourinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ouro Verde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ouroeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pacaembu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palestina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmares Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmeira d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmital</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Panorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paraguaçu Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paraíso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paranapanema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paranapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Parapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pardinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pariquera-Açu</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Parisi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Patrocínio Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulicéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulistânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulo de Faria</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pederneiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedranópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedregulho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedreira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedrinhas Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Penápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pereira Barreto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pereiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piacatu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piedade</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pilar do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pindamonhangaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pindorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pinhalzinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piquerobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piquete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piracicaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piraju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirajuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirangi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirapora do Bom Jesus</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirapozinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirassununga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piratininga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pitangueiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Planalto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Platina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Poloni</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pompéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pongaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontalinda</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontes Gestal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Populina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porangaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porto Feliz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porto Ferreira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Potim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Potirendaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pracinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pradópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pratânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Alves</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Bernardes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Epitácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Prudente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Venceslau</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Promissão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quadra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quatá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Queiroz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Queluz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quintana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rafard</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rancharia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Redenção da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Regente Feijó</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Reginópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Registro</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Restinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeira</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ribeirão Bonito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão Branco</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ribeirão Corrente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão dos Índios</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão Grande</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ribeirão Pires</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Ribeirão Preto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rifaina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rincão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rio Claro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rio das Pedras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Riolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Riversul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rosana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Roseira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rubiácea</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rubinéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sabino</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sagres</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sales</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sales Oliveira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salmourão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Saltinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto de Pirapora</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto Grande</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sandovalina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Adélia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Albertina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Bárbara d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Branca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Clara d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz da Conceição</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz da Esperança</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz das Palmeiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz do Rio Pardo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Ernestina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Fé do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Gertrudes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Isabel</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Lúcia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Maria da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Mercedes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rita d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rita do Passa Quatro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rosa de Viterbo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Salete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santana da Ponte Pensa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Anastácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio da Alegria</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio de Posse</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio do Aracanguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio do Jardim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Expedito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santópolis do Aguapeí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Carlos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Francisco</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João da Boa Vista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João das Duas Pontes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João de Iracema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João do Pau d`Alho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Joaquim da Barra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José da Bela Vista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Barreiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Rio Pardo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Rio Preto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José dos Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Luís do Paraitinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Manuel</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Miguel Arcanjo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Pedro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Pedro do Turvo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Roque</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Sebastião da Grama</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>São Simão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sarapuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| Indiana | 28 a 36 | 28 a 36 | 28 a 36 |
+| --- | --- | --- | --- |
+| Indiaporã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Inúbia Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipaussu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iperó | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipeúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipiguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iporanga | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ipuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iracemápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Irapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Irapuru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaberá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itajobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaóca | 28 a 35 | 28 a 35 | 28 a 35 |
+| Itapetininga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapeva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapirapuã Paulista | 28 a 34 | 28 a 34 | 28 a 34 |
+| Itápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapura | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itararé | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itatiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itatinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itirapina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itirapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itupeva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ituverava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaborandi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaboticabal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jacareí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jacupiranga | 28 a 35 | 28 a 35 | 28 a 35 |
+| Jaguariúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jales | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jambeiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jardinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jarinu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaú | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jeriquara | 28 a 36 | 28 a 36 | 28 a 36 |
+| João Ramalho | 28 a 36 | 28 a 36 | 28 a 36 |
+| José Bonifácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Júlio Mesquita | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jumirim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jundiaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Junqueirópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lagoinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Laranjal Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lavínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lavrinhas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Leme | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lençóis Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Limeira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lindóia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lins | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lorena | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lourdes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Louveira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lucélia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lucianópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Luís Antônio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Luiziânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lupércio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lutécia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macaubal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macedônia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Magda | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mairinque | 28 a 36 | 28 a 36 | 28 a 36 |
+| Manduri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marabá Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Maracaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marapoama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mariápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marília | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Martinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Matão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mendonça | 28 a 36 | 28 a 36 | 28 a 36 |
+| Meridiano | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mesópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Miguelópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mineiros do Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mira Estrela | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirandópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirante do Paranapanema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirassol | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirassolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mococa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mogi Guaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Moji Mirim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mombuca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monções | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Alegre do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Aprazível | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Azul Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Castelo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Mor | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monteiro Lobato | 28 a 36 | 28 a 36 | 28 a 36 |
+| Morro Agudo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Morungaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Motuca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Murutinga do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nantes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Narandiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Natividade da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Neves Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nhandeara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nipoã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Aliança | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Campina | 28 a 34 | 28 a 34 | 28 a 34 |
+| Nova Canaã Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Castilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Europa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Granada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Guataporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Independência | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Luzitânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Odessa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Novais | 28 a 36 | 28 a 36 | 28 a 36 |
+| Novo Horizonte | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nuporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ocauçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Óleo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Olímpia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Onda Verde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Oriente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Orindiúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Orlândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Oscar Bressane | 28 a 36 | 28 a 36 | 28 a 36 |
+| Osvaldo Cruz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ourinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ouro Verde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ouroeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pacaembu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palestina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmares Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmeira d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmital | 28 a 36 | 28 a 36 | 28 a 36 |
+| Panorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paraguaçu Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paraíso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paranapanema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paranapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Parapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pardinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pariquera-Açu | 28 a 35 | 28 a 35 | 28 a 35 |
+| Parisi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Patrocínio Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulicéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulistânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulo de Faria | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pederneiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedranópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedregulho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedreira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedrinhas Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Penápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pereira Barreto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pereiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piacatu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piedade | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pilar do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pindamonhangaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pindorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pinhalzinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piquerobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piquete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piracicaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piraju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirajuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirangi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirapora do Bom Jesus | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirapozinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirassununga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piratininga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pitangueiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Planalto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Platina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Poloni | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pompéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pongaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontalinda | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontes Gestal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Populina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porangaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porto Feliz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porto Ferreira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Potim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Potirendaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pracinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pradópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pratânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Alves | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Bernardes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Epitácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Prudente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Venceslau | 28 a 36 | 28 a 36 | 28 a 36 |
+| Promissão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quadra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quatá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Queiroz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Queluz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quintana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rafard | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rancharia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Redenção da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Regente Feijó | 28 a 36 | 28 a 36 | 28 a 36 |
+| Reginópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Registro | 28 a 35 | 28 a 35 | 28 a 35 |
+| Restinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeira | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ribeirão Bonito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão Branco | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ribeirão Corrente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão dos Índios | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão Grande | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ribeirão Pires | 28 a 35 | 28 a 35 | 28 a 35 |
+| Ribeirão Preto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rifaina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rincão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rio Claro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rio das Pedras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Riolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Riversul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rosana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Roseira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rubiácea | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rubinéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sabino | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sagres | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sales | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sales Oliveira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salmourão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Saltinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto de Pirapora | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto Grande | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sandovalina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Adélia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Albertina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Bárbara d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Branca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Clara d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz da Conceição | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz da Esperança | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz das Palmeiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz do Rio Pardo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Ernestina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Fé do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Gertrudes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Isabel | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Lúcia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Maria da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Mercedes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rita d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rita do Passa Quatro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rosa de Viterbo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Salete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santana da Ponte Pensa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Anastácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio da Alegria | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio de Posse | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio do Aracanguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio do Jardim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Expedito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santópolis do Aguapeí | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Carlos | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Francisco | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João da Boa Vista | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João das Duas Pontes | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João de Iracema | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João do Pau d\`Alho | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Joaquim da Barra | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José da Bela Vista | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Barreiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Rio Pardo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Rio Preto | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José dos Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Luís do Paraitinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Manuel | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Miguel Arcanjo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Pedro | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Pedro do Turvo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Roque | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Sebastião da Grama | 28 a 34 | 28 a 34 | 28 a 34 |
+| São Simão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sarapuí | 28 a 36 | 28 a 36 | 28 a 36 |
 
-<table><tr><td><p>Sarutaiá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sebastianópolis do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serra Azul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serra Negra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serrana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sertãozinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sete Barras</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td><td><p>28 a 35</p></td></tr><tr><td><p>Severínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Silveiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Socorro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sorocaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sud Mennucci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sumaré</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Suzanápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tabapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tabatinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taciba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taguaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taiaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taiúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tambaú</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tanabi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tapiratiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquaral</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquaritinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquarituba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquarivaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tarabai</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tarumã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tatuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taubaté</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tejupá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Teodoro Sampaio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Terra Roxa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Timburi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Torre de Pedra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Torrinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Trabiju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tremembé</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Três Fronteiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tuiuti</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tupã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tupi Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Turiúba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Turmalina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ubarana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ubirajara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Uchoa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>União Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Urânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Uru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Urupês</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valentim Gentil</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valparaíso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vargem Grande do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Várzea Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vera Cruz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vinhedo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Viradouro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vista Alegre do Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vitória Brasil</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Votorantim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Votuporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Zacarias</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| Sarutaiá | 28 a 36 | 28 a 36 | 28 a 36 |
+| --- | --- | --- | --- |
+| Sebastianópolis do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serra Azul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serra Negra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serrana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sertãozinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sete Barras | 28 a 35 | 28 a 35 | 28 a 35 |
+| Severínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Silveiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Socorro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sorocaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sud Mennucci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sumaré | 28 a 36 | 28 a 36 | 28 a 36 |
+| Suzanápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tabapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tabatinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taciba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taguaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taiaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taiúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tambaú | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tanabi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tapiratiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquaral | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquaritinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquarituba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquarivaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tarabai | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tarumã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tatuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taubaté | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tejupá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Teodoro Sampaio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Terra Roxa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Timburi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Torre de Pedra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Torrinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Trabiju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tremembé | 28 a 36 | 28 a 36 | 28 a 36 |
+| Três Fronteiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tuiuti | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tupã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tupi Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Turiúba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Turmalina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ubarana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ubirajara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Uchoa | 28 a 36 | 28 a 36 | 28 a 36 |
+| União Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Urânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Uru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Urupês | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valentim Gentil | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valparaíso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vargem Grande do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Várzea Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vera Cruz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vinhedo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Viradouro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vista Alegre do Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vitória Brasil | 28 a 36 | 28 a 36 | 28 a 36 |
+| Votorantim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Votuporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Zacarias | 28 a 36 | 28 a 36 | 28 a 36 |
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>PERÍODOS DE SEMEADURA PARA CULTIVARES DO</p><p><strong>GRUPO III</strong></p></td></tr><tr><td></td><td><p>SOLOS TIPO 1</p></td><td><p>SOLOS TIPO 2</p></td><td><p>SOLOS TIPO 3</p></td></tr><tr><td><p>Adamantina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Adolfo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aguaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas da Prata</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Águas de Lindóia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas de Santa Bárbara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Águas de São Pedro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Agudos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alambari</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alfredo Marcondes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Altair</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Altinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alto Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alumínio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvares Florence</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvares Machado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Álvaro de Carvalho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Alvinlândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Americana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Américo Brasiliense</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Américo de Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Amparo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Analândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Andradina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Angatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Anhembi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Anhumas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aparecida</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aparecida d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Apiaí</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Araçariguama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araçatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araçoiaba da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aramina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arandu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arapeí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araraquara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Araras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arco-Íris</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arealva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Areias</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Areiópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ariranha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Artur Nogueira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Arujá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Aspásia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Assis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Atibaia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Auriflama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avanhandava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Avaré</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bady Bassitt</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Balbinos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bálsamo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bananal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barão de Antonina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barbosa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bariri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barra Bonita</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barra do Chapéu</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Barra do Turvo</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Barretos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barrinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Barueri</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Bastos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Batatais</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bauru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bebedouro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bento de Abreu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bernardino de Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bertioga</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Bilac</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Birigui</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boa Esperança do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bocaina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bofete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boituva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bom Jesus dos Perdões</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bom Sucesso de Itararé</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Borá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Boracéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Borborema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Borebi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Botucatu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Bragança Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Braúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brejo Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brodowski</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Brotas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buritama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Buritizal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cabrália Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cabreúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caçapava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cachoeira Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caconde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cafelândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caiabu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Caiuá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cajati</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Cajobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cajuru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campina do Monte Alegre</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campinas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campo Limpo Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Campos Novos Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cananéia</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Canas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cândido Mota</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cândido Rodrigues</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Canitar</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capão Bonito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capela do Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Capivari</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cardoso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Casa Branca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cássia dos Coqueiros</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Castilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Catanduva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Catiguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cedral</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cerqueira César</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cerquilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cesário Lange</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Charqueada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Chavantes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Clementina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Colina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Colômbia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Conchal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Conchas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cordeirópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Coroados</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Coronel Macedo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Corumbataí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cosmópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cosmorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cravinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cristais Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cruzália</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cruzeiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Cunha</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Descalvado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dirce Reis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Divinolândia</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Dobrada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dois Córregos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dolcinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dourado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dracena</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Duartina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Dumont</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Echaporã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Eldorado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Elias Fausto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Elisiário</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Embaúba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Emilianópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Engenheiro Coelho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Espírito Santo do Pinhal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Espírito Santo do Turvo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estiva Gerbi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estrela d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Estrela do Norte</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Euclides da Cunha Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fartura</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernando Prestes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernandópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Fernão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Flora Rica</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Floreal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Flórida Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Florínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Franca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gabriel Monteiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gália</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Garça</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gastão Vidigal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Gavião Peixoto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>General Salgado</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Getulina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Glicério</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaiçara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaimbê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaíra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guapiaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guapiara</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Guará</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaraçaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaraci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guarani d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guarantã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guararapes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guararema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guaratinguetá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guareí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guariba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guatapará</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Guzolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Herculândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Holambra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Hortolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iacanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iacri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iaras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibaté</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibirá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibirarema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ibitinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Icém</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iepê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igaraçu do Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igarapava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Igaratá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iguape</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ilha Comprida</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ilha Solteira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indaiatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indiana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Indiaporã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Inúbia Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipaussu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iperó</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipeúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ipiguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iporanga</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ipuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Iracemápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| MUNICÍPIOS | PERÍODOS DE SEMEADURA PARA CULTIVARES DO<br>**GRUPO III** |  |  |
+| --- | --- | --- | --- |
+|  | SOLOS TIPO 1 | SOLOS TIPO 2 | SOLOS TIPO 3 |
+| Adamantina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Adolfo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aguaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas da Prata | 28 a 33 | 28 a 33 | 28 a 33 |
+| Águas de Lindóia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas de Santa Bárbara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Águas de São Pedro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Agudos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alambari | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alfredo Marcondes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Altair | 28 a 36 | 28 a 36 | 28 a 36 |
+| Altinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alto Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alumínio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvares Florence | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvares Machado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Álvaro de Carvalho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Alvinlândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Americana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Américo Brasiliense | 28 a 36 | 28 a 36 | 28 a 36 |
+| Américo de Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Amparo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Analândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Andradina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Angatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Anhembi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Anhumas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aparecida | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aparecida d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Apiaí | 28 a 33 | 28 a 33 | 28 a 33 |
+| Araçariguama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araçatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araçoiaba da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aramina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arandu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arapeí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araraquara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Araras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arco-Íris | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arealva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Areias | 28 a 36 | 28 a 36 | 28 a 36 |
+| Areiópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ariranha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Artur Nogueira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Arujá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Aspásia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Assis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Atibaia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Auriflama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avanhandava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Avaré | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bady Bassitt | 28 a 36 | 28 a 36 | 28 a 36 |
+| Balbinos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bálsamo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bananal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barão de Antonina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barbosa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bariri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barra Bonita | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barra do Chapéu | 28 a 33 | 28 a 33 | 28 a 33 |
+| Barra do Turvo | 28 a 33 | 28 a 33 | 28 a 33 |
+| Barretos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barrinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Barueri | 28 a 34 | 28 a 34 | 28 a 34 |
+| Bastos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Batatais | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bauru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bebedouro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bento de Abreu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bernardino de Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bertioga | 28 a 34 | 28 a 34 | 28 a 34 |
+| Bilac | 28 a 36 | 28 a 36 | 28 a 36 |
+| Birigui | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boa Esperança do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bocaina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bofete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boituva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bom Jesus dos Perdões | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bom Sucesso de Itararé | 28 a 33 | 28 a 33 | 28 a 33 |
+| Borá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Boracéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Borborema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Borebi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Botucatu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Bragança Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Braúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brejo Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brodowski | 28 a 36 | 28 a 36 | 28 a 36 |
+| Brotas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buritama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Buritizal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cabrália Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cabreúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caçapava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cachoeira Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caconde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cafelândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caiabu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Caiuá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cajati | 28 a 34 | 28 a 34 | 28 a 34 |
+| Cajobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cajuru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campina do Monte Alegre | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campinas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campo Limpo Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Campos Novos Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cananéia | 28 a 34 | 28 a 34 | 28 a 34 |
+| Canas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cândido Mota | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cândido Rodrigues | 28 a 36 | 28 a 36 | 28 a 36 |
+| Canitar | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capão Bonito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capela do Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Capivari | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cardoso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Casa Branca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cássia dos Coqueiros | 28 a 36 | 28 a 36 | 28 a 36 |
+| Castilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Catanduva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Catiguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cedral | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cerqueira César | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cerquilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cesário Lange | 28 a 36 | 28 a 36 | 28 a 36 |
+| Charqueada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Chavantes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Clementina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Colina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Colômbia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Conchal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Conchas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cordeirópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Coroados | 28 a 36 | 28 a 36 | 28 a 36 |
+| Coronel Macedo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Corumbataí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cosmópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cosmorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cravinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cristais Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cruzália | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cruzeiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Cunha | 28 a 33 | 28 a 33 | 28 a 33 |
+| Descalvado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dirce Reis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Divinolândia | 28 a 33 | 28 a 33 | 28 a 33 |
+| Dobrada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dois Córregos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dolcinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dourado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dracena | 28 a 36 | 28 a 36 | 28 a 36 |
+| Duartina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Dumont | 28 a 36 | 28 a 36 | 28 a 36 |
+| Echaporã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Eldorado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Elias Fausto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Elisiário | 28 a 36 | 28 a 36 | 28 a 36 |
+| Embaúba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Emilianópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Engenheiro Coelho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Espírito Santo do Pinhal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Espírito Santo do Turvo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estiva Gerbi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estrela d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Estrela do Norte | 28 a 36 | 28 a 36 | 28 a 36 |
+| Euclides da Cunha Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fartura | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernando Prestes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernandópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Fernão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Flora Rica | 28 a 36 | 28 a 36 | 28 a 36 |
+| Floreal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Flórida Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Florínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Franca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gabriel Monteiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gália | 28 a 36 | 28 a 36 | 28 a 36 |
+| Garça | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gastão Vidigal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Gavião Peixoto | 28 a 36 | 28 a 36 | 28 a 36 |
+| General Salgado | 28 a 36 | 28 a 36 | 28 a 36 |
+| Getulina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Glicério | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaiçara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaimbê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaíra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guapiaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guapiara | 28 a 33 | 28 a 33 | 28 a 33 |
+| Guará | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaraçaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaraci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guarani d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guarantã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guararapes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guararema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guaratinguetá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guareí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guariba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guatapará | 28 a 36 | 28 a 36 | 28 a 36 |
+| Guzolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Herculândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Holambra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Hortolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iacanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iacri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iaras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibaté | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibirá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibirarema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ibitinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Icém | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iepê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igaraçu do Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igarapava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Igaratá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iguape | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ilha Comprida | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ilha Solteira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Indaiatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Indiana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Indiaporã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Inúbia Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipaussu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iperó | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipeúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ipiguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iporanga | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ipuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Iracemápolis | 28 a 36 | 28 a 36 | 28 a 36 |
 
-<table><tr><td><p>Irapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Irapuru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaberá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itajobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaóca</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Itapetininga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapeva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapirapuã Paulista</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Itápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itaporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itapura</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itararé</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itatiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itatinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itirapina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itirapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Itupeva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ituverava</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaborandi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaboticabal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jacareí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jacupiranga</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Jaguariúna</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jales</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jambeiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jardinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jarinu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jaú</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jeriquara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>João Ramalho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>José Bonifácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Júlio Mesquita</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jumirim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Jundiaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Junqueirópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lagoinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Laranjal Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lavínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lavrinhas</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Leme</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lençóis Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Limeira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lindóia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lins</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lorena</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lourdes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Louveira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lucélia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lucianópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Luís Antônio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Luiziânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lupércio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Lutécia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macatuba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macaubal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Macedônia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Magda</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mairinque</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Manduri</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marabá Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Maracaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marapoama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mariápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marília</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Marinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Martinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Matão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mendonça</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Meridiano</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mesópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Miguelópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mineiros do Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mira Estrela</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirandópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirante do Paranapanema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirassol</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mirassolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mococa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mogi Guaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Moji Mirim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Mombuca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monções</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Alegre do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Aprazível</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Azul Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Castelo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monte Mor</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Monteiro Lobato</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Morro Agudo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Morungaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Motuca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Murutinga do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nantes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Narandiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Natividade da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Neves Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nhandeara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nipoã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Aliança</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Campina</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Nova Canaã Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Castilho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Europa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Granada</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Guataporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Independência</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Luzitânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nova Odessa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Novais</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Novo Horizonte</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Nuporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ocauçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Óleo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Olímpia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Onda Verde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Oriente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Orindiúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Orlândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Oscar Bressane</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Osvaldo Cruz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ourinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ouro Verde</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ouroeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pacaembu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palestina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmares Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmeira d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Palmital</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Panorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paraguaçu Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paraíso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paranapanema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paranapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Parapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pardinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pariquera-Açu</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Parisi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Patrocínio Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulicéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulistânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Paulo de Faria</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pederneiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedranópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedregulho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedreira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pedrinhas Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Penápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pereira Barreto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pereiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piacatu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piedade</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pilar do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pindamonhangaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pindorama</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pinhalzinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piquerobi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piquete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piracicaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piraju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirajuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirangi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirapora do Bom Jesus</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirapozinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pirassununga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Piratininga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pitangueiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Planalto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Platina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Poloni</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pompéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pongaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontalinda</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pontes Gestal</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Populina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porangaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porto Feliz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Porto Ferreira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Potim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Potirendaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pracinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pradópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Pratânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Alves</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Bernardes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Epitácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Prudente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Presidente Venceslau</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Promissão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quadra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quatá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Queiroz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Queluz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Quintana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rafard</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rancharia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Redenção da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Regente Feijó</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Reginópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Registro</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Restinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeira</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ribeirão Bonito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão Branco</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Ribeirão Corrente</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão dos Índios</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ribeirão Grande</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>Ribeirão Pires</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Ribeirão Preto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rifaina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rincão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rinópolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rio Claro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rio das Pedras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Riolândia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Riversul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rosana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Roseira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rubiácea</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Rubinéia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sabino</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sagres</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sales</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sales Oliveira</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salmourão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Saltinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto de Pirapora</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Salto Grande</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sandovalina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Adélia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Albertina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Bárbara d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Branca</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Clara d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz da Conceição</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz da Esperança</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz das Palmeiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Cruz do Rio Pardo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Ernestina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Fé do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Gertrudes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Isabel</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Lúcia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Maria da Serra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Mercedes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rita d`Oeste</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rita do Passa Quatro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Rosa de Viterbo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santa Salete</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santana da Ponte Pensa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Anastácio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio da Alegria</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio de Posse</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio do Aracanguá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Antônio do Jardim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santo Expedito</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Santópolis do Aguapeí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Carlos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Francisco</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João da Boa Vista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João das Duas Pontes</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João de Iracema</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São João do Pau d`Alho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Joaquim da Barra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José da Bela Vista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Barreiro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Rio Pardo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José do Rio Preto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São José dos Campos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Luís do Paraitinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Manuel</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Miguel Arcanjo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Pedro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Pedro do Turvo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Roque</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>São Sebastião da Grama</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td><td><p>28 a 33</p></td></tr><tr><td><p>São Simão</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sarapuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sarutaiá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sebastianópolis do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serra Azul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serra Negra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Serrana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sertãozinho</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sete Barras</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td><td><p>28 a 34</p></td></tr><tr><td><p>Severínia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Silveiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Socorro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sorocaba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sud Mennucci</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Sumaré</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Suzanápolis</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tabapuã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tabatinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taciba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taguaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taiaçu</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taiúva</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tambaú</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tanabi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tapiratiba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquaral</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquaritinga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquarituba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taquarivaí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tarabai</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tarumã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tatuí</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Taubaté</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tejupá</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Teodoro Sampaio</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Terra Roxa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tietê</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Timburi</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Torre de Pedra</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Torrinha</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Trabiju</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tremembé</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Três Fronteiras</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tuiuti</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tupã</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Tupi Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Turiúba</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Turmalina</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ubarana</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Ubirajara</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Uchoa</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>União Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Urânia</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Uru</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Urupês</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valentim Gentil</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valinhos</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Valparaíso</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vargem Grande do Sul</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Várzea Paulista</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vera Cruz</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vinhedo</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Viradouro</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vista Alegre do Alto</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Vitória Brasil</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Votorantim</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Votuporanga</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr><tr><td><p>Zacarias</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td><td><p>28 a 36</p></td></tr></table>
+| Irapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| --- | --- | --- | --- |
+| Irapuru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaberá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itajobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaóca | 28 a 34 | 28 a 34 | 28 a 34 |
+| Itapetininga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapeva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapirapuã Paulista | 28 a 33 | 28 a 33 | 28 a 33 |
+| Itápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itaporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itapura | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itararé | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itatiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itatinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itirapina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itirapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Itupeva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ituverava | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaborandi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaboticabal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jacareí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jacupiranga | 28 a 34 | 28 a 34 | 28 a 34 |
+| Jaguariúna | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jales | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jambeiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jardinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jarinu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jaú | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jeriquara | 28 a 36 | 28 a 36 | 28 a 36 |
+| João Ramalho | 28 a 36 | 28 a 36 | 28 a 36 |
+| José Bonifácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Júlio Mesquita | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jumirim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Jundiaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Junqueirópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lagoinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Laranjal Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lavínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lavrinhas | 28 a 36 | 28 a 36 | 28 a 36 |
+| Leme | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lençóis Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Limeira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lindóia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lins | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lorena | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lourdes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Louveira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lucélia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lucianópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Luís Antônio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Luiziânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lupércio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Lutécia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macatuba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macaubal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Macedônia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Magda | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mairinque | 28 a 36 | 28 a 36 | 28 a 36 |
+| Manduri | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marabá Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Maracaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marapoama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mariápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marília | 28 a 36 | 28 a 36 | 28 a 36 |
+| Marinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Martinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Matão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mendonça | 28 a 36 | 28 a 36 | 28 a 36 |
+| Meridiano | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mesópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Miguelópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mineiros do Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mira Estrela | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirandópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirante do Paranapanema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirassol | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mirassolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mococa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mogi Guaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Moji Mirim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Mombuca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monções | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Alegre do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Aprazível | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Azul Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Castelo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monte Mor | 28 a 36 | 28 a 36 | 28 a 36 |
+| Monteiro Lobato | 28 a 36 | 28 a 36 | 28 a 36 |
+| Morro Agudo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Morungaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Motuca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Murutinga do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nantes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Narandiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Natividade da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Neves Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nhandeara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nipoã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Aliança | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Campina | 28 a 33 | 28 a 33 | 28 a 33 |
+| Nova Canaã Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Castilho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Europa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Granada | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Guataporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Independência | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Luzitânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nova Odessa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Novais | 28 a 36 | 28 a 36 | 28 a 36 |
+| Novo Horizonte | 28 a 36 | 28 a 36 | 28 a 36 |
+| Nuporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ocauçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Óleo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Olímpia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Onda Verde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Oriente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Orindiúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Orlândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Oscar Bressane | 28 a 36 | 28 a 36 | 28 a 36 |
+| Osvaldo Cruz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ourinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ouro Verde | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ouroeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pacaembu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palestina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmares Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmeira d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Palmital | 28 a 36 | 28 a 36 | 28 a 36 |
+| Panorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paraguaçu Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paraíso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paranapanema | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paranapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Parapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pardinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pariquera-Açu | 28 a 34 | 28 a 34 | 28 a 34 |
+| Parisi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Patrocínio Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulicéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulistânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Paulo de Faria | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pederneiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedranópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedregulho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedreira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pedrinhas Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Penápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pereira Barreto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pereiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piacatu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piedade | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pilar do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pindamonhangaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pindorama | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pinhalzinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piquerobi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piquete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piracicaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piraju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirajuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirangi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirapora do Bom Jesus | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirapozinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pirassununga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Piratininga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pitangueiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Planalto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Platina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Poloni | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pompéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pongaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontalinda | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pontes Gestal | 28 a 36 | 28 a 36 | 28 a 36 |
+| Populina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porangaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porto Feliz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Porto Ferreira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Potim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Potirendaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pracinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pradópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Pratânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Alves | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Bernardes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Epitácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Prudente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Presidente Venceslau | 28 a 36 | 28 a 36 | 28 a 36 |
+| Promissão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quadra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quatá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Queiroz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Queluz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Quintana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rafard | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rancharia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Redenção da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Regente Feijó | 28 a 36 | 28 a 36 | 28 a 36 |
+| Reginópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Registro | 28 a 34 | 28 a 34 | 28 a 34 |
+| Restinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeira | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ribeirão Bonito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão Branco | 28 a 33 | 28 a 33 | 28 a 33 |
+| Ribeirão Corrente | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão dos Índios | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ribeirão Grande | 28 a 33 | 28 a 33 | 28 a 33 |
+| Ribeirão Pires | 28 a 34 | 28 a 34 | 28 a 34 |
+| Ribeirão Preto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rifaina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rincão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rinópolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rio Claro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rio das Pedras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Riolândia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Riversul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rosana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Roseira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rubiácea | 28 a 36 | 28 a 36 | 28 a 36 |
+| Rubinéia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sabino | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sagres | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sales | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sales Oliveira | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salmourão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Saltinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto de Pirapora | 28 a 36 | 28 a 36 | 28 a 36 |
+| Salto Grande | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sandovalina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Adélia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Albertina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Bárbara d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Branca | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Clara d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz da Conceição | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz da Esperança | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz das Palmeiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Cruz do Rio Pardo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Ernestina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Fé do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Gertrudes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Isabel | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Lúcia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Maria da Serra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Mercedes | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rita d\`Oeste | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rita do Passa Quatro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Rosa de Viterbo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santa Salete | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santana da Ponte Pensa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Anastácio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio da Alegria | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio de Posse | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio do Aracanguá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Antônio do Jardim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santo Expedito | 28 a 36 | 28 a 36 | 28 a 36 |
+| Santópolis do Aguapeí | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Carlos | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Francisco | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João da Boa Vista | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João das Duas Pontes | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João de Iracema | 28 a 36 | 28 a 36 | 28 a 36 |
+| São João do Pau d\`Alho | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Joaquim da Barra | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José da Bela Vista | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Barreiro | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Rio Pardo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José do Rio Preto | 28 a 36 | 28 a 36 | 28 a 36 |
+| São José dos Campos | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Luís do Paraitinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Manuel | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Miguel Arcanjo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Pedro | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Pedro do Turvo | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Roque | 28 a 36 | 28 a 36 | 28 a 36 |
+| São Sebastião da Grama | 28 a 33 | 28 a 33 | 28 a 33 |
+| São Simão | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sarapuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sarutaiá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sebastianópolis do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serra Azul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serra Negra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Serrana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sertãozinho | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sete Barras | 28 a 34 | 28 a 34 | 28 a 34 |
+| Severínia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Silveiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Socorro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sorocaba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sud Mennucci | 28 a 36 | 28 a 36 | 28 a 36 |
+| Sumaré | 28 a 36 | 28 a 36 | 28 a 36 |
+| Suzanápolis | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tabapuã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tabatinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taciba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taguaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taiaçu | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taiúva | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tambaú | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tanabi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tapiratiba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquaral | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquaritinga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquarituba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taquarivaí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tarabai | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tarumã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tatuí | 28 a 36 | 28 a 36 | 28 a 36 |
+| Taubaté | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tejupá | 28 a 36 | 28 a 36 | 28 a 36 |
+| Teodoro Sampaio | 28 a 36 | 28 a 36 | 28 a 36 |
+| Terra Roxa | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tietê | 28 a 36 | 28 a 36 | 28 a 36 |
+| Timburi | 28 a 36 | 28 a 36 | 28 a 36 |
+| Torre de Pedra | 28 a 36 | 28 a 36 | 28 a 36 |
+| Torrinha | 28 a 36 | 28 a 36 | 28 a 36 |
+| Trabiju | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tremembé | 28 a 36 | 28 a 36 | 28 a 36 |
+| Três Fronteiras | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tuiuti | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tupã | 28 a 36 | 28 a 36 | 28 a 36 |
+| Tupi Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Turiúba | 28 a 36 | 28 a 36 | 28 a 36 |
+| Turmalina | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ubarana | 28 a 36 | 28 a 36 | 28 a 36 |
+| Ubirajara | 28 a 36 | 28 a 36 | 28 a 36 |
+| Uchoa | 28 a 36 | 28 a 36 | 28 a 36 |
+| União Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Urânia | 28 a 36 | 28 a 36 | 28 a 36 |
+| Uru | 28 a 36 | 28 a 36 | 28 a 36 |
+| Urupês | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valentim Gentil | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valinhos | 28 a 36 | 28 a 36 | 28 a 36 |
+| Valparaíso | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vargem Grande do Sul | 28 a 36 | 28 a 36 | 28 a 36 |
+| Várzea Paulista | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vera Cruz | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vinhedo | 28 a 36 | 28 a 36 | 28 a 36 |
+| Viradouro | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vista Alegre do Alto | 28 a 36 | 28 a 36 | 28 a 36 |
+| Vitória Brasil | 28 a 36 | 28 a 36 | 28 a 36 |
+| Votorantim | 28 a 36 | 28 a 36 | 28 a 36 |
+| Votuporanga | 28 a 36 | 28 a 36 | 28 a 36 |
+| Zacarias | 28 a 36 | 28 a 36 | 28 a 36 |

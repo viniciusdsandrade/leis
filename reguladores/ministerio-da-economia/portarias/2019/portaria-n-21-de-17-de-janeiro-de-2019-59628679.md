@@ -23,7 +23,19 @@ O PRESIDENTE DO INSTITUTO DE PESQUISA ECONÔMICA APLICADA - IPEA, no uso de suas
 
 **Art. 1º** Tornar público o resultado final da avaliação de desempenho institucional para efeito de cálculo da Gratificação de Desempenho de Atividades Específicas do IPEA - GDAIPEA, instituída pela Lei n° 11.890, de 24 de dezembro de 2008, aos servidores beneficiários desta Gratificação, referente ao percentual de cumprimento das metas globais e intermediárias do ano de 2018:
 
-<table><tr></tr><tr><td><p>METAS DE DESEMPENHO INSTITUCIONAL</p></td><td><p>PERCENTUAL DE CUMPRIMENTO DAS METAS</p></td></tr><tr><td><p>METAS GLOBAIS</p></td><td><p>100,00</p></td></tr><tr><td><p>METAS INTERMEDIÁRIAS (Média)</p></td><td><p>99,10</p></td></tr><tr><td><p>DIEST</p></td><td><p>100,00</p></td></tr><tr><td><p>DIMAC</p></td><td><p>100,00</p></td></tr><tr><td><p>DINTE</p></td><td><p>100,00</p></td></tr><tr><td><p>DIRUR</p></td><td><p>100,00</p></td></tr><tr><td><p>DISET</p></td><td><p>100,00</p></td></tr><tr><td><p>DISOC</p></td><td><p>92,60</p></td></tr><tr><td><p>ASTEC</p></td><td><p>100,00</p></td></tr><tr><td><p>GESTÃO</p></td><td><p>100,00</p></td></tr><tr><td><p>RESULTADO FINAL DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL</p></td><td><p>99,80</p></td></tr></table>
+| METAS DE DESEMPENHO INSTITUCIONAL | PERCENTUAL DE CUMPRIMENTO DAS METAS |
+| --- | --- |
+| METAS GLOBAIS | 100,00 |
+| METAS INTERMEDIÁRIAS (Média) | 99,10 |
+| DIEST | 100,00 |
+| DIMAC | 100,00 |
+| DINTE | 100,00 |
+| DIRUR | 100,00 |
+| DISET | 100,00 |
+| DISOC | 92,60 |
+| ASTEC | 100,00 |
+| GESTÃO | 100,00 |
+| RESULTADO FINAL DA AVALIAÇÃO DE DESEMPENHO INSTITUCIONAL | 99,80 |
 
 Parágrafo Único. O resultado final da avaliação gerará efeitos financeiros a partir de fevereiro de 2019.
 

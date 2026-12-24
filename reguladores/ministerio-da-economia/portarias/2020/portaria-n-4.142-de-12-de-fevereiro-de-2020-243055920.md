@@ -25,11 +25,16 @@ Considerando a necessidade de organizar a classificação orçamentária por fon
 
 **Art. 1º** Alterar a nomenclatura da seguinte fonte de recursos constante do item "b" do Anexo I da Portaria SOF nº 15.073, de 26 de dezembro de 2019, para:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>50</p></td><td><p>Recursos Próprios Primários de Livre Aplicação</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 50 | Recursos Próprios Primários de Livre Aplicação |
 
 **Art. 2º** Incluir as seguintes fontes de recursos no item "b" do Anexo I da Portaria SOF nº 15.073, de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td></tr><tr><td><p>03</p></td><td><p>Programa de Habilitação e Reabilitação Física e Profissional, Prevenção e Redução de Acidentes de Trabalho</p></td></tr><tr><td><p>70</p></td><td><p>Recursos Próprios Primários com Aplicação Específica</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO |
+| --- | --- |
+| 03 | Programa de Habilitação e Reabilitação Física e Profissional, Prevenção e Redução de Acidentes de Trabalho |
+| 70 | Recursos Próprios Primários com Aplicação Específica |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, operando efeitos retroativos às receitas arrecadadas a partir de 1º de janeiro de 2020.
 

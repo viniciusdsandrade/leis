@@ -49,7 +49,18 @@ II - às cláusulas primeira e quarta, a partir de ato do Poder Executivo do Est
 
 ## ANEXO
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      DESCRIÇÃO     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>   </tr><tr><td>     <p>      1     </p>    </td>    <td>     <p>      Henna (envelope em pó até 200g)     </p>    </td>    <td>     <p>      1211.90.90     </p>    </td>   </tr><tr><td>     <p>      4     </p>    </td>    <td>     <p>      Peróxido de Hidrogênio (água oxigenada -    embalagens de conteúdo igual ou inferior a 500ml)     </p>    </td>    <td>     <p>      2847.00.00     </p>    </td>   </tr><tr><td>     <p>      7     </p>    </td>    <td>     <p>      Óleos essenciais (embalagens de conteúdo igual    ou inferior a 500ml)     </p>    </td>    <td>     <p>      3301     </p>    </td>   </tr><tr><td>     <p>      13     </p>    </td>    <td>     <p>      Preparações para manicuros e pedicuros    incluindo removedores de esmalte à base de acetona     </p>    </td>    <td>     <p>      3304.30.00     </p>    </td>   </tr><tr><td>     <p>      38     </p>    </td>    <td>     <p>      Papel higiênico - folha dupla e tripla     </p>    </td>    <td>     <p>      4818.10.00     </p>    </td>   </tr><tr><td>     <p>      39.1     </p>    </td>    <td>     <p>      Papel toalha de uso institucional do tipo    comercializado em rolos igual ou superior a             80 metros            e do tipo    comercializado em folhas intercaladas     </p>    </td>    <td>     <p>      4818.20.00     </p>    </td>   </tr><tr><td>     <p>      41     </p>    </td>    <td>     <p>      Fraldas     </p>    </td>    <td>     <p>      9619.00.00     </p>    </td>   </tr><tr><td>     <p>      42     </p>    </td>    <td>     <p>      Tampões higiênicos     </p>    </td>    <td>     <p>      9619.00.00     </p>    </td>   </tr><tr><td>     <p>      43     </p>    </td>    <td>     <p>      Absorventes higiênicos externos     </p>    </td>    <td>     <p>      9619.00.00     </p>    </td>   </tr><tr><td>     <p>      52     </p>    </td>    <td>     <p>      Escovas de dentes, incluídas as escovas para    dentaduras     </p>    </td>    <td>     <p>      9603.21.00     </p>    </td>   </tr></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 1 | Henna (envelope em pó até 200g) | 1211.90.90 |
+| 4 | Peróxido de Hidrogênio (água oxigenada - embalagens de conteúdo igual ou inferior a 500ml) | 2847.00.00 |
+| 7 | Óleos essenciais (embalagens de conteúdo igual ou inferior a 500ml) | 3301 |
+| 13 | Preparações para manicuros e pedicuros incluindo removedores de esmalte à base de acetona | 3304.30.00 |
+| 38 | Papel higiênico - folha dupla e tripla | 4818.10.00 |
+| 39.1 | Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas | 4818.20.00 |
+| 41 | Fraldas | 9619.00.00 |
+| 42 | Tampões higiênicos | 9619.00.00 |
+| 43 | Absorventes higiênicos externos | 9619.00.00 |
+| 52 | Escovas de dentes, incluídas as escovas para dentaduras | 9603.21.00 |
 
 RETIFICAÇÃO
 

@@ -33,7 +33,9 @@ CONVÊNIO
 
 **Cláusula primeira** Autoriza o Estado do Amapá, Amazonas, Espírito Santo, Goiás, Maranhão,Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Rio de Janeiro, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, e Tocantins e o Distrito Federal a conceder isenção do Imposto sobre Operações relativas à Circulação de Mercadorias e Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS – incidente nas operações internas e de importação do exterior, bem como nascorrespondentes prestações de serviço de transporte, realizadas no âmbito das medidas de prevenção e de enfrentamento à pandemia causada pelo novo agente do Coronavírus (SARS-CoV-2), em relação a mercadoriaa seguir descrita:
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>2804.40.00</p> </td> <td> <p>Oxigênio Medicinal</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | Descrição |
+| --- | --- | --- |
+| 1 | 2804.40.00 | Oxigênio Medicinal |
 
 Parágrafo único.As unidades federadas ficam autorizadas a isentar as operações, e respectivas prestações de serviço de transporte, com a mercadoria descrita no *caput* com destino aos Estados doAmapá, Amazonas, Espírito Santo, Goiás, Maranhão,Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Rio de Janeiro, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, e Tocantins e ao Distrito Federal.
 

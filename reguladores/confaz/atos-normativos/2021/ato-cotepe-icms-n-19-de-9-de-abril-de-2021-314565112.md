@@ -31,7 +31,11 @@ I - o item 7 no campo referente ao Estado da Bahia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7.</p></td>      <td rowspan="1" colspan="1"><p>AIRMONT MONTAGEM, MANUTENÇÃO E COMÉRCIO DE PARTES E PEÇAS DE AERONAVES EIRELI</p><p>CNPJ: 33.205.805/0001-20</p><p>IE: 156.858.007 ME</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">BAHIA</td></tr>
+<tr><td>7.</td><td>AIRMONT MONTAGEM, MANUTENÇÃO E COMÉRCIO DE PARTES E PEÇAS DE AERONAVES EIRELI<br>CNPJ: 33.205.805/0001-20<br>IE: 156.858.007 ME</td></tr>
+</table>
 
 ";
 
@@ -39,7 +43,13 @@ II - os itens 33, 177 e 266 no campo referente ao Estado de São Paulo:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33.</p></td>      <td rowspan="1" colspan="1"><p>AEROQUALITY COMÉRCIO DE PRODUTOS E SERVIÇOS LTDA</p><p>CNPJ: 08.403.769/0001-62</p><p>IE: 392.364.140.115</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>177.</p></td>      <td rowspan="1" colspan="1"><p>EXCLUSIVE IMPORT COMÉRCIO DE AERONAVES LTDA</p><p>CNPJ: 07.385.534/0001-22</p><p>IE: 669.673.914.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>266.</p></td>      <td rowspan="1" colspan="1"><p>4 WIND ASSESSORIA AERONÁUTICA LTDA</p><p>CNPJ: 11.919.655/0001-84</p><p>IE: 144.134.731.112</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>33.</td><td>AEROQUALITY COMÉRCIO DE PRODUTOS E SERVIÇOS LTDA<br>CNPJ: 08.403.769/0001-62<br>IE: 392.364.140.115</td></tr>
+<tr><td>177.</td><td>EXCLUSIVE IMPORT COMÉRCIO DE AERONAVES LTDA<br>CNPJ: 07.385.534/0001-22<br>IE: 669.673.914.111</td></tr>
+<tr><td>266.</td><td>4 WIND ASSESSORIA AERONÁUTICA LTDA<br>CNPJ: 11.919.655/0001-84<br>IE: 144.134.731.112</td></tr>
+</table>
 
 ".
 
@@ -51,16 +61,63 @@ CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>GOIÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63.</p></td>      <td rowspan="1" colspan="1"><p>CKL AVIAÇÃO LTDA</p><p>CNPJ: 38.594.703/0001-68</p><p>IE: 10.807.983-0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64.</p></td>      <td rowspan="1" colspan="1"><p>QCK AERO EIRELI</p><p>CNPJ: 28.222.338/0001-07</p><p>IE: 10.699.669-0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">GOIÁS</td></tr>
+<tr><td>63.</td><td>CKL AVIAÇÃO LTDA<br>CNPJ: 38.594.703/0001-68<br>IE: 10.807.983-0</td></tr>
+<tr><td>64.</td><td>QCK AERO EIRELI<br>CNPJ: 28.222.338/0001-07<br>IE: 10.699.669-0</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.</p></td>      <td rowspan="1" colspan="1"><p>AERO SIAQ ADMINISTRADORA AEROPORTUARIA LTDA</p><p>CNPJ: 21.598.894/0001-33</p><p>IE: 13.575.345-7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MATO GROSSO</td></tr>
+<tr><td>23.</td><td>AERO SIAQ ADMINISTRADORA AEROPORTUARIA LTDA<br>CNPJ: 21.598.894/0001-33<br>IE: 13.575.345-7</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69.</p></td>      <td rowspan="1" colspan="1"><p>APOLLO EXPRESS TÁXI AEREO S/A</p><p>CNPJ: 38.406.200/0002-00</p><p>IE: 003912019.00-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>70.</p></td>      <td rowspan="1" colspan="1"><p>UNITEC INDÚSTRIA E COMÉRCIO DE ABRASIVOS LTDA</p><p>CNPJ: 61.742.037/0002-60</p><p>IE: 003678312.00-74</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">MINAS GERAIS</td></tr>
+<tr><td>69.</td><td>APOLLO EXPRESS TÁXI AEREO S/A<br>CNPJ: 38.406.200/0002-00<br>IE: 003912019.00-42</td></tr>
+<tr><td>70.</td><td>UNITEC INDÚSTRIA E COMÉRCIO DE ABRASIVOS LTDA<br>CNPJ: 61.742.037/0002-60<br>IE: 003678312.00-74</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102.</p></td>      <td rowspan="1" colspan="1"><p>AEROMASTER TÁXI AÉREO LTDA</p><p>CNPJ: 74.385.485/0002-04</p><p>IE: 11.797.270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103.</p></td>      <td rowspan="1" colspan="1"><p>BLUE SKY TÁXI AÉREO LTDA</p><p>CNPJ: 20.130.965/0001-06</p><p>IE: 11.591.914</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104.</p></td>      <td rowspan="1" colspan="1"><p>HAEGLER REPRESENTAÇÃO COMERCIAL LTDA</p><p>CNPJ: 33.215.740/0001-02</p><p>IE: 81.281.343</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO DE JANEIRO</td></tr>
+<tr><td>102.</td><td>AEROMASTER TÁXI AÉREO LTDA<br>CNPJ: 74.385.485/0002-04<br>IE: 11.797.270</td></tr>
+<tr><td>103.</td><td>BLUE SKY TÁXI AÉREO LTDA<br>CNPJ: 20.130.965/0001-06<br>IE: 11.591.914</td></tr>
+<tr><td>104.</td><td>HAEGLER REPRESENTAÇÃO COMERCIAL LTDA<br>CNPJ: 33.215.740/0001-02<br>IE: 81.281.343</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO GRANDE DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53.</p></td>      <td rowspan="1" colspan="1"><p>FLIGHTPARTS SERVIÇOS DE MANUTENÇÃO DE AVIÕES EIRELI</p><p>CNPJ: 32.997.995/0001-01</p><p>IE: 096/3782932</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54.</p></td>      <td rowspan="1" colspan="1"><p>SKYDRONES TECNOLOGIA AVIÔNICA S/A</p><p>CNPJ: 12.044.164/0001-08</p><p>IE: 096/3465210</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO GRANDE DO SUL</td></tr>
+<tr><td>53.</td><td>FLIGHTPARTS SERVIÇOS DE MANUTENÇÃO DE AVIÕES EIRELI<br>CNPJ: 32.997.995/0001-01<br>IE: 096/3782932</td></tr>
+<tr><td>54.</td><td>SKYDRONES TECNOLOGIA AVIÔNICA S/A<br>CNPJ: 12.044.164/0001-08<br>IE: 096/3465210</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SANTA CATARINA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53.</p></td>      <td rowspan="1" colspan="1"><p>FLORIJET PRODUTOS E SERVICOS DE AVIACAO EIRELI</p><p>CNPJ: 01.295.129/0001-37</p><p>IE: 253346746</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SANTA CATARINA</td></tr>
+<tr><td>53.</td><td>FLORIJET PRODUTOS E SERVICOS DE AVIACAO EIRELI<br>CNPJ: 01.295.129/0001-37<br>IE: 253346746</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>572.</p></td>      <td rowspan="1" colspan="1"><p>ACNIS DO BRASIL COMÉRCIO DE PRODUTOS SIDERURGICOS LTDA</p><p>CNPJ: 09.429.367/0001-08</p><p>IE: 669.606.180.113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>573.</p></td>      <td rowspan="1" colspan="1"><p>AGTECH ACADEMY TECNOLOGIA LTDA</p><p>CNPJ: 37.895.805/0001-50</p><p>IE: 228.042.154.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>574.</p></td>      <td rowspan="1" colspan="1"><p>ALBATROSS INDÚSTRIA AERONÁUTICA LTDA</p><p>CNPJ: 30.898.800/0001-32</p><p>IE: 125.009.642.112</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>575.</p></td>      <td rowspan="1" colspan="1"><p>ALPHAJETS TÁXI AÉREO LTDA</p><p>CNPJ: 33.776.546/0001-98</p><p>IE: 407.793.560.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>576.</p></td>      <td rowspan="1" colspan="1"><p>APOLLO EXPRESS TÁXI AÉREO S/A</p><p>CNPJ: 38.406.200/0001-11</p><p>IE: 129.661.103.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>577.</p></td>      <td rowspan="1" colspan="1"><p>ATLAS ENGENHARIA E TECNOLOGIA LTDA</p><p>CNPJ: 29.843.148/0001-70</p><p>IE: 645.899.684.116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>578.</p></td>      <td rowspan="1" colspan="1"><p>BIS AVIATION MANUTENÇÃO &amp; COMÉRCIO AERONÁUTICO LTDA</p><p>CNPJ: 31.743.088/0001-65</p><p>IE: 123.176.560.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>579.</p></td>      <td rowspan="1" colspan="1"><p>BRASIL MANUTENÇÃO DE HÉLICES LTDA</p><p>CNPJ: 08.846.989/0001-60</p><p>IE: 177.401.126.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>580.</p></td>      <td rowspan="1" colspan="1"><p>COELHO SOLUÇÕES E COMÉRCIO LTDA</p><p>CNPJ: 02.411.435/0001-54</p><p>IE: 392.366.621.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>581.</p></td>      <td rowspan="1" colspan="1"><p>GLOBAL PARTS LTDA</p><p>CNPJ: 03.912.010/0005-15</p><p>IE: 415.188.779.113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>582.</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DO BRASIL LTDA</p><p>CNPJ: 03.216.069/0007-30</p><p>IE: 373.264.924.111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>583.</p></td>      <td rowspan="1" colspan="1"><p>MARCELO AUGUSTUS FURTADO MONTEZUMA AEROMOTORES EIRELI</p><p>CNPJ: 19.426.450/0001-79</p><p>IE: 225.159.060.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>584.</p></td>      <td rowspan="1" colspan="1"><p>ROHDE &amp; SCHWARZ DO BRASIL LTDA</p><p>CNPJ: 02.957.511/0001-21</p><p>IE: 115.527.580.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>585.</p></td>      <td rowspan="1" colspan="1"><p>SAAB AERONÁUTICA MONTAGENS S.A</p><p>CNPJ: 23.100.444/0002-85</p><p>IE: 787.010.871.119</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>586.</p></td>      <td rowspan="1" colspan="1"><p>WF ESTRUTURAS E SISTEMAS LTDA</p><p>CNPJ: 12.775.368/0001-00</p><p>IE: 224.082.987.112</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>572.</td><td>ACNIS DO BRASIL COMÉRCIO DE PRODUTOS SIDERURGICOS LTDA<br>CNPJ: 09.429.367/0001-08<br>IE: 669.606.180.113</td></tr>
+<tr><td>573.</td><td>AGTECH ACADEMY TECNOLOGIA LTDA<br>CNPJ: 37.895.805/0001-50<br>IE: 228.042.154.111</td></tr>
+<tr><td>574.</td><td>ALBATROSS INDÚSTRIA AERONÁUTICA LTDA<br>CNPJ: 30.898.800/0001-32<br>IE: 125.009.642.112</td></tr>
+<tr><td>575.</td><td>ALPHAJETS TÁXI AÉREO LTDA<br>CNPJ: 33.776.546/0001-98<br>IE: 407.793.560.116</td></tr>
+<tr><td>576.</td><td>APOLLO EXPRESS TÁXI AÉREO S/A<br>CNPJ: 38.406.200/0001-11<br>IE: 129.661.103.119</td></tr>
+<tr><td>577.</td><td>ATLAS ENGENHARIA E TECNOLOGIA LTDA<br>CNPJ: 29.843.148/0001-70<br>IE: 645.899.684.116</td></tr>
+<tr><td>578.</td><td>BIS AVIATION MANUTENÇÃO &amp; COMÉRCIO AERONÁUTICO LTDA<br>CNPJ: 31.743.088/0001-65<br>IE: 123.176.560.110</td></tr>
+<tr><td>579.</td><td>BRASIL MANUTENÇÃO DE HÉLICES LTDA<br>CNPJ: 08.846.989/0001-60<br>IE: 177.401.126.110</td></tr>
+<tr><td>580.</td><td>COELHO SOLUÇÕES E COMÉRCIO LTDA<br>CNPJ: 02.411.435/0001-54<br>IE: 392.366.621.110</td></tr>
+<tr><td>581.</td><td>GLOBAL PARTS LTDA<br>CNPJ: 03.912.010/0005-15<br>IE: 415.188.779.113</td></tr>
+<tr><td>582.</td><td>LEONARDO DO BRASIL LTDA<br>CNPJ: 03.216.069/0007-30<br>IE: 373.264.924.111</td></tr>
+<tr><td>583.</td><td>MARCELO AUGUSTUS FURTADO MONTEZUMA AEROMOTORES EIRELI<br>CNPJ: 19.426.450/0001-79<br>IE: 225.159.060.119</td></tr>
+<tr><td>584.</td><td>ROHDE &amp; SCHWARZ DO BRASIL LTDA<br>CNPJ: 02.957.511/0001-21<br>IE: 115.527.580.119</td></tr>
+<tr><td>585.</td><td>SAAB AERONÁUTICA MONTAGENS S.A<br>CNPJ: 23.100.444/0002-85<br>IE: 787.010.871.119</td></tr>
+<tr><td>586.</td><td>WF ESTRUTURAS E SISTEMAS LTDA<br>CNPJ: 12.775.368/0001-00<br>IE: 224.082.987.112</td></tr>
+</table>

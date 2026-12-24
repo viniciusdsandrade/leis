@@ -31,7 +31,11 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Especial
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde abaixo relacionado como Centro de Atendimento de Urgência Tipo III aos Pacientes com AVC - código 16.17:
 
-<table><tr></tr><tr><td><p>Estabelecimento/ Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>HOSPITAL SANTA ISABEL - ASSOCIACAO CONGREGACAO DESANTA CATARINA</p></td><td><p>2558246</p></td><td><p>60.922.168/0052-26</p></td></tr><tr><td><p>Número de Leitos</p></td><td><p>10 leitos (integrais)</p></td></tr><tr><td><p>Código da habilitação</p></td><td><p>16.17 - Centro de Atendimento de Urgência Tipo III aos Pacientes com AVC</p></td></tr></table>
+| Estabelecimento/ Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| HOSPITAL SANTA ISABEL - ASSOCIACAO CONGREGACAO DESANTA CATARINA | 2558246 | 60.922.168/0052-26 |
+| Número de Leitos | 10 leitos (integrais) |  |
+| Código da habilitação | 16.17 - Centro de Atendimento de Urgência Tipo III aos Pacientes com AVC |  |
 
 **Art. 2º** Fica determinada que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 03/GM/MS, de 28 de setembro de 2017, que consolida as normas sobre as redes do Sistema Único de Saúde, terão suspensos os efeitos de seu cadastramento.
 

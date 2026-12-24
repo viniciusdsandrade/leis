@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70856/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70856/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70856"
-sha256_texto: "2a13aba76d98d32b5d9093ed4b86aed39ae07f43ff8471b74cb7221e975ccf32"
+sha256_texto: "7675d6adae8ef3171d3b209c5f132db106d5f5f27c3d258bba6033761562a999"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 1, de 5 de janeiro de 2016
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da atribui
 
 Art. 1º: Declarar o cancelamento das inscrições do Cadastro da Pessoa Física, abaixo relacionadas, de Ofício, em conformidade com os dados constantes do respectivo processo administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>066.598.788-90</p>  		</td>  		<td>  			<p>NIVALDO  			MANOEL DE OLIVEIRA</p>  		</td>  		<td>  			<p>10840.724201/2015-52</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>081.596.348-38</p>  		</td>  		<td>  			<p>NIVALDO  			MANOEL DE OLIVEIRA</p>  		</td>  		<td>  			<p>10840.724201/2015-52</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>332.579.225-15</p>  		</td>  		<td>  			<p>NIVALDO  			MANOEL OLIVEIRA</p>  		</td>  		<td>  			<p>10840.724201/2015-52</p>  		</td>  	</tr>  </table>
+| CPF Nº | CONTRIBUINTE | PROCESSO Nº |
+| --- | --- | --- |
+| 066.598.788-90 | NIVALDO MANOEL DE OLIVEIRA | 10840.724201/2015-52 |
+| 081.596.348-38 | NIVALDO MANOEL DE OLIVEIRA | 10840.724201/2015-52 |
+| 332.579.225-15 | NIVALDO MANOEL OLIVEIRA | 10840.724201/2015-52 |
 
 Art. 2º: Este Ato Declaratório entra em vigor na data de sua publicação.
 

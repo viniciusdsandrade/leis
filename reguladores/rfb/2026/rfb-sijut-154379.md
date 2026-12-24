@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154379
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154379/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154379"
-sha256_texto: "db1000243dc0985a9c55a43dff3ad92dcbcbc92eeeea55c840bbf47c9d91631e"
+sha256_texto: "3418d94dca0837f9648145f647510acc709577cf9d6eb481e2c93e00f0b1070e"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 44, de 3 de novembro de 2026
@@ -29,7 +29,14 @@ A AUDITORA-FISCAL DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que lhe
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF    Anonimizado</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>ANTONIO    CARLOS PEREIRA RODRIGUES</p>    </td>    <td>    <p>***.    715.478-**</p>    </td>    <td>    <p>15771.721554/2026-38</p>    </td>   </tr>   <tr>    <td>    <p>BRENDA    PAMELA DA SILVA</p>    </td>    <td>    <p>***.    100.388-**</p>    </td>    <td>    <p>15771.721694/2026-14</p>    </td>   </tr>   <tr>    <td>    <p>CAILO DOS    SANTOS MOTA</p>    </td>    <td>    <p>***.    495.598-**</p>    </td>    <td>    <p>15771.721360/2026-32</p>    </td>   </tr>   <tr>    <td>    <p>ISABELLA    SANTOS SILVA</p>    </td>    <td>    <p>***.    962.018-**</p>    </td>    <td>    <p>15771.720919/2026-15</p>    </td>   </tr>   <tr>    <td>    <p>LUIZ    GUSTAVO SANTOS JACINTO</p>    </td>    <td>    <p>***.    667.388-**</p>    </td>    <td>    <p>15771.721735/2026-64</p>    </td>   </tr>   <tr>    <td>    <p>SANDRO    VITKAUSKAS DE OLIVEIRA FILHO</p>    </td>    <td>    <p>***.    864.838-**</p>    </td>    <td>    <p>15771.721576/2026-06</p>    </td>   </tr>  </table>
+| NOME | CPF Anonimizado | PROCESSO |
+| --- | --- | --- |
+| ANTONIO CARLOS PEREIRA RODRIGUES | \*\*\*. 715.478-\*\* | 15771.721554/2026-38 |
+| BRENDA PAMELA DA SILVA | \*\*\*. 100.388-\*\* | 15771.721694/2026-14 |
+| CAILO DOS SANTOS MOTA | \*\*\*. 495.598-\*\* | 15771.721360/2026-32 |
+| ISABELLA SANTOS SILVA | \*\*\*. 962.018-\*\* | 15771.720919/2026-15 |
+| LUIZ GUSTAVO SANTOS JACINTO | \*\*\*. 667.388-\*\* | 15771.721735/2026-64 |
+| SANDRO VITKAUSKAS DE OLIVEIRA FILHO | \*\*\*. 864.838-\*\* | 15771.721576/2026-06 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

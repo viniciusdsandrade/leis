@@ -23,7 +23,10 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 176ª reunião ord
 
 **Art. 1º** Fica acrescido o item 342 à "Relação dos contribuintes beneficiados" do Ato COTEPE/ICMS 23/18, de 27 de março de 2018, no campo referente ao Estado de São Paulo com a seguinte redação:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>342</p></td><td><p>SP</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>05495024000182</p></td><td><p>202089631114</p></td><td><p>AGRICOLA PONTE ALTA LTDA</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 342 | SP | SIM | SIM | 05495024000182 | 202089631114 | AGRICOLA PONTE ALTA LTDA |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

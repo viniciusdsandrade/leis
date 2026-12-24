@@ -27,14 +27,22 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SG Sistemas de Automação Ltda</p> <p>Rua São João, 1759, Vila Morangueira</p> <p>Maringa/PR</p> <p>CEP: 87.030-201</p> </td> <td> <p>80.345.267/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0302020</p> <p>Nome: SGPDV</p> <p>Versão: 6.0</p> <p>Código MD5: 5ba0629b279332ac96b4b1e3ee2142fd</p> <p>Data do término da análise: 02/12/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SG Sistemas de Automação Ltda<br>Rua São João, 1759, Vila Morangueira<br>Maringa/PR<br>CEP: 87.030-201 | 80.345.267/0001-50 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0302020<br>Nome: SGPDV<br>Versão: 6.0<br>Código MD5: 5ba0629b279332ac96b4b1e3ee2142fd<br>Data do término da análise: 02/12/2020 |
 
 b) Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Silbeck Informática Eireli</p> <p>Travessa Adolfo Konder, 53, Centro</p> <p>Braço do Norte/SC</p> <p>CEP: 88.750-000</p> </td> <td> <p>00.204.957/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0442020</p> <p>Nome: PAF Estoque</p> <p>Versão: 2.0.2.0</p> <p>Código MD5: 6019B6B00108706ACD56952E15A76405</p> <p>PAFESTOQUE</p> <p>Data do término da análise: 08/12/2020</p> </td> </tr><tr><td> <p>Silbeck Informática Eireli</p> <p>Travessa Adolfo Konder, 53, Centro</p> <p>Braço do Norte/SC</p> <p>CEP: 88.750-000</p> </td> <td> <p>00.204.957/0001-50</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0452020</p> <p>Nome: PAF Hotel</p> <p>Versão: 2.0.2.0</p> <p>Código MD5: 05EBA70F2AE6F64038491D6BE8062821</p> <p>PAFHOTEL</p> <p>Data do término da análise: 09/12/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Silbeck Informática Eireli<br>Travessa Adolfo Konder, 53, Centro<br>Braço do Norte/SC<br>CEP: 88.750-000 | 00.204.957/0001-50 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0442020<br>Nome: PAF Estoque<br>Versão: 2.0.2.0<br>Código MD5: 6019B6B00108706ACD56952E15A76405<br>PAFESTOQUE<br>Data do término da análise: 08/12/2020 |
+| Silbeck Informática Eireli<br>Travessa Adolfo Konder, 53, Centro<br>Braço do Norte/SC<br>CEP: 88.750-000 | 00.204.957/0001-50 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNS0452020<br>Nome: PAF Hotel<br>Versão: 2.0.2.0<br>Código MD5: 05EBA70F2AE6F64038491D6BE8062821<br>PAFHOTEL<br>Data do término da análise: 09/12/2020 |
 
 c) Universidade Federal de Goiás – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ASSEINFO Assessoria em Informática Ltda - EPP</p> <p>Rua Atanásio A. Bernardes, 204, Centro</p> <p>Tijucas/SC</p> <p>CEP: 88.200-000</p> </td> <td> <p>04.267.593/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0062020</p> <p>Nome: ISA PDV</p> <p>Versão: 2020221020</p> <p>Código MD5: 299d116a5e5b0c4eacf2f38c42f44feb</p> <p>Data do término da análise: 20/10/2020</p> </td> </tr><tr><td> <p>Server Informática Ltda</p> <p>Rua Tupi, 758, 5° andar, sala 70, Centro</p> <p>Novo Hamburgo/RS</p> <p>CEP: 93.336-010</p> </td> <td> <p>93.483.238/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0072020</p> <p>Nome: Business Shop</p> <p>Versão: 5.0.1</p> <p>Código MD5: f722558ea33bab2647250357eccf000f</p> <p>Data do término da análise: 25/11/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ASSEINFO Assessoria em Informática Ltda - EPP<br>Rua Atanásio A. Bernardes, 204, Centro<br>Tijucas/SC<br>CEP: 88.200-000 | 04.267.593/0001-08 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0062020<br>Nome: ISA PDV<br>Versão: 2020221020<br>Código MD5: 299d116a5e5b0c4eacf2f38c42f44feb<br>Data do término da análise: 20/10/2020 |
+| Server Informática Ltda<br>Rua Tupi, 758, 5° andar, sala 70, Centro<br>Novo Hamburgo/RS<br>CEP: 93.336-010 | 93.483.238/0001-04 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UFG0072020<br>Nome: Business Shop<br>Versão: 5.0.1<br>Código MD5: f722558ea33bab2647250357eccf000f<br>Data do término da análise: 25/11/2020 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

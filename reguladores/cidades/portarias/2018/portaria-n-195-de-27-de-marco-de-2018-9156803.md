@@ -31,8 +31,12 @@ SILVANI ALVES PEREIRA
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA LIMITE</p></td><td><p>RESPONSÁVEL</p></td></tr><tr><td><p>Prazo para levantamento de cláusula suspensiva parcial</p></td><td><p>30.12.2018</p></td><td><p>CAIXA e Governo Estadual / Municipal</p></td></tr></table>
+| ATIVIDADE | DATA LIMITE | RESPONSÁVEL |
+| --- | --- | --- |
+| Prazo para levantamento de cláusula suspensiva parcial | 30.12.2018 | CAIXA e Governo Estadual / Municipal |
 
 ## ANEXO II — TERMO DE COMPROMISSO ABRANGIDO
 
-<table><tr></tr><tr><td><p>Termo de Compro - misso</p></td><td><p>UF</p></td><td><p>Proponente</p></td><td><p>Municípios Beneficiados</p></td><td><p>Modali-da de</p></td></tr><tr><td><p>040249252</p></td><td><p>RS</p></td><td><p>Governo do Estado do Rio Grande do Sul</p></td><td><p>Alvorada, Cachoeirinha, Gravataí, Porto Alegre e Viamão</p></td><td><p>Manejo de Águas Pluviais</p></td></tr></table>
+| Termo de Compro - misso | UF | Proponente | Municípios Beneficiados | Modali-da de |
+| --- | --- | --- | --- | --- |
+| 040249252 | RS | Governo do Estado do Rio Grande do Sul | Alvorada, Cachoeirinha, Gravataí, Porto Alegre e Viamão | Manejo de Águas Pluviais |

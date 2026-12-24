@@ -43,4 +43,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CIDADE/ ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p></p><p>PA</p><p></p></td><td><p></p><p>150000</p><p></p></td><td><p></p><p>Belém / Pará</p><p></p></td><td><p>Estadual</p></td><td><p></p><p>Metropolitana</p><p></p></td><td><p>Hospitalar</p></td><td><p>V</p></td><td><p>Portaria nº 1.736/GM/MS, de 12/07/2017 (DOU de 14/07/2017)</p></td><td><p></p><p>6446442</p><p></p></td><td><p>R$ 1.301.400,00</p></td><td><p>R$ 108.450,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Ambulatorial</p></td><td><p>IV</p></td><td></td><td></td><td><p>R$ 453.600,00</p></td><td><p>R$ 37.800,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 1.755.000,00</p></td><td><p>R$ 146.250,00</p></td></tr></table>
+| UF | IBGE | CIDADE/ ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150000 | Belém / Pará | Estadual | Metropolitana | Hospitalar | V | Portaria nº 1.736/GM/MS, de 12/07/2017 (DOU de 14/07/2017) | 6446442 | R$ 1.301.400,00 | R$ 108.450,00 |
+|  |  |  |  |  | Ambulatorial | IV |  |  | R$ 453.600,00 | R$ 37.800,00 |
+| TOTAL | R$ 1.755.000,00 | R$ 146.250,00 |  |  |  |  |  |  |  |  |

@@ -47,7 +47,14 @@ IV - o subitem 11.1.14:
 
 "11.1.14 - CAMPO 17 - Preencher o campo de acordo com a tabela abaixo:
 
-<table><tbody><tr><td> <p>Situação</p> </td> <td> <p>Conteúdo do Campo</p> </td> </tr><tr><td> <p>Documento Fiscal Normal</p> </td> <td> <p>N</p> </td> </tr><tr><td> <p>Documento Fiscal Cancelado</p> </td> <td> <p>S</p> </td> </tr><tr><td> <p>Lançamento Extemporâneo de Documento Fiscal Normal</p> </td> <td> <p>E</p> </td> </tr><tr><td> <p>Lançamento Extemporâneo de Documento Fiscal Cancelado</p> </td> <td> <p>X</p> </td> </tr><tr><td> <p>Documento com USO DENEGADO - exclusivamente para uso dos emitentes de Nota Fiscal Eletrônica - Modelo 55 e Conhecimento de Transporte Eletrônico, Modelo 57.</p> </td> <td> <p>2</p> </td> </tr><tr><td> <p>Documento com USO inutilizado - exclusivamente para uso dos emitentes de Nota Fiscal Eletrônica - Modelo 55 e Conhecimento de Transporte Eletrônico, Modelo 57.</p> </td> <td> <p>4</p> </td> </tr></tbody></table>
+| Situação | Conteúdo do Campo |
+| --- | --- |
+| Documento Fiscal Normal | N |
+| Documento Fiscal Cancelado | S |
+| Lançamento Extemporâneo de Documento Fiscal Normal | E |
+| Lançamento Extemporâneo de Documento Fiscal Cancelado | X |
+| Documento com USO DENEGADO - exclusivamente para uso dos emitentes de Nota Fiscal Eletrônica - Modelo 55 e Conhecimento de Transporte Eletrônico, Modelo 57. | 2 |
+| Documento com USO inutilizado - exclusivamente para uso dos emitentes de Nota Fiscal Eletrônica - Modelo 55 e Conhecimento de Transporte Eletrônico, Modelo 57. | 4 |
 
 ".
 
@@ -57,7 +64,8 @@ I - o código 57 à TABELA DE MODELOS DE DOCUMENTOS FISCAIS do subitem 3.3.1:
 
 "
 
-<table><tbody><tr><td> <p>57</p> </td> <td> <p>Conhecimento de Transporte Eletrônico, modelo 57</p> </td> </tr></tbody></table>
+| 57 | Conhecimento de Transporte Eletrônico, modelo 57 |
+| --- | --- |
 
 ”;
 

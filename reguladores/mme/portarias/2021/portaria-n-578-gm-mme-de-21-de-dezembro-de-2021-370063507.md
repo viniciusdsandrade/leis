@@ -163,14 +163,40 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>20.016.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>3.480.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>505.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total (1)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>24.001.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>18.168.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>3.384.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>505.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total (2)</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>22.057.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>20.016.000,00</td></tr>
+<tr><td>Serviços</td><td>3.480.000,00</td></tr>
+<tr><td>Outros</td><td>505.000,00</td></tr>
+<tr><td><strong>Total (1)</strong></td><td><strong>24.001.000,00</strong></td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>18.168.000,00</td></tr>
+<tr><td>Serviços</td><td>3.384.000,00</td></tr>
+<tr><td>Outros</td><td>505.000,00</td></tr>
+<tr><td><strong>Total (2)</strong></td><td><strong>22.057.000,00</strong></td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social</p><p>Ventos de São Rafael Energias Renováveis S.A.</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p>14.676.561/0001-10</p></td>      <td rowspan="1" colspan="1"><p>Participação</p><p>100%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social<br>Ventos de São Rafael Energias Renováveis S.A.</td><td>CNPJ<br>14.676.561/0001-10</td><td>Participação<br>100%</td></tr>
+</table>
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de São Rafael 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aerogerador</p></td>      <td rowspan="1" colspan="2"><p>Coordenadas UTM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>E (m)</p></td>      <td rowspan="1" colspan="1"><p>N (m)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>806.338</p></td>      <td rowspan="1" colspan="1"><p>9.314.109</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>806.438</p></td>      <td rowspan="1" colspan="1"><p>9.314.277</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de São Rafael 11</td></tr>
+<tr><td>Aerogerador</td><td colspan="2">Coordenadas UTM</td></tr>
+<tr><td></td><td>E (m)</td><td>N (m)</td></tr>
+<tr><td>1</td><td>806.338</td><td>9.314.109</td></tr>
+<tr><td>2</td><td>806.438</td><td>9.314.277</td></tr>
+</table>
 
 Fuso/Datum: 24S/SIRGAS2000.

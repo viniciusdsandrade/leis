@@ -27,26 +27,39 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>IVAN QUIRINO DE LIMA - ME</p> </td> <td> <p> </p> <p>03.590.277/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0702016R1, nome: SICEPDV.NET, versão: 4.0.0.0, código MD5:</p> <p>2E174EAEC29C6EF074E064E9F99CE12B *SICEPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| IVAN QUIRINO DE LIMA - ME | 03.590.277/0001-00 | Laudo de Análise Funcional PAF-ECF número: POL0702016R1, nome: SICEPDV.NET, versão: 4.0.0.0, código MD5:<br>2E174EAEC29C6EF074E064E9F99CE12B \*SICEPDV |
 
 2\. Universidade Federal de Goias – UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>JETPDV SOLUÇÕES LTDA-ME</p> </td> <td> <p> </p> <p> 23.417.308/0001-32</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0142016, nome: JETPDV, versão: 2.11T, código MD5: 15343b901ac937ed634eba8706e13071</p> </td> </tr><tr><td> <p> </p> <p>GERENTENET TECNOLOGIA DA INFORMAÇÃO LTDA</p> </td> <td> <p> </p> <p>20.296.193/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0152016, nome: GerenteNet, versão: 1.0.0, código MD5: c326b743e3b13ab7d02128e025e432e6</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| JETPDV SOLUÇÕES LTDA-ME | 23.417.308/0001-32 | Laudo de Análise Funcional PAF-ECF número: UFG0142016, nome: JETPDV, versão: 2.11T, código MD5: 15343b901ac937ed634eba8706e13071 |
+| GERENTENET TECNOLOGIA DA INFORMAÇÃO LTDA | 20.296.193/0001-87 | Laudo de Análise Funcional PAF-ECF número: UFG0152016, nome: GerenteNet, versão: 1.0.0, código MD5: c326b743e3b13ab7d02128e025e432e6 |
 
 3\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>INFOGEN INFORMÁTICA LTDA</p> </td> <td> <p> </p> <p>04.213.905/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2292016, nome: GESCOOPERPDV, versão: 4.1.0.0, código MD5:</p> <p>B8771 E6727136A0D02143CEF5093953C</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFOGEN INFORMÁTICA LTDA | 04.213.905/0001-09 | Laudo de Análise Funcional PAF-ECF número: UNO2292016, nome: GESCOOPERPDV, versão: 4.1.0.0, código MD5:<br>B8771 E6727136A0D02143CEF5093953C |
 
 4\. Fundação Visconde De Cairu –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA</p> </td> <td> <p> </p> <p>07.214.037/0001-61</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0412016R2, nome: ESGE-ECF, versão: 116, código MD5:</p> <p>FA0C52EF3E7FEF84DCD87F18335D6F39</p> <p>ESGE-ECF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ENTERPRISE SISTEMAS DE GESTÃO EMPRESARIAL LTDA | 07.214.037/0001-61 | Laudo de Análise Funcional PAF-ECF número: FVC0412016R2, nome: ESGE-ECF, versão: 116, código MD5:<br>FA0C52EF3E7FEF84DCD87F18335D6F39<br>ESGE-ECF |
 
 5\. Universidade Potiguar – UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>POS CASH COMERCIO E SERVIÇOS LTDA.</p> </td> <td> <p> </p> <p>02.582.024.0001.21</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1682016, nome:</p> <p>SysPDV-F, versão:</p> <p>16.1.29.1904, código MD5:</p> <p>C017A807CE05337EA1CF8403F71FF19D</p> <p>* Syspdv_pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| POS CASH COMERCIO E SERVIÇOS LTDA. | 02.582.024.0001.21 | Laudo de Análise Funcional PAF-ECF número: UNP1682016, nome:<br>SysPDV-F, versão:<br>16.1.29.1904, código MD5:<br>C017A807CE05337EA1CF8403F71FF19D<br>\* Syspdv\_pdv |
 
 6\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>CIGAM SOTWARE CORPORATIVO S/A.</p> </td> <td> <p> </p> <p>93.578.813/0001-44</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0102015R5, nome:</p> <p>CIGAM GESTÃO DE LOJAS, versão: e10.2015, código MD5: 10f227f7c058d1d3c5de394eea3181d2</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CIGAM SOTWARE CORPORATIVO S/A. | 93.578.813/0001-44 | Laudo de Análise Funcional PAF-ECF número: PSP0102015R5, nome:<br>CIGAM GESTÃO DE LOJAS, versão: e10.2015, código MD5: 10f227f7c058d1d3c5de394eea3181d2 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

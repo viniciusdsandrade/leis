@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55886/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55886/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55886"
-sha256_texto: "c680f7cc0ee6e5f9562a25467d29b529d6c3241de86947f76f4b5cb702132c49"
+sha256_texto: "b240d53acbf977a4b6601526076cb4292db417799771617f5f48345e496588ff"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 69, de 4 de setembro de 2014
@@ -25,7 +25,17 @@ A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA DELEGACIA DA REC
 
 **Art. 1º** NULAS as inscrições CPF abaixo:
 
-<table>  			<col>  			<col>  			<tr>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>Contribuinte</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>037.771.831-99</p>  				</td>  				<td>  					<p>FERNANDO  					PEREIRA PIRES</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>037.771.851-32</p>  				</td>  				<td>  					<p>FERNANDO  					BARBOSA DA SILVA</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>037.771.841-60</p>  				</td>  				<td>  					<p>FERNANDO  					BARBOSA TAVARES</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>935.284.502-15</p>  				</td>  				<td>  					<p>NILZO  					PEREIRA BRAUNO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>037.977.811-48</p>  				</td>  				<td>  					<p>JULIO  					NOLETO MENDONÇA</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>037.771.811-45</p>  				</td>  				<td>  					<p>ROBSON  					FERREIRA SOARES</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>036.384.971-86</p>  				</td>  				<td>  					<p>MARCELO  					SANTOS DA SILVA</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>585.583.571-53</p>  				</td>  				<td>  					<p>VANDEIR  					HERCULANO DE SIQUEIRA</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>283.291.801-82</p>  				</td>  				<td>  					<p>JAIR  					BRAZ SOARES</p>  				</td>  			</tr>  		</table>
+| CPF | Contribuinte |
+| --- | --- |
+| 037.771.831-99 | FERNANDO PEREIRA PIRES |
+| 037.771.851-32 | FERNANDO BARBOSA DA SILVA |
+| 037.771.841-60 | FERNANDO BARBOSA TAVARES |
+| 935.284.502-15 | NILZO PEREIRA BRAUNO |
+| 037.977.811-48 | JULIO NOLETO MENDONÇA |
+| 037.771.811-45 | ROBSON FERREIRA SOARES |
+| 036.384.971-86 | MARCELO SANTOS DA SILVA |
+| 585.583.571-53 | VANDEIR HERCULANO DE SIQUEIRA |
+| 283.291.801-82 | JAIR BRAZ SOARES |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação, produzindo seus efeitos desde a data da criação indevida desta inscrição.
 

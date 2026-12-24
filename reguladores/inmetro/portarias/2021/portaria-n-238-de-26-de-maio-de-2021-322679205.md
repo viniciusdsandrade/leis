@@ -25,15 +25,39 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Mestrado Profissional em Metrologia e Qualidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aline de Souza da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno Leite Calazans Costa</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Felipe Nascimento dos Santos</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ian Gomes Ribeiro Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isaac Laurindo da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabelle da Silva Cavalcante</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jessica Monteiro de Souza</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Larissa Müller Santos</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelle Cardoso Sabino de Deus</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marina de Oliveira Frota</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nathália Soares Barbos</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suiane Moraes Machado</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vania Glauce Maia</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Yan Pereira Pontes</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Aline de Souza da Silva | DCT-7A 100% |
+| Bruno Leite Calazans Costa | DCT-7A 100% |
+| Felipe Nascimento dos Santos | DCT-7A 100% |
+| Ian Gomes Ribeiro Silva | DCT-7A 100% |
+| Isaac Laurindo da Silva | DCT-7A 100% |
+| Isabelle da Silva Cavalcante | DCT-7A 100% |
+| Jessica Monteiro de Souza | DCT-7A 100% |
+| Larissa Müller Santos | DCT-7A 100% |
+| Marcelle Cardoso Sabino de Deus | DCT-7A 100% |
+| Marina de Oliveira Frota | DCT-7A 100% |
+| Nathália Soares Barbos | DCT-7A 100% |
+| Suiane Moraes Machado | DCT-7A 100% |
+| Vania Glauce Maia | DCT-7A 100% |
+| Yan Pereira Pontes | DCT-7A 100% |
 
 Mestrado Acadêmico em Biotecnologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marceli Leano da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mayane Ribeiro de Faria Henrique</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maxwell Ferreira de Araujo</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Marceli Leano da Silva | DCT-7A 100% |
+| Mayane Ribeiro de Faria Henrique | DCT-7A 100% |
+| Maxwell Ferreira de Araujo | DCT-7A 100% |
 
 Mestrado Acadêmico em Metrologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Aluno</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Isabela de Melo Mostranges Alves</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Larissa Oliveira do Nascimento</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maria Fernanda Oliveira Santos</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Patrick Ferreira da Silva Costa</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>    </tbody>   </table>
+| Nome do Aluno | Nível da Bolsa |
+| --- | --- |
+| Isabela de Melo Mostranges Alves | DCT-7A 100% |
+| Larissa Oliveira do Nascimento | DCT-7A 100% |
+| Maria Fernanda Oliveira Santos | DCT-7A 100% |
+| Patrick Ferreira da Silva Costa | DCT-7A 100% |
 
 **Art. 2º** As bolsas terão vigência de até 12 (doze) meses, a contar de Maio/2021, condicionadas à disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades dos cursos.
 

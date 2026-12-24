@@ -53,4 +53,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>CE</p></td><td><p>Crateús</p></td><td><p>230410</p></td><td><p>7410042</p></td><td><p>Opção III</p></td><td><p>4 (quatro)</p></td><td><p>82.01</p></td><td><p>25000.119348/2014-12</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td><td><p>16683</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | SIPAR | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Crateús | 230410 | 7410042 | Opção III | 4 (quatro) | 82.01 | 25000.119348/2014-12 | R$ 840.000,00 | Municipal | 16683 |

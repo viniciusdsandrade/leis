@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65118/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65118/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65118"
-sha256_texto: "2cc66c6e83a9b96b20d2ff4bbd0c2e8d45e36baaeac8dbf35dd6f9d4d530db2b"
+sha256_texto: "6b2fe7a46e35a979e663aec4a423105d848574f42cff4fe11aa8cdecd80ef873"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 11, de 12 de junho de 2015
@@ -27,7 +27,9 @@ Art.1º.- O estabelecimento da empresa CACHAÇA GUIMARINHO LTDA - ME, CNPJ 20.29
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			DO RECIPIENTE (ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUIMARINHO</p>  		</td>  		<td>  			<p>350,  			670 e 1000</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE (ml) |
+| --- | --- |
+| GUIMARINHO | 350, 670 e 1000 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

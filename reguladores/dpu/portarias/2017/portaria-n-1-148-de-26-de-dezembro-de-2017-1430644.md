@@ -23,7 +23,14 @@ O DEFENSOR PÚBLICO-GERAL FEDERAL, usando das atribuições que lhe são conferi
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table><tr></tr><tr><td><p> Anexo I</p></td></tr><tr><td><p> 29000 - DEFENSORIA PÚBLICA DA UNIÃO</p></td></tr><tr><td><p> LIMITAÇÃO DE EMPENHO E MOVIMENTAÇÃO FINANCEIRA</p></td></tr><tr><td><p>29.101 - DEFENSORIA PÚBLICA DA UNIÃO</p><p> </p></td></tr><tr><td><p> PROGRAMA DE TRABALHO</p></td><td><p>NATUREZA</p></td><td><p>FONTE</p></td><td><p>VALOR</p></td></tr><tr><td><p>03.422.2129.15AK.0001 - Implantação de Unidades da Defensoria Pública da União - Nacional</p></td><td><p>3.3.90.00</p></td><td><p>100</p></td><td><p>3.219.305</p></td></tr><tr><td><p> </p></td></tr><tr><td><p> TOTAL GERAL </p></td><td><p> 3.219.305</p></td></tr><tr><td></td><td></td></tr></table>
+| Anexo I |  |  |  |
+| --- | --- | --- | --- |
+| 29000 - DEFENSORIA PÚBLICA DA UNIÃO |  |  |  |
+| LIMITAÇÃO DE EMPENHO E MOVIMENTAÇÃO FINANCEIRA |  |  |  |
+| 29.101 - DEFENSORIA PÚBLICA DA UNIÃO |  |  |  |
+| PROGRAMA DE TRABALHO | NATUREZA | FONTE | VALOR |
+| 03.422.2129.15AK.0001 - Implantação de Unidades da Defensoria Pública da União - Nacional | 3.3.90.00 | 100 | 3.219.305 |
+| TOTAL GERAL | 3.219.305 |  |  |
 
 CARLOS EDUARDO BARBOSA PAZ
 

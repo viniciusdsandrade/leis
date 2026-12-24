@@ -47,4 +47,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>291480</p></td><td><p>BA</p></td><td><p>ITABUNA</p></td><td><p>9443088</p></td><td><p>Municipal</p></td><td><p>33993</p></td><td><p>III</p></td><td><p>82.41 - UPA 24H NOVA OPCAO III</p></td><td><p>R$ 1.200.000,00</p></td></tr><tr><td><p>293010</p></td><td><p>BA</p></td><td><p>SENHOR DO BONFIM</p></td><td><p>9560785</p></td><td><p>Municipal</p></td><td><p>80794</p></td><td><p>I</p></td><td><p>82.66 - UPA 24H NOVA OPCAO I</p></td><td><p>R$ 600.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 1.800.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 291480 | BA | ITABUNA | 9443088 | Municipal | 33993 | III | 82.41 - UPA 24H NOVA OPCAO III | R$ 1.200.000,00 |
+| 293010 | BA | SENHOR DO BONFIM | 9560785 | Municipal | 80794 | I | 82.66 - UPA 24H NOVA OPCAO I | R$ 600.000,00 |
+| TOTAL | R$ 1.800.000,00 |  |  |  |  |  |  |  |

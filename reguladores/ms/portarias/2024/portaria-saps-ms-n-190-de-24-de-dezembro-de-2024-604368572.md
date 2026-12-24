@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090836/2023-13</p></td>      <td rowspan="1" colspan="1"><p>XXX.251.592-XX</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE CONCEICAO DOS SANTOS E SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1505622</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>BAGRE</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090836/2023-13 | XXX.251.592-XX | CRISTIANE CONCEICAO DOS SANTOS E SANTOS | 1505622 | PA | BAGRE | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090836/2023-13</p></td>      <td rowspan="1" colspan="1"><p>XXX.251.592-XX</p></td>      <td rowspan="1" colspan="1"><p>CRISTIANE CONCEICAO DOS SANTOS E SANTOS</p></td>      <td rowspan="1" colspan="1"><p>1505622</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>VISEU</p></td>      <td rowspan="1" colspan="1"><p>05/12/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090836/2023-13 | XXX.251.592-XX | CRISTIANE CONCEICAO DOS SANTOS E SANTOS | 1505622 | PA | VISEU | 05/12/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67996/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67996/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67996"
-sha256_texto: "0193f6755feb7f1e31b63f5bffb9d59db573e0b589f498255cbbc6095efa93fc"
+sha256_texto: "2e34167e0cf690415ef385153525f3a6949455d3af157b341b529bfcc0dac800"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 6, de 15 de setembro de 2015
@@ -37,4 +37,10 @@ Anexo Único
 
 Relação das pessoas físicas e jurídicas excluídas do Parcelamento Especial (Paes)
 
-<table>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>Parcelamento  			Especial (Paes)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			/ CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.755.087/0001-70</p>  		</td>  		<td>  			<p>SAND  			BEACH INDUSTRIA DE CONFECÇÕES LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.946.353/0001-28</p>  		</td>  		<td>  			<p>PLANEA  			PLANEJAMENTO EMPREENDIMENTOS ASSESSORIA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.305.071/0001-41</p>  		</td>  		<td>  			<p>CLINICA  			STA LUCIA DE TRAUMATORT MED FISICA S/C LTDA</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">Parcelamento Especial (Paes)</td></tr>
+<tr><td>CNPJ / CPF</td><td>NOME</td></tr>
+<tr><td>01.755.087/0001-70</td><td>SAND BEACH INDUSTRIA DE CONFECÇÕES LTDA</td></tr>
+<tr><td>07.946.353/0001-28</td><td>PLANEA PLANEJAMENTO EMPREENDIMENTOS ASSESSORIA LTDA</td></tr>
+<tr><td>07.305.071/0001-41</td><td>CLINICA STA LUCIA DE TRAUMATORT MED FISICA S/C LTDA</td></tr>
+</table>

@@ -41,7 +41,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 10 BA 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Maria da Gloria Bomfim Arruda, hematologista e hemoterapeuta, CRM 6661-BA</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 10 BA 06
+
+III - membro: Maria da Gloria Bomfim Arruda, hematologista e hemoterapeuta, CRM 6661-BA
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada no art. 6º da Portaria SAES/MS nº 1.180, de 09 de outubro de 2019, publicada no Diário Oficial da União nº 197, de 10 de outubro de 2019, seção 1, páginas 111 e 112, os membros a seguir:
 
@@ -49,7 +51,23 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 13 SP 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Alisson Parrilha Toschi, cirurgião cardiovascular, CRM 102295 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Carlos Eduardo Tossumian, cirurgião cardiovascular, CRM 93842-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Ernesto Frank Cisneros Lopes, cirurgião cardiovascular, CRM 151878 -SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Flávio de Souza Brito, cardiologista, CRM 119884-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Paola Keese Montanhesi, cirurgião cardiovascular, CRM 140482 -SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Ricardo Sales dos Santos, cirurgião torácico, CRM 85436 -SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Robinson Poffo, cirurgião cardiovascular, CRM 133469-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Sérgio Augusto Fudaba Curcio, cirurgião cardiovascular, CRM 155851-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 13 SP 03
+
+IV - membro: Alisson Parrilha Toschi, cirurgião cardiovascular, CRM 102295 - SP;
+
+VI - membro: Carlos Eduardo Tossumian, cirurgião cardiovascular, CRM 93842-SP;
+
+VII - membro: Ernesto Frank Cisneros Lopes, cirurgião cardiovascular, CRM 151878 -SP;
+
+IX - membro: Flávio de Souza Brito, cardiologista, CRM 119884-SP;
+
+XIII - membro: Paola Keese Montanhesi, cirurgião cardiovascular, CRM 140482 -SP;
+
+XV - membro: Ricardo Sales dos Santos, cirurgião torácico, CRM 85436 -SP;
+
+XVI - membro: Robinson Poffo, cirurgião cardiovascular, CRM 133469-SP;
+
+XIX - membro: Sérgio Augusto Fudaba Curcio, cirurgião cardiovascular, CRM 155851-SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

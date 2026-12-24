@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090266/2023-61</p></td>      <td rowspan="1" colspan="1"><p>XXX.851.512-XX</p></td>      <td rowspan="1" colspan="1"><p>ALDENEI SOUZA CORDOVIL FILHO</p></td>      <td rowspan="1" colspan="1"><p>1305595</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>TEFÉ</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090266/2023-61 | XXX.851.512-XX | ALDENEI SOUZA CORDOVIL FILHO | 1305595 | AM | TEFÉ | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.090266/2023-61</p></td>      <td rowspan="1" colspan="1"><p>XXX.851.512-XX</p></td>      <td rowspan="1" colspan="1"><p>ALDENEI SOUZA CORDOVIL FILHO</p></td>      <td rowspan="1" colspan="1"><p>1305595</p></td>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>URUCURITUBA</p></td>      <td rowspan="1" colspan="1"><p>16/12/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.090266/2023-61 | XXX.851.512-XX | ALDENEI SOUZA CORDOVIL FILHO | 1305595 | AM | URUCURITUBA | 16/12/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

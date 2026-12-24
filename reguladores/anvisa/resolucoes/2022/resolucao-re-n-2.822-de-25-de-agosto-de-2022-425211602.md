@@ -27,4 +27,6 @@ AUGUSTO BENCKE GEYER
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Razão Social - CNPJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Nº do Processo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente do Pedido de Desistência</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Expediente da Petição</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Assunto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO EIRELI - 03.580.620/0001-35</p></td>      <td rowspan="1" colspan="1"><p>25351.522351/2022-31</p></td>      <td rowspan="1" colspan="1"><p>4494074/22-2</p></td>      <td rowspan="1" colspan="1"><p>2656815/22-2</p></td>      <td rowspan="1" colspan="1"><p>8029 - MATERIAL - Registro de Famílias de Material de Uso Médico</p></td>     </tr>    </tbody>   </table>
+| **Razão Social - CNPJ** | **Nº do Processo** | **Expediente do Pedido de Desistência** | **Expediente da Petição** | **Assunto** |
+| --- | --- | --- | --- | --- |
+| MEDSTAR IMPORTAÇÃO E EXPORTAÇÃO EIRELI - 03.580.620/0001-35 | 25351.522351/2022-31 | 4494074/22-2 | 2656815/22-2 | 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico |

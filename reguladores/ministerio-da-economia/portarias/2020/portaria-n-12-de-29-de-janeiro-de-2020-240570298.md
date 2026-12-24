@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 **Art. 2º** As sugestões de órgãos, entidades ou interessados deverão ser apresentadas no formato de planilha editável contendo identificação do dispositivo, texto da minuta, redação proposta, justificativa técnica e legal e dados do proponente, conforme seguinte exemplo:
 
-<table><tr></tr><tr><td><p>Identificação do dispositivo</p></td><td><p>Texto atual da minuta</p></td><td><p>Redação Proposta</p></td><td><p>Justificativa Técnica e Legal</p></td><td><p>Dados do proponente</p></td></tr><tr><td><p>xxxxxx</p></td><td><p>xxxxxx</p></td><td><p>xxxxx</p></td><td><p>xxxxx</p></td><td><p>xxxxx</p></td></tr></table>
+| Identificação do dispositivo | Texto atual da minuta | Redação Proposta | Justificativa Técnica e Legal | Dados do proponente |
+| --- | --- | --- | --- | --- |
+| xxxxxx | xxxxxx | xxxxx | xxxxx | xxxxx |
 
 **Parágrafo único.** As sugestões deverão ser enviadas para o endereço "decoe@mdic.gov.br".
 

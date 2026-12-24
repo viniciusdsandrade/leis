@@ -23,7 +23,15 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Ficam incluídos no Anexo II da Resolução da Câmara de Comércio Exterior nº 125, de 15 de dezembro de 2016, os produtos conforme descrições e alíquotas a seguir discriminadas:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Alíquota</p></td></tr><tr><td><p>8504.50.00</p></td><td><p>- Outras bobinas de reatância e de auto-indução</p></td><td><p>18%</p></td></tr><tr><td><p></p></td><td><p>Ex 002 - Bobinas de auto-indução (indutores) ou bobinas de reatância, em miniatura, concebidas para serem utilizadas em placas de circuito impresso, para montagem em superfície (SMD) ou em furos (PTH).</p></td><td><p>0%</p></td></tr><tr><td><p>3002.90.92</p></td><td><p>Para a saúde humana</p></td><td><p>4%</p></td></tr><tr><td><p></p></td><td><p>Ex 002 - Onasemnogene Abeparvovec-xioi</p></td><td><p>0%</p></td></tr><tr><td><p>3004.90.39</p></td><td><p>Outros</p></td><td><p>8%</p></td></tr><tr><td><p></p></td><td><p>Ex 017 - Contendo salbutamol</p></td><td><p>0%</p></td></tr><tr><td><p></p></td><td><p>Ex 018 - Contendo cloridrato de bupropiona</p></td><td><p>0%</p></td></tr></table>
+| NCM | Descrição | Alíquota |
+| --- | --- | --- |
+| 8504.50.00 | - Outras bobinas de reatância e de auto-indução | 18% |
+|  | Ex 002 - Bobinas de auto-indução (indutores) ou bobinas de reatância, em miniatura, concebidas para serem utilizadas em placas de circuito impresso, para montagem em superfície (SMD) ou em furos (PTH). | 0% |
+| 3002.90.92 | Para a saúde humana | 4% |
+|  | Ex 002 - Onasemnogene Abeparvovec-xioi | 0% |
+| 3004.90.39 | Outros | 8% |
+|  | Ex 017 - Contendo salbutamol | 0% |
+|  | Ex 018 - Contendo cloridrato de bupropiona | 0% |
 
 **Art. 2º** Esta Resolução entrará em vigor na data de sua publicação.
 

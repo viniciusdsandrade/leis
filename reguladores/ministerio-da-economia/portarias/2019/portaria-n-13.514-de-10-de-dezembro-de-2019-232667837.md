@@ -29,4 +29,32 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30202 - Fundação Nacional do Índio - FUNAI</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2065</p></td><td><p>Proteção e Promoção dos Direitos dos Povos Indígenas</p></td><td><p>300.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 423</p></td><td><p>2065 215O</p></td><td><p>Gestão Ambiental e Etnodesenvolvimento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>300.000</p></td></tr><tr><td><p>14 423</p></td><td><p>2065 215O 0014</p></td><td><p>Gestão Ambiental e Etnodesenvolvimento - No Estado de Roraima</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>300.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>6</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>35.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>6</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>265.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>300.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>300.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 81000 - Ministério da Mulher, da Família e dos Direitos Humanos</p></td></tr><tr><td><p>UNIDADE: 81201 - Fundação Nacional do Índio - FUNAI</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2065</p></td><td><p>Proteção e Promoção dos Direitos dos Povos Indígenas</p></td><td><p>300.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 423</p></td><td><p>2065 215O</p></td><td><p>Gestão Ambiental e Etnodesenvolvimento</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>300.000</p></td></tr><tr><td><p>14 423</p></td><td><p>2065 215O 0014</p></td><td><p>Gestão Ambiental e Etnodesenvolvimento - No Estado de Roraima</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>300.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>6</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>35.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>6</p></td><td><p>90</p></td><td><p>0</p></td><td><p>188</p></td><td><p>265.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>300.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>300.000</p></td></tr><tr><td><p></p></td><td></td></tr></table>
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 30202 - Fundação Nacional do Índio - FUNAI |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2065 | Proteção e Promoção dos Direitos dos Povos Indígenas | 300.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 423 | 2065 215O | Gestão Ambiental e Etnodesenvolvimento |  |  |  |  |  |  | 300.000 |
+| 14 423 | 2065 215O 0014 | Gestão Ambiental e Etnodesenvolvimento - No Estado de Roraima |  |  |  |  |  |  | 300.000 |
+|  |  |  | F | 3 | 6 | 90 | 0 | 188 | 35.000 |
+|  |  |  | F | 4 | 6 | 90 | 0 | 188 | 265.000 |
+| TOTAL - FISCAL | 300.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 300.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 81000 - Ministério da Mulher, da Família e dos Direitos Humanos |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 81201 - Fundação Nacional do Índio - FUNAI |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2065 | Proteção e Promoção dos Direitos dos Povos Indígenas | 300.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 423 | 2065 215O | Gestão Ambiental e Etnodesenvolvimento |  |  |  |  |  |  | 300.000 |
+| 14 423 | 2065 215O 0014 | Gestão Ambiental e Etnodesenvolvimento - No Estado de Roraima |  |  |  |  |  |  | 300.000 |
+|  |  |  | F | 3 | 6 | 90 | 0 | 188 | 35.000 |
+|  |  |  | F | 4 | 6 | 90 | 0 | 188 | 265.000 |
+| TOTAL - FISCAL | 300.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 300.000 |  |  |  |  |  |  |  |  |

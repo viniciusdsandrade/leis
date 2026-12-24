@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67676/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67676/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67676"
-sha256_texto: "0c0d971575192d13c6eb224c3d25e673bc3c41ba89dc147e35055c34cbafdeec"
+sha256_texto: "9c49c4d8f01f339ed3efa0da9460454084a55ee4de711522c199fb3144b3a241"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CPS nº 19, de 9 de setembro de 2015
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPINAS/SP, tendo em vista a compet
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplemento de tributos correntes - as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarados nos processos administrativos a seguir indicados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10830.724541/2015-01</p>  			</td>  			<td>  				<p>NANNCY  				UEDA COMERCIO DE CONFECCOES LTDA</p>  			</td>  			<td>  				<p>55.161.418/0001-7</p>  			</td>  		</tr>  	</table>
+| PROCESSO | NOME | CNPJ |
+| --- | --- | --- |
+| 10830.724541/2015-01 | NANNCY UEDA COMERCIO DE CONFECCOES LTDA | 55.161.418/0001-7 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

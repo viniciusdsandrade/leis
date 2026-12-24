@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58507/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58507/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58507"
-sha256_texto: "53993208363a8dacf152d9ead4fb7ed0fdca402f2f5a53efdeeb62ab166be5f0"
+sha256_texto: "8d410f1c3e272416e3cd1074824ff0441cce2cef3dae48e1017e2aca094e4520"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 38, de 20 de novembro de 2014
@@ -35,7 +35,12 @@ CEP 86790-000 Lobato (PR)
 
 **Art. 2º** O estabelecimento supracitado está autorizado a engarrafar os seguintes produtos:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Código  			TIPI</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vodka</p>  		</td>  		<td>  			<p>Matriova</p>  		</td>  		<td>  			<p>950  			ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista</p>  		</td>  		<td>  			<p>Matriova  			Mix Maracuja</p>  		</td>  		<td>  			<p>950  			ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista</p>  		</td>  		<td>  			<p>Matriova  			Mix Citrus</p>  		</td>  		<td>  			<p>950  			ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Bebida  			Alcoólica Mista</p>  		</td>  		<td>  			<p>Matriova  			Mix Frutas Vermelhas</p>  		</td>  		<td>  			<p>950  			ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Código TIPI |
+| --- | --- | --- | --- |
+| Vodka | Matriova | 950 ml | 2208.60.00 |
+| Bebida Alcoólica Mista | Matriova Mix Maracuja | 950 ml | 2208.90.00 |
+| Bebida Alcoólica Mista | Matriova Mix Citrus | 950 ml | 2208.90.00 |
+| Bebida Alcoólica Mista | Matriova Mix Frutas Vermelhas | 950 ml | 2208.90.00 |
 
 **Art. 3º** O estabelecimento fica obrigado a comunicar a esta Delegacia as alterações ocorridas nos elementos constantes no artigo 4º da IN RFB nº 1.432/2013, no prazo de 30 dias contados da data de sua efetivação, bem como continuar atendendo a todos os requisitos que condicionaram a concessão do Registro Especial Obrigatório, sob pena de cancelamento do mesmo nos termos do artigo 8º da referida Instrução Normativa.
 

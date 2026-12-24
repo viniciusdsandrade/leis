@@ -25,11 +25,25 @@ O CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribuições legais 
 
 Suplementação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>1.320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>1.320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>1.320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01</p></td>      <td rowspan="1" colspan="1"><p>Material de consumo</p></td>      <td rowspan="1" colspan="1"><p>450.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.018</p></td>      <td rowspan="1" colspan="1"><p>Materiais de distribuição gratuita</p></td>      <td rowspan="1" colspan="1"><p>450.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>870.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.047</p></td>      <td rowspan="1" colspan="1"><p>Inscrições</p></td>      <td rowspan="1" colspan="1"><p>870.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>1.320.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor (R$)</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>1.320.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>1.320.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>1.320.000,00</td></tr>
+<tr><td>6.3.1.3.01.01</td><td>Material de consumo</td><td>450.000,00</td></tr>
+<tr><td>6.3.1.3.01.01.018</td><td>Materiais de distribuição gratuita</td><td>450.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>870.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.047</td><td>Inscrições</td><td>870.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>1.320.000,00</td></tr>
+</table>
 
 **Art. 2º** O recurso utilizado para a cobertura do crédito adicional suplementar será oriundo do superávit financeiro apurado no exercício anterior, em conformidade com o § 1º do art. 43 da Lei nº 4.320, de 1964, conforme evidenciado no quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1</p></td>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"><p>1.320.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.3.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Superávit Financeiro</p></td>      <td rowspan="1" colspan="1"><p>1.320.000,00</p></td>     </tr>    </tbody>   </table>
+| Conta | Descrição | Valor (R$) |
+| --- | --- | --- |
+| 6.2.3.1 | Previsão Adicional | 1.320.000,00 |
+| 6.2.3.1.01.01.001 | Superávit Financeiro | 1.320.000,00 |
 
 **Art. 3º** Esta Resolução entra em vigor em 15 de agosto de 2024.
 

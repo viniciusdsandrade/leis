@@ -25,7 +25,9 @@ Considerando que foram atendidas as exigências previstas no referido Decreto, b
 
 **Art. 1º** Aprovar a incorporação à Rede Rodoviária sob jurisdição federal o segmento da rodovia distrital DF-001, existente e coincidente com a rodovia federal BR-251/DF, com extensão de 15,2 km, discriminado a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE INÍCIO</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE FIM</p></td>      <td rowspan="1" colspan="1"><p>KM INICIAL</p></td>      <td rowspan="1" colspan="1"><p>KM FINAL</p></td>      <td rowspan="1" colspan="1"><p>EXTENSÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL COINCIDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>251BDF0560</p></td>      <td rowspan="1" colspan="1"><p>ENTR DF-001(A) (EPCT)</p></td>      <td rowspan="1" colspan="1"><p>ENTR BR-040/050/450 (CENTRO RODOVIÁRIO DNIT (BRASÍLIA))</p></td>      <td rowspan="1" colspan="1"><p>45,6</p></td>      <td rowspan="1" colspan="1"><p>60,8</p></td>      <td rowspan="1" colspan="1"><p>15,2</p></td>      <td rowspan="1" colspan="1"><p>DF-001</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | LOCAL DE INÍCIO | LOCAL DE FIM | KM INICIAL | KM FINAL | EXTENSÃO | ESTADUAL COINCIDENTE |
+| --- | --- | --- | --- | --- | --- | --- |
+| 251BDF0560 | ENTR DF-001(A) (EPCT) | ENTR BR-040/050/450 (CENTRO RODOVIÁRIO DNIT (BRASÍLIA)) | 45,6 | 60,8 | 15,2 | DF-001 |
 
 **Art. 2º** A incorporação só se efetivará após a assinatura do Termo de Transferência do Patrimônio, pelo órgão ou entidade Distrital competente e pelo DNIT, concluído inventário conjunto, o qual deverá incluir benfeitorias e acessórios do segmento de rodovia absorvido, nos termos do artigo 2º da Portaria Ministerial nº 069, de 25 de abril de 2006.
 

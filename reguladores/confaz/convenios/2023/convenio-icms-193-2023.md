@@ -31,7 +31,12 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td> <p>273</p> </td> <td> <p>Omalizumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Omalizumabe -150 mg pó liofilizado – por frasco - ampola</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td> <p>274</p> </td> <td> <p>Alfa-alglicosidase</p> </td> <td> <p>3507.90.39</p> </td> <td> <p>Alfa-alglicosidase – 50 mg – pó para solução injetável</p> </td> <td> <p>3003.90.39<br> 3004.90.19</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td>273</td><td>Omalizumabe</td><td>3002.13.00</td><td>Omalizumabe -150 mg pó liofilizado – por frasco - ampola</td><td>3002.15.90</td></tr>
+<tr><td>274</td><td>Alfa-alglicosidase</td><td>3507.90.39</td><td>Alfa-alglicosidase – 50 mg – pó para solução injetável</td><td>3003.90.39<br>3004.90.19</td></tr>
+</table>
 
 ”.
 

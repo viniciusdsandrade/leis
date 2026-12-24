@@ -69,7 +69,35 @@ Os valores unitários de referência para a implementação da referida tecnolog
 
 Tabela 1: Valor unitário de referência da tecnologia (com ISSQN), por UF e tipo de componente energético.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>UF</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Microssistema com Motobomba</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Microssistema com Sistema Fotovoltaico</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>R$ 97.346,18</p></td>      <td rowspan="1" colspan="1"><p>R$ 111.687,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>R$ 101.329,28</p></td>      <td rowspan="1" colspan="1"><p>R$ 115.424,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>R$ 106.024,62</p></td>      <td rowspan="1" colspan="1"><p>R$ 119.891,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>R$ 94.890,76</p></td>      <td rowspan="1" colspan="1"><p>R$ 108.073,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>R$ 102.025,70</p></td>      <td rowspan="1" colspan="1"><p>R$ 116.967,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>R$ 101.004,93</p></td>      <td rowspan="1" colspan="1"><p>R$ 115.643,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>R$ 101.203,64</p></td>      <td rowspan="1" colspan="1"><p>R$ 115.996,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>R$ 100.575,95</p></td>      <td rowspan="1" colspan="1"><p>R$ 115.365,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>R$ 97.311,12</p></td>      <td rowspan="1" colspan="1"><p>R$ 112.231,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>R$ 96.429,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 111.535,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>R$ 105.615,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 121.507,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>R$ 94.681,35</p></td>      <td rowspan="1" colspan="1"><p>R$ 109.666,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>R$ 94.810,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 109.289,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>R$ 96.682,60</p></td>      <td rowspan="1" colspan="1"><p>R$ 110.992,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>R$ 96.801,47</p></td>      <td rowspan="1" colspan="1"><p>R$ 111.015,81</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>R$ 98.285,48</p></td>      <td rowspan="1" colspan="1"><p>R$ 113.542,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>R$ 97.719,65</p></td>      <td rowspan="1" colspan="1"><p>R$ 111.583,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>R$ 105.834,61</p></td>      <td rowspan="1" colspan="1"><p>R$ 120.619,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>R$ 108.250,44</p></td>      <td rowspan="1" colspan="1"><p>R$ 123.928,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>R$ 101.588,33</p></td>      <td rowspan="1" colspan="1"><p>R$ 116.808,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>R$ 98.495,90</p></td>      <td rowspan="1" colspan="1"><p>R$ 112.497,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>R$ 102.337,55</p></td>      <td rowspan="1" colspan="1"><p>R$ 115.692,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>R$ 99.929,90</p></td>      <td rowspan="1" colspan="1"><p>R$ 113.831,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>R$ 116.507,83</p></td>      <td rowspan="1" colspan="1"><p>R$ 134.112,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>R$ 92.807,78</p></td>      <td rowspan="1" colspan="1"><p>R$ 107.527,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>R$ 123.288,25</p></td>      <td rowspan="1" colspan="1"><p>R$ 138.906,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>R$ 95.017,45</p></td>      <td rowspan="1" colspan="1"><p>R$ 109.629,65</p></td>     </tr>    </tbody>   </table>
+| **UF** | **Microssistema com Motobomba** | **Microssistema com Sistema Fotovoltaico** |
+| --- | --- | --- |
+| AC | R$ 97.346,18 | R$ 111.687,60 |
+| AL | R$ 101.329,28 | R$ 115.424,64 |
+| AM | R$ 106.024,62 | R$ 119.891,30 |
+| AP | R$ 94.890,76 | R$ 108.073,57 |
+| BA | R$ 102.025,70 | R$ 116.967,82 |
+| CE | R$ 101.004,93 | R$ 115.643,72 |
+| DF | R$ 101.203,64 | R$ 115.996,37 |
+| ES | R$ 100.575,95 | R$ 115.365,05 |
+| GO | R$ 97.311,12 | R$ 112.231,99 |
+| MA | R$ 96.429,01 | R$ 111.535,63 |
+| MG | R$ 105.615,68 | R$ 121.507,08 |
+| MS | R$ 94.681,35 | R$ 109.666,46 |
+| MT | R$ 94.810,10 | R$ 109.289,05 |
+| PA | R$ 96.682,60 | R$ 110.992,54 |
+| PB | R$ 96.801,47 | R$ 111.015,81 |
+| PE | R$ 98.285,48 | R$ 113.542,59 |
+| PI | R$ 97.719,65 | R$ 111.583,97 |
+| PR | R$ 105.834,61 | R$ 120.619,06 |
+| RJ | R$ 108.250,44 | R$ 123.928,79 |
+| RN | R$ 101.588,33 | R$ 116.808,22 |
+| RO | R$ 98.495,90 | R$ 112.497,21 |
+| RR | R$ 102.337,55 | R$ 115.692,79 |
+| RS | R$ 99.929,90 | R$ 113.831,57 |
+| SC | R$ 116.507,83 | R$ 134.112,08 |
+| SE | R$ 92.807,78 | R$ 107.527,64 |
+| SP | R$ 123.288,25 | R$ 138.906,01 |
+| TO | R$ 95.017,45 | R$ 109.629,65 |
 
 Os valores unitários de referência incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual se submete cada entidade executora contratad.
 

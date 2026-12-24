@@ -29,7 +29,11 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Cristiano de Campos Nogueira</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Carine Emer</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ronei Baldissera</p></td>      <td rowspan="1" colspan="1"><p>7,30</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Cristiano de Campos Nogueira | 9,40 |
+| 2º | Carine Emer | 8,30 |
+| 3º | Ronei Baldissera | 7,30 |
 
 Lista de pessoas candidatas com deficiência:
 

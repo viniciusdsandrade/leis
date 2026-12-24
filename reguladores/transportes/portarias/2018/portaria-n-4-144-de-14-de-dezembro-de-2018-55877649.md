@@ -31,7 +31,9 @@ LUIZ FELIPE CARDOSO DE CARVALHO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Unidade da Federação: Santa Catarina</p><p>Processo nº: 50000.040009/2017-88</p></td></tr></table>
+Unidade da Federação: Santa Catarina
+
+Processo nº: 50000.040009/2017-88
 
 PROGRAMA DE TRABALHO PARA 2018 - 1ª alteração
 
@@ -41,22 +43,70 @@ Relação de empreendimentos
 
 A - Programa de manutenção, recuperação e conservação e de rodovias pavimentadas e não pavimentadas
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Região</p></td><td><p>Extensão (km)</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td></td><td></td><td><p>Pavimentada</p></td><td><p>Não Pavimentada</p></td><td></td></tr><tr><td><p>01. Diversas</p></td><td><p>Superintendencia Extremo Oeste (43 municipios)</p></td><td><p>572,03</p></td><td><p>73,94</p></td><td><p>5.516.04,19</p></td></tr><tr><td></td><td><p>Superintendencia Oeste (46 municipios)</p></td><td><p>668,51</p></td><td><p>146,19</p></td><td><p>6.793.774,55</p></td></tr><tr><td></td><td><p>Superintendencia Meio Oeste (40 municipios)</p></td><td><p>833,38</p></td><td><p>305,87</p></td><td><p>6.037.993,03</p></td></tr><tr><td></td><td><p>Superintendencia Planalto (28 municipios)</p></td><td><p>565,99</p></td><td><p>270,21</p></td><td><p>5.596.774,55</p></td></tr><tr><td></td><td><p>Superintendencia Norte (27 municipios)</p></td><td><p>557,84</p></td><td><p>164,78</p></td><td><p>9.466.732,01</p></td></tr><tr><td></td><td><p>Superintendencia Vale (53 municipios)</p></td><td><p>606,37</p></td><td><p>200,47</p></td><td><p>5.947.797,24</p></td></tr><tr><td></td><td><p>Superintendencia Litoral Centro (13 municipios)</p></td><td><p>290,10</p></td><td><p>94,90</p></td><td><p>5.556.804,24</p></td></tr><tr><td></td><td><p>Superintendencia Litoral Sul (45 municipios)</p></td><td><p>819,43</p></td><td><p>266,34</p></td><td><p>6.900.715,97</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>4.913,65</p></td><td><p>1.522,70</p></td><td><p>51.817.395,78</p></td></tr></table>
+| Rodovia | Região | Extensão (km) | Custo (R$1,00) |  |
+| --- | --- | --- | --- | --- |
+|  |  | Pavimentada | Não Pavimentada |  |
+| 01. Diversas | Superintendencia Extremo Oeste (43 municipios) | 572,03 | 73,94 | 5.516.04,19 |
+|  | Superintendencia Oeste (46 municipios) | 668,51 | 146,19 | 6.793.774,55 |
+|  | Superintendencia Meio Oeste (40 municipios) | 833,38 | 305,87 | 6.037.993,03 |
+|  | Superintendencia Planalto (28 municipios) | 565,99 | 270,21 | 5.596.774,55 |
+|  | Superintendencia Norte (27 municipios) | 557,84 | 164,78 | 9.466.732,01 |
+|  | Superintendencia Vale (53 municipios) | 606,37 | 200,47 | 5.947.797,24 |
+|  | Superintendencia Litoral Centro (13 municipios) | 290,10 | 94,90 | 5.556.804,24 |
+|  | Superintendencia Litoral Sul (45 municipios) | 819,43 | 266,34 | 6.900.715,97 |
+| Total do Programa | 4.913,65 | 1.522,70 | 51.817.395,78 |  |
 
 B - Programa de elaboração de projetos
 
-<table><tr></tr><tr><td><p>Serviço</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>02. Elaboração de projeto executivo de implantação e pavimentação do anel de contorno viário no municipio de Criciúma</p></td><td><p>78.906,24</p></td></tr><tr><td><p>03. Elaboração de projeto de engenharia para pavimentação da rodovia SC-340 no municipio Vitor Meireles ao entroncamento da BR-116</p></td><td><p>1.585.254,89</p></td></tr><tr><td><p>04. Elaboração de projeto de engenharia rodoviária para pavimentação, restauração e construção de rótula nos munucípios de Laguna, Pescaria Brava, Nova Veneza e Balneário Rincão</p></td><td><p>100.399,92</p></td></tr><tr><td><p>05. Elaboração de projeto de engenharia rodoviária para implantação de interseção no municipio de Iporã do Oeste</p></td><td><p>53.068,16</p></td></tr><tr><td><p>06. Elaboração de projeto de engenharia rodoviária para implantação de acesso as comunidades de Estiva e Siqueiro no municipio de Pescaria Brava</p></td><td><p>383.796,37</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>2.201.425,58</p></td></tr></table>
+| Serviço | Custo (R$1,00) |
+| --- | --- |
+| 02. Elaboração de projeto executivo de implantação e pavimentação do anel de contorno viário no municipio de Criciúma | 78.906,24 |
+| 03. Elaboração de projeto de engenharia para pavimentação da rodovia SC-340 no municipio Vitor Meireles ao entroncamento da BR-116 | 1.585.254,89 |
+| 04. Elaboração de projeto de engenharia rodoviária para pavimentação, restauração e construção de rótula nos munucípios de Laguna, Pescaria Brava, Nova Veneza e Balneário Rincão | 100.399,92 |
+| 05. Elaboração de projeto de engenharia rodoviária para implantação de interseção no municipio de Iporã do Oeste | 53.068,16 |
+| 06. Elaboração de projeto de engenharia rodoviária para implantação de acesso as comunidades de Estiva e Siqueiro no municipio de Pescaria Brava | 383.796,37 |
+| Total do Programa | 2.201.425,58 |
 
 C- Programa de restauração, pavimentação e implantação de rodovias
 
-<table><tr></tr><tr><td><p>Rodovia</p></td><td><p>Trecho</p></td><td><p>Extensão (Km)</p></td><td><p>Custo</p><p>(R$1,00)</p></td></tr><tr><td></td><td></td><td><p>Pavimentada</p></td><td><p>Não Pavimentada</p></td><td></td></tr><tr><td><p>07. SC-445</p></td><td><p>Entroncamento BR-101 (município de Içara) - municipio de Criciúma</p></td><td><p>10,00</p></td><td><p>0,00</p></td><td><p>8.915.221,75</p></td></tr><tr><td><p>08. Acesso</p></td><td><p>Rua Edgar Cunha - Acesso a SC-390 que liga os municipios de Orleans, Pindotiba, Pedras Grandes e Tubarão</p></td><td><p>0,58</p></td><td><p>0,00</p></td><td><p>786.728,69</p></td></tr><tr><td><p>09. ICR-358</p></td><td><p>Municipio Balneário Rincão - Bairro Lagoa dos Esteves - Balneário Barra Velha</p></td><td><p>0,00</p></td><td><p>2,71</p></td><td><p>3.105.921,61</p></td></tr><tr><td><p>10. TVO-370</p></td><td><p>Município de Turvo</p></td><td><p>0,00</p></td><td><p>3,59</p></td><td><p>4.490.063,66</p></td></tr><tr><td><p>11. SC-390</p></td><td><p>Municípios de Orleans - municipio Lauro Muller</p></td><td><p>12,97</p></td><td><p>0,00</p></td><td><p>3.256.230,73</p></td></tr><tr><td><p>12. SC-440</p></td><td><p>Município Urussanga - Lauro Muller</p></td><td><p>0,00</p></td><td><p>1,93</p></td><td><p>2.944.862,58</p></td></tr><tr><td><p>13. SC-108</p></td><td><p>Município Forquilhinha - municipio Meleiro</p></td><td><p>0,50</p></td><td><p>0,00</p></td><td><p>149.855,50</p></td></tr><tr><td><p>14. S/Nº</p></td><td><p>Rodovia Manoel Laurentino Gonçalves no municipio Passo de Torres</p></td><td><p>0,51</p></td><td><p>0,00</p></td><td><p>387.585,54</p></td></tr><tr><td><p>15. S/Nº</p></td><td><p>Rua Fernandes Santos no municipio de Garopaba</p></td><td><p>0,00</p></td><td><p>0,35</p></td><td><p>114.775,87</p></td></tr><tr><td><p>16. S/Nº</p></td><td><p>Rua José Salvaro no municipio de Siderópolis</p></td><td><p>0,00</p></td><td><p>0,78</p></td><td><p>585.248,09</p></td></tr><tr><td><p>17. S/Nº</p></td><td><p>Rua Pedro Simon no municipio de Gaspar</p></td><td><p>0,00</p></td><td><p>2,40</p></td><td><p>500.000,00</p></td></tr><tr><td><p>18. S/N°</p></td><td><p>Bairro de Estiva e Siqueiro no municipio de Pescaria Brava</p></td><td><p>0,00</p></td><td><p>4,00</p></td><td><p>4.103.815,12</p></td></tr><tr><td><p>19. S/Nº</p></td><td><p>Rua João Batista Wendhausen Moraes no municipio de Laguna</p></td><td><p>0,00</p></td><td><p>4,82</p></td><td><p>4.274.480,57</p></td></tr><tr><td><p>20. SC-390</p></td><td><p>Pedras Grandes - Orleans</p></td><td><p>0,00</p></td><td><p>1,23</p></td><td><p>818.514,46</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>24,56</p></td><td><p>21,81</p></td><td><p>34.433.304,17</p></td></tr></table>
+| Rodovia | Trecho | Extensão (Km) | Custo<br>(R$1,00) |  |
+| --- | --- | --- | --- | --- |
+|  |  | Pavimentada | Não Pavimentada |  |
+| 07. SC-445 | Entroncamento BR-101 (município de Içara) - municipio de Criciúma | 10,00 | 0,00 | 8.915.221,75 |
+| 08. Acesso | Rua Edgar Cunha - Acesso a SC-390 que liga os municipios de Orleans, Pindotiba, Pedras Grandes e Tubarão | 0,58 | 0,00 | 786.728,69 |
+| 09. ICR-358 | Municipio Balneário Rincão - Bairro Lagoa dos Esteves - Balneário Barra Velha | 0,00 | 2,71 | 3.105.921,61 |
+| 10. TVO-370 | Município de Turvo | 0,00 | 3,59 | 4.490.063,66 |
+| 11. SC-390 | Municípios de Orleans - municipio Lauro Muller | 12,97 | 0,00 | 3.256.230,73 |
+| 12. SC-440 | Município Urussanga - Lauro Muller | 0,00 | 1,93 | 2.944.862,58 |
+| 13. SC-108 | Município Forquilhinha - municipio Meleiro | 0,50 | 0,00 | 149.855,50 |
+| 14. S/Nº | Rodovia Manoel Laurentino Gonçalves no municipio Passo de Torres | 0,51 | 0,00 | 387.585,54 |
+| 15. S/Nº | Rua Fernandes Santos no municipio de Garopaba | 0,00 | 0,35 | 114.775,87 |
+| 16. S/Nº | Rua José Salvaro no municipio de Siderópolis | 0,00 | 0,78 | 585.248,09 |
+| 17. S/Nº | Rua Pedro Simon no municipio de Gaspar | 0,00 | 2,40 | 500.000,00 |
+| 18. S/N° | Bairro de Estiva e Siqueiro no municipio de Pescaria Brava | 0,00 | 4,00 | 4.103.815,12 |
+| 19. S/Nº | Rua João Batista Wendhausen Moraes no municipio de Laguna | 0,00 | 4,82 | 4.274.480,57 |
+| 20. SC-390 | Pedras Grandes - Orleans | 0,00 | 1,23 | 818.514,46 |
+| Total do Programa | 24,56 | 21,81 | 34.433.304,17 |  |
 
 D - Programa de implantação, conservação e manutenção de obras de arte especiais
 
-<table><tr></tr><tr><td><p>Serviço</p></td><td><p>Extensão (m)</p></td><td><p>Custo (R$1,00)</p></td></tr><tr><td><p>21. Ponte sobre o Rio da Pedra no Município de Jacinto Machado</p></td><td><p>45,50</p></td><td><p>1.117.343,33</p></td></tr><tr><td><p>22. Ponte sobre o Rio Capivari no Munucípio de São Martinho</p></td><td><p>30,70</p></td><td><p>351.539,86</p></td></tr><tr><td><p>23. Ponte no Município de Urubici</p></td><td><p>400,00</p></td><td><p>120.642,68</p></td></tr><tr><td><p>24. Ponte em Aguas Mornas no Município de Imaruí</p></td><td><p>12,00</p></td><td><p>169.985,62</p></td></tr><tr><td><p>Total do Programa</p></td><td><p>488,20</p></td><td><p>1.759.511,49</p></td></tr></table>
+| Serviço | Extensão (m) | Custo (R$1,00) |
+| --- | --- | --- |
+| 21. Ponte sobre o Rio da Pedra no Município de Jacinto Machado | 45,50 | 1.117.343,33 |
+| 22. Ponte sobre o Rio Capivari no Munucípio de São Martinho | 30,70 | 351.539,86 |
+| 23. Ponte no Município de Urubici | 400,00 | 120.642,68 |
+| 24. Ponte em Aguas Mornas no Município de Imaruí | 12,00 | 169.985,62 |
+| Total do Programa | 488,20 | 1.759.511,49 |
 
 Cronograma Financeiro
 
 (Valores em R$ 1,00)
 
-<table><tr></tr><tr><td><p>Discriminação</p></td><td><p>Trimestre</p></td><td><p>Total</p><p>Programa</p></td></tr><tr><td></td><td><p>1º</p></td><td><p>2º</p></td><td><p>3º</p></td><td><p>4º</p></td><td></td></tr><tr><td><p>A - Programa de manutenção, recuperação e conservação e de rodovias pavimentadas e não pavimentadas</p></td><td><p>684.936,19</p></td><td><p>10.892.334,90</p></td><td><p>3.247.549,47</p></td><td><p>36.992.575,22</p></td><td><p>51.817.395,78</p></td></tr><tr><td><p>B - Programa de elaboração de projetos executivos</p></td><td><p>0,00</p></td><td><p>78.906,24</p></td><td><p>0,00</p></td><td><p>2.122.519,34</p></td><td><p>2.201.425,58</p></td></tr><tr><td><p>C- Programa de restauração, pavimentação e implantação de rodovias</p></td><td><p>3.495.871,04</p></td><td><p>4.499.532,12</p></td><td><p>1.036.383,46</p></td><td><p>25.401.517,55</p></td><td><p>34.433.304,18</p></td></tr><tr><td><p>D - Programa de implantação, conservação e manutenção de obras de arte especiais</p></td><td><p>128.326,30</p></td><td><p>973.213,56</p></td><td><p>0,00</p></td><td><p>657.971,63</p></td><td><p>1.759.511,49</p></td></tr><tr><td><p>Total da Unidade da Federação</p></td><td><p>4.309.133,53</p></td><td><p>16.443.986,82</p></td><td><p>4.283.932,93</p></td><td><p>65.174.583,74</p></td><td><p>90.211.637,03</p></td></tr></table>
+| Discriminação | Trimestre | Total<br>Programa |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 1º | 2º | 3º | 4º |  |
+| A - Programa de manutenção, recuperação e conservação e de rodovias pavimentadas e não pavimentadas | 684.936,19 | 10.892.334,90 | 3.247.549,47 | 36.992.575,22 | 51.817.395,78 |
+| B - Programa de elaboração de projetos executivos | 0,00 | 78.906,24 | 0,00 | 2.122.519,34 | 2.201.425,58 |
+| C- Programa de restauração, pavimentação e implantação de rodovias | 3.495.871,04 | 4.499.532,12 | 1.036.383,46 | 25.401.517,55 | 34.433.304,18 |
+| D - Programa de implantação, conservação e manutenção de obras de arte especiais | 128.326,30 | 973.213,56 | 0,00 | 657.971,63 | 1.759.511,49 |
+| Total da Unidade da Federação | 4.309.133,53 | 16.443.986,82 | 4.283.932,93 | 65.174.583,74 | 90.211.637,03 |

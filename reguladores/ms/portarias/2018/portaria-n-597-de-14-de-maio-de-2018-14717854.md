@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado o estabelecimento de saúde a seguir, da realização de procedimentos de Cirurgia Cardiovascular Pediátrica, código de serviço/classificação: 0804.
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Geral/Caxias do Sul/RS</p></td><td><p>2223538</p></td><td><p>88.648.761/0018-43</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital Geral/Caxias do Sul/RS | 2223538 | 88.648.761/0018-43 |
 
 **Art. 2º** Os recursos financeiros provenientes desta desabilitação serão mantidos no teto de Média e Alta Complexidade do Estado/Município, de acordo com o vínculo do estabelecimento e a modalidade de gestão.
 

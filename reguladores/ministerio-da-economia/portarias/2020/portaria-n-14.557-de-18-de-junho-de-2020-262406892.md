@@ -81,7 +81,13 @@ VLO = Valor Liberado das Operações em créditos concedidos pelo Agente Finance
 
 **§ 3º** O Agente Financeiro que exceder a Taxa de Juros Média do Agente Financeiro, conforme calculado em 31 de janeiro de 2021, terá sua Cobertura Máxima de Inadimplência multiplicada por um fator, conforme a seguinte tabela:
 
-<table><tr></tr><tr><td><p>Remuneração Média do Agente Financeiro</p></td><td><p>Fator</p></td></tr><tr><td><p>Maior que 1,20% a.m. e até 1,25% a.m.</p></td><td><p>90%</p></td></tr><tr><td><p>Maior que 1,25% a.m. e até 1,30% a.m.</p></td><td><p>80%</p></td></tr><tr><td><p>Maior que 1,30% a.m. e até 1,35% a.m.</p></td><td><p>70%</p></td></tr><tr><td><p>Maior que 1,35% a.m. e até 1,45% a.m.</p></td><td><p>50%</p></td></tr><tr><td><p>Maior que 1,45% a.m.</p></td><td><p>10%</p></td></tr></table>
+| Remuneração Média do Agente Financeiro | Fator |
+| --- | --- |
+| Maior que 1,20% a.m. e até 1,25% a.m. | 90% |
+| Maior que 1,25% a.m. e até 1,30% a.m. | 80% |
+| Maior que 1,30% a.m. e até 1,35% a.m. | 70% |
+| Maior que 1,35% a.m. e até 1,45% a.m. | 50% |
+| Maior que 1,45% a.m. | 10% |
 
 **Art. 5º.** Esta Portaria entra em vigor na data de sua publicação.
 

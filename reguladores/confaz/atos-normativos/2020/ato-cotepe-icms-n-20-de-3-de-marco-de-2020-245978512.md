@@ -29,7 +29,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 "
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>92</p></td><td><p>MG</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>71770689001587</p></td><td><p>3828875370491</p></td><td><p>TOTAL BRASIL DISTRIBUIDORA LTDA</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 92 | MG | SIM | SIM | 71770689001587 | 3828875370491 | TOTAL BRASIL DISTRIBUIDORA LTDA |
 
 ".
 

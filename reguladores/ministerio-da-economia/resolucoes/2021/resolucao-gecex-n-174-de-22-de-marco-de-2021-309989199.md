@@ -23,7 +23,9 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atrib
 
 **Art. 1º** Fica incluído no Anexo II da Resolução nº 125, de 15 de dezembro de 2016, o código da Nomenclatura Comum do Mercosul cuja descrição e alíquota é a seguir discriminada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p><p></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p><p></p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3904.10.10</p><p></p></td>      <td rowspan="1" colspan="1"><p>Obtido por processo de suspensão</p><p></p></td>      <td rowspan="1" colspan="1"><p>4%</p><p></p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | ALÍQUOTA |
+| --- | --- | --- |
+| 3904.10.10 | Obtido por processo de suspensão | 4% |
 
 **§ 1º** A redução de que trata o caput deste artigo, referente ao código 3904.10.10 da Nomenclatura Comum do Mercosul, vigorará pelo prazo de 3 (três) meses, prorrogáveis por igual período, caso o Comitê-Executivo de Gestão da Câmara de Comércio Exterior entenda que as condições de oferta de mercado do bem em questão não tenham sido plenamente restabelecidas.
 

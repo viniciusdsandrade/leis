@@ -493,4 +493,11 @@ CPF:
 
 MODELO DE CRONOGRAMA DETALHADO PARA APRESENTAÇÃO DE DOCUMENTOS E COMPLEMENTAÇÃO DE DADOS E PROVAS ADICIONAIS COMPROBATÓRIAS DE EFICÁCIA CLÍNICA PARA REGISTRO DE PRODUTO DE TERAPIA AVANÇADA CLASSE I OU II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Realização</p></td>      <td rowspan="1" colspan="1"><p>Descrição do item</p><p>Conforme Ofício enviado pela Anvisa</p></td>      <td rowspan="1" colspan="1"><p>Data em que o item estará disponível na empresa</p></td>      <td rowspan="1" colspan="1"><p>Data do Cumprimento em Ato Único para a Anvisa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. 1.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. 1.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. 1.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. 1.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. 1.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1. 1.</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Ordem de Realização | Descrição do item<br>Conforme Ofício enviado pela Anvisa | Data em que o item estará disponível na empresa | Data do Cumprimento em Ato Único para a Anvisa |
+| --- | --- | --- | --- |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |
+| 1. 1. |  |  |  |

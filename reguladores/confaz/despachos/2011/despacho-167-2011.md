@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. PontifíciaUniversidade Católica de São Paulo – PSP
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             Dimas  de Melo Pimenta Sistemas de Ponto e Acesso Ltda       </p><p></p>               </td>    <td>     <p>             61.099.008/0001-41       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número INA0632011, nome: DMPParking, versão:  1.13.0.0, código MD-5: 5cede67d660543bf33e378ad0a1a76e2       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Dimas de Melo Pimenta Sistemas de Ponto e Acesso Ltda | 61.099.008/0001-41 | Laudo de Análise Funcional de PAF-ECF número INA0632011, nome: DMPParking, versão: 1.13.0.0, código MD-5: 5cede67d660543bf33e378ad0a1a76e2 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

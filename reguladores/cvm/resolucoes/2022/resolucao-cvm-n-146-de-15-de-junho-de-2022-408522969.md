@@ -39,7 +39,15 @@ Tributos
 
 Correlação às Normas Internacionais de Contabilidade - IFRIC 21 (BV2013)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONTEXTO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>QUESTÕES</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>8 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>APÊNDICE A - TRANSIÇÃO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXEMPLOS ILUSTRATIVOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| CONTEXTO | 1 |
+| ALCANCE | 2 - 6 |
+| QUESTÕES | 7 |
+| CONSENSO | 8 - 14 |
+| APÊNDICE A - TRANSIÇÃO |  |
+| EXEMPLOS ILUSTRATIVOS |  |
 
 Referências
 

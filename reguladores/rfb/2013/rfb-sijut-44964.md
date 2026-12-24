@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44964/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44964/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44964"
-sha256_texto: "dff2df467f3d2dbfb3124e62f1336c6a2428609e05c0b1c37ef7590135f8a702"
+sha256_texto: "021b1ab7cfc6cc223301d6e75a2a68c6b71c57bcae60d0f521bbbbb5bfbb0d80"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 221, de 15 de agosto de 2013
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 **Artigo 1º.** Baixadas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificadas, por se encontrarem com seus registros cancelados/extintos na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV da IN RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>LEONILDO JOÃO DOS SANTOS PINTO - ME </p>    </td>    <td>    <p>80.286.248/0001-08 </p>    </td>    <td>    <p>10980.009192/2007-61 </p>    </td>   </tr>   <tr>    <td>    <p>IMENGE-COMÉRCIO DE MATERIAIS FOTOGRÁFICOS LTDA-ME </p>    </td>    <td>    <p>01.297.475/0001-54 </p>    </td>    <td>    <p>10980.008320/2008-31 </p>    </td>   </tr>   <tr>    <td>    <p>PMA COMÉRCIO DE MATERIAIS FOTOGRÁFICOS LTDA-ME </p>    </td>    <td>    <p>01.297.476/0001-07 </p>    </td>    <td>    <p>10980.008316/2008-72 </p>    </td>   </tr>   <tr>    <td>    <p>RIED COMÉRCIO DE MATERIAIS FOTOGRÁFICOS LTDA-ME </p>    </td>    <td>    <p>00.091.357/000122 </p>    </td>    <td>    <p>10980.008321/2008-85 </p>    </td>   </tr>   <tr>    <td>    <p>LUIZ CLÁUDIO TEIXEIRA-ME </p>    </td>    <td>    <p>01.499.176/0001-00 </p>    </td>    <td>    <p>11089.720036/2013-20 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| LEONILDO JOÃO DOS SANTOS PINTO - ME | 80.286.248/0001-08 | 10980.009192/2007-61 |
+| IMENGE-COMÉRCIO DE MATERIAIS FOTOGRÁFICOS LTDA-ME | 01.297.475/0001-54 | 10980.008320/2008-31 |
+| PMA COMÉRCIO DE MATERIAIS FOTOGRÁFICOS LTDA-ME | 01.297.476/0001-07 | 10980.008316/2008-72 |
+| RIED COMÉRCIO DE MATERIAIS FOTOGRÁFICOS LTDA-ME | 00.091.357/000122 | 10980.008321/2008-85 |
+| LUIZ CLÁUDIO TEIXEIRA-ME | 01.499.176/0001-00 | 11089.720036/2013-20 |
 
 ARTHUR CEZAR ROCHA CAZELLA

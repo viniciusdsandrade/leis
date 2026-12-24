@@ -63,15 +63,43 @@ II - TRT de Cargo ou Função - R$ 40,00 (quarenta reais);
 
 III - TRT de Receituário/Receita Agrícola/Agronômico - valor conforme o total de receitas selecionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade de Receitas</p></td>      <td rowspan="1" colspan="1"><p>Valor unitário</p></td>      <td rowspan="1" colspan="1"><p>Valor do TRT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 120,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>200</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 160,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>300</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 240,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>350</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 280,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>400</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 320,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>450</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 360,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>500</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,80</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>    </tbody>   </table>
+| Quantidade de Receitas | Valor unitário | Valor do TRT |
+| --- | --- | --- |
+| 50 | R$ 0,80 | R$ 40,00 |
+| 100 | R$ 0,80 | R$ 80,00 |
+| 150 | R$ 0,80 | R$ 120,00 |
+| 200 | R$ 0,80 | R$ 160,00 |
+| 250 | R$ 0,80 | R$ 200,00 |
+| 300 | R$ 0,80 | R$ 240,00 |
+| 350 | R$ 0,80 | R$ 280,00 |
+| 400 | R$ 0,80 | R$ 320,00 |
+| 450 | R$ 0,80 | R$ 360,00 |
+| 500 | R$ 0,80 | R$ 400,00 |
 
 IV - TRT de Crédito Rural: valor da taxa será o correspondente à soma total informada dos projetos de crédito rural:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor total dos Projetos de Crédito Rural</p></td>      <td rowspan="1" colspan="1"><p>Valor do TRT de Crédito Rural (em R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 15,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 10.000,01 até 30.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 30.000,01 até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 25,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 50.000,01 até 100.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 30,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 100.000,01 até 400.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 35,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 400.000,01 até 800.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igual ou superior a R$ 800.000,01</p></td>      <td rowspan="1" colspan="1"><p>Obrigatória a utilização do TRT de Obra ou Serviço</p></td>     </tr>    </tbody>   </table>
+| Valor total dos Projetos de Crédito Rural | Valor do TRT de Crédito Rural (em R$) |
+| --- | --- |
+| até R$ 10.000,00 | R$ 15,00 |
+| de R$ 10.000,01 até 30.000,00 | R$ 20,00 |
+| de R$ 30.000,01 até 50.000,00 | R$ 25,00 |
+| De R$ 50.000,01 até 100.000,00 | R$ 30,00 |
+| de R$ 100.000,01 até 400.000,00 | R$ 35,00 |
+| de R$ 400.000,01 até 800.000,00 | R$ 40,00 |
+| Igual ou superior a R$ 800.000,01 | Obrigatória a utilização do TRT de Obra ou Serviço |
 
 V - TRT Múltiplo Mensal: valor da taxa resultará da soma das taxas aplicáveis, conforme o valor de cada um dos contratos informados (até o limite de 50):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor do Contrato de Obra ou Serviço</p></td>      <td rowspan="1" colspan="1"><p>Taxa aplicável (em R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até R$ 200,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 200,01 até R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 300,01 até R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 500,01 até R$ 1.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 7,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 1.000,01 até R$ 2.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 12,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 2.000,01 até R$ 3.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 18,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>de R$ 3.000,01 até R$ 4.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 25,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Igual ou superior a R$ 4.000,01</p></td>      <td rowspan="1" colspan="1"><p>Obrigatória a utilização do TRT de Obra ou Serviço</p></td>     </tr>    </tbody>   </table>
+| Valor do Contrato de Obra ou Serviço | Taxa aplicável (em R$) |
+| --- | --- |
+| até R$ 200,00 | R$ 1,55 |
+| de R$ 200,01 até R$ 300,00 | R$ 3,15 |
+| de R$ 300,01 até R$ 500,00 | R$ 4,70 |
+| de R$ 500,01 até R$ 1.000,00 | R$ 7,87 |
+| de R$ 1.000,01 até R$ 2.000,00 | R$ 12,65 |
+| de R$ 2.000,01 até R$ 3.000,00 | R$ 18,95 |
+| de R$ 3.000,01 até R$ 4.000,00 | R$ 25,43 |
+| Igual ou superior a R$ 4.000,01 | Obrigatória a utilização do TRT de Obra ou Serviço |
 
 DOS VALORES DE OUTRAS TAXAS DE SERVIÇOS PRESTADOS A PESSOAS FÍSICAS
 

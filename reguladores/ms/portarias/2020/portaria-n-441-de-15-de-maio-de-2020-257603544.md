@@ -27,7 +27,9 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Fica alterado, na Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, o atributo referente à quantidade máxima, do medicamento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>CÓDIGO/NOME</p></td><td><p>ALTERAÇÃO</p></td></tr><tr><td><p>06.04.24.007-4 IDURSULFASE ALFA 2 MG/ML</p><p>SOLUÇÃO INJETÁVEL (FRASCO DE 03 ML)</p></td><td><p>DE: 34</p><p>PARA: 45</p></td></tr></table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.24.007-4 IDURSULFASE ALFA 2 MG/ML<br>SOLUÇÃO INJETÁVEL (FRASCO DE 03 ML) | DE: 34<br>PARA: 45 |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS (SIGTAP), e o Repositório de Terminologia em Saúde (RTS), conforme disposto nesta Portaria.
 

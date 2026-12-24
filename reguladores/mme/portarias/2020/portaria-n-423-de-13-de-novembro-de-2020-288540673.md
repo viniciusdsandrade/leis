@@ -33,4 +33,6 @@ PAULO CÉSAR MAGALHÃES DOMINGUES
 
 ## ANEXO I — GARANTIA FÍSICA DE ENERGIA DA USINA TERMELÉTRICA DENOMINADA UTE PARNAÍBA V
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Usina</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Potência Instalada (MW)</p></td>      <td rowspan="1" colspan="1"><p>FCmáx (%)</p></td>      <td rowspan="1" colspan="1"><p>TEIF (%)</p></td>      <td rowspan="1" colspan="1"><p>IP (%)</p></td>      <td rowspan="1" colspan="1"><p>Inflexibilidade (MWmed)</p></td>      <td rowspan="1" colspan="1"><p>Garantia Física (MWmed)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Parnaíba V</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>385,747</p></td>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>2,00</p></td>      <td rowspan="1" colspan="1"><p>0,0</p></td>      <td rowspan="1" colspan="1"><p>346,8</p></td>     </tr>    </tbody>   </table>
+| Usina | UF | Potência Instalada (MW) | FCmáx (%) | TEIF (%) | IP (%) | Inflexibilidade (MWmed) | Garantia Física (MWmed) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Parnaíba V | MA | 385,747 | 95 | 3,00 | 2,00 | 0,0 | 346,8 |

@@ -29,19 +29,32 @@ CONSELHO: Conselho Regional de Química da IV Região
 
 1ª Reformulação Orçamentária 2019
 
-<table><tr></tr><tr><td><p><strong>Discriminação</strong></p></td><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>CORRENTE</p></td><td><p>52.052.448,00</p></td><td><p>55.858.148,00</p></td></tr><tr><td><p>CAPITAL</p></td><td><p>4.392.800,00</p></td><td><p>1.360.000,00</p></td></tr><tr><td><p>RESERVA DE CONTINGÊNCIA</p></td><td></td><td><p>6.227.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>63.445.248,00</p></td><td><p><strong>63.445.248,00</strong></p></td></tr></table>
+| **Discriminação** | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | 52.052.448,00 | 55.858.148,00 |
+| CAPITAL | 4.392.800,00 | 1.360.000,00 |
+| RESERVA DE CONTINGÊNCIA |  | 6.227.100,00 |
+| TOTAL | 63.445.248,00 | **63.445.248,00** |
 
 CONSELHO: Conselho Regional de Química da V Região
 
 1ª Reformulação Orçamentária 2019
 
-<table><tr></tr><tr><td><p><strong>Discriminação</strong></p></td><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>CORRENTE</p></td><td><p>10.194.800,00</p></td><td><p>10.171.800,00</p></td></tr><tr><td><p>CAPITAL</p></td><td></td><td><p>23.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>10.194.800,00</p></td><td><p><strong>10.194.800,00</strong></p></td></tr></table>
+| **Discriminação** | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | 10.194.800,00 | 10.171.800,00 |
+| CAPITAL |  | 23.000,00 |
+| TOTAL | 10.194.800,00 | **10.194.800,00** |
 
 CONSELHO: Conselho Regional de Química da VII Região
 
 1ª Reformulação Orçamentária 2019
 
-<table><tr></tr><tr><td><p><strong>Discriminação</strong></p></td><td><p>Receita</p></td><td><p>Despesa</p></td></tr><tr><td><p>CORRENTE</p></td><td><p>4.297.800,00</p></td><td><p>4.202.300,00</p></td></tr><tr><td><p>CAPITAL</p></td><td><p>258.580,00</p></td><td><p>354.080,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4.556.380,00</p></td><td><p>4.556.380,00</p></td></tr></table>
+| **Discriminação** | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | 4.297.800,00 | 4.202.300,00 |
+| CAPITAL | 258.580,00 | 354.080,00 |
+| TOTAL | 4.556.380,00 | 4.556.380,00 |
 
 **Art. 2º** Esta resolução entra em vigor na data de sua publicação.
 

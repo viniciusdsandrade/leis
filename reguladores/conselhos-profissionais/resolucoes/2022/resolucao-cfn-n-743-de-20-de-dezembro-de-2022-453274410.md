@@ -41,7 +41,15 @@ VII - pessoas jurídicas enquadradas no regime tributário do SIMPLES.
 
 **§ 2º** Para as demais pessoas jurídicas não incluídas no § 1º deste artigo, serão adotados os valores abaixo conforme a faixa de capital social da empresa:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXAS DO CAPITAL SOCIAL (EM REAIS)</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA ANUIDADE (EM REAIS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 926,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 50.000,01 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.853,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 200.000,01 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.780,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 500.000,01 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.707,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 1.000.000,01 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.634,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 2.000.000,01 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.561,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.415,29</p></td>     </tr>    </tbody>   </table>
+| FAIXAS DO CAPITAL SOCIAL (EM REAIS) | VALOR DA ANUIDADE (EM REAIS) |
+| --- | --- |
+| Até R$ 50.000,00 | R$ 926,91 |
+| De 50.000,01 até 200.000,00 | R$ 1.853,83 |
+| De 200.000,01 até 500.000,00 | R$ 2.780,73 |
+| De 500.000,01 até 1.000.000,00 | R$ 3.707,67 |
+| De 1.000.000,01 até 2.000.000,00 | R$ 4.634,55 |
+| De 2.000.000,01 até 10.000.000,00 | R$ 5.561,48 |
+| Acima de 10.000.000,00 | R$ 7.415,29 |
 
 **§ 3º** As empresas cujo único sócio seja nutricionista regularmente inscrito no seu respectivo Conselho Regional de Nutricionistas enquadradas em quaisquer das situações previstas no § 1º deste artigo, quando requerido, e após deferimento pelos respectivos Regionais, ficarão isentos do pagamento da anuidade prevista no artigo supracitado, desde que o sócio nutricionista esteja em dia com o pagamento de sua anuidade no exercício de 2023.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2568/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2568/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2568"
-sha256_texto: "d9c6297d316d22d1e6bcb72e286b24748cf0d559a288c0690985011c7e11409f"
+sha256_texto: "9482d105063705b7b47fa7b3658d223864f9618080c1c18916f26a6149a322c0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 100, de 22 de julho de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 25 e 26 de julho de
 
 DIA R$ 25/07/94 0,5664 26/07/94 0,5710
 
-<table>   <tr>    <td>                DIA              R$              25/07/94         0,5664              26/07/94         0,5710</td>   </tr>  </table>
+DIA R$ 25/07/94 0,5664 26/07/94 0,5710
 
 OSIRIS DE AZEVEDO LOPES FILHO

@@ -21,11 +21,23 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores das Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>nível FC</p></td>      <td rowspan="1" colspan="1"><p>descrição FC</p></td>      <td rowspan="1" colspan="1"><p>Localização FC</p></td>      <td rowspan="1" colspan="1"><p>valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5347</p></td>      <td rowspan="1" colspan="1"><p>FC-03</p></td>      <td rowspan="1" colspan="1"><p>FC-03</p></td>      <td rowspan="1" colspan="1"><p>Núcleo Permanente de Justiça Restaurativa - NUJURES</p></td>      <td rowspan="1" colspan="1"><p>1.379,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5351</p></td>      <td rowspan="1" colspan="1"><p>FC-02</p></td>      <td rowspan="1" colspan="1"><p>FC-02</p></td>      <td rowspan="1" colspan="1"><p>Centro de Justiça Restaurativa do GAMA - CEJURES GAMA</p></td>      <td rowspan="1" colspan="1"><p>1.185,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="5"><p>2.564,122</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>nível FC</td><td>descrição FC</td><td>Localização FC</td><td>valor R$</td></tr>
+<tr><td>1</td><td>5347</td><td>FC-03</td><td>FC-03</td><td>Núcleo Permanente de Justiça Restaurativa - NUJURES</td><td>1.379,07</td></tr>
+<tr><td>2</td><td>5351</td><td>FC-02</td><td>FC-02</td><td>Centro de Justiça Restaurativa do GAMA - CEJURES GAMA</td><td>1.185,05</td></tr>
+<tr><td>Total</td><td colspan="5">2.564,122</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação da Função Comissionada abaixo relacionada, destinando-o conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>nível FC</p></td>      <td rowspan="1" colspan="1"><p>descrição FC</p></td>      <td rowspan="1" colspan="1"><p>Localização FC</p></td>      <td rowspan="1" colspan="1"><p>valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-05</p></td>      <td rowspan="1" colspan="1"><p>FC-05</p></td>      <td rowspan="1" colspan="1"><p>Núcleo Permanente de Justiça Restaurativa - NUJURES</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.232,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>R$ 2.232,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 331,74</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>nível FC</td><td>descrição FC</td><td>Localização FC</td><td>valor R$</td></tr>
+<tr><td>1</td><td>FC-05</td><td>FC-05</td><td>Núcleo Permanente de Justiça Restaurativa - NUJURES</td><td>R$ 2.232,38</td></tr>
+<tr><td>Total</td><td></td><td></td><td></td><td>R$ 2.232,38</td></tr>
+<tr><td colspan="4">saldo</td><td>R$ 331,74</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

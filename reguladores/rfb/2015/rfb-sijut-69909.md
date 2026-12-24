@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69909/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69909/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69909"
-sha256_texto: "a93de422a7147ae555e0a338ebd1c86fb7cd700936732ba8bbd79ee78d88c0af"
+sha256_texto: "732161f61d9a1690c6b5c7aeada97e9b45ad7b4810d394c27d5e537988e01dfc"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 76, de 30 de novembro de 2015
@@ -25,7 +25,9 @@ O Inspetor Chefe da Receita Federal do Brasil no Estado do Rio de Janeiro, no us
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Nome</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Processo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>JULIANA  				WANDERLEY DAMASCENO</p>  			</td>  			<td>  				<p>105.992.687-35</p>  			</td>  			<td>  				<p>10074.720368/2015-72</p>  			</td>  		</tr>  	</table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JULIANA WANDERLEY DAMASCENO | 105.992.687-35 | 10074.720368/2015-72 |
 
 Art. 2~~º~~ Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

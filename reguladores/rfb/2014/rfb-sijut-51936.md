@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51936/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51936"
-sha256_texto: "d711cebeb34a2c9365c0c954c6d63c7642ff18e1fb0632f1b35eb6ef55d5de19"
+sha256_texto: "983cb2e41974968e3b71a366418c1c39bd8e7fe7dba0c505608d4a1e0a5a655d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 16, de 24 de abril de 2014
@@ -25,7 +25,10 @@ O Delegado da Receita Federal do Brasil em Goiânia – GO, exercendo a atribui�
 
 **Art. 1º** Inscrito no Registro Especial, sob o nº UP-01201/266, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de usuário (UP), enquadrando-o no art. 1º, §1º, inciso II, da mencionada Instrução Normativa.
 
-<table>   <tr>    <td>    <p>Estabelecimento:</p>    </td>    <td>    <p>ALTERNATIVA GRÁFICA EIRELI ME</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>19.506.976/0001-69</p>    </td>   </tr>   <tr>    <td>    <p>Endereço:</p>    </td>    <td>    <p>Rua 19 de Novembro, 159, Qd 10, Lt 01, Vila Maria    Dilce, Goiânia-GO, CEP 74583-037</p>    </td>   </tr>  </table>
+| Estabelecimento: | ALTERNATIVA GRÁFICA EIRELI ME |
+| --- | --- |
+| CNPJ nº: | 19.506.976/0001-69 |
+| Endereço: | Rua 19 de Novembro, 159, Qd 10, Lt 01, Vila Maria Dilce, Goiânia-GO, CEP 74583-037 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF – Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

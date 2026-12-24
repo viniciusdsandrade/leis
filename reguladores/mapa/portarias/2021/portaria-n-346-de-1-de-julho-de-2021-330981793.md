@@ -81,7 +81,20 @@ ANEXO I - SUCO DE UVA
 
 4.1. Os parâmetros físico-químicos do suco de uva integral, adoçado, reconstituído e gaseificado devem obedecer aos limites fixados na tabela 1 abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sólidos solúveis, °Brix, a 20°C.</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sólidos insolúveis, % v/v</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sorbitol endógeno, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool etílico, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>0,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florizina, mg/L (variedades Bordô, Concord, BRS Carmen, BRS Cora e BRS Rúbea)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florizina (demais variedades)</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Sólidos solúveis, °Brix, a 20°C.</td><td>14,0</td><td>-</td></tr>
+<tr><td>Sólidos insolúveis, % v/v</td><td>-</td><td>5,0</td></tr>
+<tr><td>Sorbitol endógeno, g/L</td><td>-</td><td>0,2</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>55</td><td>-</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>10</td></tr>
+<tr><td>Álcool etílico, % v/v a 20°C</td><td>-</td><td>0,49</td></tr>
+<tr><td>Florizina, mg/L (variedades Bordô, Concord, BRS Carmen, BRS Cora e BRS Rúbea)</td><td>-</td><td>2</td></tr>
+<tr><td>Florizina (demais variedades)</td><td colspan="2">Ausência</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. Os parâmetros microbiológicos do suco de uva devem obedecer aos limites fixados em legislação específica da Anvisa.
 
@@ -171,7 +184,19 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do fermentado de uva desalcoolizado devem obedecer aos limites fixados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, expresso sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, expresso cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• elaborado a partir de uvas tintas</p><p>• elaborado a partir de uvas brancas ou rosadas</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• tinto</p><p>• rosé ou rosado</p><p>• branco</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>19,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool etílico, % v/v a 20 °C</p></td>      <td rowspan="1" colspan="2"><p>&lt; 0,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Sulfatos totais, expresso sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, expresso cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• elaborado a partir de uvas tintas<br>• elaborado a partir de uvas brancas ou rosadas</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• tinto<br>• rosé ou rosado<br>• branco</td><td>21,0<br>19,0<br>16,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Álcool etílico, % v/v a 20 °C</td><td colspan="2">&lt; 0,5</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -253,7 +278,24 @@ c) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho de mesa devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>8,6</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p><p>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p><p>1,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho branco e rosé ou rosado</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p><p>Tintos</p><p>Brancos e rosados</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>8,6</td><td>14,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L<br>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</td><td>-<br>-</td><td>1,0<br>1,5</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>150</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho branco e rosé ou rosado</td><td>21,0<br>16,0</td><td>-<br>-</td></tr>
+<tr><td>Sódio, mg/L</td><td>-</td><td>80</td></tr>
+<tr><td>Metanol, mg/L<br>Tintos<br>Brancos e rosados</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho de mesa, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -333,7 +375,23 @@ d) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho leve devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>8,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho rosé ou rosado</p><p>• vinho branco</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>16,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>7,0</td><td>8,5</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>150</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho rosé ou rosado<br>• vinho branco</td><td>21,0<br>16,0<br>16,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho leve, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -445,7 +503,25 @@ c) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho fino devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>8,6</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p><p>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p><p>1,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho branco e rosé ou rosado</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diglucosídeo de malvidina, mg/L (apenas vinho tinto)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p><p>Tintos</p><p>Brancos e rosados</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>8,6</td><td>14,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L<br>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</td><td>-<br>-</td><td>1,0<br>1,5</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>150</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho branco e rosé ou rosado</td><td>21,0<br>16,0</td><td>-<br>-</td></tr>
+<tr><td>Sódio, mg/L</td><td>-</td><td>80</td></tr>
+<tr><td>Diglucosídeo de malvidina, mg/L (apenas vinho tinto)</td><td>-</td><td>15</td></tr>
+<tr><td>Metanol, mg/L<br>Tintos<br>Brancos e rosados</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho fino, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -559,7 +635,25 @@ c) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho nobre devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>14,1</p></td>      <td rowspan="1" colspan="1"><p>16,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p><p>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p><p>1,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho branco e rosé ou rosado</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sódio, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diglucosídeo de malvidina, mg/L (apenas vinho tinto)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p><p>Tintos</p><p>Brancos e rosados</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>14,1</td><td>16,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L<br>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</td><td>-<br>-</td><td>1,0<br>1,5</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>150</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho branco e rosé ou rosado</td><td>21,0<br>16,0</td><td>-<br>-</td></tr>
+<tr><td>Sódio, mg/L</td><td>-</td><td>80</td></tr>
+<tr><td>Diglucosídeo de malvidina, mg/L (apenas vinho tinto)</td><td>-</td><td>15</td></tr>
+<tr><td>Metanol, mg/L<br>Tintos<br>Brancos e rosados</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho nobre, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -655,7 +749,24 @@ c) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho espumante ou espumante natural devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>      <td rowspan="1" colspan="1"><p>13,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pressão, atm a 20°C</p></td>      <td rowspan="1" colspan="1"><p>4,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p><p>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p><p>1,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho branco e rosé ou rosado</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>15,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>10,0</td><td>13,0</td></tr>
+<tr><td>Pressão, atm a 20°C</td><td>4,0</td><td>-</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L<br>- para vinhos que passaram por, no mínimo 2 anos de envelhecimento</td><td>-<br>-</td><td>1,2<br>1,5</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>200</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L</td><td>1,0</td><td>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho branco e rosé ou rosado</td><td>21,0<br>15,0</td><td>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho espumante ou espumante natural, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -725,7 +836,25 @@ c) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho moscato espumante ou moscatel espumante devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pressão atm, a 20°C</p></td>      <td rowspan="1" colspan="1"><p>4,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares, em glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho rosé ou rosado</p><p>• vinho branco</p></td>      <td rowspan="1" colspan="1"><p>19,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>7,0</td><td>10,0</td></tr>
+<tr><td>Pressão atm, a 20°C</td><td>4,0</td><td>-</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>200</td></tr>
+<tr><td>Açúcares, em glicose, g/L</td><td>20,0</td><td>-</td></tr>
+<tr><td>Cinzas, g/L</td><td>1,0</td><td>-</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho rosé ou rosado<br>• vinho branco</td><td>19,0<br>16,0</td><td>-<br>-</td></tr>
+<tr><td>Metanol, mg/L</td><td>-</td><td>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho moscato espumante ou moscatel espumante, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -807,7 +936,24 @@ c) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho frisante devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pressão atm, a 20°C</p></td>      <td rowspan="1" colspan="1"><p>1,1</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho rosé ou rosado</p><p>• vinho branco</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>19,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool metílico, mg/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>7,0</td><td>14,0</td></tr>
+<tr><td>Pressão atm, a 20°C</td><td>1,1</td><td>2,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>200</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho rosé ou rosado<br>• vinho branco</td><td>21,0<br>19,0<br>16,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Álcool metílico, mg/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho frisante, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -893,7 +1039,24 @@ c) os aditivos, mencionando a função de cada aditivos, seguida do seu nome ou 
 
 4.1. Os parâmetros físico-químicos do vinho frisante devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pressão, atm a 20°C</p></td>      <td rowspan="1" colspan="1"><p>2,1</p></td>      <td rowspan="1" colspan="1"><p>3,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfitos (mg/L, de SO2 total)</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho rosé ou rosado</p><p>• vinho branco</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>19,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Glicerol exógeno</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>7,0</td><td>14,0</td></tr>
+<tr><td>Pressão, atm a 20°C</td><td>2,1</td><td>3,9</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Sulfitos (mg/L, de SO2 total)</td><td>-</td><td>200</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho rosé ou rosado<br>• vinho branco</td><td>21,0<br>19,0<br>16,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Glicerol exógeno</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho gaseificado, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -969,7 +1132,21 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do vinho licoroso devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>      <td rowspan="1" colspan="1"><p>18,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>15,0</p><p>13,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>14,0</td><td>18,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>15,0<br>13,0</td><td>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho licoroso, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -1055,7 +1232,21 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do vinho composto devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p></td>      <td rowspan="1" colspan="1"><p>1,5</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• vinho tinto</p><p>• vinho branco ou rosé ou rosado</p></td>      <td rowspan="1" colspan="1"><p>13,0</p><p>10,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>14,0</td><td>20,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L</td><td>1,5</td><td>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• vinho tinto<br>• vinho branco ou rosé ou rosado</td><td>13,0<br>10,0</td><td>-<br>-</td></tr>
+<tr><td>Metanol, mg/L</td><td>-</td><td>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção das leveduras de fermentação no vinho composto, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -1127,7 +1318,22 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do filtrado doce devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>0,5</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, g/L</p></td>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• tinto</p><p>• rosé ou rosado</p><p>• branco</p></td>      <td rowspan="1" colspan="1"><p>21,0</p><p>19,0</p><p>16,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>0,5</td><td>5,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Açúcares totais, g/L</td><td>60</td><td>100</td></tr>
+<tr><td>Cinzas, g/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• tinto<br>• rosé ou rosado<br>• branco</td><td>21,0<br>19,0<br>16,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1191,7 +1397,22 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos da jeropiga devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>0,5</p></td>      <td rowspan="1" colspan="1"><p>18,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais em glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• elaborada com vinho tinto</p><p>• elaborada com vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,5</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• vinho tinto</p><p>• vinho branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• tinto</p><p>• rosé ou rosado</p><p>• branco</p></td>      <td rowspan="1" colspan="1"><p>17,0</p><p>15,0</p><p>13,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante artificial</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>0,5</td><td>18,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Açúcares totais em glicose, g/L</td><td>70</td><td>-</td></tr>
+<tr><td>Cinzas, g/L:<br>• elaborada com vinho tinto<br>• elaborada com vinho branco ou rosado</td><td>1,5<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• vinho tinto<br>• vinho branco ou rosado</td><td>-<br>-</td><td>400<br>300</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• tinto<br>• rosé ou rosado<br>• branco</td><td>17,0<br>15,0<br>13,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Corante artificial</td><td colspan="2">Ausência</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1249,7 +1470,22 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos da mistela devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>0,5</p></td>      <td rowspan="1" colspan="1"><p>18,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, em glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• elaborada com mosto tinto</p><p>• elaborada com mosto branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,1</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• elaborada com mosto tinto</p><p>• elaborada com mosto branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>360</p><p>270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• tinta</p><p>• rosée ou rosada</p><p>• branca</p></td>      <td rowspan="1" colspan="1"><p>17,0</p><p>15,0</p><p>13,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>0,5</td><td>18,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Açúcares totais, em glicose, g/L</td><td>100</td><td>-</td></tr>
+<tr><td>Cinzas, g/L:<br>• elaborada com mosto tinto<br>• elaborada com mosto branco ou rosado</td><td>1,1<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• elaborada com mosto tinto<br>• elaborada com mosto branco ou rosado</td><td>-<br>-</td><td>360<br>270</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• tinta<br>• rosée ou rosada<br>• branca</td><td>17,0<br>15,0<br>13,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Corante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1305,7 +1541,22 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos da mistela composta devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>15,0</p></td>      <td rowspan="1" colspan="1"><p>20,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido cítrico, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, em glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L:</p><p>• elaborada com mosto tinto</p><p>• elaborada com mosto branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>1,1</p><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L:</p><p>• elaborada com mosto tinto</p><p>• elaborada com mosto branco ou rosado</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>      <td rowspan="1" colspan="1"><p>360</p><p>270</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>• tinta</p><p>• rosée ou rosada</p><p>• branca</p></td>      <td rowspan="1" colspan="1"><p>15,0</p><p>14,0</p><p>12,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>15,0</td><td>20,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Ácido cítrico, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Açúcares totais, em glicose, g/L</td><td>70</td><td>-</td></tr>
+<tr><td>Cinzas, g/L:<br>• elaborada com mosto tinto<br>• elaborada com mosto branco ou rosado</td><td>1,1<br>1,0</td><td>-<br>-</td></tr>
+<tr><td>Metanol, mg/L:<br>• elaborada com mosto tinto<br>• elaborada com mosto branco ou rosado</td><td>-<br>-</td><td>360<br>270</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>• tinta<br>• rosée ou rosada<br>• branca</td><td>15,0<br>14,0<br>12,0</td><td>-<br>-<br>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+<tr><td>Corante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1363,7 +1614,21 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do conhaque devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>36,0</p></td>      <td rowspan="1" colspan="1"><p>54,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ésteres, em acetato de etila, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcoóis superiores, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coeficientes de congêneres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>36,0</td><td>54,0</td></tr>
+<tr><td>Açúcares totais, glicose, g/L</td><td>-</td><td>6</td></tr>
+<tr><td>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</td><td>-</td><td>250</td></tr>
+<tr><td>Ésteres, em acetato de etila, mg/100 ml de álcool anidro</td><td>-</td><td>200</td></tr>
+<tr><td>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</td><td>3</td><td>40</td></tr>
+<tr><td>Furfural, mg/100 ml de álcool anidro</td><td>-</td><td>5</td></tr>
+<tr><td>Alcoóis superiores, mg/100 ml de álcool anidro</td><td>150</td><td>1.000</td></tr>
+<tr><td>Coeficientes de congêneres, mg/100 ml de álcool anidro</td><td>250</td><td>1.500</td></tr>
+<tr><td>Metanol, mg/100 ml de álcool anidro</td><td>-</td><td>600</td></tr>
+<tr><td>Cobre, mg/L</td><td>-</td><td>5</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1433,7 +1698,21 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do brandy ou conhaque fino devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>36,0</p></td>      <td rowspan="1" colspan="1"><p>54,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ésteres, em acetato de etila, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcoóis superiores, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coeficientes de congêneres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>36,0</td><td>54,0</td></tr>
+<tr><td>Açúcares totais, glicose, g/L</td><td>-</td><td>6</td></tr>
+<tr><td>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</td><td>-</td><td>250</td></tr>
+<tr><td>Ésteres, em acetato de etila, mg/100 ml de álcool anidro</td><td>-</td><td>200</td></tr>
+<tr><td>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</td><td>3</td><td>40</td></tr>
+<tr><td>Furfural, mg/100 ml de álcool anidro</td><td>-</td><td>5</td></tr>
+<tr><td>Alcoóis superiores, mg/100 ml de álcool anidro</td><td>150</td><td>1.000</td></tr>
+<tr><td>Coeficientes de congêneres, mg/100 ml de álcool anidro</td><td>250</td><td>1.500</td></tr>
+<tr><td>Metanol, mg/100 ml de álcool anidro</td><td>-</td><td>600</td></tr>
+<tr><td>Cobre, mg/L</td><td>-</td><td>5</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1505,7 +1784,21 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos da bagaceira, grappa ou graspa devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>35,0</p></td>      <td rowspan="1" colspan="1"><p>54,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coeficientes de congêneres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>1185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>750</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ésteres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool superiores, mg/100mL de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>35,0</td><td>54,0</td></tr>
+<tr><td>Coeficientes de congêneres, mg/100 ml de álcool anidro</td><td>250</td><td>1185</td></tr>
+<tr><td>Metanol, mg/100 ml de álcool anidro</td><td>-</td><td>750</td></tr>
+<tr><td>Açúcares totais, glicose, g/L</td><td>-</td><td>30</td></tr>
+<tr><td>Cobre, mg/L</td><td>-</td><td>5</td></tr>
+<tr><td>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</td><td>-</td><td>200</td></tr>
+<tr><td>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</td><td>-</td><td>80</td></tr>
+<tr><td>Furfural, mg/100 ml de álcool anidro</td><td>-</td><td>5</td></tr>
+<tr><td>Ésteres, mg/100 ml de álcool anidro</td><td>-</td><td>300</td></tr>
+<tr><td>Álcool superiores, mg/100mL de álcool anidro</td><td>150</td><td>600</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1573,7 +1866,20 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos da aguardente de vinho devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>36,0</p></td>      <td rowspan="1" colspan="1"><p>54,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coeficientes de congêneres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>1185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ésteres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool superiores, mg/100mL de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>36,0</td><td>54,0</td></tr>
+<tr><td>Metanol, mg/100 ml de álcool anidro</td><td>-</td><td>600</td></tr>
+<tr><td>Cobre, mg/L</td><td>-</td><td>5</td></tr>
+<tr><td>Coeficientes de congêneres, mg/100 ml de álcool anidro</td><td>250</td><td>1185</td></tr>
+<tr><td>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</td><td>-</td><td>200</td></tr>
+<tr><td>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</td><td>-</td><td>80</td></tr>
+<tr><td>Furfural, mg/100 ml de álcool anidro</td><td>-</td><td>5</td></tr>
+<tr><td>Ésteres, mg/100 ml de álcool anidro</td><td>-</td><td>300</td></tr>
+<tr><td>Álcool superiores, mg/100mL de álcool anidro</td><td>150</td><td>600</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1637,7 +1943,21 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do pisco devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>38,0</p></td>      <td rowspan="1" colspan="1"><p>54,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coeficientes de congêneres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ésteres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool superiores, mg/100mL de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>38,0</td><td>54,0</td></tr>
+<tr><td>Coeficientes de congêneres, mg/100 ml de álcool anidro</td><td>250</td><td>-</td></tr>
+<tr><td>Açúcares totais, glicose, g/L</td><td>-</td><td>30</td></tr>
+<tr><td>Metanol, mg/100 ml de álcool anidro</td><td>-</td><td>600</td></tr>
+<tr><td>Cobre, mg/L</td><td>-</td><td>5</td></tr>
+<tr><td>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</td><td>-</td><td>200</td></tr>
+<tr><td>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</td><td>-</td><td>80</td></tr>
+<tr><td>Furfural, mg/100 ml de álcool anidro</td><td>-</td><td>5</td></tr>
+<tr><td>Ésteres, mg/100 ml de álcool anidro</td><td>-</td><td>300</td></tr>
+<tr><td>Álcool superiores, mg/100mL de álcool anidro</td><td>150</td><td>600</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1701,7 +2021,20 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do Licor de Conhaque Fino ou de Brandy devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>18,0</p></td>      <td rowspan="1" colspan="1"><p>54,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, expressa ácido acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ésteres, em acetato de etila, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alcoóis superiores, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coeficientes de congêneres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>1.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>18,0</td><td>54,0</td></tr>
+<tr><td>Acidez volátil, expressa ácido acético, mg/100 ml de álcool anidro</td><td>-</td><td>250</td></tr>
+<tr><td>Ésteres, em acetato de etila, mg/100 ml de álcool anidro</td><td>-</td><td>200</td></tr>
+<tr><td>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</td><td>3</td><td>40</td></tr>
+<tr><td>Furfural, mg/100 ml de álcool anidro</td><td>-</td><td>5</td></tr>
+<tr><td>Alcoóis superiores, mg/100 ml de álcool anidro</td><td>150</td><td>1.000</td></tr>
+<tr><td>Coeficientes de congêneres, mg/100 ml de álcool anidro</td><td>250</td><td>1.500</td></tr>
+<tr><td>Metanol, mg/100 ml de álcool anidro</td><td>-</td><td>600</td></tr>
+<tr><td>Cobre, mg/L</td><td>-</td><td>5</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1777,7 +2110,21 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do Licor de Bagaceira ou de grappa devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>18,0</p></td>      <td rowspan="1" colspan="1"><p>54,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coeficientes de congêneres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>      <td rowspan="1" colspan="1"><p>1185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>750</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Açúcares totais, glicose, g/L</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cobre, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Furfural, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ésteres, mg/100 ml de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool superiores, mg/100mL de álcool anidro</p></td>      <td rowspan="1" colspan="1"><p>150</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>18,0</td><td>54,0</td></tr>
+<tr><td>Coeficientes de congêneres, mg/100 ml de álcool anidro</td><td>250</td><td>1185</td></tr>
+<tr><td>Metanol, mg/100 ml de álcool anidro</td><td>-</td><td>750</td></tr>
+<tr><td>Açúcares totais, glicose, g/L</td><td>30</td><td>-</td></tr>
+<tr><td>Cobre, mg/L</td><td>-</td><td>5</td></tr>
+<tr><td>Acidez volátil, em ácido acético, mg/100 ml de álcool anidro</td><td>-</td><td>200</td></tr>
+<tr><td>Aldeídos, em aldeído acético, mg/100 ml de álcool anidro</td><td>-</td><td>80</td></tr>
+<tr><td>Furfural, mg/100 ml de álcool anidro</td><td>-</td><td>5</td></tr>
+<tr><td>Ésteres, mg/100 ml de álcool anidro</td><td>-</td><td>300</td></tr>
+<tr><td>Álcool superiores, mg/100mL de álcool anidro</td><td>150</td><td>600</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1845,7 +2192,16 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do cooler com vinho ou bebida refrescante de vinho devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>350</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p></td>      <td rowspan="1" colspan="1"><p>8,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>3,0</td><td>7,0</td></tr>
+<tr><td>Metanol, mg/L</td><td>-</td><td>350</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>55</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Extrato seco reduzido, g/L</td><td>8,0</td><td>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1915,7 +2271,17 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos da sangria devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>12,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p></td>      <td rowspan="1" colspan="1"><p>0,75</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p></td>      <td rowspan="1" colspan="1"><p>8,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>7,0</td><td>12,0</td></tr>
+<tr><td>Metanol, mg/L</td><td>-</td><td>400</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>55</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Cinzas, g/L</td><td>0,75</td><td>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L</td><td>8,0</td><td>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -1989,7 +2355,17 @@ II - resíduo de agrotóxico não registrado para a cultura da matéria-prima ou
 
 4.1. Os parâmetros físico-químicos do coquetel de vinho ou bebida alcoólica mista de vinho devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>400</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p></td>      <td rowspan="1" colspan="1"><p>0,75</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p></td>      <td rowspan="1" colspan="1"><p>8,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>5,0</td><td>14,0</td></tr>
+<tr><td>Metanol, mg/L</td><td>-</td><td>400</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>55</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>15</td></tr>
+<tr><td>Cinzas, g/L</td><td>0,75</td><td>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L</td><td>8,0</td><td>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -2071,7 +2447,19 @@ c) destilado alcoólico simples.
 
 4.1. Os parâmetros físico-químicos do alcoólico composto devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Graduação alcoólica, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>14,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez total, mEq/L (pH 8,2)</p></td>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>130</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil, mEq/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos totais, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos totais, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Metanol, mg/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p><p>- elaborado com vinho tinto</p><p>- elaborado com vinho branco ou vinho rose</p></td>      <td rowspan="1" colspan="1"><p>1,2</p><p>0,8</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>- elaborado com vinho tinto</p><p>- elaborado com vinho branco</p><p>- elaborado com vinho rose</p></td>      <td rowspan="1" colspan="1"><p>17</p><p>13</p><p>15</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Graduação alcoólica, % v/v a 20°C</td><td>7,0</td><td>14,0</td></tr>
+<tr><td>Acidez total, mEq/L (pH 8,2)</td><td>40</td><td>130</td></tr>
+<tr><td>Acidez volátil, mEq/L</td><td>-</td><td>20</td></tr>
+<tr><td>Sulfatos totais, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos totais, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Metanol, mg/L</td><td>-</td><td>300</td></tr>
+<tr><td>Cinzas, g/L<br>- elaborado com vinho tinto<br>- elaborado com vinho branco ou vinho rose</td><td>1,2<br>0,8</td><td>-<br>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>- elaborado com vinho tinto<br>- elaborado com vinho branco<br>- elaborado com vinho rose</td><td>17<br>13<br>15</td><td>-<br>-<br>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 
@@ -2163,7 +2551,17 @@ c) Aditivo corante natural que confira à bebida coloração semelhante à do vi
 
 4.1. Os parâmetros físico-químicos do vinagre devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool etílico, % v/v a 20°C</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil ácido acético g/100ml</p></td>      <td rowspan="1" colspan="1"><p>4,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato seco reduzido, g/L</p><p>- elaborado com vinho tinto e rosado</p><p>- elaborado com vinho branco</p></td>      <td rowspan="1" colspan="1"><p>7,0</p><p>6,0</p></td>      <td rowspan="1" colspan="1"><p>-</p><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Álcool etílico, % v/v a 20°C</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L</td><td>1,0</td><td>-</td></tr>
+<tr><td>Sulfatos, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Acidez volátil ácido acético g/100ml</td><td>4,0</td><td>-</td></tr>
+<tr><td>Extrato seco reduzido, g/L<br>- elaborado com vinho tinto e rosado<br>- elaborado com vinho branco</td><td>7,0<br>6,0</td><td>-<br>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 4.2. É admitida turbidez proveniente da manutenção do fermento utilizado, desde que esteja garantida a estabilidade e segurança do produto e esta informação esteja corretamente descrita na rotulagem destes produtos.
 
@@ -2269,7 +2667,17 @@ c) Aditivo corante natural que confira à bebida coloração semelhante à do vi
 
 4.1. Os parâmetros físico-químicos do vinagre balsâmico devem obedecer aos limites fixados na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acidez volátil ácido acético (g/100 ml)</p></td>      <td rowspan="1" colspan="1"><p>5,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Álcool etílico, % vol/vol a 20°C</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cinzas, g/L</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sulfatos, em sulfato de potássio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cloretos, em cloreto de sódio, g/L</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extrato Seco Reduzido, g/L</p></td>      <td rowspan="1" colspan="1"><p>7,0</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Edulcorante</p></td>      <td rowspan="1" colspan="2"><p>Ausência</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>Acidez volátil ácido acético (g/100 ml)</td><td>5,0</td><td>-</td></tr>
+<tr><td>Álcool etílico, % vol/vol a 20°C</td><td>-</td><td>1,0</td></tr>
+<tr><td>Cinzas, g/L</td><td>1,0</td><td>-</td></tr>
+<tr><td>Sulfatos, em sulfato de potássio, g/L</td><td>-</td><td>1,2</td></tr>
+<tr><td>Cloretos, em cloreto de sódio, g/L</td><td>-</td><td>1,0</td></tr>
+<tr><td>Extrato Seco Reduzido, g/L</td><td>7,0</td><td>-</td></tr>
+<tr><td>Edulcorante</td><td colspan="2">Ausência</td></tr>
+</table>
 
 **5. Composição**
 

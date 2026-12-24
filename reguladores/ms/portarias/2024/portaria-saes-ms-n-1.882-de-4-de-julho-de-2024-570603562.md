@@ -41,15 +41,39 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 BA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Alclin Hospital de Olhos LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 33.921.495/0004-93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3542998</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Altino Seberto Barros, nº 241, Bairro Itaigara, Salvador/BA, CEP: 41810-570.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 BA 02
+
+I - denominação: Alclin Hospital de Olhos LTDA
+
+II - CNPJ: 33.921.495/0004-93
+
+III - CNES: 3542998
+
+IV - endereço: Altino Seberto Barros, nº 241, Bairro Itaigara, Salvador/BA, CEP: 41810-570.
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 MA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: UDI Oftalmo - Instituto Maranhense de Oftalmologia LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.848.643/0001-79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9398392</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Prof. Carlos Cunha, nº 01, sala 07, Bairro Jacaraty, São Luís/MA, CEP: 65.076-820.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 MA 02
+
+I - denominação: UDI Oftalmo - Instituto Maranhense de Oftalmologia LTDA
+
+II - CNPJ: 12.848.643/0001-79
+
+III - CNES: 9398392
+
+IV - endereço: Prof. Carlos Cunha, nº 01, sala 07, Bairro Jacaraty, São Luís/MA, CEP: 65.076-820.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Centro Hospitalar de Guaratinguetá Da Vinci</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 40.876.290/0001-56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2867257</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Juscelino Kubitscheck de Oliveira, 1301 - Campo do Galvão, Guaratinguetá/SP, CEP: 12.505-300</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 SP 08
+
+I - denominação: Centro Hospitalar de Guaratinguetá Da Vinci
+
+II - CNPJ: 40.876.290/0001-56
+
+III - CNES: 2867257
+
+IV - endereço: Juscelino Kubitscheck de Oliveira, 1301 - Campo do Galvão, Guaratinguetá/SP, CEP: 12.505-300
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -57,15 +81,31 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 BA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Beatriz da Silva Oliveira, oftalmologista, CRM 23857 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rodolfo José Correia Nunes, , oftalmologista, CRM 17978 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 BA 02
+
+I - responsável técnico: Beatriz da Silva Oliveira, oftalmologista, CRM 23857 - BA;
+
+II - membro: Rodolfo José Correia Nunes, , oftalmologista, CRM 17978 - BA.
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 MA 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Jose Bonifacio Barbosa Junior, oftalmologia, CRM 3916 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Marcus Vinícius Vieira Pinheiro, oftalmologista, CRM 5446 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Julia Brandão de Paiva Teixeira Custodio, oftalmologia, CRM 7762 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Adriana Leite Xavier, oftalmologia, CMR 4310 - MA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 MA 02
+
+I - responsável técnico: Jose Bonifacio Barbosa Junior, oftalmologia, CRM 3916 - MA;
+
+II - membro: Marcus Vinícius Vieira Pinheiro, oftalmologista, CRM 5446 - MA;
+
+III - membro: Julia Brandão de Paiva Teixeira Custodio, oftalmologia, CRM 7762 - MA;
+
+IV - membro: Adriana Leite Xavier, oftalmologia, CMR 4310 - MA.
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Samuel de Morais Tavares, oftalmologista, CRM 172432 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Rafael Augusto de Freitas, oftalmologista, CRM 172762 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 SP 08
+
+I - responsável técnico: Samuel de Morais Tavares, oftalmologista, CRM 172432 - SP;
+
+II - membro: Rafael Augusto de Freitas, oftalmologista, CRM 172762 - SP.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -77,7 +117,11 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 24 SP 10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ana Marcela Rojas Fonseca Hial, hematologista e hemoterapeuta, CRM 129124 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Eloisa Moreira Martin, hematologista e hemoterapeuta, CRM 90788 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 24 SP 10
+
+I - responsável técnico: Ana Marcela Rojas Fonseca Hial, hematologista e hemoterapeuta, CRM 129124 - SP;
+
+II - membro: Eloisa Moreira Martin, hematologista e hemoterapeuta, CRM 90788 - SP.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 4 (quatro) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

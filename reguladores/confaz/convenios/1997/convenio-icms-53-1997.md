@@ -35,7 +35,11 @@ O percentual constante da Tabela III do Anexo I ao Convênio ICMS 105/92 , de 25
 
 TABELA III
 
-<table><tr><td colspan="3">            <p>     GASOLINA AUTOMOTIVA E ÁLCOOL ANIDRO    </p>   </td>  </tr><tr><td>            <p>     Unidade Federada    </p>   </td>   <td>            <p>     Operações internas    </p>   </td>   <td>            <p>     Operações interestaduais    </p>   </td>  </tr><tr><td>            <p>     AMAZONAS    </p>   </td>   <td>            <p>     65,03%    </p>   </td>   <td>            <p>     112,57%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">GASOLINA AUTOMOTIVA E ÁLCOOL ANIDRO</td></tr>
+<tr><td>Unidade Federada</td><td>Operações internas</td><td>Operações interestaduais</td></tr>
+<tr><td>AMAZONAS</td><td>65,03%</td><td>112,57%</td></tr>
+</table>
 
 Cláusula segunda
 

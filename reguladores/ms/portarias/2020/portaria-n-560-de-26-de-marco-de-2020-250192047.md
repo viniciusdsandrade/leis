@@ -71,4 +71,36 @@ LUIZ HENRIQUE MADETTA
 
 Tabela de valores por hora de atividade para fins de pagamento de Gratificação por Encargo de Curso ou Concurso (GECC)
 
-<table><tr></tr><tr><td><p>Grupo</p></td><td><p>Atividades</p></td><td><p>Titulação</p></td><td><p>Percentual incidente sobre o maior vencimento básico da administração pública federal por hora trabalhada (%)</p></td></tr><tr><td><p>I</p></td><td><p>i) Instrutoria ou Tutoria em ação de educação realizada na modalidade presencial ou a distância;</p></td><td><p>Doutorado</p></td><td><p>0,62</p></td></tr><tr><td></td><td></td><td><p>Mestrado</p></td><td><p>0,59</p></td></tr><tr><td></td><td></td><td><p>Especialista</p></td><td><p>0,55</p></td></tr><tr><td></td><td></td><td><p>Graduado</p></td><td><p>0,51</p></td></tr><tr><td></td><td></td><td><p>Nível médio</p></td><td><p>0,48</p></td></tr><tr><td></td><td><p>ii) Conferencista ou palestrante em ações de educação realizada na modalidade presencial ou a distância;</p></td><td><p>-</p></td><td><p>0,55</p></td></tr><tr><td><p>II</p></td><td><p>Coordenação técnico-pedagógica de ações de educação presencial ou a distância;</p></td><td><p>Doutorado</p></td><td><p>0,59</p></td></tr><tr><td></td><td></td><td><p>Mestrado</p></td><td><p>0,55</p></td></tr><tr><td></td><td></td><td><p>Especialista</p></td><td><p>0,51</p></td></tr><tr><td></td><td></td><td><p>Graduado</p></td><td><p>0,48</p></td></tr><tr><td></td><td></td><td><p>Nível médio</p></td><td><p>0,44</p></td></tr><tr><td><p>III</p></td><td><p>Elaboração, ampliação, adaptação e/ou revisão de material didático para uso nas ações de educação presencial ou a distância;</p></td><td><p>Doutorado</p></td><td><p>0,62</p></td></tr><tr><td></td><td></td><td><p>Mestrado</p></td><td><p>0,59</p></td></tr><tr><td></td><td></td><td><p>Especialista</p></td><td><p>0,55</p></td></tr><tr><td></td><td></td><td><p>Graduado</p></td><td><p>0,51</p></td></tr><tr><td></td><td></td><td><p>Nível médio</p></td><td><p>0,48</p></td></tr><tr><td><p>IV</p></td><td><p>Elaboração de material multimídia para utilização em ações de educação realizadas na modalidade a distância;</p></td><td><p>Doutorado</p></td><td><p>0,62</p></td></tr><tr><td></td><td></td><td><p>Mestrado</p></td><td><p>0,59</p></td></tr><tr><td></td><td></td><td><p>Especialista</p></td><td><p>0,55</p></td></tr><tr><td></td><td></td><td><p>Graduado</p></td><td><p>0,51</p></td></tr><tr><td></td><td></td><td><p>Nível médio</p></td><td><p>0,48</p></td></tr><tr><td><p>V</p></td><td><p>Atuação em banca examinadora ou de comissão para exames orais, análise curricular, correção de provas discursivas, elaboração de questões de provas ou para julgamento de recursos intentados por candidatos;</p></td><td><p>Doutorado</p></td><td><p>0,44</p></td></tr><tr><td></td><td></td><td><p>Mestrado</p></td><td><p>0,40</p></td></tr><tr><td></td><td></td><td><p>Especialista</p></td><td><p>0,37</p></td></tr><tr><td><p>VI</p></td><td><p>Participação em logística de preparação e de realização de curso, concurso público, envolvendo atividades de planejamento, coordenação, supervisão, execução (incluso avaliação de resultado);</p></td><td><p>Planejamento</p></td><td><p>0,55</p></td></tr><tr><td></td><td></td><td><p>Coordenação</p></td><td><p>0,55</p></td></tr><tr><td></td><td></td><td><p>Supervisão</p></td><td><p>0,37</p></td></tr><tr><td></td><td></td><td><p>Execução</p></td><td><p>0,29</p></td></tr><tr><td><p>VII</p></td><td><p>Participação em supervisão, fiscalização e aplicação de avaliação de provas de concurso público.</p></td><td><p>Supervisão</p></td><td><p>0,37</p></td></tr><tr><td></td><td></td><td><p>Fiscalização</p></td><td><p>0,26</p></td></tr><tr><td></td><td></td><td><p>Aplicação</p></td><td><p>0,18</p></td></tr></table>
+| Grupo | Atividades | Titulação | Percentual incidente sobre o maior vencimento básico da administração pública federal por hora trabalhada (%) |
+| --- | --- | --- | --- |
+| I | i) Instrutoria ou Tutoria em ação de educação realizada na modalidade presencial ou a distância; | Doutorado | 0,62 |
+|  |  | Mestrado | 0,59 |
+|  |  | Especialista | 0,55 |
+|  |  | Graduado | 0,51 |
+|  |  | Nível médio | 0,48 |
+|  | ii) Conferencista ou palestrante em ações de educação realizada na modalidade presencial ou a distância; | - | 0,55 |
+| II | Coordenação técnico-pedagógica de ações de educação presencial ou a distância; | Doutorado | 0,59 |
+|  |  | Mestrado | 0,55 |
+|  |  | Especialista | 0,51 |
+|  |  | Graduado | 0,48 |
+|  |  | Nível médio | 0,44 |
+| III | Elaboração, ampliação, adaptação e/ou revisão de material didático para uso nas ações de educação presencial ou a distância; | Doutorado | 0,62 |
+|  |  | Mestrado | 0,59 |
+|  |  | Especialista | 0,55 |
+|  |  | Graduado | 0,51 |
+|  |  | Nível médio | 0,48 |
+| IV | Elaboração de material multimídia para utilização em ações de educação realizadas na modalidade a distância; | Doutorado | 0,62 |
+|  |  | Mestrado | 0,59 |
+|  |  | Especialista | 0,55 |
+|  |  | Graduado | 0,51 |
+|  |  | Nível médio | 0,48 |
+| V | Atuação em banca examinadora ou de comissão para exames orais, análise curricular, correção de provas discursivas, elaboração de questões de provas ou para julgamento de recursos intentados por candidatos; | Doutorado | 0,44 |
+|  |  | Mestrado | 0,40 |
+|  |  | Especialista | 0,37 |
+| VI | Participação em logística de preparação e de realização de curso, concurso público, envolvendo atividades de planejamento, coordenação, supervisão, execução (incluso avaliação de resultado); | Planejamento | 0,55 |
+|  |  | Coordenação | 0,55 |
+|  |  | Supervisão | 0,37 |
+|  |  | Execução | 0,29 |
+| VII | Participação em supervisão, fiscalização e aplicação de avaliação de provas de concurso público. | Supervisão | 0,37 |
+|  |  | Fiscalização | 0,26 |
+|  |  | Aplicação | 0,18 |

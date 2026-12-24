@@ -35,14 +35,32 @@ RAFAEL INÁCIO MARQUES VELOSO LEMES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: Distrito Federal</p><p>Processo nº 50000.033280/2023-13</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: Distrito Federal
+
+Processo nº 50000.033280/2023-13
 
 1ª Alteração DO PROGRAMA DE TRABALHO PARA 2024
 
 Programa de Infraestrutura Rodoviária - Resumo
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obras e Serviços de Infraestrutura no Sistema de Transportes</p></td>      <td rowspan="1" colspan="1"><p>13.145.280,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do Programa</p></td>      <td rowspan="1" colspan="1"><p>13.145.280,76</p></td>     </tr>    </tbody>   </table>
+| Descrição | Valor R$ |
+| --- | --- |
+| Obras e Serviços de Infraestrutura no Sistema de Transportes | 13.145.280,76 |
+| Total do Programa | 13.145.280,76 |
 
 Cronograma Físico Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Propostas</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Elaboração de Projetos</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>545.000,00</p></td>      <td rowspan="1" colspan="1"><p>545.000,00</p></td>      <td rowspan="1" colspan="1"><p>545.000,00</p></td>      <td rowspan="1" colspan="1"><p>1.635.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - Recuperação de Obras Especiais</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>360.000,00</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>      <td rowspan="1" colspan="1"><p>760.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Fiscalização e Gerenciamento</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>466.666,67</p></td>      <td rowspan="1" colspan="1"><p>466.666,67</p></td>      <td rowspan="1" colspan="1"><p>466.666,67</p></td>      <td rowspan="1" colspan="1"><p>1.400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Manutenção de Rodovias</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>646.333,45</p></td>      <td rowspan="1" colspan="1"><p>646.333,45</p></td>      <td rowspan="1" colspan="1"><p>646.333,45</p></td>      <td rowspan="1" colspan="1"><p>1.939.000,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E - Gerenciamento de Pavimento</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1.184.641,58</p></td>      <td rowspan="1" colspan="1"><p>1.184.641,58</p></td>      <td rowspan="1" colspan="1"><p>1.184.641,58</p></td>      <td rowspan="1" colspan="1"><p>3.553.924,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F - Modelagem da Informação da Construção - BIM</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>233.333,33</p></td>      <td rowspan="1" colspan="1"><p>233.333,33</p></td>      <td rowspan="1" colspan="1"><p>233.333,33</p></td>      <td rowspan="1" colspan="1"><p>700.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G - Aquisição Máquinas e Equipamentos</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.957.355,65</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.957.355,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H - Segurança Viária</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Totais</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.493.330,69</p></td>      <td rowspan="1" colspan="1"><p>3.375.975,04</p></td>      <td rowspan="1" colspan="1"><p>3.375.975,04</p></td>      <td rowspan="1" colspan="1"><p>13.145.280,76</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Propostas</td><td colspan="4">Trimestre</td><td>Total</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>A - Elaboração de Projetos</td><td>-</td><td>545.000,00</td><td>545.000,00</td><td>545.000,00</td><td>1.635.000,00</td></tr>
+<tr><td>B - Recuperação de Obras Especiais</td><td>-</td><td>360.000,00</td><td>200.000,00</td><td>200.000,00</td><td>760.000,00</td></tr>
+<tr><td>C - Fiscalização e Gerenciamento</td><td>-</td><td>466.666,67</td><td>466.666,67</td><td>466.666,67</td><td>1.400.000,00</td></tr>
+<tr><td>D - Manutenção de Rodovias</td><td>-</td><td>646.333,45</td><td>646.333,45</td><td>646.333,45</td><td>1.939.000,36</td></tr>
+<tr><td>E - Gerenciamento de Pavimento</td><td>-</td><td>1.184.641,58</td><td>1.184.641,58</td><td>1.184.641,58</td><td>3.553.924,75</td></tr>
+<tr><td>F - Modelagem da Informação da Construção - BIM</td><td>-</td><td>233.333,33</td><td>233.333,33</td><td>233.333,33</td><td>700.000,00</td></tr>
+<tr><td>G - Aquisição Máquinas e Equipamentos</td><td>-</td><td>2.957.355,65</td><td>-</td><td>-</td><td>2.957.355,65</td></tr>
+<tr><td>H - Segurança Viária</td><td>-</td><td>100.000,00</td><td>100.000,00</td><td>-</td><td>200.000,00</td></tr>
+<tr><td>Totais</td><td>-</td><td>6.493.330,69</td><td>3.375.975,04</td><td>3.375.975,04</td><td>13.145.280,76</td></tr>
+</table>

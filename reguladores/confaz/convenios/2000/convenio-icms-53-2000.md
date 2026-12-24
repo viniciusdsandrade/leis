@@ -49,13 +49,28 @@ I - relativamente à gasolina automotiva e álcool anidro:
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="3">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva e Álcool Anidro     </p>    </td>   </tr><tr><td rowspan="2">               <p>      Internas     </p>    </td>    <td rowspan="2">               <p>      Interestaduais     </p>    </td>   </tr><tr></tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      18,55%     </p>    </td>    <td>               <p>      58,07%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="3">UF</td><td colspan="2">Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td rowspan="2">Internas</td><td rowspan="2">Interestaduais</td></tr>
+<tr></tr>
+<tr><td>GO</td><td>18,55%</td><td>58,07%</td></tr>
+</table>
 
 II - relativamente à gasolina automotiva:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AM     </p>    </td>    <td>               <p>      91,49%     </p>    </td>    <td>               <p>      155,33%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      90,24%     </p>    </td>    <td>               <p>      153,65%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      97,06%     </p>    </td>    <td>               <p>      163,42%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      98,63%     </p>    </td>    <td>               <p>      164,84%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      96,08%     </p>    </td>    <td>               <p>      161,44%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      94,29%     </p>    </td>    <td>               <p>      155,40%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      109,40%     </p>    </td>    <td>               <p>      179,18%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>AM</td><td>91,49%</td><td>155,33%</td></tr>
+<tr><td>GO</td><td>90,24%</td><td>153,65%</td></tr>
+<tr><td>MT</td><td>97,06%</td><td>163,42%</td></tr>
+<tr><td>PA</td><td>98,63%</td><td>164,84%</td></tr>
+<tr><td>SC</td><td>96,08%</td><td>161,44%</td></tr>
+<tr><td>SE</td><td>94,29%</td><td>155,40%</td></tr>
+<tr><td>TO</td><td>109,40%</td><td>179,18%</td></tr>
+</table>
 
 Cláusula quarta
 
@@ -65,13 +80,32 @@ I - relativamente à gasolina automotiva e álcool anidro:
 
 ## ANEXO I — OPERAÇÕES REALIZADAS POR DISTRIBUIDORAS
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      16,37%     </p>    </td>    <td>               <p>      55,16%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>GO</td><td>16,37%</td><td>55,16%</td></tr>
+</table>
 
 II - relativamente à gasolina automotiva:
 
 ## ANEXO II — OPERAÇÕES REALIZADAS POR REFINARIA DE PETRÓLEO OU SUAS BASES
 
-<table><tr><td rowspan="2">               <p>      UF     </p>    </td>    <td colspan="2">               <p>      Gasolina Automotiva     </p>    </td>   </tr><tr><td>               <p>      Internas     </p>    </td>    <td>               <p>      Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      62,08%     </p>    </td>    <td>               <p>      116,12%     </p>    </td>   </tr><tr><td>               <p>      AM     </p>    </td>    <td>               <p>      62,13%     </p>    </td>    <td>               <p>      116,16%     </p>    </td>   </tr><tr><td>               <p>      AP     </p>    </td>    <td>               <p>      76,03%     </p>    </td>    <td>               <p>      134,71%     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      63,17%     </p>    </td>    <td>               <p>      117,56%     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      60,45%     </p>    </td>    <td>               <p>      113,94%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      61,08%     </p>    </td>    <td>               <p>      114,77%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      77,84%     </p>    </td>    <td>               <p>      137,09%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      58,51%     </p>    </td>    <td>               <p>      111,34%     </p>    </td>   </tr><tr><td>               <p>      PR     </p>    </td>    <td>               <p>      66,01%     </p>    </td>    <td>               <p>      121,21%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      66,02%     </p>    </td>    <td>               <p>      121,36%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      60,00%     </p>    </td>    <td>               <p>      117,57%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      77,29%     </p>    </td>    <td>               <p>      136,38%     </p>    </td>   </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td></tr>
+<tr><td>AL</td><td>62,08%</td><td>116,12%</td></tr>
+<tr><td>AM</td><td>62,13%</td><td>116,16%</td></tr>
+<tr><td>AP</td><td>76,03%</td><td>134,71%</td></tr>
+<tr><td>BA</td><td>63,17%</td><td>117,56%</td></tr>
+<tr><td>ES</td><td>60,45%</td><td>113,94%</td></tr>
+<tr><td>GO</td><td>61,08%</td><td>114,77%</td></tr>
+<tr><td>MT</td><td>77,84%</td><td>137,09%</td></tr>
+<tr><td>PA</td><td>58,51%</td><td>111,34%</td></tr>
+<tr><td>PR</td><td>66,01%</td><td>121,21%</td></tr>
+<tr><td>SC</td><td>66,02%</td><td>121,36%</td></tr>
+<tr><td>SE</td><td>60,00%</td><td>117,57%</td></tr>
+<tr><td>TO</td><td>77,29%</td><td>136,38%</td></tr>
+</table>
 
 Cláusula quinta
 

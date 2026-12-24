@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>CE</p></td><td><p>MARANGUAPE</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MARANGUAPE</p></td><td><p>36000227001201800</p></td><td><p>37780003</p></td><td><p>1.000.000,00</p></td><td><p>1.000.000,00</p></td><td><p>10122201545250023</p></td></tr><tr><td><p>PR</p></td><td><p>SANTA MONICA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SANTA MONICA</p></td><td><p>36000226997201800</p></td><td><p>28740011</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>10122201545250041</p></td></tr><tr><td><p>SE</p></td><td><p>SAO CRISTOVAO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000227058201800</p></td><td><p>29790011</p></td><td><p>84.475,00</p></td><td><p>84.475,00</p></td><td><p>10122201545250028</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>1.184.475,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | MARANGUAPE | FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MARANGUAPE | 36000227001201800 | 37780003 | 1.000.000,00 | 1.000.000,00 | 10122201545250023 |
+| PR | SANTA MONICA | FUNDO MUNICIPAL DE SAUDE DE SANTA MONICA | 36000226997201800 | 28740011 | 100.000,00 | 100.000,00 | 10122201545250041 |
+| SE | SAO CRISTOVAO | FUNDO MUNICIPAL DE SAUDE | 36000227058201800 | 29790011 | 84.475,00 | 84.475,00 | 10122201545250028 |
+| TOTAL | 3 PROPOSTAS |  | 1.184.475,00 |  |  |  |  |

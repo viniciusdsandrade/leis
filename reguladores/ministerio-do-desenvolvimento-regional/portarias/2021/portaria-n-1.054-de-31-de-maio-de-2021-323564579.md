@@ -21,7 +21,10 @@ A SECRETÁRIA NACIONAL DE PROTEÇÃO E DEFESA CIVIL, substituta, no uso da compe
 
 **Art. 1º** Reconhecer o Estado de Calamidade Pública na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Sertaneja</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>6.773</p></td>      <td rowspan="1" colspan="1"><p>03/02/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011868/2021-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Chopinzinho</p></td>      <td rowspan="1" colspan="1"><p>Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19)</p></td>      <td rowspan="1" colspan="1"><p>201</p></td>      <td rowspan="1" colspan="1"><p>25/05/2021</p></td>      <td rowspan="1" colspan="1"><p>59051.011883/2021-63</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Sertaneja | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 6.773 | 03/02/2021 | 59051.011868/2021-15 |
+| PR | Chopinzinho | Doenças Infecciosas Virais - 1.5.1.1.0 (COVID-19) | 201 | 25/05/2021 | 59051.011883/2021-63 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

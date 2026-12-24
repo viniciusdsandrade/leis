@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 10 MT 01</p></td></tr><tr><td><p>II - membro: Gabriela Pilau de Abreu, oftalmologista, CRM 7982.</p></td></tr></table>
+I - Nº do SNT 1 11 10 MT 01
+
+II - membro: Gabriela Pilau de Abreu, oftalmologista, CRM 7982.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.261/SAS/MS, de 9 de agosto de 2018, publicada no Diário Oficial da União nº 154, de 10 de agosto de 2018, Seção 1, página 119 os membros a seguir:
 
@@ -43,7 +45,17 @@ RIM: 24.08
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 18 DF 01</p></td></tr><tr><td><p>II - membro: Gilvan Furtado de Queiroz II, urologista, CRM 17255;</p></td></tr><tr><td><p>III - membro: Arnoldo Velloso da Casta Filho, urologista, CRM 16979;</p></td></tr><tr><td><p>IV - membro: Rafael da Rosa Ergang, urologista, CRM 16411;</p></td></tr><tr><td><p>V - membro: Homero Ribeiro de Paula Filho, urologista, CRM 15092;</p></td></tr><tr><td><p>VI- membro: Manuel Otton de Paiva Fernandes, urologista, CRM 19228.</p></td></tr></table>
+I - Nº do SNT 1 01 18 DF 01
+
+II - membro: Gilvan Furtado de Queiroz II, urologista, CRM 17255;
+
+III - membro: Arnoldo Velloso da Casta Filho, urologista, CRM 16979;
+
+IV - membro: Rafael da Rosa Ergang, urologista, CRM 16411;
+
+V - membro: Homero Ribeiro de Paula Filho, urologista, CRM 15092;
+
+VI- membro: Manuel Otton de Paiva Fernandes, urologista, CRM 19228.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.256/SAS/MS, de 9 de agosto de 2018, publicada no Diário Oficial da União nº 154, de 10 de agosto de 2018, Seção 1, páginas 120 e 121 o membro a seguir:
 
@@ -51,7 +63,9 @@ RIM: 24.08
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 02 MG 51</p></td></tr><tr><td><p>II - membro: Gustavo Figueiredo Carneiro, urologista, CRM 52298.</p></td></tr></table>
+I - Nº do SNT 1 01 02 MG 51
+
+II - membro: Gustavo Figueiredo Carneiro, urologista, CRM 52298.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pela Portaria nº 2.046 SAS/MS, de 28 de dezembro de 2018, publicada no Diário Oficial da União nº 250, de 31 de dezembro de 2018, Seção 1, página 122 e 123 o membro a seguir:
 
@@ -59,7 +73,9 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 13 RJ 10</p></td></tr><tr><td><p>II - membro: Anne Louise de Oliveira, nefrologista, CRM 52748943.</p></td></tr></table>
+I - Nº do SNT 1 01 13 RJ 10
+
+II - membro: Anne Louise de Oliveira, nefrologista, CRM 52748943.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pela Portaria nº 2.011/SAS/MS, de 21 de dezembro de 2018, publicada no Diário Oficial da União nº 249, de 28 de dezembro de 2018, Seção 1, páginas 427 o membro a seguir:
 
@@ -67,7 +83,9 @@ RIM: 24.08
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 00 SC 03</p></td></tr><tr><td><p>II - membro: Rafael Medeiros Ribeiro, cirurgião nefrologista, CRM 25928.</p></td></tr></table>
+I - Nº do SNT 1 01 00 SC 03
+
+II - membro: Rafael Medeiros Ribeiro, cirurgião nefrologista, CRM 25928.
 
 **Art. 6º** Fica incluído na equipe de transplante habilitada pela Portaria nº 990/SAS/MS, de 4 de julho de 2018, publicada no Diário Oficial da União nº 129, de 6 de julho de 2018, Seção 1, páginas 116 e 117 o membro a seguir:
 
@@ -75,7 +93,9 @@ CORAÇÃO 24.11
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 14 SP 22</p></td></tr><tr><td><p>II - membro: Carolina Casadei dos Santos, cardiologista, CRM 127011.</p></td></tr></table>
+I - Nº do SNT 1 03 14 SP 22
+
+II - membro: Carolina Casadei dos Santos, cardiologista, CRM 127011.
 
 **Art. 7º** Esta Portaria entra em vigor na data de sua publicação.
 

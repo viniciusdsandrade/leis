@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72518/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72518/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72518"
-sha256_texto: "c8436d3e00478cdff784eff35cc30c12b94c873e93b7cf6fb62f4190c740ab77"
+sha256_texto: "de481b44f8704d4bdbeb2592d73abc39299e4d2c678498f40b1f76af3d24bd03"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 16, de 22 de março de 2016
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOAÇABA-SC, no uso das atribuições
 
 **Art. 1º** - Fica a pessoa jurídica a seguir identificada CO-HABILITADA a operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura - REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>SETA  			ENGENHARIA S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>76.359.785/0001-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto</p>  		</td>  		<td>  			<p>EOL  			Delfina I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Portaria  			de aprovação do projeto</p>  		</td>  		<td>  			<p>Portaria  			MME nº 243, de 29/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Titularidade  			do projeto</p>  		</td>  		<td>  			<p>ENEL  			GREEN POWER DELFINA A EÓLICA S.A. (CNPJ 21.552.886/0001-56)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  </table>
+| Nome empresarial | SETA ENGENHARIA S/A |
+| --- | --- |
+| CNPJ | 76.359.785/0001-55 |
+| Nome do projeto | EOL Delfina I |
+| Portaria de aprovação do projeto | Portaria MME nº 243, de 29/07/2015 |
+| Titularidade do projeto | ENEL GREEN POWER DELFINA A EÓLICA S.A. (CNPJ 21.552.886/0001-56) |
+| Setor de infraestrutura favorecido | Energia |
 
 Art. 2~~º~~ - A co-habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

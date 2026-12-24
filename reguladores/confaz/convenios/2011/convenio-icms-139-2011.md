@@ -29,6 +29,15 @@ C O N V Ê N I O
 
 **Cláusula primeira** Os itens 163 e 164 do Anexo Único do Convênio ICMS 87/02 , de 28 de junho de 2002, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="3"> <p>163</p> </td> <td rowspan="3"> <p>Insulina Humana NPH</p> <p>  </p><p></p> </td> <td rowspan="3"> <p>2937.12.00</p> </td> <td> <p> 100 Ui/ml sus inj ct frasco ampola vd inc x 10 ml </p><p></p>  </td> <td rowspan="3"> <p>3004.31.00</p> <p>3003.31.00</p> </td> </tr><tr><td> <p> 100 Ui/ml sol inj ct refil/carpule vd inc x 3 ml </p><p></p>  </td> </tr><tr><td> <p> 100 Ui/ml sus inj ct frasco ampola vd inc x 5 ml </p><p></p>  </td> </tr><tr><td rowspan="3"> <p>164</p> </td> <td rowspan="3"> <p>Insulina Humana Regular</p> </td> <td rowspan="3"> <p>2937.12.00</p> </td> <td> <p>100 Ui/ml sol inj ct frasco ampola vd inc x 10 ml</p> </td> <td rowspan="3"> <p>3004.31.00</p> <p>3003.31.00</p> </td> </tr><tr><td> <p> 100 Ui/ml sol inj ct refil/carpule vd inc x 3 ml </p><p></p>  </td> </tr><tr><td> <p>100 Ui/ml sol inj ct frasco ampola vd inc x 5 ml</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="3">163</td><td rowspan="3">Insulina Humana NPH</td><td rowspan="3">2937.12.00</td><td>100 Ui/ml sus inj ct frasco ampola vd inc x 10 ml</td><td rowspan="3">3004.31.00<br>3003.31.00</td></tr>
+<tr><td>100 Ui/ml sol inj ct refil/carpule vd inc x 3 ml</td></tr>
+<tr><td>100 Ui/ml sus inj ct frasco ampola vd inc x 5 ml</td></tr>
+<tr><td rowspan="3">164</td><td rowspan="3">Insulina Humana Regular</td><td rowspan="3">2937.12.00</td><td>100 Ui/ml sol inj ct frasco ampola vd inc x 10 ml</td><td rowspan="3">3004.31.00<br>3003.31.00</td></tr>
+<tr><td>100 Ui/ml sol inj ct refil/carpule vd inc x 3 ml</td></tr>
+<tr><td>100 Ui/ml sol inj ct frasco ampola vd inc x 5 ml</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional.

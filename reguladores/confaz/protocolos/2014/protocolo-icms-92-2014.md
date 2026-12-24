@@ -27,11 +27,23 @@ baixado_em: 2026-11-23
 
 **Cláusula primeira** Os itens 10, 14, 18, 55, 61, 84 e 88 do Anexo Único do Protocolo ICMS 88/09, de 23 de julho de 2009, passam a vigorar com a seguinte redação:
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Partes de refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros, descritos nos itens 2, 3, 4, 5, 6, 7, 8, 9 e 13</p> </td> <td> <p>8418.99.00"</p> </td> </tr><tr><td> <p>"14</p> </td> <td> <p>Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos itens 11, 12 e 88</p> </td> <td> <p>8421.9"</p> </td> </tr><tr><td> <p>"18</p> </td> <td> <p>Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si</p> </td> <td> <p>8443.9"</p> </td> </tr><tr><td> <p>“49</p> </td> <td> <p>Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos itens 42 a 48</p> </td> <td> <p>8516.90.00”</p> </td> </tr><tr><td> <p>"55</p> </td> <td> <p>Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia; partes e acessórios. Exceto os de uso automotivo.</p> </td> <td> <p>8519</p> <p>8522</p> <p>8527.1"</p> </td> </tr><tr><td> <p>"61</p> </td> <td> <p>Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518</p> </td> <td> <p>8527.9"</p> </td> </tr><tr><td> <p>"84</p> </td> <td> <p>Máquinas e aparelhos de ar-condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente</p> </td> <td> <p>8415.10</p> <p>8415.8"</p> </td> </tr><tr><td> <p>"88</p> </td> <td> <p>Aparelhos elétricos para filtrar ou depurar água</p> </td> <td> <p>8421.21.00"</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| 10 | Partes de refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros, descritos nos itens 2, 3, 4, 5, 6, 7, 8, 9 e 13 | 8418.99.00" |
+| "14 | Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos itens 11, 12 e 88 | 8421.9" |
+| "18 | Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si | 8443.9" |
+| “49 | Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos itens 42 a 48 | 8516.90.00” |
+| "55 | Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia; partes e acessórios. Exceto os de uso automotivo. | 8519<br>8522<br>8527.1" |
+| "61 | Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518 | 8527.9" |
+| "84 | Máquinas e aparelhos de ar-condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente | 8415.10<br>8415.8" |
+| "88 | Aparelhos elétricos para filtrar ou depurar água | 8421.21.00" |
 
 **Cláusula segunda** Ficam acrescentados os itens 84.1 e 97 ao Anexo Único do Protocolo ICMS 88/09, de 23 de julho de 2009:
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NCM/SH</p> </td> </tr><tr><td> <p>"84.1</p> </td> <td> <p>Outras partes para máquinas e aparelhos de ar condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente</p> </td> <td> <p>8415.90.90"</p> </td> </tr><tr><td> <p>"97</p> </td> <td> <p>Climatizadores de ar</p> </td> <td> <p>8479.60.00"</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NCM/SH |
+| --- | --- | --- |
+| "84.1 | Outras partes para máquinas e aparelhos de ar condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente | 8415.90.90" |
+| "97 | Climatizadores de ar | 8479.60.00" |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

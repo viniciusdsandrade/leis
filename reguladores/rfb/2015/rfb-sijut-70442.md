@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70442/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70442/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70442"
-sha256_texto: "9387a89dde8877eb5511a96a0cb233c080fa17dc7e92a2ba6e689ea51e53c01d"
+sha256_texto: "472bc88461bbca2bdc54363f7fdcf2c064429a505338fd36d20204f35a94e5f4"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 18, de 17 de dezembro de 2015
@@ -27,13 +27,17 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Nº  				REGISTRO</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>7A/03.299</p>  			</td>  			<td>  				<p>ANDERSON  				PISSIGATE DE SOUZA</p>  			</td>  			<td>  				<p>056.742.437-51</p>  			</td>  			<td>  				<p>12466.002896/2005-96</p>  			</td>  		</tr>  	</table>
+| Nº REGISTRO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7A/03.299 | ANDERSON PISSIGATE DE SOUZA | 056.742.437-51 | 12466.002896/2005-96 |
 
 **Art. 2º** Incluída no registro de Despachantes Aduaneiros a seguinte inscrição:
 
 .
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>NOME</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>PROCESSO</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>ANDERSON  					PISSIGATE DE SOUZA</p>  				</td>  				<td>  					<p>056.742.437-51</p>  				</td>  				<td>  					<p>12466.720884/2015-19</p>  				</td>  			</tr>  		</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| ANDERSON PISSIGATE DE SOUZA | 056.742.437-51 | 12466.720884/2015-19 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

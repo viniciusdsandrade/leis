@@ -47,4 +47,10 @@ Cláusula primeira Os Estados e o Distrito Federal ficam autorizados a conceder 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Princípio Ativo</p> </td> <td> <p>Apresentação</p> </td> <td> <p>NCM Medicamento</p> </td> </tr><tr><td colspan="4"> <p>Nova redação dada ao item 1 do Anexo Único pelo Conv. ICMS 93/23, efeitos a partir de 01.10.23.</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Risdiplam</p> </td> <td> <p>0,75 mg/mL x 80 mL – pó para solução oral</p> </td> <td> <p>3004.90.69</p> </td> </tr><tr><td colspan="4"> <p>Redação original, efeitos até 30.09.23.</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Risdiplam</p> </td> <td> <p>0,75 mg/mL x 80 mL – pó para solução oral</p> </td> <td> <p>3003.90.99</p> <p>3004.90.99</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td>Princípio Ativo</td><td>Apresentação</td><td>NCM Medicamento</td></tr>
+<tr><td colspan="4">Nova redação dada ao item 1 do Anexo Único pelo Conv. ICMS 93/23, efeitos a partir de 01.10.23.</td></tr>
+<tr><td>1</td><td>Risdiplam</td><td>0,75 mg/mL x 80 mL – pó para solução oral</td><td>3004.90.69</td></tr>
+<tr><td colspan="4">Redação original, efeitos até 30.09.23.</td></tr>
+<tr><td>1</td><td>Risdiplam</td><td>0,75 mg/mL x 80 mL – pó para solução oral</td><td>3003.90.99<br>3004.90.99</td></tr>
+</table>

@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 07 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Hospital das Clínicas da Faculdade de Medicina de Marília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 24.082.016/0001-59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2025507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Dr. Reinaldo Machado, 255, Marilia-SP, CEP - 17.519-080.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 07 SP 08
+
+II - Denominação: Hospital das Clínicas da Faculdade de Medicina de Marília
+
+III - CNPJ: 24.082.016/0001-59
+
+IV - CNES: 2025507
+
+V - Endereço: Rua Dr. Reinaldo Machado, 255, Marilia-SP, CEP - 17.519-080.
 
 **Art. 2°** A renovação de autorização concedida por meio desta Portaria terá validade de 2 (dois) anos.
 

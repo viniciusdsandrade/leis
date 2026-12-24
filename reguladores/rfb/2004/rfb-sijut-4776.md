@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4776/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4776/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4776"
-sha256_texto: "ae3fad123e7345275cd79882402e18d5ac6630ebef752f2b24cf8347f8e3eb1b"
+sha256_texto: "89045c7883063b4295b4e0b7f912a944023e90585007584e5fed78f45fc8681e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 46, de 14 de outubro de 2004
@@ -29,7 +29,10 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VIGÊNCIA I UNIVERSAL PRATA 04/10/2004 I UNIVERSAL CLASSIC 04/10/2004
 
-<table>    <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>      </td>    <td>    <p>MARCA    COMERCIAL</p>      </td>    <td>     <p>VIGÊNCIA</p>      </td>    </tr>   <tr>    <td>    <p>I</p>      </td>    <td>     <p>UNIVERSAL    PRATA</p>      </td>    <td>    <p>04/10/2004</p>      </td>    </tr>   <tr>    <td>     <p>I</p>      </td>    <td>    <p>UNIVERSAL    CLASSIC</p>      </td>    <td>    <p>04/10/2004</p>            </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- |
+| I | UNIVERSAL PRATA | 04/10/2004 |
+| I | UNIVERSAL CLASSIC | 04/10/2004 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

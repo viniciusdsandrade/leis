@@ -31,8 +31,60 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2038</p></td><td><p>Democracia e Aperfeiçoamento da Gestão Pública</p></td><td><p>1.054.761</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.054.761</p></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7 0001</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.054.761</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>250</p></td><td><p>1.054.761</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.054.761</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.054.761</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0903</p></td><td><p>Operações Especiais: Transferências Constitucionais e as Decorrentes de Legislação Específica</p></td><td><p>230.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 845</p></td><td><p>0903 00RC</p></td><td><p>Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>230.000.000</p></td></tr><tr><td><p>28 845</p></td><td><p>0903 00RC 0001</p></td><td><p>Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>230.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>230.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>230.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>230.000.000</p><p></p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2038 | Democracia e Aperfeiçoamento da Gestão Pública | 1.054.761 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 121 | 2038 20U7 | Censos Demográfico, Agropecuário e Geográfico |  |  |  |  |  |  | 1.054.761 |
+| 04 121 | 2038 20U7 0001 | Censos Demográfico, Agropecuário e Geográfico - Nacional |  |  |  |  |  |  | 1.054.761 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 250 | 1.054.761 |
+| TOTAL - FISCAL | 1.054.761 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.054.761 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0903 | Operações Especiais: Transferências Constitucionais e as Decorrentes de Legislação Específica | 230.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 845 | 0903 00RC | Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte |  |  |  |  |  |  | 230.000.000 |
+| 28 845 | 0903 00RC 0001 | Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte - Nacional |  |  |  |  |  |  | 230.000.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100 | 230.000.000 |
+| TOTAL - FISCAL | 230.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 230.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 25000 - Ministério da Economia</p></td></tr><tr><td><p>UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2038</p></td><td><p>Democracia e Aperfeiçoamento da Gestão Pública</p></td><td><p>1.054.761</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.054.761</p></td></tr><tr><td><p>04 121</p></td><td><p>2038 20U7 0001</p></td><td><p>Censos Demográfico, Agropecuário e Geográfico - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>1.054.761</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.054.761</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>1.054.761</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>1.054.761</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E S F</p></td><td><p>G N D</p></td><td><p>R P</p></td><td><p>M O D</p></td><td><p>I U</p></td><td><p>F T E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0903</p></td><td><p>Operações Especiais: Transferências Constitucionais e as Decorrentes de Legislação Específica</p></td><td><p>230.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 845</p></td><td><p>0903 00RC</p></td><td><p>Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>230.000.000</p></td></tr><tr><td><p>28 845</p></td><td><p>0903 00RC 0001</p></td><td><p>Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>230.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>230.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>230.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>230.000.000</p></td></tr></table>
+| ÓRGÃO: 25000 - Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 25301 - Fundação Instituto Brasileiro de Geografia e Estatística |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 2038 | Democracia e Aperfeiçoamento da Gestão Pública | 1.054.761 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 04 121 | 2038 20U7 | Censos Demográfico, Agropecuário e Geográfico |  |  |  |  |  |  | 1.054.761 |
+| 04 121 | 2038 20U7 0001 | Censos Demográfico, Agropecuário e Geográfico - Nacional |  |  |  |  |  |  | 1.054.761 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 1.054.761 |
+| TOTAL - FISCAL | 1.054.761 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 1.054.761 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E S F | G N D | R P | M O D | I U | F T E | VALOR |
+| 0903 | Operações Especiais: Transferências Constitucionais e as Decorrentes de Legislação Específica | 230.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 845 | 0903 00RC | Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte |  |  |  |  |  |  | 230.000.000 |
+| 28 845 | 0903 00RC 0001 | Antecipação de pagamento de honorários periciais em ações que tramitem nos Juizados Especiais Federais nas quais o INSS seja parte - Nacional |  |  |  |  |  |  | 230.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 230.000.000 |
+| TOTAL - FISCAL | 230.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 230.000.000 |  |  |  |  |  |  |  |  |

@@ -25,7 +25,9 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DA SECRETARIA ESPECIAL DE COMÉ
 
 "CXLI - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 11, de 19 de novembro de 2019, publicada no D.O.U. de 22 de novembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2903.15.00</p></td><td><p>--Dicloreto de etileno (ISO) (1,2-dicloroetano)</p></td><td><p>2%</p></td><td><p>400.000 toneladas</p></td><td><p>26/11/2019 a 25/11/2020</p></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2903.15.00 | --Dicloreto de etileno (ISO) (1,2-dicloroetano) | 2% | 400.000 toneladas | 26/11/2019 a 25/11/2020 |
 
 ....................................................................................
 
@@ -35,7 +37,10 @@ c) para fins de controle da cota, serão computadas as LI emitidas ao amparo do 
 
 "CXLII - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 11, de 19 de novembro de 2019, publicada no D.O.U. de 22 de novembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>3002.20.21</p></td><td><p>Contra a gripe</p></td><td><p>0%</p></td><td><p>20.000.000 de doses</p></td><td><p>26/11/2019 a 25/11/2020</p></td></tr><tr><td></td><td><p>Ex 001 - Vacinas influenza trivalentes</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 3002.20.21 | Contra a gripe | 0% | 20.000.000 de doses | 26/11/2019 a 25/11/2020 |
+|  | Ex 001 - Vacinas influenza trivalentes |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 
@@ -45,7 +50,12 @@ c) caso seja constatado o esgotamento da cota global, a SUEXT não emitirá nova
 
 "CXLIII - Resolução do Comitê Executivo de Gestão da Câmara de Comércio Exterior nº 11, de 19 de novembro de 2019, publicada no D.O.U. de 22 de novembro de 2019:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.20.00</p></td><td><p>- Fios de alta tenacidade, de poliésteres, mesmo texturizados</p></td><td><p>2%</p></td><td><p>688 toneladas</p></td><td><p>26/11/2019 a 25/11/2020</p></td></tr><tr><td></td><td><p>Ex 002 - Fios de alta tenacidade, de poliésteres, com título igual ou superior a 1.100 decitex, mas não superior a 1.160 decitex,</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>tenacidade igual ou superior a 750 cN/dtex, mas não superior a 770 cN/dtex, encolhimento igual ou superior a 12%, mas não superior a 16%, e</p></td><td></td><td></td><td></td></tr><tr><td></td><td><p>alongamento à ruptura maior que 85 N, apresentados em bobinas com peso superior a 85 g.</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.20.00 | - Fios de alta tenacidade, de poliésteres, mesmo texturizados | 2% | 688 toneladas | 26/11/2019 a 25/11/2020 |
+|  | Ex 002 - Fios de alta tenacidade, de poliésteres, com título igual ou superior a 1.100 decitex, mas não superior a 1.160 decitex, |  |  |  |
+|  | tenacidade igual ou superior a 750 cN/dtex, mas não superior a 770 cN/dtex, encolhimento igual ou superior a 12%, mas não superior a 16%, e |  |  |  |
+|  | alongamento à ruptura maior que 85 N, apresentados em bobinas com peso superior a 85 g. |  |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

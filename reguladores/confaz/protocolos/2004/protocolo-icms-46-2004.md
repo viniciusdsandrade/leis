@@ -101,4 +101,11 @@ IMPORTADAS – ANO 2.004/2005
 
 PREVISÃO
 
-<table><tr><td>                  <p>       SSP - Superfosfato de cálcio Simples      </p>     </td>     <td>                  <p>       NCM - 3103.10.10      </p>     </td>     <td>                  <p>       100.000 toneladas      </p>     </td>    </tr><tr><td>                  <p>       MAP - Fosfato Monoamonio      </p>     </td>     <td>                  <p>       NCM - 3105.40.00      </p>     </td>     <td>                  <p>       100.000 toneladas      </p>     </td>    </tr><tr><td>                  <p>       TSP - Superfosfato Triplo      </p>     </td>     <td>                  <p>       NCM - 3103.10.30      </p>     </td>     <td>                  <p>       100.000 toneladas      </p>     </td>    </tr><tr><td>                  <p>       SAF - Sulfato de Amonio       </p>     </td>     <td>                  <p>       NCM - 3102.21.00       </p>     </td>     <td>                  <p>       100.000 toneladas      </p>     </td>    </tr><tr><td>                  <p>       KCL - Cloreto de Potássio        </p>     </td>     <td>                  <p>       NCM - 3104.20.90       </p>     </td>     <td>                  <p>       150.000 toneladas      </p>     </td>    </tr><tr><td>                  <p>       UREIA      </p>     </td>     <td>                  <p>        NCM - 3102.10.10       </p>     </td>     <td>                  <p>       100.000 toneladas      </p>     </td>    </tr><tr><td>                                <p>       TOTAL              </p>     </td>     <td>                  <p>              </p>     </td>     <td>                                <p>       650.000.toneladas      </p>     </td>    </tr></table>
+| SSP - Superfosfato de cálcio Simples | NCM - 3103.10.10 | 100.000 toneladas |
+| --- | --- | --- |
+| MAP - Fosfato Monoamonio | NCM - 3105.40.00 | 100.000 toneladas |
+| TSP - Superfosfato Triplo | NCM - 3103.10.30 | 100.000 toneladas |
+| SAF - Sulfato de Amonio | NCM - 3102.21.00 | 100.000 toneladas |
+| KCL - Cloreto de Potássio | NCM - 3104.20.90 | 150.000 toneladas |
+| UREIA | NCM - 3102.10.10 | 100.000 toneladas |
+| TOTAL |  | 650.000.toneladas |

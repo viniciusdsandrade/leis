@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 RS 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Centro de Excelência em Oftalmologia do RGS S S LTDA ME - Instituto Oculi</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.395.632/0001-55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 6706215</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Carlos Gomes, nº 700, complemento 414, Bairro: Auxiliadora, Porto Alegre/RS, CEP: 90.480-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 RS 06
+
+I - denominação: Centro de Excelência em Oftalmologia do RGS S S LTDA ME - Instituto Oculi
+
+II - CNPJ: 10.395.632/0001-55
+
+III - CNES: 6706215
+
+IV - endereço: Avenida Carlos Gomes, nº 700, complemento 414, Bairro: Auxiliadora, Porto Alegre/RS, CEP: 90.480-000.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 RS 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Terla Nunes de Castro, oftalmologista, CRM 22717 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Caio Augusto Scocc, oftalmologista, CRM 27672 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Luiz Eduardo Osowski, oftalmologista, CRM 28579 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 RS 06
+
+I - responsável técnico: Terla Nunes de Castro, oftalmologista, CRM 22717 - RS;
+
+II - membro: Caio Augusto Scocc, oftalmologista, CRM 27672 - RS;
+
+III - membro: Luiz Eduardo Osowski, oftalmologista, CRM 28579 - RS.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria para equipe especializada e estabelecimento de saúde terão validade de 4 (quatro) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

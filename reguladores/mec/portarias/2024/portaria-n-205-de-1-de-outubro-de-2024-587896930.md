@@ -29,4 +29,8 @@ RESULTADO FINAL
 
 Curso/Disciplina: LETRAS - PORTUGUÊS/ESPANHOL - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32406</p></td>      <td rowspan="1" colspan="1"><p>SAMUEL DELGADO PINHEIRO</p></td>      <td rowspan="1" colspan="1"><p>78,50</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32407</p></td>      <td rowspan="1" colspan="1"><p>JOSÉ LUZ CAIRES NETO</p></td>      <td rowspan="1" colspan="1"><p>56,70</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32405</p></td>      <td rowspan="1" colspan="1"><p>JOICE DA SILVA MOURA</p></td>      <td rowspan="1" colspan="1"><p>51,70</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 32406 | SAMUEL DELGADO PINHEIRO | 78,50 | 1º |
+| 32407 | JOSÉ LUZ CAIRES NETO | 56,70 | 2º |
+| 32405 | JOICE DA SILVA MOURA | 51,70 | 3º |

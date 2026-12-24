@@ -27,10 +27,16 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Instituto Nacional de Telecomunicações – INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TECNOWEB INFORMÁTICA</p> <p> LTDA - ME.</p> <p> </p> </td> <td> <p> </p> <p>14.237.989/0001-66</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0092017, nome: SAMMI, versão:2.0.6, código  MD-5:</p> <p>52BB86C0BBC0534BFDF145868106290A</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TECNOWEB INFORMÁTICA<br>LTDA - ME. | 14.237.989/0001-66 | Laudo de Análise Funcional de PAF-ECF número: INA0092017, nome: SAMMI, versão:2.0.6, código MD-5:<br>52BB86C0BBC0534BFDF145868106290A |
 
 2\. FUNDAÇÃO VISCONDE DE CAIRU –FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>LOJAS SALFER  </p> <p> </p> </td> <td> <p>84.683.432/0001-34</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:FVC0542017,nome: SF PDV, versão: 2.0.2.0, código MD-5:</p> <p>54117bdbbc652683f1f43b6199d87193</p> <p>sf_pdv</p> </td> </tr><tr><td> <p>Carlos Saraiva Importação e Comercio LTDA</p> </td> <td> <p> </p> <p>25.760.877/0072-03</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:FVC0552017,nome: CS PDV, versão: 2.0.2.0, código MD-5:</p> <p>691da1b5031e043e20e90294a5cc02aa</p> <p>cs_pdv</p> </td> </tr><tr><td> <p>RN Comercio varejista S/A</p> </td> <td> <p> </p> <p>13.481.309/0001-92</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:FVC0562017,nome: RNV PDV, versão: 2.0.2.0, código MD-5:</p> <p>2a2d7fc8124837c88269b8391929a630</p> <p> rnv_pdv</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LOJAS SALFER | 84.683.432/0001-34 | Laudo de Análise Funcional de PAF-ECF número:FVC0542017,nome: SF PDV, versão: 2.0.2.0, código MD-5:<br>54117bdbbc652683f1f43b6199d87193<br>sf\_pdv |
+| Carlos Saraiva Importação e Comercio LTDA | 25.760.877/0072-03 | Laudo de Análise Funcional de PAF-ECF número:FVC0552017,nome: CS PDV, versão: 2.0.2.0, código MD-5:<br>691da1b5031e043e20e90294a5cc02aa<br>cs\_pdv |
+| RN Comercio varejista S/A | 13.481.309/0001-92 | Laudo de Análise Funcional de PAF-ECF número:FVC0562017,nome: RNV PDV, versão: 2.0.2.0, código MD-5:<br>2a2d7fc8124837c88269b8391929a630<br>rnv\_pdv |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

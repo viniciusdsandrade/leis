@@ -53,6 +53,12 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>AMAZONIA LEGAL</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL DE CUSTEIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>TERESINA</p></td>      <td rowspan="1" colspan="1"><p>221100</p></td>      <td rowspan="1" colspan="1"><p>CRU</p></td>      <td rowspan="1" colspan="1"><p>199100</p></td>      <td rowspan="1" colspan="1"><p>3859827</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</p></td>      <td rowspan="1" colspan="1"><p>352.934,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>USA</p></td>      <td rowspan="1" colspan="1"><p>199099</p></td>      <td rowspan="1" colspan="1"><p>9695567</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>151.647,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>504.582,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>DESCRIÇÃO</td><td>Nº PROPOSTA SAIPS</td><td>CNES</td><td>GESTÃO</td><td>AMAZONIA LEGAL</td><td>CÓDIGO E DESCRIÇÃO DO INCENTIVO</td><td>VALOR ANUAL DE CUSTEIO</td></tr>
+<tr><td>PI</td><td>TERESINA</td><td>221100</td><td>CRU</td><td>199100</td><td>3859827</td><td>MUNICIPAL</td><td>NÃO</td><td>82.51 - CENTRAL DE REGULAÇÃO DAS URGÊNCIAS SAMU 192 QUALIFICADA</td><td>352.934,40</td></tr>
+<tr><td></td><td></td><td></td><td>USA</td><td>199099</td><td>9695567</td><td></td><td></td><td></td><td>151.647,60</td></tr>
+<tr><td colspan="9">TOTAL</td><td>504.582,00</td></tr>
+</table>
 
 (\*) Republicada por ter saído no Diário Oficial da União nº 60, de 27 de março de 2024, Seção 1, página 85, com incorreções no original.

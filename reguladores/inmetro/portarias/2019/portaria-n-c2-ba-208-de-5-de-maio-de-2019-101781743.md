@@ -21,7 +21,19 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 **Art. 1º** Aprovar a outorga de 11 (onze) bolsas aos alunos do Colégio Estadual Círculo Operário - CECO, matriculados no 4º ano do curso integrado de nível médio técnico em Metrologia, que realizam estágio supervisionado em laboratórios do Inmetro, e que obtiveram média final no terceiro ano igual ou superior a 6,0 (seis), conforme tabela abaixo:
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Nível de Bolsa Concedida</p></td></tr><tr><td><p>Ana Beatriz Carvalho da Silva</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Beatriz Souza da Silva</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Gabrielle da Silva Pope</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Izadora Xavier Brandão</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Kayane Estácio Sardela</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Marcella da Silva Rocha</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Marco Victor Salvador Fagundes</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Marcus Vinícius Gomes de Oliveira</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Sarah Araujo Brito</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Suellen de Souza Ribeiro</p></td><td><p>DCT-10 100%</p></td></tr><tr><td><p>Yure Nascimento dos Santos</p></td><td><p>DCT-10 100%</p></td></tr></table>
+| Alunos Selecionados | Nível de Bolsa Concedida |
+| --- | --- |
+| Ana Beatriz Carvalho da Silva | DCT-10 100% |
+| Beatriz Souza da Silva | DCT-10 100% |
+| Gabrielle da Silva Pope | DCT-10 100% |
+| Izadora Xavier Brandão | DCT-10 100% |
+| Kayane Estácio Sardela | DCT-10 100% |
+| Marcella da Silva Rocha | DCT-10 100% |
+| Marco Victor Salvador Fagundes | DCT-10 100% |
+| Marcus Vinícius Gomes de Oliveira | DCT-10 100% |
+| Sarah Araujo Brito | DCT-10 100% |
+| Suellen de Souza Ribeiro | DCT-10 100% |
+| Yure Nascimento dos Santos | DCT-10 100% |
 
 **Art. 2º** As bolsas serão implementadas de acordo com a disponibilidade orçamentária e financeira, com término previsto para Dezembro/2019, tendo em vista o encerramento do ano letivo.
 

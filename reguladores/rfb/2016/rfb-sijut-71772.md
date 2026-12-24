@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71772/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71772/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71772"
-sha256_texto: "7b9ac1fd3bf3bede6abf362f6e367cfe26fa0dd7097e718e6cf0dd26d4535a99"
+sha256_texto: "968dd718cd0abb758afd59bdc889e099a509ceb503f201bd3e19c38bda504f66"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 2, de 22 de fevereiro de 2016
@@ -43,4 +43,5 @@ Relação do CNPJ da pessoa jurídica excluída:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>45.433.406/0001-04</p>  		</td>  		<td>  			<p>COMERCIAL  			JURUMIRIM BEBIDAS E CONEXOS LTDA-ME</p>  		</td>  		<td>  			<p>13799.720244/2015-18</p>  		</td>  	</tr>  </table>
+| 45.433.406/0001-04 | COMERCIAL JURUMIRIM BEBIDAS E CONEXOS LTDA-ME | 13799.720244/2015-18 |
+| --- | --- | --- |

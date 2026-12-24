@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>SE</p></td><td><p>Ribeirópolis</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>27</p></td><td><p>21/01/2019</p></td><td><p>59051.006451/2019-16</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| SE | Ribeirópolis | Seca - 1.4.1.2.0 | 27 | 21/01/2019 | 59051.006451/2019-16 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

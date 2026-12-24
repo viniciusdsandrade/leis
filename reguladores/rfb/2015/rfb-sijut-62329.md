@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62329/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62329/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62329"
-sha256_texto: "0034ccc1b191064ec57531cc2b247251c44337e77e5fd0cbded64713fbdd3c4d"
+sha256_texto: "f47ec6b2825b69ffa12dab6eee65a03ca951a883459df3d33cd6a883182cf6ce"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 45, de 17 de março de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EQUO  			COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA - ME</p>  		</td>  		<td>  			<p>63.990.675/0001-45</p>  		</td>  		<td>  			<p>19515.721315/2014-26</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| EQUO COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA - ME | 63.990.675/0001-45 | 19515.721315/2014-26 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 72, de 30 de dezembro de 2014, publicado no DOU nº 5, de 8 de janeiro de 2015, pág.112, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

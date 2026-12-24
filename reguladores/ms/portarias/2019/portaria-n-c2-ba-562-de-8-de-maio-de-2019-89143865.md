@@ -35,7 +35,9 @@ RIM: 24.08
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 17 PB 01</p></td></tr><tr><td><p>II - membro: Gleiko Yuri de Figueiredo Dantas, nefrologista, CRM 7293;</p></td></tr></table>
+I - Nº do SNT 1 01 17 PB 01
+
+II - membro: Gleiko Yuri de Figueiredo Dantas, nefrologista, CRM 7293;
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 78/SAS/MS, de 22 de janeiro de 2019, publicada no Diário Oficial da União - DOU nº 18, de 25 de janeiro de 2019, seção 1, página 32 e 33 o membro a seguir:
 
@@ -45,7 +47,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 19 DF 04</p></td></tr><tr><td><p>II - membro: Carlos Eduardo Sá Araújo, cancerologista pediátrico, CRM 23320;</p></td></tr></table>
+I - Nº do SNT 1 21 19 DF 04
+
+II - membro: Carlos Eduardo Sá Araújo, cancerologista pediátrico, CRM 23320;
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 2.019/SAS/MS, de 24 de dezembro de 2018, publicada no Diário Oficial da União - DOU nº 249, de 28 de dezembro de 2018, seção 1, página 429 o membro a seguir:
 
@@ -53,6 +57,8 @@ CÓRNEA 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 08 SP 35</p></td></tr><tr><td><p>II - membro: Rodrigo Teixeira Santos, oftalmologista, CRM 152738;</p></td></tr></table>
+I - Nº do SNT 1 11 08 SP 35
+
+II - membro: Rodrigo Teixeira Santos, oftalmologista, CRM 152738;
 
 FRANCISCO DE ASSIS FIGUEIREDO

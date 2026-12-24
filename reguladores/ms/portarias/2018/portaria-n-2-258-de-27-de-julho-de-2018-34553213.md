@@ -43,4 +43,8 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>Estabelecimento</p> 			</td> 			<td> 			<p>Gestão</p> 			</td> 			<td> 			<p>Custeio Porta de Entrada Hospitalar de Urgência</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> </td> 			<td> 			<p>Mensal</p> 			</td> 			<td> 			<p>Anual</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RJ</p> 			</td> 			<td> 			<p>330045</p> 			</td> 			<td> 			<p>Belford Roxo</p> 			</td> 			<td> 			<p>2289571</p> 			</td> 			<td> 			<p>Hospital Municipal Jorge Júlio Costa Santos</p> 			</td> 			<td> 			<p>Municipal</p> 			</td> 			<td> 			<p>100.000,00</p> 			</td> 			<td> 			<p>1.200.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>100.000,00</p> 			</td> 			<td> 			<p>1.200.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Custeio Porta de Entrada Hospitalar de Urgência |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Mensal | Anual |
+| RJ | 330045 | Belford Roxo | 2289571 | Hospital Municipal Jorge Júlio Costa Santos | Municipal | 100.000,00 | 1.200.000,00 |
+| Total | 100.000,00 | 1.200.000,00 |  |  |  |  |  |

@@ -25,7 +25,14 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO FUNDO NACIONAL DE DESENVOLVIMENTO DA ED
 
 Quadro 1 - Valores contidos por Tipo de Escolas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Valor Fixo Ano (VF/a) - R$ 1.850,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Escola</p></td>      <td rowspan="1" colspan="1"><p>Fator(F)</p></td>      <td rowspan="1" colspan="1"><p>Repasse anual (VF/a x F)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pública; da educação básica, especial e bilingue de surdos; urbana; com UEx</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$1.850,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pública; da educação básica, especial e bilingue de surdos; rural; com UEx</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>R$3.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Privada; de educação especial e bilingue de surdos</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>R$1.850,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Valor Fixo Ano (VF/a) - R$ 1.850,00</td></tr>
+<tr><td>Tipo de Escola</td><td>Fator(F)</td><td>Repasse anual (VF/a x F)</td></tr>
+<tr><td>Pública; da educação básica, especial e bilingue de surdos; urbana; com UEx</td><td>1</td><td>R$1.850,00</td></tr>
+<tr><td>Pública; da educação básica, especial e bilingue de surdos; rural; com UEx</td><td>2</td><td>R$3.700,00</td></tr>
+<tr><td>Privada; de educação especial e bilingue de surdos</td><td>1</td><td>R$1.850,00</td></tr>
+</table>
 
 **Art. 2º** O art. 4º da Resolução CD/FNDE nº 15, de 2021, passa a vigorar com a seguinte redação:
 

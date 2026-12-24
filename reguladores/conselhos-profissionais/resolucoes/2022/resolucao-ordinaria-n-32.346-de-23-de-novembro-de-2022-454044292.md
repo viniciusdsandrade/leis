@@ -27,7 +27,12 @@ PROPOSTA ORÇAMENTÁRIA - EXERCÍCIO DE 2023
 
 CONSELHO: Conselho Federal de Química
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Discriminação</strong></p></td>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Despesa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>R$ 99.652.003,55</p></td>      <td rowspan="1" colspan="1"><p>R$ 61.463.664,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 36.599.765,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RESERVA DE CONTINGÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 1.588.573,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 99.652.003,55</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>R$ 99.652.003,55</strong></p></td>     </tr>    </tbody>   </table>
+| **Discriminação** | Receita | Despesa |
+| --- | --- | --- |
+| CORRENTE | R$ 99.652.003,55 | R$ 61.463.664,11 |
+| CAPITAL |  | R$ 36.599.765,52 |
+| RESERVA DE CONTINGÊNCIA |  | R$ 1.588.573,92 |
+| TOTAL | **R$ 99.652.003,55** | **R$ 99.652.003,55** |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

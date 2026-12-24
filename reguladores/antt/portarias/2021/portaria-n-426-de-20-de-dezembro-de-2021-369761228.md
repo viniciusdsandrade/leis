@@ -77,7 +77,40 @@ II - Sistema Eletrônico de Informações - SEI, para as demais fases processuai
 
 **Parágrafo único.** A concessionária que submeter de forma regular os dados ao processamento do SIR fica dispensada da apresentação dos seguinte anexos do RETOF:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Anexo</strong></p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Volume de tráfego nas praças de pedágio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I.2</p></td>      <td rowspan="1" colspan="1"><p>Volume médio diário do tráfego nas praças de pedágio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I.3</p></td>      <td rowspan="1" colspan="1"><p>Volume de tráfego nas praças</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Volume médio diário do tráfego por dia da semana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Volume médio diário do tráfego horário classificado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Volume classificado por sentido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V</p></td>      <td rowspan="1" colspan="1"><p>Volume classificado por sentido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI</p></td>      <td rowspan="1" colspan="1"><p>Volume de tráfego comparado mês/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII</p></td>      <td rowspan="1" colspan="1"><p>Volume médio diário do tráfego por praça comparativo previsto x realizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII</p></td>      <td rowspan="1" colspan="1"><p>Velocidade média por sentido</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX</p></td>      <td rowspan="1" colspan="1"><p>Fluxo por faixa de velocidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII</p></td>      <td rowspan="1" colspan="1"><p>Receita por praça mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII</p></td>      <td rowspan="1" colspan="1"><p>Receita por praça classificado - valor atualizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV</p></td>      <td rowspan="1" colspan="1"><p>Receita por praça classificado - valor inicial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV</p></td>      <td rowspan="1" colspan="1"><p>Comparativo anual das receitas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI</p></td>      <td rowspan="1" colspan="1"><p>Atendimento ao usuário - ocorrências por km - acumulado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI.1</p></td>      <td rowspan="1" colspan="1"><p>Atendimento ao usuário - ocorrências por km</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII</p></td>      <td rowspan="1" colspan="1"><p>Atendimento ao usuário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII</p></td>      <td rowspan="1" colspan="1"><p>Atendimento médico mecânico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX</p></td>      <td rowspan="1" colspan="1"><p>Demonstrativo de acidentes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX</p></td>      <td rowspan="1" colspan="1"><p>Acidentes por quilômetro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI</p></td>      <td rowspan="1" colspan="1"><p>Acidentes por quilômetro - comparativo anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII</p></td>      <td rowspan="1" colspan="1"><p>Acidentes por quilômetro - comparativo mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIII</p></td>      <td rowspan="1" colspan="1"><p>Características físicas da rodovia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIV</p></td>      <td rowspan="1" colspan="1"><p>Características operacionais da rodovia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXV</p></td>      <td rowspan="1" colspan="1"><p>Capacidade de tráfego</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVII</p></td>      <td rowspan="1" colspan="1"><p>Atendimento ao usuário - recursos alocados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVIII</p></td>      <td rowspan="1" colspan="1"><p>Características operacionais da rodovia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIX</p></td>      <td rowspan="1" colspan="1"><p>Rodovias - redutores ou controladores eletrônicos de velocidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>Retigráfico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECURSOS DE OPERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>Recursos de operação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO DOS SISTEMAS</p></td>      <td rowspan="1" colspan="1"><p>Localização dos sistemas</p></td>     </tr>    </tbody>   </table>
+| **Anexo** | Descrição |
+| --- | --- |
+| I | Volume de tráfego nas praças de pedágio |
+| I.2 | Volume médio diário do tráfego nas praças de pedágio |
+| I.3 | Volume de tráfego nas praças |
+| II | Volume médio diário do tráfego por dia da semana |
+| III | Volume médio diário do tráfego horário classificado |
+| IV | Volume classificado por sentido |
+| V | Volume classificado por sentido |
+| VI | Volume de tráfego comparado mês/ano |
+| VII | Volume médio diário do tráfego por praça comparativo previsto x realizado |
+| VIII | Velocidade média por sentido |
+| IX | Fluxo por faixa de velocidade |
+| XII | Receita por praça mensal |
+| XIII | Receita por praça classificado - valor atualizado |
+| XIV | Receita por praça classificado - valor inicial |
+| XV | Comparativo anual das receitas |
+| XVI | Atendimento ao usuário - ocorrências por km - acumulado |
+| XVI.1 | Atendimento ao usuário - ocorrências por km |
+| XVII | Atendimento ao usuário |
+| XVIII | Atendimento médico mecânico |
+| XIX | Demonstrativo de acidentes |
+| XX | Acidentes por quilômetro |
+| XXI | Acidentes por quilômetro - comparativo anual |
+| XXII | Acidentes por quilômetro - comparativo mensal |
+| XXIII | Características físicas da rodovia |
+| XXIV | Características operacionais da rodovia |
+| XXV | Capacidade de tráfego |
+| XXVII | Atendimento ao usuário - recursos alocados |
+| XXVIII | Características operacionais da rodovia |
+| XXIX | Rodovias - redutores ou controladores eletrônicos de velocidade |
+| XXX | Retigráfico |
+| RECURSOS DE OPERAÇÃO | Recursos de operação |
+| LOCALIZAÇÃO DOS SISTEMAS | Localização dos sistemas |
 
 **Art. 10.** O processamento dos dados relativos à gestão contratual e fiscalização de investimentos será objeto de projeto piloto junto às concessionárias indicadas pela Superintendência de Infraestrutura Rodoviária, no âmbito do Sistema de Gestão de Investimentos de Concessões Rodoviárias - SIGICOR em desenvolvimento.
 

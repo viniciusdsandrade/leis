@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69095/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69095/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69095"
-sha256_texto: "45dd15774e973e28c3a9be7df6cde9a7ba55f18b4c63c084bf712ee2d679877f"
+sha256_texto: "80e2698b56ae9912884f3d604cc6a8f991655fcf2b679940a457cb296f182a61"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAE nº 215, de 4 de novembro de 2015
@@ -31,4 +31,9 @@ SÍLVIA MARIA PÁDOVA
 
 ## ANEXO I
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Seq</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  		<td>  			<p>Termo  			de Guarda Nº</p>  		</td>  		<td>  			<p>Interessado</p>  		</td>  		<td>  			<p>CPF/CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01</p>  		</td>  		<td>  			<p>13150.000016/2015-35</p>  		</td>  		<td>  			<p>0130100/SIANA000121/2015</p>  		</td>  		<td>  			<p>Roberto  			Mamani Llanto</p>  		</td>  		<td>  			<p> </p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02</p>  		</td>  		<td>  			<p>13150.720236/2015-89</p>  		</td>  		<td>  			<p>0130100/SIANA000127/2015</p>  		</td>  		<td>  			<p>João  			Maria M. Moura   			</p>  		</td>  		<td>  			<p>570.336.171-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03</p>  		</td>  		<td>  			<p>1315072.0186/2015-30</p>  		</td>  		<td>  			<p>0130100/SIANA000113/2015</p>  		</td>  		<td>  			<p>João  			Maria M. Moura   			</p>  		</td>  		<td>  			<p>570.336.171-00</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04</p>  		</td>  		<td>  			<p>13150.720227/2015-98</p>  		</td>  		<td>  			<p>0130100/SIANA000126/2015</p>  		</td>  		<td>  			<p>Claudia  			Eugenia G. Fuentes</p>  		</td>  		<td>  			<p>913.813.711-91</p>  		</td>  	</tr>  </table>
+| Seq | Processo | Termo de Guarda Nº | Interessado | CPF/CNPJ |
+| --- | --- | --- | --- | --- |
+| 01 | 13150.000016/2015-35 | 0130100/SIANA000121/2015 | Roberto Mamani Llanto |  |
+| 02 | 13150.720236/2015-89 | 0130100/SIANA000127/2015 | João Maria M. Moura | 570.336.171-00 |
+| 03 | 1315072.0186/2015-30 | 0130100/SIANA000113/2015 | João Maria M. Moura | 570.336.171-00 |
+| 04 | 13150.720227/2015-98 | 0130100/SIANA000126/2015 | Claudia Eugenia G. Fuentes | 913.813.711-91 |

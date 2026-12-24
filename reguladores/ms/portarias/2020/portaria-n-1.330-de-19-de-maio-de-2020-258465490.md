@@ -43,4 +43,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO Nº</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL</p></td><td><p>VALOR MENSAL</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>João Pessoa / Paraíba</p></td><td><p>Municipal</p></td><td><p>Mata Atlântica</p></td><td><p>Hospitalar</p></td><td><p>III</p></td><td><p>1.041/GM/MS, de 20 de maio de 2014, (DOU de 21/05/2014)</p><p></p></td><td><p>5316235</p></td><td><p>R$ 799.200,00</p></td><td><p>R$ 66.600,00</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>João Pessoa / Paraíba</p></td><td><p>Municipal</p></td><td><p>Mata Atlântica</p></td><td><p>Ambulatorial</p></td><td><p>IV</p></td><td></td><td><p>5316235</p></td><td><p>R$ 453.600,00</p></td><td><p>R$ 37.800,00</p></td></tr><tr><td><p>TOTAL</p></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO Nº | CNES | VALOR ANUAL | VALOR MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250750 | João Pessoa / Paraíba | Municipal | Mata Atlântica | Hospitalar | III | 1.041/GM/MS, de 20 de maio de 2014, (DOU de 21/05/2014) | 5316235 | R$ 799.200,00 | R$ 66.600,00 |
+| PB | 250750 | João Pessoa / Paraíba | Municipal | Mata Atlântica | Ambulatorial | IV |  | 5316235 | R$ 453.600,00 | R$ 37.800,00 |
+| TOTAL |  |  |  |  |  |  |  |  |  |  |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45832/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45832/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45832"
-sha256_texto: "2d604527fff7f1b5b2f93a17e2155a61d12789a0f8d44800e03f43bb59daf12b"
+sha256_texto: "7d7499398edbc923d146aa6f903acdd5f578d68e02f1a6604cde0d6160a9be69"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 24, de 29 de julho de 2013
@@ -27,7 +27,11 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lh
 
 Nome: JONATAS EURIPEDES BRAGA PARANHOS
 
-<table>   <tr>    <td>    <p>CPFs    CANCELADOS </p>    </td>   </tr>   <tr>    <td>    <p>135.094.996-54</p>    </td>   </tr>   <tr>    <td>    <p>137.991.596-14</p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+135.094.996-54
+
+137.991.596-14
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

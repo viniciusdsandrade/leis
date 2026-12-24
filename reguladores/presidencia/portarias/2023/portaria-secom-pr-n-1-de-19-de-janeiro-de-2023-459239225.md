@@ -29,4 +29,76 @@ PAULO ROBERTO SEVERO PIMENTA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE COMUNICAÇÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>SECOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSULTORIA JURÍDICA</p></td>      <td rowspan="1" colspan="1"><p>CONJUR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Jurídico</p></td>      <td rowspan="1" colspan="1"><p>SEJUR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA DE PARTICIPAÇÃO SOCIAL E DIVERSIDADE</p></td>      <td rowspan="1" colspan="1"><p>APADI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Gestão e Administração</p></td>      <td rowspan="1" colspan="1"><p>CGGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSECRETARIA DE GESTÃO E NORMAS</p></td>      <td rowspan="1" colspan="1"><p>SUBNOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Administração e Contratos</p></td>      <td rowspan="1" colspan="1"><p>CGAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Orçamento</p></td>      <td rowspan="1" colspan="1"><p>COR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Sistemas de Apoio à Gestão</p></td>      <td rowspan="1" colspan="1"><p>CGSAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Orientações Normativas para Comunicação</p></td>      <td rowspan="1" colspan="1"><p>CGNOC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Referência de Preços, Cadastro de Fornecedores e Conformidade</p></td>      <td rowspan="1" colspan="1"><p>CGPEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Preços</p></td>      <td rowspan="1" colspan="1"><p>COP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE IMPRENSA</p></td>      <td rowspan="1" colspan="1"><p>SIMP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE MÍDIA INTERNACIONAL</p></td>      <td rowspan="1" colspan="1"><p>DMI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Atendimento à Imprensa Internacional</p></td>      <td rowspan="1" colspan="1"><p>CGINT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Produção de Conteúdo</p></td>      <td rowspan="1" colspan="1"><p>COPROD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE MÍDIA NACIONAL</p></td>      <td rowspan="1" colspan="1"><p>DMN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Atendimento à Imprensa Nacional</p></td>      <td rowspan="1" colspan="1"><p>CGIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Credenciamento</p></td>      <td rowspan="1" colspan="1"><p>CREDEN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Atendimento à Imprensa Regional</p></td>      <td rowspan="1" colspan="1"><p>CGIR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Operação de Reportagens</p></td>      <td rowspan="1" colspan="1"><p>REPORT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Preparação de Viagens Presidenciais</p></td>      <td rowspan="1" colspan="1"><p>CGPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Processos Administrativos</p></td>      <td rowspan="1" colspan="1"><p>CPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE ANÁLISE, ESTRATÉGIA E ARTICULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SEART</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE MONITORAMENTO E PESQUISAS</p></td>      <td rowspan="1" colspan="1"><p>DMPQ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Monitoramento</p></td>      <td rowspan="1" colspan="1"><p>CGM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Pesquisas</p></td>      <td rowspan="1" colspan="1"><p>CGPQ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE ARTICULAÇÃO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>DINST</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação Institucional</p></td>      <td rowspan="1" colspan="1"><p>CGINST</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação Legislativa</p></td>      <td rowspan="1" colspan="1"><p>CGLEG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE PUBLICIDADE E PATROCÍNIOS</p></td>      <td rowspan="1" colspan="1"><p>SPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE PUBLICIDADE</p></td>      <td rowspan="1" colspan="1"><p>DPUBLI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Conteúdo Publicitário</p></td>      <td rowspan="1" colspan="1"><p>CGPUBLI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Planejamento e Projetos Especiais</p></td>      <td rowspan="1" colspan="1"><p>CGPLAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE MÍDIA E PATROCÍNIOS</p></td>      <td rowspan="1" colspan="1"><p>DMIP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Patrocínios</p></td>      <td rowspan="1" colspan="1"><p>CGP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Mídia</p></td>      <td rowspan="1" colspan="1"><p>CGMID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE COMUNICAÇÃO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>SECOI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE CANAIS DIGITAIS</p></td>      <td rowspan="1" colspan="1"><p>DECADI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Conteúdo</p></td>      <td rowspan="1" colspan="1"><p>CGCON</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Canais Digitais</p></td>      <td rowspan="1" colspan="1"><p>CGCD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão Digital</p></td>      <td rowspan="1" colspan="1"><p>COGEDI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE DIFUSÃO</p></td>      <td rowspan="1" colspan="1"><p>DEDIF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Produção e Transmissão de Notícias de Radiodifusão</p></td>      <td rowspan="1" colspan="1"><p>CGRAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE PRODUÇÃO E DIVULGAÇÃO DE CONTEÚDO AUDIOVISUAL</p></td>      <td rowspan="1" colspan="1"><p>SEAUD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE PRODUÇÃO, EDIÇÃO E ACERVO</p></td>      <td rowspan="1" colspan="1"><p>DPEA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Produção, Edição e Acervo</p></td>      <td rowspan="1" colspan="1"><p>CGPEA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Edição</p></td>      <td rowspan="1" colspan="1"><p>COED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Acervo</p></td>      <td rowspan="1" colspan="1"><p>ACERVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE DISTRIBUIÇÃO AUDIOVISUAL</p></td>      <td rowspan="1" colspan="1"><p>DDAUD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Distribuição de Conteúdo Audiovisual</p></td>      <td rowspan="1" colspan="1"><p>CGAUD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA DE POLÍTICAS DIGITAIS</p></td>      <td rowspan="1" colspan="1"><p>SPDIGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE PROMOÇÃO DA LIBERDADE DE EXPRESSÃO</p></td>      <td rowspan="1" colspan="1"><p>DLIB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Liberdade de Expressão e Enfrentamento à Desinformação</p></td>      <td rowspan="1" colspan="1"><p>CGLIB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Políticas para Liberdade de Expressão e Enfrentamento à Desinformação</p></td>      <td rowspan="1" colspan="1"><p>CPLIB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Promoção da Diversidade e Pluralismo</p></td>      <td rowspan="1" colspan="1"><p>CGDP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Políticas de Promoção da Diversidade e Pluralismo</p></td>      <td rowspan="1" colspan="1"><p>CPDP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEPARTAMENTO DE DIREITOS NA REDE E EDUCAÇÃO MIDIÁTICA</p></td>      <td rowspan="1" colspan="1"><p>DDEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Educação Midiática</p></td>      <td rowspan="1" colspan="1"><p>CGEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Projetos de Educação Midiática</p></td>      <td rowspan="1" colspan="1"><p>CPEM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Proteção de Direitos na Rede</p></td>      <td rowspan="1" colspan="1"><p>CGDR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Políticas de Proteção de Direitos na Rede</p></td>      <td rowspan="1" colspan="1"><p>CPDR</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| SECRETARIA DE COMUNICAÇÃO SOCIAL | SECOM |
+| GABINETE | GAB |
+| CONSULTORIA JURÍDICA | CONJUR |
+| Serviço de Apoio Jurídico | SEJUR |
+| ASSESSORIA DE PARTICIPAÇÃO SOCIAL E DIVERSIDADE | APADI |
+| SECRETARIA-EXECUTIVA | SE |
+| Gabinete | GAB |
+| Coordenação-Geral de Gestão e Administração | CGGA |
+| SUBSECRETARIA DE GESTÃO E NORMAS | SUBNOR |
+| Coordenação-Geral de Administração e Contratos | CGAC |
+| Coordenação de Orçamento | COR |
+| Coordenação-Geral de Sistemas de Apoio à Gestão | CGSAG |
+| Coordenação-Geral de Orientações Normativas para Comunicação | CGNOC |
+| Coordenação-Geral de Referência de Preços, Cadastro de Fornecedores e Conformidade | CGPEC |
+| Coordenação de Preços | COP |
+| SECRETARIA DE IMPRENSA | SIMP |
+| Gabinete | GAB |
+| DEPARTAMENTO DE MÍDIA INTERNACIONAL | DMI |
+| Coordenação-Geral de Atendimento à Imprensa Internacional | CGINT |
+| Coordenação de Produção de Conteúdo | COPROD |
+| DEPARTAMENTO DE MÍDIA NACIONAL | DMN |
+| Coordenação-Geral de Atendimento à Imprensa Nacional | CGIN |
+| Coordenação de Credenciamento | CREDEN |
+| Coordenação-Geral de Atendimento à Imprensa Regional | CGIR |
+| Coordenação de Operação de Reportagens | REPORT |
+| Coordenação-Geral de Preparação de Viagens Presidenciais | CGPP |
+| Coordenação de Processos Administrativos | CPA |
+| SECRETARIA DE ANÁLISE, ESTRATÉGIA E ARTICULAÇÃO | SEART |
+| Gabinete | GAB |
+| DEPARTAMENTO DE MONITORAMENTO E PESQUISAS | DMPQ |
+| Coordenação-Geral de Monitoramento | CGM |
+| Coordenação-Geral de Pesquisas | CGPQ |
+| DEPARTAMENTO DE ARTICULAÇÃO INSTITUCIONAL | DINST |
+| Coordenação-Geral de Articulação Institucional | CGINST |
+| Coordenação-Geral de Articulação Legislativa | CGLEG |
+| SECRETARIA DE PUBLICIDADE E PATROCÍNIOS | SPP |
+| Gabinete | GAB |
+| DEPARTAMENTO DE PUBLICIDADE | DPUBLI |
+| Coordenação-Geral de Conteúdo Publicitário | CGPUBLI |
+| Coordenação-Geral de Planejamento e Projetos Especiais | CGPLAN |
+| DEPARTAMENTO DE MÍDIA E PATROCÍNIOS | DMIP |
+| Coordenação-Geral de Patrocínios | CGP |
+| Coordenação-Geral de Mídia | CGMID |
+| SECRETARIA DE COMUNICAÇÃO INSTITUCIONAL | SECOI |
+| Gabinete | GAB |
+| DEPARTAMENTO DE CANAIS DIGITAIS | DECADI |
+| Coordenação-Geral de Conteúdo | CGCON |
+| Coordenação-Geral de Canais Digitais | CGCD |
+| Coordenação de Gestão Digital | COGEDI |
+| DEPARTAMENTO DE DIFUSÃO | DEDIF |
+| Coordenação-Geral de Produção e Transmissão de Notícias de Radiodifusão | CGRAD |
+| SECRETARIA DE PRODUÇÃO E DIVULGAÇÃO DE CONTEÚDO AUDIOVISUAL | SEAUD |
+| Gabinete | GAB |
+| DEPARTAMENTO DE PRODUÇÃO, EDIÇÃO E ACERVO | DPEA |
+| Coordenação-Geral de Produção, Edição e Acervo | CGPEA |
+| Coordenação de Edição | COED |
+| Coordenação de Acervo | ACERVO |
+| DEPARTAMENTO DE DISTRIBUIÇÃO AUDIOVISUAL | DDAUD |
+| Coordenação-Geral de Distribuição de Conteúdo Audiovisual | CGAUD |
+| SECRETARIA DE POLÍTICAS DIGITAIS | SPDIGI |
+| Gabinete | GAB |
+| DEPARTAMENTO DE PROMOÇÃO DA LIBERDADE DE EXPRESSÃO | DLIB |
+| Coordenação-Geral de Liberdade de Expressão e Enfrentamento à Desinformação | CGLIB |
+| Coordenação de Políticas para Liberdade de Expressão e Enfrentamento à Desinformação | CPLIB |
+| Coordenação-Geral de Promoção da Diversidade e Pluralismo | CGDP |
+| Coordenação de Políticas de Promoção da Diversidade e Pluralismo | CPDP |
+| DEPARTAMENTO DE DIREITOS NA REDE E EDUCAÇÃO MIDIÁTICA | DDEM |
+| Coordenação-Geral de Educação Midiática | CGEM |
+| Coordenação de Projetos de Educação Midiática | CPEM |
+| Coordenação-Geral de Proteção de Direitos na Rede | CGDR |
+| Coordenação de Políticas de Proteção de Direitos na Rede | CPDR |

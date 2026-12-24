@@ -55,4 +55,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>421820</p></td>      <td rowspan="1" colspan="1"><p>TIMBÓ</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL E MATERNIDADE OASE</p></td>      <td rowspan="1" colspan="1"><p>2537192</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>188489</p></td>      <td rowspan="1" colspan="1"><p>16.16 - CENTRO DE ATENDIMENTO DE URGENCIA TIPO II AOS PACIENTES COM AVC</p></td>      <td rowspan="1" colspan="1"><p>578.875,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | 421820 | TIMBÓ | HOSPITAL E MATERNIDADE OASE | 2537192 | ESTADUAL | 188489 | 16.16 - CENTRO DE ATENDIMENTO DE URGENCIA TIPO II AOS PACIENTES COM AVC | 578.875,00 |

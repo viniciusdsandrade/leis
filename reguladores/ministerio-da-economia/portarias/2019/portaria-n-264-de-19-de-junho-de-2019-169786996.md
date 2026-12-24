@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, na Portaria MDIC/SDCI nº 78, de 11 de setembro de 2018, os respectivos modelos de produto:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Aparelho para controle de acesso com leitor de cartão RFID e Código QR, baseado em técnica digital</p></td><td><p>Leitor QR TSV; Leitor QR TSP; Leitor QR TCV; Leitor QR TCP.</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Aparelho para controle de acesso com leitor de cartão RFID e Código QR, baseado em técnica digital | Leitor QR TSV; Leitor QR TSP; Leitor QR TCV; Leitor QR TCP. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

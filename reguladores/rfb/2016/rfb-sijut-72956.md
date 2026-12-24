@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72956/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72956/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72956"
-sha256_texto: "b4715a610ba6b0b27aedd86081d4a827315f267c28b9a8e2e9e7fb16b012d9a6"
+sha256_texto: "4b9d096ccb80021d65306bc3bef21e9f15261c53665310d5f3de09c151136d7e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STS nº 13, de 11 de abril de 2016
@@ -49,4 +49,7 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>056.720.738-24</p>  		</td>  		<td>  			<p>03.101.857/0001-96</p>  		</td>  		<td>  			<p>58.135.765/0001-19</p>  		</td>  		<td>  			<p>69.303.030/0001-73</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>323.142.648-00</p>  		</td>  		<td>  			<p>46.057.279/0001-40</p>  		</td>  		<td>  			<p>66.587.429/0001-35</p>  		</td>  		<td>  			<p>44.952.331/0001-05</p>  		</td>  	</tr>  </table>
+| CPF | CNPJ | CNPJ | CNPJ |
+| --- | --- | --- | --- |
+| 056.720.738-24 | 03.101.857/0001-96 | 58.135.765/0001-19 | 69.303.030/0001-73 |
+| 323.142.648-00 | 46.057.279/0001-40 | 66.587.429/0001-35 | 44.952.331/0001-05 |

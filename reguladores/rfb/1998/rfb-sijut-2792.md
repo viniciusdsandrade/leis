@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2792/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2792/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2792"
-sha256_texto: "a67e9027e9641d91883bf69b0ba52cf7fb219d1548dd4295d2d008584e0ea116"
+sha256_texto: "b5f3305c25ede78613a5a053ee5126c37b3e96346e205703bb9de67bf73fc8b8"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 138, de 3 de dezembro de 1998
@@ -27,7 +27,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições e tendo em vista 
 
 ----------------------------------------------------------- CLASSE SELO DE CONTROLE TIPO COR ----------------------------------------------------------- A BEBIDAS ALCOÓLICAS MINIATURA/Verde B AGUARDENTE/violeta C, D e E AGUARDENTE/laranja Demais Classes AGUARDENTE/azul -----------------------------------------------------------
 
-<table>    <tbody>      <tr>        <td>          <div>            -----------------------------------------------------------  CLASSE            SELO DE CONTROLE TIPO COR  -----------------------------------------------------------  A                 BEBIDAS ALCOÓLICAS MINIATURA/Verde  B                 AGUARDENTE/violeta  C, D e E          AGUARDENTE/laranja  Demais Classes    AGUARDENTE/azul  -----------------------------------------------------------          </div>        </td>      </tr>    </tbody>  </table>
+----------------------------------------------------------- CLASSE SELO DE CONTROLE TIPO COR ----------------------------------------------------------- A BEBIDAS ALCOÓLICAS MINIATURA/Verde B AGUARDENTE/violeta C, D e E AGUARDENTE/laranja Demais Classes AGUARDENTE/azul -----------------------------------------------------------
 
 2\. Este Ato Declaratório entra em vigor na data de sua publicação.
 

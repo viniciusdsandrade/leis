@@ -33,4 +33,26 @@ MÁRIO JOSÉ DEHON SÃO THIAGO SANTIAGO
 
 Anexo Único
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ANEXO ÚNICO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Horário de Atendimento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Converter processo eletrônico em digital</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Discordar de compensação de ofício</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emitir GPS de débito confessado em GFIP (DCG/LDCG)</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Obter cópia de declaração</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Protocolar processo</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 19:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar cadastro de pessoa jurídica (CNPJ)</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar cadastro previdenciário</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de imposto de renda (IRPF)</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 18:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de imposto sobre a propriedade territorial rural (ITR)</p></td>      <td rowspan="1" colspan="1"><p>07:00 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos de obra (Sero)</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos declarados em DCTFWEB</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos declarados em GFIP</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos do Empregador Doméstico (eSocial)</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos do Simples Nacional e MEI</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar débitos objeto de Declaração de Compensação</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar demais débitos tributários (DCTF e Autos de Infração)</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar parcelamento de débitos declarados em GFIP</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regularizar parcelamento de demais débitos</p></td>      <td rowspan="1" colspan="1"><p>07:30 às 17:30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ANEXO ÚNICO</td></tr>
+<tr><td>Serviço</td><td>Horário de Atendimento</td></tr>
+<tr><td>Converter processo eletrônico em digital</td><td>07:30 às 18:30</td></tr>
+<tr><td>Discordar de compensação de ofício</td><td>07:30 às 17:00</td></tr>
+<tr><td>Emitir GPS de débito confessado em GFIP (DCG/LDCG)</td><td>07:00 às 17:00</td></tr>
+<tr><td>Obter cópia de declaração</td><td>07:30 às 17:00</td></tr>
+<tr><td>Protocolar processo</td><td>07:30 às 19:00</td></tr>
+<tr><td>Regularizar cadastro de pessoa jurídica (CNPJ)</td><td>07:00 às 17:00</td></tr>
+<tr><td>Regularizar cadastro previdenciário</td><td>07:00 às 17:00</td></tr>
+<tr><td>Regularizar débitos de imposto de renda (IRPF)</td><td>07:30 às 18:30</td></tr>
+<tr><td>Regularizar débitos de imposto sobre a propriedade territorial rural (ITR)</td><td>07:00 às 17:00</td></tr>
+<tr><td>Regularizar débitos de obra (Sero)</td><td>07:30 às 17:30</td></tr>
+<tr><td>Regularizar débitos declarados em DCTFWEB</td><td>07:30 às 17:30</td></tr>
+<tr><td>Regularizar débitos declarados em GFIP</td><td>07:30 às 17:30</td></tr>
+<tr><td>Regularizar débitos do Empregador Doméstico (eSocial)</td><td>07:30 às 17:30</td></tr>
+<tr><td>Regularizar débitos do Simples Nacional e MEI</td><td>07:30 às 17:00</td></tr>
+<tr><td>Regularizar débitos objeto de Declaração de Compensação</td><td>07:30 às 17:30</td></tr>
+<tr><td>Regularizar demais débitos tributários (DCTF e Autos de Infração)</td><td>07:30 às 17:30</td></tr>
+<tr><td>Regularizar parcelamento de débitos declarados em GFIP</td><td>07:30 às 17:30</td></tr>
+<tr><td>Regularizar parcelamento de demais débitos</td><td>07:30 às 17:30</td></tr>
+</table>

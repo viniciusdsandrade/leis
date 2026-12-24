@@ -37,4 +37,19 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>LIMITE FINANCEIRO</p></td></tr><tr><td><p>130060</p></td><td><p>BENJAMIN CONSTANT</p></td><td><p>R$ 25.000,00</p></td></tr><tr><td><p>130080</p></td><td><p>BORBA</p></td><td><p>R$ 25.000,00</p></td></tr><tr><td><p>130340</p></td><td><p>PARINTINS</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130353</p></td><td><p>PRESIDENTE FIGUEIREDO</p></td><td><p>R$ 25.000,00</p></td></tr><tr><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130420</p></td><td><p>TEFÉ</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130290</p></td><td><p>MAUÉS</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130190</p></td><td><p>ITACOATIARA</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130120</p></td><td><p>COARI</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130160</p></td><td><p>FONTE BOA</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130170</p></td><td><p>HUMAITÁ</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130250</p></td><td><p>MANACAPURU</p></td><td><p>R$ 50.000,00</p></td></tr><tr><td><p>130000</p></td><td><p>GESTÃO ESTADUAL</p></td><td><p>R$ 4.400.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 4.925.000,00</p></td></tr></table>
+| IBGE | MUNICÍPIO | LIMITE FINANCEIRO |
+| --- | --- | --- |
+| 130060 | BENJAMIN CONSTANT | R$ 25.000,00 |
+| 130080 | BORBA | R$ 25.000,00 |
+| 130340 | PARINTINS | R$ 50.000,00 |
+| 130353 | PRESIDENTE FIGUEIREDO | R$ 25.000,00 |
+| 130260 | MANAUS | R$ 50.000,00 |
+| 130420 | TEFÉ | R$ 50.000,00 |
+| 130290 | MAUÉS | R$ 50.000,00 |
+| 130190 | ITACOATIARA | R$ 50.000,00 |
+| 130120 | COARI | R$ 50.000,00 |
+| 130160 | FONTE BOA | R$ 50.000,00 |
+| 130170 | HUMAITÁ | R$ 50.000,00 |
+| 130250 | MANACAPURU | R$ 50.000,00 |
+| 130000 | GESTÃO ESTADUAL | R$ 4.400.000,00 |
+| TOTAL | R$ 4.925.000,00 |  |

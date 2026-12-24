@@ -105,4 +105,14 @@ Diretor-Presidente
 
 Valores limites mensais para incidência do reembolso de 80% (oitenta por cento) aos empregados das despesas com assistência saúde.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>FAIXA DE IDADE</strong></p></td>      <td rowspan="1" colspan="1"><p>VALOR POR FAIXA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14 a 23</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 494,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24 a 28</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 549,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29 a 33</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 604,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34 a 38</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 659,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39 a 43</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 769,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44 a 48</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 824,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49 a 53</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 879,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54 a 58</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 1.098,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de 59</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 1.318,00</p></td>     </tr>    </tbody>   </table>
+| **FAIXA DE IDADE** | VALOR POR FAIXA |
+| --- | --- |
+| 14 a 23 | Até R$ 494,00 |
+| 24 a 28 | Até R$ 549,00 |
+| 29 a 33 | Até R$ 604,00 |
+| 34 a 38 | Até R$ 659,00 |
+| 39 a 43 | Até R$ 769,00 |
+| 44 a 48 | Até R$ 824,00 |
+| 49 a 53 | Até R$ 879,00 |
+| 54 a 58 | Até R$ 1.098,00 |
+| Acima de 59 | Até R$ 1.318,00 |

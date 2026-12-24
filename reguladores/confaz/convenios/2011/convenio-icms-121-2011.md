@@ -29,6 +29,9 @@ C O N V Ê N I O
 
 **Cláusula primeira** Ficam acrescentados os itens 121 e 122 ao Anexo Único do Convênio ICMS 09/07, de 30 de março de 2007:
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>Medicamentos e Reagentes Químicos</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>3002.10.39</p> </td> <td> <p>RebmAb 100 - hu3S193, anticorpo monoclonal humanizado, tipo IgG1, anti-Lewis Y</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>3002.10.39</p> </td> <td> <p>RebmAb 200 - huMX35, anticorpo monoclonal humanizado, tipo IgG1, anti-NaPi2b</p> </td> </tr></tbody></table>
+| Item | NCM/SH | Medicamentos e Reagentes Químicos |
+| --- | --- | --- |
+| 121 | 3002.10.39 | RebmAb 100 - hu3S193, anticorpo monoclonal humanizado, tipo IgG1, anti-Lewis Y |
+| 122 | 3002.10.39 | RebmAb 200 - huMX35, anticorpo monoclonal humanizado, tipo IgG1, anti-NaPi2b |
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.

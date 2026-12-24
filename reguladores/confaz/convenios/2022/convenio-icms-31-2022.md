@@ -31,7 +31,11 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármaco</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamento</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármaco</p> </td> <td> <p>Medicamento</p> </td> </tr><tr><td> <p>211</p> </td> <td> <p>Lanreotida</p> </td> <td> <p>2937.19.90</p> </td> <td> <p>Lanreotida 120mg injetável (seringa preenchida)</p> <p>Lanreotida 60mg injetável (seringa preenchida)</p> <p>Lanreotida 90mg injetável (seringa preenchida)</p> </td> <td> <p>3004.39.29</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármaco</td><td>NCM</td><td rowspan="2">Medicamento</td><td>NCM</td></tr>
+<tr><td>Fármaco</td><td>Medicamento</td></tr>
+<tr><td>211</td><td>Lanreotida</td><td>2937.19.90</td><td>Lanreotida 120mg injetável (seringa preenchida)<br>Lanreotida 60mg injetável (seringa preenchida)<br>Lanreotida 90mg injetável (seringa preenchida)</td><td>3004.39.29</td></tr>
+</table>
 
 ”.
 
@@ -39,7 +43,12 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármaco</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamento</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármaco</p> </td> <td> <p>Medicamento</p> </td> </tr><tr><td> <p>268 </p> </td> <td> <p>Tafamidis meglumina</p> </td> <td> <p>2924.29.99</p> </td> <td> <p>Tafamidis meglumina - 20mg - cápsula</p> </td> <td> <p>3004.90.49</p> <p> </p> </td> </tr><tr><td> <p>269</p> </td> <td> <p>Risperidona</p> </td> <td> <p>2933.59.99</p> </td> <td> <p>1 mg/mL - solução oral (frasco com 30 mL)</p> </td> <td> <p>3003.90.79</p> <p>3004.90.69</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármaco</td><td>NCM</td><td rowspan="2">Medicamento</td><td>NCM</td></tr>
+<tr><td>Fármaco</td><td>Medicamento</td></tr>
+<tr><td>268</td><td>Tafamidis meglumina</td><td>2924.29.99</td><td>Tafamidis meglumina - 20mg - cápsula</td><td>3004.90.49</td></tr>
+<tr><td>269</td><td>Risperidona</td><td>2933.59.99</td><td>1 mg/mL - solução oral (frasco com 30 mL)</td><td>3003.90.79<br>3004.90.69</td></tr>
+</table>
 
 ”.
 

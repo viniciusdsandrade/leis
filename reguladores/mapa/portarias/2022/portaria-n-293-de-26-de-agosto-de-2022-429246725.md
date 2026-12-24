@@ -25,6 +25,22 @@ Helena Pan Rugeri
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMARIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALBERTA GARCIA ALVES DA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>19485</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALEXANDRE PRESTES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>8354</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CECILIA SIGNORI KUFFEL</p></td>      <td rowspan="1" colspan="1"><p>16695</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CLAITON HENRIQUE SALIB VELHO</p></td>      <td rowspan="1" colspan="1"><p>17045</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GESSICA LUZARDO</p></td>      <td rowspan="1" colspan="1"><p>19241</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GREGORY NEUMANN</p></td>      <td rowspan="1" colspan="1"><p>20545</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JENIFER GORSKI XAVIER</p></td>      <td rowspan="1" colspan="1"><p>19157</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIS PEDRO PINTO RODRIGUES</p></td>      <td rowspan="1" colspan="1"><p>20743</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUIZ FELIPE VARGAS LOPES</p></td>      <td rowspan="1" colspan="1"><p>13776</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATHALIA CONRADO DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>20448</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAELA HIPÓLITO DA FONSECA</p></td>      <td rowspan="1" colspan="1"><p>16264</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RONALDO RONAN TORT PEREIRA</p></td>      <td rowspan="1" colspan="1"><p>16751</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TATIANE LEITE ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>20136</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ULISSES CARNEIRO</p></td>      <td rowspan="1" colspan="1"><p>14312</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VINICIUS LIMA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>13959</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMARIO | UF |
+| --- | --- | --- |
+| ALBERTA GARCIA ALVES DA SILVEIRA | 19485 | RS |
+| ALEXANDRE PRESTES DE SOUZA | 8354 | RS |
+| CECILIA SIGNORI KUFFEL | 16695 | RS |
+| CLAITON HENRIQUE SALIB VELHO | 17045 | RS |
+| GESSICA LUZARDO | 19241 | RS |
+| GREGORY NEUMANN | 20545 | RS |
+| JENIFER GORSKI XAVIER | 19157 | RS |
+| LUIS PEDRO PINTO RODRIGUES | 20743 | RS |
+| LUIZ FELIPE VARGAS LOPES | 13776 | RS |
+| NATHALIA CONRADO DE SOUZA | 20448 | RS |
+| RAFAELA HIPÓLITO DA FONSECA | 16264 | RS |
+| RONALDO RONAN TORT PEREIRA | 16751 | RS |
+| TATIANE LEITE ALMEIDA | 20136 | RS |
+| ULISSES CARNEIRO | 14312 | RS |
+| VINICIUS LIMA DE OLIVEIRA | 13959 | RS |
 
 Esta Portaria entra em vigor na data de sua publicação.

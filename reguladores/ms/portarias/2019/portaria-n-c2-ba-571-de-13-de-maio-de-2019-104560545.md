@@ -37,7 +37,15 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 02 19 RJ 03</p></td></tr><tr><td><p>II - denominação: Hospital Samaritano - ESHO Empresa de Serviços Hospitalares S.A.</p></td></tr><tr><td><p>III - CNPJ: 29.435.005/0061-60</p></td></tr><tr><td><p>IV - CNES: 7317530</p></td></tr><tr><td><p>V - endereço: Rua Bambina, n° 98, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.251-050.</p></td></tr></table>
+I - Nº do SNT: 2 02 19 RJ 03
+
+II - denominação: Hospital Samaritano - ESHO Empresa de Serviços Hospitalares S.A.
+
+III - CNPJ: 29.435.005/0061-60
+
+IV - CNES: 7317530
+
+V - endereço: Rua Bambina, n° 98, Bairro: Botafogo, Rio de Janeiro/RJ, CEP: 22.251-050.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,29 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 19 RJ 04</p></td></tr><tr><td><p>II - responsável técnico: Marcelo Enne de Oliveira, cirurgião geral, CRM 52566303;</p></td></tr><tr><td><p>III - membro: Klaus Steinbruck, cirurgião geral, CRM 52750239;</p></td></tr><tr><td><p>IV - membro: Reinaldo Afonso Fernandes Júnior, cirurgião geral, CRM 52777196;</p></td></tr><tr><td><p>V - membro: Douglas Bastos Neves, cirurgião geral, CRM 525819913;</p></td></tr><tr><td><p>VI - membro: Daniel Barbosa Nogueira, cirurgião geral, CRM 52739758;</p></td></tr><tr><td><p>VII - membro: Vivian Rotman, clínica médica, CRM 52591169;</p></td></tr><tr><td><p>VIII - membro: Rodrigo Pereira Dias André, anestesiologista, CRM 52675512;</p></td></tr><tr><td><p>IX - membro: Glauber Gouvea, anestesiologista, CRM 52686263;</p></td></tr><tr><td><p>X - membro: Rodrigo Pereira Luz, gastroenterologista, CRM 52736910;</p></td></tr><tr><td><p>XI - membro: Andréia Silva Evangelista, gastroenterologista, CRM 5201086090;</p></td></tr><tr><td><p>XII - membro: Rafaela Brito Capelli, cirurgião geral, CRM 5201022482.</p></td></tr></table>
+I - Nº do SNT: 1 02 19 RJ 04
+
+II - responsável técnico: Marcelo Enne de Oliveira, cirurgião geral, CRM 52566303;
+
+III - membro: Klaus Steinbruck, cirurgião geral, CRM 52750239;
+
+IV - membro: Reinaldo Afonso Fernandes Júnior, cirurgião geral, CRM 52777196;
+
+V - membro: Douglas Bastos Neves, cirurgião geral, CRM 525819913;
+
+VI - membro: Daniel Barbosa Nogueira, cirurgião geral, CRM 52739758;
+
+VII - membro: Vivian Rotman, clínica médica, CRM 52591169;
+
+VIII - membro: Rodrigo Pereira Dias André, anestesiologista, CRM 52675512;
+
+IX - membro: Glauber Gouvea, anestesiologista, CRM 52686263;
+
+X - membro: Rodrigo Pereira Luz, gastroenterologista, CRM 52736910;
+
+XI - membro: Andréia Silva Evangelista, gastroenterologista, CRM 5201086090;
+
+XII - membro: Rafaela Brito Capelli, cirurgião geral, CRM 5201022482.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -53,7 +83,15 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 02 SP 29</p></td></tr><tr><td><p>II - denominação: Oftalmoclinica SJ Rio Preto</p></td></tr><tr><td><p>III - CNPJ: 03.643.121/0001-40</p></td></tr><tr><td><p>IV - CNES: 2055260</p></td></tr><tr><td><p>V - endereço: Rua Cila, nº 3158, Bairro: Redentora, São José do Rio Preto/SP, CEP: 150.158-00.</p></td></tr></table>
+I - Nº do SNT: 2 11 02 SP 29
+
+II - denominação: Oftalmoclinica SJ Rio Preto
+
+III - CNPJ: 03.643.121/0001-40
+
+IV - CNES: 2055260
+
+V - endereço: Rua Cila, nº 3158, Bairro: Redentora, São José do Rio Preto/SP, CEP: 150.158-00.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético ao estabelecimento de saúde a seguir identificado:
 
@@ -61,7 +99,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 07 SP 20</p></td></tr><tr><td><p>II - denominação: Irmandade da Santa Casa de Misericórdia de Marília</p></td></tr><tr><td><p>III - CNPJ: 52.049.244/0001-62</p></td></tr><tr><td><p>IV - CNES: 2083116</p></td></tr><tr><td><p>V - endereço: Avenida Vicente Ferreira, nº 828, Bairro: Cascata, Marília/SP, CEP 175.159-00.</p></td></tr></table>
+I - Nº do SNT: 2 12 07 SP 20
+
+II - denominação: Irmandade da Santa Casa de Misericórdia de Marília
+
+III - CNPJ: 52.049.244/0001-62
+
+IV - CNES: 2083116
+
+V - endereço: Avenida Vicente Ferreira, nº 828, Bairro: Cascata, Marília/SP, CEP 175.159-00.
 
 **Art. 5°** Fica concedida renovação de autorização para realizar retirada e transplante de rim e pâncreas conjugado ao estabelecimento de saúde a seguir identificado:
 
@@ -69,7 +115,15 @@ RIM/PÂNCREAS: 24.05
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 31 11 SP 04</p></td></tr><tr><td><p>II - denominação: Hospital Bandeirantes</p></td></tr><tr><td><p>III - CNPJ: 21.371.777/0001-32</p></td></tr><tr><td><p>IV - CNES: 2077507</p></td></tr><tr><td><p>V - endereço: Rua Galvão Bueno, nº 257, Bairro: Liberdade, São Paulo/SP, CEP: 015.060-00.</p></td></tr></table>
+I - Nº do SNT: 2 31 11 SP 04
+
+II - denominação: Hospital Bandeirantes
+
+III - CNPJ: 21.371.777/0001-32
+
+IV - CNES: 2077507
+
+V - endereço: Rua Galvão Bueno, nº 257, Bairro: Liberdade, São Paulo/SP, CEP: 015.060-00.
 
 **Art. 6°** Fica concedida renovação de autorização para realizar retirada e transplante de pâncreas ao estabelecimento de saúde a seguir identificado:
 
@@ -77,7 +131,15 @@ PÂNCREAS: 24.04
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 32 11 SP 03</p></td></tr><tr><td><p>II - denominação: Hospital Bandeirantes</p></td></tr><tr><td><p>III - CNPJ: 21.371.777/0001-32</p></td></tr><tr><td><p>IV - CNES: 2077507</p></td></tr><tr><td><p>V - endereço: Rua Galvão Bueno, nº 257, Bairro: Liberdade, São Paulo/SP, CEP: 015.060-00.</p></td></tr></table>
+I - Nº do SNT: 2 32 11 SP 03
+
+II - denominação: Hospital Bandeirantes
+
+III - CNPJ: 21.371.777/0001-32
+
+IV - CNES: 2077507
+
+V - endereço: Rua Galvão Bueno, nº 257, Bairro: Liberdade, São Paulo/SP, CEP: 015.060-00.
 
 **Art. 7°** Fica concedida renovação de autorização para realizar retirada e transplante de válvula cardíaca humana ao estabelecimento de saúde a seguir identificado:
 
@@ -85,7 +147,15 @@ VÁLVULA CARDÍACA: 24.23
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 41 09 SP 06</p></td></tr><tr><td><p>II - denominação: Hospital de Base de São José do Rio Preto</p></td></tr><tr><td><p>III - CNPJ: 60.003.761/0001-29</p></td></tr><tr><td><p>IV - CNES: 2077396</p></td></tr><tr><td><p>V - endereço: Avenida Brigadeiro Faria Lima, nº 5544, Bairro: São Pedro, São José do Rio Preto/SP, CEP 150.900-00.</p></td></tr></table>
+I - Nº do SNT: 2 41 09 SP 06
+
+II - denominação: Hospital de Base de São José do Rio Preto
+
+III - CNPJ: 60.003.761/0001-29
+
+IV - CNES: 2077396
+
+V - endereço: Avenida Brigadeiro Faria Lima, nº 5544, Bairro: São Pedro, São José do Rio Preto/SP, CEP 150.900-00.
 
 **Art. 8°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -93,6 +163,22 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 01 11 SP 15</p></td></tr><tr><td><p>II - responsável técnico: Paulo Cesar Ayroza Galvão, nefrologista, CRM 51751;</p></td></tr><tr><td><p>III - membro: William Carlos Nahas, cirurgião urologista, CRM 34807;</p></td></tr><tr><td><p>IV - membro: Camila Hitomi Mihei, nefrologista, CRM 129174;</p></td></tr><tr><td><p>V - membro: Artur Henrique Brito, cirurgião urologista, CRM 36183;</p></td></tr><tr><td><p>VI - membro: Francisco Tibor Denes, cirurgião urologista, CRM 19887;</p></td></tr><tr><td><p>VII- membro: Francine Brambate Carvalhinhos Lemos, nefrologista, CRM 80229;</p></td></tr><tr><td><p>VIII - membro: Fernando David Goheler, anestesiologista, CRM 66291;</p></td></tr><tr><td><p>IX - membro: Enis Donizete Silva, anestesiologista, CRM 58650.</p></td></tr></table>
+I - Nº do SNT: 1 01 11 SP 15
+
+II - responsável técnico: Paulo Cesar Ayroza Galvão, nefrologista, CRM 51751;
+
+III - membro: William Carlos Nahas, cirurgião urologista, CRM 34807;
+
+IV - membro: Camila Hitomi Mihei, nefrologista, CRM 129174;
+
+V - membro: Artur Henrique Brito, cirurgião urologista, CRM 36183;
+
+VI - membro: Francisco Tibor Denes, cirurgião urologista, CRM 19887;
+
+VII- membro: Francine Brambate Carvalhinhos Lemos, nefrologista, CRM 80229;
+
+VIII - membro: Fernando David Goheler, anestesiologista, CRM 66291;
+
+IX - membro: Enis Donizete Silva, anestesiologista, CRM 58650.
 
 **Art. 9°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:

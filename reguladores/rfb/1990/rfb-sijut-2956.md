@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2956/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2956/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2956"
-sha256_texto: "ad0effc16461007c842c353f8b44291a3b1b7948070c5223e87bc54c264f0a25"
+sha256_texto: "b7a8effed77c992ec352fbc8406284c44728249582cee161ba02c65c279473d2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 172, de 14 de setembro de 1990
@@ -27,7 +27,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO EM EXERCÍCIO, no uso de suas atribuiç
 
 DECLARA que o valor do BTN Fiscal, no período de 11 a 17 de setembro de 1990 é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR    (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>11/09/90</p>    </td>    <td>    <p>60,6415</p>    </td>   </tr>   <tr>    <td>    <p>12/09/90</p>    </td>    <td>    <p>60,9633</p>    </td>   </tr>   <tr>    <td>    <p>13/09/90</p>    </td>    <td>    <p>61,2869</p>    </td>   </tr>   <tr>    <td>    <p>14/09/90</p>    </td>    <td>    <p>61,6121</p>    </td>   </tr>   <tr>    <td>    <p>15/09/90</p>    </td>    <td>    <p>61,9391</p>    </td>   </tr>   <tr>    <td>    <p>16/09/90</p>    </td>    <td>    <p>61,9391</p>    </td>   </tr>   <tr>    <td>    <p>17/09/90</p>    </td>    <td>    <p>61,9391</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 11/09/90 | 60,6415 |
+| 12/09/90 | 60,9633 |
+| 13/09/90 | 61,2869 |
+| 14/09/90 | 61,6121 |
+| 15/09/90 | 61,9391 |
+| 16/09/90 | 61,9391 |
+| 17/09/90 | 61,9391 |
 
 PAULO BALTAZAR CARNEIRO
 

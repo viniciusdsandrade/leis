@@ -45,7 +45,13 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota prevista para
 
 "ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>MVA-ST original (%)</p> </td> </tr><tr><td> <p> 1 </p><p></p>  </td> <td> <p>40.11  </p><p></p>  </td> <td> <p>pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida  </p><p></p>  </td> <td> <p> 42 </p><p></p>  </td> </tr><tr><td> <p> 2 </p><p></p>  </td> <td> <p>40.11  </p><p></p>  </td> <td> <p>pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira  </p><p></p>  </td> <td> <p> 32 </p><p></p>  </td> </tr><tr><td> <p> 3 </p><p></p>  </td> <td> <p>40.11  </p><p></p>  </td> <td> <p>pneus para motocicletas  </p><p></p>  </td> <td> <p> 60 </p><p></p>  </td> </tr><tr><td> <p> 4 </p><p></p>  </td> <td> <p> 40.11 </p><p></p>  </td> <td> <p>outros tipos de pneus  </p><p></p>  </td> <td> <p> 45 </p><p></p>  </td> </tr><tr><td> <p> 5 </p><p></p>  </td> <td> <p> 4012.90 </p><p></p>  <p> 40.13 </p><p></p>  </td> <td> <p>protetores, câmaras de ar</p> </td> <td> <p> 45 </p><p></p>  </td> </tr></tbody></table>
+| Item | NCM/SH | DESCRIÇÃO | MVA-ST original (%) |
+| --- | --- | --- | --- |
+| 1 | 40.11 | pneus, dos tipos utilizados em automóveis de passageiros (incluídos os veículos de uso misto - camionetas e os automóveis de corrida | 42 |
+| 2 | 40.11 | pneus, dos tipos utilizados em caminhões (inclusive para os fora-de-estrada), ônibus, aviões, máquinas de terraplenagem, de construção e conservação de estradas, máquinas e tratores agrícolas, pá-carregadeira | 32 |
+| 3 | 40.11 | pneus para motocicletas | 60 |
+| 4 | 40.11 | outros tipos de pneus | 45 |
+| 5 | 4012.90<br>40.13 | protetores, câmaras de ar | 45 |
 
 “
 

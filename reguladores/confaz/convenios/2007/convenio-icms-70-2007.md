@@ -55,7 +55,10 @@ I - o campo 02 do REGISTRO TIPO 85:
 
 "
 
-<table><tr><td>                  <p>       Nº      </p>     </td>     <td>                  <p>       Denominação do Campo      </p>     </td>     <td>                  <p>       Conteúdo      </p>     </td>     <td>                  <p>       Tamanho      </p>     </td>     <td colspan="2">                  <p>       Posição      </p>     </td>     <td>                  <p>       Formato      </p>     </td>    </tr><tr><td>                  <p>       02      </p>     </td>     <td>                  <p>       Declaração de Exportação/Declaração Simplificada de  Exportação      </p>     </td>     <td>                  <p>       Nº da Declaração de Exportação/ Nº Declaração Simplificada de  Exportação      </p>     </td>     <td>                  <p>       11      </p>     </td>     <td>                  <p>       03      </p>     </td>     <td>                  <p>       13      </p>     </td>     <td>                  <p>       N      </p>     </td>    </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>02</td><td>Declaração de Exportação/Declaração Simplificada de Exportação</td><td>Nº da Declaração de Exportação/ Nº Declaração Simplificada de Exportação</td><td>11</td><td>03</td><td>13</td><td>N</td></tr>
+</table>
 
 ";
 
@@ -63,7 +66,10 @@ II - o campo 04 do REGISTRO TIPO 85:
 
 "
 
-<table><tr><td>                  <p>       Nº      </p>     </td>     <td>                  <p>       Denominação do Campo      </p>     </td>     <td>                  <p>       Conteúdo      </p>     </td>     <td>                  <p>       Tamanho      </p>     </td>     <td colspan="2">                  <p>       Posição      </p>     </td>     <td>                  <p>       Formato      </p>     </td>    </tr><tr><td>                  <p>       04      </p>     </td>     <td>                  <p>       Natureza da Exportação      </p>     </td>     <td>                  <p>       Preencher com:      </p>      <p>       "1" - Exportação Direta      </p>      <p>       "2" - Exportação Indireta      </p>      <p>       "3" - Exportação Direta- Regime Simplificado      </p>      <p>       "4" - Exportação Indireta- Regime Simplificado      </p>     </td>     <td>                  <p>       01      </p>     </td>     <td>                  <p>       22      </p>     </td>     <td>                  <p>       22      </p>     </td>     <td>                  <p>       X      </p>     </td>    </tr></table>
+<table>
+<tr><td>Nº</td><td>Denominação do Campo</td><td>Conteúdo</td><td>Tamanho</td><td colspan="2">Posição</td><td>Formato</td></tr>
+<tr><td>04</td><td>Natureza da Exportação</td><td>Preencher com:<br>"1" - Exportação Direta<br>"2" - Exportação Indireta<br>"3" - Exportação Direta- Regime Simplificado<br>"4" - Exportação Indireta- Regime Simplificado</td><td>01</td><td>22</td><td>22</td><td>X</td></tr>
+</table>
 
 ";
 
@@ -75,7 +81,12 @@ IV - o subitem 20D.1.4:
 
 "20D.1.4 - campo 15 - Preencher o campo conforme códigos contidos na tabela abaixo
 
-<table><tr><td>               <p>      CÓDIGO     </p>    </td>    <td>               <p>      DESCRIÇÃO     </p>    </td>   </tr><tr><td>               <p>      0 (zero)     </p>    </td>    <td>               <p>      Código destinado a especificar a existência de relacionamento de um Registro de Exportação com uma NF de remessa com fim específico (1:1).     </p>    </td>   </tr><tr><td>               <p>      1     </p>    </td>    <td>               <p>      Código destinado a especificar a existência de relacionamento de um Registro de Exportação com mais de uma NF de remessa com fim específico (1:N).     </p>    </td>   </tr><tr><td>               <p>      2     </p>    </td>    <td>               <p>      Código destinado a especificar a existência de relacionamento de mais de um Registro de Exportação com somente uma NF de remessa com fim específico (N:1).     </p>    </td>   </tr><tr><td>               <p>      3     </p>    </td>    <td>               <p>      Código destinado a especificar exportação através da DSE - Declaração Simplificada de Exportação     </p>    </td>   </tr></table>
+| CÓDIGO | DESCRIÇÃO |
+| --- | --- |
+| 0 (zero) | Código destinado a especificar a existência de relacionamento de um Registro de Exportação com uma NF de remessa com fim específico (1:1). |
+| 1 | Código destinado a especificar a existência de relacionamento de um Registro de Exportação com mais de uma NF de remessa com fim específico (1:N). |
+| 2 | Código destinado a especificar a existência de relacionamento de mais de um Registro de Exportação com somente uma NF de remessa com fim específico (N:1). |
+| 3 | Código destinado a especificar exportação através da DSE - Declaração Simplificada de Exportação |
 
 ".
 

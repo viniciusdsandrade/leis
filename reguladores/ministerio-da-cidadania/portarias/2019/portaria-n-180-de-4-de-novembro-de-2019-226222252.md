@@ -23,11 +23,21 @@ O PRESIDENTE DA FUNDAÇÃO CULTURAL PALMARES, nomeado por meio do Decreto de 29 
 
 RESULTADO FINAL DE HABILITAÇÃO
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Município e Estado</p></td></tr><tr><td><p>Everton Bispo dos Santos</p></td><td><p>Salvador/BA</p></td></tr><tr><td><p>Amanda da Silva Moreira</p></td><td><p>Salvador/BA</p></td></tr><tr><td><p>Paula J. Sales Marinho dos Santos</p></td><td><p>Salvador/BA</p></td></tr><tr><td><p>Ronald de Jesus Castro</p></td><td><p>Salvador/BA</p></td></tr></table>
+| Nome | Município e Estado |
+| --- | --- |
+| Everton Bispo dos Santos | Salvador/BA |
+| Amanda da Silva Moreira | Salvador/BA |
+| Paula J. Sales Marinho dos Santos | Salvador/BA |
+| Ronald de Jesus Castro | Salvador/BA |
 
 RESULTDO INICIAL DE CLASSIFICAÇÃO
 
-<table><tr></tr><tr><td><p>Nome</p></td><td><p>Município e Estado</p></td><td><p>Média Geral</p></td></tr><tr><td><p>Everton Bispo dos Santos</p></td><td><p>Salvador/BA</p></td><td><p>23,75</p></td></tr><tr><td><p>Amanda da Silva Moreira</p></td><td><p>Salvador/BA</p></td><td><p>30,50</p></td></tr><tr><td><p>Paula J. Sales Marinho dos Santos</p></td><td><p>Salvador/BA</p></td><td><p>24,25</p></td></tr><tr><td><p>Ronald de Jesus Castro</p></td><td><p>Salvador/BA</p></td><td><p>24,25</p></td></tr></table>
+| Nome | Município e Estado | Média Geral |
+| --- | --- | --- |
+| Everton Bispo dos Santos | Salvador/BA | 23,75 |
+| Amanda da Silva Moreira | Salvador/BA | 30,50 |
+| Paula J. Sales Marinho dos Santos | Salvador/BA | 24,25 |
+| Ronald de Jesus Castro | Salvador/BA | 24,25 |
 
 **Art. 2** Esta Portaria entra em vigor na data de sua publicação.
 

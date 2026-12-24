@@ -31,4 +31,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.119900/2020-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.898.833.XX</p></td>      <td rowspan="1" colspan="1"><p>YORDANKA SOTO CASTILLO</p></td>      <td rowspan="1" colspan="1"><p>3504381</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>SANTOS</p></td>      <td rowspan="1" colspan="1"><p>18/12/2022</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.119900/2020-11 | XXX.898.833.XX | YORDANKA SOTO CASTILLO | 3504381 | SP | SANTOS | 18/12/2022 |

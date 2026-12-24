@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53470/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53470/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53470"
-sha256_texto: "764a5a1b871a9be603f01bc158af2f88bff51e66b839775620b6fc31cca47802"
+sha256_texto: "361c226c401384b15d195afdc16b2aa5469a6ec20f25edd0f2d272b946a4a8c8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 82, de 18 de junho de 2014
@@ -27,6 +27,17 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 **Artigo 2º.** Tributariamente ineficazes os documentos emitidos por estas empresas, a partir da data de publicação deste Ato Declaratório Executivo.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DECORINTER  			ACABAMENTOS PARA CONSTRUÇÃO CIVIL LTDA   			</p>  		</td>  		<td>  			<p> 72.070.139/0001-12  			  			</p>  		</td>  		<td>  			<p>10980.005698/2006-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEOCIR  			DE OLIVEIRA REFRIGERAÇÃO LTDA</p>  		</td>  		<td>  			<p>01.627.350/0001-45</p>  		</td>  		<td>  			<p>10980.007252/2006-21</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>REX  			TRANSPORTES E CONSTRUÇÕES LTDA - ME</p>  		</td>  		<td>  			<p> 01.967.047/0001-91  			  			</p>  		</td>  		<td>  			<p>10980.003239/2008-64</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>D.S  			ALEGRE HOTÉIS LTDA - ME   			</p>  		</td>  		<td>  			<p> 10.306.119/0001-40  			  			</p>  		</td>  		<td>  			<p>10980.006730/2009-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ANTONIO  			CARLOS RODRIGUES DOS SANTOS HOTÉIS LTDA - ME   			</p>  		</td>  		<td>  			<p> 07.445.707/0001-50</p>  		</td>  		<td>  			<p>10980.006732/2009-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GERDAP  			- PNEUS E PEÇAS PARA VEÍCULOS LTDA  - ME   			</p>  		</td>  		<td>  			<p> 02.347.030/0001-02  			  			</p>  		</td>  		<td>  			<p>11089.720030/2012-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ASSPRESARI  			- ASSESSORIA EMPRESARIAL LTDA - ME   			</p>  		</td>  		<td>  			<p> 04.240.285/0001-99  			  			</p>  		</td>  		<td>  			<p>11089.720030/2012-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> GTS  			- INFORMÁTICA LTDA  - ME   			</p>  		</td>  		<td>  			<p> 04.904.932/0001-10  			  			</p>  		</td>  		<td>  			<p>11089.720030/2012-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> J.  			S. NETO PRODUÇÕES DE EVENTOS LTDA - ME    			</p>  		</td>  		<td>  			<p> 06.045.917/0001-99  			  			</p>  		</td>  		<td>  			<p>11089.720030/2012-71</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> YAN  			COMÉRCIO DE COMBUSTÍVEIS E LUBRIFICANTES LTDA - ME   			  			</p>  		</td>  		<td>  			<p> 82.025.404/0001-02  			  			</p>  		</td>  		<td>  			<p>11089.720030/2012-71</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| DECORINTER ACABAMENTOS PARA CONSTRUÇÃO CIVIL LTDA | 72.070.139/0001-12 | 10980.005698/2006-11 |
+| LEOCIR DE OLIVEIRA REFRIGERAÇÃO LTDA | 01.627.350/0001-45 | 10980.007252/2006-21 |
+| REX TRANSPORTES E CONSTRUÇÕES LTDA - ME | 01.967.047/0001-91 | 10980.003239/2008-64 |
+| D.S ALEGRE HOTÉIS LTDA - ME | 10.306.119/0001-40 | 10980.006730/2009-28 |
+| ANTONIO CARLOS RODRIGUES DOS SANTOS HOTÉIS LTDA - ME | 07.445.707/0001-50 | 10980.006732/2009-17 |
+| GERDAP - PNEUS E PEÇAS PARA VEÍCULOS LTDA - ME | 02.347.030/0001-02 | 11089.720030/2012-71 |
+| ASSPRESARI - ASSESSORIA EMPRESARIAL LTDA - ME | 04.240.285/0001-99 | 11089.720030/2012-71 |
+| GTS - INFORMÁTICA LTDA - ME | 04.904.932/0001-10 | 11089.720030/2012-71 |
+| J. S. NETO PRODUÇÕES DE EVENTOS LTDA - ME | 06.045.917/0001-99 | 11089.720030/2012-71 |
+| YAN COMÉRCIO DE COMBUSTÍVEIS E LUBRIFICANTES LTDA - ME | 82.025.404/0001-02 | 11089.720030/2012-71 |
 
 ARTHUR CEZAR ROCHA CAZELLA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45632/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45632/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45632"
-sha256_texto: "b7ac063d7d5281be87af88f64fd38172d094deb7b82984fd7edeeb9d0c6a1b1a"
+sha256_texto: "96e2297884cd9979401800ae0edd8d42603336f44d24d158fac28a5771a14c6e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 298, de 2 de setembro de 2013
@@ -25,11 +25,17 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Excluída as seguintes inscrições do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>CRISTIAN JUNIOR SILVEIRA    COELHO </p>    </td>    <td>    <p>056.410.547-39 </p>    </td>    <td>    <p>10768.002764/2008-87 </p>    </td>   </tr>   <tr>    <td>    <p>GUILHERME SIMÕES LOUREIRO    CHIRICO </p>    </td>    <td>    <p>109.991.617-84 </p>    </td>    <td>    <p>10768.001553/2006-17 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| CRISTIAN JUNIOR SILVEIRA COELHO | 056.410.547-39 | 10768.002764/2008-87 |
+| GUILHERME SIMÕES LOUREIRO CHIRICO | 109.991.617-84 | 10768.001553/2006-17 |
 
 **Art. 2º** Incluídas as seguintes inscrições no registro de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>CRISTIAN JUNIOR SILVEIRA    COELHO </p>    </td>    <td>    <p>056.410.547-39 </p>    </td>    <td>    <p>10074.722245/2012-23</p>    </td>   </tr>   <tr>    <td>    <p>GUILHERME SIMÕES LOUREIRO    CHIRICO </p>    </td>    <td>    <p>109.991.617-84 </p>    </td>    <td>    <p>10074.722178/2013-28 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| CRISTIAN JUNIOR SILVEIRA COELHO | 056.410.547-39 | 10074.722245/2012-23 |
+| GUILHERME SIMÕES LOUREIRO CHIRICO | 109.991.617-84 | 10074.722178/2013-28 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

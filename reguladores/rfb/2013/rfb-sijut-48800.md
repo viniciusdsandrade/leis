@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48800/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48800/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48800"
-sha256_texto: "1c10f5fa3f1c570f9b8221e5742548573ba2e20085b81c08b3742a7edbd1078f"
+sha256_texto: "9d18c6f64ab5d6ae6feae4629f9215679927c9a8b742e64bc280a37de3cbf60b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PEL nº 22, de 18 de dezembro de 2013
@@ -41,4 +41,15 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>02.599.980/0001-16</p>    </td>    <td>    <p>COQUETEL    DA LAGOA</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90    Ex 01</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>RASTROS DO    PAMPA (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>RASTROS DO    PAMPA - GUATAMBU (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>GUATAMBU</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>GUATAMBU -    DA ESTÂNCIA</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>GUATAMBU    LUAR DO PAMPA (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>POESIA DO    PAMPA DEMI SEC</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>POESIA DO    PAMPA BRUT</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>M</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>VINHO DA    ESTÂNCIA (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>09.052.979/0001-16</p>    </td>    <td>    <p>GUATAMBU -    DA ESTÂNCIA (VINHO FINO)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 02.599.980/0001-16 | COQUETEL DA LAGOA | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| 09.052.979/0001-16 | RASTROS DO PAMPA (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 09.052.979/0001-16 | RASTROS DO PAMPA - GUATAMBU (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 09.052.979/0001-16 | GUATAMBU | De 671ml até 1000ml | 2204.10.90 | M |
+| 09.052.979/0001-16 | GUATAMBU - DA ESTÂNCIA | De 671ml até 1000ml | 2204.10.90 | K |
+| 09.052.979/0001-16 | GUATAMBU LUAR DO PAMPA (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 09.052.979/0001-16 | POESIA DO PAMPA DEMI SEC | De 671ml até 1000ml | 2204.10.90 | M |
+| 09.052.979/0001-16 | POESIA DO PAMPA BRUT | De 671ml até 1000ml | 2204.10.90 | M |
+| 09.052.979/0001-16 | VINHO DA ESTÂNCIA (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 09.052.979/0001-16 | GUATAMBU - DA ESTÂNCIA (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |

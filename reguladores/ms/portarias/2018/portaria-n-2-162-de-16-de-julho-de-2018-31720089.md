@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir informado, como Unidade de Atenção Especializada em Alta Complexidade em Oftalmologia - Habilitação - 0504- UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA - Centro de Referência em Oftalmologia:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO/GESTÃO/Município/Estado</p></td></tr><tr><td><p>42.599.258/0001-04</p></td><td><p>2281988</p></td><td><p>Centro de Tratamento Ambulatorial LTDA - Clinica Central - Gestão Municipal/Nova Iguaçu/RJ</p></td></tr></table>
+| CNPJ | CNES | ESTABELECIMENTO/GESTÃO/Município/Estado |
+| --- | --- | --- |
+| 42.599.258/0001-04 | 2281988 | Centro de Tratamento Ambulatorial LTDA - Clinica Central - Gestão Municipal/Nova Iguaçu/RJ |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual no montante anual de R$ 1.113.807,00 (um milhão, cento e treze mil e oitocentos e sete reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio de Janeiro e Município de Nova Iguaçu.
 

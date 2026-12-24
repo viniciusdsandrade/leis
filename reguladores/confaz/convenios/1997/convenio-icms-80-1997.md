@@ -93,12 +93,70 @@ PERCENTUAIS DE MARGEM DE VALOR AGREGADO APLICÁVEIS À UNIDADE FEDERADA DESTINAT
 
 TABELA III
 
-<table><tr><td colspan="3">               <p>      Gasolina "C"     </p>    </td>   </tr><tr><td>               <p>      Unidades Federadas     </p>    </td>    <td>               <p>      Operações Internas     </p>    </td>    <td>               <p>      Operações Interestaduais     </p>    </td>   </tr><tr><td>               <p>      AC     </p>    </td>    <td>               <p>      125,10%     </p>    </td>    <td>               <p>      200,13%     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      135,65%     </p>    </td>    <td>               <p>      214,20%     </p>    </td>   </tr><tr><td>               <p>      AM     </p>    </td>    <td>               <p>      130,85%     </p>    </td>    <td>               <p>      207,79%     </p>    </td>   </tr><tr><td>               <p>      AP     </p>    </td>    <td>               <p>      101,53%     </p>    </td>    <td>               <p>      142,80%     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      123,38%     </p>    </td>    <td>               <p>      197,84%     </p>    </td>   </tr><tr><td>               <p>      CE     </p>    </td>    <td>               <p>      106,52%     </p>    </td>    <td>               <p>      175,36%     </p>    </td>   </tr><tr><td>               <p>      DF     </p>    </td>    <td>               <p>      128,97%     </p>    </td>    <td>               <p>      205,29%     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      109,91%     </p>    </td>    <td>               <p>      179,88%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      128,19%     </p>    </td>    <td>               <p>      204,26%     </p>    </td>   </tr><tr><td>               <p>      MA     </p>    </td>    <td>               <p>      121,67%     </p>    </td>    <td>               <p>      195,56%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      115,63%     </p>    </td>    <td>               <p>      187,51%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      133,41%     </p>    </td>    <td>               <p>      211,21%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      146,63%     </p>    </td>    <td>               <p>      228,84%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      112,28%     </p>    </td>    <td>               <p>      165,35%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      127,82%     </p>    </td>    <td>               <p>      203,76%     </p>    </td>   </tr><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      108,78%     </p>    </td>    <td>               <p>      178,38%     </p>    </td>   </tr><tr><td>               <p>      PI     </p>    </td>    <td>               <p>      138,29%     </p>    </td>    <td>               <p>      217,72%     </p>    </td>   </tr><tr><td>               <p>      PR     </p>    </td>    <td>               <p>      119,65%     </p>    </td>    <td>               <p>      192,87%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      113,65%     </p>    </td>    <td>               <p>      184,89%     </p>    </td>   </tr><tr><td>               <p>      RN     </p>    </td>    <td>               <p>      127,10%     </p>    </td>    <td>               <p>      202,81%     </p>    </td>   </tr><tr><td>               <p>      RO     </p>    </td>    <td>               <p>      125,97%     </p>    </td>    <td>               <p>      201,30%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      112,63%     </p>    </td>    <td>               <p>      156,18%     </p>    </td>   </tr><tr><td>               <p>      RS     </p>    </td>    <td>               <p>      100,00%     </p>    </td>    <td>               <p>      166,67%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      128,14%     </p>    </td>    <td>               <p>      204,19%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      109,91%     </p>    </td>    <td>               <p>      179,88%     </p>    </td>   </tr><tr><td>               <p>      SP     </p>    </td>    <td>               <p>      122,23%     </p>    </td>    <td>               <p>      196,31%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      143,73%     </p>    </td>    <td>               <p>      224,97%     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">Gasolina "C"</td></tr>
+<tr><td>Unidades Federadas</td><td>Operações Internas</td><td>Operações Interestaduais</td></tr>
+<tr><td>AC</td><td>125,10%</td><td>200,13%</td></tr>
+<tr><td>AL</td><td>135,65%</td><td>214,20%</td></tr>
+<tr><td>AM</td><td>130,85%</td><td>207,79%</td></tr>
+<tr><td>AP</td><td>101,53%</td><td>142,80%</td></tr>
+<tr><td>BA</td><td>123,38%</td><td>197,84%</td></tr>
+<tr><td>CE</td><td>106,52%</td><td>175,36%</td></tr>
+<tr><td>DF</td><td>128,97%</td><td>205,29%</td></tr>
+<tr><td>ES</td><td>109,91%</td><td>179,88%</td></tr>
+<tr><td>GO</td><td>128,19%</td><td>204,26%</td></tr>
+<tr><td>MA</td><td>121,67%</td><td>195,56%</td></tr>
+<tr><td>MG</td><td>115,63%</td><td>187,51%</td></tr>
+<tr><td>MS</td><td>133,41%</td><td>211,21%</td></tr>
+<tr><td>MT</td><td>146,63%</td><td>228,84%</td></tr>
+<tr><td>PA</td><td>112,28%</td><td>165,35%</td></tr>
+<tr><td>PB</td><td>127,82%</td><td>203,76%</td></tr>
+<tr><td>PE</td><td>108,78%</td><td>178,38%</td></tr>
+<tr><td>PI</td><td>138,29%</td><td>217,72%</td></tr>
+<tr><td>PR</td><td>119,65%</td><td>192,87%</td></tr>
+<tr><td>RJ</td><td>113,65%</td><td>184,89%</td></tr>
+<tr><td>RN</td><td>127,10%</td><td>202,81%</td></tr>
+<tr><td>RO</td><td>125,97%</td><td>201,30%</td></tr>
+<tr><td>RR</td><td>112,63%</td><td>156,18%</td></tr>
+<tr><td>RS</td><td>100,00%</td><td>166,67%</td></tr>
+<tr><td>SC</td><td>128,14%</td><td>204,19%</td></tr>
+<tr><td>SE</td><td>109,91%</td><td>179,88%</td></tr>
+<tr><td>SP</td><td>122,23%</td><td>196,31%</td></tr>
+<tr><td>TO</td><td>143,73%</td><td>224,97%</td></tr>
+</table>
 
 PERCENTUAL DE REDUÇÃO FIXADO EM FUNÇÃO DA UNIDADE FEDERADA DE ORIGEM DO ÁLCOOL ANIDRO
 
 TABELA IV
 
-<table><tr><td>               <p>      Unidades Federadas     </p>    </td>    <td>               <p>      Alíquota 7%     </p>    </td>    <td>               <p>      Alíquota 12%     </p>    </td>   </tr><tr><td>               <p>      AC     </p>    </td>    <td>               <p>      59,73%     </p>    </td>    <td>               <p>      63,12%     </p>    </td>   </tr><tr><td>               <p>      AL     </p>    </td>    <td>               <p>      57,05%     </p>    </td>    <td>               <p>      60,30%     </p>    </td>   </tr><tr><td>               <p>      * AM     </p>    </td>    <td>               <p>      -     </p>    </td>    <td>               <p>      -     </p>    </td>   </tr><tr><td>               <p>      AP     </p>    </td>    <td>               <p>      73,83%     </p>    </td>    <td>               <p>      78,03%     </p>    </td>   </tr><tr><td>               <p>      BA     </p>    </td>    <td>               <p>      60,19%     </p>    </td>    <td>               <p>      63,61%     </p>    </td>   </tr><tr><td>               <p>      CE     </p>    </td>    <td>               <p>      65,10%     </p>    </td>    <td>               <p>      68,80%     </p>    </td>   </tr><tr><td>               <p>      DF     </p>    </td>    <td>               <p>      46,89%     </p>    </td>    <td>               <p>      49,55%     </p>    </td>   </tr><tr><td>               <p>      ES     </p>    </td>    <td>               <p>      55,43%     </p>    </td>    <td>               <p>      58,58%     </p>    </td>   </tr><tr><td>               <p>      GO     </p>    </td>    <td>               <p>      47,05%     </p>    </td>    <td>               <p>      49,72%     </p>    </td>   </tr><tr><td>               <p>      MA     </p>    </td>    <td>               <p>      60,65%     </p>    </td>    <td>               <p>      64,10%     </p>    </td>   </tr><tr><td>               <p>      MG     </p>    </td>    <td>               <p>      53,17%     </p>    </td>    <td>               <p>      56,19%     </p>    </td>   </tr><tr><td>               <p>      MS     </p>    </td>    <td>               <p>      49,82%     </p>    </td>    <td>               <p>      52,65%     </p>    </td>   </tr><tr><td>               <p>      MT     </p>    </td>    <td>               <p>      49,97%     </p>    </td>    <td>               <p>      52,81%     </p>    </td>   </tr><tr><td>               <p>      PA     </p>    </td>    <td>               <p>      67,56%     </p>    </td>    <td>               <p>      71,40%     </p>    </td>   </tr><tr><td>               <p>      PB     </p>    </td>    <td>               <p>      59,02%     </p>    </td>    <td>               <p>      62,37%     </p>    </td>   </tr><tr><td>               <p>      PE     </p>    </td>    <td>               <p>      64,40%     </p>    </td>    <td>               <p>      68,06%     </p>    </td>   </tr><tr><td>               <p>      PI     </p>    </td>    <td>               <p>      56,42%     </p>    </td>    <td>               <p>      59,63%     </p>    </td>   </tr><tr><td>               <p>      PR     </p>    </td>    <td>               <p>      48,88%     </p>    </td>    <td>               <p>      51,66%     </p>    </td>   </tr><tr><td>               <p>      RJ     </p>    </td>    <td>               <p>      54,47%     </p>    </td>    <td>               <p>      57,56%     </p>    </td>   </tr><tr><td>               <p>      RN     </p>    </td>    <td>               <p>      59,20%     </p>    </td>    <td>               <p>      62,57%     </p>    </td>   </tr><tr><td>               <p>      RO     </p>    </td>    <td>               <p>      59,50%     </p>    </td>    <td>               <p>      62,88%     </p>    </td>   </tr><tr><td>               <p>      RR     </p>    </td>    <td>               <p>      69,98%     </p>    </td>    <td>               <p>      73,95%     </p>    </td>   </tr><tr><td>               <p>      RS     </p>    </td>    <td>               <p>      53,68%     </p>    </td>    <td>               <p>      56,73%     </p>    </td>   </tr><tr><td>               <p>      SC     </p>    </td>    <td>               <p>      45,03%     </p>    </td>    <td>               <p>      47,59%     </p>    </td>   </tr><tr><td>               <p>      SE     </p>    </td>    <td>               <p>      64,05%     </p>    </td>    <td>               <p>      67,69%     </p>    </td>   </tr><tr><td>               <p>      SP     </p>    </td>    <td>               <p>      48,31%     </p>    </td>    <td>               <p>      51,06%     </p>    </td>   </tr><tr><td>               <p>      TO     </p>    </td>    <td>               <p>      55,16%     </p>    </td>    <td>               <p>      58,30%     </p>    </td>   </tr></table>
+| Unidades Federadas | Alíquota 7% | Alíquota 12% |
+| --- | --- | --- |
+| AC | 59,73% | 63,12% |
+| AL | 57,05% | 60,30% |
+| \* AM | - | - |
+| AP | 73,83% | 78,03% |
+| BA | 60,19% | 63,61% |
+| CE | 65,10% | 68,80% |
+| DF | 46,89% | 49,55% |
+| ES | 55,43% | 58,58% |
+| GO | 47,05% | 49,72% |
+| MA | 60,65% | 64,10% |
+| MG | 53,17% | 56,19% |
+| MS | 49,82% | 52,65% |
+| MT | 49,97% | 52,81% |
+| PA | 67,56% | 71,40% |
+| PB | 59,02% | 62,37% |
+| PE | 64,40% | 68,06% |
+| PI | 56,42% | 59,63% |
+| PR | 48,88% | 51,66% |
+| RJ | 54,47% | 57,56% |
+| RN | 59,20% | 62,57% |
+| RO | 59,50% | 62,88% |
+| RR | 69,98% | 73,95% |
+| RS | 53,68% | 56,73% |
+| SC | 45,03% | 47,59% |
+| SE | 64,05% | 67,69% |
+| SP | 48,31% | 51,06% |
+| TO | 55,16% | 58,30% |
 
 \*Relativamente ao Estado do Amazonas, exclusivamente para efeito do crédito presumido previsto no art. 49, inciso I, do Decreto Lei nº 288, de 28 de fevereiro de 1967, serão observados os percentuais de 46,51%, em relação à alíquota de 7%, e de 56,40%, em relação à alíquota de 12%.

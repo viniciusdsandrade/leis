@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir, como Assistência de Alta Complexidade ao indivíduo com Obesidade (código 02.03):
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES/GESTÃO</p></td><td><p>Razão Social/Nome fantasia/Município/UF</p></td></tr><tr><td><p>89.124.630/0001-81</p></td><td><p>2263858/Estadual</p></td><td><p>HOSPITAL DE CARIDADE SAO VICENTE DE PAULO/Cruz Alta/RS</p></td></tr></table>
+| CNPJ | CNES/GESTÃO | Razão Social/Nome fantasia/Município/UF |
+| --- | --- | --- |
+| 89.124.630/0001-81 | 2263858/Estadual | HOSPITAL DE CARIDADE SAO VICENTE DE PAULO/Cruz Alta/RS |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência dos recursos financeiros ao Fundo Estadual de Saúde do Rio Grande do Sul, após a apuração da produção na Base de Dados dos Sistemas de Informações do SUS, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

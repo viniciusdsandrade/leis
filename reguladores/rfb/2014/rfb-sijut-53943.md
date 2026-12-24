@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53943/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53943/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53943"
-sha256_texto: "5655243b4a8fd67d4fb8ddf2cdb6b3da75cefed54bec2e1b3df4fddfbfd4bb6d"
+sha256_texto: "3a106a8e0b1ed43fc7682ef894a59eeca41ca282e568a4e3ad5948c243ce814a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 178, de 3 de julho de 2014
@@ -31,7 +31,10 @@ DATA INÍCIO VIGÊNCIA: 06/05/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MARK  			BRUCE</p>  		</td>  		<td>  			<p>062.693.947-08</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>YOAN  			HUBERT PAUL NOGUIER</p>  		</td>  		<td>  			<p>235.420.698-41</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| MARK BRUCE | 062.693.947-08 |
+| YOAN HUBERT PAUL NOGUIER | 235.420.698-41 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

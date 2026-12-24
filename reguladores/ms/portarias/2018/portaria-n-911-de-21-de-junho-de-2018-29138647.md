@@ -37,7 +37,14 @@ Considerando a avaliação técnica da Coordenação-Geral de Saúde das Mulhere
 
 **Art. 1º** Fica reclassificada para tipo 2 a habilitação do estabelecimento de saúde a seguir descrito como Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco (GAR), sem Casa da Gestante, Bebê e Puérpera (CGBP) vinculada.
 
-<table><tr></tr><tr><td><p>NUP SEI</p></td><td><p>25000.080436/2017-51</p></td></tr><tr><td><p>Estado</p></td><td><p>SP</p></td></tr><tr><td><p>Município</p></td><td><p>Jacareí</p></td></tr><tr><td><p>Estabelecimento de Saúde</p></td><td><p>Hospital São Francisco de Assis</p></td></tr><tr><td><p>CNES</p></td><td><p>2085194</p></td></tr><tr><td><p>Nível de Referência</p></td><td><p>Tipo 2</p></td></tr><tr><td><p>Código de Habilitação</p></td><td><p>14.14</p></td></tr></table>
+| NUP SEI | 25000.080436/2017-51 |
+| --- | --- |
+| Estado | SP |
+| Município | Jacareí |
+| Estabelecimento de Saúde | Hospital São Francisco de Assis |
+| CNES | 2085194 |
+| Nível de Referência | Tipo 2 |
+| Código de Habilitação | 14.14 |
 
 **Parágrafo único.** O estabelecimento de saúde está sujeito à avaliação por técnicos da Secretaria de Atenção à Saúde (SAS/MS) e, no caso de descumprimento dos requisitos estabelecidos na mencionada Portaria, poderá ter suspensos os efeitos de sua habilitação.
 

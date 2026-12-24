@@ -23,7 +23,10 @@ O Plenário do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ no exercício de sua
 
 **Art. 1º** - Alterar o anexo 1, da Resolução CRCCE nº 695/2018, que vigorará da seguinte forma:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classe</p></td>      <td rowspan="1" colspan="1"><p>Fora do Estado</p></td>      <td rowspan="1" colspan="1"><p>Dentro do Estado do Ceará</p></td>      <td rowspan="1" colspan="1"><p>Internacional</p><p>US$/<strong>€$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros Titulares e Suplentes, Superintendente Executivo, Diretor de Governança, Coordenadores de Departamento e Assessores.</p></td>      <td rowspan="1" colspan="1"><p>R$ 516,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 310,00</p></td>      <td rowspan="1" colspan="1"><p>580,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregados, Delegados e colaboradores.</p></td>      <td rowspan="1" colspan="1"><p>R$ 390,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 230,00</p></td>      <td rowspan="1" colspan="1"><p>400,00</p></td>     </tr>    </tbody>   </table>
+| Classe | Fora do Estado | Dentro do Estado do Ceará | Internacional<br>US$/**€$** |
+| --- | --- | --- | --- |
+| Conselheiros Titulares e Suplentes, Superintendente Executivo, Diretor de Governança, Coordenadores de Departamento e Assessores. | R$ 516,00 | R$ 310,00 | 580,00 |
+| Empregados, Delegados e colaboradores. | R$ 390,00 | R$ 230,00 | 400,00 |
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua aprovação.
 

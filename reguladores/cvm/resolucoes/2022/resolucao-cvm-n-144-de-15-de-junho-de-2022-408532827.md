@@ -39,7 +39,22 @@ INTERPRETAÇÃO TÉCNICA ICPC 10
 
 Interpretação Sobre a Aplicação Inicial ao Ativo Imobilizado e à Propriedade para Investimento dos Pronunciamentos Técnicos CPCs 27, 28, 37 e 43
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Objetivo e alcance</p></td>      <td rowspan="1" colspan="1"><p>1 - 2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IMOBILIZADO</p></td>      <td rowspan="1" colspan="1"><p>1 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxas de depreciação atualmente utilizadas no Brasil</p></td>      <td rowspan="1" colspan="1"><p>9 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação inicial para o ativo imobilizado</p></td>      <td rowspan="1" colspan="1"><p>20 - 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo atribuído (<em>deemed cost</em>)</p></td>      <td rowspan="1" colspan="1"><p>20 - 29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revisão inicial das vidas úteis</p></td>      <td rowspan="1" colspan="1"><p>30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Revisões periódicas das vidas úteis</p></td>      <td rowspan="1" colspan="1"><p>31 - 32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliadores, laudos de avaliação e aprovação</p></td>      <td rowspan="1" colspan="1"><p>33 - 37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro de tributos diferidos</p></td>      <td rowspan="1" colspan="1"><p>38 - 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação nas demonstrações contábeis</p></td>      <td rowspan="1" colspan="1"><p>41 - 43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROPRIEDADE PARA INVESTIMENTO</p></td>      <td rowspan="1" colspan="1"><p>44 - 53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diferenciação entre ativo imobilizado e propriedade para investimento</p></td>      <td rowspan="1" colspan="1"><p>44 - 48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação da propriedade para investimento</p></td>      <td rowspan="1" colspan="1"><p>49 - 50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação da propriedade para investimento</p></td>      <td rowspan="1" colspan="1"><p>51 - 53</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| Objetivo e alcance | 1 - 2 |
+| IMOBILIZADO | 1 - 43 |
+| Taxas de depreciação atualmente utilizadas no Brasil | 9 - 19 |
+| Avaliação inicial para o ativo imobilizado | 20 - 32 |
+| Custo atribuído (*deemed cost*) | 20 - 29 |
+| Revisão inicial das vidas úteis | 30 |
+| Revisões periódicas das vidas úteis | 31 - 32 |
+| Avaliadores, laudos de avaliação e aprovação | 33 - 37 |
+| Registro de tributos diferidos | 38 - 40 |
+| Divulgação nas demonstrações contábeis | 41 - 43 |
+| PROPRIEDADE PARA INVESTIMENTO | 44 - 53 |
+| Diferenciação entre ativo imobilizado e propriedade para investimento | 44 - 48 |
+| Classificação da propriedade para investimento | 49 - 50 |
+| Avaliação da propriedade para investimento | 51 - 53 |
 
 Objetivo e alcance
 

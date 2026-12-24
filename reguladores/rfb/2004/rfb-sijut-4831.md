@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4831/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4831/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4831"
-sha256_texto: "9062cf83df127abf765a75587da383b0c44ea85f1624f8979662d479230f8b82"
+sha256_texto: "4faf96961bae1e3d76df6bdbfd013555c6f1d621e0d70c05774f9b676f7039d5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 49, de 3 de novembro de 2004
@@ -27,6 +27,14 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL, no uso da competência subdelegada pel
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 2002 2003 31323157001315 Domecq Guaraná (Batida) De 671 a 1000 2208.90.00 Q P 31323157001315 Malibu (Batida) De 671 a 1000 2208.90.00 P P 31323157001315 Sauza Inferno De 181 a 375 2208.90.00 Ex 02 - G 31323157001315 Teacher's Guaraná De 181 a 375 2208.90.00 Ex 02 I G 31323157001315 Teacher's Licorera De 671 a 1000 2208.30.20 U - -
 
-<table>   <tbody><tr>    <td rowspan="2">    <p>CNPJ</p>      </td>    <td rowspan="2">     <p>MARCA    COMERCIAL</p>      </td>    <td rowspan="2">    <p>CAPACIDADE    (mililitros)</p>      </td>    <td rowspan="2">    <p>CÓDIGO TIPI</p>       </td>    <td colspan="2">    <p>ENQUADRAMENTO    (letra)</p>      </td>    </tr>   <tr>    <td>    <p>2002 </p>       </td>    <td>    <p>2003 </p>      </td>    </tr>   <tr>    <td>    <p>31323157001315 </p>       </td>    <td>    <p>Domecq Guaraná (Batida) </p>      </td>    <td>    <p>De 671 a 1000 </p>      </td>    <td>     <p>2208.90.00 </p>      </td>    <td>    <p>Q</p>      </td>    <td>    <p>P</p>       </td>    </tr>   <tr>    <td>    <p>31323157001315 </p>      </td>    <td>    <p>Malibu (Batida) </p>       </td>    <td>    <p>De 671 a 1000 </p>      </td>    <td>    <p>2208.90.00 </p>      </td>    <td>     <p>P</p>      </td>    <td>    <p>P</p>      </td>    </tr>   <tr>    <td>     <p>31323157001315 </p>      </td>    <td>    <p>Sauza Inferno </p>      </td>    <td>    <p>De 181 a 375 </p>       </td>    <td>    <p>2208.90.00 Ex 02 </p>      </td>    <td>    <p>-</p>      </td>    <td>     <p>G</p>      </td>    </tr>   <tr>    <td>    <p>31323157001315 </p>      </td>    <td>     <p>Teacher's Guaraná </p>      </td>    <td>    <p>De 181 a 375 </p>      </td>    <td>    <p>2208.90.00 Ex 02 </p>       </td>    <td>    <p>I</p>      </td>    <td>    <p>G</p>      </td>    </tr>    <tr>    <td>    <p>31323157001315 </p>      </td>    <td>    <p>Teacher's Licorera </p>      </td>    <td>     <p>De 671 a 1000 </p>      </td>    <td>    <p>2208.30.20 </p>      </td>    <td>    <p>U</p>       </td>    <td>    <p>-</p>      </td>    </tr>  </tbody></table>
+<table>
+<tr><td rowspan="2">CNPJ</td><td rowspan="2">MARCA COMERCIAL</td><td rowspan="2">CAPACIDADE (mililitros)</td><td rowspan="2">CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra)</td></tr>
+<tr><td>2002</td><td>2003</td></tr>
+<tr><td>31323157001315</td><td>Domecq Guaraná (Batida)</td><td>De 671 a 1000</td><td>2208.90.00</td><td>Q</td><td>P</td></tr>
+<tr><td>31323157001315</td><td>Malibu (Batida)</td><td>De 671 a 1000</td><td>2208.90.00</td><td>P</td><td>P</td></tr>
+<tr><td>31323157001315</td><td>Sauza Inferno</td><td>De 181 a 375</td><td>2208.90.00 Ex 02</td><td>-</td><td>G</td></tr>
+<tr><td>31323157001315</td><td>Teacher's Guaraná</td><td>De 181 a 375</td><td>2208.90.00 Ex 02</td><td>I</td><td>G</td></tr>
+<tr><td>31323157001315</td><td>Teacher's Licorera</td><td>De 671 a 1000</td><td>2208.30.20</td><td>U</td><td>-</td></tr>
+</table>
 
 PAULO RICARDO DE SOUZA CARDOSO

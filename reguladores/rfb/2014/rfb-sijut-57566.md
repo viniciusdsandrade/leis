@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57566/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57566/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57566"
-sha256_texto: "9b668c203abc4feea8c1fc1e3f8912025b773f9ca8bd3e80450e4a036eb54c6b"
+sha256_texto: "4ca95c2b17ad839598918299e390ea4326b16268b3f7f2cbfb767a1de2dd7956"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 15, de 23 de outubro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CARUARU-PE, no uso da competência de
 
 **Art. 1º** O produto relacionados neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI), de que trata o art. 209 do Decreto nº 7.212/2010, serão classificados conforme Tabela abaixo:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(ml)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(LETRA)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.906.351/0001-17</p>  		</td>  		<td>  			<p>BEIJO  			– MENTA</p>  		</td>  		<td>  			<p>De  			671 ml  a té 1000 ml</p>  		</td>  		<td>  			<p>2208.90.00-05</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (ml) | CÓDIGO TIPI | ENQUADRAMENTO (LETRA) |
+| --- | --- | --- | --- | --- |
+| 04.906.351/0001-17 | BEIJO – MENTA | De 671 ml a té 1000 ml | 2208.90.00-05 | H |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

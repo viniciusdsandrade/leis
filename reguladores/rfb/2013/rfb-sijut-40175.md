@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40175/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40175"
-sha256_texto: "1789268a7b43fe211b51fd0a646513aa72f8a22351dc9d098d7d6357bc92e5c7"
+sha256_texto: "950519b59db4421ed1824ca18275f7dd84dc6cf761fba9adeb8b317c2b93193b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 30, de 26 de fevereiro de 2013
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, as inscrições no CNPJ de número abaixo indicado, por estar o referido número cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>69.923.589/0001-04</p>    <p>10480.016871/2001-32</p>    </td>    <td>    <p>FARMACIA DOMINGOS FERREIRA    LTDA ME</p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 69.923.589/0001-04<br>10480.016871/2001-32 | FARMACIA DOMINGOS FERREIRA LTDA ME |
 
 PAULO JOSÉ ANTUNES DE LIRA

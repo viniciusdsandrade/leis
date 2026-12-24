@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57355/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57355/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57355"
-sha256_texto: "04a16ca6f632c8a7c54ad7b492cd37f62f38a2a53fb7cd53517a1811da7fc473"
+sha256_texto: "d919611cfbbf45efdd3e9469811526d495faf874e7636a9b67961a77d5ff0e76"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 53, de 14 de outubro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 – Nulidade do estabelecimento abaixo, em razão de vício verificado no seu documento de constituição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.431.120/0001-92</p>  		</td>  		<td>  			<p>JOSELITO  			DA CONCEICÃO PEREIRA</p>  		</td>  		<td>  			<p>10530.725454/2010-32</p>  		</td>  	</tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 07.431.120/0001-92 | JOSELITO DA CONCEICÃO PEREIRA | 10530.725454/2010-32 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

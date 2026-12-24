@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42703/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42703/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42703"
-sha256_texto: "953c535463e52f29e41ce92418e2034d4d007c8d64fe2eb8d0ce114241f9df34"
+sha256_texto: "f228dc635ff1580b3c777a06fccb63eef27fad773a96248cd1643ca650438cc6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 14, de 6 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 Inaptidão do cadastro abaixo, em razão de a Pessoa Jurídica não ter sido localizada no endereço informado no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>01.532.578/0001-51</p>    </td>    <td>    <p>COMERCIAL SANLIN LTDA - EPP</p>    </td>    <td>    <p>10580.724655/2013-70</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 01.532.578/0001-51 | COMERCIAL SANLIN LTDA - EPP | 10580.724655/2013-70 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

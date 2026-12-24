@@ -27,7 +27,9 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 **Art. 1º** O item 27 do Ato COTEPE/ICMS nº 62, de 22 de julho de 2022, referente ao Estado de Tocantins, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DIESEL S10 (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>ÓLEO DIESEL (R$/ litro)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>*3,9923</p></td>      <td rowspan="1" colspan="1"><p>*3,9321</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | DIESEL S10 (R$/ litro) | ÓLEO DIESEL (R$/ litro) |
+| --- | --- | --- | --- |
+| 27 | TO | \*3,9923 | \*3,9321 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

@@ -51,10 +51,16 @@ NELSON LEME DA SILVA JUNIOR
 
 Dos valores da diária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Valor da Diária</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, representantes e/ou colaboradores eventuais</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00 (setecentos reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregados</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00 (trezentos e cinquenta reais)</p></td>     </tr>    </tbody>   </table>
+| Cargo | Valor da Diária |
+| --- | --- |
+| Conselheiros, representantes e/ou colaboradores eventuais | R$ 700,00 (setecentos reais) |
+| Empregados | R$ 350,00 (trezentos e cinquenta reais) |
 
 TABELA II
 
 Dos valores do auxílio representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p>Valor do auxíliorepresentação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, representantes e/ou colaboradores eventuais</p></td>      <td rowspan="1" colspan="1"><p>R$ 425,00 (quatrocentos e vinte e cinco reais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregados</p></td>      <td rowspan="1" colspan="1"><p>R$ 225,00 (duzentos e vinte e cinco reais)</p></td>     </tr>    </tbody>   </table>
+| Cargo | Valor do auxíliorepresentação |
+| --- | --- |
+| Conselheiros, representantes e/ou colaboradores eventuais | R$ 425,00 (quatrocentos e vinte e cinco reais) |
+| Empregados | R$ 225,00 (duzentos e vinte e cinco reais) |

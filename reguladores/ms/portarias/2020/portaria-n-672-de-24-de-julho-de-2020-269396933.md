@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 11 08 RS 02</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - responsável técnico: Thomaz Rigon, oftalmologista, CRM 38111;</p></td></tr></table>
+Nº do SNT 1 11 08 RS 02
+
+II - responsável técnico: Thomaz Rigon, oftalmologista, CRM 38111;
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

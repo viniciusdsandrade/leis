@@ -21,7 +21,14 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Boa Vista do Tupim</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>011</p></td><td><p>27/01/2020</p></td><td><p>59051.008134/2020-78</p></td></tr><tr><td><p>BA</p></td><td><p>Quijingue</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>463</p></td><td><p>11/02/2020</p></td><td><p>59051.008082/2020-30</p></td></tr><tr><td><p>MG</p></td><td><p>Itinga</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>203</p></td><td><p>27/12/2019</p></td><td><p>59051.008135/2020-12</p></td></tr><tr><td><p>RS</p></td><td><p>Doutor Ricardo</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>005</p></td><td><p>17/01/2020</p></td><td><p>59051.008132/2020-89</p></td></tr><tr><td><p>SP</p></td><td><p>Guarujá</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>13.529</p></td><td><p>03/03/2020</p></td><td><p>59051.008100/2020-83</p></td></tr><tr><td><p>SP</p></td><td><p>Osasco</p></td><td><p>Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4</p></td><td><p>12.363</p></td><td><p>14/02/2020</p></td><td><p>59051.008086/2020-18</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Boa Vista do Tupim | Estiagem - 1.4.1.1.0 | 011 | 27/01/2020 | 59051.008134/2020-78 |
+| BA | Quijingue | Estiagem - 1.4.1.1.0 | 463 | 11/02/2020 | 59051.008082/2020-30 |
+| MG | Itinga | Seca - 1.4.1.2.0 | 203 | 27/12/2019 | 59051.008135/2020-12 |
+| RS | Doutor Ricardo | Estiagem - 1.4.1.1.0 | 005 | 17/01/2020 | 59051.008132/2020-89 |
+| SP | Guarujá | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 13.529 | 03/03/2020 | 59051.008100/2020-83 |
+| SP | Osasco | Tempestade Local Convectiva/Chuvas Intensas - 1.3.2.1.4 | 12.363 | 14/02/2020 | 59051.008086/2020-18 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71627/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71627/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71627"
-sha256_texto: "d94e24ba306787f915b7d8383fe1e467ff976f0355ae198069f27b618d450624"
+sha256_texto: "9d09d0ae84e694b7e4ccfc7debf62424f7c414261a374eb2937990ca4dd70209"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 2, de 11 de fevereiro de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ BAIXADA de ofício a inscrição no CNPJ tendo em vista o cancelame
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ADMINISTRADORA  			DE JOGOS SKY LTDA - ME</p>  		</td>  		<td>  			<p>03.095.042/0001-41</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL | CNPJ |
+| --- | --- |
+| ADMINISTRADORA DE JOGOS SKY LTDA - ME | 03.095.042/0001-41 |
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

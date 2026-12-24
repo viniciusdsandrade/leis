@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65696/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65696/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65696"
-sha256_texto: "2c0e292932428889911f886096e2a28bbf0ed877448743f956288e8e4ea27090"
+sha256_texto: "3304c0303f44ab40e9ac56e41e2ae99856cdbc85f2dec58513b30fefc09fad76"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 256, de 30 de junho de 2015
@@ -41,4 +41,7 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes) - (DRF 07108) L
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NI</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.239.813/0001-64</p>  		</td>  		<td>  			<p>BARCA  			DO LAGO CORRETORA DE MERC.REPRES.E IMPORTAÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>054.565.097-68</p>  		</td>  		<td>  			<p>AMAURY  			MONTEIRO DE ALENCASTRO GRACA</p>  		</td>  	</tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 02.239.813/0001-64 | BARCA DO LAGO CORRETORA DE MERC.REPRES.E IMPORTAÇÃO |
+| 054.565.097-68 | AMAURY MONTEIRO DE ALENCASTRO GRACA |

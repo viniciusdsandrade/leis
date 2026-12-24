@@ -27,7 +27,10 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art. 1º** Ficam alterado, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os atributos de medicamento conforme a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.32.014-0 ABATACEPTE 125 mg INJETÁVEL (POR SERINGA PREENCHIDA)</p></td>      <td rowspan="1" colspan="1"><p>Incluir a CID-10:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>M08.0; M08.1; M08.2; M08.3; M08.4. M08.8. M08.9</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.32.014-0 ABATACEPTE 125 mg INJETÁVEL (POR SERINGA PREENCHIDA) | Incluir a CID-10: |
+|  | M08.0; M08.1; M08.2; M08.3; M08.4. M08.8. M08.9 |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, no Sistema de Gerenciamento - SIGTAP e o Repositório de Terminologia em Saúde - RTS, com vistas a implantar as alterações definidas por esta Portaria.
 

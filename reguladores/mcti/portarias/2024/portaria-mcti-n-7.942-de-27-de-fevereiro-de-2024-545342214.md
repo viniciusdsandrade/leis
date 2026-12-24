@@ -37,7 +37,15 @@ LUCIANA SANTOS
 
 CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DE ASSISTÊNCIA DIRETA E IMEDIATA À MINISTRA DE ESTADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GM</p></td>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CGGM</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral do Gabinete da Ministra</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador-Geral</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>GM</td><td>GABINETE</td><td>1</td><td>Chefe de Gabinete</td><td>CCE 1.15</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CGGM</td><td>Coordenação-Geral do Gabinete da Ministra</td><td>1</td><td>Coordenador-Geral</td><td>FCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ..........................................................................................
 
@@ -47,6 +55,14 @@ CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
 A) ASSISTÊNCIA DIRETA E IMEDIATA À SECRETARIA-EXECUTIVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABEX</p></td>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSAP</p></td>      <td rowspan="1" colspan="1"><p>Assessoria de Apoio à Secretaria-Executiva</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>GABEX</td><td>Gabinete</td><td>1</td><td>Chefe de Gabinete</td><td>CCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>ASSAP</td><td>Assessoria de Apoio à Secretaria-Executiva</td><td>1</td><td>Chefe de Assessoria</td><td>CCE 1.13</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 .........................................................................................." (NR)

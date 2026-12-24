@@ -238,22 +238,49 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 100/12 , efeitos a partir de
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>8712.00</p> </td> <td> <p>Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>4011.50.00</p> </td> <td> <p>Pneus novos de borracha dos tipos utilizados em bicicletas</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>4013.20.00</p> </td> <td> <p>Câmaras de ar de borracha novas dos tipos utilizados em bicicletas</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>8512.10.00</p> </td> <td> <p>Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 5 pelo   Prot. ICMS 139/1   3, efeitos a partir de 01.02.14 nas operações destinadas ao Estado de São Paulo e a partir da data prevista em Decreto do Poder Executivo do Estado do Rio Grande do Sul, nas operações destinadas a este Estado.</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8714.9</p> </td> <td> <p>Partes e acessórios das bicicletas e de outros ciclos (incluindo os triciclos) da subposição 8712.00</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 5 pelo   Prot. ICMS 100/12   , efeitos de 01.10.2012 até 31.01.2014 nas operações destinadas ao Estado de São Paulo, e,  até a data prevista em Decreto do Poder Executivo do Estado do Rio Grande do Sul, nas operações destinadas a este Estado.</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8714.9</p> </td> <td> <p>Partes e acessórios das bicicletas</p> </td> </tr></tbody></table>
+<table>
+<tr><td>Item</td><td>Código NCM/SH</td><td>Descrição</td></tr>
+<tr><td>1</td><td>8712.00</td><td>Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</td></tr>
+<tr><td>2</td><td>4011.50.00</td><td>Pneus novos de borracha dos tipos utilizados em bicicletas</td></tr>
+<tr><td>3</td><td>4013.20.00</td><td>Câmaras de ar de borracha novas dos tipos utilizados em bicicletas</td></tr>
+<tr><td>4</td><td>8512.10.00</td><td>Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 5 pelo Prot. ICMS 139/1 3, efeitos a partir de 01.02.14 nas operações destinadas ao Estado de São Paulo e a partir da data prevista em Decreto do Poder Executivo do Estado do Rio Grande do Sul, nas operações destinadas a este Estado.</td></tr>
+<tr><td>5</td><td>8714.9</td><td>Partes e acessórios das bicicletas e de outros ciclos (incluindo os triciclos) da subposição 8712.00</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 5 pelo Prot. ICMS 100/12 , efeitos de 01.10.2012 até 31.01.2014 nas operações destinadas ao Estado de São Paulo, e, até a data prevista em Decreto do Poder Executivo do Estado do Rio Grande do Sul, nas operações destinadas a este Estado.</td></tr>
+<tr><td>5</td><td>8714.9</td><td>Partes e acessórios das bicicletas</td></tr>
+</table>
 
 Redação anterior, efeitos, em relação às operações destinadas ao RS, a partir da data prevista em decreto do Poder Executivo, e a SP, a partir de 01.07.10, até 30.09.2012.
 
 **ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA (%) ORIGINAL</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>8712.00</p> </td> <td> <p>Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</p> </td> <td> <p>47,00</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>4011.50.00</p> </td> <td> <p>Pneus novos de borracha dos tipos utilizados em bicicletas</p> </td> <td> <p>64,67</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>4013.20.00</p> </td> <td> <p>Câmaras de ar de borracha novas dos tipos utilizados em bicicletas</p> </td> <td> <p>64,67</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>8512.10.00</p> </td> <td> <p>Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas</p> </td> <td> <p>64,67</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8714.9</p> </td> <td> <p>Partes e acessórios das bicicletas</p> </td> <td> <p>64,67</p> </td> </tr></tbody></table>
+| Item | Código NCM/SH | Descrição | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 1 | 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. | 47,00 |
+| 2 | 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas | 64,67 |
+| 3 | 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas | 64,67 |
+| 4 | 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas | 64,67 |
+| 5 | 8714.9 | Partes e acessórios das bicicletas | 64,67 |
 
 Redação anterior dada ao Anexo Único pelo Prot. ICMS 161/09, efeitos, em relação às operações destinadas ao RS, de 01.12.09 até a data prevista em decreto do Poder Executivo, e a SP, de 01.12.09 a 30.06.10.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Código NCM/SH</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA (%) Original</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>8712.00</p> </td> <td> <p>Bicicletas e outros ciclos (incluídos os triciclos) sem motor.</p> </td> <td> <p>47,00</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>4011.50.00</p> </td> <td> <p>Pneus novos de borracha dos tipos utilizados em bicicletas</p> </td> <td> <p>64,67</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>4013.20.00</p> </td> <td> <p>Câmaras de ar de borracha novas dos tipos utilizados em bicicletas</p> </td> <td> <p>64,67</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>8512.10.00</p> </td> <td> <p>Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas,</p> </td> <td> <p>64,67</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>8714.9</p> </td> <td> <p>Partes e acessórios das bicicletas</p> </td> <td> <p>64,67</p> </td> </tr></tbody></table>
+| Item | Código NCM/SH | Descrição | MVA (%) Original |
+| --- | --- | --- | --- |
+| 1 | 8712.00 | Bicicletas e outros ciclos (incluídos os triciclos) sem motor. | 47,00 |
+| 2 | 4011.50.00 | Pneus novos de borracha dos tipos utilizados em bicicletas | 64,67 |
+| 3 | 4013.20.00 | Câmaras de ar de borracha novas dos tipos utilizados em bicicletas | 64,67 |
+| 4 | 8512.10.00 | Aparelhos de iluminação ou de sinalização visual dos tipos utilizados em bicicletas, | 64,67 |
+| 5 | 8714.9 | Partes e acessórios das bicicletas | 64,67 |
 
 Redação original, efeitos até 30.11.09.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td rowspan="2"> <p>Código NCM/SH</p> </td> <td rowspan="2"> <p>Descrição</p> </td> <td rowspan="2"> <p>MVA (%) Original</p> </td> <td></td> </tr><tr><td></td> </tr><tr><td> <p>8712.00</p> <p>8714.9 4011.50.00</p> <p>4013.20.00</p> </td> <td> <p>Bicicletas e outros ciclos (incluídos os triciclos) sem motor; partes e acessórios; pneus novos e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta.</p> </td> <td> <p>45,00</p> </td> <td></td> </tr><tr><td> <p>8512.10.00</p> </td> <td> <p>Aparelhos de iluminação e sinalização dos tipos utilizados em bicicleta</p> </td> <td> <p>45,00</p> </td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Código NCM/SH</td><td rowspan="2">Descrição</td><td rowspan="2">MVA (%) Original</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>8712.00<br>8714.9 4011.50.00<br>4013.20.00</td><td>Bicicletas e outros ciclos (incluídos os triciclos) sem motor; partes e acessórios; pneus novos e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta.</td><td>45,00</td><td></td></tr>
+<tr><td>8512.10.00</td><td>Aparelhos de iluminação e sinalização dos tipos utilizados em bicicleta</td><td>45,00</td><td></td></tr>
+</table>

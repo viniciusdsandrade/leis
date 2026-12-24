@@ -31,8 +31,76 @@ GEORGE SOARES
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30912 - Fundo Nacional Antidrogas</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2085</p></td><td><p>Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social</p></td><td><p>23.588.869</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 422</p></td><td><p>2085 20IE</p></td><td><p>Política Pública sobre Drogas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>19.228.869</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 20IE 0001</p></td><td><p>Política Pública sobre Drogas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>19.228.869</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>40</p></td><td><p>0</p></td><td><p>174</p></td><td><p>1.688.594</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>11.544.880</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>295.395</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>30</p></td><td><p>0</p></td><td><p>150</p></td><td><p>3.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>1.900.000</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 20R9</p></td><td><p>Prevenção de Uso e/ou Abuso de Drogas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.360.000</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 20R9 0001</p></td><td><p>Prevenção de Uso e/ou Abuso de Drogas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.360.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>4.360.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>23.588.869</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>23.588.869</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2085</p></td><td><p>Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social</p></td><td><p>23.588.869</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 422</p></td><td><p>2085 215S</p></td><td><p>Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.588.869</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 215S 0001</p></td><td><p>Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.588.869</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>30</p></td><td><p>0</p></td><td><p>100</p></td><td><p>6.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>17.588.869</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>23.588.869</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>23.588.869</p></td></tr></table>
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 30912 - Fundo Nacional Antidrogas |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2085 | Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social | 23.588.869 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 422 | 2085 20IE | Política Pública sobre Drogas |  |  |  |  |  |  | 19.228.869 |
+| 14 422 | 2085 20IE 0001 | Política Pública sobre Drogas - Nacional |  |  |  |  |  |  | 19.228.869 |
+|  |  |  | F | 3 | 2 | 40 | 0 | 174 | 1.688.594 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 150 | 11.544.880 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 174 | 295.395 |
+|  |  |  | F | 4 | 2 | 30 | 0 | 150 | 3.800.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 150 | 1.900.000 |
+| 14 422 | 2085 20R9 | Prevenção de Uso e/ou Abuso de Drogas |  |  |  |  |  |  | 4.360.000 |
+| 14 422 | 2085 20R9 0001 | Prevenção de Uso e/ou Abuso de Drogas - Nacional |  |  |  |  |  |  | 4.360.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 174 | 4.360.000 |
+| TOTAL - FISCAL | 23.588.869 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 23.588.869 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2085 | Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social | 23.588.869 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 422 | 2085 215S | Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas |  |  |  |  |  |  | 23.588.869 |
+| 14 422 | 2085 215S 0001 | Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas - Nacional |  |  |  |  |  |  | 23.588.869 |
+|  |  |  | F | 3 | 2 | 30 | 0 | 100 | 6.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 17.588.869 |
+| TOTAL - FISCAL | 23.588.869 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 23.588.869 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública</p></td></tr><tr><td><p>UNIDADE: 30912 - Fundo Nacional Antidrogas</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2085</p></td><td><p>Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social</p></td><td><p>23.588.869</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 422</p></td><td><p>2085 20IE</p></td><td><p>Política Pública sobre Drogas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>19.228.869</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 20IE 0001</p></td><td><p>Política Pública sobre Drogas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>19.228.869</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>40</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.688.594</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>11.840.275</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>30</p></td><td><p>0</p></td><td><p>100</p></td><td><p>3.800.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>4</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>1.900.000</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 20R9</p></td><td><p>Prevenção de Uso e/ou Abuso de Drogas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.360.000</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 20R9 0001</p></td><td><p>Prevenção de Uso e/ou Abuso de Drogas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.360.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>4.360.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>23.588.869</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>23.588.869</p></td></tr><tr><td><p></p><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2085</p></td><td><p>Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social</p></td><td><p>23.588.869</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>14 422</p></td><td><p>2085 215S</p></td><td><p>Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.588.869</p></td></tr><tr><td><p>14 422</p></td><td><p>2085 215S 0001</p></td><td><p>Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>23.588.869</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>30</p></td><td><p>0</p></td><td><p>174</p></td><td><p>6.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>150</p></td><td><p>17.244.880</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>2</p></td><td><p>90</p></td><td><p>0</p></td><td><p>174</p></td><td><p>343.989</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>23.588.869</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>23.588.869</p></td></tr><tr><td><p></p><p></p></td><td></td></tr></table>
+| ÓRGÃO: 30000 - Ministério da Justiça e Segurança Pública |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 30912 - Fundo Nacional Antidrogas |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2085 | Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social | 23.588.869 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 422 | 2085 20IE | Política Pública sobre Drogas |  |  |  |  |  |  | 19.228.869 |
+| 14 422 | 2085 20IE 0001 | Política Pública sobre Drogas - Nacional |  |  |  |  |  |  | 19.228.869 |
+|  |  |  | F | 3 | 2 | 40 | 0 | 100 | 1.688.594 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 11.840.275 |
+|  |  |  | F | 4 | 2 | 30 | 0 | 100 | 3.800.000 |
+|  |  |  | F | 4 | 2 | 90 | 0 | 100 | 1.900.000 |
+| 14 422 | 2085 20R9 | Prevenção de Uso e/ou Abuso de Drogas |  |  |  |  |  |  | 4.360.000 |
+| 14 422 | 2085 20R9 0001 | Prevenção de Uso e/ou Abuso de Drogas - Nacional |  |  |  |  |  |  | 4.360.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 100 | 4.360.000 |
+| TOTAL - FISCAL | 23.588.869 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 23.588.869 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2085 | Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social | 23.588.869 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 14 422 | 2085 215S | Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas |  |  |  |  |  |  | 23.588.869 |
+| 14 422 | 2085 215S 0001 | Redes de Cuidados e Reinserção Social de Pessoas e Famílias que Têm Problemas com Álcool e Outras Drogas - Nacional |  |  |  |  |  |  | 23.588.869 |
+|  |  |  | F | 3 | 2 | 30 | 0 | 174 | 6.000.000 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 150 | 17.244.880 |
+|  |  |  | F | 3 | 2 | 90 | 0 | 174 | 343.989 |
+| TOTAL - FISCAL | 23.588.869 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 23.588.869 |  |  |  |  |  |  |  |  |

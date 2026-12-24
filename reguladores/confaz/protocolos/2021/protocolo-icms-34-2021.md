@@ -69,7 +69,19 @@ VI - o Anexo Único:
 
 Nota 1 - A MVA-ST original prevista neste Anexo Único aplica-se às operações destinadas ao Estado do Rio de janeiro, observando-se em relação às operações destinadas ao Estado de São Paulo a MVA-ST original prevista na legislação interna deste Estado.
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>CEST</p> </td> <td> <p>MVA Original %</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>11.001.00</p> </td> <td> <p>57,60%</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>11.002.00</p> </td> <td> <p>20,90%</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>11.004.00</p> </td> <td> <p>20,90%</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>11.005.00</p> </td> <td> <p>27,91%</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>11.006.00</p> </td> <td> <p>28,27%</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>11.007.00</p> </td> <td> <p>29,87%</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>11.008.00</p> </td> <td> <p>35,53%</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>11.009.00</p> </td> <td> <p>57,41%</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>11.010.00</p> </td> <td> <p>38,86%</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>11.011.00</p> </td> <td> <p>35,00%</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>11.012.00</p> </td> <td> <p>52,97%</p> </td> </tr></tbody></table>
+| Item | CEST | MVA Original % |
+| --- | --- | --- |
+| 1 | 11.001.00 | 57,60% |
+| 2 | 11.002.00 | 20,90% |
+| 3 | 11.004.00 | 20,90% |
+| 4 | 11.005.00 | 27,91% |
+| 5 | 11.006.00 | 28,27% |
+| 6 | 11.007.00 | 29,87% |
+| 7 | 11.008.00 | 35,53% |
+| 8 | 11.009.00 | 57,41% |
+| 9 | 11.010.00 | 38,86% |
+| 10 | 11.011.00 | 35,00% |
+| 11 | 11.012.00 | 52,97% |
 
 ”.
 

@@ -263,4 +263,24 @@ E por estarem justos e de acordo, os Partícipes firmam o presente instrumento e
 
 (Local e data)
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p></p><p>____________________________________________</p><p>Assinatura Diretor-Geral ANM</p><p>____________________________________________</p><p>ASSINATURA REPRESENTANTE [ESTADO, DISTRITO FEDERAL OU MUNICÍPIO]</p><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Testemunhas:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>___________________________</p><p>Nome:</p><p>CPF:</p><p>___________________________</p><p>Nome:</p><p>CPF:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Assinatura Diretor-Geral ANM
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+ASSINATURA REPRESENTANTE [ESTADO, DISTRITO FEDERAL OU MUNICÍPIO]
+
+Testemunhas:
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Nome:
+
+CPF:
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Nome:
+
+CPF:

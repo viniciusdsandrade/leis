@@ -41,7 +41,9 @@ Considerando a manifestação da Secretaria de Saúde do Estado do Rio de Janeir
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 1.230.137,60 (um milhão, duzentos e trinta mil e cento e trinta e sete reais e sessenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de Rio de Janeiro e Município do Rio de Janeiro, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>N° de leitos</p></td><td><p>Complemento de custeio RAU</p></td></tr><tr><td><p>RJ</p></td><td><p>330455</p></td><td><p>Rio de Janeiro</p></td><td><p>Hospital Municipal Evandro Freire</p></td><td><p>7166494</p></td><td><p>Municipal</p></td><td><p>10</p></td><td><p>R$ 1.230.137,60</p></td></tr></table>
+| UF | IBGE | Município | Estabelecimento | CNES | Gestão | N° de leitos | Complemento de custeio RAU |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330455 | Rio de Janeiro | Hospital Municipal Evandro Freire | 7166494 | Municipal | 10 | R$ 1.230.137,60 |
 
 **Parágrafo único.** Os recursos financeiros estabelecidos no caput referem-se à complementação do custeio diferenciado referente à qualificação de 10 (dez) leitos de UTI Adulto Tipo II do Hospital Municipal Evandro Freire, CNES 7166494, localizado no Município do Rio de Janeiro/RJ, previstos do Plano de Ação Regional da Rede de Atenção às Urgências e Emergências do Estado e dos Municípios do Rio de Janeiro, aprovado por meio da Portaria nº 1.276/GM/MS, de 23 de junho de 2013.
 

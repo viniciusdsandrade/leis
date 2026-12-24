@@ -37,8 +37,28 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — VALORES DESTINADOS AOS ESTADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>ACRE</p></td>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.120.631,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO ESTADUAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AC | ACRE | 120000 | R$ 2.120.631,00 |
 
 ## ANEXO II — VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Alvarães</p></td>      <td rowspan="1" colspan="1"><p>130002</p></td>      <td rowspan="1" colspan="1"><p>R$ 67.077,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Amaturá</p></td>      <td rowspan="1" colspan="1"><p>130006</p></td>      <td rowspan="1" colspan="1"><p>R$ 44.375,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Atalaia do Norte</p></td>      <td rowspan="1" colspan="1"><p>130020</p></td>      <td rowspan="1" colspan="1"><p>R$ 80.488,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Autazes</p></td>      <td rowspan="1" colspan="1"><p>130030</p></td>      <td rowspan="1" colspan="1"><p>R$ 195.027,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Caapiranga</p></td>      <td rowspan="1" colspan="1"><p>130083</p></td>      <td rowspan="1" colspan="1"><p>R$ 61.929,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Canutama</p></td>      <td rowspan="1" colspan="1"><p>130090</p></td>      <td rowspan="1" colspan="1"><p>R$ 45.169,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Coari</p></td>      <td rowspan="1" colspan="1"><p>130120</p></td>      <td rowspan="1" colspan="1"><p>R$ 323.991,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Envira</p></td>      <td rowspan="1" colspan="1"><p>130150</p></td>      <td rowspan="1" colspan="1"><p>R$ 61.020,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Itamarati</p></td>      <td rowspan="1" colspan="1"><p>130195</p></td>      <td rowspan="1" colspan="1"><p>R$ 40.074,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Nhamundá</p></td>      <td rowspan="1" colspan="1"><p>130300</p></td>      <td rowspan="1" colspan="1"><p>R$ 92.955,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Parintins</p></td>      <td rowspan="1" colspan="1"><p>130340</p></td>      <td rowspan="1" colspan="1"><p>R$ 368.527,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>São Gabriel da Cachoeira</p></td>      <td rowspan="1" colspan="1"><p>130380</p></td>      <td rowspan="1" colspan="1"><p>R$ 82.354,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>São Paulo de Olivença</p></td>      <td rowspan="1" colspan="1"><p>130390</p></td>      <td rowspan="1" colspan="1"><p>R$ 167.252,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Tefé</p></td>      <td rowspan="1" colspan="1"><p>130420</p></td>      <td rowspan="1" colspan="1"><p>R$ 322.065,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Tonantins</p></td>      <td rowspan="1" colspan="1"><p>130423</p></td>      <td rowspan="1" colspan="1"><p>R$ 104.665,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Urucará</p></td>      <td rowspan="1" colspan="1"><p>130430</p></td>      <td rowspan="1" colspan="1"><p>R$ 70.501,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Corbélia</p></td>      <td rowspan="1" colspan="1"><p>410630</p></td>      <td rowspan="1" colspan="1"><p>R$ 44.835,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | Total |
+| --- | --- | --- | --- |
+| AM | Alvarães | 130002 | R$ 67.077,00 |
+| AM | Amaturá | 130006 | R$ 44.375,00 |
+| AM | Atalaia do Norte | 130020 | R$ 80.488,00 |
+| AM | Autazes | 130030 | R$ 195.027,00 |
+| AM | Caapiranga | 130083 | R$ 61.929,00 |
+| AM | Canutama | 130090 | R$ 45.169,00 |
+| AM | Coari | 130120 | R$ 323.991,00 |
+| AM | Envira | 130150 | R$ 61.020,00 |
+| AM | Itamarati | 130195 | R$ 40.074,00 |
+| AM | Nhamundá | 130300 | R$ 92.955,00 |
+| AM | Parintins | 130340 | R$ 368.527,00 |
+| AM | São Gabriel da Cachoeira | 130380 | R$ 82.354,00 |
+| AM | São Paulo de Olivença | 130390 | R$ 167.252,00 |
+| AM | Tefé | 130420 | R$ 322.065,00 |
+| AM | Tonantins | 130423 | R$ 104.665,00 |
+| AM | Urucará | 130430 | R$ 70.501,00 |
+| PR | Corbélia | 410630 | R$ 44.835,00 |

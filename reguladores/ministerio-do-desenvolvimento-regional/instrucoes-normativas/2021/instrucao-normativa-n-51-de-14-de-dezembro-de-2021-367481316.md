@@ -43,6 +43,10 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS
 
 PROGRAMA DE DESENVOLVIMENTO URBANO - PRÓ-CIDADES
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Programa/Área de aplicação</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Metas físicas**</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Empregos Gerados</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Valores (Em R$1.000,00)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Pró-Cidades - Setor Público</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1.740.480</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>32.340</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1.400.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Pró-Cidades - Setor Privado</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>745.920</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>13.860</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>600.000,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>TOTAL - Pró-Cidades</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2.486.400</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>46.200</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2.000.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valores (Em R$1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Cidades - Setor Público | 1.740.480 | 32.340 | 1.400.000,00 |
+| Pró-Cidades - Setor Privado | 745.920 | 13.860 | 600.000,00 |
+| TOTAL - Pró-Cidades | 2.486.400 | 46.200 | 2.000.000,00 |
 
 \*\*Metas Físicas: Unidade de medida - Habitantes beneficiados

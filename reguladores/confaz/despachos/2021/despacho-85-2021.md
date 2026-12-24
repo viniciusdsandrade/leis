@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VMS Solucoes Ltda</p> <p>Rua Afonso Pena, 1710, Sambugaro</p> <p>Pato Branco/PR</p> <p>CEP: 85.501-530</p> </td> <td> <p>13.284.396/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0032021</p> <p>Nome: Petroshow PDV</p> <p>Versão: 5.0.2112.1000</p> <p>Código MD5: 005637b9a57e827dc6f8fd1e6e45343c</p> <p>Data do término da análise: 20/10/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VMS Solucoes Ltda<br>Rua Afonso Pena, 1710, Sambugaro<br>Pato Branco/PR<br>CEP: 85.501-530 | 13.284.396/0001-98 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0032021<br>Nome: Petroshow PDV<br>Versão: 5.0.2112.1000<br>Código MD5: 005637b9a57e827dc6f8fd1e6e45343c<br>Data do término da análise: 20/10/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

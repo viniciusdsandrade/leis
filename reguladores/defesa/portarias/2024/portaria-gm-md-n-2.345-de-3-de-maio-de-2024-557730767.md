@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 42ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>FT SISTEMAS, SERVIÇOS E AEROLEVANTAMENTO S.A.</p></td>      <td rowspan="1" colspan="1"><p>07.498.381/0001-20</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.346/MD, DE 28 DE MAIO DE 2014</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | FT SISTEMAS, SERVIÇOS E AEROLEVANTAMENTO S.A. | 07.498.381/0001-20 | PORTARIA Nº 1.346/MD, DE 28 DE MAIO DE 2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

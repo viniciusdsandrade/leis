@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58183/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58183/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58183"
-sha256_texto: "d732fdfc51251f8dcbfa30ee26d2cd521360396807fb4fe5fae4a121ed426bd5"
+sha256_texto: "057ca18bd8d3c2554a0653e5676a156d264b7c694b73315f66bbe8fbcc087c2d"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/PPE nº 53, de 11 de novembro de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PRESIDENTE PRUDENTE/SP, tendo em vist
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do artigo 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis alternados, relativamente aos pagamentos ínfimos das prestações do refis, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 1º de dezembro de 2014, conforme despachos decisórios exarados nos processos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.612.872/0001-93</p>  		</td>  		<td>  			<p>BRANDÃO  			&amp; MARQUES REPRESENTAÇÕES S/S LTDA. ME</p>  		</td>  		<td>  			<p>14135.000263/2014-10</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>55.340.921/0001-95</p>  		</td>  		<td>  			<p>VIAÇÃO  			MOTTA LIMITADA</p>  		</td>  		<td>  			<p>14135.000264/2014-56</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 64.612.872/0001-93 | BRANDÃO &amp; MARQUES REPRESENTAÇÕES S/S LTDA. ME | 14135.000263/2014-10 |
+| 55.340.921/0001-95 | VIAÇÃO MOTTA LIMITADA | 14135.000264/2014-56 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

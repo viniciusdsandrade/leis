@@ -33,10 +33,62 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36211 - Fundação Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2068</p></td><td><p>Saneamento Básico</p></td><td><p>77.700.000</p></td></tr><tr><td></td><td></td><td><p>Projetos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>10 512</p></td><td><p>2068 10GE</p></td><td><p>Implantação, Ampliação e Melhoria de Sistemas Públicos de Esgotamento Sanitário em Municípios com população até 50.000 Habitantes, Exclusive em Regiões Metropolitanas (RM) ou Regiões Integradas de Desenvolvimento Econômico (RIDE)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>77.700.000</p></td></tr><tr><td><p>10 512</p></td><td><p>2068 10GE 0001</p></td><td><p>Implantação, Ampliação e Melhoria de Sistemas Públicos de Esgotamento Sanitário em Municípios com população até 50.000 Habitantes, Exclusive em Regiões Metropolitanas (RM) ou Regiões Integradas de Desenvolvimento Econômico (RIDE) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>77.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>4</p></td><td><p>3</p></td><td><p>40</p></td><td><p>0</p></td><td><p>151</p></td><td><p>77.700.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>77.700.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>77.700.000</p><p></p></td></tr></table>
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 36211 - Fundação Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2068 | Saneamento Básico | 77.700.000 |  |  |  |  |  |  |  |
+|  |  | Projetos |  |  |  |  |  |  |  |
+| 10 512 | 2068 10GE | Implantação, Ampliação e Melhoria de Sistemas Públicos de Esgotamento Sanitário em Municípios com população até 50.000 Habitantes, Exclusive em Regiões Metropolitanas (RM) ou Regiões Integradas de Desenvolvimento Econômico (RIDE) |  |  |  |  |  |  | 77.700.000 |
+| 10 512 | 2068 10GE 0001 | Implantação, Ampliação e Melhoria de Sistemas Públicos de Esgotamento Sanitário em Municípios com população até 50.000 Habitantes, Exclusive em Regiões Metropolitanas (RM) ou Regiões Integradas de Desenvolvimento Econômico (RIDE) - Nacional |  |  |  |  |  |  | 77.700.000 |
+|  |  |  | S | 4 | 3 | 40 | 0 | 151 | 77.700.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 77.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 77.700.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td></tr><tr><td><p>UNIDADE: 39902 - Fundo Nacional de Aviação Civil - FNAC</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>77.700.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 846</p></td><td><p>0909 00MU</p></td><td><p>Participação da União no Capital da Empresa Brasileira de Infraestrutura Aeroportuária - Aporte de Capital nas Sociedades de Propósito Específico (SPE)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>77.700.000</p></td></tr><tr><td><p>28 846</p></td><td><p>0909 00MU 0001</p></td><td><p>Participação da União no Capital da Empresa Brasileira de Infraestrutura Aeroportuária - Aporte de Capital nas Sociedades de Propósito Específico (SPE) - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>77.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>5</p></td><td><p>3</p></td><td><p>90</p></td><td><p>0</p></td><td><p>129</p></td><td><p>77.700.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>77.700.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>77.700.000</p></td></tr><tr><td><p></p></td><td></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 39902 - Fundo Nacional de Aviação Civil - FNAC |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 77.700.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 846 | 0909 00MU | Participação da União no Capital da Empresa Brasileira de Infraestrutura Aeroportuária - Aporte de Capital nas Sociedades de Propósito Específico (SPE) |  |  |  |  |  |  | 77.700.000 |
+| 28 846 | 0909 00MU 0001 | Participação da União no Capital da Empresa Brasileira de Infraestrutura Aeroportuária - Aporte de Capital nas Sociedades de Propósito Específico (SPE) - Nacional |  |  |  |  |  |  | 77.700.000 |
+|  |  |  | F | 5 | 3 | 90 | 0 | 129 | 77.700.000 |
+| TOTAL - FISCAL | 77.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 77.700.000 |  |  |  |  |  |  |  |  |
 
-<table><tr><td><p>ÓRGÃO: 36000 - Ministério da Saúde</p></td></tr><tr><td><p>UNIDADE: 36901 - Fundo Nacional de Saúde</p></td><td></td></tr><tr><td><p>ANEXO III - Atendimento ao § 2º do art. 4º da Lei nº 13.808, de 15 de janeiro de 2019</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0909</p></td><td><p>Operações Especiais: Outros Encargos Especiais</p></td><td><p>7.700.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 845</p></td><td><p>0909 00NJ</p></td><td><p>Doação à Agência Internacional de Compra de Medicamentos para Países em Desenvolvimento - UNITAID</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.700.000</p></td></tr><tr><td><p>28 845</p></td><td><p>0909 00NJ 0002</p></td><td><p>Doação à Agência Internacional de Compra de Medicamentos para Países em Desenvolvimento - UNITAID - No Exterior</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>7.700.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>80</p></td><td><p>0</p></td><td><p>151</p></td><td><p>7.700.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>7.700.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>7.700.000</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 71000 - Encargos Financeiros da União</p></td></tr><tr><td><p>UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia</p></td><td></td></tr><tr><td><p>ANEXO III - Atendimento ao § 2º do art. 4º da Lei nº 13.808, de 15 de janeiro de 2019</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2110</p></td><td><p>Programa de Gestão e Manutenção do Ministério da Economia</p></td><td><p>70.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>28 331</p></td><td><p>2110 212B</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>70.000.000</p></td></tr><tr><td><p>28 331</p></td><td><p>2110 212B 0001</p></td><td><p>Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>70.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>70.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>70.000.000</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>70.000.000</p></td></tr></table>
+| ÓRGÃO: 36000 - Ministério da Saúde |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 36901 - Fundo Nacional de Saúde |  |  |  |  |  |  |  |  |  |
+| ANEXO III - Atendimento ao § 2º do art. 4º da Lei nº 13.808, de 15 de janeiro de 2019 | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0909 | Operações Especiais: Outros Encargos Especiais | 7.700.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 28 845 | 0909 00NJ | Doação à Agência Internacional de Compra de Medicamentos para Países em Desenvolvimento - UNITAID |  |  |  |  |  |  | 7.700.000 |
+| 28 845 | 0909 00NJ 0002 | Doação à Agência Internacional de Compra de Medicamentos para Países em Desenvolvimento - UNITAID - No Exterior |  |  |  |  |  |  | 7.700.000 |
+|  |  |  | S | 3 | 2 | 80 | 0 | 151 | 7.700.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 7.700.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 7.700.000 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 71000 - Encargos Financeiros da União |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 71101 - Recursos sob Supervisão do Ministério da Economia |  |  |  |  |  |  |  |  |  |
+| ANEXO III - Atendimento ao § 2º do art. 4º da Lei nº 13.808, de 15 de janeiro de 2019 | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2110 | Programa de Gestão e Manutenção do Ministério da Economia | 70.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 28 331 | 2110 212B | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes |  |  |  |  |  |  | 70.000.000 |
+| 28 331 | 2110 212B 0001 | Benefícios Obrigatórios aos Servidores Civis, Empregados, Militares e seus Dependentes - Nacional |  |  |  |  |  |  | 70.000.000 |
+|  |  |  | F | 3 | 1 | 90 | 0 | 100 | 70.000.000 |
+| TOTAL - FISCAL | 70.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 70.000.000 |  |  |  |  |  |  |  |  |

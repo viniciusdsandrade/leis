@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30395/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30395/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30395"
-sha256_texto: "4d552ee6dd12b796176bf67425f71292a46fa4ccbe766cde6f5e4eeb7982feb6"
+sha256_texto: "3c31683f3a00c9cf08a213dda02ec8a64234bd664cd85cbb00fc8bb61e4740c4"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 1546, de 30 de dezembro de 2004
@@ -33,4 +33,11 @@ JORGE ANTONIO DEHER RACHID
 
 UNIDADE JURISDICIONANTE MUNICÍPIOS 1ª REGIÃO FISCAL DRF - Cuiabá (MT) Ipiranga do Norte ARF - Diamantino (MT) Itanhangá DRF - Campo Grande (MS) Figueirão 3ª REGIÃO FISCAL DRF - Floriano (PI) ARF - Picos (PI) Aroeiras do Itaim
 
-<table>   <tbody><tr>    <td>     <p>UNIDADE    JURISDICIONANTE </p>    </td>    <td>    <p>MUNICÍPIOS    </p>    </td>    </tr>   <tr>    <td>     <p>1ª REGIÃO    FISCAL </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>DRF -    Cuiabá (MT) </p>    </td>    <td>    <p>Ipiranga    do Norte </p>    </td>    </tr>   <tr>    <td>     <p>ARF -    Diamantino (MT) </p>    </td>    <td>    <p>Itanhangá    </p>    </td>    </tr>   <tr>    <td>     <p>DRF -    Campo Grande (MS) </p>    </td>    <td>    <p>Figueirão    </p>    </td>    </tr>   <tr>    <td>     <p>3ª REGIÃO    FISCAL </p>    </td>    <td>    <p> </p>    </td>    </tr>   <tr>    <td>     <p>DRF - Floriano (PI) </p>    <p>ARF - Picos (PI)</p>    </td>    <td>    <p>Aroeiras do Itaim </p>    </td>    </tr>   </tbody></table>
+| UNIDADE JURISDICIONANTE | MUNICÍPIOS |
+| --- | --- |
+| 1ª REGIÃO FISCAL |  |
+| DRF - Cuiabá (MT) | Ipiranga do Norte |
+| ARF - Diamantino (MT) | Itanhangá |
+| DRF - Campo Grande (MS) | Figueirão |
+| 3ª REGIÃO FISCAL |  |
+| DRF - Floriano (PI)<br>ARF - Picos (PI) | Aroeiras do Itaim |

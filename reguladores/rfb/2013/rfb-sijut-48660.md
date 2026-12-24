@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48660/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48660/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48660"
-sha256_texto: "f4292284aaaaca1727d52f6da7bb064fa18f99a9bc9596cc24609916d7715626"
+sha256_texto: "b80ee8a7a8308fecbec902edc89ed9fa651630f67b670ec259573d7e4c36c5b5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PFO nº 21, de 16 de dezembro de 2013
@@ -41,4 +41,13 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO    (letra)</p>    </td>   </tr>   <tr>    <td>    <p>06.152.044/0001-13</p>    </td>    <td>    <p>CACHAÇA    PREMIUM PRINCESA DO ARROIO (RECIPIENTE NAO-RETORNAVEL) (700 ml e 750 ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>P</p>    </td>   </tr>   <tr>    <td>    <p>06.152.044/0001-13</p>    </td>    <td>    <p>CACHAÇA    PRINCESA DO ARROIO (RECIPIENTE NAO-RETORNAVEL) (700 ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>O</p>    </td>   </tr>   <tr>    <td>    <p>06.152.044/0001-13</p>    </td>    <td>    <p>CACHAÇA    PRINCESA DO ARROIO (RECIPIENTE NAO-RETORNAVEL) (750 ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>P</p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87</p>    </td>    <td>    <p>KROLOWA-BEBIDA    ALCOÓLICA MISTA SABOR MAÇÃ VERDE (900 ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87</p>    </td>    <td>    <p>KROLOWA-BEBIDA    ALCOÓLICA MISTA SABOR LIMÃO  (900 ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87</p>    </td>    <td>    <p>KROLOWA-BEBIDA    ALCOÓLICA MISTA SABOR HORTELÃ  (900    ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87</p>    </td>    <td>    <p>KROLOWA-BEBIDA    ALCOÓLICA MISTA SABOR FRUTAS VERMELHAS (900 ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>   <tr>    <td>    <p>94.553.906/0001-87</p>    </td>    <td>    <p>KROLOWA-BEBIDA    ALCOÓLICA MISTA SABOR BAUNILHA  (900    ml)</p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>D</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 06.152.044/0001-13 | CACHAÇA PREMIUM PRINCESA DO ARROIO (RECIPIENTE NAO-RETORNAVEL) (700 ml e 750 ml) | De 671ml até 1000ml | 2208.40.00 | P |
+| 06.152.044/0001-13 | CACHAÇA PRINCESA DO ARROIO (RECIPIENTE NAO-RETORNAVEL) (700 ml) | De 671ml até 1000ml | 2208.40.00 | O |
+| 06.152.044/0001-13 | CACHAÇA PRINCESA DO ARROIO (RECIPIENTE NAO-RETORNAVEL) (750 ml) | De 671ml até 1000ml | 2208.40.00 | P |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOÓLICA MISTA SABOR MAÇÃ VERDE (900 ml) | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOÓLICA MISTA SABOR LIMÃO (900 ml) | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOÓLICA MISTA SABOR HORTELÃ (900 ml) | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOÓLICA MISTA SABOR FRUTAS VERMELHAS (900 ml) | De 671ml até 1000ml | 2206.00.90 | D |
+| 94.553.906/0001-87 | KROLOWA-BEBIDA ALCOÓLICA MISTA SABOR BAUNILHA (900 ml) | De 671ml até 1000ml | 2206.00.90 | D |

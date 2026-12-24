@@ -29,4 +29,77 @@ THIAGO LONGO MENEZES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 41000 - Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 41000 - Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 41201 - Empresa Brasileira de Correios e Telégrafos - ECT</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO I</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.0.0.00.00 - Recursos Próprios</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.1.1.0.00.00 - Geração Própria</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.0.00.00 - Internas</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 41000 - Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.0.00.00 - Internas</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ÓRGÃO: 41000 - Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE: 41201 - Empresa Brasileira de Correios e Telégrafos - ECT</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"><p>Outras Alterações Orçamentárias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td>      <td rowspan="1" colspan="1"><p>Recurso de Todas as Fontes R$ 1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>QUADRO SÍNTESE POR RECEITA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.0.00.00 - Internas</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS CORRENTES</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL DE RECEITAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"><p>500.000.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>500.000.000</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>500.000.000</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>500.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 41000 - Ministério das Comunicações</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>500.000.000</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>500.000.000</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>500.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 41000 - Ministério das Comunicações</td><td></td></tr>
+<tr><td>UNIDADE: 41201 - Empresa Brasileira de Correios e Telégrafos - ECT</td><td></td></tr>
+<tr><td>ANEXO I</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>500.000.000</td></tr>
+<tr><td>6.1.0.0.00.00 - Recursos Próprios</td><td>500.000.000</td></tr>
+<tr><td>6.1.1.0.00.00 - Geração Própria</td><td>500.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>0</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>500.000.000</td></tr>
+<tr><td>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>500.000.000</td></tr>
+<tr><td>6.3.1.0.00.00 - Internas</td><td>500.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>500.000.000</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 41000 - Ministério das Comunicações</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>500.000.000</td></tr>
+<tr><td>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>500.000.000</td></tr>
+<tr><td>6.3.1.0.00.00 - Internas</td><td>500.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>500.000.000</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>ÓRGÃO: 41000 - Ministério das Comunicações</td><td></td></tr>
+<tr><td>UNIDADE: 41201 - Empresa Brasileira de Correios e Telégrafos - ECT</td><td></td></tr>
+<tr><td>ANEXO II</td><td>Outras Alterações Orçamentárias</td></tr>
+<tr><td>PROGRAMA DE TRABALHO ( CANCELAMENTO )</td><td>Recurso de Todas as Fontes R$ 1,00</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">QUADRO SÍNTESE POR RECEITA</td></tr>
+<tr><td>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</td><td>500.000.000</td></tr>
+<tr><td>6.3.0.0.00.00 - Operações de Crédito de Longo Prazo</td><td>500.000.000</td></tr>
+<tr><td>6.3.1.0.00.00 - Internas</td><td>500.000.000</td></tr>
+<tr><td>TOTAL GERAL</td><td>500.000.000</td></tr>
+<tr><td>TOTAL DE RECEITAS CORRENTES</td><td>0</td></tr>
+<tr><td>TOTAL DE RECEITAS DE CAPITAL</td><td>500.000.000</td></tr>
+</table>

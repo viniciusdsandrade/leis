@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46888/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46888/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46888"
-sha256_texto: "7e16f54534e7c7befa77e692454957d683b10ea4f9bbba8e9e93cafb177483e1"
+sha256_texto: "388baaad2c41c9feeea0631d922e604babcae6f6d5072ee42f60ec8b01d5bc72"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 112, de 9 de outubro de 2013
@@ -25,7 +25,17 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 22 e 39, inciso I, da Instrução Normativa RFB nº 1.183, em virtude de não terem sido localizadas em seus respectivos domicílios tributários:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>10735.004716/2008-19 </p>    </td>    <td>    <p>72.450.653/0001-83 </p>    </td>    <td>    <p>LORI INDÚSTRIA E COMÉRCIO DE    MÓVEIS LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.727219/2013-11 </p>    </td>    <td>    <p>10.635.673/0001-71 </p>    </td>    <td>    <p>PROSERVICE SOLUÇÕES INTEGRADAS    LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.727054/2013-79 </p>    </td>    <td>    <p>09.337.745/0001-15 </p>    </td>    <td>    <p>OPÇÃO RÁDIO TÁXI LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.720496/2013-94 </p>    </td>    <td>    <p>08.193.996/0001-00 </p>    </td>    <td>    <p>J.LIMP 2006 COMÉRCIO E REPRESENTAÇÕES    DE MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA. - ME </p>    </td>   </tr>   <tr>    <td>    <p>12448.723639/2013-10 </p>    </td>    <td>    <p>01.998.817/0001-63 </p>    </td>    <td>    <p>MARK EMPREENDIMENTOS LTDA. ME    </p>    </td>   </tr>   <tr>    <td>    <p>12448.734582/2012-01 </p>    </td>    <td>    <p>04.018.235/0001-61 </p>    </td>    <td>    <p>BIJULA ME LANCHES LTDA. -</p>    </td>   </tr>   <tr>    <td>    <p>16646.720026/2013-45 </p>    </td>    <td>    <p>27.693.928/0001-55 </p>    </td>    <td>    <p>CASSINO CELULAR LTDA </p>    </td>   </tr>   <tr>    <td>    <p>13840.720276/2013-91 </p>    </td>    <td>    <p>31.606.635/0001-60 </p>    </td>    <td>    <p>IGREJA CATÓLICA APOSTÓLICA    CARISMÁTICA </p>    </td>   </tr>   <tr>    <td>    <p>18470.725005/2013-09 </p>    </td>    <td>    <p>04.276.753/0001-85 </p>    </td>    <td>    <p>VIZINTINI &amp; MARTINS ADVOGADOS    </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10735.004716/2008-19 | 72.450.653/0001-83 | LORI INDÚSTRIA E COMÉRCIO DE MÓVEIS LTDA. - ME |
+| 12448.727219/2013-11 | 10.635.673/0001-71 | PROSERVICE SOLUÇÕES INTEGRADAS LTDA. - ME |
+| 12448.727054/2013-79 | 09.337.745/0001-15 | OPÇÃO RÁDIO TÁXI LTDA. - ME |
+| 12448.720496/2013-94 | 08.193.996/0001-00 | J.LIMP 2006 COMÉRCIO E REPRESENTAÇÕES DE MATERIAIS DE LIMPEZA E DESCARTÁVEIS LTDA. - ME |
+| 12448.723639/2013-10 | 01.998.817/0001-63 | MARK EMPREENDIMENTOS LTDA. ME |
+| 12448.734582/2012-01 | 04.018.235/0001-61 | BIJULA ME LANCHES LTDA. - |
+| 16646.720026/2013-45 | 27.693.928/0001-55 | CASSINO CELULAR LTDA |
+| 13840.720276/2013-91 | 31.606.635/0001-60 | IGREJA CATÓLICA APOSTÓLICA CARISMÁTICA |
+| 18470.725005/2013-09 | 04.276.753/0001-85 | VIZINTINI &amp; MARTINS ADVOGADOS |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

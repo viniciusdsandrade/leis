@@ -27,14 +27,21 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto Filadélfia de Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> </p> <p>CS Comércio de Informática Ltda</p> <p> </p> <p> </p> </td> <td> <p>07.841.532/0001-09</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0212017, nome:</p> <p>CES_PDV, versão: 5.0, código </p> <p>MD-5:</p> <p>4B84FA9B810356009BBBD25E22DD1DC5</p> </td> </tr><tr><td> <p>SetaDigital Sistemas Gerenciais LTDA - ME</p> </td> <td> <p>07.615.950/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0232017, nome:</p> <p>SETAECF, versão: 6.0, código </p> <p>MD-5:</p> <p>92E5FF0015C5A539E053ECC1F315DFF8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CS Comércio de Informática Ltda | 07.841.532/0001-09 | Laudo de Análise Funcional de PAF-ECF número: IFL0212017, nome:<br>CES\_PDV, versão: 5.0, código<br>MD-5:<br>4B84FA9B810356009BBBD25E22DD1DC5 |
+| SetaDigital Sistemas Gerenciais LTDA - ME | 07.615.950/0001-70 | Laudo de Análise Funcional de PAF-ECF número: IFL0232017, nome:<br>SETAECF, versão: 6.0, código<br>MD-5:<br>92E5FF0015C5A539E053ECC1F315DFF8 |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ÁGORA Sistemas de Gestão LTDAEPP</p> </td> <td> <p>22.434.298/0001-80</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0512017, nome:</p> <p>Ágora PDV, versão: 3.0.5.270, código </p> <p>MD-5:</p> <p>fccec988a03e607f06082059dc2a7745</p> <p> AGORAPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ÁGORA Sistemas de Gestão LTDAEPP | 22.434.298/0001-80 | Laudo de Análise Funcional de PAF-ECF número: FVC0512017, nome:<br>Ágora PDV, versão: 3.0.5.270, código<br>MD-5:<br>fccec988a03e607f06082059dc2a7745<br>AGORAPDV |
 
 3\. Universidade Potiguar – UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TEC-SOFT INFORMÁTICA LTDA ME</p> </td> <td> <p>35.643.899/0001-45</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNP1732017, nome:</p> <p>POSTO ON-LINE PDV, versão:</p> <p>5.0.00, código, MD-5:</p> <p>D3074C1E1474D57D71E0C742DD7EAC04</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TEC-SOFT INFORMÁTICA LTDA ME | 35.643.899/0001-45 | Laudo de Análise Funcional de PAF-ECF número: UNP1732017, nome:<br>POSTO ON-LINE PDV, versão:<br>5.0.00, código, MD-5:<br>D3074C1E1474D57D71E0C742DD7EAC04 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.

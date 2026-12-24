@@ -35,7 +35,19 @@ Finalidade e abrangência
 
 **§ 3º** Fica autorizada a apresentação imediata de propostas nos Municípios elencados na tabela a seguir independentemente da apresentação do plano de trabalho de que trata o art. 3º da Portaria Conjunta MCID/MIDR nº 01, de 24 de junho de 2024, conforme demanda preliminar de unidades habitacionais estabelecida, observada, para a efetiva contratação, a proporcionalidade de que trata o § 1º do caput:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município do Estado do Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>Demanda preliminar de unidades habitacionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Canoas</p></td>      <td rowspan="1" colspan="1"><p>3000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Charqueadas</p></td>      <td rowspan="1" colspan="1"><p>600</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cruzeiro do Sul</p></td>      <td rowspan="1" colspan="1"><p>500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Eldorado do Sul</p></td>      <td rowspan="1" colspan="1"><p>900</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estrela</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lajeado</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novo Hamburgo</p></td>      <td rowspan="1" colspan="1"><p>1300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Alegre</p></td>      <td rowspan="1" colspan="1"><p>3000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Maria</p></td>      <td rowspan="1" colspan="1"><p>300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Leopoldo</p></td>      <td rowspan="1" colspan="1"><p>800</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>11.500</p></td>     </tr>    </tbody>   </table>
+| Município do Estado do Rio Grande do Sul | Demanda preliminar de unidades habitacionais |
+| --- | --- |
+| Canoas | 3000 |
+| Charqueadas | 600 |
+| Cruzeiro do Sul | 500 |
+| Eldorado do Sul | 900 |
+| Estrela | 800 |
+| Lajeado | 300 |
+| Novo Hamburgo | 1300 |
+| Porto Alegre | 3000 |
+| Santa Maria | 300 |
+| São Leopoldo | 800 |
+| Total | 11.500 |
 
 **§ 4º** A efetiva contratação dos empreendimentos habitacionais é condicionada à disponibilidade orçamentária e financeira destinada ao procedimento de que trata o caput, sendo facultado ao Ministério das Cidades a sua suspensão temporária ou permanente.
 

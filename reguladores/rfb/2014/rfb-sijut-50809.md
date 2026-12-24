@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50809/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50809"
-sha256_texto: "521adfc877860ff79d8012cdaeba6040cffcae89134ead7f73b18b7a943bf589"
+sha256_texto: "f88a1256be54ced2d784fa827d510993a678d68d3a2e7d4ac9638db8b9d5af6b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 31, de 12 de março de 2014
@@ -25,7 +25,10 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO DA RECEI
 
 **Art. 1º** CANCELADAS, por motivo de multiplicidade no Cadastro de Pessoas Físicas - CPF, as inscrições abaixo relacionadas:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>Nome do contribuinte </p>    </td>   </tr>   <tr>    <td>    <p>067.565.951-56 </p>    </td>    <td>    <p>WILSON FERNANDES RODRIGUES    JUNIOR </p>    </td>   </tr>   <tr>    <td>    <p>809.419.151-15 </p>    </td>    <td>    <p>NILSON FERNANDES RODRIGUES    JUNIOR </p>    </td>   </tr>  </table>
+| CPF | Nome do contribuinte |
+| --- | --- |
+| 067.565.951-56 | WILSON FERNANDES RODRIGUES JUNIOR |
+| 809.419.151-15 | NILSON FERNANDES RODRIGUES JUNIOR |
 
 **Art. 2º** Permanece ativa para o contribuinte a inscrição do CPF nº 046.727.441-08.
 

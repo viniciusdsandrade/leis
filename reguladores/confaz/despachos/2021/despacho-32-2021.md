@@ -27,10 +27,15 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Infogen Informática Ltda</p> <p>Rua Austrália, 90D, Maria Goretti</p> <p>Chapecó/SC</p> <p>CEP: 89.801-441</p> </td> <td> <p>04.213.905/0001-09</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3752021</p> <p>Nome: GESCOOPER PDV</p> <p>Versão: 5.0.1.0</p> <p>Código MD5: 2FB96D9BBB1BFC7ED9F5BB3E0563E2B7</p> <p>Data do término da análise: 06/05/2021</p> </td> </tr><tr><td> <p>JR PDV Sistemas E Automação Ltda – Epp</p> <p>Rua 132, 61, Centro</p> <p>Itapema/SC</p> <p>CEP: 88.220-000</p> </td> <td> <p>97.536.548/0001-92</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3762021</p> <p>Nome: JR PDV</p> <p>Versão: 2.7</p> <p>Código MD5: D42A47BD65A07949A7BD898A46C8ED60</p> <p>Data do término da análise: 12/05/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Infogen Informática Ltda<br>Rua Austrália, 90D, Maria Goretti<br>Chapecó/SC<br>CEP: 89.801-441 | 04.213.905/0001-09 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3752021<br>Nome: GESCOOPER PDV<br>Versão: 5.0.1.0<br>Código MD5: 2FB96D9BBB1BFC7ED9F5BB3E0563E2B7<br>Data do término da análise: 06/05/2021 |
+| JR PDV Sistemas E Automação Ltda – Epp<br>Rua 132, 61, Centro<br>Itapema/SC<br>CEP: 88.220-000 | 97.536.548/0001-92 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3762021<br>Nome: JR PDV<br>Versão: 2.7<br>Código MD5: D42A47BD65A07949A7BD898A46C8ED60<br>Data do término da análise: 12/05/2021 |
 
 b) Fundação Instituto Nacional de Telecomunicações - FINATEL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Ammo Varejo Ltda</p> <p>Av. Paulista, 1754, Sobreloja 2, Sala B, Bela Vista</p> <p>São Paulo/SP</p> <p>CEP: 01.310-920</p> </td> <td> <p>03.494.776/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0022021</p> <p>Nome: SGV Sistema Gerenciador de Vendas</p> <p>Versão: 5.0</p> <p>Código MD5: 81B34ABE4E24F0E32CB47ED67805AD46</p> <p>Data do término da análise: 03/05/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Ammo Varejo Ltda<br>Av. Paulista, 1754, Sobreloja 2, Sala B, Bela Vista<br>São Paulo/SP<br>CEP: 01.310-920 | 03.494.776/0001-01 | Laudo de Análise Funcional PAF-ECF registrado sob o número: INA0022021<br>Nome: SGV Sistema Gerenciador de Vendas<br>Versão: 5.0<br>Código MD5: 81B34ABE4E24F0E32CB47ED67805AD46<br>Data do término da análise: 03/05/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

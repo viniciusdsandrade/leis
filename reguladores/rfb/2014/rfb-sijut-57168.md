@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57168/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57168/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57168"
-sha256_texto: "aa226abc1d6ae35e6018919bfcf9b500566daba1cdb170ae2a9f92da95ecbaa9"
+sha256_texto: "0aa198d366eb84f94eaa72724f063b39ecf9a882094a0e353881f6d08f6ee456"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 67, de 3 de outubro de 2014
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE/RS, no uso da atribuiç�
 
 **Art. 1º** Conceder à pessoa jurídica abaixo identificada a HABILITAÇÃO no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura – REIDI, em conformidade com o disposto na Lei nº 11.488, de 15 de junho de 2007, regulamentada pelo Decreto nº 6.144, de 03 de julho de 2007, e Instrução Normativa RFB nº 758, de 25 de julho de 2007, e alterações posteriores.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome  			empresarial</p>  		</td>  		<td>  			<p>VENTOS  			DO CABO VERDE II ENERGIA S.A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>15.167.180/0001-78</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da Matrícula CEI    			</p>  		</td>  		<td>  			<p>51.225.14037/79</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nome  			do projeto   			</p>  		</td>  		<td>  			<p>EOL  			Cabo Verde 2 (Autorizada pela Portaria MME nº 326, de 29 de  			maio de 2012 – Leilão nº 07/2011 – ANEEL,  			alterada pela Portaria SPE/MME nº 127, de 19 de dezembro de  			2013).</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Número  			da portaria de aprovação do projeto   			</p>  		</td>  		<td>  			<p>Portaria  			da Secretaria de Planejamento e Desenvolvimento Energético  			do Ministério de Minas e Energia nº 177, de 14 de  			julho de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infra-estrutura favorecido   			</p>  		</td>  		<td>  			<p>Energia</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			para execução do projeto</p>  		</td>  		<td>  			<p>01/03/2014  			a 01/11/2015</p>  		</td>  	</tr>  </table>
+| Nome empresarial | VENTOS DO CABO VERDE II ENERGIA S.A |
+| --- | --- |
+| CNPJ | 15.167.180/0001-78 |
+| Número da Matrícula CEI | 51.225.14037/79 |
+| Nome do projeto | EOL Cabo Verde 2 (Autorizada pela Portaria MME nº 326, de 29 de maio de 2012 – Leilão nº 07/2011 – ANEEL, alterada pela Portaria SPE/MME nº 127, de 19 de dezembro de 2013). |
+| Número da portaria de aprovação do projeto | Portaria da Secretaria de Planejamento e Desenvolvimento Energético do Ministério de Minas e Energia nº 177, de 14 de julho de 2014. |
+| Setor de infra-estrutura favorecido | Energia |
+| Prazo para execução do projeto | 01/03/2014 a 01/11/2015 |
 
 **Art. 2º** A habilitação poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do regime.
 

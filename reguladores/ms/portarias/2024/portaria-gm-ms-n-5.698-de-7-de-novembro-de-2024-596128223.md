@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>VALOR SUSPENSO (R$ ANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>1506138</p></td>      <td rowspan="1" colspan="1"><p>Redenção</p></td>      <td rowspan="1" colspan="1"><p>5340934</p></td>      <td rowspan="1" colspan="1"><p>municipal</p></td>      <td rowspan="1" colspan="1"><p>Centro de Especialidades Odontológicas - CEO</p></td>      <td rowspan="1" colspan="1"><p>R$ 74.250,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | ESTABELECIMENTO | VALOR SUSPENSO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | 1506138 | Redenção | 5340934 | municipal | Centro de Especialidades Odontológicas - CEO | R$ 74.250,00 |

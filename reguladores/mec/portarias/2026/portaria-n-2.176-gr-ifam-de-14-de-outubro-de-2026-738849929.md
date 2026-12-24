@@ -23,11 +23,15 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS (
 
 **Art. 1º** Extinguir da estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) Campus Manaus Centro, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Manutenção Predial</p></td>      <td rowspan="1" colspan="1"><p>Gerência de Administração e Manutenção</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação de Manutenção Predial | Gerência de Administração e Manutenção | FG-04 |
 
 **Art. 2º** Criar na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas (IFAM) Campus Manaus Centro, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão Institucional</p></td>      <td rowspan="1" colspan="1"><p>Direção-Geral</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação de Gestão Institucional | Direção-Geral | FG-04 |
 
 **Art. 3º** Compete à Coordenação de Gestão Institucional:
 

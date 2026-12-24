@@ -30,65 +30,197 @@ Os representantes das unidades federadas signatáriasdo Protocolo ICMS 41/06 med
 
 1\. Termo Descritivo Funcional:
 
-<table><tr><td>     <p>      Número     </p>    </td>    <td>     <p>      Data da emissão     </p>    </td>    <td>     <p>      Finalidade (análise inicial ou de revisão)     </p>    </td>    <td>     <p>      Legislação aplicável/ data do protocolo     </p>    </td>    <td>     <p>      Laudo da análise estrutural     </p>    </td>   </tr><tr><td>     <p>                            022/2010     </p>    </td>    <td>     <p>                          02/12/2010     </p>    </td>    <td>     <p>      Revisão     </p>    </td>    <td>     <p>      Conv.ICMS 85/01, até alterações do Conv. ICMS  07/06, inclusive.     </p>    </td>    <td>     <p>      Universidade do Estado de Santa Catarina – UDESC –  17/2008     </p>    </td>   </tr></table>
+| Número | Data da emissão | Finalidade (análise inicial ou de revisão) | Legislação aplicável/ data do protocolo | Laudo da análise estrutural |
+| --- | --- | --- | --- | --- |
+| 022/2010 | 02/12/2010 | Revisão | Conv.ICMS 85/01, até alterações do Conv. ICMS 07/06, inclusive. | Universidade do Estado de Santa Catarina – UDESC – 17/2008 |
 
 2\. Identificação do equipamento e do Software Básico:
 
-<table><tr><td colspan="4">     <p>      Equipamento     </p>    </td>    <td colspan="3">     <p>      Software básico     </p>    </td>   </tr><tr><td>     <p>      Tipo     </p>    </td>    <td>     <p>      Marca     </p>    </td>    <td colspan="2">     <p>      Modelo     </p>    </td>    <td>     <p>      Versão     </p>    </td>    <td>     <p>      Checksum     </p>    </td>    <td>     <p>      Dispositivo     </p>    </td>   </tr><tr><td>     <p>      ECF-IF     </p>    </td>    <td>     <p>      Bematech     </p>    </td>    <td colspan="2">     <p>      MP-7000 TH FI     </p>    </td>    <td>     <p>      01.00.02     </p>    </td>    <td>     <p>      4FC4     </p>    </td>    <td>     <p>             OTP  EPROM AM27C4001 ou AM27C040       </p><p></p>               </td>   </tr><tr><td colspan="7">     <p>      Autenticação do arquivo binário do Software  Básico:     </p>    </td>   </tr><tr><td colspan="7">     <p>      MD5: 3BCAEBCAD5E13A387B4FE9DEB78020EF     </p>    </td>   </tr><tr><td colspan="7">     <p>      SHA1: BCDF5243205DB9EF207DD9B54DB9169D5DCDC830     </p>    </td>   </tr><tr><td colspan="3">     <p>      MÓDULO DA CHAVE PÚBLICA     </p>     <p>      (da DLL do programa aplicativo eECFc previsto no  Ato COTEPE/ICMS 17/04)     </p>    </td>    <td colspan="4">     <p>      6F145B30002E300BD49279DAF920E6512CC395CC89355DA87     </p>     <p>      92C671A01A7DF93FEF8DCBE19BE939B4F4DE7E2D4D8AACB     </p>     <p>      A7D11E1F80C8904763529740D63EF16BA7138007A83CE5E753     </p>     <p>      960C8F4491DA32E09BE16C41DFFC296EF174DC62399D3D303     </p>     <p>      20789F9425ED54C1C8117BC8EF53E7B27A2FCD2F9E5AC4DFB     </p>     <p>      FBA0971B00F9     </p>    </td>   </tr><tr><td colspan="3">     <p>      EXPOENTE DA CHAVE PÚBLICA     </p>    </td>    <td colspan="4">     <p>      03     </p>    </td>   </tr><tr><td colspan="7">     <p>      O código nacional de identificação de equipamento  ecf (cniee) para este modelo e versão de software básico é: 03.20.02     </p>    </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="4">Equipamento</td><td colspan="3">Software básico</td></tr>
+<tr><td>Tipo</td><td>Marca</td><td colspan="2">Modelo</td><td>Versão</td><td>Checksum</td><td>Dispositivo</td></tr>
+<tr><td>ECF-IF</td><td>Bematech</td><td colspan="2">MP-7000 TH FI</td><td>01.00.02</td><td>4FC4</td><td>OTP EPROM AM27C4001 ou AM27C040</td></tr>
+<tr><td colspan="7">Autenticação do arquivo binário do Software Básico:</td></tr>
+<tr><td colspan="7">MD5: 3BCAEBCAD5E13A387B4FE9DEB78020EF</td></tr>
+<tr><td colspan="7">SHA1: BCDF5243205DB9EF207DD9B54DB9169D5DCDC830</td></tr>
+<tr><td colspan="3">MÓDULO DA CHAVE PÚBLICA<br>(da DLL do programa aplicativo eECFc previsto no Ato COTEPE/ICMS 17/04)</td><td colspan="4">6F145B30002E300BD49279DAF920E6512CC395CC89355DA87<br>92C671A01A7DF93FEF8DCBE19BE939B4F4DE7E2D4D8AACB<br>A7D11E1F80C8904763529740D63EF16BA7138007A83CE5E753<br>960C8F4491DA32E09BE16C41DFFC296EF174DC62399D3D303<br>20789F9425ED54C1C8117BC8EF53E7B27A2FCD2F9E5AC4DFB<br>FBA0971B00F9</td></tr>
+<tr><td colspan="3">EXPOENTE DA CHAVE PÚBLICA</td><td colspan="4">03</td></tr>
+<tr><td colspan="7">O código nacional de identificação de equipamento ecf (cniee) para este modelo e versão de software básico é: 03.20.02</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 2.1. Identificação e codificação do número de fabricaçãodo equipamento:
 
-<table><tr><td>     <p>      FORMATAÇAO GERAL:     </p>    </td>    <td>     <p>       FFMMAALLLLLLLLLLLLLL     </p>    </td>   </tr><tr><td>     <p>      FF (COD. FABRICANTE):     </p>    </td>    <td>     <p>      BE     </p>    </td>   </tr><tr><td>     <p>      MM (MODELO):     </p>    </td>    <td>     <p>      08     </p>    </td>   </tr><tr><td>     <p>      AA     </p>    </td>    <td>     <p>      ANO DE FABRICAÇÃO DO EQUIPAMENTO     </p>    </td>   </tr><tr><td>     <p>      LLLLLLLLLLLLLL     </p>    </td>    <td>     <p>      Caracteres seqüenciais livres atribuídos pelo  fabricante     </p>    </td>   </tr></table>
+| FORMATAÇAO GERAL: | FFMMAALLLLLLLLLLLLLL |
+| --- | --- |
+| FF (COD. FABRICANTE): | BE |
+| MM (MODELO): | 08 |
+| AA | ANO DE FABRICAÇÃO DO EQUIPAMENTO |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3\. Identificação do fabricante:
 
-<table><tr><td>     <p>      Razão Social     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      Inscrição Estadual (no estado de localização)     </p>    </td>   </tr><tr><td>     <p>      Bematech S/A     </p>    </td>    <td>     <p>      82.373.077/0001-71     </p>    </td>    <td>     <p>      10181465-30     </p>    </td>   </tr></table>
+| Razão Social | CNPJ | Inscrição Estadual (no estado de localização) |
+| --- | --- | --- |
+| Bematech S/A | 82.373.077/0001-71 | 10181465-30 |
 
 4\. Operações de cancelamentos:
 
-<table><tr><td colspan="14">     <p>      Cancelamentos     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Cupom emitido     </p>    </td>    <td colspan="2">     <p>      Cupom em emissão     </p>    </td>    <td colspan="2">     <p>      Operação acresc. item     </p>    </td>    <td colspan="2">     <p>      Operação desconto item     </p>    </td>    <td colspan="2">     <p>      Operação acresc. subtotal     </p>    </td>    <td colspan="2">     <p>      Operação desconto subtotal     </p>    </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="14">Cancelamentos</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom emitido</td><td colspan="2">Cupom em emissão</td><td colspan="2">Operação acresc. item</td><td colspan="2">Operação desconto item</td><td colspan="2">Operação acresc. subtotal</td><td colspan="2">Operação desconto subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td></tr>
+</table>
 
 5\. Operações de acréscimos e descontos:
 
-<table><tr><td colspan="4">     <p>      Acréscimos     </p>    </td>    <td colspan="4">     <p>      Descontos     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      Parametrizável     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      Parametrizável     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="4">Acréscimos</td><td colspan="4">Descontos</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>Parametrizável</td><td>SIM</td><td>Parametrizável</td></tr>
+</table>
 
 6\. Totalizadores:
 
-<table><tr><td>     <p>      Denominação     </p>    </td>    <td>     <p>      Qtde     </p>    </td>    <td>     <p>      Identificação textual     </p>    </td>   </tr><tr><td>     <p>      Totalizador Geral     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      TOTALIZADOR GERAL     </p>    </td>   </tr><tr><td>     <p>      Venda Bruta Diária     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      VENDA BRUTA DIÁRIA     </p>    </td>   </tr><tr><td>     <p>      Cancelamento de ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      CANCELAMENTO ICMS     </p>    </td>   </tr><tr><td>     <p>      Cancelamento de ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      CANCELAMENTO ISSQN     </p>    </td>   </tr><tr><td>     <p>      Desconto ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      DESCONTO ICMS     </p>    </td>   </tr><tr><td>     <p>      Desconto ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      DESCONTO ISSQN     </p>    </td>   </tr><tr><td>     <p>      Geral de ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      Total de ISSQN     </p>    </td>   </tr><tr><td>     <p>      Venda Líquida Diária     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      VENDA LÍQUIDA     </p>    </td>   </tr><tr><td>     <p>      Acréscimo ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      ACRÉSCIMO ICMS     </p>    </td>   </tr><tr><td>     <p>      Acréscimo ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      ACRÉSCIMO ISSQN     </p>    </td>   </tr><tr><td>     <p>      Isento do ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      I1     </p>    </td>   </tr><tr><td>     <p>      Substituição Tributária do ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      F1     </p>    </td>   </tr><tr><td>     <p>      Não Incidência do ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      N1     </p>    </td>   </tr><tr><td>     <p>      Tributados, programáveis para o ICMS ou para o  ISSQN     </p>    </td>    <td>     <p>      16 (1)     </p>    </td>    <td>     <p>      Tnn,nn% ou Snn,nn%     </p>    </td>   </tr><tr><td>     <p>      Meios de pagamento     </p>    </td>    <td>     <p>      20 (2)     </p>    </td>    <td>     <p>      De acordo com o cadastramento para o usuário     </p>    </td>   </tr><tr><td>     <p>      Comprovante Não Fiscal Não-Vinculado     </p>    </td>    <td>     <p>      30 (3)     </p>    </td>    <td>     <p>      Sangria, Suprimento e os demais de acordo com o  cadastramento para o usuário     </p>    </td>   </tr><tr><td>     <p>      Relatório Gerencial     </p>    </td>    <td>     <p>      30 (4)     </p>    </td>    <td>     <p>      Relatório Geral e os demais de acordo com o  cadastramento para o usuário     </p>    </td>   </tr><tr><td>     <p>      Isento do ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      IS1     </p>    </td>   </tr><tr><td>     <p>      Substituição Tributária do ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      FS1     </p>    </td>   </tr><tr><td>     <p>      Não Incidência do ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      NS1     </p>    </td>   </tr><tr><td>     <p>      Cancelamento Não Fiscal     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      CANC NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      Acréscimo Não Fiscal     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      ACRE NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      Desconto Não Fiscal     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      DESC NÃO-FISC     </p>    </td>   </tr><tr><td colspan="3">     <p>      Observações:     </p>     <p>      (1) Podem ser programados na seguinte forma:     </p>     <p>      a) no máximo 15 (quinze) totalizadores para ICMS,  sendo reservado, obrigatoriamente, pelo menos 1 (um) para ISSQN;     </p>     <p>      b) no máximo 15 (quinze) totalizadores para ISSQN,  sendo reservado, obrigatoriamente, pelo menos 1 (um) para o ICMS.     </p>     <p>      (2) A forma de pagamento “Dinheiro” é cadastrada  pelo software básico, e as restantes de acordo com o cadastramento para o  usuário.     </p>     <p>      (3) O Comprovante Não Fiscal Não-Vinculado para Sangria  e o Comprovante Não Fiscal Não-Vinculado para Suprimento já são cadastrados  pelo software básico, ocupando as duas últimas posições na lista, as de  números 29 e 30 respectivamente. Os demais, de acordo com o cadastramento  para o usuário.     </p>     <p>      (4) O “Relatório Geral” é cadastrado pelo software  básico, e os 29 (vinte e nove) restantes de acordo com o cadastramento para o  usuário.     </p>    </td>   </tr></table>
+<table>
+<tr><td>Denominação</td><td>Qtde</td><td>Identificação textual</td></tr>
+<tr><td>Totalizador Geral</td><td>01</td><td>TOTALIZADOR GERAL</td></tr>
+<tr><td>Venda Bruta Diária</td><td>01</td><td>VENDA BRUTA DIÁRIA</td></tr>
+<tr><td>Cancelamento de ICMS</td><td>01</td><td>CANCELAMENTO ICMS</td></tr>
+<tr><td>Cancelamento de ISSQN</td><td>01</td><td>CANCELAMENTO ISSQN</td></tr>
+<tr><td>Desconto ICMS</td><td>01</td><td>DESCONTO ICMS</td></tr>
+<tr><td>Desconto ISSQN</td><td>01</td><td>DESCONTO ISSQN</td></tr>
+<tr><td>Geral de ISSQN</td><td>01</td><td>Total de ISSQN</td></tr>
+<tr><td>Venda Líquida Diária</td><td>01</td><td>VENDA LÍQUIDA</td></tr>
+<tr><td>Acréscimo ICMS</td><td>01</td><td>ACRÉSCIMO ICMS</td></tr>
+<tr><td>Acréscimo ISSQN</td><td>01</td><td>ACRÉSCIMO ISSQN</td></tr>
+<tr><td>Isento do ICMS</td><td>01</td><td>I1</td></tr>
+<tr><td>Substituição Tributária do ICMS</td><td>01</td><td>F1</td></tr>
+<tr><td>Não Incidência do ICMS</td><td>01</td><td>N1</td></tr>
+<tr><td>Tributados, programáveis para o ICMS ou para o ISSQN</td><td>16 (1)</td><td>Tnn,nn% ou Snn,nn%</td></tr>
+<tr><td>Meios de pagamento</td><td>20 (2)</td><td>De acordo com o cadastramento para o usuário</td></tr>
+<tr><td>Comprovante Não Fiscal Não-Vinculado</td><td>30 (3)</td><td>Sangria, Suprimento e os demais de acordo com o cadastramento para o usuário</td></tr>
+<tr><td>Relatório Gerencial</td><td>30 (4)</td><td>Relatório Geral e os demais de acordo com o cadastramento para o usuário</td></tr>
+<tr><td>Isento do ISSQN</td><td>01</td><td>IS1</td></tr>
+<tr><td>Substituição Tributária do ISSQN</td><td>01</td><td>FS1</td></tr>
+<tr><td>Não Incidência do ISSQN</td><td>01</td><td>NS1</td></tr>
+<tr><td>Cancelamento Não Fiscal</td><td>01</td><td>CANC NÃO-FISC</td></tr>
+<tr><td>Acréscimo Não Fiscal</td><td>01</td><td>ACRE NÃO-FISC</td></tr>
+<tr><td>Desconto Não Fiscal</td><td>01</td><td>DESC NÃO-FISC</td></tr>
+<tr><td colspan="3">Observações:<br>(1) Podem ser programados na seguinte forma:<br>a) no máximo 15 (quinze) totalizadores para ICMS, sendo reservado, obrigatoriamente, pelo menos 1 (um) para ISSQN;<br>b) no máximo 15 (quinze) totalizadores para ISSQN, sendo reservado, obrigatoriamente, pelo menos 1 (um) para o ICMS.<br>(2) A forma de pagamento “Dinheiro” é cadastrada pelo software básico, e as restantes de acordo com o cadastramento para o usuário.<br>(3) O Comprovante Não Fiscal Não-Vinculado para Sangria e o Comprovante Não Fiscal Não-Vinculado para Suprimento já são cadastrados pelo software básico, ocupando as duas últimas posições na lista, as de números 29 e 30 respectivamente. Os demais, de acordo com o cadastramento para o usuário.<br>(4) O “Relatório Geral” é cadastrado pelo software básico, e os 29 (vinte e nove) restantes de acordo com o cadastramento para o usuário.</td></tr>
+</table>
 
 7\. Contadores:
 
-<table><tr><td>     <p>      Denominação     </p>    </td>    <td>     <p>      Sigla     </p>    </td>    <td>     <p>      Identificação textual     </p>    </td>   </tr><tr><td>     <p>      Contador de Reinício de Operação     </p>    </td>    <td>     <p>      CRO     </p>    </td>    <td>     <p>      Contador de Reinício de Operação     </p>    </td>   </tr><tr><td>     <p>      Contador de Reduções Z     </p>    </td>    <td>     <p>      CRZ     </p>    </td>    <td>     <p>      Contador de Reduções Z     </p>    </td>   </tr><tr><td>     <p>      Contador de Ordem de Operação     </p>    </td>    <td>     <p>      COO     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Contador Geral de Operação Não-Fiscal     </p>    </td>    <td>     <p>      GNF     </p>    </td>    <td>     <p>      Geral de Operação Não-Fiscal     </p>    </td>   </tr><tr><td>     <p>      Contador de Cupom Fiscal     </p>    </td>    <td>     <p>      CCF     </p>    </td>    <td>     <p>      Contador de Cupom Fiscal     </p>    </td>   </tr><tr><td>     <p>      Contador Geral de Relatório Gerencial     </p>    </td>    <td>     <p>      GRG     </p>    </td>    <td>     <p>      Geral de Relatório Gerencial     </p>    </td>   </tr><tr><td>     <p>      Contador Geral de Operação Não-Fiscal Cancelada     </p>    </td>    <td>     <p>      -----     </p>    </td>    <td>     <p>      Geral Oper. Não-Fiscal Canc.     </p>    </td>   </tr><tr><td>     <p>      Contador de Cupom Fiscal Cancelado     </p>    </td>    <td>     <p>      -----     </p>    </td>    <td>     <p>      Cupom Fiscal Cancelado     </p>    </td>   </tr><tr><td>     <p>      Contadores Específicos de Operações Não-Fiscais     </p>    </td>    <td>     <p>      CON     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Contadores Específicos de Relatórios Gerenciais     </p>    </td>    <td>     <p>      CER     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Contador de Comprovante de Crédito ou Débito     </p>    </td>    <td>     <p>      CDC     </p>    </td>    <td>     <p>      Comprovante de Crédito ou Débito     </p>    </td>   </tr><tr><td>     <p>      Contador de Fita-detalhe     </p>    </td>    <td>     <p>      CFD     </p>    </td>    <td>     <p>      Contador de Fita-Detalhe     </p>    </td>   </tr></table>
+| Denominação | Sigla | Identificação textual |
+| --- | --- | --- |
+| Contador de Reinício de Operação | CRO | Contador de Reinício de Operação |
+| Contador de Reduções Z | CRZ | Contador de Reduções Z |
+| Contador de Ordem de Operação | COO | ----- |
+| Contador Geral de Operação Não-Fiscal | GNF | Geral de Operação Não-Fiscal |
+| Contador de Cupom Fiscal | CCF | Contador de Cupom Fiscal |
+| Contador Geral de Relatório Gerencial | GRG | Geral de Relatório Gerencial |
+| Contador Geral de Operação Não-Fiscal Cancelada | ----- | Geral Oper. Não-Fiscal Canc. |
+| Contador de Cupom Fiscal Cancelado | ----- | Cupom Fiscal Cancelado |
+| Contadores Específicos de Operações Não-Fiscais | CON | ----- |
+| Contadores Específicos de Relatórios Gerenciais | CER | ----- |
+| Contador de Comprovante de Crédito ou Débito | CDC | Comprovante de Crédito ou Débito |
+| Contador de Fita-detalhe | CFD | Contador de Fita-Detalhe |
 
 8\. Indicadores:
 
-<table><tr><td>     <p>      Denominação     </p>    </td>    <td>     <p>      Sigla     </p>    </td>    <td>     <p>      Identificação textual     </p>    </td>   </tr><tr><td>     <p>      Número de Ordem Seqüencial do ECF     </p>    </td>    <td>     <p>      ECF:     </p>    </td>    <td>     <p>      ------     </p>    </td>   </tr><tr><td>     <p>      Número de Comprovantes de Crédito ou Débito Não  Emitidos     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      Comprovante Não Emitido:     </p>    </td>   </tr><tr><td>     <p>      Tempo Emitindo Documento Fiscal     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      Tempo Emitindo Doc. Fiscal:     </p>    </td>   </tr><tr><td>     <p>      Tempo Operacional     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      Tempo Operacional:     </p>    </td>   </tr><tr><td>     <p>      Operador     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Loja     </p>    </td>    <td>     <p>      LJ:     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr></table>
+| Denominação | Sigla | Identificação textual |
+| --- | --- | --- |
+| Número de Ordem Seqüencial do ECF | ECF: | ------ |
+| Número de Comprovantes de Crédito ou Débito Não Emitidos | ---- | Comprovante Não Emitido: |
+| Tempo Emitindo Documento Fiscal | ---- | Tempo Emitindo Doc. Fiscal: |
+| Tempo Operacional | ---- | Tempo Operacional: |
+| Operador | ---- | ----- |
+| Loja | LJ: | ----- |
 
 9\. Simbolo indicador de acumulação de valor no TotalizadorGeral (GT):
 
-<table><tr><td>     <p>      Símbolo     </p>    </td>    <td>     <p>            </p>    </td>    <td>     <p>      Local de impressão no cupom fiscal:     </p>    </td>    <td>     <p>      À direita do valor do item     </p>    </td>   </tr></table>
+| Símbolo | Local de impressão no cupom fiscal: | À direita do valor do item |
+| --- | --- | --- |
 
 10\. Características do equipamento conferidas pelohardware:
 
 10.1. Sistema de lacração:
 
-<table><tr><td>     <p>      Qtde de lacres     </p>    </td>    <td>     <p>      Local de instalação     </p>    </td>   </tr><tr><td>     <p>      Externo: 01     </p>    </td>    <td>     <p>      Localizado no centro da parte traseira do ECF,  passando pelos orifícios existentes em (2) dois pinos, um localizado na base  inferior e outro na base superior, e interligados por barra metálica.     </p>    </td>   </tr><tr><td>     <p>      Interno: 01     </p>    </td>    <td>     <p>      O lacre passa por abas de caixa plástica, que  contem a MFD resinada sobre a Eprom do Software Básico, fixando à placa  controladora fiscal.     </p>    </td>   </tr></table>
+| Qtde de lacres | Local de instalação |
+| --- | --- |
+| Externo: 01 | Localizado no centro da parte traseira do ECF, passando pelos orifícios existentes em (2) dois pinos, um localizado na base inferior e outro na base superior, e interligados por barra metálica. |
+| Interno: 01 | O lacre passa por abas de caixa plástica, que contem a MFD resinada sobre a Eprom do Software Básico, fixando à placa controladora fiscal. |
 
 10.2. Plaqueta de identificação:
 
-<table><tr><td>     <p>      Material     </p>    </td>    <td>     <p>      Fixação     </p>    </td>    <td>     <p>      Localização     </p>    </td>   </tr><tr><td>     <p>      Alumínio     </p>    </td>    <td>     <p>      Rebitada     </p>    </td>    <td>     <p>      Lateral Esquerda     </p>    </td>   </tr></table>
+| Material | Fixação | Localização |
+| --- | --- | --- |
+| Alumínio | Rebitada | Lateral Esquerda |
 
 10.3. Mecanismo Impressor:
 
-<table><tr><td>     <p>      Marca     </p>    </td>    <td>     <p>      Modelo     </p>    </td>    <td>     <p>      Tipo     </p>    </td>    <td>     <p>      Colunas     </p>    </td>   </tr><tr><td>     <p>      IBM     </p>    </td>    <td>     <p>      23-931J     </p>    </td>    <td>     <p>      TÉRMICO     </p>    </td>    <td>     <p>      48     </p>    </td>   </tr><tr><td colspan="4">     <p>      Observações: 1 - Sensor de Papel: Ótico     </p>     <p>      2 – Guilhotina: Opcional     </p>    </td>   </tr></table>
+<table>
+<tr><td>Marca</td><td>Modelo</td><td>Tipo</td><td>Colunas</td></tr>
+<tr><td>IBM</td><td>23-931J</td><td>TÉRMICO</td><td>48</td></tr>
+<tr><td colspan="4">Observações: 1 - Sensor de Papel: Ótico<br>2 – Guilhotina: Opcional</td></tr>
+</table>
 
 10.4. Memória Fiscal:
 
-<table><tr><td>     <p>      Tipo de dispositivo     </p>    </td>    <td>     <p>      Identificação     </p>    </td>    <td>     <p>      Capacidade     </p>    </td>    <td>     <p>      Receptáculo adicional     </p>    </td>   </tr><tr><td>     <p>      OTP EPROM     </p>    </td>    <td>     <p>      M27C801, AM27C080     </p>    </td>    <td>     <p>      1 MByte     </p>    </td>    <td>     <p>      Um     </p>    </td>   </tr></table>
+| Tipo de dispositivo | Identificação | Capacidade | Receptáculo adicional |
+| --- | --- | --- | --- |
+| OTP EPROM | M27C801, AM27C080 | 1 MByte | Um |
 
 10.5. Memória de Fita Detalhe:
 
-<table><tr><td>     <p>      Tipo de dispositivo     </p>    </td>    <td>     <p>      Identificação     </p>    </td>    <td>     <p>      Capacidade     </p>    </td>    <td>     <p>      Receptáculo adicional     </p>    </td>    <td>     <p>      Tipo de fixação     </p>    </td>   </tr><tr><td>     <p>      ST     </p>    </td>    <td>     <p>      NANDO 1GW3     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      ST     </p>    </td>    <td>     <p>      NANDO 2GW3     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      ST     </p>    </td>    <td>     <p>      NANDO 4GW3     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      ST     </p>    </td>    <td>     <p>      NANDO 8GW3     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      TOSHIBA     </p>    </td>    <td>     <p>      TC58DVG02A1FT00     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0M-PCB00     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0M-PCB0T     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0M-PIB00     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0M-PIB0T     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0A     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0A-PCB00     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0A-PCB0T     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0A-PIB00     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F8G08U0A-PIB0T     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F4G08U0A     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F4G08U0A-PCB00     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F4G08U0A-PCB0T     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F4G08U0A-PIB00     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F4G08U0A-PIB0T     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F4G08U0A-PCG10     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F4G08U0A-PCG20     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F2G08U0A     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F2G08U0A-PCB00     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F2G08U0A-PCB0T     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F2G08U0A-PIB00     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F2G08U0A-PIB0T     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F1G08U0A-PIB00     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F1G08U0A-PIB0T     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F1G08U0B     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F1G08U0B -PCB00     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F1G08U0B -PCB0T     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F1G08U0B -PIB00     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      SAMSUNG     </p>    </td>    <td>     <p>      K9F1G08U0B -PIB0T     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      MICRON     </p>    </td>    <td>     <p>      M29F8G08     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      MICRON     </p>    </td>    <td>     <p>      M29F4G08     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      MICRON     </p>    </td>    <td>     <p>      M29F2G08     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      MICRON     </p>    </td>    <td>     <p>      M29F1G08     </p>    </td>    <td>     <p>      1Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      MICRON     </p>    </td>    <td>     <p>      MT29F8G08FABWP     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      MICRON     </p>    </td>    <td>     <p>      MT29F4G08BABWP     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      MICRON     </p>    </td>    <td>     <p>      MT29F2G08AABWP     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      HYNIX     </p>    </td>    <td>     <p>      HY27UT088G2M-TPCB     </p>    </td>    <td>     <p>      8Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      HYNIX     </p>    </td>    <td>     <p>      HY27UT084G2M-TPCB     </p>    </td>    <td>     <p>      4Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr><tr><td>     <p>      HYNIX     </p>    </td>    <td>     <p>      HY27UT082G2A-TPCB     </p>    </td>    <td>     <p>      2Gbit     </p>    </td>    <td>     <p>      NÃO     </p>    </td>    <td>     <p>      REMOVÍVEL     </p>    </td>   </tr></table>
+| Tipo de dispositivo | Identificação | Capacidade | Receptáculo adicional | Tipo de fixação |
+| --- | --- | --- | --- | --- |
+| ST | NANDO 1GW3 | 1Gbit | NÃO | REMOVÍVEL |
+| ST | NANDO 2GW3 | 2Gbit | NÃO | REMOVÍVEL |
+| ST | NANDO 4GW3 | 4Gbit | NÃO | REMOVÍVEL |
+| ST | NANDO 8GW3 | 8Gbit | NÃO | REMOVÍVEL |
+| TOSHIBA | TC58DVG02A1FT00 | 1Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0M-PCB00 | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0M-PCB0T | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0M-PIB00 | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0M-PIB0T | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0A | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0A-PCB00 | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0A-PCB0T | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0A-PIB00 | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F8G08U0A-PIB0T | 8Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F4G08U0A | 4Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F4G08U0A-PCB00 | 4Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F4G08U0A-PCB0T | 4Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F4G08U0A-PIB00 | 4Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F4G08U0A-PIB0T | 4Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F4G08U0A-PCG10 | 4Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F4G08U0A-PCG20 | 4Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F2G08U0A | 2Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F2G08U0A-PCB00 | 2Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F2G08U0A-PCB0T | 2Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F2G08U0A-PIB00 | 2Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F2G08U0A-PIB0T | 2Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F1G08U0A-PIB00 | 1Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F1G08U0A-PIB0T | 1Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F1G08U0B | 1Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F1G08U0B -PCB00 | 1Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F1G08U0B -PCB0T | 1Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F1G08U0B -PIB00 | 1Gbit | NÃO | REMOVÍVEL |
+| SAMSUNG | K9F1G08U0B -PIB0T | 1Gbit | NÃO | REMOVÍVEL |
+| MICRON | M29F8G08 | 8Gbit | NÃO | REMOVÍVEL |
+| MICRON | M29F4G08 | 4Gbit | NÃO | REMOVÍVEL |
+| MICRON | M29F2G08 | 2Gbit | NÃO | REMOVÍVEL |
+| MICRON | M29F1G08 | 1Gbit | NÃO | REMOVÍVEL |
+| MICRON | MT29F8G08FABWP | 8Gbit | NÃO | REMOVÍVEL |
+| MICRON | MT29F4G08BABWP | 4Gbit | NÃO | REMOVÍVEL |
+| MICRON | MT29F2G08AABWP | 2Gbit | NÃO | REMOVÍVEL |
+| HYNIX | HY27UT088G2M-TPCB | 8Gbit | NÃO | REMOVÍVEL |
+| HYNIX | HY27UT084G2M-TPCB | 4Gbit | NÃO | REMOVÍVEL |
+| HYNIX | HY27UT082G2A-TPCB | 2Gbit | NÃO | REMOVÍVEL |
 
 \* As memórias listadas acima podem ter seu sufixo alteradoconforme cada fabricante, podendo ser substituídas por componentesequivalentes.
 
@@ -96,7 +228,37 @@ Os representantes das unidades federadas signatáriasdo Protocolo ICMS 41/06 med
 
 10.6.1. Placa Controladora Fiscal (de acordo comCertificado de Conformidade de Hardware emitido pelo TECPAR):
 
-<table><tr><td>     <p>      Ident.     </p>    </td>    <td>     <p>      Local     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      CN1     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Interface JTAG para depuração     </p>    </td>   </tr><tr><td>     <p>      CN2     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Conecta a Controladora com a MF     </p>    </td>   </tr><tr><td>     <p>      CN3     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Conecta a Controladora com a MFD     </p>    </td>   </tr><tr><td>     <p>      CN4     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      Conecta a fonte de alimentação     </p>    </td>   </tr><tr><td>     <p>      CN5     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Alimentação do mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      CN6     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      Conexão RS-232 para uso do fisco     </p>    </td>   </tr><tr><td>     <p>      CN7     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      Conexão RS-232 para comunicação com o computador     </p>    </td>   </tr><tr><td>     <p>      CN8     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      Conexão USB para comunicação com o computador     </p>    </td>   </tr><tr><td>     <p>      CN9     </p>    </td>    <td>     <p>      EXTERNO     </p>    </td>    <td>     <p>      Conector da Gaveta de dinheiro     </p>    </td>   </tr><tr><td>     <p>      CN10     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Conector para chave de tamper (sensor do lacre  eletrônico)     </p>    </td>   </tr><tr><td>     <p>      CN11     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Comunicação mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      JPF1     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Habilita saída de 5V nos conectores DB9     </p>    </td>   </tr><tr><td>     <p>      JPF2     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Seleciona o tamanho da RAM     </p>    </td>   </tr><tr><td>     <p>      JPF4     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Liga terra digital ao terra de potência     </p>    </td>   </tr><tr><td>     <p>      JPF5     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Conecta liga terra analógico ao GNDPLL     </p>    </td>   </tr><tr><td>     <p>      JPF6     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>                          Liga terra  de sinal ao terra lógico     </p>    </td>   </tr><tr><td>     <p>      JPF7     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Interrompe alimentação +3,3V para testes em  fábrica     </p>    </td>   </tr><tr><td>     <p>      JP1     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Conecta reset da Jtag c/ reset internoda placa  (utilizado para debug)     </p>    </td>   </tr><tr><td>     <p>      JP2, 9, 15, 16, 17, 18, 19, 20     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Aterramento opcional dos furos de fixação     </p>    </td>   </tr><tr><td>     <p>      JP3     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Liga a alimentação da Bateria     </p>    </td>   </tr><tr><td>     <p>      JP4     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Presença de guilhotina (previsão para  reconhecimento de montagem ou não do sistema de guilhotina. O FW deste  equipamento não testa esta função)     </p>    </td>   </tr><tr><td>     <p>      JP5     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Previsão para teste em fábrica. O FW deste  equipamento não testa esta função     </p>    </td>   </tr><tr><td>     <p>      JP6     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Seleciona entre modo de operação e intervenção  técnica     </p>     <p>      1-2 – Intervenção técnica     </p>     <p>      2-3 – Operação normal     </p>    </td>   </tr><tr><td>     <p>      JP7     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Adição de capacitor em linha de OE     </p>    </td>   </tr><tr><td>     <p>      JP8     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Habilita redução de consumo durante power fail.     </p>    </td>   </tr><tr><td>     <p>      JP10     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Conecta alimentação de +5V     </p>    </td>   </tr><tr><td>     <p>      JP11     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Conecta alimentação 24V     </p>    </td>   </tr><tr><td>     <p>      JP14     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Seleciona tipo de gaveta de dinheiro     </p>    </td>   </tr><tr><td>     <p>      JP12, 13     </p>    </td>    <td>     <p>      INTERNO     </p>    </td>    <td>     <p>      Seleciona alimentação externa para serial     </p>    </td>   </tr></table>
+| Ident. | Local | Função |
+| --- | --- | --- |
+| CN1 | INTERNO | Interface JTAG para depuração |
+| CN2 | INTERNO | Conecta a Controladora com a MF |
+| CN3 | INTERNO | Conecta a Controladora com a MFD |
+| CN4 | EXTERNO | Conecta a fonte de alimentação |
+| CN5 | INTERNO | Alimentação do mecanismo impressor |
+| CN6 | EXTERNO | Conexão RS-232 para uso do fisco |
+| CN7 | EXTERNO | Conexão RS-232 para comunicação com o computador |
+| CN8 | EXTERNO | Conexão USB para comunicação com o computador |
+| CN9 | EXTERNO | Conector da Gaveta de dinheiro |
+| CN10 | INTERNO | Conector para chave de tamper (sensor do lacre eletrônico) |
+| CN11 | INTERNO | Comunicação mecanismo impressor |
+| JPF1 | INTERNO | Habilita saída de 5V nos conectores DB9 |
+| JPF2 | INTERNO | Seleciona o tamanho da RAM |
+| JPF4 | INTERNO | Liga terra digital ao terra de potência |
+| JPF5 | INTERNO | Conecta liga terra analógico ao GNDPLL |
+| JPF6 | INTERNO | Liga terra de sinal ao terra lógico |
+| JPF7 | INTERNO | Interrompe alimentação +3,3V para testes em fábrica |
+| JP1 | INTERNO | Conecta reset da Jtag c/ reset internoda placa (utilizado para debug) |
+| JP2, 9, 15, 16, 17, 18, 19, 20 | INTERNO | Aterramento opcional dos furos de fixação |
+| JP3 | INTERNO | Liga a alimentação da Bateria |
+| JP4 | INTERNO | Presença de guilhotina (previsão para reconhecimento de montagem ou não do sistema de guilhotina. O FW deste equipamento não testa esta função) |
+| JP5 | INTERNO | Previsão para teste em fábrica. O FW deste equipamento não testa esta função |
+| JP6 | INTERNO | Seleciona entre modo de operação e intervenção técnica<br>1-2 – Intervenção técnica<br>2-3 – Operação normal |
+| JP7 | INTERNO | Adição de capacitor em linha de OE |
+| JP8 | INTERNO | Habilita redução de consumo durante power fail. |
+| JP10 | INTERNO | Conecta alimentação de +5V |
+| JP11 | INTERNO | Conecta alimentação 24V |
+| JP14 | INTERNO | Seleciona tipo de gaveta de dinheiro |
+| JP12, 13 | INTERNO | Seleciona alimentação externa para serial |
 
 11\. Disposições Gerais:
 
@@ -140,10 +302,38 @@ c) imediatamente, quando intimado pelo Fisco.
 
 Integrantes da equipe de análise funcional:
 
-<table><tr><td colspan="2">     <p>      Coordenador Operacional     </p>    </td>   </tr><tr><td>     <p>      Nome: Neuza de Jesus Carneiro Silva     </p>    </td>    <td>     <p>      UF: TO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Analisadores     </p>    </td>   </tr><tr><td>     <p>      Nome: Francisco José Pinheiro     </p>    </td>    <td>     <p>      UF: CE     </p>    </td>   </tr><tr><td>     <p>      Nome: José Galvone Scarpati Júnior     </p>    </td>    <td>     <p>      UF: ES     </p>    </td>   </tr><tr><td>     <p>      Nome: Laurismar Braz da Costa     </p>    </td>    <td>     <p>      UF: GO     </p>    </td>   </tr><tr><td>     <p>      Nome: Nélio Savoldi     </p>    </td>    <td>     <p>      UF: SC     </p>    </td>   </tr><tr><td>     <p>      Nome: Jussara Espíndola Vaz de Lima     </p>    </td>    <td>     <p>      UF: TO     </p>    </td>   </tr><tr><td>     <p>      Nome: Paulo Sergio da Silva     </p>    </td>    <td>     <p>      UF: TO     </p>    </td>   </tr><tr><td>     <p>      Nome: Arlena Borges Machado     </p>    </td>    <td>     <p>      UF: TO     </p>    </td>   </tr><tr><td>     <p>      Nome: Guilherme Sales de Carvalho     </p>    </td>    <td>     <p>      UF: TO     </p>    </td>   </tr><tr><td>     <p>      Nome: Iara Amarilles Vieira Fonseca     </p>    </td>    <td>     <p>      UF: TO     </p>    </td>   </tr><tr><td>     <p>      Nome: Cezar Augusto de Morais     </p>    </td>    <td>     <p>      UF: TO     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="2">Coordenador Operacional</td></tr>
+<tr><td>Nome: Neuza de Jesus Carneiro Silva</td><td>UF: TO</td></tr>
+<tr><td colspan="2">Analisadores</td></tr>
+<tr><td>Nome: Francisco José Pinheiro</td><td>UF: CE</td></tr>
+<tr><td>Nome: José Galvone Scarpati Júnior</td><td>UF: ES</td></tr>
+<tr><td>Nome: Laurismar Braz da Costa</td><td>UF: GO</td></tr>
+<tr><td>Nome: Nélio Savoldi</td><td>UF: SC</td></tr>
+<tr><td>Nome: Jussara Espíndola Vaz de Lima</td><td>UF: TO</td></tr>
+<tr><td>Nome: Paulo Sergio da Silva</td><td>UF: TO</td></tr>
+<tr><td>Nome: Arlena Borges Machado</td><td>UF: TO</td></tr>
+<tr><td>Nome: Guilherme Sales de Carvalho</td><td>UF: TO</td></tr>
+<tr><td>Nome: Iara Amarilles Vieira Fonseca</td><td>UF: TO</td></tr>
+<tr><td>Nome: Cezar Augusto de Morais</td><td>UF: TO</td></tr>
+</table>
 
 13\. Representantes do fabricante na análise funcional:
 
-<table><tr><td>     <p>      Nome: Alexandre da Silva Rios     </p>     <p>      CPF: 718.802.759-53     </p>     <p>      Cargo ou Função: Engenheiro Especialista Técnico     </p>     <p>             </p><p></p>          <p>      Nome: Marcelo Pires Adur     </p>     <p>      CPF: 030.858.909-20     </p>     <p>      Cargo ou função: Engenheiro de Controle e  Automação     </p>     <p>             </p><p></p>          <p>      Local e data da análise: TO, Palmas, 02 de  dezembro de 2010     </p>     <p>             </p><p></p>          <p>      Assinatura do coordenador operacional:     </p>     <p>             </p><p></p>          <p>             </p><p></p>         </td>   </tr></table>
+Nome: Alexandre da Silva Rios
+
+CPF: 718.802.759-53
+
+Cargo ou Função: Engenheiro Especialista Técnico
+
+Nome: Marcelo Pires Adur
+
+CPF: 030.858.909-20
+
+Cargo ou função: Engenheiro de Controle e Automação
+
+Local e data da análise: TO, Palmas, 02 de dezembro de 2010
+
+Assinatura do coordenador operacional:
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

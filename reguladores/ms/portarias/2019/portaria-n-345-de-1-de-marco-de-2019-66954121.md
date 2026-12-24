@@ -57,14 +57,21 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO I — Município com adequação de ESFR
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>ESFR</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1303700</p> 			</td> 			<td> 			<p>Santo Antônio do Iça</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1303700 | Santo Antônio do Iça | 1 |
+| Total | - | 1 | 1 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>INE da ESFR</p> 			</td> 			<td> 			<p>Unidade de Apoio</p> 			</td> 			<td> 			<p>Número de Embarcação</p> 			</td> 			<td> 			<p>Custeio mensal das embarcações</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1303700</p> 			</td> 			<td> 			<p>Santo Antônio do Iça</p> 			</td> 			<td> 			<p>0000014141</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>1 porte diferenciado*</p> 			</td> 			<td> 			<p>R$ 10.695,00</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município | INE da ESFR | Unidade de Apoio | Número de Embarcação | Custeio mensal das embarcações |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1303700 | Santo Antônio do Iça | 0000014141 | 4 | 1 porte diferenciado\* | R$ 10.695,00 |
 
 Conforme estabelece os §§ 1º e 2º do art. 72 da Seção IX da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 			<td> 			<p>INE da ESFR</p> 			</td> 			<td> 			<p>Agente Comunitário de Saúde</p> 			</td> 			<td> 			<p>Microscopista</p> 			</td> 			<td> 			<p>Auxiliar ou Técnico de Enfermagem</p> 			</td> 			<td> 			<p>Auxiliar ou Técnico de Saúde Bucal</p> 			</td> 			<td> 			<p>Profissional de nível superior</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AM</p> 			</td> 			<td> 			<p>1303700</p> 			</td> 			<td> 			<p>Santo Antônio do Iça</p> 			</td> 			<td> 			<p>0000014141</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1303700 | Santo Antônio do Iça | 0000014141 | - | - | 10 | - | 2 |

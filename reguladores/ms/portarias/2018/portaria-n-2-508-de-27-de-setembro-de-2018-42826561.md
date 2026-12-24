@@ -39,7 +39,9 @@ II - 35.08 - Serviço de Referência em Doenças Raras - Eixo I - Doença Rara d
 
 III - 35.09 - Serviço de Referência em Doenças Raras - Eixo I - Doença Rara de Origem Genética: 3 - Erro Inato do Metabolismo;
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Razão Social/Nome fantasia/Município</p></td></tr><tr><td><p>15.233.505/0001-73</p></td><td><p>0004529</p></td><td><p>ASSOCIAÇÃO DE PAIS E AMIGOS EXCEPCIONAIS - APAE - Salvador/BA</p></td></tr></table>
+| CNPJ | CNES | Razão Social/Nome fantasia/Município |
+| --- | --- | --- |
+| 15.233.505/0001-73 | 0004529 | ASSOCIAÇÃO DE PAIS E AMIGOS EXCEPCIONAIS - APAE - Salvador/BA |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência do valor mensal ao Fundo Estadual de Saúde da Bahia, após a apuração da produção no Banco de Dados do Sistema de Informação Ambulatorial, mediante processo autorizativo encaminhado pela Secretaria de Atenção à Saúde.
 

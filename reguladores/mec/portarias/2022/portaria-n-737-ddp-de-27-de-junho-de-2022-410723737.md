@@ -27,6 +27,10 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Tatianne de Faria Vieira</p></td>      <td rowspan="1" colspan="1"><p>9,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Marina Bento Veshagem</p></td>      <td rowspan="1" colspan="1"><p>9,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Marina dos Santos Ferreira</p></td>      <td rowspan="1" colspan="1"><p>9,38</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Tatianne de Faria Vieira | 9,87 |
+| 2º | Marina Bento Veshagem | 9,58 |
+| 3º | Marina dos Santos Ferreira | 9,38 |
 
 ELIETE WARQUEN BAHIA COSTA

@@ -27,14 +27,24 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>IVAN QUIRINO DE LIMA - ME</p> </td> <td> <p> </p> <p>03.590.277/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0702016, nome: SICEPDV.NET, versão: 4.0.0.0  , código MD5:</p> <p>2E174EAEC29C6EF074E064E9F99CE12B *SICEPDV</p> </td> </tr><tr><td> <p> </p> <p>AUTOMATIZA LTDA</p> </td> <td> <p> </p> <p>10.611.800/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1302016, nome: Automatiza PDV, versão: 3.0.0, código MD5:</p> <p>E9BE94C912CE1D676E23929A55395E6F *PDV.UI.WF</p> </td> </tr><tr><td> <p> </p> <p>COS SOFTWARE LTDA</p> </td> <td> <p> </p> <p>15.408.068/0001-81</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1282016, nome: Sistema Coppel Gestão de Lojas, versão: 2.0, código MD5:</p> <p>48A673E4887DABA8E8E1D496F2548544 *COPPELV</p> </td> </tr><tr><td> <p> </p> <p>AGNALDO BOTELHO CARDOSO EIRELI ME</p> </td> <td> <p> </p> <p>02.695.980/0001-10</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1222016, nome: Digifarma, versão: 7.7.0.0, código MD5:</p> <p>2775350C99A75BD8B30105CE74528B91 *DIGIFARMA</p> </td> </tr><tr><td> <p> </p> <p>DP INFORMÁTICA LTDA - EPP</p> </td> <td> <p> </p> <p>63.917.876<strong>/</strong>0001-17</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1152016, nome: Dataplace Symphony, versão: 3.4.0, código MD5:</p> <p>9FE55EA2371999B0425CD1DAB5DA9A06 *PSTAVDA04</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| IVAN QUIRINO DE LIMA - ME | 03.590.277/0001-00 | Laudo de Análise Funcional PAF-ECF número: POL0702016, nome: SICEPDV.NET, versão: 4.0.0.0 , código MD5:<br>2E174EAEC29C6EF074E064E9F99CE12B \*SICEPDV |
+| AUTOMATIZA LTDA | 10.611.800/0001-00 | Laudo de Análise Funcional PAF-ECF número: POL1302016, nome: Automatiza PDV, versão: 3.0.0, código MD5:<br>E9BE94C912CE1D676E23929A55395E6F \*PDV.UI.WF |
+| COS SOFTWARE LTDA | 15.408.068/0001-81 | Laudo de Análise Funcional PAF-ECF número: POL1282016, nome: Sistema Coppel Gestão de Lojas, versão: 2.0, código MD5:<br>48A673E4887DABA8E8E1D496F2548544 \*COPPELV |
+| AGNALDO BOTELHO CARDOSO EIRELI ME | 02.695.980/0001-10 | Laudo de Análise Funcional PAF-ECF número: POL1222016, nome: Digifarma, versão: 7.7.0.0, código MD5:<br>2775350C99A75BD8B30105CE74528B91 \*DIGIFARMA |
+| DP INFORMÁTICA LTDA - EPP | 63.917.876**/**0001-17 | Laudo de Análise Funcional PAF-ECF número: POL1152016, nome: Dataplace Symphony, versão: 3.4.0, código MD5:<br>9FE55EA2371999B0425CD1DAB5DA9A06 \*PSTAVDA04 |
 
 2\. Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>INFARMA TECNOLOGIA E SERVICOS LTDA - ME</p> </td> <td> <p> </p> <p>24.310.418/0001-63</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0492016, nome: INPDV, versão: 1.00, código MD5: C44A78A121B95A841A99779B19D7F7DE</p> <p>INPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFARMA TECNOLOGIA E SERVICOS LTDA - ME | 24.310.418/0001-63 | Laudo de Análise Funcional PAF-ECF número: FVC0492016, nome: INPDV, versão: 1.00, código MD5: C44A78A121B95A841A99779B19D7F7DE<br>INPDV |
 
 3\. Instituto de Tecnologia do Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TRUNCI &amp; TRUNCI LTDA - EPP</p> </td> <td> <p> </p> <p>00.961.333/0001-87</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: TEC0132016, nome: Shop Control 9 Fiscal, versão: 9.1.16.0, código MD5:</p> <p>Fbcca69ec3304edc41d46c26b7ce8288</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TRUNCI &amp; TRUNCI LTDA - EPP | 00.961.333/0001-87 | Laudo de Análise Funcional PAF-ECF número: TEC0132016, nome: Shop Control 9 Fiscal, versão: 9.1.16.0, código MD5:<br>Fbcca69ec3304edc41d46c26b7ce8288 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

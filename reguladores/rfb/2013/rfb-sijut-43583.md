@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43583/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43583/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43583"
-sha256_texto: "0e224e06d503e1b7ec204864bd400254e5239c90f3bbe17ea40f2c40d100b223"
+sha256_texto: "213d495a9ee7de8f260f0b436cbec4140cadd2d481fb8d4f07e3a2e789df0ef9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 181, de 28 de junho de 2013
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro de Pessoas Físicas (CPF) abaixo identificada, com efeitos ex tunc, a partir da data de inscrição mencionada, tendo em vista a constatação de fraude na inscrição ou mesmo hipótese de inexistência da pessoa física, tudo conforme apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>DATA DE INSCRIÇÃO</p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>FRANCIELE RIBEIRO </p>    </td>    <td>    <p>008.582.059-80 </p>    </td>    <td>    <p>10/02/2000 </p>    </td>    <td>    <p>10980.004844/2002-67 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | DATA DE INSCRIÇÃO | PROCESSO |
+| --- | --- | --- | --- |
+| FRANCIELE RIBEIRO | 008.582.059-80 | 10/02/2000 | 10980.004844/2002-67 |
 
 ARTHUR CEZAR ROCHA CAZELLA

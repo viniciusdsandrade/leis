@@ -29,4 +29,9 @@ JOSÉ GUILHERME TOLLSTADIUS LEAL
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Origem</p></td>      <td rowspan="1" colspan="1"><p>Produto: Material de Propagação Vegetal, exceto sementes e "in vitro" (Categoria 4, Classe 1)</p></td>      <td rowspan="1" colspan="1"><p>Declaração Adicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Argentina</p></td>      <td rowspan="1" colspan="1"><p>Mirtilo (<em>Vaccinium</em>spp.)</p><p>Ameixa (<em>Prunus domestica</em>)</p></td>      <td rowspan="1" colspan="1"><p>"O envio foi inspecionado e encontra-se livre da praga<em>Lobesia botrana".</em></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>Mudas de raiz nua e bacelos de videira (<em>Vitis vinifera</em>)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itália</p></td>      <td rowspan="1" colspan="1"><p>Mudas e estacas de videira (<em>Vitis</em>spp.)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Portugal</p></td>      <td rowspan="1" colspan="1"><p>Mudas de videira (<em>Vitis vinifera</em>)</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Origem | Produto: Material de Propagação Vegetal, exceto sementes e "in vitro" (Categoria 4, Classe 1) | Declaração Adicional |
+| --- | --- | --- |
+| Argentina | Mirtilo (*Vaccinium*spp.)<br>Ameixa (*Prunus domestica*) | "O envio foi inspecionado e encontra-se livre da praga*Lobesia botrana".* |
+| França | Mudas de raiz nua e bacelos de videira (*Vitis vinifera*) |  |
+| Itália | Mudas e estacas de videira (*Vitis*spp.) |  |
+| Portugal | Mudas de videira (*Vitis vinifera*) |  |

@@ -23,11 +23,21 @@ A PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMET
 
 TABELA 1 - MESTRADO ACADÊMICO EM BIOTECNOLOGIA - TURMA 2019.1
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Nível de Bolsa Concedida</p></td></tr><tr><td><p>Aldo Patrick Assumpção Correa</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Bárbara dos Santos Furtado</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Beatriz Kopke de Assis Dal-Cheri</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Caio Felipe de Araujo Ribas Cheohen</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Nathália dos Santos Faria</p></td><td><p>DCT-7A 100%</p></td></tr><tr><td><p>Thais Suelen Mello Lima</p></td><td><p>DCT-7A 100%</p></td></tr></table>
+| Alunos Selecionados | Nível de Bolsa Concedida |
+| --- | --- |
+| Aldo Patrick Assumpção Correa | DCT-7A 100% |
+| Bárbara dos Santos Furtado | DCT-7A 100% |
+| Beatriz Kopke de Assis Dal-Cheri | DCT-7A 100% |
+| Caio Felipe de Araujo Ribas Cheohen | DCT-7A 100% |
+| Nathália dos Santos Faria | DCT-7A 100% |
+| Thais Suelen Mello Lima | DCT-7A 100% |
 
 TABELA 2 - DOUTORADO EM BIOTECNOLOGIA - TURMA 2019.1
 
-<table><tr></tr><tr><td><p>Alunos Selecionados</p></td><td><p>Nível de Bolsa Concedida</p></td></tr><tr><td><p>Karen Cristine Costa Machado</p></td><td><p>DCT-5B 100%</p></td></tr><tr><td><p>Pâmella de Assunção Oliveira</p></td><td><p>DCT-5B 100%</p></td></tr></table>
+| Alunos Selecionados | Nível de Bolsa Concedida |
+| --- | --- |
+| Karen Cristine Costa Machado | DCT-5B 100% |
+| Pâmella de Assunção Oliveira | DCT-5B 100% |
 
 **Art. 2º** As bolsas terão duração inicial de 12 (doze) meses, a contar de 01/05/2019, admitindo-se renovação, de acordo com a disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades do curso.
 

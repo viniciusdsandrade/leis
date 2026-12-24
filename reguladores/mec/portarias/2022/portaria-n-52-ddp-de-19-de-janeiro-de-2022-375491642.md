@@ -27,6 +27,11 @@ Regime de Trabalho: 20 (vinte) horas semanais.
 
 Nº de Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Roberta Freitas Dias</p></td>      <td rowspan="1" colspan="1"><p>9,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Vanessa Brzoskowski dos Santos</p></td>      <td rowspan="1" colspan="1"><p>8,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Lucas de Araújo Barbosa</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Samira Teixeira Bezerra Palau</p></td>      <td rowspan="1" colspan="1"><p>8,53</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Roberta Freitas Dias | 9,83 |
+| 2º | Vanessa Brzoskowski dos Santos | 8,82 |
+| 3º | Alexandre Lucas de Araújo Barbosa | 8,80 |
+| 4º | Samira Teixeira Bezerra Palau | 8,53 |
 
 ELIETE WARQUEN BAHIA COSTA

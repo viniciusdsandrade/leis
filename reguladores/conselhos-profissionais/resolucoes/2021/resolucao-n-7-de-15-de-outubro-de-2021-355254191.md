@@ -25,7 +25,10 @@ CONSIDERANDO o decidido na 51ª Reunião Plenária, do XVIII Plenário do Consel
 
 **Art. 1º** - Aprovar a primeira Reformulação Orçamentária do Conselho Regional de Psicologia - 10ª Região, para o exercício de 2021, conforme o que segue:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.395.474,13</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.306.474,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital</p></td>      <td rowspan="1" colspan="1"><p>00,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa de Capital</p></td>      <td rowspan="1" colspan="1"><p>R$ 89.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.395.474,13</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.395.474,13</p></td>     </tr>    </tbody>   </table>
+| Receita Corrente | R$ 2.395.474,13 | Despesa Corrente | R$ 2.306.474,13 |
+| --- | --- | --- | --- |
+| Receita de Capital | 00,00 | Despesa de Capital | R$ 89.000,00 |
+| Receita Total | R$ 2.395.474,13 | Despesa Total | R$ 2.395.474,13 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

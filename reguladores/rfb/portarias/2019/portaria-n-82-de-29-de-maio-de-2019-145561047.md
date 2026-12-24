@@ -35,4 +35,8 @@ ANEXO ÚNICO
 
 PER/DCOMP transferido e compartilhado da DRF/Salvador/BA para a DRF/Vitória da Conquista/BA.
 
-<table><tr></tr><tr><td><p>26183.06807.300616.1.1.01-7406</p></td></tr><tr><td><p>15087.50205.221116.1.1.01-0002</p></td></tr><tr><td><p>23835.20832.171014.1.3.03-2690</p></td></tr></table>
+26183.06807.300616.1.1.01-7406
+
+15087.50205.221116.1.1.01-0002
+
+23835.20832.171014.1.3.03-2690

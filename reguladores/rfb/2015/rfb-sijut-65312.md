@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65312/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65312/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65312"
-sha256_texto: "1a601e6e0c760d62075182188d2864e6b3bb0da76336d027417c584a298d8a15"
+sha256_texto: "3c4f7e5fd87762eb65cb79d24ab53b33ac9817bb809ae42c68277352feb9a06f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 4, de 19 de junho de 2015
@@ -37,4 +37,7 @@ ANEXO ÚNICO
 
 ENQUADRAMENTO DE PRODUTO PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACI-DADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓ-DIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRA-MENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>97.368.310/0001-03</p>  		</td>  		<td>  			<p>OSCAR</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>R</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>97.368.310/0001-03</p>  		</td>  		<td>  			<p>OSCAR</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACI-DADE (mililitros) | CÓ-DIGO TIPI | ENQUADRA-MENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 97.368.310/0001-03 | OSCAR | De 671ml até 1000ml | 2208.90.00 | R |
+| 97.368.310/0001-03 | OSCAR | De 671ml até 1000ml | 2208.40.00 | M |

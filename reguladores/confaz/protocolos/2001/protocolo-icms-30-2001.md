@@ -31,7 +31,14 @@ Ao *caput* da cláusula segunda do Protocolo ICMS 22/01 , de 20 de julho de 2001
 
 "V - entre o Estado do Tocantins e o Estado de Goiás:
 
-<table><tr><td>               <p>      Postos Fiscais do Tocantins     </p>    </td>    <td>               <p>      Postos Fiscais de Goiás     </p>    </td>   </tr><tr><td>               <p>      Talismã     </p>    </td>    <td>               <p>      Everlan Soares     </p>    </td>   </tr><tr><td>               <p>      Duas Cabeceiras     </p>    </td>    <td>               <p>      Tataíra     </p>    </td>   </tr><tr><td>               <p>      Novo Planalto     </p>    </td>    <td>               <p>      Sem correspondente     </p>    </td>   </tr><tr><td>               <p>      Jaú     </p>    </td>    <td>               <p>      Sem correspondente     </p>    </td>   </tr><tr><td>               <p>      Bezerra I     </p>    </td>    <td>               <p>      Sem correspondente     </p>    </td>   </tr><tr><td>               <p>      Novo Alegre     </p>    </td>    <td>               <p>      Sem correspondente"     </p>    </td>   </tr></table>
+| Postos Fiscais do Tocantins | Postos Fiscais de Goiás |
+| --- | --- |
+| Talismã | Everlan Soares |
+| Duas Cabeceiras | Tataíra |
+| Novo Planalto | Sem correspondente |
+| Jaú | Sem correspondente |
+| Bezerra I | Sem correspondente |
+| Novo Alegre | Sem correspondente" |
 
 Cláusula segunda
 

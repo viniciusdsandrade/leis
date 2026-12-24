@@ -33,7 +33,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar no montante anual de R$ 1.846.228,80 (um milhão, oitocentos e quarenta e seis mil duzentos e vinte oito reais e oitenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Rio Grande do Sul, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>CNES</p></td><td><p>NOME FANTASIA</p></td><td><p>VALOR MENSAL</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>2248204</p></td><td><p>SANTA CASA DE CARIDADE DE SÃO GABRIEL</p></td><td><p>R$153.852,40</p></td><td><p>1.846.228,80</p></td></tr></table>
+| CNES | NOME FANTASIA | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- |
+| 2248204 | SANTA CASA DE CARIDADE DE SÃO GABRIEL | R$153.852,40 | 1.846.228,80 |
 
 **Art. 2º** O Fundo Nacional de Saúde adotará as medidas necessárias para a transferência, regular e automática, do montante estabelecido no art. 1º, ao Fundo Estadual de Saúde do Rio Grande do Sul, em parcelas mensais, mediante processo autorizativo encaminhado pela Secretaria de Atenção Especializada à Saúde.
 

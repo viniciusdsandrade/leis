@@ -39,7 +39,11 @@ TRANSPLANTE DE PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 06 RS 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: William Lorenzi, cirurgião torácico, CRM 31907 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Camila Greggianin, cirurgiã geral e torácica, CRM 38555 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 06 RS 08
+
+XXI - membro: William Lorenzi, cirurgião torácico, CRM 31907 - RS;
+
+XXII - membro: Camila Greggianin, cirurgiã geral e torácica, CRM 38555 - RS.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada pelo art. 8º da Portaria SAES/MS nº 1.073, de 28 de outubro de 2021, publicada no Diário Oficial da União nº 206, de 3 de novembro de 2021, seção 1, páginas 73 a 75, os membros a seguir:
 
@@ -47,7 +51,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 SP 24</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Felipe Lima Marujo, oftalmologista, CRM 169938 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Rodolfo Peres Nunes, oftalmologista, CRM 167974 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 SP 24
+
+X - membro: Felipe Lima Marujo, oftalmologista, CRM 169938 - SP;
+
+XI - membro: Rodolfo Peres Nunes, oftalmologista, CRM 167974 - SP.
 
 **Art. 3º** Ficam incluídos na equipe de transplante habilitada pelo art. 6º da Portaria SAES/MS nº 1.036, de 2 de setembro de 2019, publicada no Diário Oficial da União nº 175, de 10 de setembro de 2019, seção 1, páginas 52 e 53, os membros a seguir:
 
@@ -55,7 +63,11 @@ TRANSPLANTE DE FÍGADO: 24.07
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 15 SP 36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Adolfo Cezar Rodrigues Chang, cirurgião geral e do aparelho digestivo, CRM 164813 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Paola Sofia Espinoza Alvarez, cirurgiã do aparelho digestivo, CRM 233989 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 15 SP 36
+
+IX - membro: Adolfo Cezar Rodrigues Chang, cirurgião geral e do aparelho digestivo, CRM 164813 - SP;
+
+X - membro: Paola Sofia Espinoza Alvarez, cirurgiã do aparelho digestivo, CRM 233989 - SP.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 13 da Portaria SAES/MS nº 205, de 28 de junho de 2022, publicada no Diário Oficial da União nº 122, de 30 de junho de 2022, seção 1, páginas 138 a 141, o membro a seguir:
 
@@ -63,7 +75,9 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 08 SC 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Cesar Antonio de Quadros Martins, ortopedista e traumatologista, CRM 20789 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 08 SC 04
+
+VIII - membro: Cesar Antonio de Quadros Martins, ortopedista e traumatologista, CRM 20789 - SC.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo art. 8º da Portaria SAES/MS nº 35, de 21 de janeiro de 2022, publicada no Diário Oficial da União nº 20, de 28 de janeiro de 2022, seção 1, páginas 129 e 130, o membro a seguir:
 
@@ -71,7 +85,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 DF 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Pedro Bertino Moreira, oftalmologista, CRM 19885 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 DF 01
+
+V - membro: Pedro Bertino Moreira, oftalmologista, CRM 19885 - DF.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

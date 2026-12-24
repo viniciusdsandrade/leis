@@ -23,7 +23,9 @@ Informasobre alteração de local e endereço do Estado da Bahia para remessa do
 
 **Nº12 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** , no uso de suas atribuições que lhe são conferidas peloinciso IX, do art. 5º do Regimento desse Conselho e tendo em vista o dispostona cláusula décima-primeira do Convênio ICMS 54/02, de 28 de junho de 2002,torna público, em atendimento à solicitação da Secretaria da Fazenda do Estadoda Bahia, a alteração no local e endereço no Estado da Bahia para remessa dosrelatórios previstos de que trata esse Convênio:
 
-<table><tr><td>               UF      <p></p>            </td>   <td>               LOCAIS  E ENDEREÇOS      <p></p>            </td>  </tr><tr><td>               BA      <p></p>            </td>   <td>    <p>           Secretaria  da Fazenda do Estado da Bahia      </p><p></p>             <p>           Superintendência  de Administração Tributária - SAT      </p><p></p>             <p>           Coordenação  de Fiscalização de Petróleo e Combustíveis - COPEC      </p><p></p>             <p>           Gerência  de Fiscalização de Petróleo e Combustíveis - GEFIS      </p><p></p>             <p>           Av.  Juracy Magalhães Jr., nº 1.790, 1º andar, Rio Vermelho – Salvador – BA      </p><p></p>             <p>           CEP  41.920-060      </p><p></p>            </td>  </tr></table>
+| UF | LOCAIS E ENDEREÇOS |
+| --- | --- |
+| BA | Secretaria da Fazenda do Estado da Bahia<br>Superintendência de Administração Tributária - SAT<br>Coordenação de Fiscalização de Petróleo e Combustíveis - COPEC<br>Gerência de Fiscalização de Petróleo e Combustíveis - GEFIS<br>Av. Juracy Magalhães Jr., nº 1.790, 1º andar, Rio Vermelho – Salvador – BA<br>CEP 41.920-060 |
 
 Brasília (DF), 27 de setembro de 2006.
 

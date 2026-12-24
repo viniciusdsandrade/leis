@@ -37,4 +37,15 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>5203203</p></td>      <td rowspan="1" colspan="1"><p>Barro Alto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>2103000</p></td>      <td rowspan="1" colspan="1"><p>Caxias</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3138807</p></td>      <td rowspan="1" colspan="1"><p>Luz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3139508</p></td>      <td rowspan="1" colspan="1"><p>Manhumirim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3155801</p></td>      <td rowspan="1" colspan="1"><p>Rio Pomba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3162401</p></td>      <td rowspan="1" colspan="1"><p>São João da Ponte</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>3170404</p></td>      <td rowspan="1" colspan="1"><p>Unaí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>2202208</p></td>      <td rowspan="1" colspan="1"><p>Campo Maior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>3301009</p></td>      <td rowspan="1" colspan="1"><p>Campos dos Goytacazes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>1702109</p></td>      <td rowspan="1" colspan="1"><p>Araguaína</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| GO | 5203203 | Barro Alto |
+| MA | 2103000 | Caxias |
+| MG | 3138807 | Luz |
+| MG | 3139508 | Manhumirim |
+| MG | 3155801 | Rio Pomba |
+| MG | 3162401 | São João da Ponte |
+| MG | 3170404 | Unaí |
+| PI | 2202208 | Campo Maior |
+| RJ | 3301009 | Campos dos Goytacazes |
+| TO | 1702109 | Araguaína |

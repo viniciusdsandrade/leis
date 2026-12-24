@@ -27,7 +27,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado do Espírito San
 
 ## ANEXO II — ESPÍRITO SANTO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>ITEM</p></td><td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td><td rowspan="1" colspan="1"><p>CNPJ</p></td></tr><tr><td rowspan="1" colspan="1"><p>28</p></td><td rowspan="1" colspan="1"><p>KAFFEE EXPORTADORA E IMPORTADORA LTDA</p></td><td rowspan="1" colspan="1"><p>39.309.521/0001-60</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 28 | KAFFEE EXPORTADORA E IMPORTADORA LTDA | 39.309.521/0001-60 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

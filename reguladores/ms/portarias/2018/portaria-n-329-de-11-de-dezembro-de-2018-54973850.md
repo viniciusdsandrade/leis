@@ -27,4 +27,6 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>MARIA HELENA KLEIN DURAN</p></td><td><p>G10267-B</p></td><td><p>4300617</p></td><td><p>25000.078186/2014-47</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| MARIA HELENA KLEIN DURAN | G10267-B | 4300617 | 25000.078186/2014-47 |

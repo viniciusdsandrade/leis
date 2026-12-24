@@ -29,4 +29,9 @@ ANDRÉ PEPITONE DA NÓBREGA
 
 ## ANEXO I — Módulos das Regras de Comercialização
 
-<table><tr></tr><tr><td><p>Módulo</p></td><td><p>Vigência</p></td><td><p>Versão aprovada</p></td></tr><tr><td><p>Encargos</p></td><td><p>MAIO/2020</p></td><td><p>2020.4.0</p></td></tr><tr><td><p>Garantia Física</p></td><td><p>MAIO/2020</p></td><td><p>2020.4.0</p></td></tr><tr><td><p>Liquidação Financeira</p></td><td><p>MAIO/2020</p></td><td><p>2020.4.0</p></td></tr><tr><td><p>Penalidade de Energia</p></td><td><p>MAIO/2020</p></td><td><p>2020.4.0</p></td></tr></table>
+| Módulo | Vigência | Versão aprovada |
+| --- | --- | --- |
+| Encargos | MAIO/2020 | 2020.4.0 |
+| Garantia Física | MAIO/2020 | 2020.4.0 |
+| Liquidação Financeira | MAIO/2020 | 2020.4.0 |
+| Penalidade de Energia | MAIO/2020 | 2020.4.0 |

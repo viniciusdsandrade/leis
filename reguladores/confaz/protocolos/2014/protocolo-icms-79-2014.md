@@ -31,27 +31,43 @@ Altera o Protocolo ICMS 95/09, que dispõe sobre a substituição tributária na
 
 I – CHOCOLATES
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>"4</p> </td> <td> <p>1806.90</p> </td> <td> <p>Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo igual ou inferior a1 kg, excluídos os achocolatados em pó</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>1806.90</p> </td> <td> <p>Achocolatados em pó, em embalagens de conteúdo igual ou inferior a1 kg</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>1806.90</p> </td> <td> <p>Caixas de bombons contendo cacau, em embalagens de conteúdo igual ou inferior a 1 kg"</p> </td> </tr><tr><td> <p>"9</p> </td> <td> <p>1806.90</p> </td> <td> <p>Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau"</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "4 | 1806.90 | Chocolates e outras preparações alimentícias contendo cacau, em embalagens de conteúdo igual ou inferior a1 kg, excluídos os achocolatados em pó |
+| 5 | 1806.90 | Achocolatados em pó, em embalagens de conteúdo igual ou inferior a1 kg |
+| 6 | 1806.90 | Caixas de bombons contendo cacau, em embalagens de conteúdo igual ou inferior a 1 kg" |
+| "9 | 1806.90 | Bombons, balas, caramelos, confeitos, pastilhas e outros produtos de confeitaria, contendo cacau" |
 
 II - SUCOS e BEBIDAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>"7</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos"</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "7 | 2202.90.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos" |
 
 V - MOLHOS, TEMPEROS e CONDIMENTOS
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>"2</p> </td> <td> <p>2103.90.21 2103.90.91</p> </td> <td> <p>Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 3 gramas"</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "2 | 2103.90.21 2103.90.91 | Condimentos e temperos compostos, incluindo molho de pimenta e outros molhos, em embalagens imediatas de conteúdo inferior ou igual a 1 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 3 gramas" |
 
 VI - BARRAS DE CEREAIS
 
-<table><tbody><tr><td> <p> ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>"2</p> </td> <td> <p>1806.90</p> </td> <td> <p>Barra de cereais contendo cacau</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "2 | 1806.90 | Barra de cereais contendo cacau |
 
 VIII – ÓLEOS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>"3</p> </td> <td> <p>15.09</p> </td> <td> <p>Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros"</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "3 | 15.09 | Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo igual ou inferior a 15 mililitros" |
 
 XI – OUTROS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>"6</p> </td> <td> <p>09.02</p> <p>1211.90.90</p> <p>2106.90.90</p> </td> <td> <p>Chá, mesmo aromatizado"</p> </td> </tr><tr><td> <p>"9</p> </td> <td> <p>1701.1</p> <p>1701.99</p> </td> <td> <p>Açúcar, em embalagens de conteúdo inferior ou igual a 5 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino ao estado do Rio Grande do Sul)"</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| "6 | 09.02<br>1211.90.90<br>2106.90.90 | Chá, mesmo aromatizado" |
+| "9 | 1701.1<br>1701.99 | Açúcar, em embalagens de conteúdo inferior ou igual a 5 kg, exceto as embalagens contendo envelopes individualizados (sachês) de conteúdo igual ou inferior a 10 gramas (nas saídas com destino ao estado do Rio Grande do Sul)" |
 
 **Cláusula segunda** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir:
 

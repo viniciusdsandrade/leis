@@ -37,7 +37,15 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 41 10 PR 02</p></td></tr><tr><td><p>II - denominação: Irmandade da Santa Casa de Londrina</p></td></tr><tr><td><p>III - CNPJ: 78.614.971/0001-19</p></td></tr><tr><td><p>IV - CNES: 2580055</p></td></tr><tr><td><p>V - endereço: Av. Espírito Santo, nº 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.</p></td></tr></table>
+I - Nº do SNT: 2 41 10 PR 02
+
+II - denominação: Irmandade da Santa Casa de Londrina
+
+III - CNPJ: 78.614.971/0001-19
+
+IV - CNES: 2580055
+
+V - endereço: Av. Espírito Santo, nº 523, Bairro: Centro, Londrina/PR, CEP: 86.010-510.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de válvula cardíaca humana à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,29 @@ VÁLVULA CARDÍACA: 24.23
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 41 10 PR 08</p></td></tr><tr><td><p>II - responsável técnico: Gualter Sebastião Pinheiro Junior, cirurgião cardiovascular, CRM 13332;</p><p>III - membro: Arnaldo Akio Okino, cirurgião cardíaco, CRM</p></td></tr><tr><td><p>15159;</p><p>IV - membro: Kengo Baba, cirurgião cardíaco, CRM 7115;</p><p>V - membro: Luiz Takeshi Nagahashi, cirurgião cardíaco, CRM 25776;</p><p>VI - membro: Laercio Uemura, cardiologista, CRM 9807;</p></td></tr><tr><td><p>VII - membro: Ricardo Jose Rodrigues, cardiologista, CRM 11852;</p><p>VIII - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635;</p><p>IX - membro: Marcos Abel Lopes de Menezes,</p></td></tr><tr><td><p>anestesiologista CRM 11276;</p><p>X - membro: Cristiane Ikeda Bavoso, cardiologista, CRM 13351.</p></td></tr></table>
+I - Nº do SNT 1 41 10 PR 08
+
+II - responsável técnico: Gualter Sebastião Pinheiro Junior, cirurgião cardiovascular, CRM 13332;
+
+III - membro: Arnaldo Akio Okino, cirurgião cardíaco, CRM
+
+15159;
+
+IV - membro: Kengo Baba, cirurgião cardíaco, CRM 7115;
+
+V - membro: Luiz Takeshi Nagahashi, cirurgião cardíaco, CRM 25776;
+
+VI - membro: Laercio Uemura, cardiologista, CRM 9807;
+
+VII - membro: Ricardo Jose Rodrigues, cardiologista, CRM 11852;
+
+VIII - membro: Luciano da Fonseca Pinto, anestesiologista, CRM 21635;
+
+IX - membro: Marcos Abel Lopes de Menezes,
+
+anestesiologista CRM 11276;
+
+X - membro: Cristiane Ikeda Bavoso, cardiologista, CRM 13351.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

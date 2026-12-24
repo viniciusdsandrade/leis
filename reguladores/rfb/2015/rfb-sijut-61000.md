@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61000/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61000/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61000"
-sha256_texto: "8f227a31d8a781eb885e4c5b3e4f098a123a76cc6a3a0212c356dd03fa60c2b0"
+sha256_texto: "5efa9b18b4791d593bba961fd5e31b2ad27f957beff3fa2979a231fa51edbded"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 32, de 9 de fevereiro de 2015
@@ -31,7 +31,12 @@ DATA INÍCIO VIGÊNCIA: 03/12/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  			<col>  			<col>  			<tr>  				<td>  					<p>NOME   					</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MARINA KHAMITSEVICH   					</p>  				</td>  				<td>  					<p>063.043.737-83</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MARIO BERTOLOTTI</p>  				</td>  				<td>  					<p>060.396.047-27</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>VLADIMIR SOSNIN   					</p>  				</td>  				<td>  					<p>063.044.047-60</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>TOM MEYER</p>  				</td>  				<td>  					<p>063.044.117-07</p>  				</td>  			</tr>  		</table>
+| NOME | CPF |
+| --- | --- |
+| MARINA KHAMITSEVICH | 063.043.737-83 |
+| MARIO BERTOLOTTI | 060.396.047-27 |
+| VLADIMIR SOSNIN | 063.044.047-60 |
+| TOM MEYER | 063.044.117-07 |
 
 **Art. 2º** - O aludido benefício será aplicado à matriz e a todos os seus estabelecimentos.
 

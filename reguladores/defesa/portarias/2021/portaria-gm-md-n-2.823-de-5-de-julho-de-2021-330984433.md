@@ -25,7 +25,11 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 33ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>INTELBRAS S.A. INDUSTRIA DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA</p></td>      <td rowspan="1" colspan="1"><p>82.901.000/0001-27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL</p></td>      <td rowspan="1" colspan="1"><p>03.774.688/0033-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>RADIANTE ENGENHARIA DE TELECOMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>82.446.394/0001-70</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ |
+| --- | --- | --- |
+| 1. | INTELBRAS S.A. INDUSTRIA DE TELECOMUNICAÇÃO ELETRÔNICA BRASILEIRA | 82.901.000/0001-27 |
+| 2. | SERVIÇO NACIONAL DE APRENDIZAGEM INDUSTRIAL | 03.774.688/0033-32 |
+| 3. | RADIANTE ENGENHARIA DE TELECOMUNICAÇÕES LTDA | 82.446.394/0001-70 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

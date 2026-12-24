@@ -23,7 +23,16 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material científico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Scott Reid Saleska</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joost Lambertus Maria Van Haren</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laura Kelsey Meredith</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aaron Sparks Bugaj</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Kai Kruse Staats</p></td>      <td rowspan="1" colspan="1"><p>Americana</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Laëtitia Magali Bréchet</p></td>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natalia Restrepo-Coupe</p></td>      <td rowspan="1" colspan="1"><p>Colômbia</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jhon del Aguila Pasquel</p></td>      <td rowspan="1" colspan="1"><p>Peru</p></td>      <td rowspan="1" colspan="1"><p>University of Arizona</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Scott Reid Saleska | Americana | University of Arizona |
+| Joost Lambertus Maria Van Haren | Americana | University of Arizona |
+| Laura Kelsey Meredith | Americana | University of Arizona |
+| Aaron Sparks Bugaj | Americana | University of Arizona |
+| Kai Kruse Staats | Americana | University of Arizona |
+| Laëtitia Magali Bréchet | França | University of Arizona |
+| Natalia Restrepo-Coupe | Colômbia | University of Arizona |
+| Jhon del Aguila Pasquel | Peru | University of Arizona |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para as localidades do município de Santarém (2° 26' 22''/ 54° 41' 55''), do município de Belterra (2° 26' 22'' / 54° 41' 55'') e do município de Aveiro (3° 36' 39''/ 55° 19' 13''), no estado do Pará.
 

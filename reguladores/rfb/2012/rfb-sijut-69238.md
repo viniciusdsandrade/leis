@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69238/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69238/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69238"
-sha256_texto: "e1481a4e7533421cb8b87dcadefb8a727e221a2aba77f5970e4ffd5ee2831921"
+sha256_texto: "9a216ef702f136a63560c2a0f9cb3b15a17b62235acc531ccf2a016c46d616fe"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/CXL nº 40, de 26 de junho de 2012
@@ -27,7 +27,10 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS , tendo em vista a 
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>89.354.005/0001-26  				  				</p>  			</td>  			<td>  				<p>CONCORD  				MÓVEIS E DECORAÇÕES LTDA   				</p>  			</td>  			<td>  				<p>11020.722.050/2012-71  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>89.993.067/0001-88  				  				</p>  			</td>  			<td>  				<p>SULMIX-NUTRIENTES  				AGROPECUÁRIOS LTDA   				</p>  			</td>  			<td>  				<p>11020.722.082/2012-77  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 89.354.005/0001-26 | CONCORD MÓVEIS E DECORAÇÕES LTDA | 11020.722.050/2012-71 |
+| 89.993.067/0001-88 | SULMIX-NUTRIENTES AGROPECUÁRIOS LTDA | 11020.722.082/2012-77 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

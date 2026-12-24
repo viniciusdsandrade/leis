@@ -35,12 +35,22 @@ MARCELO TERRA CAMARGO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p><strong>106763</strong></p></td><td><p>Daniel Carranza</p></td><td><p>Realize Des Humano e Org. SS LTDA- ME</p></td><td><p>Edição e publicação de um livro de arte, em edição bilíngüe (português-inglês), que abordará mais de 140 obras do artista plástico.</p></td><td><p>171.490,00</p></td></tr><tr><td><p><strong>129624</strong></p></td><td><p>ARTPAM 2013; Mostra, exposições e oficinas</p></td><td><p>Villa Cultura: Projetos e Eventos LTDA - ME</p></td><td><p>Ampliação das atividades culturais do ateliê e galeria do artista plástico Fernando Pacheco através uma Mostra Multiartística.</p></td><td><p>200.000,00</p></td></tr><tr><td><p><strong>126983</strong></p></td><td><p>Turnê Shrek - O Musical.</p></td><td><p>Kabuki Produções Artísticas Ltda</p></td><td><p>O projeto tem como objetivo promover a turnê do espetáculo com previsão de temporada em 05 capitais brasileiras.</p></td><td><p>5.360.000,00</p></td></tr><tr><td><p><strong>1010427</strong></p></td><td><p>Dia da Família</p></td><td><p>Alcateia Serv. Cinemat. LTDA - ME</p></td><td><p>Criar um espaço de integração entre pais e filhos abordando um tema específico e utilizando diferentes suportes.</p></td><td><p>126.158,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| **106763** | Daniel Carranza | Realize Des Humano e Org. SS LTDA- ME | Edição e publicação de um livro de arte, em edição bilíngüe (português-inglês), que abordará mais de 140 obras do artista plástico. | 171.490,00 |
+| **129624** | ARTPAM 2013; Mostra, exposições e oficinas | Villa Cultura: Projetos e Eventos LTDA - ME | Ampliação das atividades culturais do ateliê e galeria do artista plástico Fernando Pacheco através uma Mostra Multiartística. | 200.000,00 |
+| **126983** | Turnê Shrek - O Musical. | Kabuki Produções Artísticas Ltda | O projeto tem como objetivo promover a turnê do espetáculo com previsão de temporada em 05 capitais brasileiras. | 5.360.000,00 |
+| **1010427** | Dia da Família | Alcateia Serv. Cinemat. LTDA - ME | Criar um espaço de integração entre pais e filhos abordando um tema específico e utilizando diferentes suportes. | 126.158,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>130525</p></td><td><p>19º Rio International Cello Encounter</p></td><td><p>Associação Musical Rio Cello Ensemble</p></td><td><p>40 apresentações durante 2 semanas, usando a música, e o violoncelo como principal instrumento. e workshops.</p></td><td><p>200.000,00</p></td></tr><tr><td><p>119398</p></td><td><p>Temporada Galeria Marilia Razuk 2012</p></td><td><p>Marília Chede Razuk</p></td><td><p>Produzir, montar e abrir gratuitamente ao público 7 exposições individuais, de artistas contemporâneo, na sede da Galeria Marilia Razuk .</p></td><td><p>150.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 130525 | 19º Rio International Cello Encounter | Associação Musical Rio Cello Ensemble | 40 apresentações durante 2 semanas, usando a música, e o violoncelo como principal instrumento. e workshops. | 200.000,00 |
+| 119398 | Temporada Galeria Marilia Razuk 2012 | Marília Chede Razuk | Produzir, montar e abrir gratuitamente ao público 7 exposições individuais, de artistas contemporâneo, na sede da Galeria Marilia Razuk . | 150.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>1112653</p></td><td><p>10º Salão do Livro do Piauí - SALIPI</p></td><td><p>Fundação Quixote</p></td><td><p>Realização de atividades literárias, artísticas e culturais diversas</p></td><td><p>76.500,00</p></td><td><p>116.794,90</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 1112653 | 10º Salão do Livro do Piauí - SALIPI | Fundação Quixote | Realização de atividades literárias, artísticas e culturais diversas | 76.500,00 | 116.794,90 |

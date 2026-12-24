@@ -23,7 +23,20 @@ Considerando o §1º do artigo 15, do capitulo V - Adesão a Remeq-I do seu Regi
 
 **Art. 1º** Tornar público quais são as Organizações Afiliadas à Rede de Metrologia Química do Inmetro (Remeq-I).
 
-<table><tr></tr><tr><td><p>1</p></td><td><p>Hoff &amp; Brait Ltda</p></td></tr><tr><td><p>2</p></td><td><p>CBO-COM. DE PRODUTOS BROMATOLÓGICOS E ANÁLISES TÉCNICAS LTDA-EPP</p></td></tr><tr><td><p>3</p></td><td><p>Exactus Metrologia e Qualidade</p></td></tr><tr><td><p>4</p></td><td><p>Tecnoiso Tecnologia e Soluções Industriais</p></td></tr><tr><td><p>5</p></td><td><p>Rede Metrológica do Estado de São Paulo</p></td></tr><tr><td><p>6</p></td><td><p>Laboratório Nacional de Metrologia das Radiações Ionizantes</p></td></tr><tr><td><p>7</p></td><td><p>Almont do Brasil</p></td></tr><tr><td><p>8</p></td><td><p>White Martins Gases Industriais Ltda</p></td></tr><tr><td><p>9</p></td><td><p>Eurofins Innolab</p></td></tr><tr><td><p>10</p></td><td><p>Programa Nacional de Controle de Qualidade - PNCQ</p></td></tr><tr><td><p>11</p></td><td><p>Laboratório Federal de Defesa Agropecuária - LFDA - GO</p></td></tr><tr><td><p>12</p></td><td><p>Laboratório Federal de Defesa Agropecuária - LFDA - PA</p></td></tr><tr><td><p>13</p></td><td><p>Laboratório Federal de Defesa Agropecuária - LFDA - PE</p></td></tr></table>
+| 1 | Hoff &amp; Brait Ltda |
+| --- | --- |
+| 2 | CBO-COM. DE PRODUTOS BROMATOLÓGICOS E ANÁLISES TÉCNICAS LTDA-EPP |
+| 3 | Exactus Metrologia e Qualidade |
+| 4 | Tecnoiso Tecnologia e Soluções Industriais |
+| 5 | Rede Metrológica do Estado de São Paulo |
+| 6 | Laboratório Nacional de Metrologia das Radiações Ionizantes |
+| 7 | Almont do Brasil |
+| 8 | White Martins Gases Industriais Ltda |
+| 9 | Eurofins Innolab |
+| 10 | Programa Nacional de Controle de Qualidade - PNCQ |
+| 11 | Laboratório Federal de Defesa Agropecuária - LFDA - GO |
+| 12 | Laboratório Federal de Defesa Agropecuária - LFDA - PA |
+| 13 | Laboratório Federal de Defesa Agropecuária - LFDA - PE |
 
 **Art. 2º** Termo de Adesão é válido por 5 (cinco) anos, renovado automaticamente desde que não haja manifestação contrária de uma das partes.
 

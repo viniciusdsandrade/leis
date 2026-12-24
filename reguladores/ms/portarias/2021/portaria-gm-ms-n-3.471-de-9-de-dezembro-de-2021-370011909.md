@@ -45,4 +45,9 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>500270</p></td>      <td rowspan="1" colspan="1"><p>CAMPO GRANDE</p></td>      <td rowspan="1" colspan="1"><p>FALCÃO DIAGNÓSTICOS</p></td>      <td rowspan="1" colspan="1"><p>7781318</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>135897</p></td>      <td rowspan="1" colspan="1"><p>TIPO I</p></td>      <td rowspan="1" colspan="1"><p>32.02 - LABORATORIO DE EXAMES CITOPATOLÓGICOS DO COLO DE UTERO - TIPO I</p></td>      <td rowspan="1" colspan="1"><p>215.550,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>215.550,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>GESTÃO</td><td>Nº PROPOSTA SAIPS</td><td>TIPO</td><td>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</td><td>VALOR ANUAL</td></tr>
+<tr><td>MS</td><td>500270</td><td>CAMPO GRANDE</td><td>FALCÃO DIAGNÓSTICOS</td><td>7781318</td><td>MUNICIPAL</td><td>135897</td><td>TIPO I</td><td>32.02 - LABORATORIO DE EXAMES CITOPATOLÓGICOS DO COLO DE UTERO - TIPO I</td><td>215.550,00</td></tr>
+<tr><td colspan="9">TOTAL</td><td>215.550,00</td></tr>
+</table>

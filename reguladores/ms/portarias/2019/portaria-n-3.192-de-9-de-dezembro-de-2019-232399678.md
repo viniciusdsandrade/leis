@@ -49,4 +49,6 @@ JOAO GABBARDO DOS REIS
 
 MUNICÍPIO HABILITADO
 
-<table><tr></tr><tr><td><p>Nº da Proposta</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Equipe</p></td><td><p>Valor</p></td></tr><tr><td><p>102697</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>500270</p></td><td><p>5456185</p></td><td><p>Municipal</p></td><td><p>49</p></td><td><p>R$ 66.000,00</p></td></tr></table>
+| Nº da Proposta | UF | Município | IBGE | CNES | Gestão | Equipe | Valor |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 102697 | MS | CAMPO GRANDE | 500270 | 5456185 | Municipal | 49 | R$ 66.000,00 |

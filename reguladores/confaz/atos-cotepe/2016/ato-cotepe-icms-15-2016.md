@@ -29,7 +29,9 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária** - **CO
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>EMPRESA</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>C.N.P.J.</p> </td> <td> <p>COR DOS ”PALETES” E “CONTENTORES”</p> </td> <td> <p>MARCA DISTINTIVA</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Frota Verde Aluguel de Conteineres S/A</p> </td> <td> <p>Rua da Quitanda, nº 30, sala 602, Centro, Rio de Janeiro</p> <p>CEP: 20011-030</p> </td> <td> <p>79.765.511</p> </td> <td> <p>15.238.440/0001-59</p> </td> <td> <p>verde ou metálica prateada</p> </td> <td> <p>FROTA VERDE</p> </td> </tr></tbody></table>
+|  | EMPRESA | ENDEREÇO | INSCRIÇÃO ESTADUAL | C.N.P.J. | COR DOS ”PALETES” E “CONTENTORES” | MARCA DISTINTIVA |
+| --- | --- | --- | --- | --- | --- | --- |
+| 16 | Frota Verde Aluguel de Conteineres S/A | Rua da Quitanda, nº 30, sala 602, Centro, Rio de Janeiro<br>CEP: 20011-030 | 79.765.511 | 15.238.440/0001-59 | verde ou metálica prateada | FROTA VERDE |
 
 ”.
 
@@ -49,7 +51,9 @@ No artigo 1º do Ato COTEPE/ICMS 15/16, de 29 de julho de 2016, publicado no DOU
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>EMPRESA</p> </td> <td> <p>ENDEREÇO...</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Frota Verde Aluguel de Conteineres S/A</p> </td> <td> <p>...</p> </td> </tr></tbody></table>
+|  | EMPRESA | ENDEREÇO... |
+| --- | --- | --- |
+| 15 | Frota Verde Aluguel de Conteineres S/A | ... |
 
 ...”,
 
@@ -57,7 +61,9 @@ No artigo 1º do Ato COTEPE/ICMS 15/16, de 29 de julho de 2016, publicado no DOU
 
 “**ANEXO ÚNICO**
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p>EMPRESA</p> </td> <td> <p>ENDEREÇO...</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Frota Verde Aluguel de Conteineres S/A</p> </td> <td> <p>...</p> </td> </tr></tbody></table>
+|  | EMPRESA | ENDEREÇO... |
+| --- | --- | --- |
+| 16 | Frota Verde Aluguel de Conteineres S/A | ... |
 
 ...”.
 

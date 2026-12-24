@@ -409,7 +409,7 @@ ALEXANDRE SANTINI
 
 ## ANEXO 1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Termo de Ciência e Responsabilidade (TCR)</p></td>     </tr>    </tbody>   </table>
+Termo de Ciência e Responsabilidade (TCR)
 
 Em: \_ \_ \_/\_ \_ \_/\_ \_ \_
 
@@ -433,7 +433,7 @@ NOME E MATRÍCULA DO SERVIDOR
 
 ## ANEXO 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano de Entregas da Unidade de Execução</p></td>     </tr>    </tbody>   </table>
+Plano de Entregas da Unidade de Execução
 
 Em: \_ \_ \_/\_ \_ \_/\_ \_ \_
 
@@ -443,7 +443,12 @@ Data de início:
 
 Data de término:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ENTREGAS</p></td>      <td rowspan="1" colspan="1"><p>METAS</p></td>      <td rowspan="1" colspan="1"><p>PRAZOS</p></td>      <td rowspan="1" colspan="1"><p>DEMANDANTES</p></td>      <td rowspan="1" colspan="1"><p>DESTINATÁRIOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E1</p></td>      <td rowspan="1" colspan="1"><p>M1</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E2</p></td>      <td rowspan="1" colspan="1"><p>M2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E3</p></td>      <td rowspan="1" colspan="1"><p>M3</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EN...</p></td>      <td rowspan="1" colspan="1"><p>MN...</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| ENTREGAS | METAS | PRAZOS | DEMANDANTES | DESTINATÁRIOS |
+| --- | --- | --- | --- | --- |
+| E1 | M1 |  |  |  |
+| E2 | M2 |  |  |  |
+| E3 | M3 |  |  |  |
+| EN... | MN... |  |  |  |
 
 \- - - - - - - - - - - - - - - - - - - - - - - - - -
 
@@ -455,7 +460,7 @@ Assinatura do nível hierárquico superior ao da chefia de execução /NOME E MA
 
 ## ANEXO 3
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Plano de Trabalho do Participante</p></td>     </tr>    </tbody>   </table>
+Plano de Trabalho do Participante
 
 Em: \_ \_ \_/\_ \_ \_/\_ \_ \_
 
@@ -465,7 +470,8 @@ Data de início: \_ \_ /\_ \_ /\_ \_ Data de término: \_ \_ /\_ \_ /\_ \_
 
 Distribuição da carga horária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>% de entregas da própria unidade</p></td>      <td rowspan="1" colspan="1"><p>% de entregas não vinculados diretamente a entregas da própria unidade, mas necessários ao adequado funcionamento administrativo ou à gestão de equipes e entregas</p></td>      <td rowspan="1" colspan="1"><p>% de entregas vinculadas a entregas de outras unidades, órgãos ou entidades diversos</p></td>     </tr>    </tbody>   </table>
+| % de entregas da própria unidade | % de entregas não vinculados diretamente a entregas da própria unidade, mas necessários ao adequado funcionamento administrativo ou à gestão de equipes e entregas | % de entregas vinculadas a entregas de outras unidades, órgãos ou entidades diversos |
+| --- | --- | --- |
 
 Descrição dos trabalhos distribuídos e formas de mensuração:
 
@@ -523,7 +529,7 @@ NOME E MATRÍCULA DO SERVIDOR
 
 ## ANEXO 4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Relatório de Execução e Monitoramento do Plano de Trabalho do Participante</p></td>     </tr>    </tbody>   </table>
+Relatório de Execução e Monitoramento do Plano de Trabalho do Participante
 
 Em: \_ \_ \_/\_ \_ \_/\_ \_ \_
 
@@ -563,7 +569,7 @@ NOME E MATRÍCULA DO SERVIDOR
 
 ## ANEXO 5
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação da Execução e Monitoramento do Plano de Trabalho do Participante</p></td>     </tr>    </tbody>   </table>
+Avaliação da Execução e Monitoramento do Plano de Trabalho do Participante
 
 Em: \_ \_ \_/\_ \_ \_/\_ \_ \_
 
@@ -603,7 +609,7 @@ NOME E MATRÍCULA DO SERVIDOR
 
 ## ANEXO 6
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliação do Plano de Entregas da Unidade de Execução</p></td>     </tr>    </tbody>   </table>
+Avaliação do Plano de Entregas da Unidade de Execução
 
 Em: \_ \_ \_/\_ \_ \_/\_ \_ \_
 

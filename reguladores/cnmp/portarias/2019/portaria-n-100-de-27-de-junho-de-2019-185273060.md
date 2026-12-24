@@ -31,4 +31,14 @@ CALENDÁRIO DE SESSÕES
 
 2º SEMESTRE - 2019
 
-<table><tr></tr><tr><td><p>DATA</p></td><td><p>EVENTO</p></td><td><p>INÍCIO</p></td></tr><tr><td><p>13/08/2019</p></td><td><p>11ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>27/08/2019</p></td><td><p>12ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>10/09/2019</p></td><td><p>13ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>24/09/2019</p></td><td><p>14ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>08/10/2019</p></td><td><p>15ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>22/10/2019</p></td><td><p>16ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>12/11/2019</p></td><td><p>17ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>26/11/2019</p></td><td><p>18ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr><tr><td><p>10/12/2019</p></td><td><p>19ª Sessão Ordinária</p></td><td><p>9 horas</p></td></tr></table>
+| DATA | EVENTO | INÍCIO |
+| --- | --- | --- |
+| 13/08/2019 | 11ª Sessão Ordinária | 9 horas |
+| 27/08/2019 | 12ª Sessão Ordinária | 9 horas |
+| 10/09/2019 | 13ª Sessão Ordinária | 9 horas |
+| 24/09/2019 | 14ª Sessão Ordinária | 9 horas |
+| 08/10/2019 | 15ª Sessão Ordinária | 9 horas |
+| 22/10/2019 | 16ª Sessão Ordinária | 9 horas |
+| 12/11/2019 | 17ª Sessão Ordinária | 9 horas |
+| 26/11/2019 | 18ª Sessão Ordinária | 9 horas |
+| 10/12/2019 | 19ª Sessão Ordinária | 9 horas |

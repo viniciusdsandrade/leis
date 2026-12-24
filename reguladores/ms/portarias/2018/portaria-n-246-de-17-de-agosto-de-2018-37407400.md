@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.117662/2018-86</p></td><td><p>ANDRES SIMON DIAZ</p></td><td><p>1300889</p></td><td><p>AM</p></td><td><p>URUCURITUBA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.117662/2018-86 | ANDRES SIMON DIAZ | 1300889 | AM | URUCURITUBA |

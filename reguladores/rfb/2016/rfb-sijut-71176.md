@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71176/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71176"
-sha256_texto: "b059e3f828f5e231227c0b0ed5894dff464c2ea4ff290c22fc89030afa72c7df"
+sha256_texto: "86b1aa0ac9c5bcfe7616140b962c4e50f64732acf6966628c06b71b570fe43a1"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 2, de 21 de janeiro de 2016
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 1\. INCLUIR no Registro de Despachantes Aduaneiros a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vagner  			da Silva Alves</p>  		</td>  		<td>  			<p>017.349.820-55</p>  		</td>  		<td>  			<p>11050.721968/2015-99</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Vagner da Silva Alves | 017.349.820-55 | 11050.721968/2015-99 |
 
 2\. CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.03.728</p>  		</td>  		<td>  			<p>Vagner  			da Silva Alves</p>  		</td>  		<td>  			<p>017.349.820-55</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.03.728 | Vagner da Silva Alves | 017.349.820-55 |
 
 CARLOS FREDERICO S. DE MIRANDA
 

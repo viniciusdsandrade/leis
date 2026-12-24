@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51753/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51753/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51753"
-sha256_texto: "15a8014383b2243e81e500eacf1b97c6d22c13d0c6d4d0ab95722b5b702d6e67"
+sha256_texto: "c78670cc30c1157d3829ffbb350c5e880334bdee080d923f69d70c7809c25bdc"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MGA nº 2, de 15 de abril de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARINGÁ/PR, tendo em vista a compet�
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis alternados, relativamente às parcelas mensais do REFIS ou a impostos, contribuições ou exações de competência da Secretaria da Receita Federal do Brasil – as pessoas jurídicas relacionadas no quadro abaixo, conforme os fatos relatados nos processos administrativos respectivos:
 
-<table>   <tr>    <td>    <p>Razão Social</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>COADIS - COMERCIAL    AGRODINAMICA INSUMOS E SERVICOS LTDA- ME</p>    </td>    <td>    <p>84.893.064/0001-59</p>    </td>    <td>    <p>10950.721.969/2014-46</p>    </td>   </tr>   <tr>    <td>    <p>COMERCIO DE TECIDOS CLOTARIO    PORTUGAL LTDA. - ME</p>    </td>    <td>    <p>78.755.006/0001-66</p>    </td>    <td>    <p>10950.721.970/2014-71</p>    </td>   </tr>  </table>
+| Razão Social | CNPJ | Processo |
+| --- | --- | --- |
+| COADIS - COMERCIAL AGRODINAMICA INSUMOS E SERVICOS LTDA- ME | 84.893.064/0001-59 | 10950.721.969/2014-46 |
+| COMERCIO DE TECIDOS CLOTARIO PORTUGAL LTDA. - ME | 78.755.006/0001-66 | 10950.721.970/2014-71 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

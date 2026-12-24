@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42951/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42951/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42951"
-sha256_texto: "5c9b1ff097d8718e8dac457e282f860cafc25c866662a97b6827095b29f3b326"
+sha256_texto: "614c2e705380415fb4af9af733d8a6b13f7efaaa2dce05ff4a1a59bf44540f3d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 160, de 10 de junho de 2013
@@ -25,6 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA - PR, no uso da atribuição
 
 Artigo único. Canceladas as inscrições no Cadastro de Pessoa Física (CPF) abaixo identificadas, tendo em vista a constatação de multiplicidade de inscrição, conforme apurado nos respectivos processos administrativos fiscais.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>FABIANO DA SILVA </p>    </td>    <td>    <p>008.435.229-92 </p>    </td>    <td>    <p>11089.720017/2013-01 </p>    </td>   </tr>   <tr>    <td>    <p>FABIANO DA SILVA </p>    </td>    <td>    <p>016.342.319-96 </p>    </td>    <td>    <p>11089.720017/2013-01 </p>    </td>   </tr>   <tr>    <td>    <p>FABIANO DA SILVA </p>    </td>    <td>    <p>227.507.348-51 </p>    </td>    <td>    <p>11089.720017/2013-01 </p>    </td>   </tr>   <tr>    <td>    <p>ULISSIS BASSANI </p>    </td>    <td>    <p>043.155.317-31 </p>    </td>    <td>    <p>11089.720023/2013-51 </p>    </td>   </tr>   <tr>    <td>    <p>CARLOS AZEVEDO </p>    </td>    <td>    <p>025.044.219-15 </p>    </td>    <td>    <p>11089.720024/2013-03 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CPF | PROCESSO |
+| --- | --- | --- |
+| FABIANO DA SILVA | 008.435.229-92 | 11089.720017/2013-01 |
+| FABIANO DA SILVA | 016.342.319-96 | 11089.720017/2013-01 |
+| FABIANO DA SILVA | 227.507.348-51 | 11089.720017/2013-01 |
+| ULISSIS BASSANI | 043.155.317-31 | 11089.720023/2013-51 |
+| CARLOS AZEVEDO | 025.044.219-15 | 11089.720024/2013-03 |
 
 ARTHUR CEZAR ROCHA CAZELLA

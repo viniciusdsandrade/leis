@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72396/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72396/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72396"
-sha256_texto: "28e1936c220f91566985ceca60b503c738943dc42e5f40ea082d09dd8678557b"
+sha256_texto: "b0b08bb1199dc6e8d90bbc11e539bec1b8acd704668b730bd48de8c7e9a0be57"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 15, de 18 de março de 2016
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JUNDIAÍ, no uso das atribuições qu
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo  			nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SILVIA  			CRISTINA MORENA SILVA</p>  		</td>  		<td>  			<p>146.099.498-14</p>  		</td>  		<td>  			<p>10314.728401/2015-32</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo nº |
+| --- | --- | --- |
+| SILVIA CRISTINA MORENA SILVA | 146.099.498-14 | 10314.728401/2015-32 |
 
 2\. Este ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

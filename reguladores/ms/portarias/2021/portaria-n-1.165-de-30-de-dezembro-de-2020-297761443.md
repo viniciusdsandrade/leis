@@ -37,7 +37,9 @@ RIM: 24.08
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 02 RS 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Luciana do Amaral Leonardelli, nefrologista, CRM 16356 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 02 RS 14
+
+II - membro: Luciana do Amaral Leonardelli, nefrologista, CRM 16356 - RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

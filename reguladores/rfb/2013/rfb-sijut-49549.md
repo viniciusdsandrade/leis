@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49549/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49549/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49549"
-sha256_texto: "d61ac73ce6fe93a201574e07e36cd4ec5a452db4aea1b89efbb89c96cf55c5af"
+sha256_texto: "40239686b58413b2befce542642dfadee1f38c2b6ef86059fc5d24590dd72bf2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 156, de 26 de dezembro de 2013
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - Tornar Inaptas as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1183, em virtude de encontrarem-se omissas de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>   <tr>    <td>    <p>PROCESSO ADMINISTRATIVO N° </p>    </td>    <td>    <p>INSCRIÇÃO CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>18470.730973/2013-29 </p>    </td>    <td>    <p>00.899.774/0001-04 </p>    </td>    <td>    <p>PANIFICAÇÃO FLOR DA JAQUEIRA    LTDA. </p>    </td>   </tr>   <tr>    <td>    <p>12448.726869/2013-31 </p>    </td>    <td>    <p>01.388.943/0001-04 </p>    </td>    <td>    <p>ICE WATER COMÉRCIO E    SERVIÇOS LTDA. </p>    </td>   </tr>  </table>
+| PROCESSO ADMINISTRATIVO N° | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 18470.730973/2013-29 | 00.899.774/0001-04 | PANIFICAÇÃO FLOR DA JAQUEIRA LTDA. |
+| 12448.726869/2013-31 | 01.388.943/0001-04 | ICE WATER COMÉRCIO E SERVIÇOS LTDA. |
 
 **Art. 2º** - Este Ato Declaratório Executivo entrará em vigor na data de sua publicação.
 

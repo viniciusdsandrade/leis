@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41440/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41440/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41440"
-sha256_texto: "b194578a74a95d56b19fadcf91956eedf284c76088fe14c3c7050663ccacdeb7"
+sha256_texto: "4b30e03600486c20bc85424c5a8c29258520345b7f1c88c7ec686af7c262d728"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 5, de 26 de abril de 2013
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>Nilton dos Santos Marques  Junior</p>    </td>    <td>    <p>020.288.610-70</p>    </td>    <td>    <p>11050.720.503/2013-59</p>    </td>   </tr>   <tr>    <td>    <p>Walber    dos Santos Mauente</p>    </td>    <td>    <p>030.914.590-20</p>    </td>    <td>    <p>11050.720.438/2013-61</p>    </td>   </tr>   <tr>    <td>    <p>Patricia    Neves Marcelli</p>    </td>    <td>    <p>616.056.200-25</p>    </td>    <td>    <p>11050.721.290/2012-00</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Nilton dos Santos Marques Junior | 020.288.610-70 | 11050.720.503/2013-59 |
+| Walber dos Santos Mauente | 030.914.590-20 | 11050.720.438/2013-61 |
+| Patricia Neves Marcelli | 616.056.200-25 | 11050.721.290/2012-00 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

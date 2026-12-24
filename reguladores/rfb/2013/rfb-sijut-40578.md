@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40578/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40578/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40578"
-sha256_texto: "25ca74379066faea90d1ba47aa2ffe6bef817ff48e168cb821566319651b83c5"
+sha256_texto: "83c4ba8cf6391bd352f2cbefc75e1c6c127608d7a555d2d4c9320a2467762a21"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 7, de 27 de março de 2013
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Cancelar no Registro de Despachantes Aduaneiros, A PEDIDO, a seguinte inscrição:
 
-<table>   <tr>    <td>    INSCRIÇÃO    </td>    <td>                   NOME    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>7D/01.724</p>    </td>    <td>    <p>DEO ROZINDO DA SILVA FILHO</p>    </td>    <td>    <p>098.809.677-39</p>    </td>    <td>    <p>12466.721171/2013-19</p>    </td>   </tr>  </table>
+| INSCRIÇÃO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7D/01.724 | DEO ROZINDO DA SILVA FILHO | 098.809.677-39 | 12466.721171/2013-19 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

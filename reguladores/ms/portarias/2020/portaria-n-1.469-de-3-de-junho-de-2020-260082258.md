@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ESTABELECIMENTO</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>TIPO</p> 			</td> 			<td> 			<p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p> 			</td> 			<td> 			<p>Nº DE LEITOS NOVOS</p> 			</td> 			<td> 			<p>TOTAL DE Nº LEITOS</p> 			</td> 			<td> 			<p>VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS)</p> 			</td> 			<td> 			<p>VALOR</p>  			<p>R$</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AL</p> 			</td> 			<td> 			<p>270000</p> 			</td> 			<td> 			<p>MACEIÓ</p> 			</td> 			<td> 			<p>HOSPITAL DA MULHER DRA. NISE DA SILVEIRA</p> 			</td> 			<td> 			<p>9923837</p> 			</td> 			<td> 			<p>ESTADUAL</p> 			</td> 			<td> 			<p>UTI ADULTO II - COVID-19</p> 			</td> 			<td> 			<p>26.12 - UTI ADULTO II - COVID-19</p> 			</td> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>54</p> 			</td> 			<td> 			<p>240.000,00</p> 			</td> 			<td> 			<p>720.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ CUSTEIO DIÁRIA COVID-19 (MÊS) | VALOR<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270000 | MACEIÓ | HOSPITAL DA MULHER DRA. NISE DA SILVEIRA | 9923837 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 5 | 54 | 240.000,00 | 720.000,00 |

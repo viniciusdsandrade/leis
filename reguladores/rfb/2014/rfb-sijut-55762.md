@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55762/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55762/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55762"
-sha256_texto: "7711f9ba357bfc19dc3492a91ed3ff12f8fc7eb8876457370d06e5f0d4565945"
+sha256_texto: "df474297b50c15619645511fdee565f641d6cc1d7b3c91af3718d0e46bcc2ff7"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/CRU nº 1, de 2 de setembro de 2014
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CARUARU/PE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – Refis, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados -, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme Despachos Decisórios exarados nos Processos Administrativos a seguir indicados.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>Nome  				Empresarial</p>  			</td>  			<td>  				<p>Processo</p>  			</td>  			<td>  				<p>Data  				Efeito</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.408.502/0001-56</p>  			</td>  			<td>  				<p>Airgela  				Assessoria Empresarial, Importação e Exportação  				Ltda - ME</p>  			</td>  			<td>  				<p>10435.722121/2014-63</p>  			</td>  			<td>  				<p>01/10/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>10.281.343/0001-25</p>  			</td>  			<td>  				<p>Comercial  				J Barros Ltda - ME</p>  			</td>  			<td>  				<p>10435.722120-2014-19</p>  			</td>  			<td>  				<p>01/10/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>00.293.931/0001-25</p>  			</td>  			<td>  				<p>Sapassos  				Ferraz Calçados Ltda - ME</p>  			</td>  			<td>  				<p>10435.722122-2014-16</p>  			</td>  			<td>  				<p>01/10/2014</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>35.705.912/0001-43</p>  			</td>  			<td>  				<p>Comércio  				de Calçados Ferraz Ltda - ME</p>  			</td>  			<td>  				<p>10435.722123-2014-52</p>  			</td>  			<td>  				<p>01/10/2014</p>  			</td>  		</tr>  	</table>
+| CNPJ | Nome Empresarial | Processo | Data Efeito |
+| --- | --- | --- | --- |
+| 00.408.502/0001-56 | Airgela Assessoria Empresarial, Importação e Exportação Ltda - ME | 10435.722121/2014-63 | 01/10/2014 |
+| 10.281.343/0001-25 | Comercial J Barros Ltda - ME | 10435.722120-2014-19 | 01/10/2014 |
+| 00.293.931/0001-25 | Sapassos Ferraz Calçados Ltda - ME | 10435.722122-2014-16 | 01/10/2014 |
+| 35.705.912/0001-43 | Comércio de Calçados Ferraz Ltda - ME | 10435.722123-2014-52 | 01/10/2014 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

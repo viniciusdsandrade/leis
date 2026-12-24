@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>PROPONENTE</p></td><td><p>Nº EMAD I</p></td><td><p>VALOR ANUAL EMAD I</p></td><td><p>VALOR ANUAL TOTAL</p></td><td><p>N SAIPS EMAD</p></td></tr><tr><td><p>SE</p></td><td><p>280210</p></td><td><p>Estância</p></td><td><p>Municipal</p></td><td><p>1</p></td><td><p>R$ 600.000,00</p></td><td><p>R$ 600.000,00</p></td><td><p>25673</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | PROPONENTE | Nº EMAD I | VALOR ANUAL EMAD I | VALOR ANUAL TOTAL | N SAIPS EMAD |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280210 | Estância | Municipal | 1 | R$ 600.000,00 | R$ 600.000,00 | 25673 |

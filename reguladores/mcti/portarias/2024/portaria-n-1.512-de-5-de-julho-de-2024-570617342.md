@@ -39,12 +39,24 @@ ALTERAÇÕES DO QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE C
 
 QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA AGÊNCIA ESPACIAL BRASILEIRA CONSTANTE NO DECRETO Nº 11.192, DE 08 DE SETEMBRO DE 2022, E PORTARIA Nº 946, DE 27 DE SETEMBRO DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COAD</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Administração</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe da Divisão de Contratações</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe da Divisão de Serviços Gerais</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.08</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| COAD | Coordenação de Administração |  | Coordenador |  |
+|  |  | 1 | Chefe da Divisão de Contratações | FCE 1.08 |
+|  |  | 1 | Chefe da Divisão de Serviços Gerais | CCE 1.08 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CTIC</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Tecnologia da Informação e Comunicação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.11</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| CTIC | Coordenação de Tecnologia da Informação e Comunicação | 1 | Coordenador | CCE 1.11 |
 
 QUADRO DEMONSTRATIVO DE CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA AGÊNCIA ESPACIAL BRASILEIRA APÓS PERMUTA E ALTERAÇÃO DE DENOMINAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COAD</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Administração</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe da Divisão de Contratações</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe da Divisão de Serviços Gerais</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.08</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| COAD | Coordenação de Administração |  | Coordenador |  |
+|  |  | 1 | Chefe da Divisão de Contratações | CCE 1.08 |
+|  |  | 1 | Chefe da Divisão de Serviços Gerais | FCE 1.08 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CTI</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Tecnologia da Informação</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.11</p></td>     </tr>    </tbody>   </table>
+| SIGLA | UNIDADE | CARGO/FUNÇÃO Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- | --- |
+| CTI | Coordenação de Tecnologia da Informação | 1 | Coordenador | CCE 1.11 |

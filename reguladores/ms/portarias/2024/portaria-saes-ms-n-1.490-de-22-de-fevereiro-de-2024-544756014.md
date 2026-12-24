@@ -41,7 +41,15 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 24 AL 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Santa Casa de Misericordia de Maceió</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 12.307.187/0001-50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2007037</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Barão de Maceió, nº 346, Bairro: centro, Maceió/AL,CEP:57020-360.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 24 AL 01
+
+I - denominação: Santa Casa de Misericordia de Maceió
+
+II - CNPJ: 12.307.187/0001-50
+
+III - CNES: 2007037
+
+IV - endereço: Rua Barão de Maceió, nº 346, Bairro: centro, Maceió/AL,CEP:57020-360.
 
 **Art. 2°** Fica concedida autorização para realizar transplante de tecido musculoesquelético à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,21 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 ALAGOAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 24 AL 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rogério Nascimento Costa, ortopedista e traumatologista, CRM: 6132 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Raimundo de Araujo Filho, ortopedista e traumatologista, CRM: 4155 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Helio Goncalves Ribeiro Filho, ortopedista e traumatologista, CRM: 4263 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Antonio Alicio Moreira de Oliveira Junior, ortopedista e traumatologista, CRM: 43986 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Daniel Menezes Tenório Cavalcante, ortopedista e traumatologista, CRM: 6987 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Luis Renato de Lima Pedrosa, ortopedista e traumatologista, CRM: 5140 - AL;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Hilton Jose Melo Barros, ortopedista e traumatologista, CRM: 4411 - AL.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 24 AL 01
+
+I - responsável técnico: Rogério Nascimento Costa, ortopedista e traumatologista, CRM: 6132 - AL;
+
+II - membro: Raimundo de Araujo Filho, ortopedista e traumatologista, CRM: 4155 - AL;
+
+III - membro: Helio Goncalves Ribeiro Filho, ortopedista e traumatologista, CRM: 4263 - AL;
+
+IV - membro: Antonio Alicio Moreira de Oliveira Junior, ortopedista e traumatologista, CRM: 43986 - AL;
+
+V - membro: Daniel Menezes Tenório Cavalcante, ortopedista e traumatologista, CRM: 6987 - AL;
+
+VI - membro: Luis Renato de Lima Pedrosa, ortopedista e traumatologista, CRM: 5140 - AL;
+
+VII - membro: Hilton Jose Melo Barros, ortopedista e traumatologista, CRM: 4411 - AL.
 
 **Art. 3°** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

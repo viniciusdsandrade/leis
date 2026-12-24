@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2543/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2543/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2543"
-sha256_texto: "4a233b5685a6eb88792afc9806d05715b82d895fa9710c60a303e95069a192ab"
+sha256_texto: "67ba4f0caa088e61b27540b8dca324e359f42fa3cdb6dc9b1ba012e7f6b278b9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 97, de 26 de junho de 1998
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 EMPRESA CLASSES VALOR - R$ VIGÊNCIA Phoenix International A 40,40 1o de julho de Traders Com.Ind.Ltda. 1998
 
-<table>    <tbody>      <tr>        <td>              EMPRESA          CLASSES      VALOR - R$        VIGÊNCIA  Phoenix International    A           40,40        1º de julho de  Traders Com.Ind.Ltda.                             1998          </td>      </tr>    </tbody>  </table>
+EMPRESA CLASSES VALOR - R$ VIGÊNCIA Phoenix International A 40,40 1º de julho de Traders Com.Ind.Ltda. 1998
 
 EVERARDO MACIEL

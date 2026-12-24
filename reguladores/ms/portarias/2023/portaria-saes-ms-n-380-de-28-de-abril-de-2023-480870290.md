@@ -39,7 +39,11 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 01 PR 22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Rafaela Bigolin Siviero, oftalmologista, CRM 38431 - PR.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Mariana Bolzani Bach, oftalmologista, CRM 36558 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 01 PR 22
+
+XIV - membro: Rafaela Bigolin Siviero, oftalmologista, CRM 38431 - PR.
+
+XV - membro: Mariana Bolzani Bach, oftalmologista, CRM 36558 - PR.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 7º da Portaria SAES/MS nº 18, de 23 de janeiro de 2023, publicada no Diário Oficial da União nº 19, de 26 de janeiro de 2023, seção 1, páginas 34 a 36, o membro a seguir:
 
@@ -47,7 +51,9 @@ TRANSPLANTE RENAL: 24.08
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 17 SC 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Henrique Cesar Higa, cirurgião geral e do aparelho digestivo, CRM 20888 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 17 SC 01
+
+VIII - membro: Henrique Cesar Higa, cirurgião geral e do aparelho digestivo, CRM 20888 - SC.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 8º da Portaria SAES/MS nº 18, de 23 de janeiro de 2023, publicada no Diário Oficial da União nº 19, de 26 de janeiro de 2023, seção 1, páginas 34 a 36, o membro a seguir:
 
@@ -55,7 +61,9 @@ TRANSPLANTE DE FÍGADO: 24.09
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 17 SC 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Henrique Cesar Higa, cirurgião geral e do aparelho digestivo, CRM 20888 - SC.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 17 SC 02
+
+VI - membro: Henrique Cesar Higa, cirurgião geral e do aparelho digestivo, CRM 20888 - SC.
 
 **Art. 4º** Fica incluído na equipe de transplante habilitada pelo art. 10 da Portaria SAES/MS nº 609, de 15 de setembro de 2022, publicada no Diário Oficial da União nº 190, de 5 de outubro de 2022, seção 1, páginas 156 a 158, o membro a seguir:
 
@@ -63,7 +71,9 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 16 SP 30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Rafael Carboni de Souza, ortopedista e traumatologista, CRM 141111 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 16 SP 30
+
+VIII - membro: Rafael Carboni de Souza, ortopedista e traumatologista, CRM 141111 - SP.
 
 **Art. 5º** Fica incluído na equipe de transplante habilitada pelo Art. 12 da Portaria SAES/MS nº 47, de 24 de janeiro de 2023, publicada no Diário Oficial da União nº 19, de 26 de janeiro de 2023, Seção 1, páginas 41 e 42, o membro a seguir:
 
@@ -75,7 +85,9 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 02 SP 186</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIX - membro: Amanda Inacio Dias Ennes, hematologista e hemoterapeuta, CRM 169457 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 02 SP 186
+
+XXIX - membro: Amanda Inacio Dias Ennes, hematologista e hemoterapeuta, CRM 169457 - SP.
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

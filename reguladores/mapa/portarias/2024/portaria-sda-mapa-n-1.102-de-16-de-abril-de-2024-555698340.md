@@ -217,7 +217,8 @@ IV - Portaria SDA/MAPA nº 396, de 23 de novembro de 2009;
 
 "....................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1.16 Resíduos de produtos de uso veterinário e contaminantes acima dos limites previstos em normas complementares.</p></td>      <td rowspan="1" colspan="1"><p>Não permitido.</p></td>      <td rowspan="1" colspan="1"><p>Elaboração de produtos não comestíveis.</p></td>     </tr>    </tbody>   </table>
+| 1.16 Resíduos de produtos de uso veterinário e contaminantes acima dos limites previstos em normas complementares. | Não permitido. | Elaboração de produtos não comestíveis. |
+| --- | --- | --- |
 
 ...................................................................."(NR)
 

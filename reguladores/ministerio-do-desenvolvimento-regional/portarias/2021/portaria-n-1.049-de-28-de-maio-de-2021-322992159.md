@@ -99,7 +99,11 @@ c) haja previsão no edital de licitação e no Contrato de Execução e Forneci
 
 4.4.6.3 A fórmula que correlaciona essas incidências é a seguinte:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PV = CDsal x K + CDoutros x TRDE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>K = (1+k1+k2)(1+k3)(1+k4)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRDE = (1+k3)(1+k4)</p></td>     </tr>    </tbody>   </table>
+PV = CDsal x K + CDoutros x TRDE
+
+K = (1+k1+k2)(1+k3)(1+k4)
+
+TRDE = (1+k3)(1+k4)
 
 Sendo:
 

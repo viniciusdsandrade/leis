@@ -27,10 +27,17 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     ASA- ASSESSORIA SUPORTE AUTOMAÇÃO LTDA.    </p>   </td>   <td>    <p>     03.565.982/0001-57    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0642014, nome: ASAsysPDV, versão: 1.0.0.17, código MD-5:  06641b9ad10c5c27aa26d6baae29aabd *ASAsysPDV    </p>   </td>  </tr><tr><td>    <p>     KA SOLUTION TECNOLOGIA EM SOFTWARE LTDA.    </p>   </td>   <td>    <p>     71.966.436/0001-88    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0622014, nome: Modulo Caixa ECF, versão: 1.9.0, código MD-5:  EF6699A09BD472A7EFB68353AB53B801 *KA_LOJA_ECF    </p>   </td>  </tr><tr><td>    <p>     MICROSIA CONSULTORIA E SISTEMAS LTDA - ME    </p>   </td>   <td>    <p>     02.067.836/0001-39    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0692014, nome: MICROPDV, versão: 603P9, código MD-5: 46B82E659409BCD785C20B4416C2BA9F  *MICROPDV    </p>   </td>  </tr><tr><td>    <p>     MICROSIA CONSULTORIA E SISTEMAS LTDA - ME    </p>   </td>   <td>    <p>     02.067.836/0001-39    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL0702014, nome: MICROAP, versão: 603P9, código MD-5:  F81E9E28B6BE0FD3DDEF314549E31AE3 *MICROAP    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ASA- ASSESSORIA SUPORTE AUTOMAÇÃO LTDA. | 03.565.982/0001-57 | Laudo de Análise Funcional de PAF-ECF número: POL0642014, nome: ASAsysPDV, versão: 1.0.0.17, código MD-5: 06641b9ad10c5c27aa26d6baae29aabd \*ASAsysPDV |
+| KA SOLUTION TECNOLOGIA EM SOFTWARE LTDA. | 71.966.436/0001-88 | Laudo de Análise Funcional de PAF-ECF número: POL0622014, nome: Modulo Caixa ECF, versão: 1.9.0, código MD-5: EF6699A09BD472A7EFB68353AB53B801 \*KA\_LOJA\_ECF |
+| MICROSIA CONSULTORIA E SISTEMAS LTDA - ME | 02.067.836/0001-39 | Laudo de Análise Funcional de PAF-ECF número: POL0692014, nome: MICROPDV, versão: 603P9, código MD-5: 46B82E659409BCD785C20B4416C2BA9F \*MICROPDV |
+| MICROSIA CONSULTORIA E SISTEMAS LTDA - ME | 02.067.836/0001-39 | Laudo de Análise Funcional de PAF-ECF número: POL0702014, nome: MICROAP, versão: 603P9, código MD-5: F81E9E28B6BE0FD3DDEF314549E31AE3 \*MICROAP |
 
 2\. Pontifícia Universidade Católica do Rio Grande doSul - PUCRS
 
-<table><tr><td>    <p>     EMPRESA DESENVELVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     ALTERO DESIGN INDUSTRIA E COMÉRCIO LTDA    </p>   </td>   <td>    <p>     89.790.356/0001-80    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  PRS0052014, nome: Sisloja, versão: 01.03.00, código MD-5:    </p>    <p>     3bf45cd37af124c47b6730c094c181cf    </p>   </td>  </tr></table>
+| EMPRESA DESENVELVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALTERO DESIGN INDUSTRIA E COMÉRCIO LTDA | 89.790.356/0001-80 | Laudo de Análise Funcional de PAF-ECF número: PRS0052014, nome: Sisloja, versão: 01.03.00, código MD-5:<br>3bf45cd37af124c47b6730c094c181cf |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

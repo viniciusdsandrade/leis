@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT 1 11 98 PE 01</p></td></tr><tr><td rowspan="1" colspan="1"><p>VII - membro: Natalia Silva de Mesquita Parente, oftalmologista, CRM 17993 - PE.</p></td></tr></table>
+Nº do SNT 1 11 98 PE 01
+
+VII - membro: Natalia Silva de Mesquita Parente, oftalmologista, CRM 17993 - PE.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

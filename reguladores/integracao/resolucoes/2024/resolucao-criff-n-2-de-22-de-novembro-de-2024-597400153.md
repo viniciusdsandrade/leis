@@ -23,7 +23,10 @@ A PRESIDENTE DO COMITÊ REGIONAL DAS INSTITUIÇÕES FINANCEIRAS (CRIFF), no uso 
 
 **Art. 1º** Aprovar a proposta formulada pela Assessoria de Suporte Técnico ao Comitê, por meio da Nota Técnica nº 571/2024/CRIFF/Sudeco (SEI 0409085), a fim de estabelecer o calendário de reuniões ordinárias do Comitê Regional das Instituições Financeiras Federais (CRIFF) para o exercício de 2025, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>16.04.2025</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>15.10.2025</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local |
+| --- | --- | --- | --- |
+| 10ª Reunião Ordinária | 16.04.2025 | Quarta-Feira | Brasília/DF |
+| 11ª Reunião Ordinária | 15.10.2025 | Quarta-Feira | Brasília/DF |
 
 Art 2º Esta Resolução entra em vigor na data de sua publicação.
 

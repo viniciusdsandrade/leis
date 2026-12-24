@@ -105,16 +105,21 @@ Presidente do Conselho
 
 Dos valores da diária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/Emprego/Função</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para Brasíli a / Rio de Janeiro/ São Paulo</p></td>      <td rowspan="1" colspan="1"><p>Deslocamentos para outras capitais de Estados</p></td>      <td rowspan="1" colspan="1"><p>Demais deslocamentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, integrantes do quadro de pessoal do CONFEF e representantes e/ou colaboradores eventuais.</p></td>      <td rowspan="1" colspan="1"><p>R$ 840,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/Emprego/Função | Deslocamentos para Brasíli a / Rio de Janeiro/ São Paulo | Deslocamentos para outras capitais de Estados | Demais deslocamentos |
+| --- | --- | --- | --- |
+| Conselheiros, integrantes do quadro de pessoal do CONFEF e representantes e/ou colaboradores eventuais. | R$ 840,00 | R$ 700,00 | R$ 700,00 |
 
 TABELA II
 
 Dos valores do Jeton
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>     </tr>    </tbody>   </table>
+| Valor | R$ 350,00 |
+| --- | --- |
 
 TABELA III
 
 Dos valores do Auxílio-Representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/Emprego/Função</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, Profissionais colaboradores - não Conselheiros</p></td>      <td rowspan="1" colspan="1"><p>R$350,00</p></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/Emprego/Função | Valor |
+| --- | --- |
+| Conselheiros, Profissionais colaboradores - não Conselheiros | R$350,00 |

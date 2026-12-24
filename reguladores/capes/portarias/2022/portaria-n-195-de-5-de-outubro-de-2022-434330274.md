@@ -21,6 +21,30 @@ Resultado final - Portaria nº 124, de 29 de junho de 2022 - Programa de Desenvo
 
 A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR (CAPES), no uso das atribuições que lhe foram conferidas pelo Estatuto aprovado pelo Decreto nº 8.977 de 30/01/2017, torna público o resultado final da Portaria nº 124, de 29 de junho de 2022 - Programa de Desenvolvimento da Pós-Graduação (PDPG) - Equipamentos na Amazônia Legal, publicado no Diário Oficial da União (DOU) de 1º/07/2022, Seção 1, páginas 212 e 213.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>#Nº Proposta</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Sigla IES</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2238941P</p></td>      <td rowspan="1" colspan="1"><p>FIOCRUZ-CPqLMD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2263158P</p></td>      <td rowspan="1" colspan="1"><p>IFMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2263566P</p></td>      <td rowspan="1" colspan="1"><p>IFMT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2251312P</p></td>      <td rowspan="1" colspan="1"><p>INPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2229393P</p></td>      <td rowspan="1" colspan="1"><p>MPEG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2237363P</p></td>      <td rowspan="1" colspan="1"><p>UEA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2220414P</p></td>      <td rowspan="1" colspan="1"><p>UEMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2235909P</p></td>      <td rowspan="1" colspan="1"><p>UEPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2235148P</p></td>      <td rowspan="1" colspan="1"><p>UERR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2238877P</p></td>      <td rowspan="1" colspan="1"><p>UFAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2244937P</p></td>      <td rowspan="1" colspan="1"><p>UFAM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2228850P</p></td>      <td rowspan="1" colspan="1"><p>UFMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2235843P</p></td>      <td rowspan="1" colspan="1"><p>UFMT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2237220P</p></td>      <td rowspan="1" colspan="1"><p>UFNT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2235524P</p></td>      <td rowspan="1" colspan="1"><p>UFOPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2237931P</p></td>      <td rowspan="1" colspan="1"><p>UFPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2220703P</p></td>      <td rowspan="1" colspan="1"><p>UFRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2242391P</p></td>      <td rowspan="1" colspan="1"><p>UFRR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2237874P</p></td>      <td rowspan="1" colspan="1"><p>UFT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2222926P</p></td>      <td rowspan="1" colspan="1"><p>UNEMAT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2252928P</p></td>      <td rowspan="1" colspan="1"><p>UNIFAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2229374P</p></td>      <td rowspan="1" colspan="1"><p>UNIFESSPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>PDPGEQAMLEGAL2227943P</p></td>      <td rowspan="1" colspan="1"><p>UNIR</p></td>     </tr>    </tbody>   </table>
+|  | **#Nº Proposta** | **Sigla IES** |
+| --- | --- | --- |
+| 1 | PDPGEQAMLEGAL2238941P | FIOCRUZ-CPqLMD |
+| 2 | PDPGEQAMLEGAL2263158P | IFMA |
+| 3 | PDPGEQAMLEGAL2263566P | IFMT |
+| 4 | PDPGEQAMLEGAL2251312P | INPA |
+| 5 | PDPGEQAMLEGAL2229393P | MPEG |
+| 6 | PDPGEQAMLEGAL2237363P | UEA |
+| 7 | PDPGEQAMLEGAL2220414P | UEMA |
+| 8 | PDPGEQAMLEGAL2235909P | UEPA |
+| 9 | PDPGEQAMLEGAL2235148P | UERR |
+| 10 | PDPGEQAMLEGAL2238877P | UFAC |
+| 11 | PDPGEQAMLEGAL2244937P | UFAM |
+| 12 | PDPGEQAMLEGAL2228850P | UFMA |
+| 13 | PDPGEQAMLEGAL2235843P | UFMT |
+| 14 | PDPGEQAMLEGAL2237220P | UFNT |
+| 15 | PDPGEQAMLEGAL2235524P | UFOPA |
+| 16 | PDPGEQAMLEGAL2237931P | UFPA |
+| 17 | PDPGEQAMLEGAL2220703P | UFRA |
+| 18 | PDPGEQAMLEGAL2242391P | UFRR |
+| 19 | PDPGEQAMLEGAL2237874P | UFT |
+| 20 | PDPGEQAMLEGAL2222926P | UNEMAT |
+| 21 | PDPGEQAMLEGAL2252928P | UNIFAP |
+| 22 | PDPGEQAMLEGAL2229374P | UNIFESSPA |
+| 23 | PDPGEQAMLEGAL2227943P | UNIR |
 
 CLAUDIA MANSANI QUEDA DE TOLEDO

@@ -27,6 +27,10 @@ ANEXO I À PORTARIA Nº 57, DE 16 DE MARÇO DE 2021
 
 MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NOME</strong></p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRUNELLI SILVA FAGUNDES</p></td>      <td rowspan="1" colspan="1"><p>18977</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JÚLIA DE ARAUJO SEBASTIÃO</p></td>      <td rowspan="1" colspan="1"><p>18636</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THAYANE GAMALHO PAIVA</p></td>      <td rowspan="1" colspan="1"><p>17323</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| **NOME** | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| BRUNELLI SILVA FAGUNDES | 18977 | RS |
+| JÚLIA DE ARAUJO SEBASTIÃO | 18636 | RS |
+| THAYANE GAMALHO PAIVA | 17323 | RS |
 
 Helena Pan Rugeri

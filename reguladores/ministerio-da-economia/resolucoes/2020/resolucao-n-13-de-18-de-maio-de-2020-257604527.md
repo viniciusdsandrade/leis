@@ -161,7 +161,16 @@ IV - da média aritmética dos resultados percentuais de alcance da meta global 
 
 **Art. 26.** Para fins de cálculo dos efeitos financeiros da GDPGPE e da GDAFAZ, o resultado da avaliação institucional será correlacionado com as faixas definidas abaixo:
 
-<table><tr></tr><tr><td><p>Percentual (%)</p></td><td><p>Pontos - GDPGPE e GDAFAZ</p></td></tr><tr><td><p>&lt; 20</p></td><td><p>38</p></td></tr><tr><td><p> &gt; 20 e &lt; 30</p></td><td><p>44</p></td></tr><tr><td><p> &gt; 30 e &lt; 40</p></td><td><p>50</p></td></tr><tr><td><p> &gt; 40 e &lt; 50</p></td><td><p>56</p></td></tr><tr><td><p> &gt; 50 e &lt; 60</p></td><td><p>62</p></td></tr><tr><td><p> &gt; 60 e &lt; 70</p></td><td><p>68</p></td></tr><tr><td><p> &gt; 70 e &lt; 80</p></td><td><p>74</p></td></tr><tr><td><p> &gt; 80</p></td><td><p>80</p></td></tr></table>
+| Percentual (%) | Pontos - GDPGPE e GDAFAZ |
+| --- | --- |
+| &lt; 20 | 38 |
+| &gt; 20 e &lt; 30 | 44 |
+| &gt; 30 e &lt; 40 | 50 |
+| &gt; 40 e &lt; 50 | 56 |
+| &gt; 50 e &lt; 60 | 62 |
+| &gt; 60 e &lt; 70 | 68 |
+| &gt; 70 e &lt; 80 | 74 |
+| &gt; 80 | 80 |
 
 **Art. 27.** As metas de desempenho institucional e os resultados apurados em cada período serão amplamente divulgados pela Enap.
 
@@ -235,7 +244,16 @@ III - pelas chefias imediata e mediata, na proporção de 60% (sessenta por cent
 
 **Art. 35.** A avaliação de desempenho individual, que corresponde a até 20 (vinte) pontos da GDPGPE e da GDAFAZ, terá notas que variam de 0 (zero) a 100 (cem), devendo ser, para fins de cálculo dos efeitos financeiros, correlacionar as notas finais da avaliação individual de cada servidor com as faixas definidas abaixo:
 
-<table><tr></tr><tr><td><p>Nota Final</p></td><td><p>Pontos</p></td></tr><tr><td><p>Até 30</p></td><td><p>6</p></td></tr><tr><td><p>De 31 a 40</p></td><td><p>8</p></td></tr><tr><td><p>De 41 a 50</p></td><td><p>10</p></td></tr><tr><td><p>De 51 a 60</p></td><td><p>12</p></td></tr><tr><td><p>De 61 a 70</p></td><td><p>14</p></td></tr><tr><td><p>De 71 a 80</p></td><td><p>16</p></td></tr><tr><td><p>De 81 a 90</p></td><td><p>18</p></td></tr><tr><td><p>De 91 a 100</p></td><td><p>20</p></td></tr></table>
+| Nota Final | Pontos |
+| --- | --- |
+| Até 30 | 6 |
+| De 31 a 40 | 8 |
+| De 41 a 50 | 10 |
+| De 51 a 60 | 12 |
+| De 61 a 70 | 14 |
+| De 71 a 80 | 16 |
+| De 81 a 90 | 18 |
+| De 91 a 100 | 20 |
 
 **Art. 36.** Na avaliação entre pares, o número mínimo de avaliadores será de três servidores.
 
@@ -281,4 +299,31 @@ DIOGO G. R. COSTA
 
 ## ANEXO I — UNIDADES AVALIATIVAS
 
-<table><tr></tr><tr><td><p>Estrutura Organizacional</p></td><td><p>Unidade de Avaliação</p></td></tr><tr><td><p>Presidência</p></td><td><p>Gabinete</p></td></tr><tr><td></td><td><p>Diretoria Executiva</p></td></tr><tr><td></td><td><p>Procuradoria Federal</p><p>Divisão da Procuradoria Federal</p></td></tr><tr><td></td><td><p>Auditoria Interna</p></td></tr><tr><td></td><td><p>Assessoria de Comunicação</p></td></tr><tr><td></td><td><p>Assessoria de Inovação Pedagógica</p></td></tr><tr><td></td><td><p>Assessoria de Articulação Institucional</p></td></tr><tr><td><p>Diretoria de Gestão Interna</p></td><td><p>Coordenação-Geral de Gestão de Pessoas</p><p>Coordenação de Acompanhamento Funcional</p><p>Divisão de Desenvolvimento de Pessoas</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Tecnologia da Informação</p><p>Coordenação de Infraestrutura e Governança</p><p>Coordenação de Sistemas e Portais</p><p>Coordenação de sistemas Educacionais</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Orçamento e Finanças</p><p>Coordenação de Orçamento e Finanças</p><p>Divisão de Contabilidade</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Logística e Contratos</p><p>Divisão da Secretaria Escolar</p><p>Divisão de Eventos</p><p>Coordenação de Manutenção</p><p>Divisão de Apoio às atividades de Ensino</p></td></tr><tr><td></td><td><p>Coordenação de Licitações, Compras e Contratos</p><p>Coordenação de Administração Divisão de Logística</p></td></tr><tr><td><p>Diretoria de Inovação e Gestão do Conhecimento</p></td><td><p>Coordenação-Geral de Inovação</p><p>Coordenação de Inovação</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Gestão do Conhecimento Tecnologias e Premio</p><p>Divisão de Gestão do Conhecimento, Tecnologias e Prêmios</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Serviços de Transformação Governamental</p><p>Coordenação de Serviços de Transformação Governamental</p></td></tr><tr><td><p>Diretoria de Pesquisa e Pós-Graduação</p></td><td><p>Coordenação-Geral de Pesquisa</p><p>Coordenação de Pesquisa e Desenvolvimento</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Pós-Graduação Stricto Sensu</p><p>Coordenação de Pós-Graduação Stricto Sensu</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Pós Graduação Lato Sensu</p><p>Coordenação de Especialização</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Ciência de Dados</p><p>Coordenação de Processamento e Análise de Dados</p></td></tr><tr><td><p>Diretoria de Seleção e Formação de Carreiras</p></td><td><p>Coordenação-Geral de Aperfeiçoamento de Carreiras</p><p>Coordenação de Aperfeiçoamento de Carreias</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Capacitação de Altos Executivos</p><p>Coordenação de Cursos Avançados e Ciclos de Desenvolvimento para Executivos</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Recrutamento, Seleção, Formação e Certificação de Competências</p><p>Coordenação de Recrutamento, Seleção, Formação e Certificação de Competências</p></td></tr><tr><td><p>Diretoria de Educação Continuada</p></td><td><p>Coordenação de Gabinete</p><p>Coordenação-Geral de Educação à Distância</p><p>Coordenação de Inovação Educacional</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Projetos de Capacitação</p></td></tr><tr><td></td><td><p>Coordenação-Geral de Educação Técnico Gerencial</p><p>Coordenação de Educação Técnico-Gerencial</p></td></tr><tr><td></td><td><p>Centro de Formação em Educação Fiscal, Financeiro, Previdenciária e Fazendária</p></td></tr></table>
+| Estrutura Organizacional | Unidade de Avaliação |
+| --- | --- |
+| Presidência | Gabinete |
+|  | Diretoria Executiva |
+|  | Procuradoria Federal<br>Divisão da Procuradoria Federal |
+|  | Auditoria Interna |
+|  | Assessoria de Comunicação |
+|  | Assessoria de Inovação Pedagógica |
+|  | Assessoria de Articulação Institucional |
+| Diretoria de Gestão Interna | Coordenação-Geral de Gestão de Pessoas<br>Coordenação de Acompanhamento Funcional<br>Divisão de Desenvolvimento de Pessoas |
+|  | Coordenação-Geral de Tecnologia da Informação<br>Coordenação de Infraestrutura e Governança<br>Coordenação de Sistemas e Portais<br>Coordenação de sistemas Educacionais |
+|  | Coordenação-Geral de Orçamento e Finanças<br>Coordenação de Orçamento e Finanças<br>Divisão de Contabilidade |
+|  | Coordenação-Geral de Logística e Contratos<br>Divisão da Secretaria Escolar<br>Divisão de Eventos<br>Coordenação de Manutenção<br>Divisão de Apoio às atividades de Ensino |
+|  | Coordenação de Licitações, Compras e Contratos<br>Coordenação de Administração Divisão de Logística |
+| Diretoria de Inovação e Gestão do Conhecimento | Coordenação-Geral de Inovação<br>Coordenação de Inovação |
+|  | Coordenação-Geral de Gestão do Conhecimento Tecnologias e Premio<br>Divisão de Gestão do Conhecimento, Tecnologias e Prêmios |
+|  | Coordenação-Geral de Serviços de Transformação Governamental<br>Coordenação de Serviços de Transformação Governamental |
+| Diretoria de Pesquisa e Pós-Graduação | Coordenação-Geral de Pesquisa<br>Coordenação de Pesquisa e Desenvolvimento |
+|  | Coordenação-Geral de Pós-Graduação Stricto Sensu<br>Coordenação de Pós-Graduação Stricto Sensu |
+|  | Coordenação-Geral de Pós Graduação Lato Sensu<br>Coordenação de Especialização |
+|  | Coordenação-Geral de Ciência de Dados<br>Coordenação de Processamento e Análise de Dados |
+| Diretoria de Seleção e Formação de Carreiras | Coordenação-Geral de Aperfeiçoamento de Carreiras<br>Coordenação de Aperfeiçoamento de Carreias |
+|  | Coordenação-Geral de Capacitação de Altos Executivos<br>Coordenação de Cursos Avançados e Ciclos de Desenvolvimento para Executivos |
+|  | Coordenação-Geral de Recrutamento, Seleção, Formação e Certificação de Competências<br>Coordenação de Recrutamento, Seleção, Formação e Certificação de Competências |
+| Diretoria de Educação Continuada | Coordenação de Gabinete<br>Coordenação-Geral de Educação à Distância<br>Coordenação de Inovação Educacional |
+|  | Coordenação-Geral de Projetos de Capacitação |
+|  | Coordenação-Geral de Educação Técnico Gerencial<br>Coordenação de Educação Técnico-Gerencial |
+|  | Centro de Formação em Educação Fiscal, Financeiro, Previdenciária e Fazendária |

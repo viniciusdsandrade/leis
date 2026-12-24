@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57285/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57285/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57285"
-sha256_texto: "7f62068586b8e7a91d2f2d74010836b2bafbc8a8ac87d4e3be3e9d116ad69474"
+sha256_texto: "1721e8c7c1de5108223c365f38e64f16d6e9635236ef1a28fd6268e3f02a7d04"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGE nº 45, de 13 de outubro de 2014
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE/MS, no uso das atribuiç
 
 **Art. 1º** – RETIFICA o número do registro especial concedido à pessoa jurídica abaixo relacionada, no respectivo ADE – Ato Declaratório Executivo, para operação com Bebidas Alcoólicas de que trata IN RFB nº 1432/2013, conforme segue:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="2">  			<p>CONTRIBUINTE</p>  		</td>  		<td colspan="2">  			<p>PUBLICAÇÃO</p>  		</td>  		<td colspan="2">  			<p>NÚMERO  			DO REGISTRO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>RAZÃO  			SOCIAL</p>  		</td>  		<td>  			<p>ADE</p>  		</td>  		<td>  			<p>DOU</p>  		</td>  		<td>  			<p>DE</p>  		</td>  		<td>  			<p>PARA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.201.044/0001-42</p>  		</td>  		<td>  			<p>G.  			P. DE VASCONCELLOS DIAS</p>  		</td>  		<td>  			<p>11/2011</p>  		</td>  		<td>  			<p>25/04/2011</p>  		</td>  		<td>  			<p>01401/019</p>  		</td>  		<td>  			<p>IBA  			01401/0022   			</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="2">CONTRIBUINTE</td><td colspan="2">PUBLICAÇÃO</td><td colspan="2">NÚMERO DO REGISTRO</td></tr>
+<tr><td>CNPJ</td><td>RAZÃO SOCIAL</td><td>ADE</td><td>DOU</td><td>DE</td><td>PARA</td></tr>
+<tr><td>01.201.044/0001-42</td><td>G. P. DE VASCONCELLOS DIAS</td><td>11/2011</td><td>25/04/2011</td><td>01401/019</td><td>IBA 01401/0022</td></tr>
+</table>
 
 **Art. 2º** - Este Ato Declaratório Executivo terá validade a partir da sua publicação no DOU.
 

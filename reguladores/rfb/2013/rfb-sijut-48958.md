@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48958/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48958/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48958"
-sha256_texto: "e197917622d33638c21c980a0b3517c6d689b10a13139c4044a35f2506f30317"
+sha256_texto: "9516b080da7c94d12c6d5046ce696f35634c8042fdc624a67dac42967d98eb9d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 35, de 27 de dezembro de 2013
@@ -27,7 +27,18 @@ I - INSCRITA NO REGISTRO ESPECIAL, sob nº 10111/87, como ENGARRAFADOR, o estabe
 
 II - Este Ato Declaratório Executivo autoriza o estabelecimento acima descrito a engarrafar os seguintes produtos:
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Classificação Fiscal – NCM</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Bordo/Isabel</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Bordo/Isabel</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>4550 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Bordo/Isabel</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>1480 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Niágara</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Niágara</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>4550 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Niágara</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>1480 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Sauvignon e Merlot</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Sauvignon e Merlot</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>4550 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Chardonay</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>750 ml</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Chardonay</p>    </td>    <td>    <p>2204.29.00</p>    </td>    <td>    <p>DON LEONARDO</p>    </td>    <td>    <p>4550 ml</p>    </td>   </tr>  </table>
+| Produto | Classificação Fiscal – NCM | Marca Comercial | Capacidade |
+| --- | --- | --- | --- |
+| Vinho Tinto de Mesa Seco Bordo/Isabel | 2204.21.00 | DON LEONARDO | 750 ml |
+| Vinho Tinto de Mesa Seco Bordo/Isabel | 2204.29.00 | DON LEONARDO | 4550 ml |
+| Vinho Tinto de Mesa Seco Bordo/Isabel | 2204.21.00 | DON LEONARDO | 1480 ml |
+| Vinho Branco de Mesa Seco Niágara | 2204.21.00 | DON LEONARDO | 750 ml |
+| Vinho Branco de Mesa Seco Niágara | 2204.29.00 | DON LEONARDO | 4550 ml |
+| Vinho Branco de Mesa Seco Niágara | 2204.21.00 | DON LEONARDO | 1480 ml |
+| Vinho Tinto de Mesa Seco Sauvignon e Merlot | 2204.21.00 | DON LEONARDO | 750 ml |
+| Vinho Tinto de Mesa Seco Sauvignon e Merlot | 2204.29.00 | DON LEONARDO | 4550 ml |
+| Vinho Branco de Mesa Seco Chardonay | 2204.21.00 | DON LEONARDO | 750 ml |
+| Vinho Branco de Mesa Seco Chardonay | 2204.29.00 | DON LEONARDO | 4550 ml |
 
 III - A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do registro.
 

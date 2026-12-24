@@ -31,7 +31,9 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 873.298,08 (oitocentos e setenta e três mil e duzentos e noventa e oito reais e oito centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de São Paulo e Município de Mairiporã, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>352850</p></td><td><p>MAIRIPORÃ</p></td><td><p>HOSPITAL E MATERNIDADE MAIRIPORÃ</p></td><td><p>2086336</p></td><td><p>MUNICIPAL</p></td><td><p>873.298,08</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 352850 | MAIRIPORÃ | HOSPITAL E MATERNIDADE MAIRIPORÃ | 2086336 | MUNICIPAL | 873.298,08 |
 
 **Parágrafo único.** O não cumprimento das obrigações previstas pela Portaria de Consolidação nº 6/GM/MS, conforme disposto nos arts. 340 a 349, implicará na suspensão das transferências financeiras.
 

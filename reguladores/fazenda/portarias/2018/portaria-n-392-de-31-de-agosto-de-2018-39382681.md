@@ -29,22 +29,42 @@ EDUARDO REFINETTI GUARDIA
 
 REDUÇÃO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>R$ mil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p> 			</td> 			<td> 			<p>Até Ago</p> 			</td> 			<td> 			<p>Até Set</p> 			</td> 			<td> 			<p>Até Out</p> 			</td> 			<td> 			<p>Até Nov</p> 			</td> 			<td> 			<p>Até Dez</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44000 Ministério do Meio Ambiente</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>8.000</p> 			</td> 			<td> 			<p>16.000</p> 			</td> 			<td> 			<p>22.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.</p>  			<p>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7).</p> 			</td> 		</tr> 	</tbody> </table>
+| R$ mil |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 44000 Ministério do Meio Ambiente | - | - | 8.000 | 16.000 | 22.000 |
+| 1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.<br>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7). |  |  |  |  |  |
 
 ## ANEXO II
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO II DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>R$ mil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p> 			</td> 			<td> 			<p>Até Ago</p> 			</td> 			<td> 			<p>Até Set</p> 			</td> 			<td> 			<p>Até Out</p> 			</td> 			<td> 			<p>Até Nov</p> 			</td> 			<td> 			<p>Até Dez</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36000 Ministério da Saúde</p> 			</td> 			<td> 			<p>550.000</p> 			</td> 			<td> 			<p>810.000</p> 			</td> 			<td> 			<p>810.000</p> 			</td> 			<td> 			<p>810.000</p> 			</td> 			<td> 			<p>810.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>71102 Encargos Financeiros da União - MPDG</p> 			</td> 			<td> 			<p>150.000</p> 			</td> 			<td> 			<p>150.000</p> 			</td> 			<td> 			<p>150.000</p> 			</td> 			<td> 			<p>150.000</p> 			</td> 			<td> 			<p>150.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>700.000</p> 			</td> 			<td> 			<p>960.000</p> 			</td> 			<td> 			<p>960.000</p> 			</td> 			<td> 			<p>960.000</p> 			</td> 			<td> 			<p>960.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.</p>  			<p>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7).</p> 			</td> 		</tr> 	</tbody> </table>
+| R$ mil |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 36000 Ministério da Saúde | 550.000 | 810.000 | 810.000 | 810.000 | 810.000 |
+| 71102 Encargos Financeiros da União - MPDG | 150.000 | 150.000 | 150.000 | 150.000 | 150.000 |
+| Total | 700.000 | 960.000 | 960.000 | 960.000 | 960.000 |
+| 1. Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 194, 195, 196, 250, 263, 280, 281, 293, 294, 295, 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.<br>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7). |  |  |  |  |  |
 
 ## ANEXO III
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS - ANEXO III DO DECRETO Nº 9.276, DE 2 DE FEVEREIRO DE 2018(1)(2)
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>R$ mil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p> 			</td> 			<td> 			<p>Até Ago</p> 			</td> 			<td> 			<p>Até Set</p> 			</td> 			<td> 			<p>Até Out</p> 			</td> 			<td> 			<p>Até Nov</p> 			</td> 			<td> 			<p>Até Dez</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42000 Ministério da Cultura</p> 			</td> 			<td> 			<p>8.870</p> 			</td> 			<td> 			<p>12.690</p> 			</td> 			<td> 			<p>12.210</p> 			</td> 			<td> 			<p>12.098</p> 			</td> 			<td> 			<p>11.998</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44000 Ministério do Meio Ambiente</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>8.000</p> 			</td> 			<td> 			<p>16.000</p> 			</td> 			<td> 			<p>22.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>8.870</p> 			</td> 			<td> 			<p>12.690</p> 			</td> 			<td> 			<p>20.210</p> 			</td> 			<td> 			<p>28.098</p> 			</td> 			<td> 			<p>33.998</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Fontes: 150, 163, 180, 250, 263, 280, 293 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.</p>  			<p>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7).</p> 			</td> 		</tr> 	</tbody> </table>
+| R$ mil |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 42000 Ministério da Cultura | 8.870 | 12.690 | 12.210 | 12.098 | 11.998 |
+| 44000 Ministério do Meio Ambiente | - | - | 8.000 | 16.000 | 22.000 |
+| Total | 8.870 | 12.690 | 20.210 | 28.098 | 33.998 |
+| 1. Fontes: 150, 163, 180, 250, 263, 280, 293 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.<br>2. Exclui PAC e emendas impositivas individuais (RP6) e emendas impositivas de bancada (RP7). |  |  |  |  |  |
 
 ## ANEXO IV
 
 ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2018 E AOS RESTOS A PAGAR - PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO - PAC - ANEXO IV DO DECRETO Nº 9.276, DE 02 DE FEVEREIRO DE 2018(1)
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>R$ mil</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS</p> 			</td> 			<td> 			<p>Até Ago</p> 			</td> 			<td> 			<p>Até Set</p> 			</td> 			<td> 			<p>Até Out</p> 			</td> 			<td> 			<p>Até Nov</p> 			</td> 			<td> 			<p>Até Dez</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>56000 Ministério das Cidades</p> 			</td> 			<td> 			<p>336.000</p> 			</td> 			<td> 			<p>336.000</p> 			</td> 			<td> 			<p>336.000</p> 			</td> 			<td> 			<p>336.000</p> 			</td> 			<td> 			<p>336.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(1) Não inclui emendas impositivas individuais e emendas impositivas de bancada.</p> 			</td> 		</tr> 	</tbody> </table>
+| R$ mil |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| ÓRGÃOS E/OU UNIDADES ORÇAMENTÁRIAS | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| 56000 Ministério das Cidades | 336.000 | 336.000 | 336.000 | 336.000 | 336.000 |
+| (1) Não inclui emendas impositivas individuais e emendas impositivas de bancada. |  |  |  |  |  |

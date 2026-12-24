@@ -43,4 +43,145 @@ GILBERTO OCCHI
 
 ## ANEXOS
 
-<table><tr></tr><tr><td><p>Anexo I</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>AM</p></td><td><p>130310</p></td><td><p>Nova Olinda do Norte</p></td><td><p>1</p></td><td><p>10</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>Anexo II</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>BA</p></td><td><p>290485</p></td><td><p>Cabaceiras do Paraguaçu</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>290530</p></td><td><p>Cafarnaum</p></td><td><p>1</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>290550</p></td><td><p>Caldeirão Grande</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>290760</p></td><td><p>Central</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>291380</p></td><td><p>Ipecaetá</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>292120</p></td><td><p>Miguel Calmon</p></td><td><p>2</p></td><td><p>8</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>292140</p></td><td><p>Mirangaba</p></td><td><p>2</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>292575</p></td><td><p>Presidente Tancredo Neves</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>292880</p></td><td><p>Santo Estêvão</p></td><td><p>1</p></td><td><p>14</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>293160</p></td><td><p>Teolândia</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>BA</p></td><td><p>293350</p></td><td><p>Wenceslau Guimarães</p></td><td><p>2</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo III</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>CE</p></td><td><p>230100</p></td><td><p>Aquiraz</p></td><td><p>1</p></td><td><p>22</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>230185</p></td><td><p>Banabuiú</p></td><td><p>1</p></td><td><p>8</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>230428</p></td><td><p>Eusébio</p></td><td><p>1</p></td><td><p>16</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>230490</p></td><td><p>Groaíras</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>CE</p></td><td><p>230565</p></td><td><p>Ipaporanga</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>CE</p></td><td><p>230860</p></td><td><p>Monsenhor Tabosa</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo IV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>GO</p></td><td><p>520025</p></td><td><p>Águas Lindas de Goiás</p></td><td><p>4</p></td><td><p>18</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520460</p></td><td><p>Campestre de Goiás</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520790</p></td><td><p>Flores de Goiás</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520860</p></td><td><p>Goianésia</p></td><td><p>10</p></td><td><p>12</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>Goiânia</p></td><td><p>34</p></td><td><p>108</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>GO</p></td><td><p>520970</p></td><td><p>Hidrolândia</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>GO</p></td><td><p>521220</p></td><td><p>Jussara</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>521300</p></td><td><p>Maurilândia</p></td><td><p>3</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>521440</p></td><td><p>Nazário</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>GO</p></td><td><p>521486</p></td><td><p>Nova Glória</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>GO</p></td><td><p>521940</p></td><td><p>Santa Rita do Araguaia</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo V</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MA</p></td><td><p>210230</p></td><td><p>Buriti Bravo</p></td><td><p>2</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210355</p></td><td><p>Conceição do Lago-Açu</p></td><td><p>6</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210547</p></td><td><p>Jenipapo dos Vieiras</p></td><td><p>1</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>210640</p></td><td><p>Mata Roma</p></td><td><p>1</p></td><td><p>5</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>MA</p></td><td><p>211027</p></td><td><p>Santo Amaro do Maranhão</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211060</p></td><td><p>São Bernardo</p></td><td><p>4</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211120</p></td><td><p>São José de Ribamar</p></td><td><p>39</p></td><td><p>45</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MA</p></td><td><p>211227</p></td><td><p>Tufilândia</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo VI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MG</p></td><td><p>310240</p></td><td><p>Alvorada de Minas</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>2</p></td></tr><tr><td><p>MG</p></td><td><p>311160</p></td><td><p>Campos Gerais</p></td><td><p>4</p></td><td><p>3</p></td><td><p>6</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>311230</p></td><td><p>Capelinha</p></td><td><p>9</p></td><td><p>8</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>311860</p></td><td><p>Contagem</p></td><td><p>43</p></td><td><p>37</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>312220</p></td><td><p>Divinolândia de Minas</p></td><td><p>2</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>312620</p></td><td><p>Formoso</p></td><td><p>1</p></td><td><p>0</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>MG</p></td><td><p>312960</p></td><td><p>Ibiaí</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>MG</p></td><td><p>313490</p></td><td><p>Jacutinga</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>313690</p></td><td><p>Juruaia</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>314980</p></td><td><p>Perdizes</p></td><td><p>1</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>315410</p></td><td><p>Recreio</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>315680</p></td><td><p>Sabinópolis</p></td><td><p>3</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MG</p></td><td><p>315720</p></td><td><p>Santa Bárbara</p></td><td><p>0</p></td><td><p>2</p></td><td><p>2</p></td><td><p>6</p></td></tr><tr><td><p>MG</p></td><td><p>315780</p></td><td><p>Santa Luzia</p></td><td><p>25</p></td><td><p>5</p></td><td><p>3</p></td><td><p>3</p></td></tr><tr><td><p>Anexo VII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MS</p></td><td><p>500710</p></td><td><p>Ribas do Rio Pardo</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo VIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>MT</p></td><td><p>510260</p></td><td><p>Campinápolis</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MT</p></td><td><p>510890</p></td><td><p>Nova Maringá</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>MT</p></td><td><p>510704</p></td><td><p>Primavera do Leste</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>8</p></td></tr><tr><td><p>MT</p></td><td><p>510770</p></td><td><p>Rosário Oeste</p></td><td><p>3</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo - IX</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PA</p></td><td><p>150090</p></td><td><p>Augusto Corrêa</p></td><td><p>1</p></td><td><p>13</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150160</p></td><td><p>Bonito</p></td><td><p>2</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150170</p></td><td><p>Bragança</p></td><td><p>14</p></td><td><p>19</p></td><td><p>0</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>150178</p></td><td><p>Breu Branco</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150195</p></td><td><p>Cachoeira do Piriá</p></td><td><p>8</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150307</p></td><td><p>Garrafão do Norte</p></td><td><p>3</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150309</p></td><td><p>Goianésia do Pará</p></td><td><p>3</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150340</p></td><td><p>Inhangapi</p></td><td><p>1</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150506</p></td><td><p>Novo Repartimento</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150655</p></td><td><p>Santa Luzia do Pará</p></td><td><p>1</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150690</p></td><td><p>Santarém Novo</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150710</p></td><td><p>São Caetano de Odivelas</p></td><td><p>2</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150803</p></td><td><p>Tracuateua</p></td><td><p>3</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150812</p></td><td><p>Ulianópolis</p></td><td><p>4</p></td><td><p>7</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PA</p></td><td><p>150820</p></td><td><p>Vigia</p></td><td><p>2</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo X</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PB</p></td><td><p>251600</p></td><td><p>Solânea</p></td><td><p>1</p></td><td><p>9</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PB</p></td><td><p>251620</p></td><td><p>Sousa</p></td><td><p>1</p></td><td><p>28</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo XI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PE</p></td><td><p>260070</p></td><td><p>Aliança</p></td><td><p>1</p></td><td><p>12</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PE</p></td><td><p>260120</p></td><td><p>Arcoverde</p></td><td><p>3</p></td><td><p>24</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PE</p></td><td><p>260560</p></td><td><p>Flores</p></td><td><p>2</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PE</p></td><td><p>260700</p></td><td><p>Inajá</p></td><td><p>2</p></td><td><p>4</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PE</p></td><td><p>261070</p></td><td><p>Paulista</p></td><td><p>36</p></td><td><p>22</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PE</p></td><td><p>261330</p></td><td><p>São Joaquim do Monte</p></td><td><p>1</p></td><td><p>10</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo XII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>PR</p></td><td><p>410790</p></td><td><p>Floresta</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PR</p></td><td><p>410840</p></td><td><p>Francisco Beltrão</p></td><td><p>0</p></td><td><p>11</p></td><td><p>8</p></td><td><p>3</p></td></tr><tr><td><p>PR</p></td><td><p>410970</p></td><td><p>Ibaiti</p></td><td><p>4</p></td><td><p>8</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>PR</p></td><td><p>411520</p></td><td><p>Maringá</p></td><td><p>1</p></td><td><p>23</p></td><td><p>0</p></td><td><p>8</p></td></tr><tr><td><p>PR</p></td><td><p>412560</p></td><td><p>São Mateus do Sul</p></td><td><p>0</p></td><td><p>5</p></td><td><p>1</p></td><td><p>0</p></td></tr><tr><td><p>Anexo XIII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>RN</p></td><td><p>240370</p></td><td><p>Felipe Guerra</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>RN</p></td><td><p>240485</p></td><td><p>Itajá</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo XIV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>RR</p></td><td><p>140002</p></td><td><p>Amajari</p></td><td><p>0</p></td><td><p>3</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>RR</p></td><td><p>140047</p></td><td><p>Rorainópolis</p></td><td><p>3</p></td><td><p>9</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo XV</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>SC</p></td><td><p>420120</p></td><td><p>Antônio Carlos</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>420460</p></td><td><p>Criciúma</p></td><td><p>8</p></td><td><p>24</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>420690</p></td><td><p>Ibirama</p></td><td><p>3</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>420950</p></td><td><p>Laurentino</p></td><td><p>2</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SC</p></td><td><p>421450</p></td><td><p>Rio do Campo</p></td><td><p>1</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo XVI</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>SP</p></td><td><p>350130</p></td><td><p>Álvares Machado</p></td><td><p>3</p></td><td><p>5</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>350170</p></td><td><p>Américo Brasiliense</p></td><td><p>9</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>351840</p></td><td><p>Guaratinguetá</p></td><td><p>9</p></td><td><p>8</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>351970</p></td><td><p>Ibiúna</p></td><td><p>30</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>352390</p></td><td><p>Itu</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>353140</p></td><td><p>Monte Aprazível</p></td><td><p>7</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>353270</p></td><td><p>Nipoã</p></td><td><p>2</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>353660</p></td><td><p>Paulo de Faria</p></td><td><p>1</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>354480</p></td><td><p>Sales</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>SP</p></td><td><p>354880</p></td><td><p>São Caetano do Sul</p></td><td><p>0</p></td><td><p>0</p></td><td><p>9</p></td><td><p>8</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>Taguaí</p></td><td><p>2</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>Anexo XVII</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB1 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td><td><p>ESB2 Descredenciados</p></td><td><p>Credenciados Atualizado</p></td></tr><tr><td><p>TO</p></td><td><p>170030</p></td><td><p>Aguiarnópolis</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TO</p></td><td><p>170220</p></td><td><p>Araguatins</p></td><td><p>3</p></td><td><p>6</p></td><td><p>0</p></td><td><p>0</p></td></tr><tr><td><p>TO</p></td><td><p>171070</p></td><td><p>Itaguatins</p></td><td><p>1</p></td><td><p>1</p></td><td><p>0</p></td><td><p>0</p></td></tr></table>
+| Anexo I |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| AM | 130310 | Nova Olinda do Norte | 1 | 10 | 0 | 1 |
+| Anexo II |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| BA | 290485 | Cabaceiras do Paraguaçu | 1 | 7 | 0 | 0 |
+| BA | 290530 | Cafarnaum | 1 | 6 | 0 | 0 |
+| BA | 290550 | Caldeirão Grande | 1 | 3 | 0 | 0 |
+| BA | 290760 | Central | 1 | 0 | 0 | 0 |
+| BA | 291380 | Ipecaetá | 1 | 2 | 0 | 0 |
+| BA | 292120 | Miguel Calmon | 2 | 8 | 0 | 0 |
+| BA | 292140 | Mirangaba | 2 | 5 | 0 | 0 |
+| BA | 292575 | Presidente Tancredo Neves | 1 | 7 | 0 | 0 |
+| BA | 292880 | Santo Estêvão | 1 | 14 | 0 | 0 |
+| BA | 293160 | Teolândia | 1 | 4 | 0 | 0 |
+| BA | 293350 | Wenceslau Guimarães | 2 | 7 | 0 | 0 |
+| Anexo III |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| CE | 230100 | Aquiraz | 1 | 22 | 0 | 0 |
+| CE | 230185 | Banabuiú | 1 | 8 | 0 | 0 |
+| CE | 230428 | Eusébio | 1 | 16 | 0 | 0 |
+| CE | 230490 | Groaíras | 1 | 4 | 0 | 0 |
+| CE | 230565 | Ipaporanga | 1 | 2 | 0 | 1 |
+| CE | 230860 | Monsenhor Tabosa | 1 | 4 | 0 | 0 |
+| Anexo IV |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| GO | 520025 | Águas Lindas de Goiás | 4 | 18 | 0 | 0 |
+| GO | 520460 | Campestre de Goiás | 1 | 1 | 0 | 0 |
+| GO | 520790 | Flores de Goiás | 1 | 4 | 0 | 0 |
+| GO | 520860 | Goianésia | 10 | 12 | 0 | 0 |
+| GO | 520870 | Goiânia | 34 | 108 | 0 | 3 |
+| GO | 520970 | Hidrolândia | 1 | 5 | 0 | 2 |
+| GO | 521220 | Jussara | 2 | 4 | 0 | 0 |
+| GO | 521300 | Maurilândia | 3 | 2 | 0 | 0 |
+| GO | 521440 | Nazário | 1 | 3 | 0 | 0 |
+| GO | 521486 | Nova Glória | 1 | 1 | 1 | 1 |
+| GO | 521940 | Santa Rita do Araguaia | 1 | 1 | 0 | 0 |
+| Anexo V |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| MA | 210230 | Buriti Bravo | 2 | 3 | 0 | 0 |
+| MA | 210355 | Conceição do Lago-Açu | 6 | 4 | 0 | 0 |
+| MA | 210547 | Jenipapo dos Vieiras | 1 | 6 | 0 | 0 |
+| MA | 210640 | Mata Roma | 1 | 5 | 0 | 3 |
+| MA | 211027 | Santo Amaro do Maranhão | 2 | 4 | 0 | 0 |
+| MA | 211060 | São Bernardo | 4 | 6 | 0 | 0 |
+| MA | 211120 | São José de Ribamar | 39 | 45 | 0 | 0 |
+| MA | 211227 | Tufilândia | 1 | 2 | 0 | 0 |
+| Anexo VI |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| MG | 310240 | Alvorada de Minas | 2 | 0 | 0 | 2 |
+| MG | 311160 | Campos Gerais | 4 | 3 | 6 | 0 |
+| MG | 311230 | Capelinha | 9 | 8 | 0 | 0 |
+| MG | 311860 | Contagem | 43 | 37 | 0 | 1 |
+| MG | 312220 | Divinolândia de Minas | 2 | 2 | 0 | 0 |
+| MG | 312620 | Formoso | 1 | 0 | 2 | 1 |
+| MG | 312960 | Ibiaí | 0 | 1 | 1 | 2 |
+| MG | 313490 | Jacutinga | 5 | 0 | 0 | 0 |
+| MG | 313690 | Juruaia | 1 | 2 | 0 | 0 |
+| MG | 314980 | Perdizes | 1 | 6 | 0 | 0 |
+| MG | 315410 | Recreio | 1 | 3 | 0 | 0 |
+| MG | 315680 | Sabinópolis | 3 | 4 | 0 | 0 |
+| MG | 315720 | Santa Bárbara | 0 | 2 | 2 | 6 |
+| MG | 315780 | Santa Luzia | 25 | 5 | 3 | 3 |
+| Anexo VII |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| MS | 500710 | Ribas do Rio Pardo | 1 | 4 | 0 | 0 |
+| Anexo VIII |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| MT | 510260 | Campinápolis | 1 | 3 | 0 | 0 |
+| MT | 510890 | Nova Maringá | 1 | 2 | 0 | 0 |
+| MT | 510704 | Primavera do Leste | 0 | 1 | 1 | 8 |
+| MT | 510770 | Rosário Oeste | 3 | 4 | 0 | 0 |
+| Anexo - IX |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| PA | 150090 | Augusto Corrêa | 1 | 13 | 0 | 0 |
+| PA | 150160 | Bonito | 2 | 6 | 0 | 0 |
+| PA | 150170 | Bragança | 14 | 19 | 0 | 1 |
+| PA | 150178 | Breu Branco | 2 | 4 | 0 | 0 |
+| PA | 150195 | Cachoeira do Piriá | 8 | 6 | 0 | 0 |
+| PA | 150307 | Garrafão do Norte | 3 | 5 | 0 | 0 |
+| PA | 150309 | Goianésia do Pará | 3 | 5 | 0 | 0 |
+| PA | 150340 | Inhangapi | 1 | 4 | 0 | 0 |
+| PA | 150506 | Novo Repartimento | 2 | 4 | 0 | 0 |
+| PA | 150655 | Santa Luzia do Pará | 1 | 7 | 0 | 0 |
+| PA | 150690 | Santarém Novo | 1 | 3 | 0 | 0 |
+| PA | 150710 | São Caetano de Odivelas | 2 | 6 | 0 | 0 |
+| PA | 150803 | Tracuateua | 3 | 6 | 0 | 0 |
+| PA | 150812 | Ulianópolis | 4 | 7 | 0 | 0 |
+| PA | 150820 | Vigia | 2 | 6 | 0 | 0 |
+| Anexo X |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| PB | 251600 | Solânea | 1 | 9 | 0 | 0 |
+| PB | 251620 | Sousa | 1 | 28 | 0 | 0 |
+| Anexo XI |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| PE | 260070 | Aliança | 1 | 12 | 0 | 0 |
+| PE | 260120 | Arcoverde | 3 | 24 | 0 | 0 |
+| PE | 260560 | Flores | 2 | 6 | 0 | 0 |
+| PE | 260700 | Inajá | 2 | 4 | 0 | 0 |
+| PE | 261070 | Paulista | 36 | 22 | 0 | 0 |
+| PE | 261330 | São Joaquim do Monte | 1 | 10 | 0 | 0 |
+| Anexo XII |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| PR | 410790 | Floresta | 1 | 1 | 0 | 0 |
+| PR | 410840 | Francisco Beltrão | 0 | 11 | 8 | 3 |
+| PR | 410970 | Ibaiti | 4 | 8 | 0 | 0 |
+| PR | 411520 | Maringá | 1 | 23 | 0 | 8 |
+| PR | 412560 | São Mateus do Sul | 0 | 5 | 1 | 0 |
+| Anexo XIII |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| RN | 240370 | Felipe Guerra | 1 | 2 | 0 | 0 |
+| RN | 240485 | Itajá | 1 | 3 | 0 | 0 |
+| Anexo XIV |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| RR | 140002 | Amajari | 0 | 3 | 1 | 1 |
+| RR | 140047 | Rorainópolis | 3 | 9 | 0 | 0 |
+| Anexo XV |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| SC | 420120 | Antônio Carlos | 1 | 1 | 0 | 0 |
+| SC | 420460 | Criciúma | 8 | 24 | 0 | 0 |
+| SC | 420690 | Ibirama | 3 | 5 | 0 | 0 |
+| SC | 420950 | Laurentino | 2 | 1 | 0 | 0 |
+| SC | 421450 | Rio do Campo | 1 | 2 | 0 | 0 |
+| Anexo XVI |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| SP | 350130 | Álvares Machado | 3 | 5 | 0 | 0 |
+| SP | 350170 | Américo Brasiliense | 9 | 0 | 0 | 0 |
+| SP | 351840 | Guaratinguetá | 9 | 8 | 0 | 0 |
+| SP | 351970 | Ibiúna | 30 | 0 | 0 | 0 |
+| SP | 352390 | Itu | 2 | 0 | 0 | 0 |
+| SP | 353140 | Monte Aprazível | 7 | 2 | 0 | 0 |
+| SP | 353270 | Nipoã | 2 | 0 | 0 | 0 |
+| SP | 353660 | Paulo de Faria | 1 | 3 | 0 | 0 |
+| SP | 354480 | Sales | 3 | 0 | 0 | 0 |
+| SP | 354880 | São Caetano do Sul | 0 | 0 | 9 | 8 |
+| SP | 355300 | Taguaí | 2 | 1 | 0 | 0 |
+| Anexo XVII |  |  |  |  |  |  |
+| UF | IBGE | Município | ESB1 Descredenciados | Credenciados Atualizado | ESB2 Descredenciados | Credenciados Atualizado |
+| TO | 170030 | Aguiarnópolis | 1 | 1 | 0 | 0 |
+| TO | 170220 | Araguatins | 3 | 6 | 0 | 0 |
+| TO | 171070 | Itaguatins | 1 | 1 | 0 | 0 |

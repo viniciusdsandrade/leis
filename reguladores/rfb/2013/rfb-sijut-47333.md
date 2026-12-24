@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47333/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47333/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47333"
-sha256_texto: "30a8a11f03d00ac261ec382cc54244f443e3c350e46736ea57833062a777a774"
+sha256_texto: "da918b7f7ec876767bff41cb80220dea5fc803b37180bb059edcf714e5c74d8e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 14, de 25 de outubro de 2013
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>Processo</p>    </td>   </tr>   <tr>    <td>    <p>Janine Surita Calderão</p>    </td>    <td>    <p>005.519.110-00</p>    </td>    <td>    <p>11050.721583/2013-60</p>    </td>   </tr>   <tr>    <td>    <p>Suélen    Caldeira  Saraiva</p>    </td>    <td>    <p>031.385.240-52</p>    </td>    <td>    <p>11050.721755/2013-03</p>    </td>   </tr>   <tr>    <td>    <p>Thiago Magalhães    D’Avila</p>    </td>    <td>    <p>018.618.900-10</p>    </td>    <td>    <p>11050.720760/2013-91</p>    </td>   </tr>   <tr>    <td>    <p>Vinicius    Surita</p>    </td>    <td>    <p>027.040.100-80</p>    </td>    <td>    <p>11050.721582/2013-15</p>    </td>   </tr>  </table>
+| NOME | CPF | Processo |
+| --- | --- | --- |
+| Janine Surita Calderão | 005.519.110-00 | 11050.721583/2013-60 |
+| Suélen Caldeira Saraiva | 031.385.240-52 | 11050.721755/2013-03 |
+| Thiago Magalhães D’Avila | 018.618.900-10 | 11050.720760/2013-91 |
+| Vinicius Surita | 027.040.100-80 | 11050.721582/2013-15 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

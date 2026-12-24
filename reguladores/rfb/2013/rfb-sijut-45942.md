@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45942/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45942/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45942"
-sha256_texto: "2ee0c75188157ff92462153069e7f3202ec0e950ef3df4d1b923af2e31a6add4"
+sha256_texto: "8945302723ef341299cecdb20a91361b4b6020405dd258471acdb48756ca8cbb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 22, de 11 de setembro de 2013
@@ -33,4 +33,9 @@ LUIZ GONZAGA VENTURA LEITE JÚNIOR
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>00.938.451/0001-74 </p>    </td>    <td>    <p>CACHAÇA AMAGO DA TRADIÇÃO    (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>Q </p>    </td>   </tr>   <tr>    <td>    <p>17.849.019/0001-00 </p>    </td>    <td>    <p>CACHAÇA ROSA BRANCA    (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>17.849.019/0001-00 </p>    </td>    <td>    <p>CACHAÇA FAZENDA PEDRA BRANCA    (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>17.849.019/0001-00 </p>    </td>    <td>    <p>CACHAÇA FAZENDA PEDRA BRANCA    (RECIPIENTE NAO-RETORNAVEL)</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>    <p>Q </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 00.938.451/0001-74 | CACHAÇA AMAGO DA TRADIÇÃO (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |
+| 17.849.019/0001-00 | CACHAÇA ROSA BRANCA (RECIPIENTE RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | K |
+| 17.849.019/0001-00 | CACHAÇA FAZENDA PEDRA BRANCA (RECIPIENTE RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | N |
+| 17.849.019/0001-00 | CACHAÇA FAZENDA PEDRA BRANCA (RECIPIENTE NAO-RETORNAVEL) | De 671ml até 1000ml | 2208.40.00 | Q |

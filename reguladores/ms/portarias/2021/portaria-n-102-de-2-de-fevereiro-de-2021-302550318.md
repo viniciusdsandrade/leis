@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Liga Paranaense de Combate ao Câncer/ Hospital Erasto Gaertner</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.591.049/0001-28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015644</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Liga Paranaense de Combate ao Câncer/ Hospital Erasto Gaertner
+
+II - CNPJ: 76.591.049/0001-28
+
+III - CNES: 0015644
+
+IV - endereço: Rua Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.
 
 **Art. 2º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL D: 24.29
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Beneficente Bom Samaritano/ Hospital e Maternidade Santa Rita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 04.792.670/0001-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2743469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Rio Branco, nº 101, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Associação Beneficente Bom Samaritano/ Hospital e Maternidade Santa Rita
+
+II - CNPJ: 04.792.670/0001-49
+
+III - CNES: 2743469
+
+IV - endereço: Avenida Rio Branco, nº 101, Bairro: Zona 04, Maringá/PR, CEP: 87.014-140.
 
 **Art. 3º** Fica concedida classificação, de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL D: 24.29
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Sociedade Literária e Caritativa Santo Agostinho/ Hospital São José</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.736.040/0008-90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2758164</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Coronel Pedro Benedet, nº 630, Bairro: Centro, Criciúma/SC, CEP: 88.811-508.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Sociedade Literária e Caritativa Santo Agostinho/ Hospital São José
+
+II - CNPJ: 92.736.040/0008-90
+
+III - CNES: 2758164
+
+IV - endereço: Rua Coronel Pedro Benedet, nº 630, Bairro: Centro, Criciúma/SC, CEP: 88.811-508.
 
 **Art. 4º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos em conformidade com o art. 228 e § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

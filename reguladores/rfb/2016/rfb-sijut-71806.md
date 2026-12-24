@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71806/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71806/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71806"
-sha256_texto: "f5f5b3e715281a78830d825f712fa56457d29350448baf334bd33e114f3f32a3"
+sha256_texto: "8c35c6b44c947f5b9f83d47bbef8c51a731c03ba6416c913b8efd3561e4c956f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 2, de 25 de fevereiro de 2016
@@ -27,7 +27,9 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EXPERTISE  			COMUNICACAO TOTAL LTDA - EPP</p>  		</td>  		<td>  			<p>03.069.255/0001-07</p>  		</td>  		<td>  			<p>10803.720021/2015-48</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo |
+| --- | --- | --- |
+| EXPERTISE COMUNICACAO TOTAL LTDA - EPP | 03.069.255/0001-07 | 10803.720021/2015-48 |
 
 **Art. 2º** A baixa cadastral tem efeitos a partir de 16/06/2015.
 

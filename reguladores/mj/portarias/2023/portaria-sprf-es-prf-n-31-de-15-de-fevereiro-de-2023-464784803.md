@@ -55,6 +55,23 @@ Peso Bruto Total Combinado (PBTC) para veículos ou combinações de veículos: 
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FERIADO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carnaval</p></td>      <td rowspan="1" colspan="1"><p>17/02/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carnaval</p></td>      <td rowspan="1" colspan="1"><p>18/02/2023</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carnaval</p></td>      <td rowspan="1" colspan="1"><p>21/02/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carnaval</p></td>      <td rowspan="1" colspan="1"><p>22/02/2023</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semana Santa</p></td>      <td rowspan="1" colspan="1"><p>06/04/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semana Santa</p></td>      <td rowspan="1" colspan="1"><p>07/04/2023</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Semana Santa</p></td>      <td rowspan="1" colspan="1"><p>09/04/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corpus Christi</p></td>      <td rowspan="1" colspan="1"><p>07/06/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corpus Christi</p></td>      <td rowspan="1" colspan="1"><p>08/06/2023</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corpus Christi</p></td>      <td rowspan="1" colspan="1"><p>11/06/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natal</p></td>      <td rowspan="1" colspan="1"><p>22/12/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natal</p></td>      <td rowspan="1" colspan="1"><p>23/12/2023</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natal</p></td>      <td rowspan="1" colspan="1"><p>25/12/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano Novo</p></td>      <td rowspan="1" colspan="1"><p>29/12/2023</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano Novo</p></td>      <td rowspan="1" colspan="1"><p>30/12/2023</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ano Novo</p></td>      <td rowspan="1" colspan="1"><p>01/01/2024</p></td>      <td rowspan="1" colspan="1"><p>15:00 às 22:00</p></td>     </tr>    </tbody>   </table>
+| FERIADO | DATA | HORÁRIO |
+| --- | --- | --- |
+| Carnaval | 17/02/2023 | 15:00 às 22:00 |
+| Carnaval | 18/02/2023 | 06:00 às 12:00 |
+| Carnaval | 21/02/2023 | 15:00 às 22:00 |
+| Carnaval | 22/02/2023 | 06:00 às 12:00 |
+| Semana Santa | 06/04/2023 | 15:00 às 22:00 |
+| Semana Santa | 07/04/2023 | 06:00 às 12:00 |
+| Semana Santa | 09/04/2023 | 15:00 às 22:00 |
+| Corpus Christi | 07/06/2023 | 15:00 às 22:00 |
+| Corpus Christi | 08/06/2023 | 06:00 às 12:00 |
+| Corpus Christi | 11/06/2023 | 15:00 às 22:00 |
+| Natal | 22/12/2023 | 15:00 às 22:00 |
+| Natal | 23/12/2023 | 06:00 às 12:00 |
+| Natal | 25/12/2023 | 15:00 às 22:00 |
+| Ano Novo | 29/12/2023 | 15:00 às 22:00 |
+| Ano Novo | 30/12/2023 | 06:00 às 12:00 |
+| Ano Novo | 01/01/2024 | 15:00 às 22:00 |
 
 EMERSON ANDER MILANEZI

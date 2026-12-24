@@ -31,4 +31,12 @@ Diretor-Geral
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p><strong>2022</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha Tronco</p></td>      <td rowspan="1" colspan="1"><p>12.282.809.106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal BH</p></td>      <td rowspan="1" colspan="1"><p>1.467.532.304</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal de Fábrica</p></td>      <td rowspan="1" colspan="1"><p>2.531.395.742</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"><p>16.281.737.153</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2"><strong>2022</strong></td></tr>
+<tr><td>Trecho</td><td>Meta (TKU)</td></tr>
+<tr><td>Linha Tronco</td><td>12.282.809.106</td></tr>
+<tr><td>Ramal BH</td><td>1.467.532.304</td></tr>
+<tr><td>Ramal de Fábrica</td><td>2.531.395.742</td></tr>
+<tr><td><strong>Total</strong></td><td>16.281.737.153</td></tr>
+</table>

@@ -43,13 +43,17 @@ Considerando a correspondente avaliação pela Coordenação Geral de Atenção 
 
 **Art. 1º** Fica desabilitado, para realização do Tratamento do Glaucoma com Medicamentos no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento a seguir descrito.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>291360</p></td>      <td rowspan="1" colspan="1"><p>ILHEUS</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL DE OLHOS ELCLIN LTDA</p></td>      <td rowspan="1" colspan="1"><p>2415933</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 291360 | ILHEUS | HOSPITAL DE OLHOS ELCLIN LTDA | 2415933 | MUNICIPAL | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA |
 
 **Parágrafo único.** Fica excluído, do referido estabelecimento, o código de habilitação 05.06
 
 **Art. 2º** Fica habilitado, para realização do Tratamento do Glaucoma com Medicamentos no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>291360</p></td>      <td rowspan="1" colspan="1"><p>ILHEUS</p></td>      <td rowspan="1" colspan="1"><p>CLINICA MEDICA OFTALMOSUL EIRELI</p></td>      <td rowspan="1" colspan="1"><p>7300565</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 291360 | ILHEUS | CLINICA MEDICA OFTALMOSUL EIRELI | 7300565 | MUNICIPAL | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA |
 
 **Parágrafo único.** Não haverá recurso novo para esta habilitação, uma vez que a Portaria GM/MS nº 3.011/2017 e a Portaria GM/MS nº 2.141/2018 já destinaram ao Município executor em seu Teto MAC, recurso financeiro para assistência aos pacientes acometidos de glaucoma.
 

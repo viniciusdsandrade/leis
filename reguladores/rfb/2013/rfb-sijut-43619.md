@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43619/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43619/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43619"
-sha256_texto: "49f42162465fe03147a078be01e762673cb5f72c2f0fb5546aab05513f0a0797"
+sha256_texto: "02eba84de08b675ec80ac84c42cb0b2263b118c87516400ea1265c24a3d77a79"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 148, de 4 de julho de 2013
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE CAXIAS DO SUL (RS), no uso da atribui
 
 Artigo único. Fica autorizado o fornecimento de 504 selos de controle Uísque Amarelo ao estabelecimento importador Möet Hennessy do Brasil - Vinhos e Destilados Ltda, inscrito no CNPJ sob nº 43.993.591/0004-09 e Registro Especial de Importador nº 10106/067, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por MacDonald & Muir Ltd, localizado em The Alba Campus, Livingston, West Lothian EH547LW, Scotland, UK:
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Uísque - Glenmorangie The Original    10 YO C/2 copos</p>    </td>    <td>    <p>Glenmorangie </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>43% </p>    </td>    <td>    <p>504 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| Uísque - Glenmorangie The Original 10 YO C/2 copos | Glenmorangie | 750 ml | 43% | 504 |
 
 LUIZ WESCHENFELDER

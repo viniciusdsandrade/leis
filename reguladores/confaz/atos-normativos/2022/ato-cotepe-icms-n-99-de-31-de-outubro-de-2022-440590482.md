@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado do
 
 **Art. 1º** Os itens 107 e 108 ficam incluídos ao Anexo Único do Ato COTEPE/ICMS nº 67, de 3 de dezembro de 2019, no campo referente ao Estado do Rio de Janeiro, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>107.</p></td>      <td rowspan="1" colspan="1"><p>OMNI TÁXI AÉREO S/A</p><p>CNPJ: 03.670.763/0014-52</p><p>IE: 11.745.261</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>108.</p></td>      <td rowspan="1" colspan="1"><p>OMNI TÁXI AÉREO S/A</p><p>CNPJ: 03.670.763/0012-90</p><p>IE: 11.671.993</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RIO DE JANEIRO</td></tr>
+<tr><td>107.</td><td>OMNI TÁXI AÉREO S/A<br>CNPJ: 03.670.763/0014-52<br>IE: 11.745.261</td></tr>
+<tr><td>108.</td><td>OMNI TÁXI AÉREO S/A<br>CNPJ: 03.670.763/0012-90<br>IE: 11.671.993</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

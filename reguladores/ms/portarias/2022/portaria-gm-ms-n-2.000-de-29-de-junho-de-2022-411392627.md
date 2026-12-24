@@ -61,4 +61,14 @@ CADASTROS NACIONAIS DE ESTABELECIMENTOS DE SAÚDE (CNES) REFERENTES AOS POLOS DO
 
 PARA FINS DA TRANSFERÊNCIA DO INCENTIVO DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>520030</p></td>      <td rowspan="1" colspan="1"><p>ALEXÂNIA</p></td>      <td rowspan="1" colspan="1"><p>9165142</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>313510</p></td>      <td rowspan="1" colspan="1"><p>JANAÚBA</p></td>      <td rowspan="1" colspan="1"><p>9868895</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>316800</p></td>      <td rowspan="1" colspan="1"><p>TAIOBEIRAS</p></td>      <td rowspan="1" colspan="1"><p>6905633</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412535</p></td>      <td rowspan="1" colspan="1"><p>SÃO JORGE DO PATROCÍNIO</p></td>      <td rowspan="1" colspan="1"><p>9373039</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355710</p></td>      <td rowspan="1" colspan="1"><p>VOTUPORANGA</p></td>      <td rowspan="1" colspan="1"><p>9429514</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>171890</p></td>      <td rowspan="1" colspan="1"><p>SANTA ROSA DO TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>7933681</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>6 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>6 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>GO</td><td>520030</td><td>ALEXÂNIA</td><td>9165142</td></tr>
+<tr><td>MG</td><td>313510</td><td>JANAÚBA</td><td>9868895</td></tr>
+<tr><td>MG</td><td>316800</td><td>TAIOBEIRAS</td><td>6905633</td></tr>
+<tr><td>PR</td><td>412535</td><td>SÃO JORGE DO PATROCÍNIO</td><td>9373039</td></tr>
+<tr><td>SP</td><td>355710</td><td>VOTUPORANGA</td><td>9429514</td></tr>
+<tr><td>TO</td><td>171890</td><td>SANTA ROSA DO TOCANTINS</td><td>7933681</td></tr>
+<tr><td colspan="2">TOTAL</td><td>6 MUNICÍPIOS</td><td>6 POLOS</td></tr>
+</table>

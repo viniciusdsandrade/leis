@@ -35,10 +35,16 @@ Diretor-Presidente
 
 SUBSTÂNCIAS INCLUÍDAS NA RELAÇÃO DE "POLÍMEROS, COPOLÍMEROS E SUAS MISTURAS, PREPARADOS A PARTIR DOS SEGUINTES MONOMEROS" AUTORIZADOS PARA USO COMO "REVESTIMENTOS" PELA "SEGUNDA PARTE - PELÍCULA DE CELULOSE REGENERADA REVESTIDA" DO ANEXO DA RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 217, 2002.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Denominações</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Restrições</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido adípico</p></td>      <td rowspan="1" colspan="1"><p>Não harmonizado no Mercosul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ácido tereftálico</p></td>      <td rowspan="1" colspan="1"><p>LME = 7,5 mg/kg.</p><p>Não harmonizado no Mercosul.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1,4-butanodiol</p></td>      <td rowspan="1" colspan="1"><p>LME = 5 mg/kg.</p><p>Não harmonizado no Mercosul.</p></td>     </tr>    </tbody>   </table>
+| **Denominações** | **Restrições** |
+| --- | --- |
+| Ácido adípico | Não harmonizado no Mercosul. |
+| Ácido tereftálico | LME = 7,5 mg/kg.<br>Não harmonizado no Mercosul. |
+| 1,4-butanodiol | LME = 5 mg/kg.<br>Não harmonizado no Mercosul. |
 
 ## ANEXO II
 
 SUBSTÂNCIA INCLUÍDA NA RELAÇÃO DE "ADITIVOS ESPECÍFICOS DE REVESTIMENTO" AUTORIZADOS PARA USO COMO "REVESTIMENTOS" PELA "SEGUNDA PARTE - PELÍCULA DE CELULOSE REGENERADA REVESTIDA" DO ANEXO DA RESOLUÇÃO DE DIRETORIA COLEGIADA - RDC Nº 217, 2002.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Denominações</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Restrições</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Éster de colofônia com glicerol</p></td>      <td rowspan="1" colspan="1"><p>Não harmonizado no Mercosul.</p></td>     </tr>    </tbody>   </table>
+| **Denominações** | **Restrições** |
+| --- | --- |
+| Éster de colofônia com glicerol | Não harmonizado no Mercosul. |

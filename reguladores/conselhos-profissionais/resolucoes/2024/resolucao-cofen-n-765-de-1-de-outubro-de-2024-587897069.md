@@ -119,8 +119,18 @@ VENCELAU JACKSON DA CONCEIÇÃO PANTOJA
 
 ANEXO VALORES MÁXIMOS DE TAXAS E SERVIÇOS A SEREM COBRADOS PELOS CONSELHOS REGIONAIS DE ENFERMAGEM
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TAXAS</p></td>      <td rowspan="1" colspan="1"><p>VALORES MÁXIMOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de expedição de carteira profissional (art. 10, I, Lei nº 5.905/73)</p></td>      <td rowspan="1" colspan="1"><p>R$ 153,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de anotação de responsabilidade técnica (Lei nº 12.514/2011, art. 11)</p></td>      <td rowspan="1" colspan="1"><p>R$ 253,23</p></td>     </tr>    </tbody>   </table>
+| TAXAS | VALORES MÁXIMOS |
+| --- | --- |
+| Taxa de expedição de carteira profissional (art. 10, I, Lei nº 5.905/73) | R$ 153,69 |
+| Taxa de anotação de responsabilidade técnica (Lei nº 12.514/2011, art. 11) | R$ 253,23 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SERVIÇOS</p></td>      <td rowspan="1" colspan="1"><p>VALORES</p><p>MÁXIMOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de autorização para o exercício profissional no exterior</p></td>      <td rowspan="1" colspan="1"><p>R$ 177,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de inscrição e registro de pessoa física</p></td>      <td rowspan="1" colspan="1"><p>R$ 236,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de inscrição e registro de pessoa jurídica</p></td>      <td rowspan="1" colspan="1"><p>R$ 472,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de reinscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 236,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de transferência de inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 118,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de certidão narrativa</p></td>      <td rowspan="1" colspan="1"><p>R$ 47,29</p></td>     </tr>    </tbody>   </table>
+| SERVIÇOS | VALORES<br>MÁXIMOS |
+| --- | --- |
+| Serviço de autorização para o exercício profissional no exterior | R$ 177,33 |
+| Serviço de inscrição e registro de pessoa física | R$ 236,45 |
+| Serviço de inscrição e registro de pessoa jurídica | R$ 472,90 |
+| Serviço de reinscrição | R$ 236,45 |
+| Serviço de transferência de inscrição | R$ 118,30 |
+| Serviço de certidão narrativa | R$ 47,29 |
 
 Obs.: Esclarecemos que a tabela contendo os preços de taxas e de serviços já se encontra com os valores corrigidos pelo índice de 3,71% correspondente ao Índice Nacional de Preços ao Consumidor, do período, conforme estabelecido no § 1º do artigo 6º, da Lei nº 12.514/2011.

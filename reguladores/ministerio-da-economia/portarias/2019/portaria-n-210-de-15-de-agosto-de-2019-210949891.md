@@ -33,7 +33,11 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>24.902</p></td><td><p>24.902</p></td><td><p>24.902</p></td><td><p>24.902</p></td><td><p>24.902</p></td></tr><tr><td><p>53000 Ministério do Desenvolvimento Regional</p></td><td><p>5.000</p></td><td><p>5.000</p></td><td><p>5.000</p></td><td><p>5.000</p></td><td><p>5.000</p></td></tr><tr><td><p>Total</p></td><td><p>29.902</p></td><td><p>29.902</p></td><td><p>29.902</p></td><td><p>29.902</p></td><td><p>29.902</p></td></tr></table>
+| ÓRGÃOS | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 22000 Ministério da Agricultura, Pecuária e Abastecimento | 24.902 | 24.902 | 24.902 | 24.902 | 24.902 |
+| 53000 Ministério do Desenvolvimento Regional | 5.000 | 5.000 | 5.000 | 5.000 | 5.000 |
+| Total | 29.902 | 29.902 | 29.902 | 29.902 | 29.902 |
 
 (1) Fontes: Todas as fontes, exceto as fontes 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +49,9 @@ ACRÉSCIMO DOS LIMITES DE PAGAMENTO RELATIVOS A DOTAÇÕES CONSTANTES DA LEI OR�
 
 R$ mil
 
-<table><tr></tr><tr><td><p>ÓRGÃOS</p></td><td><p>Até Ago</p></td><td><p>Até Set</p></td><td><p>Até Out</p></td><td><p>Até Nov</p></td><td><p>Até Dez</p></td></tr><tr><td><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>98</p></td><td><p>98</p></td><td><p>98</p></td><td><p>98</p></td><td><p>98</p></td></tr></table>
+| ÓRGÃOS | Até Ago | Até Set | Até Out | Até Nov | Até Dez |
+| --- | --- | --- | --- | --- | --- |
+| 22000 Ministério da Agricultura, Pecuária e Abastecimento | 98 | 98 | 98 | 98 | 98 |
 
 (1) Fontes: 150, 163, 180, 181, 196, 250, 263, 280, 281, 293 e 296 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

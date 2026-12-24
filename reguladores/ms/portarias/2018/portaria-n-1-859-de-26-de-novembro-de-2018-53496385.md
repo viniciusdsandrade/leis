@@ -27,7 +27,9 @@ Considerando os pareceres favoráveis dos respectivos gestores locais do SUS, re
 
 **Art. 1º** Fica habilitada, em regime de Hospital Dia, a unidade de saúde a seguir relacionada, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 4 leitos, nos termos da Portaria de Consolidação n° 2/GM/MS, de 28 de setembro de 2017:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SP</p></td><td><p>Sumaré</p></td><td><p>9330070</p></td><td><p>28.184.764/0001-01</p></td><td><p>Aspen Med</p><p></p></td><td><p>Municipal</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Sumaré | 9330070 | 28.184.764/0001-01 | Aspen Med | Municipal |
 
 **Art. 2º** A habilitação concedida por esta Portaria, não acarretará alteração no teto financeiro do estado e/ou município. O serviço de atendimento em regime de Hospital Dia não gera impacto financeiro já que, nesta modalidade de assistência, as cobranças dos procedimentos são efetuadas por meio de Autorização de Internação Hospitalar (AIH), conforme legislação.
 

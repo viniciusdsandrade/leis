@@ -57,8 +57,12 @@ EDUARDO PAZUELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td><p>AM</p></td><td><p>1301605</p></td><td><p>Fonte Boa</p></td><td><p>0001681923</p></td><td><p>4</p></td><td><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- |
+| AM | 1301605 | Fonte Boa | 0001681923 | 4 | 4 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da UBSF/ESFF</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico (Enfermagem l)</p></td><td><p>Auxiliar ou Técnico (Saúde Bucal)</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1301605</p></td><td><p>Fonte Boa</p></td><td><p>1681923</p></td><td><p>-</p></td><td><p>11</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESFF | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico (Enfermagem l) | Auxiliar ou Técnico (Saúde Bucal) | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301605 | Fonte Boa | 1681923 | - | 11 | 8 | - | 2 |

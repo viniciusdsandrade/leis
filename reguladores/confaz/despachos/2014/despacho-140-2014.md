@@ -25,18 +25,29 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Pajeú Consultoria de Informática Ltda    </p>   </td>   <td>    <p>     41.037.029/0001-25    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1902014, nome: VendasECF, versão: 15010602, código MD-5: D17BD704B35EE42E6341D7D8A37959E6  *VENDASECF    </p>   </td>  </tr><tr><td>    <p>     CONCENTRO MARCAS LTDA    </p>   </td>   <td>    <p>     01.520.667/0001-88    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1522014, nome: Autcom97, versão: 4.1.5, código MD-5: cddc610590fae15295385bb5344e56f4  *ECF    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Pajeú Consultoria de Informática Ltda | 41.037.029/0001-25 | Laudo de Análise Funcional de PAF-ECF número: POL1902014, nome: VendasECF, versão: 15010602, código MD-5: D17BD704B35EE42E6341D7D8A37959E6 \*VENDASECF |
+| CONCENTRO MARCAS LTDA | 01.520.667/0001-88 | Laudo de Análise Funcional de PAF-ECF número: POL1522014, nome: Autcom97, versão: 4.1.5, código MD-5: cddc610590fae15295385bb5344e56f4 \*ECF |
 
 2\. Fundação Visconde de Cairu - FVC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Grimário Pereira da Trindade - ME    </p>   </td>   <td>    <p>     00.357.834/0001-59    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FVC0582014, nome: Pristech Caixa, versão: 4.0.0.0, código MD-5:    </p>    <p>     064c773056a7fbd79bf1fa9fbf976709    </p>   </td>  </tr><tr><td>    <p>     SUPERCHACAL INFORMATICA E SERVIÇOS LTDA    </p>   </td>   <td>    <p>     18.740.976/0001-66    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FVC0502014, nome: SuperChacalPdv, versão: 1.00, código MD-5:    </p>    <p>     1975a20d6d995a2d8335218e5fc7d10b    </p>   </td>  </tr><tr><td>    <p>     Carlos Alberto Paulo de Brito ME    </p>   </td>   <td>    <p>     24.434.763/0001-09    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FVC0552014, nome: CASHIER, versão: 3.2, código MD-5:    </p>    <p>     d497378b1fae6546c12299ef5e69dd80    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Grimário Pereira da Trindade - ME | 00.357.834/0001-59 | Laudo de Análise Funcional de PAF-ECF número: FVC0582014, nome: Pristech Caixa, versão: 4.0.0.0, código MD-5:<br>064c773056a7fbd79bf1fa9fbf976709 |
+| SUPERCHACAL INFORMATICA E SERVIÇOS LTDA | 18.740.976/0001-66 | Laudo de Análise Funcional de PAF-ECF número: FVC0502014, nome: SuperChacalPdv, versão: 1.00, código MD-5:<br>1975a20d6d995a2d8335218e5fc7d10b |
+| Carlos Alberto Paulo de Brito ME | 24.434.763/0001-09 | Laudo de Análise Funcional de PAF-ECF número: FVC0552014, nome: CASHIER, versão: 3.2, código MD-5:<br>d497378b1fae6546c12299ef5e69dd80 |
 
 3\. Fundação Educacional Serra dos Órgãos – FSO
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Alterdata Tecnologia Em Informática LTDA    </p>   </td>   <td>    <p>     36.462.778/0001-60    </p>   </td>   <td>    <p>     Laudo de                       Análise                       Funcional                        de                        PAF-ECF número: FSO0372013R1,                          nome: PDV Alterdata, versão: 6.1353.5, código                                                              MD-5:    </p>    <p>     BB833E5F450FBF66587F41ADFF963436    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Alterdata Tecnologia Em Informática LTDA | 36.462.778/0001-60 | Laudo de Análise Funcional de PAF-ECF número: FSO0372013R1, nome: PDV Alterdata, versão: 6.1353.5, código MD-5:<br>BB833E5F450FBF66587F41ADFF963436 |
 
 4.Pontifícia Universidade Católica de São Paulo -PUC-SP
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>                      LINX  SISTEMAS E CONSULTORIA LTDA    </p>   </td>   <td>    <p>     54.517.628/0001-98    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  PSP0202014, nome: DIAPAF, versão: v04.80, código MD-5:    </p>    <p>     ffddec4b0060344c62d51360c0366ade    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número PSP0202014, nome: DIAPAF, versão: v04.80, código MD-5:<br>ffddec4b0060344c62d51360c0366ade |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

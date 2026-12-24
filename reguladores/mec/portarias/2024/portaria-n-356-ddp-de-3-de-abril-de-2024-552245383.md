@@ -29,10 +29,18 @@ Nº de Vagas: 03 (três), sendo 01 (uma) destas, preferencialmente, reservada pa
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Flávia Fernandes Sánchez</p></td>      <td rowspan="1" colspan="1"><p>8,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Raoni Borges</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Pamela Raissa Craveiro de Melo</p></td>      <td rowspan="1" colspan="1"><p>7,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Cezar Hiroshi Komiya</p></td>      <td rowspan="1" colspan="1"><p>7,05</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Flávia Fernandes Sánchez | 8,38 |
+| 2º | Raoni Borges | 8,33 |
+| 3º | Pamela Raissa Craveiro de Melo | 7,72 |
+| 4º | Cezar Hiroshi Komiya | 7,05 |
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Raoni Borges</p></td>      <td rowspan="1" colspan="1"><p>8,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Cezar Hiroshi Komiya</p></td>      <td rowspan="1" colspan="1"><p>7,05</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Raoni Borges | 8,33 |
+| 2º | Cezar Hiroshi Komiya | 7,05 |
 
 CARLA CERDOTE DA SILVA

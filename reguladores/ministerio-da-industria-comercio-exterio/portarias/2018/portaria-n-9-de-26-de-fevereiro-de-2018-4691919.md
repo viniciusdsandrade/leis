@@ -21,7 +21,17 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, SUBSTITUTO, DO MINISTÉRIO DA INDÚSTRIA, C
 
 "Art. 1º-C. A partir de 28 de fevereiro de 2018, as seguintes entidades ficam habilitadas a emitir COD nas exportações preferenciais à Argentina realizadas ao amparo dos Acordos de Complementação Econômica Nºs 14 e 18:
 
-<table><tr></tr><tr><td><p>Entidade</p></td><td><p>Código da Entidade para emissão do Certificado de Origem Digital (COD)</p></td></tr><tr><td><p>Federação das Associações Comerciais e Empresariais da Bahia (FACEB)</p></td><td><p>010</p></td></tr><tr><td><p>Federação das Indústrias do Distrito Federal (FIBRA)</p></td><td><p>031</p></td></tr><tr><td><p>Federação das Indústrias do Estado da Bahia (FIEB)</p></td><td><p>032</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Goiás (FIEG)</p></td><td><p>035</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Roraima (FIERR)</p></td><td><p>039</p></td></tr><tr><td><p>Federação das Indústrias do Estado de Santa Catarina (FIESC)</p></td><td><p>040</p></td></tr><tr><td><p>Federação das Indústrias do Estado do Espírito Santo (FINDES)</p></td><td><p>046</p></td></tr><tr><td><p>Federação do Comércio de Bens, Serviços e Turismo de Santa Catarina (FECOMÉRCIO SC)</p></td><td><p>069</p></td></tr><tr><td><p>Federação do Comércio de Bens, Serviços e Turismo do Estado do Espírito Santo (FECOMERCIO ES)</p></td><td><p>074</p></td></tr></table>
+| Entidade | Código da Entidade para emissão do Certificado de Origem Digital (COD) |
+| --- | --- |
+| Federação das Associações Comerciais e Empresariais da Bahia (FACEB) | 010 |
+| Federação das Indústrias do Distrito Federal (FIBRA) | 031 |
+| Federação das Indústrias do Estado da Bahia (FIEB) | 032 |
+| Federação das Indústrias do Estado de Goiás (FIEG) | 035 |
+| Federação das Indústrias do Estado de Roraima (FIERR) | 039 |
+| Federação das Indústrias do Estado de Santa Catarina (FIESC) | 040 |
+| Federação das Indústrias do Estado do Espírito Santo (FINDES) | 046 |
+| Federação do Comércio de Bens, Serviços e Turismo de Santa Catarina (FECOMÉRCIO SC) | 069 |
+| Federação do Comércio de Bens, Serviços e Turismo do Estado do Espírito Santo (FECOMERCIO ES) | 074 |
 
 (NR)"
 

@@ -51,19 +51,30 @@ c)..............................................................................
 
 "...........................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6. Descrever os efeitos relevantes da regulação estatal sobre as atividades do emissor, comentando especificamente:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+1.6. Descrever os efeitos relevantes da regulação estatal sobre as atividades do emissor, comentando especificamente:
 
 ............................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>7.2. Em relação especificamente ao conselho de administração, indicar:</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>    </tbody>   </table>
+| 7.2. Em relação especificamente ao conselho de administração, indicar: | X |
+| --- | --- |
 
 ...........................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>8.6. Em relação à cada outorga de opções de compra de ações realizada nos 3 últimos exercícios sociais e previstas para o exercício social corrente, do conselho de administração e da diretoria estatutária, elaborar tabela com o seguinte conteúdo:</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a. órgão</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b. número total de membros</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c. número de membros remunerados</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>    </tbody>   </table>
+| 8.6. Em relação à cada outorga de opções de compra de ações realizada nos 3 últimos exercícios sociais e previstas para o exercício social corrente, do conselho de administração e da diretoria estatutária, elaborar tabela com o seguinte conteúdo: | X |
+| --- | --- |
+| a. órgão | X |
+| b. número total de membros | X |
+| c. número de membros remunerados | X |
 
 ..........................................................................................................................
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>10.1. Descrever os recursos humanos do emissor, fornecendo as seguintes informações:</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a. número de empregados, total e por grupos, com base na atividade desempenhada, na localização geográfica e em indicadores de diversidade, que, dentro de cada nível hierárquico do emissor, abranjam:</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>i. identidade autodeclarada de gênero</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ii. identidade autodeclarada de cor ou raça</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>iii. faixa etária</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>iv. outros indicadores de diversidade que o emissor entenda relevantes</p></td>      <td rowspan="1" colspan="1"><p>X</p></td>     </tr>    </tbody>   </table>
+| 10.1. Descrever os recursos humanos do emissor, fornecendo as seguintes informações: | X |
+| --- | --- |
+| a. número de empregados, total e por grupos, com base na atividade desempenhada, na localização geográfica e em indicadores de diversidade, que, dentro de cada nível hierárquico do emissor, abranjam: | X |
+| i. identidade autodeclarada de gênero | X |
+| ii. identidade autodeclarada de cor ou raça | X |
+| iii. faixa etária | X |
+| iv. outros indicadores de diversidade que o emissor entenda relevantes | X |
 
 ..................................................................................................................." (NR)
 

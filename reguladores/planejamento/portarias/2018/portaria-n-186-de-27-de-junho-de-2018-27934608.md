@@ -33,7 +33,13 @@ REDUÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td><p>42000</p></td><td><p>Ministério da Cultura</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.704.894</p></td><td><p>3.704.894</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério da Integração Nacional</p></td><td><p>41.694.406</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>41.694.406</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>41.694.406</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3.704.894</p></td><td><p>45.399.300</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 42000 | Ministério da Cultura | 0 | 0 | 0 | 3.704.894 | 3.704.894 |
+| 53000 | Ministério da Integração Nacional | 41.694.406 | 0 | 0 | 0 | 41.694.406 |
+|  | TOTAL | 41.694.406 | 0 | 0 | 3.704.894 | 45.399.300 |
 
 ## ANEXO II
 
@@ -43,4 +49,11 @@ ACRÉSCIMO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td><p>53000</p></td><td><p>Ministério da Integração Nacional</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>39.822.000</p></td><td><p>39.822.000</p></td></tr><tr><td><p>63000</p></td><td><p>Advocacia-Geral da União</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>577.300</p></td><td><p>577.300</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério dos Direitos Humanos</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>5.000.000</p></td><td><p>5.000.000</p></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>45.399.300</p></td><td><p>45.399.300</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 53000 | Ministério da Integração Nacional | 0 | 0 | 0 | 39.822.000 | 39.822.000 |
+| 63000 | Advocacia-Geral da União | 0 | 0 | 0 | 577.300 | 577.300 |
+| 81000 | Ministério dos Direitos Humanos | 0 | 0 | 0 | 5.000.000 | 5.000.000 |
+|  | TOTAL | 0 | 0 | 0 | 45.399.300 | 45.399.300 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55776/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55776/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55776"
-sha256_texto: "cffc735ccc26db048cd30b0f5512d2d070be8e468644044a7ab79b429fab1d50"
+sha256_texto: "9a5ecbc1faa75913435e9272e505e20b0d4ed38a85f80aa29bd2ca9f333abb62"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 42, de 2 de setembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM GUARULHOS - SP, no uso das atribuiç�
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da empresa abaixo relacionada , por não ter sido localizada no endereço constante do CNPJ.
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>03.415.125/0001-70  				  				</p>  			</td>  			<td>  				<p>ALLSAFE  				RETEM INDUSTRIA METALURGICA LTDA</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 03.415.125/0001-70 | ALLSAFE RETEM INDUSTRIA METALURGICA LTDA |
 
 **Art. 2º** Reputam-se, pois, inidôneos os documentos emitidos por essa empresa, não produzindo efeitos tributários em favor de terceiros interessados.
 

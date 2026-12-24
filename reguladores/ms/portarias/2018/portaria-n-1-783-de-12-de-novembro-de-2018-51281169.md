@@ -37,13 +37,19 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 10 SP 39</p></td></tr><tr><td><p>II - membro: Maria Dulce Silveira Collassanti, hematologista e hemoterapeuta, CRM 33160;</p></td></tr><tr><td><p>III - membro: Maria Aparecida Zanichelli, patologista clínica, CRM 22651.</p></td></tr></table>
+I - Nº do SNT 1 21 10 SP 39
+
+II - membro: Maria Dulce Silveira Collassanti, hematologista e hemoterapeuta, CRM 33160;
+
+III - membro: Maria Aparecida Zanichelli, patologista clínica, CRM 22651.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 252 SAS/MS, de 27 de fevereiro de 2018, publicada no Diário Oficial da União nº 43, de 5 de março de 2018, Seção 1, páginas 54 e 55, o membro a seguir:
 
 CÓRNEA/ESCLERA: 24.07
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 SP 191</p></td></tr><tr><td><p>II - membro: Murillo Santinello, ofatalmologista, CRM 168489.</p></td></tr></table>
+I - Nº do SNT 1 11 02 SP 191
+
+II - membro: Murillo Santinello, ofatalmologista, CRM 168489.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

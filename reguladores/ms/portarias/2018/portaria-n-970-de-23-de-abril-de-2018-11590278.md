@@ -29,7 +29,9 @@ Considerando a Resolução da CIB nº 220/2014, de 23 de outubro de 2014, que ap
 
 **Art. 1º** Fica alterada a classificação do Centro de Especialidades Odontológicas (CEO), de Tipo 2 para Tipo 3, do Município a seguir relacionado:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. Mun.</p></td><td><p>MUNICÍPIO</p></td><td><p>CÓDIGO NO CNES</p></td><td><p>TIPO DE REPASSE</p></td><td><p>NOME FANTASIA</p></td><td><p>PORTARIA DE HABILITAÇÃO DO CUSTEIO MENSAL</p></td><td><p>PORTARIA DE AUMENTO DO RECURSO DE CUSTEIO MENSAL</p></td></tr><tr><td><p>TO</p></td><td><p>172100</p></td><td><p>Palmas</p></td><td><p>2492547</p></td><td><p>Municipal</p></td><td><p>CENTRO DE ESPECIALIDADES ODONTOLOGICAS</p></td><td><p>N° 2.192/GM/MS, de 8 de outubro de 2004</p></td><td><p>Nº 1.341/GM/MS, de 13 de junho de 2012.</p></td></tr></table>
+| UF | CÓD. Mun. | MUNICÍPIO | CÓDIGO NO CNES | TIPO DE REPASSE | NOME FANTASIA | PORTARIA DE HABILITAÇÃO DO CUSTEIO MENSAL | PORTARIA DE AUMENTO DO RECURSO DE CUSTEIO MENSAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | 172100 | Palmas | 2492547 | Municipal | CENTRO DE ESPECIALIDADES ODONTOLOGICAS | N° 2.192/GM/MS, de 8 de outubro de 2004 | Nº 1.341/GM/MS, de 13 de junho de 2012. |
 
 **Parágrafo único.** O Município, de que trata este artigo, deixará de receber R$ 11.000,00 (onze mil reais) e passará a receber R$ 19.250,00 (dezenove mil duzentos e cinquenta reais) referente ao incentivo financeiro destinado ao custeio mensal do serviço especializado de saúde bucal.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56716/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56716/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56716"
-sha256_texto: "8ae87fbdba5956e2facfa35ee1aa3b3b940103fec7296723a4227cd753f21437"
+sha256_texto: "4cd0a2dec5678e54e440615e8dbade64f773a4e08162b0715ce3061bac7ffcc9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 9, de 30 de setembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE PARANAGU
 
 **Art. 1º** A inclusão no Registro de Despachantes Aduaneiros da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>941.773.769-49</p>  		</td>  		<td>  			<p>FERNANDA  			MARTINS DA SILVA</p>  		</td>  		<td>  			<p>10907.721637/2014-97</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 941.773.769-49 | FERNANDA MARTINS DA SILVA | 10907.721637/2014-97 |
 
 **Art. 2º** O Despachante Aduaneiro supramencionado deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de despachantes aduaneiros e ajudantes de despachante aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

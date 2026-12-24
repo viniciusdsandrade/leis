@@ -39,7 +39,13 @@ P R O T O C O L O
 
 **II - o item 37 ao Anexo Único** , com a seguinte redação:
 
-<table><tr><td>     <p>             37-    FILIAL LUCAS DO RIO VERDE II       </p><p></p>                <p>             Rodovia    MT 449, s/nº, Km 4,6 – Lucas do Rio Verde – MT       </p><p></p>                <p>             Inscrição    Estadual n. 13.324.155-6       </p><p></p>                <p>             CNPJ    n. 77.294.254/0055-87       </p><p></p>               </td>   </tr></table>
+37- FILIAL LUCAS DO RIO VERDE II
+
+Rodovia MT 449, s/nº, Km 4,6 – Lucas do Rio Verde – MT
+
+Inscrição Estadual n. 13.324.155-6
+
+CNPJ n. 77.294.254/0055-87
 
 **Cláusula segunda** Ficam convalidados os procedimentos adotados em conformidade com as alterações introduzidas pela cláusula primeira, até a data da publicação deste protocolo.
 

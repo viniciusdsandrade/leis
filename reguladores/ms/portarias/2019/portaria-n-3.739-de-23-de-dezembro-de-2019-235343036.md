@@ -29,4 +29,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>NO_PROPOSTA</p></td><td><p>VALOR_PROPOSTA</p></td><td><p>CÓDIGO_EMENDA</p></td><td><p>VALOR_PARLAMENTAR</p></td><td><p>FUNCIONAL_PROGRAMÁTICA</p></td></tr><tr><td><p>BA</p></td><td><p>PILAO ARCADO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000279765201900</p></td><td><p>62.289,00</p></td><td><p>30610002</p></td><td><p>62.289,00</p></td><td><p>1030120152E890029</p></td></tr><tr><td><p>BA</p></td><td><p>SENTO SE</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>36000277645201900</p></td><td><p>125.000,00</p></td><td><p>27500006</p></td><td><p>125.000,00</p></td><td><p>1030120152E890029</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | NO\_PROPOSTA | VALOR\_PROPOSTA | CÓDIGO\_EMENDA | VALOR\_PARLAMENTAR | FUNCIONAL\_PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | PILAO ARCADO | FUNDO MUNICIPAL DE SAÚDE | 36000279765201900 | 62.289,00 | 30610002 | 62.289,00 | 1030120152E890029 |
+| BA | SENTO SE | FUNDO MUNICIPAL DE SAÚDE | 36000277645201900 | 125.000,00 | 27500006 | 125.000,00 | 1030120152E890029 |

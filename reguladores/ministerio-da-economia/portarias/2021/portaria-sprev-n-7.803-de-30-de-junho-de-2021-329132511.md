@@ -41,7 +41,17 @@ ANEXO I DO TERMO DE ADESÃO AO SISTEMA COMPREV
 
 INDICAÇÃO DE DADOS BANCÁRIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Ente Federativo:</p><p></p></td>      <td rowspan="1" colspan="1"><p>UF:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CNPJ do Ente Federativo:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Órgão ou Entidade Gestora do RPPS:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>CNPJ do Órgão ou Entidade Gestora do RPPS:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>e-mail da Unidade Gestora: </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Banco:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código do Banco:</p><p></p></td>      <td rowspan="1" colspan="1"><p>Agência:</p><p></p></td>      <td rowspan="1" colspan="1"><p>C/C:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Conta Corrente vinculada ao CNPJ nº: </p><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Ente Federativo:</td><td>UF:</td></tr>
+<tr><td colspan="3">CNPJ do Ente Federativo:</td></tr>
+<tr><td colspan="3">Órgão ou Entidade Gestora do RPPS:</td></tr>
+<tr><td colspan="3">CNPJ do Órgão ou Entidade Gestora do RPPS:</td></tr>
+<tr><td colspan="3">e-mail da Unidade Gestora:</td></tr>
+<tr><td colspan="3">Banco:</td></tr>
+<tr><td>Código do Banco:</td><td>Agência:</td><td>C/C:</td></tr>
+<tr><td colspan="3">Conta Corrente vinculada ao CNPJ nº:</td></tr>
+</table>
 
 Declaro que a conta bancária indicada neste Anexo I é de titularidade do Regime Próprio de Previdência Social e foi aberta com a finalidade exclusiva de movimentação de recursos previdenciários, nos termos do art. 15 do Decreto nº 10.188, de 2019, observando a Cláusula 2.2 do Termo de Adesão.
 

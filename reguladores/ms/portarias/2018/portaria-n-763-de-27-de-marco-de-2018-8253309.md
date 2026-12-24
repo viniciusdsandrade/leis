@@ -25,7 +25,9 @@ Considerando a Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017
 
 **Art. 1º** Fica habilitado o Hospital Geral de Itapevi, CNES 2078104, IBGE 3522505, no Município de Itapevi, Estado de São Paulo, como Referência Hospitalar na Atenção à Saúde em Gestação de Alto Risco Tipo 2 (Cód. Habilitação 14.14), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Nº de leitos</p></td><td><p>Valor anual</p></td></tr><tr><td><p>SP</p></td><td><p>3522505</p></td><td><p>Itapevi</p></td><td><p>2078104</p></td><td><p>Hospital Geral de Itapevi</p></td><td><p>Estadual</p></td><td><p>8</p></td><td><p>1.191.360,00</p></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Nº de leitos | Valor anual |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 3522505 | Itapevi | 2078104 | Hospital Geral de Itapevi | Estadual | 8 | 1.191.360,00 |
 
 **Art. 2º** Ficam estabelecidos recursos do Bloco da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar a serem incorporados ao Componente Limite Financeiro da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar do Estado de São Paulo, no montante anual de R$ 1.191.360,00 (um milhão, cento e noventa e um mil e trezentos e sessenta reais).
 

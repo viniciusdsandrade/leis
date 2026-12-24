@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SOFTLINE SOLUÇÕES EM SISTEMAS PARA VAREJO LTDA EPP</p> </td> <td> <p> </p> <p>59.763.490/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL1922016, nome: Sac Express, versão: 6.2.3, código MD5:</p> <p>72977BC0BBDBD629F89EBA6D951E88B7 *MENUPAF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOFTLINE SOLUÇÕES EM SISTEMAS PARA VAREJO LTDA EPP | 59.763.490/0001-20 | Laudo de Análise Funcional PAF-ECF número: POL1922016, nome: Sac Express, versão: 6.2.3, código MD5:<br>72977BC0BBDBD629F89EBA6D951E88B7 \*MENUPAF |
 
 2\. Universidade do Sul de SC - UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ELIZAMAR CASAGRANDE ME</p> </td> <td> <p> </p> <p> 01.272.811/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0452016, nome: Cash PDV versão: 6.3.1, código MD5: f850f769b52f1d93ed49995a6b45fe50</p> <p> PDV32</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ELIZAMAR CASAGRANDE ME | 01.272.811/0001-04 | Laudo de Análise Funcional PAF-ECF número: UNS0452016, nome: Cash PDV versão: 6.3.1, código MD5: f850f769b52f1d93ed49995a6b45fe50<br>PDV32 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

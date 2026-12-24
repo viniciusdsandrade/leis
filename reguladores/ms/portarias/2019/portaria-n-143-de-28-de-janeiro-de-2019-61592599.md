@@ -33,11 +33,23 @@ NÍVEL C: 24.28
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital São Rafael S. A</p></td></tr><tr><td><p>II - CNPJ: 27.372.066/0001-69</p></td></tr><tr><td><p>III - CNES: 0003808</p></td></tr><tr><td><p>IV - endereço: Avenida São Rafael, n° 2.152, Bairro: São Marcos, Salvador/BA, CEP: 41.253-190.</p></td></tr></table>
+I - denominação: Hospital São Rafael S. A
+
+II - CNPJ: 27.372.066/0001-69
+
+III - CNES: 0003808
+
+IV - endereço: Avenida São Rafael, n° 2.152, Bairro: São Marcos, Salvador/BA, CEP: 41.253-190.
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba</p></td></tr><tr><td><p>II - CNPJ: 76.613.835/0001-89</p></td></tr><tr><td><p>III - CNES: 0015334</p></td></tr><tr><td><p>IV - endereço: Praça Rui Barbosa, n° 694, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.</p></td></tr></table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de Curitiba
+
+II - CNPJ: 76.613.835/0001-89
+
+III - CNES: 0015334
+
+IV - endereço: Praça Rui Barbosa, n° 694, Bairro: Centro, Curitiba/PR, CEP: 80.010-030.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

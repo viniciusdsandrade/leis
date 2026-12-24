@@ -23,7 +23,9 @@ O PRESIDENTE DA COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Programa, nos seguintes termos:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>1. Nome:</strong>Programa de Desenvolvimento Urbano Sustentável, Preservação Ambiental e Modernização do Município de Hortolândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PDUSPAM/Hortolândia-SP</p></td>     </tr>    </tbody>   </table>
+**1. Nome:**Programa de Desenvolvimento Urbano Sustentável, Preservação Ambiental e Modernização do Município de Hortolândia
+
+PDUSPAM/Hortolândia-SP
 
 2\. Mutuário: Município de Hortolândia - SP
 

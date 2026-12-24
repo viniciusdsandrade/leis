@@ -31,7 +31,11 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>ITEM</p> </td> <td rowspan="2"> <p>FÁRMACOS</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>MEDICAMENTOS</p> </td> <td rowspan="2"> <p>NCM</p> <p>MEDICAMENTOS</p> </td> </tr><tr><td> <p>FÁRMACOS</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>Natalizumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Natalizumabe 300 mg  (por frasco-ampola)</p> </td> <td> <p>3002.15.90</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">ITEM</td><td rowspan="2">FÁRMACOS</td><td>NCM</td><td rowspan="2">MEDICAMENTOS</td><td rowspan="2">NCM<br>MEDICAMENTOS</td></tr>
+<tr><td>FÁRMACOS</td></tr>
+<tr><td>162</td><td>Natalizumabe</td><td>3002.13.00</td><td>Natalizumabe 300 mg (por frasco-ampola)</td><td>3002.15.90</td></tr>
+</table>
 
 ”.
 
@@ -39,7 +43,13 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>FÁRMACOS</p> </td> <td> <p>NCM FÁRMACOS</p> </td> <td> <p>MEDICAMENTOS</p> </td> <td> <p>NCM MEDICAMENTOS</p> </td> </tr><tr><td> <p>236</p> </td> <td> <p>Ustequinumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Ustequinumabe 45 mg/0,5 mL</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td> <p>237</p> </td> <td> <p>Emicizumabe</p> </td> <td> <p>3002.13.00</p> </td> <td> <p>Emicizumabe - 30 MG SOL INJ SC CT 1 FA VD TRANS X 1 ML - Solução Injetável (30 mg/ ml)</p> </td> <td> <p>3002.15.90</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Emicizumabe - 60 MG SOL INJ SC CT 1 FA VD TRANS X 0,4 ML - Solução Injetável ( 150 mg/ml)</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Emicizumabe - 105 MG SOL INJ SC CT 1 FA VD TRANS X 0,7 ML - Solução Injetável( 150 mg/ml)</p> </td> <td> <p> </p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Emicizumabe - 150 MG SOL INJ SC CT 1 FA VD TRANS X 1 ML - Solução Injetável( 150 mg/ ml)</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM | FÁRMACOS | NCM FÁRMACOS | MEDICAMENTOS | NCM MEDICAMENTOS |
+| --- | --- | --- | --- | --- |
+| 236 | Ustequinumabe | 3002.13.00 | Ustequinumabe 45 mg/0,5 mL | 3002.15.90 |
+| 237 | Emicizumabe | 3002.13.00 | Emicizumabe - 30 MG SOL INJ SC CT 1 FA VD TRANS X 1 ML - Solução Injetável (30 mg/ ml) | 3002.15.90 |
+|  |  |  | Emicizumabe - 60 MG SOL INJ SC CT 1 FA VD TRANS X 0,4 ML - Solução Injetável ( 150 mg/ml) |  |
+|  |  |  | Emicizumabe - 105 MG SOL INJ SC CT 1 FA VD TRANS X 0,7 ML - Solução Injetável( 150 mg/ml) |  |
+|  |  |  | Emicizumabe - 150 MG SOL INJ SC CT 1 FA VD TRANS X 1 ML - Solução Injetável( 150 mg/ ml) |  |
 
 ”.
 

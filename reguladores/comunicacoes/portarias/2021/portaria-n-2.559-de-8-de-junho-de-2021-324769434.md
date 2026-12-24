@@ -23,6 +23,8 @@ O CORDENADOR-GERAL DE FISCALIZAÇÃO E MONITORAMENTO, no uso de suas atribuiçõ
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>N° do Processo</p></td>      <td rowspan="1" colspan="1"><p>Entidade</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sanção</p></td>      <td rowspan="1" colspan="1"><p>Enquadramento Legal</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>      <td rowspan="1" colspan="1"><p>Embasamento da Portaria de Multa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53900.045109/2015</p></td>      <td rowspan="1" colspan="1"><p>Accci - Associação Comunitária De Comunicação E Cultura De Igarapé</p></td>      <td rowspan="1" colspan="1"><p>RADCOM</p></td>      <td rowspan="1" colspan="1"><p>Igarapé</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Advertência</p></td>      <td rowspan="1" colspan="1"><p>Art. 40, XII, do Decreto n° 2.615/98.</p></td>      <td rowspan="1" colspan="1"><p>Portaria CGFM n° 2559 de 08/06/2021</p></td>      <td rowspan="1" colspan="1"><p>Portaria MC n° 112/2013</p></td>     </tr>    </tbody>   </table>
+| N° do Processo | Entidade | Serviço | Município | UF | Sanção | Enquadramento Legal | Portaria | Embasamento da Portaria de Multa |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 53900.045109/2015 | Accci - Associação Comunitária De Comunicação E Cultura De Igarapé | RADCOM | Igarapé | MG | Advertência | Art. 40, XII, do Decreto n° 2.615/98. | Portaria CGFM n° 2559 de 08/06/2021 | Portaria MC n° 112/2013 |
 
 TÁCIO NEVES FROTA SOUZA

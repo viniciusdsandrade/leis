@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58791/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58791/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58791"
-sha256_texto: "14d8ea5f0c7c728e94f9a98566a1c8dbd2b1797d85b79311b0f8a11b169c7273"
+sha256_texto: "d71a825b31dc4fc93d3c768a81be7ccb1aa875f4c67ce89fe1c27d413004a1a3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/RGE nº 23, de 27 de novembro de 2014
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DO RIO GRAN
 
 1\. INCLUIR, no Registro de Despachantes Aduaneiros, a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Gabriel  			Carlos Paes da Costa</p>  		</td>  		<td>  			<p>981.289.810-72</p>  		</td>  		<td>  			<p>11050.722136/2014-17</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| Gabriel Carlos Paes da Costa | 981.289.810-72 | 11050.722136/2014-17 |
 
 2\. CANCELAR a inscrição, no Registro de Ajudantes de Despachante Aduaneiro, em razão da inclusão no Registro de Despachantes Aduaneiros, da seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			REGISTRO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10A.03.255</p>  		</td>  		<td>  			<p>Gabriel  			Carlos Paes da Costa</p>  		</td>  		<td>  			<p>981.289.810-72</p>  		</td>  	</tr>  </table>
+| Nº REGISTRO | NOME | CPF |
+| --- | --- | --- |
+| 10A.03.255 | Gabriel Carlos Paes da Costa | 981.289.810-72 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

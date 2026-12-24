@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69733/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69733/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69733"
-sha256_texto: "145f362973d30b25de235ea4c13d68253cbe8db4963ff7942130028a9afb0cb5"
+sha256_texto: "bb610268907f6bca44663167c27b2d231ad9f9add7d0cd6560f60a7392148cdf"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 131, de 20 de novembro de 2015
@@ -27,7 +27,15 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso da competênci
 
 a
 
-<table>  		<col>  		<tr>  			<td>  				<p>Nome  				Empresarial: Algar Multimídia S/A</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ:  				04.622.116/0001-13</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nome  				do Projeto: Projeto Novas Fronteiras - Guarulhos</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Nº  				da Portaria de Autorização do Projeto: Portaria nº  				2.405, de 3 de junho de 2015, do Departamento de Indústria,  				Ciência e Tecnologia do Ministério das Comunicações,  				publicada no DOU de 11 de junho de 2015, seção 1,  				pág. 35.</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Prazo  				Estimado do Projeto: 01/04/2015 a 30/12/2016.</p>  			</td>  		</tr>  	</table>
+Nome Empresarial: Algar Multimídia S/A
+
+CNPJ: 04.622.116/0001-13
+
+Nome do Projeto: Projeto Novas Fronteiras - Guarulhos
+
+Nº da Portaria de Autorização do Projeto: Portaria nº 2.405, de 3 de junho de 2015, do Departamento de Indústria, Ciência e Tecnologia do Ministério das Comunicações, publicada no DOU de 11 de junho de 2015, seção 1, pág. 35.
+
+Prazo Estimado do Projeto: 01/04/2015 a 30/12/2016.
 
 Art. 2~~º~~ Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

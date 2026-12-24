@@ -33,11 +33,15 @@ Considerando a Resolução nº 117, de 12 de novembro de 2018, da Comissão Inte
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito como tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica - Código 05.06:
 
-<table><tr></tr><tr><td><p>MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ESTABELECIMENTO/GESTÃO</p></td><td><p>CÓDIGO DE HABILITAÇÃO</p></td></tr><tr><td><p>Arapiraca/AL</p></td><td><p>5480299</p></td><td><p>05.826.130/0003-63</p></td><td><p>Instituto Oftalmológico de Alagoas Ltda - IOFAL/Gestão Municipal</p></td><td><p>05.06</p></td></tr></table>
+| MUNICÍPIO/UF | CNES | CNPJ | ESTABELECIMENTO/GESTÃO | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| Arapiraca/AL | 5480299 | 05.826.130/0003-63 | Instituto Oftalmológico de Alagoas Ltda - IOFAL/Gestão Municipal | 05.06 |
 
 **Art. 2º** Fica habilitado o estabelecimento a seguir descrito como tratamento do Glaucoma com Medicamentos no Âmbito da Política Nacional de Atenção Oftalmológica - Código 05.06:
 
-<table><tr></tr><tr><td><p>MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ESTABELECIMENTO/GESTÃO</p></td><td><p>CÓDIGO DE HABILITAÇÃO</p></td></tr><tr><td><p>Arapiraca/AL</p></td><td><p>6749720</p></td><td><p>10.586.745/0001-38</p></td><td><p>Hospital de Olhos Santa Luzia (Clínica Oftalmológica de Arapiraca) /Gestão Municipal.</p></td><td><p>05.06</p></td></tr></table>
+| MUNICÍPIO/UF | CNES | CNPJ | ESTABELECIMENTO/GESTÃO | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| Arapiraca/AL | 6749720 | 10.586.745/0001-38 | Hospital de Olhos Santa Luzia (Clínica Oftalmológica de Arapiraca) /Gestão Municipal. | 05.06 |
 
 **Art. 3º** Caberá à Coordenação-Geral dos Sistemas de Informação do Departamento de Regulação, Avaliação e Controle de Sistemas (CGSI/DRAC), da Secretaria de Atenção à Saúde, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS (SIGTAP), com vistas a atualização das referidas habilitações.
 

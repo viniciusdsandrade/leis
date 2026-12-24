@@ -63,4 +63,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>SP</p></td><td><p>AVANHANDAVA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE AVANHANDAVA</p></td><td><p>13752949000118002</p></td><td><p>30940004</p></td><td><p>249.935,00</p></td><td><p>249.935,00</p></td><td><p>10301201585810035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>249.935,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | AVANHANDAVA | FUNDO MUNICIPAL DE SAUDE DE AVANHANDAVA | 13752949000118002 | 30940004 | 249.935,00 | 249.935,00 | 10301201585810035 |
+| TOTAL | 1 PROPOSTAS |  | 249.935,00 |  |  |  |  |

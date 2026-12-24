@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66225/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66225/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66225"
-sha256_texto: "4b1ee6f35c4a34c99b4a634bbc2e87c9d19cea6406d9098020cba81b0f622c31"
+sha256_texto: "068831d8a49e27f5a106b8a7d001ffb0052d0cad2ac72c78854f48b58f9e5214"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 107, de 10 de julho de 2015
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 4.860 (quatro mil oitocentos e sessenta) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sociedad Vitivinicola Dalbosco Limitada, localizado em Cienfuegos 361, La Serena – Chile:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			do recipiente</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Fino Seco Viognier Reserva</p>  		</td>  		<td>  			<p>Dalbosco</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>360</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Fino Seco Carmenére Clássico</p>  		</td>  		<td>  			<p>Dalbosco</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>13%</p>  		</td>  		<td>  			<p>528</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Fino Seco Carmenére Clássico</p>  		</td>  		<td>  			<p>Hache</p>  		</td>  		<td>  			<p>375  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13%</p>  		</td>  		<td>  			<p>1.200</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Fino Seco Carmenére Clássico</p>  		</td>  		<td>  			<p>Hache</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2012</p>  		</td>  		<td>  			<p>13%</p>  		</td>  		<td>  			<p>1.848</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Fino Seco Carmenere Reserva</p>  		</td>  		<td>  			<p>Hache</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>600</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Fino Seco Carmenere Gran Reserva</p>  		</td>  		<td>  			<p>Hache</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>324</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade do recipiente | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Fino Seco Viognier Reserva | Dalbosco | 750 ml | 2015 | 13,5% | 360 |
+| Vinho Tinto Fino Seco Carmenére Clássico | Dalbosco | 750 ml | 2012 | 13% | 528 |
+| Vinho Tinto Fino Seco Carmenére Clássico | Hache | 375 ml | 2013 | 13% | 1.200 |
+| Vinho Tinto Fino Seco Carmenére Clássico | Hache | 750 ml | 2012 | 13% | 1.848 |
+| Vinho Tinto Fino Seco Carmenere Reserva | Hache | 750 ml | 2014 | 13,5% | 600 |
+| Vinho Tinto Fino Seco Carmenere Gran Reserva | Hache | 750 ml | 2013 | 13,5% | 324 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -35,7 +35,9 @@ FELIPE FERNANDES QUEIROZ
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação:<strong>Bahia</strong></p><p>Processo nº 50000.027496/2021-70</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação:**Bahia**
+
+Processo nº 50000.027496/2021-70
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
@@ -43,8 +45,26 @@ Relação de Empreendimentos
 
 Programa A - Restauração e Manutenção da malha rodoviária estadual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Item</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Rodovia</strong></p></td>      <td rowspan="1" colspan="1"><p>DETALHAMENTO DO TRECHO</p></td>      <td rowspan="1" colspan="1"><p>CUSTO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>BA-290</p></td>      <td rowspan="1" colspan="1"><p>Pavimentação BA-290 - Acesso a Vila Resende - Itanhém</p></td>      <td rowspan="1" colspan="1"><p>14.792.189,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>BA-270</p></td>      <td rowspan="1" colspan="1"><p>Restauração da BA-270, Mangerona - Maiquinique</p></td>      <td rowspan="1" colspan="1"><p>3.980.233,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>BA-120</p></td>      <td rowspan="1" colspan="1"><p>Restauração - Entroncamento BA-026,</p></td>      <td rowspan="1" colspan="1"><p>6.737.646,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Santa Terezinha - Elísio Medrado BA-120</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>BA-120</p></td>      <td rowspan="1" colspan="1"><p>Recuperação na rodovia BA-120, Gandu-Ibirataia</p></td>      <td rowspan="1" colspan="1"><p>5.694.830,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>TOTAL A</strong></p></td>      <td rowspan="1" colspan="1"><p></p><p>31.204.899,99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Item</strong></td><td><strong>Rodovia</strong></td><td>DETALHAMENTO DO TRECHO</td><td>CUSTO (R$)</td></tr>
+<tr><td>1</td><td>BA-290</td><td>Pavimentação BA-290 - Acesso a Vila Resende - Itanhém</td><td>14.792.189,17</td></tr>
+<tr><td>2</td><td>BA-270</td><td>Restauração da BA-270, Mangerona - Maiquinique</td><td>3.980.233,17</td></tr>
+<tr><td>3</td><td>BA-120</td><td>Restauração - Entroncamento BA-026,</td><td>6.737.646,66</td></tr>
+<tr><td></td><td></td><td>Santa Terezinha - Elísio Medrado BA-120</td><td></td></tr>
+<tr><td>4</td><td>BA-120</td><td>Recuperação na rodovia BA-120, Gandu-Ibirataia</td><td>5.694.830,99</td></tr>
+<tr><td colspan="3"><strong>TOTAL A</strong></td><td>31.204.899,99</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>PROGRAMA A</strong></p></td>      <td rowspan="1" colspan="4"><p><strong>Trimestre</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Total (R$)</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ITEM</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>1º</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>2º</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>3º</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>4º</strong></p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>1</strong></p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>5.298.040,66</p></td>      <td rowspan="1" colspan="1"><p>9.494.148,51</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>14.792.189,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3.980.233,17</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>3.980.233,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>737.646,66</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.737.646,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>2.847.415,50</p></td>      <td rowspan="1" colspan="1"><p>2.847.415,49</p></td>      <td rowspan="1" colspan="1"><p>5.694.830,99</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>TOTAL (R$)</strong></p></td>      <td rowspan="1" colspan="1"><p>9.980.233,17</p></td>      <td rowspan="1" colspan="1"><p>6.035.687,32</p></td>      <td rowspan="1" colspan="1"><p>12.341.564,01</p></td>      <td rowspan="1" colspan="1"><p>2.847.415,49</p></td>      <td rowspan="1" colspan="1"><p>31.204.899,99</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>PROGRAMA A</strong></td><td colspan="4"><strong>Trimestre</strong></td><td><strong>Total (R$)</strong></td></tr>
+<tr><td><strong>ITEM</strong></td><td><strong>1º</strong></td><td><strong>2º</strong></td><td><strong>3º</strong></td><td><strong>4º</strong></td><td></td></tr>
+<tr><td><strong>1</strong></td><td>-</td><td>5.298.040,66</td><td>9.494.148,51</td><td>-</td><td>14.792.189,17</td></tr>
+<tr><td>2</td><td>3.980.233,17</td><td>-</td><td>-</td><td>-</td><td>3.980.233,17</td></tr>
+<tr><td>3</td><td>6.000.000,00</td><td>737.646,66</td><td>-</td><td>-</td><td>6.737.646,66</td></tr>
+<tr><td>4</td><td>-</td><td>-</td><td>2.847.415,50</td><td>2.847.415,49</td><td>5.694.830,99</td></tr>
+<tr><td><strong>TOTAL (R$)</strong></td><td>9.980.233,17</td><td>6.035.687,32</td><td>12.341.564,01</td><td>2.847.415,49</td><td>31.204.899,99</td></tr>
+</table>

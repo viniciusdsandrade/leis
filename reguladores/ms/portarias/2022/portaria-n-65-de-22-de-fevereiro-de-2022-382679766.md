@@ -39,7 +39,13 @@ NÍVEL B: 24.27
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 46.230.439/0001-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2748223</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Professor Mario Rubens Guimarães Montenegro, S/N, Bairro: Unesp Campus de Botu, Botucatu/SP, CEP: 18.618-687.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital das Clínicas da Faculdade de Medicina de Botucatu
+
+II - CNPJ: 46.230.439/0001-01
+
+III - CNES: 2748223
+
+IV - endereço: Avenida Professor Mario Rubens Guimarães Montenegro, S/N, Bairro: Unesp Campus de Botu, Botucatu/SP, CEP: 18.618-687.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Clínicas Integradas Hospital Universitário Mário Palmério</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 25.452.301/0005-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2195585</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Nene Sabino, nº 2.477, Bairro: Santos Dumont, Uberaba/MG, CEP: 38.050-501.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Clínicas Integradas Hospital Universitário Mário Palmério
+
+II - CNPJ: 25.452.301/0005-00
+
+III - CNES: 2195585
+
+IV - endereço: Avenida Nene Sabino, nº 2.477, Bairro: Santos Dumont, Uberaba/MG, CEP: 38.050-501.
 
 **Art. 3º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL D: 24.29
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: União Oeste Paranaense de Estudos e Combate ao Câncer / Hospital do Câncer de Cascavel - UOPECCAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 81.270.548/0001-53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2740338</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Itaquatiaras, nº 769, Bairro: Santo Onofre, Cascavel/PR, CEP: 85.806-300.</p></td>     </tr>    </tbody>   </table>
+I - denominação: União Oeste Paranaense de Estudos e Combate ao Câncer / Hospital do Câncer de Cascavel - UOPECCAN
+
+II - CNPJ: 81.270.548/0001-53
+
+III - CNES: 2740338
+
+IV - endereço: Rua Itaquatiaras, nº 769, Bairro: Santo Onofre, Cascavel/PR, CEP: 85.806-300.
 
 **Art. 4º** As classificações concedidas para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228, da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

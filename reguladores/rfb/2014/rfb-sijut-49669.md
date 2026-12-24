@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49669/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49669/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49669"
-sha256_texto: "c874444251425d2ad5fc1613d147bf3cd6ec019a96888119c78a292fd2b46e3e"
+sha256_texto: "6e624d318329f65d097d624c91688b430a85448186bb9fe7db11ec37433cbd63"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 10, de 31 de janeiro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>CLEBER TELLES MACEDO JUNIOR</p>    </td>    <td>    <p>119.637.137-70</p>    </td>    <td>    <p>10074.720042/2014-64</p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| CLEBER TELLES MACEDO JUNIOR | 119.637.137-70 | 10074.720042/2014-64 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

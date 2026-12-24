@@ -31,7 +31,20 @@ ANEXO III À PORTARIA Nº 3.352/SIA, DE 30 DE OUTUBRO DE 2018.
 
 Processos de Cadastramento de Aeródromo Público1
 
-<table><tr></tr><tr><td></td><td><p>Tipo de processo a ser solicitado</p></td></tr><tr><td><p>Documentação a ser entregue à ANAC</p></td><td><p>Inscrição (Abertura ao Tráfego)</p></td><td><p>Renovação Cadastral</p></td><td><p>Alteração Cadastral</p></td><td><p>Designação ou alteração nas características de aeroporto como internacional</p></td></tr><tr><td><p>1. Formulário Qualificação De Responsáveis²</p></td><td><p>OK</p></td><td><p>OK</p></td><td><p>OK</p></td><td><p>OK</p></td></tr><tr><td><p>2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público2, 3</p></td><td><p>OK</p></td><td></td><td><p>OK</p><p>se aplicável4</p></td><td><p>OK</p></td></tr><tr><td><p>3. Requerimento de Cadastramento ou Alteração Cadastral de Aeródromo Público²</p></td><td><p>OK</p></td><td><p>OK</p></td><td><p>OK</p></td><td></td></tr><tr><td><p>4. Requerimento para Desinterdição de Aeródromo Público (e anexos)</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>5. Parecer do COMAER</p></td><td><p>OK</p></td><td></td><td><p>OK</p><p>se aplicável5</p></td><td></td></tr><tr><td><p>6. Cópia da ART de EXECUÇÃO e respectivo comprovante de pagamento junto ao CREA</p><p><em>Opcional, visto que os dados necessários estão previstos no Requerimento</em></p></td><td><p>OK</p></td><td></td><td><p>OK</p></td><td></td></tr><tr><td><p>7. Notificação de Término de Obra em Aeródromo Público 6</p></td><td><p>OK</p></td><td></td><td><p>OK</p><p>se aplicável6</p></td><td></td></tr><tr><td><p>8. Requerimento para designação de aeroporto</p></td><td></td><td></td><td></td><td><p>OK</p></td></tr><tr><td><p>9. Decisão administrativa que ateste a capacidade de atendimento às operações de tráfego aéreo Internacional emitido</p><p>- pela Secretaria da Receita Federal do Brasil - RFB;</p><p>- pelo Departamento de Polícia Federal - DPF;</p><p>- pelo Agência Nacional de Vigilância Sanitária - ANVISA;</p><p>- pela Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento</p></td><td></td><td></td><td></td><td><p>OK</p></td></tr><tr><td><p>Dos Prazos</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>1. Prazo de análise, antecedência mínima para apresentação da documentação</p></td><td><p>120</p><p>Dias6</p></td><td><p>60</p><p>Dias</p></td><td><p>120</p><p>Dias6</p></td><td><p>60</p><p>Dias7</p></td></tr></table>
+|  | Tipo de processo a ser solicitado |  |  |  |
+| --- | --- | --- | --- | --- |
+| Documentação a ser entregue à ANAC | Inscrição (Abertura ao Tráfego) | Renovação Cadastral | Alteração Cadastral | Designação ou alteração nas características de aeroporto como internacional |
+| 1. Formulário Qualificação De Responsáveis² | OK | OK | OK | OK |
+| 2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público2, 3 | OK |  | OK<br>se aplicável4 | OK |
+| 3. Requerimento de Cadastramento ou Alteração Cadastral de Aeródromo Público² | OK | OK | OK |  |
+| 4. Requerimento para Desinterdição de Aeródromo Público (e anexos) |  |  |  |  |
+| 5. Parecer do COMAER | OK |  | OK<br>se aplicável5 |  |
+| 6. Cópia da ART de EXECUÇÃO e respectivo comprovante de pagamento junto ao CREA<br>*Opcional, visto que os dados necessários estão previstos no Requerimento* | OK |  | OK |  |
+| 7. Notificação de Término de Obra em Aeródromo Público 6 | OK |  | OK<br>se aplicável6 |  |
+| 8. Requerimento para designação de aeroporto |  |  |  | OK |
+| 9. Decisão administrativa que ateste a capacidade de atendimento às operações de tráfego aéreo Internacional emitido<br>- pela Secretaria da Receita Federal do Brasil - RFB;<br>- pelo Departamento de Polícia Federal - DPF;<br>- pelo Agência Nacional de Vigilância Sanitária - ANVISA;<br>- pela Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento |  |  |  | OK |
+| Dos Prazos |  |  |  |  |
+| 1. Prazo de análise, antecedência mínima para apresentação da documentação | 120<br>Dias6 | 60<br>Dias | 120<br>Dias6 | 60<br>Dias7 |
 
 1O processo de exclusão de aeródromo de uso público tem seu início junto à Secretaria Nacional de Aviação Civil (SAC-MT), conforme orientações disponíveis na página do Ministério dos Transportes na internet.
 

@@ -43,4 +43,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Proposta</p></td><td><p>Incremento financeiro para Qualificação Anual</p></td></tr><tr><td><p>SC</p></td><td><p>Irineópolis</p></td><td><p>420790</p></td><td><p>3719081</p></td><td><p>USB</p></td><td><p>25000.172275/2013-06</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>67214</p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | SIPAR | Gestão | Código de incentivo | Proposta | Incremento financeiro para Qualificação Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Irineópolis | 420790 | 3719081 | USB | 25000.172275/2013-06 | Municipal | 82.51 | 67214 | R$ 105.528,00 |

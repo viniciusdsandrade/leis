@@ -23,7 +23,15 @@ O SECRETÁRIO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio das empresas Amazonas Geração e Transmissão de Energia S.A - Amazonas GT; Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil - CGT Eletrosul; Companhia Hidro Elétrica do São Francisco - Chesf; Centrais Elétricas Brasileiras S.A. - Eletrobras; Centrais Elétricas do Norte do Brasil - Eletronorte; Eletrobras Termonuclear S.A. - Eletronuclear; e Furnas - Centrais Elétricas S.A, conforme disposto no quadro abaixo.
 
-<table><tr></tr><tr><td><p><strong>Empresa</strong></p></td><td><p><strong>Anistiados</strong></p></td><td><p><strong>Quadro Permanente</strong></p></td><td><p><strong>Quadro Total</strong></p></td></tr><tr><td><p>Amazonas GT</p></td><td><p>0</p></td><td><p>382</p></td><td><p>382</p></td></tr><tr><td><p>CGT Eletrosul</p></td><td><p>196</p></td><td><p>1.429</p></td><td><p>1.625</p></td></tr><tr><td><p>Chesf</p></td><td><p>35</p></td><td><p>3.337</p></td><td><p>3.372</p></td></tr><tr><td><p>Eletrobras<em>Holding</em></p></td><td><p>111</p></td><td><p>739</p></td><td><p>850</p></td></tr><tr><td><p>Eletronorte</p></td><td><p>147</p></td><td><p>2.477</p></td><td><p>2.624</p></td></tr><tr><td><p>Eletronuclear</p></td><td><p>36</p></td><td><p>1.760</p></td><td><p>1.796</p></td></tr><tr><td><p>Furnas</p></td><td><p>22</p></td><td><p>2.526</p></td><td><p>2.548</p></td></tr></table>
+| **Empresa** | **Anistiados** | **Quadro Permanente** | **Quadro Total** |
+| --- | --- | --- | --- |
+| Amazonas GT | 0 | 382 | 382 |
+| CGT Eletrosul | 196 | 1.429 | 1.625 |
+| Chesf | 35 | 3.337 | 3.372 |
+| Eletrobras*Holding* | 111 | 739 | 850 |
+| Eletronorte | 147 | 2.477 | 2.624 |
+| Eletronuclear | 36 | 1.760 | 1.796 |
+| Furnas | 22 | 2.526 | 2.548 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

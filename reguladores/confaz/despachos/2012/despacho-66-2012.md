@@ -27,14 +27,21 @@ baixado_em: 2026-11-28
 
 **1.Escola Politécnica de Minas Gerais –POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Coerente  Slux Tecnologia Ltda      </strong></p><p></p>            </td>   <td>    <p>           01.486.488/0001-71      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1392012, nome:                Solução Certa.                , versão:                V2. 7                , código MD-5:                6850946B5C1BD8327B349E9BC53DD646  *FrenteDeLoja      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      F S Abicalil  Informática Ltda ME      </strong></p><p></p>            </td>   <td>    <p>           07.107.521/0001-91      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número POL1402012, nome:                SAFE ECF                , versão:                1.0.4                , código MD-5:  D63A4666168CEBC5FE7F6D8FD350904D *safeecf      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **Coerente Slux Tecnologia Ltda** | 01.486.488/0001-71 | Laudo de Análise Funcional de PAF-ECF número POL1392012, nome: Solução Certa. , versão: V2. 7 , código MD-5: 6850946B5C1BD8327B349E9BC53DD646 \*FrenteDeLoja |
+| **F S Abicalil Informática Ltda ME** | 07.107.521/0001-91 | Laudo de Análise Funcional de PAF-ECF número POL1402012, nome: SAFE ECF , versão: 1.0.4 , código MD-5: D63A4666168CEBC5FE7F6D8FD350904D \*safeecf |
 
 2\. FundaçãoInstituto Nacional de Telecomunicações – INATEL
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Itautec S/A – Grupo Itautec      </p><p></p>            </td>   <td>    <p>           54.526.082/0004-84      </p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número INA0012012, nome:     </strong>           SAC C&amp;A          <strong>      , versão:     </strong>           8          <strong>      , código MD-5:     </strong>           e0e548b84be36c2df98680987342ac3c      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Itautec S/A – Grupo Itautec | 54.526.082/0004-84 | **Laudo de Análise Funcional de PAF-ECF número INA0012012, nome:** SAC C&amp;A **, versão:** 8 **, código MD-5:** e0e548b84be36c2df98680987342ac3c |
 
 **3.** Fundação Universitáriado Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO  LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           H&amp;S Hardware e Software Ltda      </p><p></p>            </td>   <td>    <p>           79.821.559/0001-32      </p><p></p>            </td>   <td>    <p>           Laudo de  Análise Funcional de PAF-ECF número UNO0712012, nome: HS PDV, versão:  4.04.12, código MD-5: 0e2f98ae933317d1b002624eec11d400      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| H&amp;S Hardware e Software Ltda | 79.821.559/0001-32 | Laudo de Análise Funcional de PAF-ECF número UNO0712012, nome: HS PDV, versão: 4.04.12, código MD-5: 0e2f98ae933317d1b002624eec11d400 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

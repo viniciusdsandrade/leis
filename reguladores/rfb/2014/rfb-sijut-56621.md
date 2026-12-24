@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56621/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56621/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56621"
-sha256_texto: "4dcb49203f887186d6b1b63a21ad308679842f418d3fd4abe55260a2516b78a5"
+sha256_texto: "eeb991816ae9ba9a4b02da2eff5f672a4a008f2a2c2965f447448a9590c3cc41"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 243, de 24 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Declarar INAPTA, no Cadastro Nacional da Pessoa Jurídica – CNPJ a inscrição da pessoa jurídica abaixo relacionada, com fulcro no artigo 37, inciso II, da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Empresa:</p>  				</td>  				<td>  					<p>CNPJ  					nº:</p>  				</td>  				<td>  					<p>Processo:</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>SIGMA  					SPE EMPREENDIMENTOS IMOBILIÁRIOS S.A.</p>  				</td>  				<td>  					<p>06.037.233/0001-45</p>  				</td>  				<td>  					<p>13896.722276/2014-61</p>  				</td>  			</tr>  		</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| SIGMA SPE EMPREENDIMENTOS IMOBILIÁRIOS S.A. | 06.037.233/0001-45 | 13896.722276/2014-61 |
 
 **Art. 2º** Declarar INIDÔNEOS, não produzindo efeitos tributários em favor de terceiro interessado, os documentos por ela emitidos, a partir da publicação do presente ADE, conforme estabelece o artigo 43, § 3º, inciso I da referida Instrução Normativa RFB nº 1.470, de 2014.
 

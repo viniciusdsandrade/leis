@@ -27,7 +27,12 @@ Altera o Anexo Único do Ato COTEPE/ICMS 13/13, que dispõe sobre os requisitos 
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Empresa</p> </td> <td> <p>CNPJ DA MATRIZ</p> </td> <td> <p>Sede</p> </td> <td> <p>Área de Atuação</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>OI MÓVEL S/A.</p> </td> <td> <p>05.423.963/0001-11</p> </td> <td> <p>Brasília - DF</p> </td> <td> <p> Todo     o território nacional (SMP) </p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>TELECOM 65 LTDA.</p> </td> <td> <p>07.716.753/0001-47</p> </td> <td> <p>São Paulo - SP</p> </td> <td> <p> Todo     o território nacional  (STFC L  ocal  , LDN, LDI)</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>SERCOMTEL S/A TELECOMUNICAÇÕES</p> </td> <td> <p>01.371.416/0001-89</p> </td> <td> <p>Londrina - PR</p> </td> <td> <p> STFC Local, LDN, LDI - PR </p> <p> SMP - Municípios de Londrina e Tamarana /PR </p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>telexperts telecomunicações ltda.</p> </td> <td> <p>07.625.852/0001-13</p> </td> <td> <p>Rio de Janeiro - RJ</p> </td> <td> <p> Regiões I, II e III (STFC Local, LDN, LDI) </p> </td> </tr></tbody></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 1 | OI MÓVEL S/A. | 05.423.963/0001-11 | Brasília - DF | Todo o território nacional (SMP) |
+| 13 | TELECOM 65 LTDA. | 07.716.753/0001-47 | São Paulo - SP | Todo o território nacional (STFC L ocal , LDN, LDI) |
+| 67 | SERCOMTEL S/A TELECOMUNICAÇÕES | 01.371.416/0001-89 | Londrina - PR | STFC Local, LDN, LDI - PR<br>SMP - Municípios de Londrina e Tamarana /PR |
+| 74 | telexperts telecomunicações ltda. | 07.625.852/0001-13 | Rio de Janeiro - RJ | Regiões I, II e III (STFC Local, LDN, LDI) |
 
 ”.
 
@@ -41,7 +46,13 @@ II - os itens 124 a 128 ao Anexo Único:
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Empresa</p> </td> <td> <p>CNPJ DA MATRIZ</p> </td> <td> <p>Sede</p> </td> <td> <p>Área de Atuação</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p> CIAO TELECOM S/A. </p> </td> <td> <p>04.796.077/0001-70</p> </td> <td> <p>Vitória - ES</p> </td> <td> <p> Regiões I, II e III (STFC Local, LDN, LDI) </p> </td> </tr><tr><td> <p>125</p> </td> <td> <p> ADYL NET ACESSO A INTERNET LTDA. </p> </td> <td> <p>06.061.646/0001-65</p> </td> <td> <p>Nova Prata - RS</p> </td> <td> <p> Todo Território Nacional (STFC Local, LDN, LDI) </p> </td> </tr><tr><td> <p> 126 </p> </td> <td> <p> AUE PROVEDOR DE INTERNET LTDA. </p> </td> <td> <p> 09.177.971/0001-86 </p> </td> <td> <p>São Paulo - SP  </p> </td> <td> <p> Regiões I, II e III (STFC Local, LDN, LDI)   </p> </td> </tr><tr><td> <p> 127 </p> </td> <td> <p> BRASILFONE COMUNICAÇÃO LTDA </p> </td> <td> <p> 08.228.429/0001-42 </p> </td> <td> <p>Chapecó - SC</p> </td> <td> <p> Todo Território Nacional (STFC Local, LDN, LDI) </p> </td> </tr><tr><td> <p> 128 </p> </td> <td> <p> BRASIL DIGITAL TELECOMUNICAÇÕES LTDA. </p> </td> <td> <p> 11.966.640/0001-77 </p> </td> <td> <p>Porto</p> <p>Alegre - RS</p> </td> <td> <p> Regiões I e II (STFC Local e LDN) </p> </td> </tr></tbody></table>
+| Item | Empresa | CNPJ DA MATRIZ | Sede | Área de Atuação |
+| --- | --- | --- | --- | --- |
+| 124 | CIAO TELECOM S/A. | 04.796.077/0001-70 | Vitória - ES | Regiões I, II e III (STFC Local, LDN, LDI) |
+| 125 | ADYL NET ACESSO A INTERNET LTDA. | 06.061.646/0001-65 | Nova Prata - RS | Todo Território Nacional (STFC Local, LDN, LDI) |
+| 126 | AUE PROVEDOR DE INTERNET LTDA. | 09.177.971/0001-86 | São Paulo - SP | Regiões I, II e III (STFC Local, LDN, LDI) |
+| 127 | BRASILFONE COMUNICAÇÃO LTDA | 08.228.429/0001-42 | Chapecó - SC | Todo Território Nacional (STFC Local, LDN, LDI) |
+| 128 | BRASIL DIGITAL TELECOMUNICAÇÕES LTDA. | 11.966.640/0001-77 | Porto<br>Alegre - RS | Regiões I e II (STFC Local e LDN) |
 
 ”.
 

@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações -FINATEL
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      Unisys Brasil Ltda     </p>    </td>    <td>     <p>      33.426.420/0009-40     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0482010, nome: Calypso, versão: TPLinux AT.3.c00, código MD-5:  6e3ce8e6b6ceb8e71715d55d2538a7fa *EXECUT\sc_beet     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda | 33.426.420/0009-40 | Laudo de Análise Funcional de PAF-ECF número INA0482010, nome: Calypso, versão: TPLinux AT.3.c00, código MD-5: 6e3ce8e6b6ceb8e71715d55d2538a7fa \*EXECUT\sc\_beet |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

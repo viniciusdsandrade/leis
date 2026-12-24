@@ -45,8 +45,12 @@ GILBERTO OCCHI
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Processo SEI</p></td><td><p>UPA 24h nova</p></td><td><p>Portaria de Incentivo Financeiro de Investimento</p></td><td><p>Proposta</p></td><td><p>Valor da Proposta (R$)</p></td><td><p>Valor do incentivo do Investimento repassado (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>Macaúbas</p></td><td><p>291980</p></td><td><p>25000.064575/2010-61</p></td><td><p>Porte II</p></td><td><p>PRT nº 1.059, de 7/5/2010</p></td><td><p>13782.461000/1090-01</p></td><td><p>2.000.000,00</p></td><td><p>2.000.000,00</p></td></tr></table>
+| UF | Município | IBGE | Processo SEI | UPA 24h nova | Portaria de Incentivo Financeiro de Investimento | Proposta | Valor da Proposta (R$) | Valor do incentivo do Investimento repassado (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Macaúbas | 291980 | 25000.064575/2010-61 | Porte II | PRT nº 1.059, de 7/5/2010 | 13782.461000/1090-01 | 2.000.000,00 | 2.000.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Processo SEI</p></td><td><p>UPA 24h nova</p></td><td><p>No anexo da Portaria aquisição material e equipamento</p></td><td><p>Proposta</p></td><td><p>Valor da Proposta R$</p></td><td><p>Valor do investimento repassado</p></td></tr><tr><td><p>BA</p></td><td><p>Macaúbas</p></td><td><p>291980</p></td><td><p>25000.064575/2010-61</p></td><td><p>Porte II</p></td><td><p>PRT nº 3.295, de 27/12/2013</p></td><td><p>10931.270000/1130-13</p></td><td><p>164.850,62</p></td><td><p>R$ 164.850,62</p></td></tr></table>
+| UF | Município | IBGE | Processo SEI | UPA 24h nova | No anexo da Portaria aquisição material e equipamento | Proposta | Valor da Proposta R$ | Valor do investimento repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Macaúbas | 291980 | 25000.064575/2010-61 | Porte II | PRT nº 3.295, de 27/12/2013 | 10931.270000/1130-13 | 164.850,62 | R$ 164.850,62 |

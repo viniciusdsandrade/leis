@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45319/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45319/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45319"
-sha256_texto: "ad04e9ac0e94dc22223e43eb8acb94ec5d5e993cf49a57d2ddaba73102f3716e"
+sha256_texto: "1442629f5604034d0929b55f9efe5fe40cfa6e1eeeda9907d98ee269450c3699"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 291, de 27 de agosto de 2013
@@ -25,7 +25,12 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>Antônio César Bibas Costa </p>    </td>    <td>    <p>018.469.257-11 </p>    </td>    <td>    <p>10074.720236/2013-89 </p>    </td>   </tr>   <tr>    <td>    <p>Cláudio Rogério Santos da    Silva </p>    </td>    <td>    <p>018.279.317-60 </p>    </td>    <td>    <p>10074.721956/2012-81 </p>    </td>   </tr>   <tr>    <td>    <p>Paula Pereira Godoy </p>    </td>    <td>    <p>056.961.547-00 </p>    </td>    <td>    <p>10074.722086/2013-48 </p>    </td>   </tr>   <tr>    <td>    <p>Paulo Ricardo Alcântara dos    Santos Ribeiro </p>    </td>    <td>    <p>059.036.897-44 </p>    </td>    <td>    <p>10074.722470/2012-60 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| Antônio César Bibas Costa | 018.469.257-11 | 10074.720236/2013-89 |
+| Cláudio Rogério Santos da Silva | 018.279.317-60 | 10074.721956/2012-81 |
+| Paula Pereira Godoy | 056.961.547-00 | 10074.722086/2013-48 |
+| Paulo Ricardo Alcântara dos Santos Ribeiro | 059.036.897-44 | 10074.722470/2012-60 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

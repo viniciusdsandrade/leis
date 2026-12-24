@@ -29,4 +29,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.435202/2017-56</p></td><td><p>CAIO MARCK DE ALMEIDA</p></td><td><p>1501233</p></td><td><p>PA</p></td><td><p>SANTARÉM/PA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.435202/2017-56 | CAIO MARCK DE ALMEIDA | 1501233 | PA | SANTARÉM/PA |

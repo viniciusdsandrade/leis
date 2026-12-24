@@ -23,7 +23,12 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsas concedidas a alunos matriculados no curso de Mestrado Acadêmico, do Programa de Pós-Graduação em Biotecnologia, mantido pelo Inmetro, conforme listado abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível de Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Ricardo Soares</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Melissa Fabrício Melo de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thais Moraes Ismério</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitória Regina Fontes Câmara</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>    </tbody>   </table>
+| Aluno Bolsista | Nível de Bolsa |
+| --- | --- |
+| Luis Ricardo Soares | DCT-7A 100% |
+| Melissa Fabrício Melo de Oliveira | DCT-7A 100% |
+| Thais Moraes Ismério | DCT-7A 100% |
+| Vitória Regina Fontes Câmara | DCT-7A 100% |
 
 **Art. 2º** As bolsas terão duração de até 4 (quatro) meses, de acordo com a disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades do curso.
 

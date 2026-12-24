@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66520/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66520/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66520"
-sha256_texto: "681f8de8047c12974c23073e08ba0683fd1db6359e0d3cac028be96782c809f0"
+sha256_texto: "14a6b4028563cbad66d623674aa0db74231fc629c107e4491592308c5c1422b8"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 17, de 22 de julho de 2015
@@ -31,4 +31,10 @@ MARA RUBIA ALVES CORREIA
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.168.055/0001-80</p>  		</td>  		<td>  			<p>SÃO  			PAULO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.168.055/0001-80</p>  		</td>  		<td>  			<p>CACHAÇA  			CAIPIRA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.168.055/0001-80</p>  		</td>  		<td>  			<p>CACHAÇA  			SÃO PAULO CRISTAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.168.055/0001-80</p>  		</td>  		<td>  			<p>CIGANA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.490.705/0001-50</p>  		</td>  		<td>  			<p>CACHAÇA  			GREGORIO</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 09.168.055/0001-80 | SÃO PAULO | De 671ml até 1000ml | 2208.40.00 | M |
+| 09.168.055/0001-80 | CACHAÇA CAIPIRA | De 181ml até 375ml | 2208.40.00 | C |
+| 09.168.055/0001-80 | CACHAÇA SÃO PAULO CRISTAL | De 671ml até 1000ml | 2208.40.00 | O |
+| 09.168.055/0001-80 | CIGANA | De 671ml até 1000ml | 2208.40.00 | P |
+| 11.490.705/0001-50 | CACHAÇA GREGORIO | De 181ml até 375ml | 2208.40.00 | C |

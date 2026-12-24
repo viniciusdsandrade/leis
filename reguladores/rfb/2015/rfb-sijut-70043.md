@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70043/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70043/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70043"
-sha256_texto: "3214b7e44917fb2f98a331baa8cc91bad9505d93a1d3f9a3487150d9c5a64883"
+sha256_texto: "0909c93b6001faeea3e27416d0875fde1e8ce2b5f77c34927512bc7dea045eca"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/URA nº 18, de 2 de dezembro de 2015
@@ -25,7 +25,9 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competên
 
 Art. 1~~º~~. INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Nº  				PROCESSO</p>  			</td>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11075.722091/2015-75</p>  			</td>  			<td>  				<p>DOUGLAS  				DE JESUS GUIMARÃES</p>  			</td>  			<td>  				<p>012.836.730-02</p>  			</td>  		</tr>  	</table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.722091/2015-75 | DOUGLAS DE JESUS GUIMARÃES | 012.836.730-02 |
 
 Art. 2~~º~~. Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

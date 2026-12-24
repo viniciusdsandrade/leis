@@ -29,6 +29,12 @@ CRISTIANO ROCHA HECKERT
 
 Quadro Demonstrativo das GSISTE distribuídas aos Órgãos Central, Setoriais e Seccionais do Sistema de Organização e Inovação Institucional - SIORG
 
-<table><tr></tr><tr><td><p>ÓRGÃO</p></td><td><p>QUANTITATIVO DE GSISTE</p></td></tr><tr><td></td><td><p>NÍVEL SUPERIOR</p></td><td><p>NÍVEL INTERMEDIÁRIO</p></td><td><p>NÍVEL AUXILIAR</p></td><td><p>TOTAL</p></td></tr><tr><td><p>1. Órgão Central*</p></td><td><p>50</p></td><td><p>38</p></td><td><p>0</p></td><td><p>88</p></td></tr><tr><td><p>2. Órgãos Setoriais</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2.1 Advocacia-Geral da União</p></td><td><p>3</p></td><td><p>0</p></td><td><p>0</p></td><td><p>3</p></td></tr><tr><td><p>TOTAL</p></td><td><p>53</p></td><td><p>38</p></td><td><p>0</p></td><td><p>91</p></td></tr></table>
+| ÓRGÃO | QUANTITATIVO DE GSISTE |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | NÍVEL SUPERIOR | NÍVEL INTERMEDIÁRIO | NÍVEL AUXILIAR | TOTAL |
+| 1. Órgão Central\* | 50 | 38 | 0 | 88 |
+| 2. Órgãos Setoriais |  |  |  |  |
+| 2.1 Advocacia-Geral da União | 3 | 0 | 0 | 3 |
+| TOTAL | 53 | 38 | 0 | 91 |
 
 \* Quantitativo máximo de servidores aos quais poderá ser concedida GSISTE no órgão central, incluídos servidores no Gabinete do Ministro e na Secretaria-Executiva do Ministério ao qual o órgão central esteja vinculado, conforme o Anexo III do Decreto nº 9.058, de 2017.

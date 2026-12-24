@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69246/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69246/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69246"
-sha256_texto: "ba059d2cdb554408e382581458a8f0a2e2d5c0b189d4ffcf444154151d2478f0"
+sha256_texto: "53325f6bbea1a906ef461f30937cada63abbf1af55cf963b549e1591703efc84"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/POA nº 55, de 12 de abril de 2012
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, com delegação de comp
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>WIDA  				REPRES. E PARTICIPAÇÕES   				</p>  			</td>  			<td>  				<p>88.634.035/0001-23  				  				</p>  			</td>  			<td>  				<p>11080.000543/2012-42  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FARMÁCIA  				IMBÉ LTDA.   				</p>  			</td>  			<td>  				<p>93.543.007/0001-30  				  				</p>  			</td>  			<td>  				<p>11080.000525/2012-61  				  				</p>  			</td>  		</tr>  	</table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| WIDA REPRES. E PARTICIPAÇÕES | 88.634.035/0001-23 | 11080.000543/2012-42 |
+| FARMÁCIA IMBÉ LTDA. | 93.543.007/0001-30 | 11080.000525/2012-61 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

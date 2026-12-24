@@ -23,7 +23,97 @@ O CONSELHO NACIONAL DE TÉCNICOS EM RADIOLOGIA, no uso de suas atribuições leg
 
 **Art. 1º** - Aprovar a Previsão Orçamentária referente ao exercício de 2020 dos Conselhos Regionais CRTRs da 1ª, 2ª,3ª,4ª, 5ª, 6ª, 7ª,8ª, 9ª,10ª,11ª, 12ª;13ª, 14ª,15ª,16ª, 17ª, 18ª e 19ª Regiões e Previsão Orçamentária do Conselho Nacional, conforme tabela a seguir
 
-<table><tr></tr><tr><td><p>TABELA</p></td></tr><tr><td><p>PREVISÃO ORÇAMENTÁRIA PARA O EXERCÍCIO DE 2020</p></td></tr><tr><td><p>CONSELHO NACIONAL DE TÉCNICOS EM RADIOLOGIA</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>13.816.813,17</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>9.780.300,00</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>2.041.186,83</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>1.577.700,00</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTIGÊNCIA</p></td><td><p>4.500.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>15.858.000,00</p></td><td><p>TOTAL</p></td><td><p>15.858.000,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 1ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>863.297,33</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>853.297,33</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>863.297,33</p></td><td><p>TOTAL</p></td><td><p>863.297,33</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 2ªREGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>1.199.000,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.109.214,93</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>79.785,07</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTIGÊNCIA</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.199.000,00</p></td><td><p>TOTAL</p></td><td><p>1.199.000,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 3ªREGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>3.451.870,92</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>3.376.870,92</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>75.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3.451.870,92</p></td><td><p>TOTAL</p></td><td><p>3.376.870,92</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 4ªREGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>4.822.796,93</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>4.658.796,93</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>34.000,00</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTIGÊNCIA</p></td><td><p>130.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4.822.796,93</p></td><td><p>TOTAL</p></td><td><p>4.822.796,93</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 5ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>12.000.000,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>11.860.000,00</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>140.000,00</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTINGÊNCIA</p></td><td><p>0,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>12.000.000,00</p></td><td><p>TOTAL</p></td><td><p>12.000.000,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 6ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>2.700.000,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>2.580.000,00</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>105.000,00</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTINGÊNCIA</p></td><td><p>15.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.700.000,00</p></td><td><p>TOTAL</p></td><td><p>2.700.000,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 7ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>533.221,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>444.373,65</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>88.847,35</p></td></tr><tr><td><p>TOTAL</p></td><td><p>533.221,00</p></td><td><p>TOTAL</p></td><td><p>533.221,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 8ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>4.860.785,95</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>4.685.613,95</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>175.172,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4.860.785,95</p></td><td><p>TOTAL</p></td><td><p>4.860.785,95</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 9ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>1.285.924,99</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.285.924,99</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>0,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.285.924,99</p></td><td><p>TOTAL</p></td><td><p>1.285.924,99</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 10ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>1.828.010,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.818.010,00</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>10.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.828.010,00</p></td><td><p>TOTAL</p></td><td><p>1.828.010,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 11ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>1.228.483,70</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.211.983,70</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>16.500,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.228.483,70</p></td><td><p>TOTAL</p></td><td><p>1.228.483,70</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 12ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>789.287,29</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>766.314,02</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>12.000,00</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTINGÊNCIA</p></td><td><p>10.973,27</p></td></tr><tr><td><p>TOTAL</p></td><td><p>789.287,29</p></td><td><p>TOTAL</p></td><td><p>789.287,29</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 13ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>714.177,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>714.177,00</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>0,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>714.177,00</p></td><td><p>TOTAL</p></td><td><p>714.177,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 14ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>1.244.028,81</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.172.698,96</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>0,00</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTINGÊNCIA</p></td><td><p>71.329,85</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.244.028,81</p></td><td><p>TOTAL</p></td><td><p>1.244.028,81</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 15ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>1.751.071,49</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.570.783,94</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>180.287,55</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.751.071,49</p></td><td><p>TOTAL</p></td><td><p>1.751.071,49</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 16ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>995.834,07</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>995.834,07</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>0,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>995.834,07</p></td><td><p>TOTAL</p></td><td><p>995.834,07</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 17ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>930.292,08</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>854.180,98</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>76.111,10</p></td></tr><tr><td><p>TOTAL</p></td><td><p>930.292,08</p></td><td><p>TOTAL</p></td><td><p>930.292,08</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 18ª REGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>424.500,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>408.280,00</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>8.000,00</p></td></tr><tr><td></td><td></td><td><p>RESERVA DE CONTINGÊNCIA</p></td><td><p>8.220,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>424.500,00</p></td><td><p>TOTAL</p></td><td><p>424.500,00</p></td></tr><tr><td><p>CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 19ªREGIÃO</p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p>1.425.580,00</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>1.345.217,03</p></td></tr><tr><td><p>RECEITAS DE CAPITAL</p></td><td><p>0,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>80.362,97</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.425.580,00</p></td><td><p>TOTAL</p></td><td><p>1.425.580,00</p></td></tr></table>
+| TABELA |  |  |  |
+| --- | --- | --- | --- |
+| PREVISÃO ORÇAMENTÁRIA PARA O EXERCÍCIO DE 2020 |  |  |  |
+| CONSELHO NACIONAL DE TÉCNICOS EM RADIOLOGIA |  |  |  |
+| RECEITAS CORRENTES | 13.816.813,17 | DESPESAS CORRENTES | 9.780.300,00 |
+| RECEITAS DE CAPITAL | 2.041.186,83 | DESPESAS DE CAPITAL | 1.577.700,00 |
+|  |  | RESERVA DE CONTIGÊNCIA | 4.500.000,00 |
+| TOTAL | 15.858.000,00 | TOTAL | 15.858.000,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 1ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 863.297,33 | DESPESAS CORRENTES | 853.297,33 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 10.000,00 |
+| TOTAL | 863.297,33 | TOTAL | 863.297,33 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 2ªREGIÃO |  |  |  |
+| RECEITAS CORRENTES | 1.199.000,00 | DESPESAS CORRENTES | 1.109.214,93 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 79.785,07 |
+|  |  | RESERVA DE CONTIGÊNCIA | 10.000,00 |
+| TOTAL | 1.199.000,00 | TOTAL | 1.199.000,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 3ªREGIÃO |  |  |  |
+| RECEITAS CORRENTES | 3.451.870,92 | DESPESAS CORRENTES | 3.376.870,92 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 75.000,00 |
+| TOTAL | 3.451.870,92 | TOTAL | 3.376.870,92 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 4ªREGIÃO |  |  |  |
+| RECEITAS CORRENTES | 4.822.796,93 | DESPESAS CORRENTES | 4.658.796,93 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 34.000,00 |
+|  |  | RESERVA DE CONTIGÊNCIA | 130.000,00 |
+| TOTAL | 4.822.796,93 | TOTAL | 4.822.796,93 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 5ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 12.000.000,00 | DESPESAS CORRENTES | 11.860.000,00 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 140.000,00 |
+|  |  | RESERVA DE CONTINGÊNCIA | 0,00 |
+| TOTAL | 12.000.000,00 | TOTAL | 12.000.000,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 6ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 2.700.000,00 | DESPESAS CORRENTES | 2.580.000,00 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 105.000,00 |
+|  |  | RESERVA DE CONTINGÊNCIA | 15.000,00 |
+| TOTAL | 2.700.000,00 | TOTAL | 2.700.000,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 7ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 533.221,00 | DESPESAS CORRENTES | 444.373,65 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 88.847,35 |
+| TOTAL | 533.221,00 | TOTAL | 533.221,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 8ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 4.860.785,95 | DESPESAS CORRENTES | 4.685.613,95 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 175.172,00 |
+| TOTAL | 4.860.785,95 | TOTAL | 4.860.785,95 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 9ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 1.285.924,99 | DESPESAS CORRENTES | 1.285.924,99 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 0,00 |
+| TOTAL | 1.285.924,99 | TOTAL | 1.285.924,99 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 10ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 1.828.010,00 | DESPESAS CORRENTES | 1.818.010,00 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 10.000,00 |
+| TOTAL | 1.828.010,00 | TOTAL | 1.828.010,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 11ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 1.228.483,70 | DESPESAS CORRENTES | 1.211.983,70 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 16.500,00 |
+| TOTAL | 1.228.483,70 | TOTAL | 1.228.483,70 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 12ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 789.287,29 | DESPESAS CORRENTES | 766.314,02 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 12.000,00 |
+|  |  | RESERVA DE CONTINGÊNCIA | 10.973,27 |
+| TOTAL | 789.287,29 | TOTAL | 789.287,29 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 13ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 714.177,00 | DESPESAS CORRENTES | 714.177,00 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 0,00 |
+| TOTAL | 714.177,00 | TOTAL | 714.177,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 14ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 1.244.028,81 | DESPESAS CORRENTES | 1.172.698,96 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 0,00 |
+|  |  | RESERVA DE CONTINGÊNCIA | 71.329,85 |
+| TOTAL | 1.244.028,81 | TOTAL | 1.244.028,81 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 15ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 1.751.071,49 | DESPESAS CORRENTES | 1.570.783,94 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 180.287,55 |
+| TOTAL | 1.751.071,49 | TOTAL | 1.751.071,49 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 16ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 995.834,07 | DESPESAS CORRENTES | 995.834,07 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 0,00 |
+| TOTAL | 995.834,07 | TOTAL | 995.834,07 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 17ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 930.292,08 | DESPESAS CORRENTES | 854.180,98 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 76.111,10 |
+| TOTAL | 930.292,08 | TOTAL | 930.292,08 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 18ª REGIÃO |  |  |  |
+| RECEITAS CORRENTES | 424.500,00 | DESPESAS CORRENTES | 408.280,00 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 8.000,00 |
+|  |  | RESERVA DE CONTINGÊNCIA | 8.220,00 |
+| TOTAL | 424.500,00 | TOTAL | 424.500,00 |
+| CONSELHO REGIONAL DE TÉCNICOS EM RADIOLOGIA 19ªREGIÃO |  |  |  |
+| RECEITAS CORRENTES | 1.425.580,00 | DESPESAS CORRENTES | 1.345.217,03 |
+| RECEITAS DE CAPITAL | 0,00 | DESPESAS DE CAPITAL | 80.362,97 |
+| TOTAL | 1.425.580,00 | TOTAL | 1.425.580,00 |
 
 **Artigo 2º** - Esta Resolução entra em vigor na data de sua publicação no D.O.U.
 

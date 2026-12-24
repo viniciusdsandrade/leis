@@ -39,10 +39,59 @@ MARCELO MOREIRA NEVES
 
 ## ANEXO I — RELAÇÃO NOMINAL , EM ORDEM DO SORTEIO, DAS EMBARCAÇÕES DA MODALIDADE CERCO/TRAINEIRA HABILITADAS E SORTEADAS
 
-<table><tr></tr><tr><td><p>ORDEM DE SORTEIO</p></td><td><p>EMBARCAÇÃO</p></td><td><p>STATUS</p></td></tr><tr><td><p>1ª</p></td><td><p>CABRAL VII</p></td><td><p>SUB JUDICE</p></td></tr><tr><td><p>2ª</p></td><td><p>ELLEN M</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>3ª</p></td><td><p>PRIMAVERA XIX</p></td><td><p>SUB JUDICE</p></td></tr><tr><td><p>4ª</p></td><td><p>DOLORES MARTINS</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>5ª</p></td><td><p>HIROSHO I</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>6ª</p></td><td><p>SEIVAL III</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>7ª</p></td><td><p>TRIMAR XVI</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>8ª</p></td><td><p>CLARA C</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>9ª</p></td><td><p>AGUIA DOURADA III</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>10ª</p></td><td><p>DOM RODRIGO</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>11ª</p></td><td><p>JOÃO GUILHERME</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>12ª</p></td><td><p>MARCOS ANTONIO F</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>13ª</p></td><td><p>VÔ JOÃO G2</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>14ª</p></td><td><p>ABRIGO DOS REIS I</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>15ª</p></td><td><p>KOWALSKY IV</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>16ª</p></td><td><p>MENEZES F</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>17ª</p></td><td><p>VELHO POCHO I</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>18ª</p></td><td><p>JOSÉ AUGUSTO IV</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>19ª</p></td><td><p>GAVIÃO PESCADOR III</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>20ª</p></td><td><p>YAGO F</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>21ª</p></td><td><p>DOM MARCU´S</p></td><td><p>SUB JUDICE</p></td></tr><tr><td><p>22ª</p></td><td><p>ATENA F</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>23ª</p></td><td><p>FERREIRA XVI</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>24ª</p></td><td><p>DOM MANOEL VII</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>25ª</p></td><td><p>SIVIERO III</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>26ª</p></td><td><p>IPE III A</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>27ª</p></td><td><p>MATRIX A</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>28ª</p></td><td><p>LAGUNA II A</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>29ª</p></td><td><p>RIO PESCA VII</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>30ª</p></td><td><p>PRIMAVERA XX</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>31ª</p></td><td><p>FELIPE MARQUES</p></td><td><p>SUB JUDICE</p></td></tr><tr><td><p>32ª</p></td><td><p>TRIMAR XIII</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>33ª</p></td><td><p>TATIANA F</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>34ª</p></td><td><p>MARILIA I A</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>35ª</p></td><td><p>VÔ PEDRO X</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>36ª</p></td><td><p>FRANZESE II</p></td><td><p>HABILITADA</p></td></tr><tr><td><p>37ª</p></td><td><p>FERREIRA XV</p></td><td><p>HABILITADA</p></td></tr></table>
+| ORDEM DE SORTEIO | EMBARCAÇÃO | STATUS |
+| --- | --- | --- |
+| 1ª | CABRAL VII | SUB JUDICE |
+| 2ª | ELLEN M | HABILITADA |
+| 3ª | PRIMAVERA XIX | SUB JUDICE |
+| 4ª | DOLORES MARTINS | HABILITADA |
+| 5ª | HIROSHO I | HABILITADA |
+| 6ª | SEIVAL III | HABILITADA |
+| 7ª | TRIMAR XVI | HABILITADA |
+| 8ª | CLARA C | HABILITADA |
+| 9ª | AGUIA DOURADA III | HABILITADA |
+| 10ª | DOM RODRIGO | HABILITADA |
+| 11ª | JOÃO GUILHERME | HABILITADA |
+| 12ª | MARCOS ANTONIO F | HABILITADA |
+| 13ª | VÔ JOÃO G2 | HABILITADA |
+| 14ª | ABRIGO DOS REIS I | HABILITADA |
+| 15ª | KOWALSKY IV | HABILITADA |
+| 16ª | MENEZES F | HABILITADA |
+| 17ª | VELHO POCHO I | HABILITADA |
+| 18ª | JOSÉ AUGUSTO IV | HABILITADA |
+| 19ª | GAVIÃO PESCADOR III | HABILITADA |
+| 20ª | YAGO F | HABILITADA |
+| 21ª | DOM MARCU´S | SUB JUDICE |
+| 22ª | ATENA F | HABILITADA |
+| 23ª | FERREIRA XVI | HABILITADA |
+| 24ª | DOM MANOEL VII | HABILITADA |
+| 25ª | SIVIERO III | HABILITADA |
+| 26ª | IPE III A | HABILITADA |
+| 27ª | MATRIX A | HABILITADA |
+| 28ª | LAGUNA II A | HABILITADA |
+| 29ª | RIO PESCA VII | HABILITADA |
+| 30ª | PRIMAVERA XX | HABILITADA |
+| 31ª | FELIPE MARQUES | SUB JUDICE |
+| 32ª | TRIMAR XIII | HABILITADA |
+| 33ª | TATIANA F | HABILITADA |
+| 34ª | MARILIA I A | HABILITADA |
+| 35ª | VÔ PEDRO X | HABILITADA |
+| 36ª | FRANZESE II | HABILITADA |
+| 37ª | FERREIRA XV | HABILITADA |
 
 ## ANEXO II
 
 RELAÇÃO NOMINAL , EM ORDEM ALFABÉTICA, DAS EMBARCAÇÕES DA MODALIDADE CERCO/TRAINEIRA QUE ESTÃO CREDENCIADAS NO PROCESSO SELETIVO PARA EMISSÃO DA AUTORIZAÇÃO DE PESCA COMPLEMENTAR ESPECIAL PARA A CAPTURA DE TAINHA (MUGIL LIZA) NA TEMPORADA DE PESCA DO ANO DE 2020.
 
-<table><tr></tr><tr><td><p><strong>Nº</strong></p></td><td><p>Nº DO PROCESSO (SEI)</p></td><td><p>EMBARCAÇÃO</p></td><td><p>PROPRIETÁRIO/REPRESENTANTE LEGAL</p></td><td><p>Nº TIE OU PRPM</p></td><td><p>STATUS</p></td></tr><tr><td><p>1</p></td><td><p>21000.007223/2020-20</p></td><td><p>CABRAL VII</p></td><td><p>WILSON CABRAL</p></td><td><p>443-011777-2</p></td><td><p>CREDENCIADA - SUB JUDICE</p></td></tr><tr><td><p>2</p></td><td><p>21000.006905/2020-15</p></td><td><p>CLARA C</p></td><td><p>MILE ADMINISTRADORA DE BENS LTDA-ME</p></td><td><p>441-008900-5</p></td><td><p>CREDENCIADA</p></td></tr><tr><td><p>3</p></td><td><p>21000.007127/2020-81</p></td><td><p>DOLORES MARTINS</p></td><td><p>RAFAELLA OLIVEIRA DINIZ DE CARVALHO</p></td><td><p>382-293646-4</p></td><td><p>CREDENCIADA</p></td></tr><tr><td><p>4</p></td><td><p>21000.006935/2020-21</p></td><td><p>DOM RODRIGO</p></td><td><p>GUSTAVO ROCHA MEINTANIS</p></td><td><p>381-021471-0</p></td><td><p>CREDENCIADA</p></td></tr><tr><td><p>5</p></td><td><p>21000.006586/2020-48</p></td><td><p>ELLEN M</p></td><td><p>WANDERLEY ANTÔNIO KUHN</p></td><td><p>443-010192-2</p></td><td><p>CREDENCIADA</p></td></tr><tr><td><p>6</p></td><td><p>21000.006931/2020-43</p></td><td><p>HIROSHO I</p></td><td><p>VOLNEI JOSÉ DOS SANTOS</p></td><td><p>443-049395-2</p></td><td><p>CREDENCIADA</p></td></tr><tr><td><p>7</p></td><td><p>21000.007289/2020-10</p></td><td><p>JOÃO GUILHERME</p></td><td><p>JOÃO BATISTA PEREIRA</p></td><td><p>382-667426-0</p></td><td><p>CREDENCIADA</p></td></tr><tr><td><p>8</p></td><td><p>21000.007000/2020-62</p></td><td><p>PRIMAVERA XIX</p></td><td><p>HIROSHI ONISHI</p></td><td><p>443-011917-1</p></td><td><p>CREDENCIADA - SUB JUDICE</p></td></tr><tr><td><p>9</p></td><td><p>21000.007232/2020-11</p></td><td><p>SEIVAL III</p></td><td><p>JOSÉ GILVANIO BARRETO</p></td><td><p>445-005533-1</p></td><td><p>CREDENCIADA</p></td></tr><tr><td><p>10</p></td><td><p>21000.007137/2020-17</p></td><td><p>TRIMAR XVI</p></td><td><p>JOSÉ CONCA OTERO</p></td><td><p>443-048789-8</p></td><td><p>CREDENCIADA</p></td></tr></table>
+| **Nº** | Nº DO PROCESSO (SEI) | EMBARCAÇÃO | PROPRIETÁRIO/REPRESENTANTE LEGAL | Nº TIE OU PRPM | STATUS |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 21000.007223/2020-20 | CABRAL VII | WILSON CABRAL | 443-011777-2 | CREDENCIADA - SUB JUDICE |
+| 2 | 21000.006905/2020-15 | CLARA C | MILE ADMINISTRADORA DE BENS LTDA-ME | 441-008900-5 | CREDENCIADA |
+| 3 | 21000.007127/2020-81 | DOLORES MARTINS | RAFAELLA OLIVEIRA DINIZ DE CARVALHO | 382-293646-4 | CREDENCIADA |
+| 4 | 21000.006935/2020-21 | DOM RODRIGO | GUSTAVO ROCHA MEINTANIS | 381-021471-0 | CREDENCIADA |
+| 5 | 21000.006586/2020-48 | ELLEN M | WANDERLEY ANTÔNIO KUHN | 443-010192-2 | CREDENCIADA |
+| 6 | 21000.006931/2020-43 | HIROSHO I | VOLNEI JOSÉ DOS SANTOS | 443-049395-2 | CREDENCIADA |
+| 7 | 21000.007289/2020-10 | JOÃO GUILHERME | JOÃO BATISTA PEREIRA | 382-667426-0 | CREDENCIADA |
+| 8 | 21000.007000/2020-62 | PRIMAVERA XIX | HIROSHI ONISHI | 443-011917-1 | CREDENCIADA - SUB JUDICE |
+| 9 | 21000.007232/2020-11 | SEIVAL III | JOSÉ GILVANIO BARRETO | 445-005533-1 | CREDENCIADA |
+| 10 | 21000.007137/2020-17 | TRIMAR XVI | JOSÉ CONCA OTERO | 443-048789-8 | CREDENCIADA |

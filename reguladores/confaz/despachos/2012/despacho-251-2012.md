@@ -25,7 +25,14 @@ TERMOPRINTER - Identificação eletrônica de arquivos do eECFc
 
 **Nº 251 -O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ ,no uso de suas atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho e em conformidade com o disposto no inciso I do art.3º do Ato COTEPE/ICMS nº 10/09 ,de19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc com os equipamentosECF da marca TERMOPRINTER, fabricados pela Termoprinter Informática S/A, CNPJnº 05.536.890/0001-74, ficando cancelado o Despacho168, de 15 de setembro de 2011 :**
 
-<table><tr><td>     <p>      NOME     </p>    </td>    <td>     <p>      DATA     </p>    </td>    <td>     <p>      AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)     </p>    </td>   </tr><tr><td>     <p>      DLLG2.dll     </p>    </td>    <td>     <p>      11/09/2010     </p>    </td>    <td>     <p>      1AA50F2D1ED8BA7E3269A9D4E960BBC8     </p>    </td>   </tr><tr><td>     <p>      termoprinter.dll     </p>    </td>    <td>     <p>      25/01/2012     </p>    </td>    <td>     <p>      56FE8A046E511221C11744AE5A072F7D     </p>    </td>   </tr><tr><td>     <p>      HIME.dll     </p>    </td>    <td>     <p>      25/01/2007     </p>    </td>    <td>     <p>      6AC3223DFF160F7A32AC66DF363CC69A     </p>    </td>   </tr><tr><td>     <p>      Logg2.exe     </p>    </td>    <td>     <p>      17/06/2012     </p>    </td>    <td>     <p>      A0FDBCCF9FA091F1793135966AC47ACA     </p>    </td>   </tr><tr><td>     <p>      Lemfg2.exe     </p>    </td>    <td>     <p>      01/07/2008     </p>    </td>    <td>     <p>      9AFC0ABC0370DC2916EEF06398FEA1C0     </p>    </td>   </tr><tr><td>     <p>      Bmp.exe     </p>    </td>    <td>     <p>      10/12/2008     </p>    </td>    <td>     <p>      38BFEBE1676683633034399125D36259     </p>    </td>   </tr></table>
+| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- | --- |
+| DLLG2.dll | 11/09/2010 | 1AA50F2D1ED8BA7E3269A9D4E960BBC8 |
+| termoprinter.dll | 25/01/2012 | 56FE8A046E511221C11744AE5A072F7D |
+| HIME.dll | 25/01/2007 | 6AC3223DFF160F7A32AC66DF363CC69A |
+| Logg2.exe | 17/06/2012 | A0FDBCCF9FA091F1793135966AC47ACA |
+| Lemfg2.exe | 01/07/2008 | 9AFC0ABC0370DC2916EEF06398FEA1C0 |
+| Bmp.exe | 10/12/2008 | 38BFEBE1676683633034399125D36259 |
 
 **Informa, também,a chave pública correspondente a chave privada de assinatura dos arquivoseletrônicos gerados pelo programa eECFc e os modelos dos equipamentos a que seaplica, conforme especificado abaixo:**
 

@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 "
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>8</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>07.670.089/0001-42</p></td><td><p>13.311.364-7</p></td><td><p>USIMAT DESTILARIA DE ÁLCOOL LTDA</p></td></tr><tr><td><p>9</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>15.009.178/0001-70</p></td><td><p>13.116.895-9</p></td><td><p>USINAS ITAMARATI S.A.</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 8 | MT | SIM | SIM | 07.670.089/0001-42 | 13.311.364-7 | USIMAT DESTILARIA DE ÁLCOOL LTDA |
+| 9 | MT | SIM | SIM | 15.009.178/0001-70 | 13.116.895-9 | USINAS ITAMARATI S.A. |
 
 ".
 

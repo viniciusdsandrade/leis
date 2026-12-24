@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/723/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/723/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "723"
-sha256_texto: "622b061cb315b722e5fb12221e93b9d1e59ca1f8ff5568b6f313472426a3b3ce"
+sha256_texto: "44e459f84f665465f620de0ccf4b7eedcea1d4e233b8cdd555ad20b7391c5d30"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 9, de 31 de janeiro de 1990
@@ -27,6 +27,8 @@ O valor do Imposto sobre Produtos Industrializados - IPI a lançar nos termos do
 
 Classes IPI - NCz$ Classes IPI\_NCz$ A 1,02 N 13,53 B 1,25 O 16,50 C 1,52 P 20,14 D 1,84 Q 24,56 E 2,26 R 29,96 F 2,76 S 36,57 G 3,36 T 44,60 H 4,10 U 54,41 I 5,01 V 66,39 J 6,10 X 80,99 K 7,45 Y 98,82 L 9,09 Z 147,08 M 11,08
 
-<table>          <tbody>            <tr>              <td>                <div>                             Classes      IPI - NCz$     Classes       IPI_NCz$                </div>                             A            1,02            N            13,53                             B            1,25            O            16,50                             C            1,52            P            20,14                             D            1,84            Q            24,56                             E            2,26            R            29,96                             F            2,76            S            36,57                                 G            3,36            T            44,60                                 H            4,10            U            54,41                             I            5,01            V            66,39                             J            6,10            X            80,99                                 K            7,45            Y            98,82                                 L            9,09            Z           147,08                             M           11,08              </td>            </tr>          </tbody>        </table>
+Classes IPI - NCz$ Classes IPI\_NCz$
+
+A 1,02 N 13,53 B 1,25 O 16,50 C 1,52 P 20,14 D 1,84 Q 24,56 E 2,26 R 29,96 F 2,76 S 36,57 G 3,36 T 44,60 H 4,10 U 54,41 I 5,01 V 66,39 J 6,10 X 80,99 K 7,45 Y 98,82 L 9,09 Z 147,08 M 11,08
 
 REINALDO MUSTAFA

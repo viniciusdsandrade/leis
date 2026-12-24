@@ -31,7 +31,13 @@ São aqueles exercidos por profissionais admitidos para o exercício do cargo co
 
 II - TABELA SALARIAL PARA OS CARGOS COMISSIONADOS
 
-<table><tr></tr><tr><td><p>CARGO COMISSIONADO - Assessoramento à Presidência</p></td></tr><tr><td><p>NOME DO CARGO</p></td><td><p>REMUNERAÇÃO (em Reais)</p></td><td><p>OPÇÃO</p></td></tr><tr><td><p>Diretor Executivo</p></td><td><p>19.862,00</p></td><td><p>Não se aplica</p></td></tr><tr><td><p>Coordenador de Comunicação</p><p>Assessor da Presidência - Nível 1</p></td><td><p>11.918,00</p></td><td><p>Salário do emprego efetivo acrescido de 60% do valor da remuneração do cargo comissionado</p></td></tr><tr><td><p>Assessor da Presidência - Nível 2</p></td><td><p>6.759,00</p></td><td></td></tr><tr><td><p>Assessor da Presidência - Nível 3</p></td><td><p>4.260,00</p></td><td></td></tr></table>
+| CARGO COMISSIONADO - Assessoramento à Presidência |  |  |
+| --- | --- | --- |
+| NOME DO CARGO | REMUNERAÇÃO (em Reais) | OPÇÃO |
+| Diretor Executivo | 19.862,00 | Não se aplica |
+| Coordenador de Comunicação<br>Assessor da Presidência - Nível 1 | 11.918,00 | Salário do emprego efetivo acrescido de 60% do valor da remuneração do cargo comissionado |
+| Assessor da Presidência - Nível 2 | 6.759,00 |  |
+| Assessor da Presidência - Nível 3 | 4.260,00 |  |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação
 

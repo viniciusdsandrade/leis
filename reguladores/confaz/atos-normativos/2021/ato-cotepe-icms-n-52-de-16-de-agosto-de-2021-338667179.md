@@ -27,7 +27,11 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 **Art. 1º** O item 597 fica incluído no Anexo Único do Ato COTEPE/ICMS nº 67, de 03 de dezembro de 2019, no campo referente ao Estado de São Paulo, com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>597.</p></td>      <td rowspan="1" colspan="1"><p>VOA TECNOLOGIA E PARTICIPAÇÕES LTDA</p><p>CNPJ: 28.977.952/0001-89</p><p>IE: 645.875.359.114</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>597.</td><td>VOA TECNOLOGIA E PARTICIPAÇÕES LTDA<br>CNPJ: 28.977.952/0001-89<br>IE: 645.875.359.114</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

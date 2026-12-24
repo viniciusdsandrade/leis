@@ -41,4 +41,7 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão social</p></td><td><p>CNPJ</p></td><td><p>TAR</p></td></tr><tr><td><p>J. QUARESMA TRANSPORTE EIRELI</p></td><td><p>23.319.523/0001-09</p></td><td><p>264</p></td></tr><tr><td><p>VIACAO ESTRELA LTDA</p></td><td><p>25.629.544/0001-48</p></td><td><p>265</p></td></tr></table>
+| Razão social | CNPJ | TAR |
+| --- | --- | --- |
+| J. QUARESMA TRANSPORTE EIRELI | 23.319.523/0001-09 | 264 |
+| VIACAO ESTRELA LTDA | 25.629.544/0001-48 | 265 |

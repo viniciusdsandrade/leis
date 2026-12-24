@@ -23,7 +23,9 @@ A SECRETÁRIA ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS SUBSTITUT
 
 **Art. 1º** Prorrogar a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de ventiladores de mesa, acima de 15 cm, com motor elétrico incorporado, de potência não superior a 125W, comumente classificadas no subitem 8414.51.10 da Nomenclatura Comum do Mercosul - NCM, originárias da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por unidade, no montante abaixo especificado, inferior ao do direito anteriormente em vigor:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Origem</p> 			</td> 			<td> 			<p>Produtor/Exportador</p> 			</td> 			<td> 			<p>Direito Antidumping Definitivo (em US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>Todas as empresas</p> 			</td> 			<td> 			<p>11,76</p> 			</td> 		</tr> 	</tbody> </table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/unidade) |
+| --- | --- | --- |
+| China | Todas as empresas | 11,76 |
 
 **Art. 2º** Tornar públicos os fatos que justificaram a decisão, conforme consta do Anexo I.
 
@@ -41,7 +43,20 @@ Determinada preliminarmente a existência de dumping, dano e nexo causal entre e
 
 Tendo sido verificada a existência de prática de dumping nas exportações para o Brasil e de dano à indústria doméstica decorrente de tal prática, a investigação foi encerrada com a aplicação de direito antidumping sobre as importações de ventiladores de mesa, acima de 15 cm, originárias da China, por meio da Portaria Interministerial MICT/MF no03, de 12 de julho de 1995, publicada no D.O.U. de 21 de agosto de 1995. Os direitos antidumping então aplicados constam da tabela a seguir:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Empresa</p> 			</td> 			<td> 			<p>Tamanho</p> 			</td> 			<td> 			<p>Direito até 31/12/1995</p>  			<p>(%)</p> 			</td> 			<td> 			<p>Direito de 01/01/1996 a 31/03/1996</p>  			<p>(%)</p> 			</td> 			<td> 			<p>Direito a partir de 01/04/1996</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Wahson Eletric MFG Co.</p> 			</td> 			<td> 			<p>De 15 a 25 cm</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>2,71</p> 			</td> 			<td> 			<p>44,71</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>De 25 a 35 cm</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>2,71</p> 			</td> 			<td> 			<p>44,71</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Acima de 35 cm</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>2,71</p> 			</td> 			<td> 			<p>44,71</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MD. Domestic Eletric Co.</p> 			</td> 			<td> 			<p>De 15 a 25 cm</p> 			</td> 			<td> 			<p>46,58</p> 			</td> 			<td> 			<p>54,59</p> 			</td> 			<td> 			<p>96,58</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>De 25 a 35 cm</p> 			</td> 			<td> 			<p>46,58</p> 			</td> 			<td> 			<p>54,59</p> 			</td> 			<td> 			<p>96,58</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Acima de 35 cm</p> 			</td> 			<td> 			<p>46,58</p> 			</td> 			<td> 			<p>54,59</p> 			</td> 			<td> 			<p>96,58</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paragon Industrie Inc.</p> 			</td> 			<td> 			<p>De 15 a 25 cm</p> 			</td> 			<td> 			<p>39,45</p> 			</td> 			<td> 			<p>47,45</p> 			</td> 			<td> 			<p>89,47</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>De 25 a 35 cm</p> 			</td> 			<td> 			<p>8,38</p> 			</td> 			<td> 			<p>16,38</p> 			</td> 			<td> 			<p>58,38</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Acima de 35 cm</p> 			</td> 			<td> 			<p>24,86</p> 			</td> 			<td> 			<p>32,86</p> 			</td> 			<td> 			<p>74,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Demais</p> 			</td> 			<td> 			<p>De 15 a 25 cm</p> 			</td> 			<td> 			<p>46,58</p> 			</td> 			<td> 			<p>54,59</p> 			</td> 			<td> 			<p>96,58</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>De 25 a 35 cm</p> 			</td> 			<td> 			<p>46,58</p> 			</td> 			<td> 			<p>54,59</p> 			</td> 			<td> 			<p>96,58</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Acima de 35 cm</p> 			</td> 			<td> 			<p>46,58</p> 			</td> 			<td> 			<p>54,59</p> 			</td> 			<td> 			<p>96,58</p> 			</td> 		</tr> 	</tbody> </table>
+| Empresa | Tamanho | Direito até 31/12/1995<br>(%) | Direito de 01/01/1996 a 31/03/1996<br>(%) | Direito a partir de 01/04/1996<br>(%) |
+| --- | --- | --- | --- | --- |
+| Wahson Eletric MFG Co. | De 15 a 25 cm | 0 | 2,71 | 44,71 |
+|  | De 25 a 35 cm | 0 | 2,71 | 44,71 |
+|  | Acima de 35 cm | 0 | 2,71 | 44,71 |
+| MD. Domestic Eletric Co. | De 15 a 25 cm | 46,58 | 54,59 | 96,58 |
+|  | De 25 a 35 cm | 46,58 | 54,59 | 96,58 |
+|  | Acima de 35 cm | 46,58 | 54,59 | 96,58 |
+| Paragon Industrie Inc. | De 15 a 25 cm | 39,45 | 47,45 | 89,47 |
+|  | De 25 a 35 cm | 8,38 | 16,38 | 58,38 |
+|  | Acima de 35 cm | 24,86 | 32,86 | 74,86 |
+| Demais | De 15 a 25 cm | 46,58 | 54,59 | 96,58 |
+|  | De 25 a 35 cm | 46,58 | 54,59 | 96,58 |
+|  | Acima de 35 cm | 46,58 | 54,59 | 96,58 |
 
 1.2. Da primeira revisão
 
@@ -237,7 +252,13 @@ A alíquota do Imposto de Importação manteve-se inalterada em 20% para os subi
 
 Cabe destacar que os referidos itens são objetos das seguintes preferências tarifárias, concedidas pelo Brasil/Mercosul, que reduzem a alíquota do Imposto de Importação incidente sobre ventiladores de mesa:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preferências tarifárias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>País</p> 			</td> 			<td> 			<p>Base legal</p> 			</td> 			<td> 			<p>Preferência tarifária</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Argentina</p> 			</td> 			<td> 			<p>ACE18 - Mercosul</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Israel</p> 			</td> 			<td> 			<p>ALC - Mercosul - Israel</p> 			</td> 			<td> 			<p>90%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>ACE18 - Mercosul</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Uruguai</p> 			</td> 			<td> 			<p>ACE18 - Mercosul</p> 			</td> 			<td> 			<p>100%</p> 			</td> 		</tr> 	</tbody> </table>
+| Preferências tarifárias |  |  |
+| --- | --- | --- |
+| País | Base legal | Preferência tarifária |
+| Argentina | ACE18 - Mercosul | 100% |
+| Israel | ALC - Mercosul - Israel | 90% |
+| Paraguai | ACE18 - Mercosul | 100% |
+| Uruguai | ACE18 - Mercosul | 100% |
 
 3.4. Da similaridade
 
@@ -297,7 +318,14 @@ No entanto, as peticionárias realizaram consulta à SEB Colômbia sobre a possi
 
 De forma a se obter o custo unitário das matérias-primas utilizadas na produção de ventiladores de mesa, adotou-se o coeficiente de [CONFIDENCIAL] kg de polipropileno por unidade de ventilador, com base nos dados verificados da própria SEB Industrial, que argumenta utilizar tecnologia semelhante à das empresas chinesas. A respeito do percentual utilizado para calcular o custo das demais matérias-primas, foi também utilizada a estrutura de custo da SEB Industrial. Cabe destacar, novamente, que o referido coeficiente e a referida estrutura de custo, bem como os coeficientes citados ao longo desse item e baseados no sistema de custeio da SEB Industrial, foram comprovados na sua verificação in loco.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo dos materiais (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Material</p> 			</td> 			<td> 			<p>Preço US$/kg ou unidade pertinente</p> 			</td> 			<td> 			<p>Coeficiente técnico Unidade/ventilador</p> 			</td> 			<td> 			<p>Custo unitário do produto US$/ventilador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Polipropileno</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Motor</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Caixa</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4. Outros ([CONFIDENCIAL]% do custo dos materiais)</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Custo dos materiais</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo dos materiais (US$/unidade) |  |  |  |
+| --- | --- | --- | --- |
+| Material | Preço US$/kg ou unidade pertinente | Coeficiente técnico Unidade/ventilador | Custo unitário do produto US$/ventilador |
+| 1. Polipropileno | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 2. Motor | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 3. Caixa | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 4. Outros ([CONFIDENCIAL]% do custo dos materiais) |  |  | [CONFIDENCIAL] |
+| Custo dos materiais |  |  | [CONFIDENCIAL] |
 
 No que tange ao custo das matérias-primas, bem como ao custo dos fatores produtivos mencionados a seguir, ressalte-se que, conforme consta do relatório de verificação in loco na SEB Industrial, foi realizada teleconferência pela qual funcionários da SEB Colômbia acessaram o sistema [CONFIDENCIAL] e comprovaram os dados relativos aos custos incorridos pela empresa que foram utilizados para a construção do valor normal.
 
@@ -311,31 +339,67 @@ Como não foi possível obter o preço das demais utilidades ([CONFIDENCIAL]), c
 
 Os valores encontrados a título de utilidades foram os discriminados a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo das utilidades (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Energia elétrica (US$/) (A*B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A - Preço (US$/KWh)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B - Coeficiente (KWh/unidade)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Outras utilidades (US$/unidade)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. TOTAL (1+2) (US$/unidade)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo das utilidades (US$/unidade) |  |
+| --- | --- |
+| 1. Energia elétrica (US$/) (A\*B) | [CONFIDENCIAL] |
+| A - Preço (US$/KWh) | [CONFIDENCIAL] |
+| B - Coeficiente (KWh/unidade) | [CONFIDENCIAL] |
+| 2. Outras utilidades (US$/unidade) | [CONFIDENCIAL] |
+| 3. TOTAL (1+2) (US$/unidade) | [CONFIDENCIAL] |
 
 5.1.1.3. Mão de obra
 
 Para estimativa do custo de mão de obra foi utilizado o custo em pesos colombianos, por hora, pago pela mão de obra direta e indireta pela SEB Colômbia em 2017, considerada jornada de trabalho equivalente a [CONFIDENCIAL]. A conversão para dólares estadunidenses foi realizada com base na taxa média de câmbio do período de análise de continuação/retomada de dumping disponibilizadas pelo BACEN. O coeficiente de horas de trabalho por ventilador foi obtido, por sua vez, da estrutura de custo da SEB Industrial.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Custo de mão de obra (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Hora/unidade</p> 			</td> 			<td> 			<p>US$/hora</p> 			</td> 			<td> 			<p>US$/unidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Mão de obra direta</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Mão de obra indireta</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. TOTAL (1+2)</p> 			</td> 			<td> </td> 			<td> </td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Custo de mão de obra (US$/unidade) |  |  |  |
+| --- | --- | --- | --- |
+|  | Hora/unidade | US$/hora | US$/unidade |
+| 1. Mão de obra direta | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 2. Mão de obra indireta | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 3. TOTAL (1+2) |  |  | [CONFIDENCIAL] |
 
 5.1.1.4. Outros custos fixos e variáveis
 
 A fim de obter o custo de fabricação, as peticionárias reportaram, por fim, percentual de [CONFIDENCIAL] % referente ao custo das demais rubricas do custo de produção baseado na estrutura de custos da empresa doméstica que forneceu os coeficientes técnicos, qual seja, a SEB Industrial.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Outros custos fixos e variáveis (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A. Custo de fabricação</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.1 Matéria-prima</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.2 Utilidades</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.3 Mão de obra</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.4 Outros custos ([CONFIDENCIAL]% * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Outros custos fixos e variáveis (US$/unidade) |  |
+| --- | --- |
+| A. Custo de fabricação | [CONFIDENCIAL] |
+| A.1 Matéria-prima | [CONFIDENCIAL] |
+| A.2 Utilidades | [CONFIDENCIAL] |
+| A.3 Mão de obra | [CONFIDENCIAL] |
+| A.4 Outros custos ([CONFIDENCIAL]% \* A) | [CONFIDENCIAL] |
 
 5.1.1.5. Despesas operacionais e lucro
 
 Ao custo de fabricação, foram acrescidos montantes referentes a despesas e lucro operacionais, para os quais tomou-se como base o demonstrativo de resultados da empresa SEB Colômbia, referente ao ano fiscal encerrado em dezembro de 2016.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Percentual de despesas e margem de lucro - SEB Colômbia</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>COP (milhares)</p> 			</td> 			<td> 			<p>% sobre custo de vendas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1. Custo das vendas</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2. Despesas administrativas</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3. Despesas de vendas</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4. Despesas financeiras</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5. Lucro operacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Percentual de despesas e margem de lucro - SEB Colômbia |  |  |
+| --- | --- | --- |
+|  | COP (milhares) | % sobre custo de vendas |
+| 1. Custo das vendas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 2. Despesas administrativas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 3. Despesas de vendas | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 4. Despesas financeiras | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| 5. Lucro operacional | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 5.1.1.6. Do valor normal construído
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal construído para a China, na condição ex fabrica, conforme a metodologia descrita anteriormente. O resultado, qual seja, US$ 20,32/unidade (vinte dólares estadunidenses e trinta e dois centavos por unidade), resta demonstrado na tabela a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>China - Valor normal construído</p> 			</td> 			<td> 			<p>US$/unidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A. Custo de fabricação</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.1. Matéria-prima</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.2. Utilidades</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.3. Mão de obra</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>A.4. Outros custos ([CONFIDENCIAL]% * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B. Despesas administrativas ([CONFIDENCIAL]% * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>C. Despesas de vendas ([CONFIDENCIAL]% *A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>D. Despesas financeiras ([CONFIDENCIAL]% * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>E. Custo total</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>F. Lucro operacional ([CONFIDENCIAL]% * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>G. Valor normal construído</p> 			</td> 			<td> 			<p>20,32</p> 			</td> 		</tr> 	</tbody> </table>
+| China - Valor normal construído | US$/unidade |
+| --- | --- |
+| A. Custo de fabricação | [CONFIDENCIAL] |
+| A.1. Matéria-prima | [CONFIDENCIAL] |
+| A.2. Utilidades | [CONFIDENCIAL] |
+| A.3. Mão de obra | [CONFIDENCIAL] |
+| A.4. Outros custos ([CONFIDENCIAL]% \* A) | [CONFIDENCIAL] |
+| B. Despesas administrativas ([CONFIDENCIAL]% \* A) | [CONFIDENCIAL] |
+| C. Despesas de vendas ([CONFIDENCIAL]% \*A) | [CONFIDENCIAL] |
+| D. Despesas financeiras ([CONFIDENCIAL]% \* A) | [CONFIDENCIAL] |
+| E. Custo total | [CONFIDENCIAL] |
+| F. Lucro operacional ([CONFIDENCIAL]% \* A) | [CONFIDENCIAL] |
+| G. Valor normal construído | 20,32 |
 
 5.1.1.7. Do valor normal internado
 
@@ -347,7 +411,21 @@ Em seguida, para determinar o preço CIF no porto brasileiro, foram adicionados 
 
 A fim de internalizar o valor normal CIF no mercado brasileiro, também foram adicionados os valores relativos às despesas de internação (4% do valor CIF), ao Adicional de Frete para Renovação da Marinha Mercante - AFRMM (25% sobre o valor do frete internacional), e ao Imposto de Importação no Brasil (20% sobre o preço CIF). O percentual relativo às despesas de internação corresponde àquele utilizado na revisão anterior de ventiladores de mesa. A conversão do preço CIF em dólares estadunidenses para reais foi realizada utilizando-se a taxa de câmbio média do período de investigação de continuação/retomada de dumping, obtida com base nas taxas de câmbio diárias oficiais publicadas pelo BACEN (taxa média de câmbio BRL-US$ de 3,19). O resultado resta demonstrado na tabela a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço unitário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Valor normal construído na China, ex fabrica</p> 			</td> 			<td> 			<p>20,32 (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete interno no país exportador</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Despesas de exportação no país exportador</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Preço FOB (A+B+C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) Frete internacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Seguro internacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF (D+E+F)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Imposto de Importação (20% s/ CIF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) AFRMM (25% s/ frete marítimo)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(J) Despesas de Internação (4% s/ CIF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(K) Preço CIF Internado (G+H+I+J)</p> 			</td> 			<td> 			<p>27,19 (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(L) Taxa de Câmbio</p> 			</td> 			<td> 			<p>3,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(M) Preço CIF Internado (K*L)</p> 			</td> 			<td> 			<p>86,82 (R$/unidade)</p> 			</td> 		</tr> 	</tbody> </table>
+| Rubrica | Preço unitário |
+| --- | --- |
+| (A) Valor normal construído na China, ex fabrica | 20,32 (US$/unidade) |
+| (B) Frete interno no país exportador | [CONFIDENCIAL] |
+| (C) Despesas de exportação no país exportador | [CONFIDENCIAL] |
+| (D) Preço FOB (A+B+C) | [CONFIDENCIAL] |
+| (E) Frete internacional | [CONFIDENCIAL] |
+| (F) Seguro internacional | [CONFIDENCIAL] |
+| (G) Preço CIF (D+E+F) | [CONFIDENCIAL] |
+| (H) Imposto de Importação (20% s/ CIF) | [CONFIDENCIAL] |
+| (I) AFRMM (25% s/ frete marítimo) | [CONFIDENCIAL] |
+| (J) Despesas de Internação (4% s/ CIF) | [CONFIDENCIAL] |
+| (K) Preço CIF Internado (G+H+I+J) | 27,19 (US$/unidade) |
+| (L) Taxa de Câmbio | 3,19 |
+| (M) Preço CIF Internado (K\*L) | 86,82 (R$/unidade) |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal para a China, internalizado no mercado brasileiro, de R$ 86,82/unidade (oitenta e seis reais e oitenta e dois centavos por unidade).
 
@@ -361,7 +439,10 @@ Para garantir a justa comparação, foi apurado o preço de ventiladores de mesa
 
 O cálculo realizado para avaliar a probabilidade de retomada de dumping para fins de início da revisão está apresentado a seguir.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Comparação entre valor normal internalizado e preço da indústria doméstica (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal CIF internado da China (A)</p> 			</td> 			<td> 			<p>Preço da indústria doméstica (B)</p> 			</td> 			<td> 			<p>Diferença</p>  			<p>(C=A-B)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>86,82</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Comparação entre valor normal internalizado e preço da indústria doméstica (R$/unidade) |  |  |
+| --- | --- | --- |
+| Valor normal CIF internado da China (A) | Preço da indústria doméstica (B) | Diferença<br>(C=A-B) |
+| 86,82 | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Desse modo, para fins de início desta revisão, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi [CONFIDENCIAL], demonstrando, portanto, que, caso o direito antidumping seja extinto, para que as importações chinesas sejam competitivas em relação ao produto similar nacional, muito provavelmente haverá a retomada da prática de dumping nas exportações de ventiladores de mesa da China para o Brasil.
 
@@ -379,7 +460,15 @@ Utilizou-se, alternativamente, percentual referente a seguro e frete internacion
 
 O cálculo corrigido da internalização do valor normal chinês encontra-se na tabela abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço unitário (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Valor normal construído na China, FOB</p> 			</td> 			<td> 			<p>20,32</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internacional ([CONFIDENCIAL] * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B+C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% s/ CIF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% s/ CIF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>26,33</p> 			</td> 		</tr> 	</tbody> </table>
+| Rubrica | Preço unitário (US$/unidade) |
+| --- | --- |
+| (A) Valor normal construído na China, FOB | 20,32 |
+| (B) Frete e seguro internacional ([CONFIDENCIAL] \* A) | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B+C) | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% s/ CIF) | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% s/ CIF) | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 26,33 |
 
 Desse modo, apurou-se o valor normal para a China, internalizado no mercado brasileiro, de US$ 26,33/unidade (vinte e seis dólares estadunidenses e trinta e três centavos por unidade).
 
@@ -401,7 +490,10 @@ Ressalte-se que, conforme mencionado no item anterior, diferentemente do realiza
 
 O cálculo realizado para avaliar se há probabilidade de retomada de dumping está apresentado a seguir.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Comparação entre valor normal internalizado e preço da indústria doméstica (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal CIF internado da China (A)</p> 			</td> 			<td> 			<p>Preço da indústria doméstica (B)</p> 			</td> 			<td> 			<p>Diferença (C=A-B)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26,33</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Comparação entre valor normal internalizado e preço da indústria doméstica (US$/unidade) |  |  |
+| --- | --- | --- |
+| Valor normal CIF internado da China (A) | Preço da indústria doméstica (B) | Diferença (C=A-B) |
+| 26,33 | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Desse modo, para fins de determinação final, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi [CONFIDENCIAL], demonstrando, portanto, que, caso o direito antidumping seja extinto, para que as importações chinesas sejam competitivas em relação ao produto similar nacional, muito provavelmente haverá a retomada da prática de dumping nas exportações de ventiladores de mesa da China para o Brasil.
 
@@ -415,7 +507,12 @@ No Trade Map, foram extraídos os dados referentes à subposição 8414.51 do SH
 
 Foram extraídos os dados referentes aos valores exportados (em mil US$), uma vez que os dados de quantidade exportada são disponibilizados no Trade Map em diferentes unidades de medida (peso ou unidades), a depender do país exportador. A evolução das referidas exportações, para todos os períodos de análise de continuação/retomada de dano, consta do quadro abaixo. Ressalta-se que houve pequena alteração em relação aos valores exportados expostos no Parecer de Início da revisão, tendo em vista a atualização dos dados disponíveis no Trade Map.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Valor exportado (US$ mil) - Subposição 8414.51 do SH</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Exportadores</p> 			</td> 			<td> 			<p>2013</p> 			</td> 			<td> 			<p>2014</p> 			</td> 			<td> 			<p>2015</p> 			</td> 			<td> 			<p>2016</p> 			</td> 			<td> 			<p>2017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mundo (A)</p> 			</td> 			<td> 			<p>3.732.230</p> 			</td> 			<td> 			<p>3.802.436</p> 			</td> 			<td> 			<p>3.769.847</p> 			</td> 			<td> 			<p>3.955.093</p> 			</td> 			<td> 			<p>4.355.509</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China (B)</p> 			</td> 			<td> 			<p>2.638.833</p> 			</td> 			<td> 			<p>2.681.229</p> 			</td> 			<td> 			<p>2.710.341</p> 			</td> 			<td> 			<p>2.920.621</p> 			</td> 			<td> 			<p>3.164.678</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>B/A</p> 			</td> 			<td> 			<p>71%</p> 			</td> 			<td> 			<p>71%</p> 			</td> 			<td> 			<p>72%</p> 			</td> 			<td> 			<p>74%</p> 			</td> 			<td> 			<p>73%</p> 			</td> 		</tr> 	</tbody> </table>
+| Valor exportado (US$ mil) - Subposição 8414.51 do SH |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Exportadores | 2013 | 2014 | 2015 | 2016 | 2017 |
+| Mundo (A) | 3.732.230 | 3.802.436 | 3.769.847 | 3.955.093 | 4.355.509 |
+| China (B) | 2.638.833 | 2.681.229 | 2.710.341 | 2.920.621 | 3.164.678 |
+| B/A | 71% | 71% | 72% | 74% | 73% |
 
 Os dados relativos ao período compreendido entre 2013 e 2017 da referida subposição demonstram que a China é o maior exportador desse produto em todos os períodos, respondendo por 73% do valor total exportado em 2017.
 
@@ -423,7 +520,10 @@ Em relação aos dados de valor exportado, cabe ressaltar que a subposição 841
 
 Extraíram-se também do Trade Map os dados de quantidade total exportada pela China no código 8414.51.91 do SH, referente apenas a ventiladores de mesa. Tendo em vista que a partir de 2015 esse dado passou a ser disponibilizado em toneladas, foi necessário utilizar fator de conversão para obtenção da quantidade em unidades para os anos de 2015 a 2017. Utilizou-se o fator de conversão da indústria doméstica, obtido com base no peso médio do produto similar doméstico no período de análise de probabilidade de continuação/retomada de dumping.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Quantidade exportada pela China (em unidades) - SH 8414.51.91</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2013</p> 			</td> 			<td> 			<p>2014</p> 			</td> 			<td> 			<p>2015</p> 			</td> 			<td> 			<p>2016</p> 			</td> 			<td> 			<p>2017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>29.822.372,0</p> 			</td> 			<td> 			<p>33.435.034,0</p> 			</td> 			<td> 			<p>28.046.485,1</p> 			</td> 			<td> 			<p>37.252.601,8</p> 			</td> 			<td> 			<p>39.469.094,4</p> 			</td> 		</tr> 	</tbody> </table>
+| Quantidade exportada pela China (em unidades) - SH 8414.51.91 |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 2013 | 2014 | 2015 | 2016 | 2017 |
+| Total | 29.822.372,0 | 33.435.034,0 | 28.046.485,1 | 37.252.601,8 | 39.469.094,4 |
 
 Observou-se que o volume exportado pela China é muito superior ao mercado brasileiro de ventiladores de mesa, representando cerca de 5,7 vezes esse mercado em P5. Ante o exposto, concluiu-se que há indícios de elevado potencial da China para exportar ventiladores de mesa para o Brasil.
 
@@ -467,7 +567,14 @@ Nos subitens mencionados são classificadas importações de outros produtos dis
 
 A tabela seguinte apresenta os volumes de importações totais de ventiladores de mesa no período de investigação de retomada de dano à indústria doméstica. Ressalte-se que as importações de ventiladores de mesa classificadas no subitem 8414.51.90 da NCM corresponderam a 5,6% do total importado da China em P1, 0% em P2, 100% em P3 e P5 e 80,8% em P4. Contudo, apesar da expressividade desses percentuais de P3 a P5, o volume total importado da China foi muito pequeno, conforme demonstrado na tabela abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Importações totais (em unidades)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>0,5</p> 			</td> 			<td> 			<p>728,1</p> 			</td> 			<td> 			<p>499,2</p> 			</td> 			<td> 			<p>208,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total sob análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>0,5</p> 			</td> 			<td> 			<p>728,1</p> 			</td> 			<td> 			<p>499,2</p> 			</td> 			<td> 			<p>208,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total exceto sob análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>0,5</p> 			</td> 			<td> 			<p>724,0</p> 			</td> 			<td> 			<p>496,4</p> 			</td> 			<td> 			<p>205,8</p> 			</td> 		</tr> 	</tbody> </table>
+| Importações totais (em unidades) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 0,5 | 728,1 | 499,2 | 208,8 |
+| Total sob análise | 100,0 | 0,5 | 728,1 | 499,2 | 208,8 |
+| Paraguai | 100,0 | - | - | - | - |
+| Total exceto sob análise | 100,0 | - | - | - | - |
+| Total geral | 100,0 | 0,5 | 724,0 | 496,4 | 205,8 |
 
 Observa-se que as importações da origem objeto do direito antidumping, que em P1 totalizaram [CONFIDENCIAL] unidades, praticamente cessaram em P2, diminuindo 99,5%. Em P3 as importações voltaram a ingressar, atingindo o pico no período analisado. O aumento em relação a P1, tendo em vista que em P2 a importação foi de [CONFIDENCIAL] unidades, foi de 628,1%. A partir de P3 houve declínio dessas importações: 31,4% de P3 para P4 e 58,5% de P4 para P5. Quando analisados os extremos da série, o volume importado da China aumentou, ainda assim, em 107%.
 
@@ -481,7 +588,14 @@ Visando a tornar a análise do valor das importações mais uniforme e considera
 
 As tabelas a seguir apresentam a evolução do valor total e do preço CIF das importações totais de ventiladores de mesa no período de investigação de continuação ou retomada de dano à indústria doméstica.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Valor das importações totais (mil US$ CIF)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>1,5</p> 			</td> 			<td> 			<p>172,7</p> 			</td> 			<td> 			<p>156,2</p> 			</td> 			<td> 			<p>89,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total sob análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>1,5</p> 			</td> 			<td> 			<p>172,7</p> 			</td> 			<td> 			<p>156,2</p> 			</td> 			<td> 			<p>89,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total exceto sob análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>1,5</p> 			</td> 			<td> 			<p>172,1</p> 			</td> 			<td> 			<p>155,7</p> 			</td> 			<td> 			<p>89,5</p> 			</td> 		</tr> 	</tbody> </table>
+| Valor das importações totais (mil US$ CIF) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 1,5 | 172,7 | 156,2 | 89,8 |
+| Total sob análise | 100,0 | 1,5 | 172,7 | 156,2 | 89,8 |
+| Paraguai | 100,0 | - | - | - | - |
+| Total exceto sob análise | 100,0 | - | - | - | - |
+| Total geral | 100,0 | 1,5 | 172,1 | 155,7 | 89,5 |
 
 O valor, US$ CIF, das importações chinesas diminuiu 98,5% de P1 para P2. Em P3 essas importações passaram a reingressar no mercado brasileiro em valor 72,6% superior ao que havia sido importado em P1. A partir de P3 houve quedas sucessivas no valor importado da China: de P3 para P4 de 9,5% e de P4 para P5 de 42,5%. Quando comparados P1 com P5, o valor das importações brasileiras de ventiladores de mesa provenientes da China apresentou queda de 10,2%.
 
@@ -489,7 +603,14 @@ Com relação ao valor das importações das outras origens, houve queda de 100%
 
 O valor total das importações diminuiu 98,5% entre P1 e P2. Já o valor total das importações em P3 foi 72,1% superior ao observado em P1. De P3 para P4 e de P4 para P5 houve sucessivas quedas de 9,5% e 42,5%, respectivamente. Se considerados P1 a P5, houve queda de 10,5% do valor total dessas importações.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço das importações totais (US$ CIF/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>China</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>323,9</p> 			</td> 			<td> 			<p>23,7</p> 			</td> 			<td> 			<p>31,3</p> 			</td> 			<td> 			<p>43,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total sob análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>323,9</p> 			</td> 			<td> 			<p>23,7</p> 			</td> 			<td> 			<p>31,3</p> 			</td> 			<td> 			<p>43,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Paraguai</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total exceto sob análise</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>324,6</p> 			</td> 			<td> 			<p>23,8</p> 			</td> 			<td> 			<p>31,4</p> 			</td> 			<td> 			<p>43,5</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço das importações totais (US$ CIF/unidade) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| China | 100,0 | 323,9 | 23,7 | 31,3 | 43,4 |
+| Total sob análise | 100,0 | 323,9 | 23,7 | 31,3 | 43,4 |
+| Paraguai | 100,0 | - | - | - | - |
+| Total exceto sob análise | 100,0 | - | - | - | - |
+| Total geral | 100,0 | 324,6 | 23,8 | 31,4 | 43,5 |
 
 O preço médio das importações brasileiras de ventiladores de mesa oriundas da China em P2, quando ingressaram [CONFIDENCIAL] unidades do produto objeto do direito antidumping, foi o maior observado ao longo de todos os períodos. De P1 para P2, o preço médio dos ventiladores de mesa importados da China aumentou 223,9%. Em P3, as importações chinesas passaram a ingressar no mercado brasileiro com preço médio 76,3% inferior a P1, e 92,7% inferior a P2. De P3 para P4 o preço médio aumentou 32% e de P4 para P5 cresceu 38,6%. Considerando-se todo o período de análise, houve queda do preço do produto objeto do direito antidumping em 56,6%.
 
@@ -503,7 +624,14 @@ Para dimensionar o mercado brasileiro de ventiladores de mesa, foram considerada
 
 De acordo com a estimativa feita pelas peticionárias constante da petição de início da revisão, as vendas das outras produtoras nacionais corresponderiam a aproximadamente 9,1% do mercado brasileiro em cada período. Tendo em vista a ausência de resposta aos ofícios enviados às demais produtoras nacionais, conforme descrito no item 4 deste documento, utilizou-se a estimativa apresentada pelas peticionárias. Tendo em conta que houve pequena alteração na quantidade importada em relação aos dados constantes do Parecer de Início da revisão, houve reflexo na estimativa de vendas das outras empresas. As informações sobre o mercado brasileiro constam da tabela abaixo:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Mercado brasileiro (em unidades)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Vendas indústria doméstica</p> 			</td> 			<td> 			<p>Vendas outras empresas</p> 			</td> 			<td> 			<p>Importações origens investigadas</p> 			</td> 			<td> 			<p>Importações outras origens</p> 			</td> 			<td> 			<p>Mercado brasileiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>0,5</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>97,1</p> 			</td> 			<td> 			<p>97,2</p> 			</td> 			<td> 			<p>728,1</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>97,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>499,2</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>64,9</p> 			</td> 			<td> 			<p>64,1</p> 			</td> 			<td> 			<p>207,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 			<td> 			<p>64,8</p> 			</td> 		</tr> 	</tbody> </table>
+| Mercado brasileiro (em unidades) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | Vendas indústria doméstica | Vendas outras empresas | Importações origens investigadas | Importações outras origens | Mercado brasileiro |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 123,1 | 123,1 | 0,5 | - | 123,1 |
+| P3 | 97,1 | 97,2 | 728,1 | - | 97,2 |
+| P4 | 65,5 | 65,5 | 499,2 | - | 65,5 |
+| P5 | 64,9 | 64,1 | 207,0 | - | 64,8 |
 
 Cabe ressaltar que não houve consumo cativo por parte das peticionárias durante o período de investigação, o que fez com que mercado brasileiro e consumo nacional aparente se equivalessem.
 
@@ -515,7 +643,14 @@ Observou-se, dessa maneira, que o mercado brasileiro apresentou crescimento de 2
 
 A tabela a seguir apresenta a participação das importações no mercado brasileiro de ventiladores de mesa.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Participação das importações no mercado brasileiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Mercado brasileiro(em unidades)</p> 			</td> 			<td> 			<p>Participação importações investigadas (%)</p> 			</td> 			<td> 			<p>Participação importações outras origens (%)</p> 			</td> 			<td> 			<p>Participação importações totais (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>0,5</p> 			</td> 			<td> 			<p>0,4</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>97,2</p> 			</td> 			<td> 			<p>728,1</p> 			</td> 			<td> 			<p>749,0</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>499,2</p> 			</td> 			<td> 			<p>761,5</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>64,8</p> 			</td> 			<td> 			<p>207,0</p> 			</td> 			<td> 			<p>319,2</p> 			</td> 			<td> 			<p>-</p> 			</td> 		</tr> 	</tbody> </table>
+| Participação das importações no mercado brasileiro |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Período | Mercado brasileiro(em unidades) | Participação importações investigadas (%) | Participação importações outras origens (%) | Participação importações totais (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 123,1 | 0,5 | 0,4 | - |
+| P3 | 97,2 | 728,1 | 749,0 | - |
+| P4 | 65,5 | 499,2 | 761,5 | - |
+| P5 | 64,8 | 207,0 | 319,2 | - |
 
 Observou-se que a participação das importações investigadas no mercado brasileiro manteve-se praticamente estável ao longo de todo o período analisado, apresentando pequena variação apenas de P2 para P3 (+0,1 p.p.) e de P4 para P5 (-0,1 p.p.). Considerando todo o período (P1 a P5), a participação de tais importações manteve-se estável, girando entre 0,0% e 0,1% do mercado brasileiro.
 
@@ -527,7 +662,14 @@ Já a participação das importações totais no mercado brasileiro acompanhou a
 
 A tabela a seguir apresenta a relação entre as importações investigadas e a produção nacional de ventiladores de mesa. Cabe esclarecer que a produção nacional se refere à soma dos produtos fabricados pela indústria doméstica e pelas outras produtoras nacionais, conforme descrito no item 4 deste documento.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Importações investigadas e produção nacional</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Produção nacional (unid) (A)</p> 			</td> 			<td> 			<p>Importações investigadas (unid) (B)</p> 			</td> 			<td> 			<p>[(B) / (A)]</p>  			<p>%</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>0,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>0,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>0,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>0,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>0,0</p> 			</td> 		</tr> 	</tbody> </table>
+| Importações investigadas e produção nacional |  |  |  |
+| --- | --- | --- | --- |
+|  | Produção nacional (unid) (A) | Importações investigadas (unid) (B) | [(B) / (A)]<br>% |
+| P1 | [CONFIDENCIAL] | [CONFIDENCIAL] | 0,0 |
+| P2 | [CONFIDENCIAL] | [CONFIDENCIAL] | 0,0 |
+| P3 | [CONFIDENCIAL] | [CONFIDENCIAL] | 0,1 |
+| P4 | [CONFIDENCIAL] | [CONFIDENCIAL] | 0,1 |
+| P5 | [CONFIDENCIAL] | [CONFIDENCIAL] | 0,0 |
 
 Observou-se que a relação entre as importações investigadas e a produção nacional de ventiladores de mesa aumentou 0,1 p.p. de P2 para P3, quando as importações investigadas passaram a reingressar no mercado brasileiro, após terem praticamente cessado em P2. De P3 para P4 a relação entre as importações investigadas e a produção nacional manteve-se estável, e de P4 para P5 diminuiu 0,1 p.p. Ao considerar-se todo o período (P1 a P5), essa relação manteve-se inalterada.
 
@@ -581,7 +723,14 @@ A tabela a seguir apresenta as vendas da indústria doméstica de ventiladores d
 
 Cumpre esclarecer, com relação às empresas do Grupo SEB, que enquanto a SEB Industrial vendeu toda sua produção do produto similar no Brasil por meio da SEB Comercial, as exportações foram realizadas diretamente pela SEB Industrial. Dessa forma, neste documento foram considerados os volumes de vendas no mercado interno da SEB Comercial, e no mercado externo da SEB Industrial.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Vendas da indústria doméstica</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Vendas totais (unid)</p> 			</td> 			<td> 			<p>Vendas no mercado interno (unid)</p> 			</td> 			<td> 			<p>Participação no total (%)</p> 			</td> 			<td> 			<p>Vendas no mercado externo (unid)</p> 			</td> 			<td> 			<p>Participação no total (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>123,2</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>165,0</p> 			</td> 			<td> 			<p>133,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>97,1</p> 			</td> 			<td> 			<p>97,1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>57,4</p> 			</td> 			<td> 			<p>59,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>90,5</p> 			</td> 			<td> 			<p>138,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>64,9</p> 			</td> 			<td> 			<p>64,9</p> 			</td> 			<td> 			<p>100,1</p> 			</td> 			<td> 			<p>24,6</p> 			</td> 			<td> 			<p>38,0</p> 			</td> 		</tr> 	</tbody> </table>
+| Vendas da indústria doméstica |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Vendas totais (unid) | Vendas no mercado interno (unid) | Participação no total (%) | Vendas no mercado externo (unid) | Participação no total (%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 123,2 | 123,1 | 100,0 | 165,0 | 133,9 |
+| P3 | 97,1 | 97,1 | 100,0 | 57,4 | 59,1 |
+| P4 | 65,5 | 65,5 | 100,0 | 90,5 | 138,2 |
+| P5 | 64,9 | 64,9 | 100,1 | 24,6 | 38,0 |
 
 Observou-se que o volume de vendas destinado ao mercado interno apresentou aumento apenas entre P1 e P2, quando cresceu 23,1%. A partir de P2, as vendas apresentaram retração nos seguintes percentuais: 21,1% de P2 para P3, 32,6% de P3 para P4 e de 0,9% de P4 para P5. Ao se considerar todo o período de investigação (P1 a P5), o volume de vendas da indústria doméstica para o mercado interno apresentou redução de 35,1%.
 
@@ -591,7 +740,14 @@ O volume das vendas do produto de fabricação própria da indústria doméstica
 
 A tabela a seguir apresenta a participação das vendas da indústria doméstica destinadas ao mercado interno no mercado brasileiro.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Participação das vendas da indústria doméstica no mercado brasileiro</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Vendas no mercado interno (unid)</p> 			</td> 			<td> 			<p>Mercado brasileiro (unid)</p> 			</td> 			<td> 			<p>Participação (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>97,1</p> 			</td> 			<td> 			<p>97,2</p> 			</td> 			<td> 			<p>99,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>99,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>64,9</p> 			</td> 			<td> 			<p>64,8</p> 			</td> 			<td> 			<p>100,1</p> 			</td> 		</tr> 	</tbody> </table>
+| Participação das vendas da indústria doméstica no mercado brasileiro |  |  |  |
+| --- | --- | --- | --- |
+|  | Vendas no mercado interno (unid) | Mercado brasileiro (unid) | Participação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 123,1 | 123,1 | 100,0 |
+| P3 | 97,1 | 97,2 | 99,9 |
+| P4 | 65,5 | 65,5 | 99,9 |
+| P5 | 64,9 | 64,8 | 100,1 |
 
 A participação das vendas da indústria doméstica no mercado brasileiro de ventiladores de mesa oscilou entre 90,8% e 91% durante todo o período de análise de dano. A participação retraiu 0,1 p.p. entre P2 e P3 e aumentou 0,2 p.p. entre P4 e P5. Ao se analisar o período de P1 a P5, verificou-se que a indústria doméstica ganhou 0,1 p.p. de participação no mercado de ventiladores, chegando à participação máxima em P5.
 
@@ -605,7 +761,14 @@ Cumpre destacar que a metodologia da Britânia para reportar a capacidade nomina
 
 A tabela a seguir apresenta a capacidade instalada efetiva da indústria doméstica, sua produção e o grau de ocupação dessa capacidade. O grau de ocupação foi obtido por meio da divisão da quantidade produzida pela capacidade instalada efetiva.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Capacidade Instalada, Produção e Grau de Ocupação</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Capacidade instalada efetiva (unid)</p> 			</td> 			<td> 			<p>Produção (unid)</p> 			</td> 			<td> 			<p>Produção outros produtos (unid)</p> 			</td> 			<td> 			<p>Grau de ocupação</p>  			<p>(%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>119,6</p> 			</td> 			<td> 			<p>117,1</p> 			</td> 			<td> 			<p>241,5</p> 			</td> 			<td> 			<p>99,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>149,3</p> 			</td> 			<td> 			<p>91,2</p> 			</td> 			<td> 			<p>367,4</p> 			</td> 			<td> 			<p>64,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>169,2</p> 			</td> 			<td> 			<p>64,8</p> 			</td> 			<td> 			<p>340,4</p> 			</td> 			<td> 			<p>41,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>167,3</p> 			</td> 			<td> 			<p>62,7</p> 			</td> 			<td> 			<p>456,3</p> 			</td> 			<td> 			<p>41,9</p> 			</td> 		</tr> 	</tbody> </table>
+| Capacidade Instalada, Produção e Grau de Ocupação |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Capacidade instalada efetiva (unid) | Produção (unid) | Produção outros produtos (unid) | Grau de ocupação<br>(%) |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 119,6 | 117,1 | 241,5 | 99,8 |
+| P3 | 149,3 | 91,2 | 367,4 | 64,5 |
+| P4 | 169,2 | 64,8 | 340,4 | 41,3 |
+| P5 | 167,3 | 62,7 | 456,3 | 41,9 |
 
 O volume de produção do produto similar da indústria doméstica aumentou 17,1% de P1 para P2 e retraiu 22,1% de P2 para P3, 28,9% de P3 para P4 e 3,3% de P4 para P5. Ao se avaliar todo o período de análise, observou-se redução de 37,3% na fabricação do produto similar doméstico.
 
@@ -621,7 +784,14 @@ A tabela a seguir indica o estoque acumulado no final de cada período analisado
 
 Ressalte-se, ainda, que os estoques reportados tanto pela SEB Industrial quanto pela SEB Comercial foram considerados para o cálculo do estoque inicial da indústria doméstica. Da mesma forma, os volumes reportados em "outras entradas/saídas" pelas duas empresas foram considerados para o cálculo do estoque final da indústria doméstica.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Estoque final (unidades)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Produção</p> 			</td> 			<td> 			<p>Vendas no mercado interno</p> 			</td> 			<td> 			<p>Vendas no mercado externo</p> 			</td> 			<td> 			<p>Outras entradas / saídas</p> 			</td> 			<td> 			<p>Estoque final</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>117,1</p> 			</td> 			<td> 			<p>123,1</p> 			</td> 			<td> 			<p>165,0</p> 			</td> 			<td> 			<p>(114,8)</p> 			</td> 			<td> 			<p>107,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>91,2</p> 			</td> 			<td> 			<p>97,1</p> 			</td> 			<td> 			<p>57,4</p> 			</td> 			<td> 			<p>(70,3)</p> 			</td> 			<td> 			<p>101,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>64,8</p> 			</td> 			<td> 			<p>65,5</p> 			</td> 			<td> 			<p>90,5</p> 			</td> 			<td> 			<p>(127,0)</p> 			</td> 			<td> 			<p>129,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>62,7</p> 			</td> 			<td> 			<p>64,9</p> 			</td> 			<td> 			<p>24,6</p> 			</td> 			<td> 			<p>(55,0)</p> 			</td> 			<td> 			<p>148,3</p> 			</td> 		</tr> 	</tbody> </table>
+| Estoque final (unidades) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | Produção | Vendas no mercado interno | Vendas no mercado externo | Outras entradas / saídas | Estoque final |
+| P1 | 100,0 | 100,0 | 100,0 | (100,0) | 100,0 |
+| P2 | 117,1 | 123,1 | 165,0 | (114,8) | 107,7 |
+| P3 | 91,2 | 97,1 | 57,4 | (70,3) | 101,7 |
+| P4 | 64,8 | 65,5 | 90,5 | (127,0) | 129,8 |
+| P5 | 62,7 | 64,9 | 24,6 | (55,0) | 148,3 |
 
 O volume de estoque final de ventiladores de mesa da indústria doméstica aumentou em quase todos os períodos analisados: 7,7% de P1 para P2, 27,6% de P3 para P4 e 14,3% de P4 para P5. Apenas de P2 para P3 houve queda de 5,5%. Ao se avaliar todo o período de análise de dano, observou-se aumento de 48,3% no estoque final.
 
@@ -629,7 +799,14 @@ As movimentações de outras entradas/saídas consistem basicamente nas moviment
 
 A tabela a seguir, por sua vez, apresenta a relação entre o estoque acumulado e a produção da indústria doméstica em cada período de análise.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Relação estoque final/produção</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Estoque final (unid)</p> 			</td> 			<td> 			<p>Produção (unid)</p> 			</td> 			<td> 			<p>Relação (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>107,7</p> 			</td> 			<td> 			<p>117,1</p> 			</td> 			<td> 			<p>92,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>101,7</p> 			</td> 			<td> 			<p>91,2</p> 			</td> 			<td> 			<p>111,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>129,8</p> 			</td> 			<td> 			<p>64,8</p> 			</td> 			<td> 			<p>200,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>148,3</p> 			</td> 			<td> 			<p>62,7</p> 			</td> 			<td> 			<p>236,6</p> 			</td> 		</tr> 	</tbody> </table>
+| Relação estoque final/produção |  |  |  |
+| --- | --- | --- | --- |
+| Período | Estoque final (unid) | Produção (unid) | Relação (%) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 107,7 | 117,1 | 92,0 |
+| P3 | 101,7 | 91,2 | 111,6 |
+| P4 | 129,8 | 64,8 | 200,3 |
+| P5 | 148,3 | 62,7 | 236,6 |
 
 A relação estoque final/produção apresentou o seguinte comportamento ao longo do período: diminuição de 0,6 p.p. de P1 para P2 e aumentos consecutivos de 1,5 p.p., 6,7 p.p. e 2,8 p.p. de P2 para P3, P3 para P4 e P4 para P5, respectivamente. Considerando os extremos da série, de P1 a P5, a relação estoque final/produção acumulou crescimento de 10,4 p.p.
 
@@ -645,7 +822,12 @@ Cabe ainda destacar que o quantitativo de empregados e da massa salarial das emp
 
 Dessa forma, o quantitativo de empregados da indústria doméstica, após as mencionadas alterações, consta do seguinte quadro:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Número de empregados</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Linha de produção</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>110,8</p> 			</td> 			<td> 			<p>92,0</p> 			</td> 			<td> 			<p>76,6</p> 			</td> 			<td> 			<p>81,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Administração e vendas</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>107,9</p> 			</td> 			<td> 			<p>90,8</p> 			</td> 			<td> 			<p>75,3</p> 			</td> 			<td> 			<p>63,4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>110,1</p> 			</td> 			<td> 			<p>91,6</p> 			</td> 			<td> 			<p>76,2</p> 			</td> 			<td> 			<p>76,7</p> 			</td> 		</tr> 	</tbody> </table>
+| Número de empregados |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de produção | 100,0 | 110,8 | 92,0 | 76,6 | 81,7 |
+| Administração e vendas | 100,0 | 107,9 | 90,8 | 75,3 | 63,4 |
+| Total | 100,0 | 110,1 | 91,6 | 76,2 | 76,7 |
 
 Verificou-se que o número de empregados que atuam na linha de produção de ventiladores de mesa apresentou expansão de 10,8% de P1 para P2, seguido de variações negativas de 17% de P2 para P3 e de 16,8% de P3 para P4. Entre P4 e P5 houve aumento nesse indicador de 6,7%. Ao se analisar os extremos da série, o número de empregados ligados à produção diminuiu 18,3%.
 
@@ -653,11 +835,23 @@ No que diz respeito ao número de empregados ligados aos setores de administraç
 
 O número total de empregados seguiu a mesma tendência do número de empregados ligados à produção. Houve acréscimo de 10,1% de P1 para P2 e decréscimos de 16,8% de P2 para P3 e de 16,8% de P3 para P4. De P4 para P5 houve pequeno aumento, de 0,6%. De P1 para P5, o número total de empregados diminuiu 23,3%.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Produtividade por empregado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Empregados ligados à linha de produção</p> 			</td> 			<td> 			<p>Produção (unid)</p> 			</td> 			<td> 			<p>Produção por empregado da linha da produção (unidades/empregado)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>110,9</p> 			</td> 			<td> 			<p>117,1</p> 			</td> 			<td> 			<p>105,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>92,0</p> 			</td> 			<td> 			<p>91,2</p> 			</td> 			<td> 			<p>99,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>76,6</p> 			</td> 			<td> 			<p>64,8</p> 			</td> 			<td> 			<p>84,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>81,7</p> 			</td> 			<td> 			<p>62,7</p> 			</td> 			<td> 			<p>76,7</p> 			</td> 		</tr> 	</tbody> </table>
+| Produtividade por empregado |  |  |  |
+| --- | --- | --- | --- |
+| Período | Empregados ligados à linha de produção | Produção (unid) | Produção por empregado da linha da produção (unidades/empregado) |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 110,9 | 117,1 | 105,6 |
+| P3 | 92,0 | 91,2 | 99,2 |
+| P4 | 76,6 | 64,8 | 84,6 |
+| P5 | 81,7 | 62,7 | 76,7 |
 
 A produtividade por empregado envolvido na produção de ventiladores de mesa aumentou 5,6% de P1 para P2. Em seguida, diminui entre todos os períodos: 6,1% de P2 para P3, 14,7% de P3 para P4 e 9,3% de P4 para P5. Ao se considerar o período de P1 a P5, a produtividade por empregado diminuiu 23,3%.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Massa salarial (mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Linha de produção</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 			<td> 			<p>132,95</p> 			</td> 			<td> 			<p>109,98</p> 			</td> 			<td> 			<p>90,47</p> 			</td> 			<td> 			<p>70,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Administração e vendas</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 			<td> 			<p>114,83</p> 			</td> 			<td> 			<p>106,11</p> 			</td> 			<td> 			<p>82,38</p> 			</td> 			<td> 			<p>87,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>100,00</p> 			</td> 			<td> 			<p>124,65</p> 			</td> 			<td> 			<p>108,20</p> 			</td> 			<td> 			<p>86,76</p> 			</td> 			<td> 			<p>78,20</p> 			</td> 		</tr> 	</tbody> </table>
+| Massa salarial (mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Linha de produção | 100,00 | 132,95 | 109,98 | 90,47 | 70,44 |
+| Administração e vendas | 100,00 | 114,83 | 106,11 | 82,38 | 87,37 |
+| Total | 100,00 | 124,65 | 108,20 | 86,76 | 78,20 |
 
 A massa salarial dos empregados da linha de produção cresceu 33% de P1 para P2, e apresentou decréscimos consecutivos de 17,3% de P2 para P3, de 17,7% de P3 para P4 e de 22,1% de P4 para P5. Ao se considerar todo o período de análise, de P1 para P5, a massa salarial dos empregados ligados à produção diminuiu 29,6%.
 
@@ -673,7 +867,15 @@ A tabela a seguir apresenta a evolução da receita líquida de vendas do produt
 
 Cumpre observar que, para obtenção da receita líquida da SEB no mercado interno, os valores de faturamento bruto e devoluções foram obtidos da SEB Comercial, ao passo que o IPI adveio das transações da SEB Industrial. As demais rubricas foram obtidas pela soma dos valores das duas empresas. No caso das vendas no mercado externo, conforme já descrito anteriormente, a SEB Industrial as realiza diretamente.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Receita líquida das vendas da indústria doméstica (mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Receita total</p> 			</td> 			<td> 			<p>Mercado interno</p> 			</td> 			<td> 			<p>Mercado externo</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>% total</p> 			</td> 			<td> 			<p>Valor</p> 			</td> 			<td> 			<p>% total</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>124,5</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>99,5</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>61,3</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>58,6</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Receita líquida das vendas da indústria doméstica (mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | Receita total | Mercado interno | Mercado externo |  |  |
+|  |  | Valor | % total | Valor | % total |
+| P1 | [CONFIDENCIAL] | 100,0 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P2 | [CONFIDENCIAL] | 124,5 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P3 | [CONFIDENCIAL] | 99,5 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P4 | [CONFIDENCIAL] | 61,3 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| P5 | [CONFIDENCIAL] | 58,6 | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 A receita líquida referente às vendas destinadas ao mercado interno registrou aumento de 24,5% de P1 para P2, seguida de quedas sucessivas de 20,1% de P2 para P3, de 38,4% de P3 para P4 e de 4,4% de P4 para P5. Ao se considerarem os extremos da série, notou-se redução de 41,4% da receita líquida de vendas no mercado interno.
 
@@ -685,7 +887,14 @@ Por fim, a receita líquida total registrou aumento somente em um período, de P
 
 Os preços médios ponderados de venda, apresentados na tabela a seguir, foram obtidos pela razão entre as receitas líquidas e as respectivas quantidades vendidas.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço médio da indústria doméstica (R$ atualizados/unid)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p>Preço no Mercado Interno</p> 			</td> 			<td> 			<p>Preço no Mercado Externo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>101,1</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>102,4</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>90,3</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço médio da indústria doméstica (R$ atualizados/unid) |  |  |
+| --- | --- | --- |
+|  | Preço no Mercado Interno | Preço no Mercado Externo |
+| P1 | 100,0 | [CONFIDENCIAL] |
+| P2 | 101,1 | [CONFIDENCIAL] |
+| P3 | 102,4 | [CONFIDENCIAL] |
+| P4 | 93,5 | [CONFIDENCIAL] |
+| P5 | 90,3 | [CONFIDENCIAL] |
 
 Observou-se que o preço médio de venda de ventiladores de mesa de fabricação própria no mercado interno apresentou queda ao longo do período de revisão, de 9,8%. De P1 para P2 e de P2 para P3 houve aumentos de 1,1% e 1,3%, respectivamente. Já de P3 para P4 e de P4 para P5, os preços caíram 8,7% e 3,5%, respectivamente.
 
@@ -699,9 +908,28 @@ Com o propósito de identificar os valores referentes à venda de ventiladores d
 
 Em relação à SEB, o valor do CPV foi obtido da SEB Industrial, por ser a empresa produtora dos ventiladores de mesa. As despesas operacionais foram resultado da soma das despesas da SEB Comercial e da SEB Industrial.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Demonstração de resultados (mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Receita líquida</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>124,5</p> 			</td> 			<td> 			<p>99,5</p> 			</td> 			<td> 			<p>61,3</p> 			</td> 			<td> 			<p>58,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPV</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado bruto</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas operacionais</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas gerais e administrativas</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas com vendas</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado financeiro (RF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras despesas (receitas) operacionais (OD)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado operacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado operacional (exceto RF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado operacional (exceto RF e OD)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Demonstração de resultados (mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita líquida | 100,0 | 124,5 | 99,5 | 61,3 | 58,6 |
+| CPV | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado bruto | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Despesas operacionais | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Despesas gerais e administrativas | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Despesas com vendas | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado financeiro (RF) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Outras despesas (receitas) operacionais (OD) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado operacional | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado operacional (exceto RF) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado operacional (exceto RF e OD) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Margens de lucro (%)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Bruta</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Operacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Operacional (exceto RF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Margem Operacional (exceto RF e OD)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Margens de lucro (%) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Margem Bruta | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Margem Operacional | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Margem Operacional (exceto RF) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Margem Operacional (exceto RF e OD) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 O resultado bruto da indústria doméstica auferido com a venda de ventiladores de mesa no mercado interno apresentou aumento de 39,9% de P1 para P2, de 21,2% de P2 para P3 e de 41,1% de P4 para P5. Foi registrada queda apenas de P3 para P4, quando o resultado bruto registrado foi 52,2% menor que o registrado no período imediatamente anterior. Considerando o período como um todo, de P1 para P5, o resultado bruto registrou elevação de 14,4%.
 
@@ -721,7 +949,20 @@ A margem operacional sem resultado financeiro e outras despesas, negativa em tod
 
 A tabela a seguir, por sua vez, apresenta a demonstração de resultados por unidade vendida.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Demonstração de resultados unitária (R$ atualizados/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Receita líquida</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>101,1</p> 			</td> 			<td> 			<p>102,4</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>90,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>CPV</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado bruto</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas operacionais</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas gerais e administrativas</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Despesas com vendas</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado financeiro (RF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras despesas (receitas) operacionais (OD)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado operacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado operacional (exceto RF)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resultado operacional (exceto RF e OD)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Demonstração de resultados unitária (R$ atualizados/unidade) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Receita líquida | 100,0 | 101,1 | 102,4 | 93,5 | 90,3 |
+| CPV | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado bruto | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Despesas operacionais | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Despesas gerais e administrativas | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Despesas com vendas | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado financeiro (RF) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Outras despesas (receitas) operacionais (OD) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado operacional | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado operacional (exceto RF) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Resultado operacional (exceto RF e OD) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 O CPV unitário retraiu-se em todos os períodos: 0,5% de P1 para P2, 6,1% de P2 para P3, 4% de P3 para P4 e 11,3% de P4 para P5. Considerando todo o período de análise (P1 para P5), houve queda de 20,4%.
 
@@ -755,7 +996,18 @@ i. Matérias-primas: foram calculados, conforme explicação constante do relat�
 
 ii. Custos variáveis: os valores reportados na rubrica "custos variáveis", referentes ao custo de [CONFIDENCIAL], foram somados aos valores reportados em "outros custos fixos".
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Evolução do custo de produção (R$ corrigidos/unid)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Matéria-prima</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>99,7</p> 			</td> 			<td> 			<p>98,0</p> 			</td> 			<td> 			<p>87,9</p> 			</td> 			<td> 			<p>79,6</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Motor</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>96,1</p> 			</td> 			<td> 			<p>95,7</p> 			</td> 			<td> 			<p>87,5</p> 			</td> 			<td> 			<p>75,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Polipropileno</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>106,7</p> 			</td> 			<td> 			<p>98,3</p> 			</td> 			<td> 			<p>89,2</p> 			</td> 			<td> 			<p>88,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Embalagens</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>103,9</p> 			</td> 			<td> 			<p>94,0</p> 			</td> 			<td> 			<p>77,7</p> 			</td> 			<td> 			<p>76,8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Demais componentes</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>100,6</p> 			</td> 			<td> 			<p>104,7</p> 			</td> 			<td> 			<p>91,3</p> 			</td> 			<td> 			<p>82,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mão de obra direta</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>94,5</p> 			</td> 			<td> 			<p>84,2</p> 			</td> 			<td> 			<p>87,5</p> 			</td> 			<td> 			<p>88,7</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Depreciação</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>85,7</p> 			</td> 			<td> 			<p>71,4</p> 			</td> 			<td> 			<p>89,3</p> 			</td> 			<td> 			<p>117,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros custos fixos</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>98,2</p> 			</td> 			<td> 			<p>87,9</p> 			</td> 			<td> 			<p>71,7</p> 			</td> 			<td> 			<p>59,9</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Custo de produção</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>99,0</p> 			</td> 			<td> 			<p>95,7</p> 			</td> 			<td> 			<p>86,3</p> 			</td> 			<td> 			<p>78,8</p> 			</td> 		</tr> 	</tbody> </table>
+| Evolução do custo de produção (R$ corrigidos/unid) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Período | P1 | P2 | P3 | P4 | P5 |
+| Matéria-prima | 100,0 | 99,7 | 98,0 | 87,9 | 79,6 |
+| Motor | 100,0 | 96,1 | 95,7 | 87,5 | 75,2 |
+| Polipropileno | 100,0 | 106,7 | 98,3 | 89,2 | 88,7 |
+| Embalagens | 100,0 | 103,9 | 94,0 | 77,7 | 76,8 |
+| Demais componentes | 100,0 | 100,6 | 104,7 | 91,3 | 82,5 |
+| Mão de obra direta | 100,0 | 94,5 | 84,2 | 87,5 | 88,7 |
+| Depreciação | 100,0 | 85,7 | 71,4 | 89,3 | 117,9 |
+| Outros custos fixos | 100,0 | 98,2 | 87,9 | 71,7 | 59,9 |
+| Custo de produção | 100,0 | 99,0 | 95,7 | 86,3 | 78,8 |
 
 Verificou-se que o custo de produção por unidade do produto diminuiu 1% de P1 para P2, 3,4% de P2 para P3, 9,8% de P3 para P4 e 8,7% de P4 para P5. Ao se considerar os extremos da série, de P1 para P5, o custo de produção por unidade diminuiu 21,2%.
 
@@ -763,7 +1015,14 @@ Verificou-se que o custo de produção por unidade do produto diminuiu 1% de P1 
 
 A relação entre o custo de produção e o preço indica a participação desse custo no preço líquido de venda da indústria doméstica no mercado interno ao longo do período de investigação de dano. A tabela a seguir explicita essa relação:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Participação do custo de produção no preço de venda</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Período</p> 			</td> 			<td> 			<p>Custo de produção (A)</p>  			<p>(R$ corrigidos/unid)</p> 			</td> 			<td> 			<p>Preço no mercado interno (B) (R$ corrigidos/unid)</p> 			</td> 			<td> 			<p>(A) / (B) (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>101,1</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>102,4</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>P5</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>90,3</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Participação do custo de produção no preço de venda |  |  |  |
+| --- | --- | --- | --- |
+| Período | Custo de produção (A)<br>(R$ corrigidos/unid) | Preço no mercado interno (B) (R$ corrigidos/unid) | (A) / (B) (%) |
+| P1 | [CONFIDENCIAL] | 100,0 | [CONFIDENCIAL] |
+| P2 | [CONFIDENCIAL] | 101,1 | [CONFIDENCIAL] |
+| P3 | [CONFIDENCIAL] | 102,4 | [CONFIDENCIAL] |
+| P4 | [CONFIDENCIAL] | 93,5 | [CONFIDENCIAL] |
+| P5 | [CONFIDENCIAL] | 90,3 | [CONFIDENCIAL] |
 
 Observou-se que a relação entre o custo de produção e o preço de venda da indústria doméstica diminuiu entre todos os períodos: [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p de P2 para P3, [CONFIDENCIAL] p.p. de P3 para P4 e [CONFIDENCIAL] p.p. entre P4 e P5. Ao se analisarem os extremos da série, de P1 a P5, a relação custo/preço reduziu [CONFIDENCIAL] p.p.
 
@@ -771,7 +1030,13 @@ Observou-se que a relação entre o custo de produção e o preço de venda da i
 
 A tabela a seguir mostra o fluxo de caixa das peticionárias. Ressalte-se que os valores de caixa gerados no período correspondem à totalidade das operações das empresas, uma vez que não foi possível separar os valores relacionados somente ao produto similar doméstico. Os montantes classificados em "outras contas" foram reclassificados em atividades operacionais, de investimento ou financiamento de acordo com sua natureza. No caso da SEB, os valores se referem à soma das empresas SEB Industrial e Comercial.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Fluxo de caixa (mil R$ atualizados)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Caixa líquido gerado pelas atividades operacionais</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>211,3</p> 			</td> 			<td> 			<p>75,8</p> 			</td> 			<td> 			<p>408,5</p> 			</td> 			<td> 			<p>(341,7)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Caixa líquido das atividades de investimentos</p> 			</td> 			<td> 			<p>(100,0)</p> 			</td> 			<td> 			<p>(53,8)</p> 			</td> 			<td> 			<p>(86,8)</p> 			</td> 			<td> 			<p>(39,1)</p> 			</td> 			<td> 			<p>(70,9)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Caixa líquido das atividades de financiamento</p> 			</td> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>(39,5)</p> 			</td> 			<td> 			<p>(25,0)</p> 			</td> 			<td> 			<p>(65,2)</p> 			</td> 			<td> 			<p>92,2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Aumento (redução) líquido(a) nas disponibilidades</p> 			</td> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>(27,8)</p> 			</td> 			<td> 			<p>(60,5)</p> 			</td> 			<td> 			<p>(4,1)</p> 			</td> 			<td> 			<p>22,5</p> 			</td> 		</tr> 	</tbody> </table>
+| Fluxo de caixa (mil R$ atualizados) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Caixa líquido gerado pelas atividades operacionais | (100,0) | 211,3 | 75,8 | 408,5 | (341,7) |
+| Caixa líquido das atividades de investimentos | (100,0) | (53,8) | (86,8) | (39,1) | (70,9) |
+| Caixa líquido das atividades de financiamento | 100 | (39,5) | (25,0) | (65,2) | 92,2 |
+| Aumento (redução) líquido(a) nas disponibilidades | 100 | (27,8) | (60,5) | (4,1) | 22,5 |
 
 Observou-se que o caixa líquido total gerado nas atividades da indústria doméstica apresentou valor negativo de P2 a P4, influenciado pelas atividades de investimentos e de financiamento. A variação líquida das disponibilidades diminuiu 127,8% de P1 para P2 e 117,6% de P2 para P3, e aumentou 93,3% de P3 para P4 e 654,2% de P4 para P5. Ao se analisar o período como um todo (P1 a P5), o caixa líquido total retraiu-se em 77,5%.
 
@@ -779,7 +1044,12 @@ Observou-se que o caixa líquido total gerado nas atividades da indústria domé
 
 A tabela a seguir apresenta o retorno sobre investimentos, apresentado na petição de início da revisão, considerando a divisão dos valores dos lucros líquidos da indústria doméstica pelos ativos totais no último dia de cada período, constantes das demonstrações financeiras. Ou seja, o cálculo se refere aos lucros e ativos das empresas como um todo, e não somente aos relacionados ao produto similar doméstico. Destaque-se também que, da mesma forma como foi descrito no tópico anterior, no caso da SEB, os dados refletem a soma da SEB Comercial e SEB Industrial.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Retorno sobre investimentos (em mil R$ e em %)</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Lucro líquido (A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ativo total (B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Retorno sobre o investimento Total (A/B) (%)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Retorno sobre investimentos (em mil R$ e em %) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Lucro líquido (A) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Ativo total (B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| Retorno sobre o investimento Total (A/B) (%) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 O retorno sobre investimentos diminuiu de P1 para P2 ([CONFIDENCIAL] p.p.) e de P2 para P3 ([CONFIDENCIAL] p.p.). Já de P3 para P4 e de P4 para P5 houve aumentos de [CONFIDENCIAL] p.p. e [CONFIDENCIAL] p.p., respectivamente. Por fim, analisando os extremos da série, de P1 a P5, o retorno sobre investimentos aumentou [CONFIDENCIAL] p.p.
 
@@ -789,7 +1059,11 @@ Para avaliar a capacidade de captar recursos, foram calculados os índices de li
 
 O índice de liquidez geral indica a capacidade de pagamento das obrigações de curto e de longo prazo e o índice de liquidez corrente, a capacidade de pagamento das obrigações de curto prazo.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Capacidade de captar recursos ou investimentos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>P1</p> 			</td> 			<td> 			<p>P2</p> 			</td> 			<td> 			<p>P3</p> 			</td> 			<td> 			<p>P4</p> 			</td> 			<td> 			<p>P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índice de liquidez geral</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>98,0</p> 			</td> 			<td> 			<p>95,9</p> 			</td> 			<td> 			<p>111,5</p> 			</td> 			<td> 			<p>110,0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índice de liquidez corrente</p> 			</td> 			<td> 			<p>100,0</p> 			</td> 			<td> 			<p>91,0</p> 			</td> 			<td> 			<p>93,5</p> 			</td> 			<td> 			<p>97,4</p> 			</td> 			<td> 			<p>105,6</p> 			</td> 		</tr> 	</tbody> </table>
+| Capacidade de captar recursos ou investimentos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | P1 | P2 | P3 | P4 | P5 |
+| Índice de liquidez geral | 100,0 | 98,0 | 95,9 | 111,5 | 110,0 |
+| Índice de liquidez corrente | 100,0 | 91,0 | 93,5 | 97,4 | 105,6 |
 
 O índice de liquidez geral apresentou as seguintes diminuições: 2% de P1 para P2, 2% de P2 para P3 e 1,2% de P4 para P5. Já de P3 para P4, esse índice aumentou 16,3%. Ao se considerar todo o período de análise, de P1 para P5, esse indicador apresentou crescimento de 10,5%. O índice de liquidez corrente, por sua vez, diminuiu apenas de P1 para P2 (8,8%). Ao longo dos demais períodos, esse indicador aumentou nos seguintes percentuais: 2,5% de P2 para P3, 4% de P3 para P4 e 8,6% de P4 para P5. Considerando os extremos da série, observou-se aumento de 5,6%.
 
@@ -861,7 +1135,20 @@ Haja vista o volume não representativo de importações originárias da China e
 
 Para fins de início da revisão, de modo a estimar qual seria o preço provável das importações de ventiladores de mesa caso a China voltasse a exportar ventiladores de mesa para o Brasil em volume significante, foi utilizado o preço de exportação da China para a Índia, conforme indicado pelas peticionárias. A escolha da Índia como destino das exportações chinesas foi considerada apropriada, para fins de início de revisão, por esse ser país similar ao Brasil em termos de grau de desenvolvimento, dimensão e por ser um país produtor de ventiladores de mesa. Além disso, a Índia figura entre os principais destinos das exportações chinesas de ventiladores de mesa, conforme pode ser observado na tabela a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Exportações da China (8414.51.91 do SH) - P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mercado de destino</p> 			</td> 			<td> 			<p>Quantidade (kg)</p> 			</td> 			<td> 			<p>Quantidade (unid)</p> 			</td> 			<td> 			<p>Valor (US$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>84.560.567</p> 			</td> 			<td> 			<p>39.469.094,44</p> 			</td> 			<td> 			<p>404.608.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>EUA</p> 			</td> 			<td> 			<p>15.702.615</p> 			</td> 			<td> 			<p>7.329.279,08</p> 			</td> 			<td> 			<p>75.300.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>12.128.148</p> 			</td> 			<td> 			<p>5.660.877,59</p> 			</td> 			<td> 			<p>61.711.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Japão</p> 			</td> 			<td> 			<p>6.335.848</p> 			</td> 			<td> 			<p>2.957.290,76</p> 			</td> 			<td> 			<p>40.060.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bangladesh</p> 			</td> 			<td> 			<p>4.893.193</p> 			</td> 			<td> 			<p>2.283.923,86</p> 			</td> 			<td> 			<p>20.493.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Reino Unido</p> 			</td> 			<td> 			<p>3.218.631</p> 			</td> 			<td> 			<p>1.502.313,14</p> 			</td> 			<td> 			<p>13.056.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>3.028.354</p> 			</td> 			<td> 			<p>1.413.500,34</p> 			</td> 			<td> 			<p>10.604.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Filipinas</p> 			</td> 			<td> 			<p>2.308.289</p> 			</td> 			<td> 			<p>1.077.406,17</p> 			</td> 			<td> 			<p>9.796.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Malásia</p> 			</td> 			<td> 			<p>2.279.945</p> 			</td> 			<td> 			<p>1.064.176,46</p> 			</td> 			<td> 			<p>10.051.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Itália</p> 			</td> 			<td> 			<p>2.090.124</p> 			</td> 			<td> 			<p>975.576,49</p> 			</td> 			<td> 			<p>6.686.000,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Alemanha</p> 			</td> 			<td> 			<p>1.956.702</p> 			</td> 			<td> 			<p>913.301,07</p> 			</td> 			<td> 			<p>8.622.000,00</p> 			</td> 		</tr> 	</tbody> </table>
+| Exportações da China (8414.51.91 do SH) - P5 |  |  |  |
+| --- | --- | --- | --- |
+| Mercado de destino | Quantidade (kg) | Quantidade (unid) | Valor (US$) |
+| Total | 84.560.567 | 39.469.094,44 | 404.608.000,00 |
+| EUA | 15.702.615 | 7.329.279,08 | 75.300.000,00 |
+| Coreia do Sul | 12.128.148 | 5.660.877,59 | 61.711.000,00 |
+| Japão | 6.335.848 | 2.957.290,76 | 40.060.000,00 |
+| Bangladesh | 4.893.193 | 2.283.923,86 | 20.493.000,00 |
+| Reino Unido | 3.218.631 | 1.502.313,14 | 13.056.000,00 |
+| Índia | 3.028.354 | 1.413.500,34 | 10.604.000,00 |
+| Filipinas | 2.308.289 | 1.077.406,17 | 9.796.000,00 |
+| Malásia | 2.279.945 | 1.064.176,46 | 10.051.000,00 |
+| Itália | 2.090.124 | 975.576,49 | 6.686.000,00 |
+| Alemanha | 1.956.702 | 913.301,07 | 8.622.000,00 |
 
 O preço de exportação da China para a Índia foi obtido a partir dos dados constantes do sítio eletrônico Trade Map, em relação à subposição tarifária 8414.51.91 do Sistema Harmonizado, que corresponde a ventiladores de mesa de potência não superior a 125 W, com motor elétrico incorporado. O preço de exportação foi obtido a partir do volume e do valor das exportações chinesas, em dólares estadunidenses, na condição FOB, referente ao último período da revisão (P5). O preço em US$/kg foi convertido para US$/unidade utilizando-se o fator de conversão indicado pelas peticionárias, conforme informado no item 5.1.1 deste documento.
 
@@ -873,7 +1160,19 @@ Após a obtenção do preço CIF, foram adicionados ainda: (i) o valor do Impost
 
 O preço de venda da indústria doméstica no mercado interno foi obtido pela razão entre a receita líquida e a quantidade vendida, em unidades, líquida de devoluções, no mercado interno no último período de revisão.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (R$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>23,95</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete internacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Seguro internacional</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Preço CIF (A+B+C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) Imposto de Importação (20% * D)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Despesas de Internação (4% * D)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço CIF Internado (D+E+F+G)</p> 			</td> 			<td> 			<p>35,74</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(J) Subcotação (I-H)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (R$/unidade) |  |
+| --- | --- |
+| Rubrica | Preço Unitário |
+| (A) Preço FOB | 23,95 |
+| (B) Frete internacional | [CONFIDENCIAL] |
+| (C) Seguro internacional | [CONFIDENCIAL] |
+| (D) Preço CIF (A+B+C) | [CONFIDENCIAL] |
+| (E) Imposto de Importação (20% \* D) | [CONFIDENCIAL] |
+| (F) AFRMM (25% \* B) | [CONFIDENCIAL] |
+| (G) Despesas de Internação (4% \* D) | [CONFIDENCIAL] |
+| (H) Preço CIF Internado (D+E+F+G) | 35,74 |
+| (I) Preço da Indústria Doméstica | [CONFIDENCIAL] |
+| (J) Subcotação (I-H) | [CONFIDENCIAL] |
 
 8.3.1.1. Das manifestações acerca do preço provável das importações no Parecer de Início
 
@@ -911,19 +1210,54 @@ Ressalte-se que, diferentemente do realizado no Parecer de Início, na Nota Téc
 
 A tabela a seguir apresenta, então, a subcotação considerando-se a) o preço médio praticado pela China para o mundo, b) o preço médio ponderado praticado para os dez principais destinos, e c) o preço médio ponderado praticado para os cinco principais destinos das exportações chinesas de ventiladores de mesa.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - Média para o Mundo, Top 10 e Top 5</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Mundo</p> 			</td> 			<td> 			<p>Top 10</p> 			</td> 			<td> 			<p>Top 5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>10,25</p> 			</td> 			<td> 			<p>10,18</p> 			</td> 			<td> 			<p>10,67</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internac. ([CONFIDENCIAL]* A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>13,28</p> 			</td> 			<td> 			<p>13,19</p> 			</td> 			<td> 			<p>13,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - Média para o Mundo, Top 10 e Top 5 |  |  |  |
+| --- | --- | --- | --- |
+|  | Mundo | Top 10 | Top 5 |
+| Rubrica | Preço Unitário (US$/unidade) |  |  |
+| (A) Preço FOB | 10,25 | 10,18 | 10,67 |
+| (B) Frete e seguro internac. ([CONFIDENCIAL]\* A) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 13,28 | 13,19 | 13,83 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Verificou-se que, caso a China praticasse para o Brasil os preços exibidos nos cenários apresentados acima, não haveria subcotação em relação ao preço da indústria doméstica.
 
 Após, seguindo com o exercício, foi realizado o cálculo da subcotação para os cinco primeiros destinos de forma individualizada, seguindo a mesma metodologia descrita anteriormente. O cálculo encontra-se demonstrado na tabela abaixo.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - 5 principais destinos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>EUA</p> 			</td> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>Japão</p> 			</td> 			<td> 			<p>Bangladesh</p> 			</td> 			<td> 			<p>Reino Unido</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>10,27</p> 			</td> 			<td> 			<p>10,90</p> 			</td> 			<td> 			<p>13,55</p> 			</td> 			<td> 			<p>8,97</p> 			</td> 			<td> 			<p>8,69</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internac. ([CONFIDENCIAL]* A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>13,31</p> 			</td> 			<td> 			<p>14,12</p> 			</td> 			<td> 			<p>17,55</p> 			</td> 			<td> 			<p>11,63</p> 			</td> 			<td> 			<p>11,26</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - 5 principais destinos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | EUA | Coreia do Sul | Japão | Bangladesh | Reino Unido |
+| Rubrica | Preço Unitário (US$/unidade) |  |  |  |  |
+| (A) Preço FOB | 10,27 | 10,90 | 13,55 | 8,97 | 8,69 |
+| (B) Frete e seguro internac. ([CONFIDENCIAL]\* A) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 13,31 | 14,12 | 17,55 | 11,63 | 11,26 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Nos cenários observados na tabela anterior, identificou-se que, caso a China praticasse o preço observado em suas exportações de ventiladores de mesa para Bangladesh e Reino Unido, seria constatada subcotação em relação ao preço da indústria doméstica, enquanto não seria observada subcotação com base nos preços praticados para os EUA, Coreia do Sul e Japão. A participação de cada país no volume total das exportações chinesas de ventiladores de mesa em 2017, em número de unidades, foi de 18,6%, 14,3%, 7,5%, 5,8% e 3,8% respectivamente aos EUA, Coreia do Sul, Japão, Bangladesh e Reino Unido.
 
 Após, sob a ótica dos países situados na América do Sul, foi realizado o cálculo da subcotação considerando o preço médio ponderado praticado pela China para Argentina, Bolívia, Chile, Colômbia, Equador, Paraguai, Peru, Uruguai e Venezuela. Sublinhe-se que, em conjunto, esses países receberam somente 1,5% do total exportado de ventiladores de mesa pela China em P5. O cálculo encontra-se demonstrado na tabela abaixo.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - América do Sul</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>10,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internacionais ([CONFIDENCIAL] * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>13,40</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - América do Sul |  |
+| --- | --- |
+| Rubrica | Preço Unitário |
+| (A) Preço FOB | 10,34 |
+| (B) Frete e seguro internacionais ([CONFIDENCIAL] \* A) | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 13,40 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] |
 
 Observa-se que, caso a China viesse a praticar para o Brasil o preço médio ponderado praticado para os demais países da América do Sul, essas importações não entrariam no mercado brasileiro subcotadas em relação ao preço da indústria doméstica.
 
@@ -939,7 +1273,18 @@ Por fim, as peticionárias informaram que a existência de produção local do p
 
 A tabela a seguir apresenta o cálculo da subcotação considerando o preço de exportação da China para a Índia.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>7,50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internacionais ([CONFIDENCIAL] * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>9,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - Índia |  |
+| --- | --- |
+| Rubrica | Preço Unitário |
+| (A) Preço FOB | 7,50 |
+| (B) Frete e seguro internacionais ([CONFIDENCIAL] \* A) | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 9,72 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] |
 
 Das tabelas acima, depreende-se que, na hipótese de a China voltar a exportar ventiladores de mesa a preços semelhantes aos praticados para a Índia, bem como para Bangladesh ou Reino Unido, suas exportações entrariam no Brasil com preços subcotados em relação ao preço da indústria doméstica (20,3% em relação ao preço do produto similar doméstico), enquanto que, em todos os demais cenários e destinos analisados, não haveria a incidência de subcotação.
 
@@ -993,7 +1338,20 @@ Os dados atualmente disponíveis (por unidade) dispensaram a adoção da metodol
 
 A tabela a seguir apresenta os principais destinos das exportações chinesas do produto em questão e os preços praticados para cada um deles, bem como as quantidades exportadas em unidades e o valor dessas exportações a partir dos dados atualizados disponibilizados pelo Trade Map. Os valores das exportações estão na condição FOB e referem-se ao ano de 2017 (P5).
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Exportações da China (8414.51.91 do SH) - P5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mercado de destino</p> 			</td> 			<td> 			<p>Quantidade (unidades)</p> 			</td> 			<td> 			<p>Valor (Mil US$)</p> 			</td> 			<td> 			<p>Preço (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>52.210.604</p> 			</td> 			<td> 			<p>404.608</p> 			</td> 			<td> 			<p>7,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>EUA</p> 			</td> 			<td> 			<p>11.755.061</p> 			</td> 			<td> 			<p>75.300</p> 			</td> 			<td> 			<p>6,41</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>7.051.140</p> 			</td> 			<td> 			<p>61.711</p> 			</td> 			<td> 			<p>8,75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Japão</p> 			</td> 			<td> 			<p>3.348.269</p> 			</td> 			<td> 			<p>40.060</p> 			</td> 			<td> 			<p>11,96</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Reino Unido</p> 			</td> 			<td> 			<p>1.941.621</p> 			</td> 			<td> 			<p>13.056</p> 			</td> 			<td> 			<p>6,72</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bangladesh</p> 			</td> 			<td> 			<p>1.802.809</p> 			</td> 			<td> 			<p>20.493</p> 			</td> 			<td> 			<p>11,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Vietnã</p> 			</td> 			<td> 			<p>1.797.834</p> 			</td> 			<td> 			<p>7.976</p> 			</td> 			<td> 			<p>4,44</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Filipinas</p> 			</td> 			<td> 			<p>1.794.178</p> 			</td> 			<td> 			<p>9.796</p> 			</td> 			<td> 			<p>5,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indonésia</p> 			</td> 			<td> 			<p>1.345.974</p> 			</td> 			<td> 			<p>4.231</p> 			</td> 			<td> 			<p>3,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Canadá</p> 			</td> 			<td> 			<p>1.332.936</p> 			</td> 			<td> 			<p>8.292</p> 			</td> 			<td> 			<p>6,22</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>1.238.619</p> 			</td> 			<td> 			<p>10.604</p> 			</td> 			<td> 			<p>8,56</p> 			</td> 		</tr> 	</tbody> </table>
+| Exportações da China (8414.51.91 do SH) - P5 |  |  |  |
+| --- | --- | --- | --- |
+| Mercado de destino | Quantidade (unidades) | Valor (Mil US$) | Preço (US$/unidade) |
+| Total | 52.210.604 | 404.608 | 7,75 |
+| EUA | 11.755.061 | 75.300 | 6,41 |
+| Coreia do Sul | 7.051.140 | 61.711 | 8,75 |
+| Japão | 3.348.269 | 40.060 | 11,96 |
+| Reino Unido | 1.941.621 | 13.056 | 6,72 |
+| Bangladesh | 1.802.809 | 20.493 | 11,37 |
+| Vietnã | 1.797.834 | 7.976 | 4,44 |
+| Filipinas | 1.794.178 | 9.796 | 5,46 |
+| Indonésia | 1.345.974 | 4.231 | 3,14 |
+| Canadá | 1.332.936 | 8.292 | 6,22 |
+| Índia | 1.238.619 | 10.604 | 8,56 |
 
 Diante destes dados, foram reproduzidos os mesmos exercícios realizados na Nota Técnica DECOM no 5/2019 para análise da subcotação, nos quais foram consideradas diferentes possibilidades de preço provável, tendo como base os preços efetivamente praticados pela China em suas exportações de ventiladores de mesa. A metodologia empregada para o cálculo da subcotação é a mesma daquela descrita no item 8.3.2.
 
@@ -1001,25 +1359,71 @@ As tabelas a seguir apresentam, então, o cálculo da subcotação considerando-
 
 Abaixo é apresentada tabela com o cálculo da subcotação considerando-se os três primeiros cenários descritos anteriormente: a) o preço médio praticado pela China para o mundo, b) o preço médio ponderado praticado para os dez principais destinos, e c) o preço médio ponderado praticado para os cinco principais destinos.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - Média para o Mundo, Top 10 e Top 5</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Mundo</p> 			</td> 			<td> 			<p>Top 10</p> 			</td> 			<td> 			<p>Top 5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>7,75</p> 			</td> 			<td> 			<p>7,53</p> 			</td> 			<td> 			<p>8,13</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internac. ([CONFIDENCIAL] * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>10,04</p> 			</td> 			<td> 			<p>9,75</p> 			</td> 			<td> 			<p>10,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - Média para o Mundo, Top 10 e Top 5 |  |  |  |
+| --- | --- | --- | --- |
+|  | Mundo | Top 10 | Top 5 |
+| Rubrica | Preço Unitário (US$/unidade) |  |  |
+| (A) Preço FOB | 7,75 | 7,53 | 8,13 |
+| (B) Frete e seguro internac. ([CONFIDENCIAL] \* A) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 10,04 | 9,75 | 10,54 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 A participação do volume exportado para os dez principais destinos em relação ao volume total das exportações chinesas de ventiladores de mesa em 2017 foi de 64%. Já o volume exportado para os cinco principais destinos correspondeu a 49,6% do total de ventiladores de mesa exportado pela China nesse período.
 
 A seguir é apresentada tabela com o cálculo da subcotação considerando-se os preços praticados para os cinco primeiros destinos de forma individualizada.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - 5 principais destinos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>EUA</p> 			</td> 			<td> 			<p>Coreia do Sul</p> 			</td> 			<td> 			<p>Japão</p> 			</td> 			<td> 			<p>Reino Unido</p> 			</td> 			<td> 			<p>Bangladesh</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>6,41</p> 			</td> 			<td> 			<p>8,75</p> 			</td> 			<td> 			<p>11,96</p> 			</td> 			<td> 			<p>6,72</p> 			</td> 			<td> 			<p>11,37</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internac. ([CONFIDENCIAL]* A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>8,30</p> 			</td> 			<td> 			<p>11,34</p> 			</td> 			<td> 			<p>15,50</p> 			</td> 			<td> 			<p>8,71</p> 			</td> 			<td> 			<p>14,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - 5 principais destinos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | EUA | Coreia do Sul | Japão | Reino Unido | Bangladesh |
+| Rubrica | Preço Unitário (US$/unidade) |  |  |  |  |
+| (A) Preço FOB | 6,41 | 8,75 | 11,96 | 6,72 | 11,37 |
+| (B) Frete e seguro internac. ([CONFIDENCIAL]\* A) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 8,30 | 11,34 | 15,50 | 8,71 | 14,73 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 A participação de cada país no volume total das exportações chinesas de ventiladores de mesa em 2017, em número de unidades, foi de 22,5%, 13,5%, 6,4%, 3,7% e 3,5% respectivamente aos EUA, Coreia do Sul, Japão, Reino Unido e Bangladesh.
 
 Ainda, é apresentada tabela com o cálculo da subcotação considerando-se o preço médio ponderado praticado para os países da América do Sul.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - América do Sul</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>6,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internacionais ([CONFIDENCIAL] * A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>8,86</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - América do Sul |  |
+| --- | --- |
+| Rubrica | Preço Unitário |
+| (A) Preço FOB | 6,84 |
+| (B) Frete e seguro internacionais ([CONFIDENCIAL] \* A) | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 8,86 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] |
 
 Em conjunto, os países da América do Sul receberam 1,7% do total exportado de ventiladores de mesa pela China em P5.
 
 Por fim, é apresentada tabela com o cálculo da subcotação considerando-se o preço praticado para a Índia.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - Índia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>8,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internacionais ([CONFIDENCIAL]* A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>11,09</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - Índia |  |
+| --- | --- |
+| Rubrica | Preço Unitário |
+| (A) Preço FOB | 8,56 |
+| (B) Frete e seguro internacionais ([CONFIDENCIAL]\* A) | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 11,09 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] |
 
 A participação percentual das exportações de ventiladores de mesa destinadas à Índia em relação ao total exportado pela China em 2017 foi de 2,4%.
 
@@ -1049,11 +1453,30 @@ A identificação dos países mais semelhantes baseou-se nos mesmos referenciais
 
 Para a apuração do número ótimo de "k-vizinhos", foi testada uma lista de quantidades, avaliadas pelas métricas de R-quadrado, RMSE e MAE, conforme demonstrado a seguir, chegando-se ao número de sete "vizinhos" como aquele com menor erro de predição apurado.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Identificação do número ótimo de "k-vizinhos"</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>k-vizinhos</p> 			</td> 			<td> 			<p>R-quadrado</p> 			</td> 			<td> 			<p>RMSE</p> 			</td> 			<td> 			<p>MAE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>0,202</p> 			</td> 			<td> 			<p>4,566</p> 			</td> 			<td> 			<p>3,882</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>0,188</p> 			</td> 			<td> 			<p>4,554</p> 			</td> 			<td> 			<p>3,872</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>0,256</p> 			</td> 			<td> 			<p>4,337</p> 			</td> 			<td> 			<p>3,721</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>0,257</p> 			</td> 			<td> 			<p>4,373</p> 			</td> 			<td> 			<p>3,735</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>0,217</p> 			</td> 			<td> 			<p>4,498</p> 			</td> 			<td> 			<p>3,837</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>0,207</p> 			</td> 			<td> 			<p>4,514</p> 			</td> 			<td> 			<p>3,846</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>0,153</p> 			</td> 			<td> 			<p>4,713</p> 			</td> 			<td> 			<p>4,014</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>0,143</p> 			</td> 			<td> 			<p>4,819</p> 			</td> 			<td> 			<p>4,119</p> 			</td> 		</tr> 	</tbody> </table>
+| Identificação do número ótimo de "k-vizinhos" |  |  |  |
+| --- | --- | --- | --- |
+| k-vizinhos | R-quadrado | RMSE | MAE |
+| 5 | 0,202 | 4,566 | 3,882 |
+| 6 | 0,188 | 4,554 | 3,872 |
+| 7 | 0,256 | 4,337 | 3,721 |
+| 8 | 0,257 | 4,373 | 3,735 |
+| 9 | 0,217 | 4,498 | 3,837 |
+| 10 | 0,207 | 4,514 | 3,846 |
+| 15 | 0,153 | 4,713 | 4,014 |
+| 20 | 0,143 | 4,819 | 4,119 |
 
 A lista de sete países que representou o número ótimo de "k-vizinhos" e seus respectivos preços médios encontra-se disposta a seguir. A título ilustrativo, esse grupo de países representou, em volume, 10,4% do volume total das exportações chinesas no período observado.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Lista de países mais próximos - Método KNN</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>País</p> 			</td> 			<td> 			<p>Valor (US$)</p> 			</td> 			<td> 			<p>Unidades</p> 			</td> 			<td> 			<p>Preço médio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Colômbia</p> 			</td> 			<td> 			<p>527.000</p> 			</td> 			<td> 			<p>133.947</p> 			</td> 			<td> 			<p>3,93</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Egito</p> 			</td> 			<td> 			<p>439.000</p> 			</td> 			<td> 			<p>30.610</p> 			</td> 			<td> 			<p>14,34</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Filipinas</p> 			</td> 			<td> 			<p>9.796.000</p> 			</td> 			<td> 			<p>1.794.178</p> 			</td> 			<td> 			<p>5,46</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Índia</p> 			</td> 			<td> 			<p>10.604.000</p> 			</td> 			<td> 			<p>1.238.619</p> 			</td> 			<td> 			<p>8,56</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Indonésia</p> 			</td> 			<td> 			<p>4.231.000</p> 			</td> 			<td> 			<p>1.345.974</p> 			</td> 			<td> 			<p>3,14</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>México</p> 			</td> 			<td> 			<p>3.138.000</p> 			</td> 			<td> 			<p>555.932</p> 			</td> 			<td> 			<p>5,64</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tailândia</p> 			</td> 			<td> 			<p>1.990.000</p> 			</td> 			<td> 			<p>353.202</p> 			</td> 			<td> 			<p>5,63</p> 			</td> 		</tr> 	</tbody> </table>
+| Lista de países mais próximos - Método KNN |  |  |  |
+| --- | --- | --- | --- |
+| País | Valor (US$) | Unidades | Preço médio |
+| Colômbia | 527.000 | 133.947 | 3,93 |
+| Egito | 439.000 | 30.610 | 14,34 |
+| Filipinas | 9.796.000 | 1.794.178 | 5,46 |
+| Índia | 10.604.000 | 1.238.619 | 8,56 |
+| Indonésia | 4.231.000 | 1.345.974 | 3,14 |
+| México | 3.138.000 | 555.932 | 5,64 |
+| Tailândia | 1.990.000 | 353.202 | 5,63 |
 
 O preço médio provável apurado para o Brasil pelo método KNN foi, então, de US$ 6,67 por unidade, representando a média simples dos preços praticados pelas exportações chinesas para os sete países de destino supra listados.
 
@@ -1061,7 +1484,19 @@ Os resultados de ambos os modelos, regressão linear e KNN, foram comparados, a 
 
 Na tabela a seguir, foi realizado o cálculo do preço provável internalizado no mercado brasileiro, seguindo as mesmas premissas já utilizadas neste tópico, para se apurar a existência de subcotação a partir dos estudos realizados para cada método.
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Preço Médio CIF Internado e Subcotação (US$/unidade) - Modelos preditivos</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>KNN</p> 			</td> 			<td> 			<p>Regressão linear</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Preço Unitário (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(A) Preço FOB</p> 			</td> 			<td> 			<p>6,67</p> 			</td> 			<td> 			<p>6,05</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(B) Frete e seguro internac. ([CONFIDENCIAL]* A)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(C) Preço CIF (A+B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(D) Imposto de Importação (20% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(E) AFRMM (25% * B)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(F) Despesas de Internação (4% * C)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(G) Preço CIF Internado (C+D+E+F)</p> 			</td> 			<td> 			<p>8,64</p> 			</td> 			<td> 			<p>7,84</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(H) Preço da Indústria Doméstica</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>(I) Subcotação (H-G)</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 			<td> 			<p>[CONFIDENCIAL]</p> 			</td> 		</tr> 	</tbody> </table>
+| Preço Médio CIF Internado e Subcotação (US$/unidade) - Modelos preditivos |  |  |
+| --- | --- | --- |
+|  | KNN | Regressão linear |
+| Rubrica | Preço Unitário (US$/unidade) |  |
+| (A) Preço FOB | 6,67 | 6,05 |
+| (B) Frete e seguro internac. ([CONFIDENCIAL]\* A) | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (C) Preço CIF (A+B) | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (D) Imposto de Importação (20% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (E) AFRMM (25% \* B) | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (F) Despesas de Internação (4% \* C) | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (G) Preço CIF Internado (C+D+E+F) | 8,64 | 7,84 |
+| (H) Preço da Indústria Doméstica | [CONFIDENCIAL] | [CONFIDENCIAL] |
+| (I) Subcotação (H-G) | [CONFIDENCIAL] | [CONFIDENCIAL] |
 
 Diante dos cenários apresentados, verificou-se que, à exceção dos preços prováveis apurados a partir das exportações chinesas para Japão e Bangladesh, haveria subcotação nas exportações de ventiladores da China para o Brasil em todas as demais perspectivas analisadas.
 
@@ -1187,7 +1622,13 @@ Assim, o cálculo do montante de direito antidumping a ser adotado na presente r
 
 O valor apurado representa redução em relação ao direito atualmente em vigor. O cálculo do direito antidumping proposto e a comparação com o direito atualmente em vigor estão dispostos nas tabelas a seguir:
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Apuração do montante de direito antidumping para fins de alteração do direito em vigor (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor normal FOB</p> 			</td> 			<td> 			<p>Preço Provável FOB</p> 			</td> 			<td> 			<p>Direito antidumping proposto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20,32</p> 			</td> 			<td> 			<p>8,56</p> 			</td> 			<td> 			<p>11,76</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Redução do direito antidumping (US$/unidade)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Direito antidumping vigente</p> 			</td> 			<td> 			<p>Direito antidumping proposto</p> 			</td> 			<td> 			<p>Diferença (%)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26,30</p> 			</td> 			<td> 			<p>11,76</p> 			</td> 			<td> 			<p>-55,3</p> 			</td> 		</tr> 	</tbody> </table>
+| Apuração do montante de direito antidumping para fins de alteração do direito em vigor (US$/unidade) |  |  |
+| --- | --- | --- |
+| Valor normal FOB | Preço Provável FOB | Direito antidumping proposto |
+| 20,32 | 8,56 | 11,76 |
+| Redução do direito antidumping (US$/unidade) |  |  |
+| Direito antidumping vigente | Direito antidumping proposto | Diferença (%) |
+| 26,30 | 11,76 | -55,3 |
 
 O direito antidumping proposto corresponde ao valor absoluto de US$ 11,76/unidade (onze dólares estadunidenses e setenta e seis centavos por unidade), o que representa uma redução de 55,3% do direito antidumping atualmente em vigor.
 

@@ -29,4 +29,10 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CGBP</p></td></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>TIPO DE ENTIDADE</p></td><td><p>COMPONENTE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR DA PROPOSTA R$</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>FUNDO ESTADUAL DE SAUDE</p></td><td><p>CGBP</p></td><td><p>06023708000117009</p></td><td><p>700.000,00</p></td></tr><tr><td><p>AM</p></td><td><p>MANAUS</p></td><td><p>130260</p></td><td><p>FUNDO ESTADUAL DE SAUDE</p></td><td><p>CGBP</p></td><td><p>06023708000117011</p></td><td><p>700.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>CAXIAS</p></td><td><p>210300</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CAXIAS</p></td><td><p>CGBP</p></td><td><p>09239491000117005</p></td><td><p>640.000,00</p></td></tr><tr><td><p></p></td><td><p>03</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>2.040.000,00</p></td></tr></table>
+| CGBP |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| UF | MUNICÍPIO | IBGE | TIPO DE ENTIDADE | COMPONENTE | Nº DA PROPOSTA | VALOR DA PROPOSTA R$ |
+| AM | MANAUS | 130260 | FUNDO ESTADUAL DE SAUDE | CGBP | 06023708000117009 | 700.000,00 |
+| AM | MANAUS | 130260 | FUNDO ESTADUAL DE SAUDE | CGBP | 06023708000117011 | 700.000,00 |
+| MA | CAXIAS | 210300 | FUNDO MUNICIPAL DE SAUDE DE CAXIAS | CGBP | 09239491000117005 | 640.000,00 |
+|  | 03 |  |  |  |  | 2.040.000,00 |

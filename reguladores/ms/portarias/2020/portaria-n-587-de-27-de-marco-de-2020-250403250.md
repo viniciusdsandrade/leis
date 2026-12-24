@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO A SER DESABILITADO (ANTERIOR)</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO</p></td><td><p>Nº DE LEITOS RECLASSIFICADOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL - ACRÉSCIMO R$</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>RANCHARIA</p></td><td><p>HOSPITAL E MATERNIDADE DE RANCHARIA</p></td><td><p>2081873</p></td><td><p>ESTADUAL</p></td><td><p>113735</p></td><td><p>TIPO I</p></td><td><p>26.96 - UTI I ADULTO</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>5</p></td><td><p>10</p></td><td><p>495.991,20</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO A SER DESABILITADO (ANTERIOR) | TIPO | CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO | Nº DE LEITOS RECLASSIFICADOS | TOTAL DE Nº LEITOS | VALOR ANUAL - ACRÉSCIMO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 350000 | RANCHARIA | HOSPITAL E MATERNIDADE DE RANCHARIA | 2081873 | ESTADUAL | 113735 | TIPO I | 26.96 - UTI I ADULTO | TIPO II | 26.01 - UTI II ADULTO | 5 | 10 | 495.991,20 |

@@ -27,4 +27,40 @@ O PRESIDENTE DA CÂMARA DOS DEPUTADOS, no uso de suas atribuições e tendo em v
 
 RODRIGO MAIA
 
-<table><tr><td><p>ÓRGÃO: 01000 - Camara dos Deputados</p></td></tr><tr><td><p>UNIDADE: 01101 - Câmara dos Deputados</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>86.110.730</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181</p></td><td><p>Aposentadorias e Pensões Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.110.730</p></td></tr><tr><td><p>09 272</p></td><td><p>0089 0181 5664</p></td><td><p>Aposentadorias e Pensões Civis da União - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>86.110.730</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>86.110.730</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>86.110.730</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>86.110.730</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 01000 - Camara dos Deputados</p></td></tr><tr><td><p>UNIDADE: 01101 - Câmara dos Deputados</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Crédito Suplementar</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>0089</p></td><td><p>Previdência de Inativos e Pensionistas da União</p></td><td><p>25.000.000</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 274</p></td><td><p>0089 0397</p></td><td><p>Aposentadorias e Pensões do Extinto Instituto de Previdência dos Congressistas - IPC</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>25.000.000</p></td></tr><tr><td><p>09 274</p></td><td><p>0089 0397 5664</p></td><td><p>Aposentadorias e Pensões do Extinto Instituto de Previdência dos Congressistas - IPC - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>25.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>25.000.000</p></td></tr><tr><td><p>0553</p></td><td><p>Atuação Legislativa da Câmara dos Deputados</p></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>01 122</p></td><td><p>0553 20TP</p></td><td><p>Ativos Civis da União</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td><p>01 122</p></td><td><p>0553 20TP 5664</p></td><td><p>Ativos Civis da União - Em Brasília - DF</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>30.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>30.000.000</p></td></tr><tr><td><p>0999</p></td><td><p>Reserva de Contingência</p></td><td><p>31.110.730</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01</p></td><td><p>Reserva de Contingência Fiscal - Primária</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.110.730</p></td></tr><tr><td><p>99 999</p></td><td><p>0999 0Z01 0001</p></td><td><p>Reserva de Contingência Fiscal - Primária - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>31.110.730</p></td></tr><tr><td></td><td></td><td></td><td><p>F</p></td><td><p>1</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>100</p></td><td><p>31.110.730</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>61.110.730</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>25.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>86.110.730</p></td></tr><tr><td><p></p></td><td></td></tr></table>
+| ÓRGÃO: 01000 - Camara dos Deputados |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 01101 - Câmara dos Deputados |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 86.110.730 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 272 | 0089 0181 | Aposentadorias e Pensões Civis da União |  |  |  |  |  |  | 86.110.730 |
+| 09 272 | 0089 0181 5664 | Aposentadorias e Pensões Civis da União - Em Brasília - DF |  |  |  |  |  |  | 86.110.730 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 86.110.730 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 86.110.730 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 86.110.730 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 01000 - Camara dos Deputados |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 01101 - Câmara dos Deputados |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Crédito Suplementar |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 0089 | Previdência de Inativos e Pensionistas da União | 25.000.000 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 274 | 0089 0397 | Aposentadorias e Pensões do Extinto Instituto de Previdência dos Congressistas - IPC |  |  |  |  |  |  | 25.000.000 |
+| 09 274 | 0089 0397 5664 | Aposentadorias e Pensões do Extinto Instituto de Previdência dos Congressistas - IPC - Em Brasília - DF |  |  |  |  |  |  | 25.000.000 |
+|  |  |  | S | 1 | 1 | 90 | 0 | 100 | 25.000.000 |
+| 0553 | Atuação Legislativa da Câmara dos Deputados | 30.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 01 122 | 0553 20TP | Ativos Civis da União |  |  |  |  |  |  | 30.000.000 |
+| 01 122 | 0553 20TP 5664 | Ativos Civis da União - Em Brasília - DF |  |  |  |  |  |  | 30.000.000 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 30.000.000 |
+| 0999 | Reserva de Contingência | 31.110.730 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 99 999 | 0999 0Z01 | Reserva de Contingência Fiscal - Primária |  |  |  |  |  |  | 31.110.730 |
+| 99 999 | 0999 0Z01 0001 | Reserva de Contingência Fiscal - Primária - Nacional |  |  |  |  |  |  | 31.110.730 |
+|  |  |  | F | 1 | 1 | 90 | 0 | 100 | 31.110.730 |
+| TOTAL - FISCAL | 61.110.730 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 25.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 86.110.730 |  |  |  |  |  |  |  |  |

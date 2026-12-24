@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: MATO GROSSO DO SUL</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>MS</p> </td> <td> <p>19.046.324/0005-12</p> </td> <td> <p>28.966.661-9</p> </td> <td> <p>EDGE COMERCIALIZACAO S.A.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: MATO GROSSO DO SUL</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>14</td><td>MS</td><td>19.046.324/0005-12</td><td>28.966.661-9</td><td>EDGE COMERCIALIZACAO S.A.</td></tr>
+</table>
 
 ”.
 

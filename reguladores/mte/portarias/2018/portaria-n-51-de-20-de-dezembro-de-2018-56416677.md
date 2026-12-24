@@ -39,7 +39,9 @@ MAURO RODRIGUES DE SOUZA
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Item 1</p></td><td><p>SITRAMONTI - Sindicato dos Trabalhadores em Montagens Industriais em Geral do Estado de Minas Gerais (CNPJ 08.675.575/0001-16) em consonância com o relatado nos processos nº 46000.005203/2018-21, nº 46000.005353/2018-34 e nº 46000.005601/2018-47.</p></td></tr><tr><td><p>Item 3</p></td><td><p>SINCROD - Sindicato Nacional das Concessionárias de Rodovias, Vias Urbanas, Pontes e Túneis (CNPJ 09.091.957/0001-65), consoante o relatado no processo nº 46473.005149/2018-57.</p></td></tr></table>
+| Item 1 | SITRAMONTI - Sindicato dos Trabalhadores em Montagens Industriais em Geral do Estado de Minas Gerais (CNPJ 08.675.575/0001-16) em consonância com o relatado nos processos nº 46000.005203/2018-21, nº 46000.005353/2018-34 e nº 46000.005601/2018-47. |
+| --- | --- |
+| Item 3 | SINCROD - Sindicato Nacional das Concessionárias de Rodovias, Vias Urbanas, Pontes e Túneis (CNPJ 09.091.957/0001-65), consoante o relatado no processo nº 46473.005149/2018-57. |
 
 ## ANEXO II — Qtd. NÚMERO DE INSCRIÇÃO NO CNPJ - DENOMINAÇÃO DA ENTIDADE - DATA DA ALTERAÇÃO
 

@@ -33,7 +33,8 @@ I - o item 19.8 ao Anexo I:
 
 “
 
-<table><tbody><tr><td> <p> 19.8</p> </td> <td> <p> Balança de capacidade superior a 30kg, mas não superior a 5.000kg </p> </td> <td> <p> 8423.82.00 </p> </td> </tr></tbody></table>
+| 19.8 | Balança de capacidade superior a 30kg, mas não superior a 5.000kg | 8423.82.00 |
+| --- | --- | --- |
 
 ”;
 
@@ -41,7 +42,8 @@ II - o item14.18 ao Anexo II:
 
 “
 
-<table><tbody><tr><td> <p> 14.18</p> </td> <td> <p> Derriçador manual de café - “mãozinha” </p> </td> <td> <p> 8467.89.00 </p> </td> </tr></tbody></table>
+| 14.18 | Derriçador manual de café - “mãozinha” | 8467.89.00 |
+| --- | --- | --- |
 
 ”.
 

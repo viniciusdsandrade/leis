@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50694/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50694"
-sha256_texto: "656ac006d818db442054665d7f47a5a0651f63f77fcb7fa83c8b08e68a3f64e1"
+sha256_texto: "47dd5b1f4d91e8824138fcc56fdaac7535878b77bef537822ca4d8c5dbff235c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STM nº 4, de 13 de março de 2014
@@ -43,4 +43,11 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas e dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>029.784.820-87 </p>    </td>    <td>    <p>092.746.340-72 </p>    </td>    <td>    <p>333.736.470-53 </p>    </td>   </tr>   <tr>    <td>    <p>00.312.123/0001-68 </p>    </td>    <td>    <p>00.427.972/0001-67 </p>    </td>    <td>    <p>01.308.732/0001-06 </p>    </td>   </tr>   <tr>    <td>    <p>01.564.843/0001-83 </p>    </td>    <td>    <p>02.115.527/0001-9 7 </p>    </td>    <td>    <p>88.091.236/0001-21 </p>    </td>   </tr>   <tr>    <td>    <p>88.272.042/0001-22 </p>    </td>    <td>    <p>88.380.571/0001-40 </p>    </td>    <td>    <p>90.795.782/0001-95 </p>    </td>   </tr>   <tr>    <td>    <p>92.455.336/0001-67 </p>    </td>    <td>    <p>92.952.605/0001-09 </p>    </td>    <td>    <p>93.010.106/0001-57 </p>    </td>   </tr>   <tr>    <td>    <p>93.183.069/0001-89 </p>    </td>    <td>    <p>93.413.169/0001-54 </p>    </td>    <td>    <p>93.658.581/0001-34 </p>    </td>   </tr>   <tr>    <td>    <p>94.869.559/0001-04 </p>    </td>    <td>    <p>95.147.534/0001-51 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 029.784.820-87 | 092.746.340-72 | 333.736.470-53 |
+| --- | --- | --- |
+| 00.312.123/0001-68 | 00.427.972/0001-67 | 01.308.732/0001-06 |
+| 01.564.843/0001-83 | 02.115.527/0001-9 7 | 88.091.236/0001-21 |
+| 88.272.042/0001-22 | 88.380.571/0001-40 | 90.795.782/0001-95 |
+| 92.455.336/0001-67 | 92.952.605/0001-09 | 93.010.106/0001-57 |
+| 93.183.069/0001-89 | 93.413.169/0001-54 | 93.658.581/0001-34 |
+| 94.869.559/0001-04 | 95.147.534/0001-51 |  |

@@ -37,4 +37,6 @@ JOSÉ LINDOSO DE ALBUQUERQUE FILHO
 
 SELEÇÃO DE PROPOSTAS REFROTA17 - PRÓ-TRANSPORTE - SETOR PRIVADO
 
-<table><tr></tr><tr><td><p>PROPONENTE</p></td><td><p>OBJETO</p></td><td><p>AGENTE FINANCEIRO</p></td><td><p>VALOR DE FINANCIAMENTO R$</p></td><td><p>MUNICÍPIOS BENEFICIADOS</p></td><td><p>Processo SEI</p></td></tr><tr><td><p>Viação Cidade Sorriso LTDA</p></td><td><p>Aquisição de 57 ônibus</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 28.804.760,00</p></td><td><p>Curitiba-PR</p></td><td><p>59000.025496/2019-95</p></td></tr></table>
+| PROPONENTE | OBJETO | AGENTE FINANCEIRO | VALOR DE FINANCIAMENTO R$ | MUNICÍPIOS BENEFICIADOS | Processo SEI |
+| --- | --- | --- | --- | --- | --- |
+| Viação Cidade Sorriso LTDA | Aquisição de 57 ônibus | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 28.804.760,00 | Curitiba-PR | 59000.025496/2019-95 |

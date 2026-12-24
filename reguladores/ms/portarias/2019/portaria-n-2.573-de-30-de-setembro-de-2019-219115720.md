@@ -49,4 +49,10 @@ JOÃO GABBARDO DOS REIS
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Descrição</p></td><td><p>CNES</p></td><td><p>Portaria de Habilitação em custeio</p></td><td><p>Gestão</p></td><td><p>Valor mensal custeio da habilitação repassado</p></td><td><p>Valor anual de custeio da habilitação a ser suspenso</p></td><td><p>Período referenciado de devolução</p></td></tr><tr><td><p>MA</p></td><td><p>Pinheiro</p></td><td><p>210860</p></td><td><p>CRU</p></td><td><p>7014686</p></td><td><p>Portaria nº 814, de 25 de abril de 2012</p></td><td><p>Municipal</p></td><td><p>R$ 54.600,00</p></td><td><p>R$ 655.200,00</p></td><td><p>de janeiro de 2019 até a data da publicação da Portaria</p></td></tr><tr><td><p>MA</p></td><td><p>Pinheiro</p></td><td><p>210860</p></td><td><p>USA</p></td><td><p>7014678</p></td><td></td><td><p>Municipal</p></td><td><p>R$ 50.050,00</p></td><td><p>R$ 600.600,00</p></td><td></td></tr><tr><td><p>MA</p></td><td><p>Pinheiro</p></td><td><p>210860</p></td><td><p>USB</p></td><td><p>7014651</p></td><td></td><td><p>Municipal</p></td><td><p>R$ 17.062,50</p></td><td><p>R$ 204.750,00</p></td><td></td></tr><tr><td><p>MA</p></td><td><p>Pinheiro</p></td><td><p>210860</p></td><td><p>USB</p></td><td><p>7014643</p></td><td></td><td><p>Municipal</p></td><td><p>R$ 17.062,50</p></td><td><p>R$ 204.750,00</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 138.775,00</p></td><td><p>R$ 1.665.300,00</p></td><td></td></tr></table>
+| UF | Município | IBGE | Descrição | CNES | Portaria de Habilitação em custeio | Gestão | Valor mensal custeio da habilitação repassado | Valor anual de custeio da habilitação a ser suspenso | Período referenciado de devolução |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MA | Pinheiro | 210860 | CRU | 7014686 | Portaria nº 814, de 25 de abril de 2012 | Municipal | R$ 54.600,00 | R$ 655.200,00 | de janeiro de 2019 até a data da publicação da Portaria |
+| MA | Pinheiro | 210860 | USA | 7014678 |  | Municipal | R$ 50.050,00 | R$ 600.600,00 |  |
+| MA | Pinheiro | 210860 | USB | 7014651 |  | Municipal | R$ 17.062,50 | R$ 204.750,00 |  |
+| MA | Pinheiro | 210860 | USB | 7014643 |  | Municipal | R$ 17.062,50 | R$ 204.750,00 |  |
+| TOTAL | R$ 138.775,00 | R$ 1.665.300,00 |  |  |  |  |  |  |  |

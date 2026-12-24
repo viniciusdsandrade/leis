@@ -33,4 +33,9 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="6"> 			<p>São Paulo</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>Projeto Candidato</p> 			</td> 			<td> 			<p>Fornecedor</p> 			</td> 			<td> 			<p>Cidade/ Estado</p> 			</td> 			<td> 			<p>Valor do Contrato</p> 			</td> 			<td> 			<p>Valor do Contrato</p>  			<p>(1EUR = 2,98543 BRL)</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>E-7</p> 			</td> 			<td> 			<p>Cabos Elétricos</p> 			</td> 			<td> 			<p>TRAMAR Industrial Ltda.</p>  			<p>CNPJ: 47.454.467/0001-75</p>  			<p>IE: 233.004.327.110</p>  			<p>Endereço: Rod SP 312 KM 79 -Barrinha</p>  			<p>CEP: 13.315-000</p> 			</td> 			<td> 			<p>Cabreúva - SP</p> 			</td> 			<td> 			<p>1.933.260,80 €</p> 			</td> 			<td rowspan="2"> 			<p>R$ 5.761.117,18</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="6">São Paulo</td></tr>
+<tr><td colspan="2">Projeto Candidato</td><td>Fornecedor</td><td>Cidade/ Estado</td><td>Valor do Contrato</td><td>Valor do Contrato<br>(1EUR = 2,98543 BRL)</td></tr>
+<tr><td rowspan="2">E-7</td><td>Cabos Elétricos</td><td>TRAMAR Industrial Ltda.<br>CNPJ: 47.454.467/0001-75<br>IE: 233.004.327.110<br>Endereço: Rod SP 312 KM 79 -Barrinha<br>CEP: 13.315-000</td><td>Cabreúva - SP</td><td>1.933.260,80 €</td><td rowspan="2">R$ 5.761.117,18</td></tr>
+</table>

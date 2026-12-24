@@ -37,7 +37,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica alterado o número de leitos da Unidade de Tratamento Intensivo Adulto, Tipo II, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 23.808</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 2436469</p></td><td><p>Hospital Municipal São José - Joinville/SC</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.01 Adulto</p></td><td><p></p></td><td><p>14</p></td></tr></table>
+| Proposta SAIPS: 23.808 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 2436469 | Hospital Municipal São José - Joinville/SC |  |
+| Leito: 26.01 Adulto |  | 14 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título X, terão suspensos os efeitos de seu cadastramento.
 

@@ -86,4 +86,8 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou pe
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td rowspan="2"> <p>CÓDIGO NCM/SH</p> </td> <td rowspan="2"> <p>DESCRIÇÃO</p> </td> <td></td> </tr><tr><td></td> </tr><tr><td> <p>9503.00</p> </td> <td> <p>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</p> </td> <td></td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">CÓDIGO NCM/SH</td><td rowspan="2">DESCRIÇÃO</td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>9503.00</td><td>Triciclos, patinetes, carros de pedais e outros brinquedos semelhantes de rodas; carrinhos para bonecos; bonecos; outros brinquedos; modelos reduzidos e modelos semelhantes para divertimento, mesmo animados; quebra-cabeças (“puzzles”) de qualquer tipo</td><td></td></tr>
+</table>

@@ -23,9 +23,17 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Clareza Administração e Participações Ltda.</p><p>CNPJ nº 24.889.751/0001-79</p></td>      <td rowspan="1" colspan="1"><p>6.666</p></td>      <td rowspan="1" colspan="1"><p>6.666,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luma Roca Administração e Participações Ltda.</p><p>CNPJ nº 43.467.517/0001-06</p></td>      <td rowspan="1" colspan="1"><p>6.667</p></td>      <td rowspan="1" colspan="1"><p>6.667,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N.B. Souza Administração e Participações Ltda.</p><p>CNPJ nº 44.541.146/0001-10</p></td>      <td rowspan="1" colspan="1"><p>6.667</p></td>      <td rowspan="1" colspan="1"><p>6.667,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>20.000</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Clareza Administração e Participações Ltda.<br>CNPJ nº 24.889.751/0001-79 | 6.666 | 6.666,00 |
+| Luma Roca Administração e Participações Ltda.<br>CNPJ nº 43.467.517/0001-06 | 6.667 | 6.667,00 |
+| N.B. Souza Administração e Participações Ltda.<br>CNPJ nº 44.541.146/0001-10 | 6.667 | 6.667,00 |
+| TOTAL | 20.000 | 20.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniela Busato de Souza Fonseca</p></td>      <td rowspan="1" colspan="1"><p>Administradora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Narbal Busato de Souza</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Daniela Busato de Souza Fonseca | Administradora |
+| Narbal Busato de Souza | Administrador |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

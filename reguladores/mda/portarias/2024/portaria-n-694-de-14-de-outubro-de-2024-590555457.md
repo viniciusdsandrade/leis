@@ -27,7 +27,10 @@ O PRESIDENTE SUBSTITUTO DO INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRI
 
 **Art. 3º** Alterar a denominação e a categoria do Cargo Comissionado Executivo - CCE e Função Comissionada Executiva - FCE, na forma disposta a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Realocação DE</p></td>      <td rowspan="1" colspan="1"><p>PARA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A)</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10 - Coordenador</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.10 - Assessor Técnico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B)</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.10 - Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>FCE 1.10 - Coordenador</p></td>     </tr>    </tbody>   </table>
+|  | Realocação DE | PARA |
+| --- | --- | --- |
+| A) | FCE 1.10 - Coordenador | CCE 2.10 - Assessor Técnico |
+| B) | CCE 2.10 - Assessor Técnico | FCE 1.10 - Coordenador |
 
 **Art. 4º** A realocação e as alterações decorrentes desta Portaria será refletida nas futuras propostas de alteração do decreto de aprovação de Estrutura Regimental do Instituto Nacional de Colonização e Reforma Agrária - INCRA, que venham a ser encaminhadas à Presidência da República.
 

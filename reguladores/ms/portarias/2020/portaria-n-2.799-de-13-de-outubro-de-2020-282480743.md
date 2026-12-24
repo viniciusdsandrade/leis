@@ -55,4 +55,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº DE CAMAS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292740</p></td>      <td rowspan="1" colspan="1"><p>SALVADOR</p></td>      <td rowspan="1" colspan="1"><p>MATERNIDADE CLIMÉRIO DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>0004731</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA - CGBP</p></td>      <td rowspan="1" colspan="1"><p>R$ 240.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE CAMAS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | 292740 | SALVADOR | MATERNIDADE CLIMÉRIO DE OLIVEIRA | 0004731 | ESTADUAL | 10 | 14.15 - CASA DA GESTANTE, BEBÊ E PUÉRPERA - CGBP | R$ 240.000,00 |

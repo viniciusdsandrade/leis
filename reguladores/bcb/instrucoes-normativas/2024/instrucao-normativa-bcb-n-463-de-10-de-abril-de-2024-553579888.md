@@ -43,7 +43,10 @@ Manual de Experiência do Cliente no Open Finance Versão 6.0
 
 Sumário de alterações
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Versão</p></td>      <td rowspan="1" colspan="1"><p>Descrição das alterações</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10/4/2024</p></td>      <td rowspan="1" colspan="1"><p>6.0</p></td>      <td rowspan="1" colspan="1"><p>Alterações na subseção 4.1.1 referentes ao comportamento na instituição transmissora quando do compartilhamento de agrupamento de dados e às instituições que devem implementar o redirecionamento sem a passagem por navegadores.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Alterações na subseção 4.1.2 referentes à inclusão de disposições sobre pagamentos sucessivos e às instituições que devem implementar o redirecionamento sem a passagem por navegadores.</p></td>     </tr>    </tbody>   </table>
+| Data | Versão | Descrição das alterações |
+| --- | --- | --- |
+| 10/4/2024 | 6.0 | Alterações na subseção 4.1.1 referentes ao comportamento na instituição transmissora quando do compartilhamento de agrupamento de dados e às instituições que devem implementar o redirecionamento sem a passagem por navegadores. |
+|  |  | Alterações na subseção 4.1.2 referentes à inclusão de disposições sobre pagamentos sucessivos e às instituições que devem implementar o redirecionamento sem a passagem por navegadores. |
 
 Termos de Uso
 

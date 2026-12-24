@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2880/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2880/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2880"
-sha256_texto: "9e07bbe2f7b5f4557d83bfccd5cf18fdf74553e6aac822cc98870ec6b7a34349"
+sha256_texto: "be4070e0871b7231a669b9afbd77af40f8604f1433a9147d6a58c89166171fd6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 153, de 21 de outubro de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 25 e 26 de outubro 
 
 DIA CR$ 25/10/93 95,01 26/10/93 96,46
 
-<table>    <tbody>      <tr>        <td>          <div>                             DIA                    CR$                 25/10/93                95,01                 26/10/93                96,46          </div>        </td>      </tr>    </tbody>  </table>
+DIA CR$ 25/10/93 95,01 26/10/93 96,46
 
 OSIRIS DE AZEVEDO LOPES FILHO

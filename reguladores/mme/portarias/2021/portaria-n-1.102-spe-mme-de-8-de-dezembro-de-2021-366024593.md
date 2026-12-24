@@ -39,4 +39,6 @@ PAULO CESAR MAGALHÃES DOMINGUES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código Único do Empreendimento de Geração (CEG)</p></td>      <td rowspan="1" colspan="1"><p>Usina</p></td>      <td rowspan="1" colspan="1"><p>Rio</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TEIF (%)</p></td>      <td rowspan="1" colspan="1"><p>IP (%)</p></td>      <td rowspan="1" colspan="1"><p>Potência Instalada (MW)</p></td>      <td rowspan="1" colspan="1"><p>Garantia Física de Energia (MWmed)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEG UHE.PH.MG.001194-0.01</p></td>      <td rowspan="1" colspan="1"><p>Itumbiara</p></td>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>MG/GO</p></td>      <td rowspan="1" colspan="1"><p>1,735</p></td>      <td rowspan="1" colspan="1"><p>5,073</p></td>      <td rowspan="1" colspan="1"><p>2.082,0</p></td>      <td rowspan="1" colspan="1"><p>948,9</p></td>     </tr>    </tbody>   </table>
+| Código Único do Empreendimento de Geração (CEG) | Usina | Rio | UF | TEIF (%) | IP (%) | Potência Instalada (MW) | Garantia Física de Energia (MWmed) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CEG UHE.PH.MG.001194-0.01 | Itumbiara | Paraíba | MG/GO | 1,735 | 5,073 | 2.082,0 | 948,9 |

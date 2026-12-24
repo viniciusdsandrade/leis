@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69182/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69182/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69182"
-sha256_texto: "4cea2130babf5ce517b63f3ee1347ae341137e1da774b5d9804e23db5a9dee2a"
+sha256_texto: "8298cd6b7d3e5b64e99fe97928dba730520998003cbd9df5c05202d2f3f212e9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Codac nº 34, de 5 de novembro de 2015
@@ -35,4 +35,12 @@ ANEXO ÚNICO
 
 Novo segmento
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Item  			  			</p>  		</td>  		<td>  			<p>Código  			de Receita (Fora de Uso)</p>  		</td>  		<td>  			<p>Especificação  			da Receita</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>1</p>  		</td>  		<td>  			<p>5869</p>  		</td>  		<td>  			<p>CPMF  			- Lançamento Débito em Conta</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>2</p>  		</td>  		<td>  			<p>5871</p>  		</td>  		<td>  			<p>CPMF  			- Operação de Liquidação/Pagamento  			Valores não Creditados em Conta do Beneficiário</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>3</p>  		</td>  		<td>  			<p>5884</p>  		</td>  		<td>  			<p>CPMF  			- Instituição Financeira como Contribuinte</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4</p>  		</td>  		<td>  			<p>6420</p>  		</td>  		<td>  			<p> Multa  			Isolada - CPMF (art. 43 L.9430)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>5</p>  		</td>  		<td>  			<p>7213</p>  		</td>  		<td>  			<p> CPMF  			- Lançamento de Ofício</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>6</p>  		</td>  		<td>  			<p>7512</p>  		</td>  		<td>  			<p> CPMF  			- Depósito Judicial</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>7</p>  		</td>  		<td>  			<p>7662</p>  		</td>  		<td>  			<p>CPMF  			- Depósito Administrativo</p>  		</td>  	</tr>  </table>
+| Item | Código de Receita (Fora de Uso) | Especificação da Receita |
+| --- | --- | --- |
+| 1 | 5869 | CPMF - Lançamento Débito em Conta |
+| 2 | 5871 | CPMF - Operação de Liquidação/Pagamento Valores não Creditados em Conta do Beneficiário |
+| 3 | 5884 | CPMF - Instituição Financeira como Contribuinte |
+| 4 | 6420 | Multa Isolada - CPMF (art. 43 L.9430) |
+| 5 | 7213 | CPMF - Lançamento de Ofício |
+| 6 | 7512 | CPMF - Depósito Judicial |
+| 7 | 7662 | CPMF - Depósito Administrativo |

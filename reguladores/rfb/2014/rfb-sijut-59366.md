@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59366/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59366/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59366"
-sha256_texto: "6242f8727ffbe898abbf946a24c6120528092e31488a17fd2aece39f9998dac6"
+sha256_texto: "2fb8785bf75aed6579a98b04384cc24e8d49692954a8fc3d22866a5f0b84be40"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 318, de 15 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALIZAÇÃO 
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VIA  			AMÉRICA TRADING IMPORTAÇÃO E EXPORTAÇÃO  			LTDA - ME</p>  		</td>  		<td>  			<p>49.794.613/0001-37</p>  		</td>  		<td>  			<p>19515.720524/2014-52</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| VIA AMÉRICA TRADING IMPORTAÇÃO E EXPORTAÇÃO LTDA - ME | 49.794.613/0001-37 | 19515.720524/2014-52 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 48, de 6 de outubro de 2014, publicado no DOU nº 195, de 9 de outubro de 2014, pág. 101, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

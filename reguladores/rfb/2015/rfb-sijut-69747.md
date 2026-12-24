@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69747/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69747/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69747"
-sha256_texto: "95588df38b2026f34e9072abd2756a37d063e8dd63fe9ea228773d2a038fe594"
+sha256_texto: "c5d2d50be57a0016b8b7b0dce718da414cfe76d6b97dbf691a26a376a3e2873d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 212, de 20 de novembro de 2015
@@ -29,7 +29,11 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 39,
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Descrição  				do Produto</p>  			</td>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Classificação  				Fiscal</p>  			</td>  			<td>  				<p>Tipo  				do Recipiente</p>  			</td>  			<td>  				<p>Capacidade  				do Recipiente</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Brandy</p>  			</td>  			<td>  				<p>Valdemiz</p>  			</td>  			<td>  				<p>2208.20.00</p>  			</td>  			<td>  				<p>não  				retornável</p>  			</td>  			<td>  				<p>750  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Graspa  				- Invecchiata</p>  			</td>  			<td>  				<p>Valdemiz</p>  			</td>  			<td>  				<p>2208.20.00</p>  			</td>  			<td>  				<p>não  				retornável</p>  			</td>  			<td>  				<p>500  				ml</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Graspa</p>  			</td>  			<td>  				<p>Valdemiz</p>  			</td>  			<td>  				<p>2208.20.00</p>  			</td>  			<td>  				<p>não  				retornável</p>  			</td>  			<td>  				<p>500  				ml</p>  			</td>  		</tr>  	</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Brandy | Valdemiz | 2208.20.00 | não retornável | 750 ml |
+| Graspa - Invecchiata | Valdemiz | 2208.20.00 | não retornável | 500 ml |
+| Graspa | Valdemiz | 2208.20.00 | não retornável | 500 ml |
 
 ”
 

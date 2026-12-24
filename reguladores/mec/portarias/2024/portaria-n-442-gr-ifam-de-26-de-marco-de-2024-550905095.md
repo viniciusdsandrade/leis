@@ -21,7 +21,9 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** CRIAR, na Estrutura Organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Parintins, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIG<strong>O</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação do Curso de Graduação Bacharelado em Engenharia de Software - CCGBES</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa, Extensão e Pós-Graduação - DEPEP</p></td>      <td rowspan="1" colspan="1"><p>FCC</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIG**O** |
+| --- | --- | --- |
+| Coordenação do Curso de Graduação Bacharelado em Engenharia de Software - CCGBES | Departamento de Ensino, Pesquisa, Extensão e Pós-Graduação - DEPEP | FCC |
 
 **Art. 2º** Esta Portaria entra em vigor, retroativamente, a partir de 09/02/2024.
 

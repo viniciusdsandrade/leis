@@ -25,7 +25,13 @@ O CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS, no uso de suas atribuiçõ
 
 **Art. 2º** Fica alterado o Anexo I da Resolução CRCMG n.º 370/2015, sendo incluída a Delegacia Seccional do CRCMG em São Sebastião do Paraíso, com as seguintes cidades circunscritas:
 
-<table><tr></tr><tr><td><p>CIDADE</p></td><td><p>DELEGACIA</p></td></tr><tr><td><p>ITAMOGI</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td></tr><tr><td><p>MONTE SANTO DE MINAS</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td></tr><tr><td><p>JACUÍ</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td></tr><tr><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td></tr><tr><td><p>SÃO TOMÁS DE AQUINO</p></td><td><p>SÃO SEBASTIÃO DO PARAÍSO</p></td></tr></table>
+| CIDADE | DELEGACIA |
+| --- | --- |
+| ITAMOGI | SÃO SEBASTIÃO DO PARAÍSO |
+| MONTE SANTO DE MINAS | SÃO SEBASTIÃO DO PARAÍSO |
+| JACUÍ | SÃO SEBASTIÃO DO PARAÍSO |
+| SÃO SEBASTIÃO DO PARAÍSO | SÃO SEBASTIÃO DO PARAÍSO |
+| SÃO TOMÁS DE AQUINO | SÃO SEBASTIÃO DO PARAÍSO |
 
 **Art. 3º** Esta resolução entra em vigor a partir da data da sua publicação, revogando-se as disposições em contrário.
 

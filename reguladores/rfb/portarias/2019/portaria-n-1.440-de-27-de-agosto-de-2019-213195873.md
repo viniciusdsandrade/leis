@@ -49,4 +49,10 @@ ANEXO ÚNICO
 
 AGÊNCIAS DA SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL COM ATIVIDADES SUSPENSAS A PARTIR DE 2 DE SETEMBRO DE 2019
 
-<table><tr></tr><tr><td></td><td><p>Região Fiscal</p></td><td><p>Unidade</p></td><td><p>Sigla</p></td><td><p>UF</p></td></tr><tr><td><p>1</p></td><td><p>1ª</p></td><td><p>ARF - Luziânia</p></td><td><p>ARF/LUZ</p></td><td><p>GO</p></td></tr><tr><td><p>2</p></td><td><p>5ª</p></td><td><p>ARF - Macaúbas</p></td><td><p>ARF/MUS</p></td><td><p>BA</p></td></tr><tr><td><p>3</p></td><td><p>5ª</p></td><td><p>ARF - Santa Maria da Vitória</p></td><td><p>ARF/SMV</p></td><td><p>BA</p></td></tr><tr><td><p>4</p></td><td><p>5ª</p></td><td><p>ARF - Valença</p></td><td><p>ARF/VAL</p></td><td><p>BA</p></td></tr><tr><td><p>5</p></td><td><p>10ª</p></td><td><p>ARF - São Lourenço do Sul</p></td><td><p>ARF/SLR</p></td><td><p>RS</p></td></tr></table>
+|  | Região Fiscal | Unidade | Sigla | UF |
+| --- | --- | --- | --- | --- |
+| 1 | 1ª | ARF - Luziânia | ARF/LUZ | GO |
+| 2 | 5ª | ARF - Macaúbas | ARF/MUS | BA |
+| 3 | 5ª | ARF - Santa Maria da Vitória | ARF/SMV | BA |
+| 4 | 5ª | ARF - Valença | ARF/VAL | BA |
+| 5 | 10ª | ARF - São Lourenço do Sul | ARF/SLR | RS |

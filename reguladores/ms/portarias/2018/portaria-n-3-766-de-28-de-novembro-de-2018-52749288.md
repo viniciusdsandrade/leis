@@ -29,4 +29,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PE</p></td><td><p>MORENO</p></td><td><p>FUNDO MUNICIPAL DE SAÚDE</p></td><td><p>08560938000118004</p></td><td><p>30530012</p></td><td><p>246.000,00</p></td><td><p>246.000,00</p></td><td><p>10301201585810026</p></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | MORENO | FUNDO MUNICIPAL DE SAÚDE | 08560938000118004 | 30530012 | 246.000,00 | 246.000,00 | 10301201585810026 |

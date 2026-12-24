@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53457/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53457/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53457"
-sha256_texto: "5904ca719c3016117a8a768657a06f235b54f067f7fcb7aa05e680f21fefaaca"
+sha256_texto: "368f8c502e206a9c0807bfd00a461054032731ba4ab80fbc8563fb13c3b64777"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 29, de 20 de junho de 2014
@@ -29,6 +29,25 @@ O Auditor Fiscal da Receita Federal do Brasil Raimundo Brasileiro Filho, matríc
 
 **Art. 3º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			ADOÇADA BRASIL TROPICAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			ADOÇADA MARCA BRASIL TROPICAL</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			ADOÇADA MARCA 66</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CACHAÇA  			ADOÇADA MARCA 66</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRASIL  			TROPICAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRASIL  			TROPICAL</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRASIL  			TROPICAL</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MONTE  			ALEGRE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANGRIA  			MONTE ALEGRE</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SANGRIA  			MONTE ALEGRE</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>STEFANOFF</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.60.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANTINA  			BRASIL TROPICAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANTINA  			BRASIL TROPICAL</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANTINA  			BRASIL TROPICAL</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANTINA  			BRASIL TROPICAL</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>STEFANOFF</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BRASIL  			TROPICAL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BEBIDA  			ALCOOLICA MISTA DE VODKA COM AROMA DE LIMA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90  			Ex 01</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- |
+| CACHAÇA ADOÇADA BRASIL TROPICAL | De 671ml até 1000ml | 2208.40.00 | H |
+| CACHAÇA ADOÇADA MARCA BRASIL TROPICAL | De 376ml até 670ml | 2208.40.00 | D |
+| CACHAÇA ADOÇADA MARCA 66 | De 671ml até 1000ml | 2208.40.00 | H |
+| CACHAÇA ADOÇADA MARCA 66 | De 376ml até 670ml | 2208.40.00 | D |
+| BRASIL TROPICAL | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| BRASIL TROPICAL | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| BRASIL TROPICAL | De 376ml até 670ml | 2206.00.90 | C |
+| MONTE ALEGRE | De 671ml até 1000ml | 2206.00.90 | D |
+| SANGRIA MONTE ALEGRE | Acima de 1000ml | 2206.00.90 | D |
+| SANGRIA MONTE ALEGRE | Acima de 1000ml | 2206.00.90 | D |
+| STEFANOFF | De 671ml até 1000ml | 2208.60.00 | L |
+| CANTINA BRASIL TROPICAL | De 671ml até 1000ml | 2206.00.90 | D |
+| CANTINA BRASIL TROPICAL | Acima de 1000ml | 2206.00.90 | D |
+| CANTINA BRASIL TROPICAL | Acima de 1000ml | 2206.00.90 | D |
+| CANTINA BRASIL TROPICAL | Acima de 1000ml | 2206.00.90 | D |
+| STEFANOFF | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
+| BRASIL TROPICAL | De 671ml até 1000ml | 2206.00.90 | D |
+| BEBIDA ALCOOLICA MISTA DE VODKA COM AROMA DE LIMA | De 671ml até 1000ml | 2206.00.90 Ex 01 | H |
 
 RAIMUNDO BRASILEIRO FILHO

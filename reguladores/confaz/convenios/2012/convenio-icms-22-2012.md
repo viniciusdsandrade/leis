@@ -31,7 +31,12 @@ C O N V Ê N I O
 
 **Cláusula primeira** O Anexo Único do Convênio ICMS 162/94 , de 7 de novembro de 1994, fica acrescentado dos itens 70 a 73 com a seguinte redação:
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>MEDICAMENTO</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>Bevacizumabe</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>Capecitabina</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>Tratuzumabe</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>Azacitidina</p> </td> </tr></tbody></table>
+| ITEM | MEDICAMENTO |
+| --- | --- |
+| 70 | Bevacizumabe |
+| 71 | Capecitabina |
+| 72 | Tratuzumabe |
+| 73 | Azacitidina |
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.
 

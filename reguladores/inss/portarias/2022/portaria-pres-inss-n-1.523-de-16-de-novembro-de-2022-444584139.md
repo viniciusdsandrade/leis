@@ -159,30 +159,83 @@ CONSIDERA-SE FAMILIAR POR CONSANGUINIDADE E AFINIDADE EM 1° 2° E 3° GRAU, EM 
 
 FAMÍLIA EM LINHA RETA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1°</p></td>      <td rowspan="1" colspan="1"><p>Pai/Mãe, Filho/Filha do agente público</p></td>      <td rowspan="1" colspan="1"><p>Sogro/Sogra, Genro/Nora, madrasta/padrasto, enteado/enteada do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>Avô/Avó, neto/neta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Avô/Avó, neto/neta do cônjuge ou companheira do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/Bisavó, bisneto/bisneta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/Bisavó, bisneto/bisneta do cônjuge ou companheiro agente público</p></td>     </tr>    </tbody>   </table>
+| GRAU | CONSANGUINIDADE | AFINIDADE (vínculos atuais) |
+| --- | --- | --- |
+| 1° | Pai/Mãe, Filho/Filha do agente público | Sogro/Sogra, Genro/Nora, madrasta/padrasto, enteado/enteada do agente público |
+| 2° | Avô/Avó, neto/neta do agente público | Avô/Avó, neto/neta do cônjuge ou companheira do agente público |
+| 3° | Bisavô/Bisavó, bisneto/bisneta do agente público | Bisavô/Bisavó, bisneto/bisneta do cônjuge ou companheiro agente público |
 
 CONSIDERA-SE FAMILIAR POR CONSANGUINIDADE E AFINIDADE EM 1° 2° E 3° GRAU, EM LINHA COLATERAL, OS DELIMITADOS NO QUADRO ABAIXO:
 
 FAMÍLIA EM LINHA COLATERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE (vínculos atuais)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1°</p></td>      <td rowspan="1" colspan="1"><p>NÃO HÁ CONSANGUINIDADE DE 1º GRAU EM LINHA COLATERAL</p></td>      <td rowspan="1" colspan="1"><p>NÃO HÁ CONSANGUINIDADE DE 1º GRAU EM LINHA COLATERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2°</p></td>      <td rowspan="1" colspan="1"><p>Irmão/irmã do agente público.</p></td>      <td rowspan="1" colspan="1"><p>Cunhado/cunhada do agente público.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do agente público.</p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público.</p></td>     </tr>    </tbody>   </table>
+| GRAU | CONSANGUINIDADE | AFINIDADE (vínculos atuais) |
+| --- | --- | --- |
+| 1° | NÃO HÁ CONSANGUINIDADE DE 1º GRAU EM LINHA COLATERAL | NÃO HÁ CONSANGUINIDADE DE 1º GRAU EM LINHA COLATERAL |
+| 2° | Irmão/irmã do agente público. | Cunhado/cunhada do agente público. |
+| 3° | Tio/tia, sobrinho/sobrinha do agente público. | Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público. |
 
 ## ANEXO II — PORTARIA PRES/INSS Nº 1.523, DE 16 DE NOVEMBRO DE 2022
 
 DECLARAÇÃO RELATIVA DE EXISTÊNCIA OU NÃO DE VÍNCULO FAMILIAR OU DE PARENTESCO QUE IMPORTE PRÁTICA VEDADA DE NEPOTISMO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Informação referente à condição da relação a ser constituída com o INSS e o momento de sua efetivação:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - ( ) da pessoa a ser nomeada ou designada para cargo/função de confiança, em conjunto com informações relacionadas pelo Decreto nº 9.727, de 15 de março de 2019, antes da publicação de portaria de nomeação/designação;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - ( ) do terceirizado admitido em empresa que preste serviços ao INSS, antes de sua alocação em posto de serviço;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - ( ) do representante legal de pessoa jurídica, antes de sua contratação pelo INSS no caso de contratação direta ou de adesão à ata de registro de preços;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - ( ) do estagiário, antes da celebração do termo de compromisso do estágio;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - ( ) do representante legal de pessoa jurídica participante de licitação promovida pelo INSS</p></td>     </tr>    </tbody>   </table>
+Informação referente à condição da relação a ser constituída com o INSS e o momento de sua efetivação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados da Pessoais:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p></td>      <td rowspan="1" colspan="1"><p>CPF nº:</p></td>     </tr>    </tbody>   </table>
+I - ( ) da pessoa a ser nomeada ou designada para cargo/função de confiança, em conjunto com informações relacionadas pelo Decreto nº 9.727, de 15 de março de 2019, antes da publicação de portaria de nomeação/designação;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tratando-se de nomeação ou designação para cargo/função de confiança:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/função:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Código:</p></td>     </tr>    </tbody>   </table>
+II - ( ) do terceirizado admitido em empresa que preste serviços ao INSS, antes de sua alocação em posto de serviço;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Declaração:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>a) ( ) não mantém vínculo matrimonial, de companheirismo ou de parentesco consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau*, com ocupantes de cargos em comissão ou funções de confiança no âmbito do INSS.</p><p></p><p>b) ( ) mantém vínculo matrimonial, de companheirismo ou de parentesco consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau*, com ocupantes de cargos em comissão ou funções de confiança no âmbito do INSS. Nesta hipótese indique:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo/Função:</p></td>      <td rowspan="1" colspan="1"><p>Código:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Grau de Parentesco:</p></td>     </tr>    </tbody>   </table>
+III - ( ) do representante legal de pessoa jurídica, antes de sua contratação pelo INSS no caso de contratação direta ou de adesão à ata de registro de preços;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Graus de Parentesco para fins de nepotismo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PARENTES EM LINHA RETA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Pai/mãe, filho/filha do agente público</p></td>      <td rowspan="1" colspan="1"><p>Sogro/sogra, genro/nora, padrasto/madrasta, enteado/enteada do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Avô/avó e neto/neta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Avô/avó e neto/neta do cônjuge ou companheiro do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisavó, bisneto/bisneta do agente público</p></td>      <td rowspan="1" colspan="1"><p>Bisavô/bisavó, bisneto/bisneta do cônjuge ou companheiro do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>PARENTES EM LINHA COLATERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GRAU</p></td>      <td rowspan="1" colspan="1"><p>CONSANGUINIDADE</p></td>      <td rowspan="1" colspan="1"><p>AFINIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>------</p></td>      <td rowspan="1" colspan="1"><p>-----</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Irmão/irmã do agente público</p></td>      <td rowspan="1" colspan="1"><p>Cunhado/cunhada do agente público</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do agente público</p></td>      <td rowspan="1" colspan="1"><p>Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público</p></td>     </tr>    </tbody>   </table>
+IV - ( ) do estagiário, antes da celebração do termo de compromisso do estágio;
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Declaração relativa à veracidade das informações:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>As informações ora prestadas são verdadeiras, sob pena de responsabilidade administrativa, civil e penal, conforme art. 299 do Código Penal Brasileiro (falsidade ideológica).</p></td>     </tr>    </tbody>   </table>
+V - ( ) do representante legal de pessoa jurídica participante de licitação promovida pelo INSS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data</p></td>      <td rowspan="1" colspan="1"><p>Assinatura</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dados da Pessoais:</td></tr>
+<tr><td>Nome:</td><td>CPF nº:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p></p><p>Recebimento pela Unidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local e data</p></td>      <td rowspan="1" colspan="1"><p>Assinatura/Matrícula Servidor da Unidade</p></td>     </tr>    </tbody>   </table>
+Tratando-se de nomeação ou designação para cargo/função de confiança:
+
+Cargo/função:
+
+Código:
+
+<table>
+<tr></tr>
+<tr><td colspan="2">Declaração:</td></tr>
+<tr><td colspan="2">a) ( ) não mantém vínculo matrimonial, de companheirismo ou de parentesco consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau*, com ocupantes de cargos em comissão ou funções de confiança no âmbito do INSS.<br>b) ( ) mantém vínculo matrimonial, de companheirismo ou de parentesco consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau*, com ocupantes de cargos em comissão ou funções de confiança no âmbito do INSS. Nesta hipótese indique:</td></tr>
+<tr><td colspan="2">Nome:</td></tr>
+<tr><td>Cargo/Função:</td><td>Código:</td></tr>
+<tr><td colspan="2">Grau de Parentesco:</td></tr>
+</table>
+
+<table>
+<tr></tr>
+<tr><td colspan="3">Graus de Parentesco para fins de nepotismo:</td></tr>
+<tr><td colspan="3">PARENTES EM LINHA RETA</td></tr>
+<tr><td>GRAU</td><td>CONSANGUINIDADE</td><td>AFINIDADE</td></tr>
+<tr><td>1º</td><td>Pai/mãe, filho/filha do agente público</td><td>Sogro/sogra, genro/nora, padrasto/madrasta, enteado/enteada do agente público</td></tr>
+<tr><td>2º</td><td>Avô/avó e neto/neta do agente público</td><td>Avô/avó e neto/neta do cônjuge ou companheiro do agente público</td></tr>
+<tr><td>3º</td><td>Bisavô/bisavó, bisneto/bisneta do agente público</td><td>Bisavô/bisavó, bisneto/bisneta do cônjuge ou companheiro do agente público</td></tr>
+<tr><td colspan="3">PARENTES EM LINHA COLATERAL</td></tr>
+<tr><td>GRAU</td><td>CONSANGUINIDADE</td><td>AFINIDADE</td></tr>
+<tr><td>1º</td><td>------</td><td>-----</td></tr>
+<tr><td>2º</td><td>Irmão/irmã do agente público</td><td>Cunhado/cunhada do agente público</td></tr>
+<tr><td>3º</td><td>Tio/tia, sobrinho/sobrinha do agente público</td><td>Tio/tia, sobrinho/sobrinha do cônjuge ou companheiro do agente público</td></tr>
+</table>
+
+Declaração relativa à veracidade das informações:
+
+As informações ora prestadas são verdadeiras, sob pena de responsabilidade administrativa, civil e penal, conforme art. 299 do Código Penal Brasileiro (falsidade ideológica).
+
+| Local e data | Assinatura |
+| --- | --- |
+
+<table>
+<tr></tr>
+<tr><td colspan="2">Recebimento pela Unidade:</td></tr>
+<tr><td>Local e data</td><td>Assinatura/Matrícula Servidor da Unidade</td></tr>
+</table>

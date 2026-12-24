@@ -141,7 +141,30 @@ XIII - demais seguros de pessoas estruturados nos regimes financeiros de capital
 
 I - para os riscos assumidos no Brasil, as classes de negócio serão definidas de acordo com os grupos de ramos a que pertencem, conforme o quadro:
 
-<table><tr></tr><tr><td><p>Grupo de Ramos</p></td><td><p>Classe de Negócios</p></td></tr><tr><td><p>01</p></td><td><p>4</p></td></tr><tr><td><p>02</p></td><td><p>5</p></td></tr><tr><td><p>03</p></td><td><p>6</p></td></tr><tr><td><p>04 (run off)</p></td><td><p>7</p></td></tr><tr><td><p>05</p></td><td><p>8</p></td></tr><tr><td><p>06</p></td><td><p>9</p></td></tr><tr><td><p>07</p></td><td><p>11</p></td></tr><tr><td><p>08 (run off)</p></td><td><p>12</p></td></tr><tr><td><p>09</p></td><td><p>13</p></td></tr><tr><td><p>10</p></td><td><p>15</p></td></tr><tr><td><p>11</p></td><td><p>16</p></td></tr><tr><td><p>12</p></td><td><p>17</p></td></tr><tr><td><p>13</p></td><td><p>14</p></td></tr><tr><td><p>14</p></td><td><p>7</p></td></tr><tr><td><p>15</p></td><td><p>7</p></td></tr><tr><td><p>16</p></td><td><p>17</p></td></tr><tr><td><p>17</p></td><td><p>5</p></td></tr><tr><td><p>18</p></td><td><p>5</p></td></tr><tr><td><p>19</p></td><td><p>17</p></td></tr><tr><td><p>20</p></td><td><p>17</p></td></tr><tr><td><p>21</p></td><td><p>17</p></td></tr><tr><td><p>22</p></td><td><p>14</p></td></tr></table>
+| Grupo de Ramos | Classe de Negócios |
+| --- | --- |
+| 01 | 4 |
+| 02 | 5 |
+| 03 | 6 |
+| 04 (run off) | 7 |
+| 05 | 8 |
+| 06 | 9 |
+| 07 | 11 |
+| 08 (run off) | 12 |
+| 09 | 13 |
+| 10 | 15 |
+| 11 | 16 |
+| 12 | 17 |
+| 13 | 14 |
+| 14 | 7 |
+| 15 | 7 |
+| 16 | 17 |
+| 17 | 5 |
+| 18 | 5 |
+| 19 | 17 |
+| 20 | 17 |
+| 21 | 17 |
+| 22 | 14 |
 
 " (NR)
 
@@ -309,7 +332,127 @@ Tabela 3
 
 Classes de Negócio
 
-<table><tr></tr><tr><td><p>Classe de Negócio (k)</p></td><td><p>Nome da Classe de Negócio</p></td><td><p>Código do Ramo</p></td><td><p>Nome do Ramo</p></td></tr><tr><td><p>1</p></td><td><p>Residencial</p></td><td><p>0114</p></td><td><p>Compreensivo Residencial</p></td></tr><tr><td><p>2</p></td><td><p>Condominial</p></td><td><p>0116</p></td><td><p>Compreensivo Condomínio</p></td></tr><tr><td><p>3</p></td><td><p>Empresarial</p></td><td><p>0118</p></td><td><p>Compreensivo Empresarial</p></td></tr><tr><td><p>4</p></td><td><p>Patrimonial Demais</p></td><td><p>0111</p></td><td><p>Incêndio Tradicional<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0112</p></td><td><p>Assistência - Bens em Geral</p></td></tr><tr><td></td><td></td><td><p>0115</p></td><td><p>Roubo</p></td></tr><tr><td></td><td></td><td><p>0141</p></td><td><p>Lucros Cessantes</p></td></tr><tr><td></td><td></td><td><p>0167</p></td><td><p>Riscos de Engenharia</p></td></tr><tr><td></td><td></td><td><p>0171</p></td><td><p>Riscos Diversos</p></td></tr><tr><td></td><td></td><td><p>0173</p></td><td><p>Global de Bancos</p></td></tr><tr><td></td><td></td><td><p>0196</p></td><td><p>Riscos Nomeados e Operacionais</p></td></tr><tr><td></td><td></td><td><p>0542</p></td><td><p>Assistência e Outras Coberturas - Auto</p></td></tr><tr><td></td><td></td><td><p>0711</p></td><td><p>Riscos Diversos - Financeiros</p></td></tr><tr><td></td><td></td><td><p>0743</p></td><td><p>Stop Loss</p></td></tr><tr><td><p>5</p></td><td><p>Riscos Especiais</p></td><td><p>0234</p></td><td><p>Riscos de Petróleo<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0272</p></td><td><p>Riscos Nucleares<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0274</p></td><td><p>Satélites<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>1734</p></td><td><p>Riscos de Petróleo</p></td></tr><tr><td></td><td></td><td><p>1872</p></td><td><p>Riscos Nucleares</p></td></tr><tr><td></td><td></td><td><p>1574</p></td><td><p>Satélites</p></td></tr><tr><td><p>6</p></td><td><p>Responsabilidades</p></td><td><p>0351</p></td><td><p>R.C Geral</p></td></tr><tr><td></td><td></td><td><p>0310</p></td><td><p>R.C. de Administradores e Diretores - D&amp;O</p></td></tr><tr><td></td><td></td><td><p>0313</p></td><td><p>R.C. Riscos Ambientais</p></td></tr><tr><td></td><td></td><td><p>0378</p></td><td><p>R. C. Profissional</p></td></tr><tr><td></td><td></td><td><p>0327</p></td><td><p>Compreensivo Riscos Cibernéticos</p></td></tr><tr><td><p>7</p></td><td><p>Cascos</p></td><td><p>0433</p></td><td><p>Marítimos<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0435</p></td><td><p>Aeronáuticos<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0437</p></td><td><p>Responsabilidade Civil Hangar<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>1417</p></td><td><p>Seguro Compreensivo para Operadores Portuários</p></td></tr><tr><td></td><td></td><td><p>1433</p></td><td><p>Marítimos (Casco)</p></td></tr><tr><td></td><td></td><td><p>1535</p></td><td><p>Aeronáuticos (Casco)</p></td></tr><tr><td></td><td></td><td><p>1537</p></td><td><p>Responsabilidade Civil Hangar</p></td></tr><tr><td></td><td></td><td><p>1597</p></td><td><p>Responsabilidade do Explorador ou Transportador Aéreo - RETA</p></td></tr><tr><td><p>8</p></td><td><p>Automóvel</p></td><td><p>0520</p></td><td><p>Acidentes Pessoais de Passageiros - APP</p></td></tr><tr><td></td><td></td><td><p>0523</p></td><td><p>Resp. C. T. Rodoviário Interestadual e Internacional<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0524</p></td><td><p>Garantia Estendida / Extensão de Garantia - Auto</p></td></tr><tr><td></td><td></td><td><p>0525</p></td><td><p>Carta Verde</p></td></tr><tr><td></td><td></td><td><p>0526</p></td><td><p>Seguro Popular de Automóvel Usado</p></td></tr><tr><td></td><td></td><td><p>0531</p></td><td><p>Automóvel - Casco</p></td></tr><tr><td></td><td></td><td><p>0544</p></td><td><p>RC T. Viagem Intern. - Pes. Trans. ou não<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0553</p></td><td><p>Responsabilidade Civil Facultativa Veículos - RCFV</p></td></tr><tr><td></td><td></td><td><p>0623</p></td><td><p>Responsabilidade Civil do Transportador Rodoviário de Passageiros em Viagem Interestadual ou Internacional</p></td></tr><tr><td></td><td></td><td><p>0628</p></td><td><p>Responsabilidade Civil do Transportador Rodoviário de Passageiros em Viagem Municipal ou Intermunicipal</p></td></tr><tr><td></td><td></td><td><p>0644</p></td><td><p>R. C. Transp. Em Viagem Internacional pessoas transportadas ou não - Carta Azul</p></td></tr><tr><td></td><td></td><td><p>1428</p></td><td><p>Responsabilidade Civil Facultativa para Embarcações - RCF</p></td></tr><tr><td></td><td></td><td><p>1528</p></td><td><p>Responsabilidade Civil Facultativa para Aeronaves - RCF</p></td></tr><tr><td><p>9</p></td><td><p>Transporte Nacional</p></td><td><p>0621</p></td><td><p>Transporte Nacional</p></td></tr><tr><td></td><td></td><td><p>0654</p></td><td><p>Resp. Civil do Transportador Rodoviário Carga - RCTR-C</p></td></tr><tr><td></td><td></td><td><p>0655</p></td><td><p>Resp. Civil do Transportador Desvio de Carga - RCF-DC</p></td></tr><tr><td><p>10</p></td><td><p>Transportes Demais</p></td><td><p>0622</p></td><td><p>Transporte Internacional</p></td></tr><tr><td></td><td></td><td><p>0627</p></td><td><p>Resp. Civil do Transportador Intermodal<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0632</p></td><td><p>Resp. Civil do Transportador de Carga em Viagem Internacional - RCTR-VI-C</p></td></tr><tr><td></td><td></td><td><p>0638</p></td><td><p>Resp. Civil do Transportador Ferroviário Carga - RCTF-C</p></td></tr><tr><td></td><td></td><td><p>0652</p></td><td><p>Resp. Civil do Transportador Aéreo Carga - RCTA-C</p></td></tr><tr><td></td><td></td><td><p>0656</p></td><td><p>Resp. Civil do Transportador Aquaviário Carga - RCA-C</p></td></tr><tr><td></td><td></td><td><p>0658</p></td><td><p>Resp. Civil do Operador do Transporte Multimodal - RCOTM-C</p></td></tr><tr><td><p>11</p></td><td><p>Riscos Financeiros</p></td><td><p>0739</p></td><td><p>Garantia Financeira<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0740</p></td><td><p>Garantia de Obrigações Privadas<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0745</p></td><td><p>Garantia de Obrigações Públicas<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0746</p></td><td><p>Fiança Locatícia</p></td></tr><tr><td></td><td></td><td><p>0747</p></td><td><p>Garantia de Concessões Públicas<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0750</p></td><td><p>Garantia Judicial<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0775</p></td><td><p>Garantia Segurado - Setor Público</p></td></tr><tr><td></td><td></td><td><p>0776</p></td><td><p>Garantia Segurado - Setor Privado</p></td></tr><tr><td><p>12</p></td><td><p>Crédito</p></td><td><p>0748</p></td><td><p>Crédito Interno</p></td></tr><tr><td></td><td></td><td><p>0749</p></td><td><p>Crédito à Exportação</p></td></tr><tr><td></td><td></td><td><p>0819</p></td><td><p>Crédito à Exportação Risco Comercial<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0859</p></td><td><p>Crédito à Exportação Risco Político<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0860</p></td><td><p>Crédito Doméstico Risco Comercial<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0870</p></td><td><p>Crédito Doméstico Risco Pessoa Física<em>(run-off)</em></p></td></tr><tr><td><p>13</p></td><td><p>Vida em Grupo</p></td><td><p>0929</p></td><td><p>Auxílio Funeral</p></td></tr><tr><td></td><td></td><td><p>0993</p></td><td><p>Vida</p></td></tr><tr><td><p></p><p>14</p></td><td><p>Pessoas Demais</p></td><td><p>0936</p></td><td><p>Perda do Certificado de Habilitação de Vôo - PCHV</p></td></tr><tr><td></td><td></td><td><p>0969</p></td><td><p>Viagem</p></td></tr><tr><td></td><td></td><td><p>0977</p></td><td><p>Prestamista (exceto Habitacional e Rural)</p></td></tr><tr><td></td><td></td><td><p>0980</p></td><td><p>Educacional</p></td></tr><tr><td></td><td></td><td><p>0981</p></td><td><p>Acidentes Pessoais Individual<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>0982</p></td><td><p>Acidentes Pessoais</p></td></tr><tr><td></td><td></td><td><p>0984</p></td><td><p>Doenças Graves ou Doença Terminal</p></td></tr><tr><td></td><td></td><td><p>0987</p></td><td><p>Desemprego/Perda de Renda</p></td></tr><tr><td></td><td></td><td><p>0990</p></td><td><p>Eventos Aleatórios</p></td></tr><tr><td></td><td></td><td><p>1336</p></td><td><p>Perda do Certificado de Habilitação de Vôo - PCHV</p></td></tr><tr><td></td><td></td><td><p>1369</p></td><td><p>Viagem</p></td></tr><tr><td></td><td></td><td><p>1377</p></td><td><p>Prestamista (exceto Habitacional e Rural)</p></td></tr><tr><td></td><td></td><td><p>1380</p></td><td><p>Educacional</p></td></tr><tr><td></td><td></td><td><p>1381</p></td><td><p>Acidentes Pessoais</p></td></tr><tr><td></td><td></td><td><p>1384</p></td><td><p>Doenças Graves ou Doença Terminal</p></td></tr><tr><td></td><td></td><td><p>1387</p></td><td><p>Desemprego/Perda de Renda</p></td></tr><tr><td></td><td></td><td><p>1390</p></td><td><p>Eventos Aleatórios</p></td></tr><tr><td></td><td></td><td><p>2293</p></td><td><p>Pessoas EFPC - Vida</p></td></tr><tr><td></td><td></td><td><p>2202</p></td><td><p>Pessoas EFPC - Fluxo Biométrico</p></td></tr><tr><td></td><td></td><td><p>2203</p></td><td><p>Pessoas EFPC - Índice Biométrico</p></td></tr><tr><td><p></p><p>15</p></td><td><p>Habitacional</p></td><td><p>1068</p></td><td><p>Seguro Habitacional Fora do S. F. H.<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>1061</p></td><td><p>Seguro Habitacional em Apólices de Mercado - Prestamista</p></td></tr><tr><td></td><td></td><td><p>1065</p></td><td><p>Seguro Habitacional em Apólices de Mercado - Demais Coberturas</p></td></tr><tr><td><p>16</p></td><td><p>Rural/Animais</p></td><td><p>1101</p></td><td><p>Seguro Agrícola sem cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1102</p></td><td><p>Seguro Agrícola com cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1103</p></td><td><p>Seguro Pecuário sem cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1104</p></td><td><p>Seguro Pecuário com cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1105</p></td><td><p>Seguro Aquícola sem cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1106</p></td><td><p>Seguro Aquícola com cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1107</p></td><td><p>Seguro Florestas sem cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1108</p></td><td><p>Seguro Florestas com cobertura do FESR</p></td></tr><tr><td></td><td></td><td><p>1109</p></td><td><p>Seguro da Cédula do Produto Rural</p></td></tr><tr><td></td><td></td><td><p>1130</p></td><td><p>Seguro Benfeitorias e Produtos Agropecuários</p></td></tr><tr><td></td><td></td><td><p>1162</p></td><td><p>Penhor Rural</p></td></tr><tr><td></td><td></td><td><p>1163</p></td><td><p>Penhor Rural - Instituições Financeiras Públicas<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>1164</p></td><td><p>Seguros Animais</p></td></tr><tr><td><p>17</p></td><td><p>Outros</p></td><td><p>0195</p></td><td><p>Garantia Estendida / Extensão de Garantia - Bens em Geral</p></td></tr><tr><td></td><td></td><td><p>1198</p></td><td><p>Seguro de Vida do Produtor Rural</p></td></tr><tr><td></td><td></td><td><p>1279</p></td><td><p>Seguros no Exterior<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>1285</p></td><td><p>Saúde - Ressegurador Local<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>1299</p></td><td><p>Sucursais no Exterior<em>(run-off)</em></p></td></tr><tr><td></td><td></td><td><p>2079</p></td><td><p>Seguros no Exterior</p></td></tr><tr><td></td><td></td><td><p>1985</p></td><td><p>Saúde - Ressegurador Local</p></td></tr><tr><td></td><td></td><td><p>2199</p></td><td><p>Sucursais no Exterior</p></td></tr><tr><td></td><td></td><td><p>1601</p></td><td><p>Microsseguros Pessoas</p></td></tr><tr><td></td><td></td><td><p>1602</p></td><td><p>Microsseguros Danos</p></td></tr><tr><td></td><td></td><td><p>-</p></td><td><p>Demais ramos não listados e não excluídos pela Norma</p></td></tr></table>
+| Classe de Negócio (k) | Nome da Classe de Negócio | Código do Ramo | Nome do Ramo |
+| --- | --- | --- | --- |
+| 1 | Residencial | 0114 | Compreensivo Residencial |
+| 2 | Condominial | 0116 | Compreensivo Condomínio |
+| 3 | Empresarial | 0118 | Compreensivo Empresarial |
+| 4 | Patrimonial Demais | 0111 | Incêndio Tradicional*(run-off)* |
+|  |  | 0112 | Assistência - Bens em Geral |
+|  |  | 0115 | Roubo |
+|  |  | 0141 | Lucros Cessantes |
+|  |  | 0167 | Riscos de Engenharia |
+|  |  | 0171 | Riscos Diversos |
+|  |  | 0173 | Global de Bancos |
+|  |  | 0196 | Riscos Nomeados e Operacionais |
+|  |  | 0542 | Assistência e Outras Coberturas - Auto |
+|  |  | 0711 | Riscos Diversos - Financeiros |
+|  |  | 0743 | Stop Loss |
+| 5 | Riscos Especiais | 0234 | Riscos de Petróleo*(run-off)* |
+|  |  | 0272 | Riscos Nucleares*(run-off)* |
+|  |  | 0274 | Satélites*(run-off)* |
+|  |  | 1734 | Riscos de Petróleo |
+|  |  | 1872 | Riscos Nucleares |
+|  |  | 1574 | Satélites |
+| 6 | Responsabilidades | 0351 | R.C Geral |
+|  |  | 0310 | R.C. de Administradores e Diretores - D&amp;O |
+|  |  | 0313 | R.C. Riscos Ambientais |
+|  |  | 0378 | R. C. Profissional |
+|  |  | 0327 | Compreensivo Riscos Cibernéticos |
+| 7 | Cascos | 0433 | Marítimos*(run-off)* |
+|  |  | 0435 | Aeronáuticos*(run-off)* |
+|  |  | 0437 | Responsabilidade Civil Hangar*(run-off)* |
+|  |  | 1417 | Seguro Compreensivo para Operadores Portuários |
+|  |  | 1433 | Marítimos (Casco) |
+|  |  | 1535 | Aeronáuticos (Casco) |
+|  |  | 1537 | Responsabilidade Civil Hangar |
+|  |  | 1597 | Responsabilidade do Explorador ou Transportador Aéreo - RETA |
+| 8 | Automóvel | 0520 | Acidentes Pessoais de Passageiros - APP |
+|  |  | 0523 | Resp. C. T. Rodoviário Interestadual e Internacional*(run-off)* |
+|  |  | 0524 | Garantia Estendida / Extensão de Garantia - Auto |
+|  |  | 0525 | Carta Verde |
+|  |  | 0526 | Seguro Popular de Automóvel Usado |
+|  |  | 0531 | Automóvel - Casco |
+|  |  | 0544 | RC T. Viagem Intern. - Pes. Trans. ou não*(run-off)* |
+|  |  | 0553 | Responsabilidade Civil Facultativa Veículos - RCFV |
+|  |  | 0623 | Responsabilidade Civil do Transportador Rodoviário de Passageiros em Viagem Interestadual ou Internacional |
+|  |  | 0628 | Responsabilidade Civil do Transportador Rodoviário de Passageiros em Viagem Municipal ou Intermunicipal |
+|  |  | 0644 | R. C. Transp. Em Viagem Internacional pessoas transportadas ou não - Carta Azul |
+|  |  | 1428 | Responsabilidade Civil Facultativa para Embarcações - RCF |
+|  |  | 1528 | Responsabilidade Civil Facultativa para Aeronaves - RCF |
+| 9 | Transporte Nacional | 0621 | Transporte Nacional |
+|  |  | 0654 | Resp. Civil do Transportador Rodoviário Carga - RCTR-C |
+|  |  | 0655 | Resp. Civil do Transportador Desvio de Carga - RCF-DC |
+| 10 | Transportes Demais | 0622 | Transporte Internacional |
+|  |  | 0627 | Resp. Civil do Transportador Intermodal*(run-off)* |
+|  |  | 0632 | Resp. Civil do Transportador de Carga em Viagem Internacional - RCTR-VI-C |
+|  |  | 0638 | Resp. Civil do Transportador Ferroviário Carga - RCTF-C |
+|  |  | 0652 | Resp. Civil do Transportador Aéreo Carga - RCTA-C |
+|  |  | 0656 | Resp. Civil do Transportador Aquaviário Carga - RCA-C |
+|  |  | 0658 | Resp. Civil do Operador do Transporte Multimodal - RCOTM-C |
+| 11 | Riscos Financeiros | 0739 | Garantia Financeira*(run-off)* |
+|  |  | 0740 | Garantia de Obrigações Privadas*(run-off)* |
+|  |  | 0745 | Garantia de Obrigações Públicas*(run-off)* |
+|  |  | 0746 | Fiança Locatícia |
+|  |  | 0747 | Garantia de Concessões Públicas*(run-off)* |
+|  |  | 0750 | Garantia Judicial*(run-off)* |
+|  |  | 0775 | Garantia Segurado - Setor Público |
+|  |  | 0776 | Garantia Segurado - Setor Privado |
+| 12 | Crédito | 0748 | Crédito Interno |
+|  |  | 0749 | Crédito à Exportação |
+|  |  | 0819 | Crédito à Exportação Risco Comercial*(run-off)* |
+|  |  | 0859 | Crédito à Exportação Risco Político*(run-off)* |
+|  |  | 0860 | Crédito Doméstico Risco Comercial*(run-off)* |
+|  |  | 0870 | Crédito Doméstico Risco Pessoa Física*(run-off)* |
+| 13 | Vida em Grupo | 0929 | Auxílio Funeral |
+|  |  | 0993 | Vida |
+| 14 | Pessoas Demais | 0936 | Perda do Certificado de Habilitação de Vôo - PCHV |
+|  |  | 0969 | Viagem |
+|  |  | 0977 | Prestamista (exceto Habitacional e Rural) |
+|  |  | 0980 | Educacional |
+|  |  | 0981 | Acidentes Pessoais Individual*(run-off)* |
+|  |  | 0982 | Acidentes Pessoais |
+|  |  | 0984 | Doenças Graves ou Doença Terminal |
+|  |  | 0987 | Desemprego/Perda de Renda |
+|  |  | 0990 | Eventos Aleatórios |
+|  |  | 1336 | Perda do Certificado de Habilitação de Vôo - PCHV |
+|  |  | 1369 | Viagem |
+|  |  | 1377 | Prestamista (exceto Habitacional e Rural) |
+|  |  | 1380 | Educacional |
+|  |  | 1381 | Acidentes Pessoais |
+|  |  | 1384 | Doenças Graves ou Doença Terminal |
+|  |  | 1387 | Desemprego/Perda de Renda |
+|  |  | 1390 | Eventos Aleatórios |
+|  |  | 2293 | Pessoas EFPC - Vida |
+|  |  | 2202 | Pessoas EFPC - Fluxo Biométrico |
+|  |  | 2203 | Pessoas EFPC - Índice Biométrico |
+| 15 | Habitacional | 1068 | Seguro Habitacional Fora do S. F. H.*(run-off)* |
+|  |  | 1061 | Seguro Habitacional em Apólices de Mercado - Prestamista |
+|  |  | 1065 | Seguro Habitacional em Apólices de Mercado - Demais Coberturas |
+| 16 | Rural/Animais | 1101 | Seguro Agrícola sem cobertura do FESR |
+|  |  | 1102 | Seguro Agrícola com cobertura do FESR |
+|  |  | 1103 | Seguro Pecuário sem cobertura do FESR |
+|  |  | 1104 | Seguro Pecuário com cobertura do FESR |
+|  |  | 1105 | Seguro Aquícola sem cobertura do FESR |
+|  |  | 1106 | Seguro Aquícola com cobertura do FESR |
+|  |  | 1107 | Seguro Florestas sem cobertura do FESR |
+|  |  | 1108 | Seguro Florestas com cobertura do FESR |
+|  |  | 1109 | Seguro da Cédula do Produto Rural |
+|  |  | 1130 | Seguro Benfeitorias e Produtos Agropecuários |
+|  |  | 1162 | Penhor Rural |
+|  |  | 1163 | Penhor Rural - Instituições Financeiras Públicas*(run-off)* |
+|  |  | 1164 | Seguros Animais |
+| 17 | Outros | 0195 | Garantia Estendida / Extensão de Garantia - Bens em Geral |
+|  |  | 1198 | Seguro de Vida do Produtor Rural |
+|  |  | 1279 | Seguros no Exterior*(run-off)* |
+|  |  | 1285 | Saúde - Ressegurador Local*(run-off)* |
+|  |  | 1299 | Sucursais no Exterior*(run-off)* |
+|  |  | 2079 | Seguros no Exterior |
+|  |  | 1985 | Saúde - Ressegurador Local |
+|  |  | 2199 | Sucursais no Exterior |
+|  |  | 1601 | Microsseguros Pessoas |
+|  |  | 1602 | Microsseguros Danos |
+|  |  | - | Demais ramos não listados e não excluídos pela Norma |
 
 (NR)
 

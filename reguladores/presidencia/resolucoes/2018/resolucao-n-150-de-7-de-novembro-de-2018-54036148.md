@@ -25,7 +25,12 @@ Inclui no certificado digital o CNPJ da Autoridade de Registro onde ocorreu a id
 
 "7.1.4.1. O nome do titular do certificado, constante do campo*"Subject"*, deverá adotar o*"Distinguished Name"*(DN) do padrão ITU X.500/ISO 9594, como exemplo, da seguinte forma:
 
-<table><tr></tr><tr><td><p>C</p></td><td><p>= BR</p></td></tr><tr><td><p>O</p></td><td><p>= ICP-Brasil</p></td></tr><tr><td><p>OU</p></td><td><p>= nome da AC emitente</p></td></tr><tr><td><p>OU</p></td><td><p>= CNPJ da AR onde ocorreu a identificação presencial</p></td></tr><tr><td><p>CN</p></td><td><p>= nome do titular do certificado em certificado de pessoa física; em um certificado de pessoa jurídica, deverá conter o nome empresarial constante do Cadastro Nacional de Pessoa Jurídica (CNPJ); em um certificado de equipamento ou aplicação, o identificador CN deverá conter o URL correspondente ou o nome da aplicação</p></td></tr></table>
+| C | = BR |
+| --- | --- |
+| O | = ICP-Brasil |
+| OU | = nome da AC emitente |
+| OU | = CNPJ da AR onde ocorreu a identificação presencial |
+| CN | = nome do titular do certificado em certificado de pessoa física; em um certificado de pessoa jurídica, deverá conter o nome empresarial constante do Cadastro Nacional de Pessoa Jurídica (CNPJ); em um certificado de equipamento ou aplicação, o identificador CN deverá conter o URL correspondente ou o nome da aplicação |
 
 " (NR)
 

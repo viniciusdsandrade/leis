@@ -27,10 +27,15 @@ baixado_em: 2026-11-28
 
 **1. Escola Politécnica deMinas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           RRM  dos Santos Gestão e Tecnologia      </p><p></p>            </td>   <td>    <p>           11.683.154/0001-41      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: POL2382012, nome: SATPAF, versão: 3.0.49,  código MD-5: 0D40DA906C88EB5DE77D7146C3192E92 *SATPAF      </p><p></p>            </td>  </tr><tr><td>    <p>           Dr  Soft Serviços Ltda      </p><p></p>            </td>   <td>    <p>           00.189.561/0001-80      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: POL2962012, nome: V2, versão: V01.01.09/R112,  código MD-5: B269CFAD3D241F5F57B9427A164052A7 *v2p      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RRM dos Santos Gestão e Tecnologia | 11.683.154/0001-41 | Laudo de Análise Funcional de PAF-ECF número: POL2382012, nome: SATPAF, versão: 3.0.49, código MD-5: 0D40DA906C88EB5DE77D7146C3192E92 \*SATPAF |
+| Dr Soft Serviços Ltda | 00.189.561/0001-80 | Laudo de Análise Funcional de PAF-ECF número: POL2962012, nome: V2, versão: V01.01.09/R112, código MD-5: B269CFAD3D241F5F57B9427A164052A7 \*v2p |
 
 **2.** Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tr><td>    <p>     <strong>      EMPRESA DESENVOLVEDORA      </strong></p><p></p>            </td>   <td>    <p>     <strong>      CNPJ      </strong></p><p></p>            </td>   <td>    <p>     <strong>      ESPECIFICAÇÕES DO LAUDO      </strong></p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      Rem  Informática Ltda ME      </strong></p><p></p>            </td>   <td>    <p>     <strong>      00.302.362/0001-37      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número FSO0422012, nome:     </strong>           SISTEMA GERENCIAL ESTOQUE E VENDAS      <strong>       , versão:      </strong>      2.0      <strong>       , código MD-5: 6f59f46564f50209a4099cb026e7a4db       </strong></p><p></p>                  </td>  </tr></table>
+| **EMPRESA DESENVOLVEDORA** | **CNPJ** | **ESPECIFICAÇÕES DO LAUDO** |
+| --- | --- | --- |
+| **Rem Informática Ltda ME** | **00.302.362/0001-37** | **Laudo de Análise Funcional de PAF-ECF número FSO0422012, nome:** SISTEMA GERENCIAL ESTOQUE E VENDAS **, versão:** 2.0 **, código MD-5: 6f59f46564f50209a4099cb026e7a4db** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

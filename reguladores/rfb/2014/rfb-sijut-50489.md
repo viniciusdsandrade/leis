@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50489/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50489/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50489"
-sha256_texto: "620c96a7f6698c5baac665462189d305261a08676eb645fc7873404d430da1f2"
+sha256_texto: "dccf952b48e0ad046ac92648f97062323c1e3521e70b06aec9527ce047a48130"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MCE nº 2, de 10 de março de 2014
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL EM MACAÉ - RJ, no uso das atribuições
 
 **Art. 1°** - Declarar Inapta a inscrição no CNPJ - Cadastro Nacional da Pessoa Jurídica, da empresa discriminada abaixo:
 
-<table>   <tr>    <td>    <p>Inscrição </p>    </td>    <td>    <p>Pessoa Jurídica </p>    </td>   </tr>   <tr>    <td>    <p>03.045.632/0001-60 </p>    </td>    <td>    <p>ERREENE DO BRASIL    INSTALAÇÕES LTDA - EPP </p>    </td>   </tr>  </table>
+| Inscrição | Pessoa Jurídica |
+| --- | --- |
+| 03.045.632/0001-60 | ERREENE DO BRASIL INSTALAÇÕES LTDA - EPP |
 
 **Art. 2°** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

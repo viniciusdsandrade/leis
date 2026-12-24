@@ -45,4 +45,7 @@ SERGIO YOSHIMASA OKANE
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DELIBERAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DE CADASTROS DE DVMO/ANO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 57/2021</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA/DF</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE IMUNOLOGIA DOS TRANSPLANTES DA FUNDAÇÃO HEMOCENTRO DE BRASÍLIA CNES: 0011339</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>APARECIDA DE GOIÂNIA/GO</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>HLAGYN - LABORATÓRIO DE IMUNOLOGIA DE TRANSPLANTES DE GOIÁS CNES: 3781453</p></td>      <td rowspan="1" colspan="1"><p>3.836</p></td>     </tr>    </tbody>   </table>
+| DELIBERAÇÃO | MUNICÍPIO/UF | GESTÃO | LABORATÓRIO | NÚMERO DE CADASTROS DE DVMO/ANO |
+| --- | --- | --- | --- | --- |
+| Nº 57/2021 | BRASÍLIA/DF | ESTADUAL | LABORATÓRIO DE IMUNOLOGIA DOS TRANSPLANTES DA FUNDAÇÃO HEMOCENTRO DE BRASÍLIA CNES: 0011339 | - |
+|  | APARECIDA DE GOIÂNIA/GO | MUNICIPAL | HLAGYN - LABORATÓRIO DE IMUNOLOGIA DE TRANSPLANTES DE GOIÁS CNES: 3781453 | 3.836 |

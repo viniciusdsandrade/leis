@@ -27,7 +27,14 @@ CONSIDERANDO o constante dos autos do processo nº 52710.007925/2024-54, resolve
 
 **Art. 1º** Alterar a redação do item 12 do Anexo III da Portaria Interministerial nº 43 - ME/MCTI, de 29 de julho de 2020, que passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PARTES E PEÇAS.</p></td>      <td rowspan="1" colspan="1"><p>Produção Nacional</p></td>      <td rowspan="1" colspan="1"><p>Produção Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12. Cabos de controle (conjunto composto por embreagem, freio, acelerador, painel de instrumentos e abertura do assento)</p></td>      <td rowspan="1" colspan="1"><p>10,0</p></td>      <td rowspan="1" colspan="1"><p>15,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.1 - Cabos de acelerador</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.2 - Cabos de freio</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.3 - Cabos de embreagem</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.4 - Cabos de velocímetro</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12.5 - Cabos de trava</p></td>      <td rowspan="1" colspan="1"><p>2,0</p></td>      <td rowspan="1" colspan="1"><p>3,0</p></td>     </tr>    </tbody>   </table>
+| PARTES E PEÇAS. | Produção Nacional | Produção Regional |
+| --- | --- | --- |
+| 12. Cabos de controle (conjunto composto por embreagem, freio, acelerador, painel de instrumentos e abertura do assento) | 10,0 | 15,0 |
+| 12.1 - Cabos de acelerador | 2,0 | 3,0 |
+| 12.2 - Cabos de freio | 2,0 | 3,0 |
+| 12.3 - Cabos de embreagem | 2,0 | 3,0 |
+| 12.4 - Cabos de velocímetro | 2,0 | 3,0 |
+| 12.5 - Cabos de trava | 2,0 | 3,0 |
 
 **Art. 2º** Determinar que cada cabo, devido às suas especificidades, será considerado com uma peça.
 

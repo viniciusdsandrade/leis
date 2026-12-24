@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58539/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58539/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58539"
-sha256_texto: "3198fb2b56b260e951850c110c7170349aadd485c8aa26e3a4bbaab749b3c20a"
+sha256_texto: "8f969cac1e86598198d37a06af3d7fd8eb18b7099d65f4fa71171fc1a6386d79"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 51, de 19 de novembro de 2014
@@ -37,6 +37,19 @@ ANEXO ÚNICO
 
 enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.635.846/0001-11</p>  		</td>  		<td>  			<p>FINA  			FLOR CACHAÇA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>DO  			GRAN NONNO OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>DO  			GRAN NONNO PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>I</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.072/0001-06</p>  		</td>  		<td>  			<p>88  			SEX ON THE BEACH</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.072/0001-06</p>  		</td>  		<td>  			<p>88  			MARGARITA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.072/0001-06</p>  		</td>  		<td>  			<p>88  			COSMOPOLITAN</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.072/0001-06</p>  		</td>  		<td>  			<p>88  			PIÑA COLADA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.973/0001-06</p>  		</td>  		<td>  			<p>PALHINHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.973/0001-06</p>  		</td>  		<td>  			<p>MASTELA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.973/0001-06</p>  		</td>  		<td>  			<p>PAIZANO  			GOLD ERVAS AROMÁTICAS (BCO)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.930.973/0001-06</p>  		</td>  		<td>  			<p>PAIZANO  			GOLD ERVAS AROMÁTICAS (TT)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>87.547.428/0002-18</p>  		</td>  		<td>  			<p>GOLDEN  			KING</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.635.846/0001-11 | FINA FLOR CACHAÇA | Até 180ml | 2208.40.00 | I |
+| 44.698.041/0001-79 | DO GRAN NONNO OURO | De 671ml até 1000ml | 2208.40.00 | Q |
+| 44.698.041/0001-79 | DO GRAN NONNO PRATA | De 671ml até 1000ml | 2208.40.00 | I |
+| 50.930.072/0001-06 | 88 SEX ON THE BEACH | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 50.930.072/0001-06 | 88 MARGARITA | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 50.930.072/0001-06 | 88 COSMOPOLITAN | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 50.930.072/0001-06 | 88 PIÑA COLADA | De 181ml até 375ml | 2208.90.00 Ex 02 | E |
+| 50.930.973/0001-06 | PALHINHA | De 671ml até 1000ml | 2208.90.00 | K |
+| 50.930.973/0001-06 | MASTELA | De 671ml até 1000ml | 2204.21.00 | G |
+| 50.930.973/0001-06 | PAIZANO GOLD ERVAS AROMÁTICAS (BCO) | De 671ml até 1000ml | 2206.00.90 | G |
+| 50.930.973/0001-06 | PAIZANO GOLD ERVAS AROMÁTICAS (TT) | De 671ml até 1000ml | 2206.00.90 | G |
+| 87.547.428/0002-18 | GOLDEN KING | De 671ml até 1000ml | 2208.90.00 | N |
 
 ANTONIO ROBERTO MARTINS

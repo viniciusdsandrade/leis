@@ -33,7 +33,9 @@ CONVÊNIO
 
 ## ANEXO I
 
-<table><tbody><tr><td></td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Cáceres</p> </td> <td> <p>24.232.886/0177-28</p> </td> <td> <p>Pró Saúde – Associação Beneficente de Assistência Social e Hospitalar</p> </td> </tr></tbody></table>
+|  | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 14 | Cáceres | 24.232.886/0177-28 | Pró Saúde – Associação Beneficente de Assistência Social e Hospitalar |
 
 ”.
 

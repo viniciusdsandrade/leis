@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4201/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4201/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4201"
-sha256_texto: "af1bbfc28093ce262c2dedbe360acbef267a3d18c30735fc8bbe1d0133ec8b60"
+sha256_texto: "3580451d368ba22c15ab54ef1e05d2290c5e76990e372e8b86fd5dee584b3b4e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 26, de 6 de junho de 2005
@@ -29,7 +29,9 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA III - R MALBORO BL KS 13/03/2005
 
-<table>   <tbody><tr>    <td>    <p>CLASSE    FISCAL</p>      </td>    <td>    <p>MARCA    COMERCIAL </p>       </td>    <td>    <p>VERSÃO </p>      </td>    <td>    <p>VIGÊNCIA </p>      </td>    </tr>    <tr>    <td>    <p>III - R </p>      </td>    <td>    <p>MALBORO </p>      </td>    <td>     <p>BL KS </p>      </td>    <td>    <p>13/03/2005 </p>           </td>    </tr>   </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| III - R | MALBORO | BL KS | 13/03/2005 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -27,4 +27,9 @@ HENILTON PARENTE MENEZES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>ÁREA</p></td>      <td rowspan="1" colspan="1"><p>SEGMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GIORDANNA LAURA DA SILVA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>01268909190</p></td>      <td rowspan="1" colspan="1"><p>Patrimônio Cultural</p></td>      <td rowspan="1" colspan="1"><p>Artesanato Tradicional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Museus e Memória</p></td>      <td rowspan="1" colspan="1"><p>DocumentDigitaliz d Acervo;Pesquis;Sist d Informaç.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ações Educ-Cult/Capacitação/Treinamento de pessoal.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Humanidades</p></td>      <td rowspan="1" colspan="1"><p>AçCapTrein.pess/Equipagem p/ManuAcervBiblArqPúblic; Doação ou Aquis Acervos p/ Bibli e Arquiv públicos; ManRestTratamOrgDigitali Acerv Bibliogr Arquivísti; Empreendedorismo Cultural.</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | ÁREA | SEGMENTO |
+| --- | --- | --- | --- |
+| GIORDANNA LAURA DA SILVA SANTOS | 01268909190 | Patrimônio Cultural | Artesanato Tradicional |
+|  |  | Museus e Memória | DocumentDigitaliz d Acervo;Pesquis;Sist d Informaç. |
+|  |  |  | Ações Educ-Cult/Capacitação/Treinamento de pessoal. |
+|  |  | Humanidades | AçCapTrein.pess/Equipagem p/ManuAcervBiblArqPúblic; Doação ou Aquis Acervos p/ Bibli e Arquiv públicos; ManRestTratamOrgDigitali Acerv Bibliogr Arquivísti; Empreendedorismo Cultural. |

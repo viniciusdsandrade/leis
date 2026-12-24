@@ -25,7 +25,9 @@ CONSIDERANDO os valores dos preços médios praticados ao consumidor final receb
 
 **Art. 1º** O item 14 do Ato COTEPE/ICMS nº 138, de 26 de dezembro de 2022, referente ao Estado do Pará, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DIESEL S10 (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>ÓLEO DIESEL (R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GLP (P13) (R$/kg)</p></td>      <td rowspan="1" colspan="1"><p>GLP (R$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>*5,1234</p></td>      <td rowspan="1" colspan="1"><p>*5,1374</p></td>      <td rowspan="1" colspan="1"><p>*6,7392</p></td>      <td rowspan="1" colspan="1"><p>*6,7392</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | DIESEL S10 (R$/ litro) | ÓLEO DIESEL (R$/ litro) | GLP (P13) (R$/kg) | GLP (R$/kg) |
+| --- | --- | --- | --- | --- | --- |
+| 14 | PA | \*5,1234 | \*5,1374 | \*6,7392 | \*6,7392 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

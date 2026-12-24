@@ -21,7 +21,13 @@ O REITOR DA FUNDAÇÃO UNIVERSIDADE FEDERAL DO TOCANTINS, designado pelo Decreto
 
 **Art. 1º** - Criar as Funções Auxiliares, com designação de gratificação FG-02, subordinadas aos setores descritos na coluna "Lotação" conforme a tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Setor</p></td>      <td rowspan="1" colspan="1"><p>Lotação</p></td>      <td rowspan="1" colspan="1"><p>Principais atividades a serem desenvolvidas no processo de transição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direção do Campus de Palmas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Estágio e Assistência Estudantil (COEST)</p></td>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Social, pedagógico e psicológico.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direção do Campus de Palmas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de gestão de pessoas (COGESP)</p></td>      <td rowspan="1" colspan="1"><p>Assessoria à gestão, qualificação e qualidade de vida aos servidores.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direção do Campus de Palmas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Infraestrutura (COINFRA)</p></td>      <td rowspan="1" colspan="1"><p>Assessoria à gestão, supervisão e gestão da manutenção do Campus.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direção do Campus de Palmas</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Tecnologia da Informação - DTIC</p></td>      <td rowspan="1" colspan="1"><p>Gestão, manutenção e supervisão dos serviços de tecnologia do Campus de Palmas.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Direção do Campus de Palmas</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Planejamento e Administração (COPLAD)</p></td>      <td rowspan="1" colspan="1"><p>Chefe da Divisão de Logística e Controle de Reagentes.</p></td>     </tr>    </tbody>   </table>
+| Setor | Lotação | Principais atividades a serem desenvolvidas no processo de transição |
+| --- | --- | --- |
+| Direção do Campus de Palmas | Coordenação de Estágio e Assistência Estudantil (COEST) | Serviço de Apoio Social, pedagógico e psicológico. |
+| Direção do Campus de Palmas | Coordenação de gestão de pessoas (COGESP) | Assessoria à gestão, qualificação e qualidade de vida aos servidores. |
+| Direção do Campus de Palmas | Coordenação de Infraestrutura (COINFRA) | Assessoria à gestão, supervisão e gestão da manutenção do Campus. |
+| Direção do Campus de Palmas | Departamento de Tecnologia da Informação - DTIC | Gestão, manutenção e supervisão dos serviços de tecnologia do Campus de Palmas. |
+| Direção do Campus de Palmas | Coordenação de Planejamento e Administração (COPLAD) | Chefe da Divisão de Logística e Controle de Reagentes. |
 
 **Art. 2º** - Esta portaria entra em vigor a partir da sua publicação.
 

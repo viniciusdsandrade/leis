@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67081/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67081/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67081"
-sha256_texto: "25a07182179ef9595d3ba28292da3137617f3c201295114f76d14db418d0cebc"
+sha256_texto: "2cd12d8c2ff6703f354a56c397e947243e3d145cbe636cfe4d78f9c61358cc3f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PPE nº 1, de 14 de agosto de 2015
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>01.098.502/0001-60</p>  		</td>  		<td>  			<p>59.208.488/0001-90</p>  		</td>  	</tr>  </table>
+| 01.098.502/0001-60 | 59.208.488/0001-90 |
+| --- | --- |

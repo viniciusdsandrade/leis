@@ -51,16 +51,668 @@ Considerando a Portaria nº 2.663/GM/MS, de 9 de outubro de 2019, que define os 
 
 JOÃO GABBARDO DOS REIS
 
-## ANEXO I — <table><tr></tr><tr><td><p>UF</p></td><td><p>Resolução CIB</p></td></tr><tr><td><p>SP</p></td><td><p>Resolução nº 294, de 24 de outubro de 2019</p></td></tr></table>
+## ANEXO I —
+
+| UF | Resolução CIB |
+| --- | --- |
+| SP | Resolução nº 294, de 24 de outubro de 2019 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓD. IBGE</p></td><td><p>ENTE FEDERATIVO</p></td><td><p>PFVS ANUAL (R$)</p></td></tr><tr><td><p>SP</p></td><td><p>350000</p></td><td><p>SES/SP</p></td><td><p>35.434.844,67</p></td></tr><tr><td><p>SP</p></td><td><p>350010</p></td><td><p>Adamantina</p></td><td><p>66.412,71</p></td></tr><tr><td><p>SP</p></td><td><p>350020</p></td><td><p>Adolfo</p></td><td><p>8.521,91</p></td></tr><tr><td><p>SP</p></td><td><p>350030</p></td><td><p>Aguaí</p></td><td><p>67.110,12</p></td></tr><tr><td><p>SP</p></td><td><p>350040</p></td><td><p>Águas da Prata</p></td><td><p>15.316,56</p></td></tr><tr><td><p>SP</p></td><td><p>350050</p></td><td><p>Águas de Lindóia</p></td><td><p>41.385,23</p></td></tr><tr><td><p>SP</p></td><td><p>350055</p></td><td><p>Águas de Santa Bárbara</p></td><td><p>15.752,91</p></td></tr><tr><td><p>SP</p></td><td><p>350060</p></td><td><p>Águas de São Pedro</p></td><td><p>12.884,38</p></td></tr><tr><td><p>SP</p></td><td><p>350070</p></td><td><p>Agudos</p></td><td><p>69.703,20</p></td></tr><tr><td><p>SP</p></td><td><p>350075</p></td><td><p>Alambari</p></td><td><p>15.967,56</p></td></tr><tr><td><p>SP</p></td><td><p>350080</p></td><td><p>Alfredo Marcondes</p></td><td><p>9.302,65</p></td></tr><tr><td><p>SP</p></td><td><p>350090</p></td><td><p>Altair</p></td><td><p>9.307,20</p></td></tr><tr><td><p>SP</p></td><td><p>350100</p></td><td><p>Altinópolis</p></td><td><p>30.653,91</p></td></tr><tr><td><p>SP</p></td><td><p>350110</p></td><td><p>Alto Alegre</p></td><td><p>13.090,16</p></td></tr><tr><td><p>SP</p></td><td><p>350115</p></td><td><p>Alumínio</p></td><td><p>37.243,29</p></td></tr><tr><td><p>SP</p></td><td><p>350120</p></td><td><p>Álvares Florence</p></td><td><p>8.735,55</p></td></tr><tr><td><p>SP</p></td><td><p>350130</p></td><td><p>Álvares Machado</p></td><td><p>46.896,57</p></td></tr><tr><td><p>SP</p></td><td><p>350140</p></td><td><p>Álvaro de Carvalho</p></td><td><p>14.745,63</p></td></tr><tr><td><p>SP</p></td><td><p>350150</p></td><td><p>Alvinlândia</p></td><td><p>8.090,75</p></td></tr><tr><td><p>SP</p></td><td><p>350160</p></td><td><p>Americana</p></td><td><p>514.911,01</p></td></tr><tr><td><p>SP</p></td><td><p>350170</p></td><td><p>Américo Brasiliense</p></td><td><p>74.067,21</p></td></tr><tr><td><p>SP</p></td><td><p>350180</p></td><td><p>Américo de Campos</p></td><td><p>11.636,49</p></td></tr><tr><td><p>SP</p></td><td><p>350190</p></td><td><p>Amparo</p></td><td><p>136.960,74</p></td></tr><tr><td><p>SP</p></td><td><p>350200</p></td><td><p>Analândia</p></td><td><p>14.533,38</p></td></tr><tr><td><p>SP</p></td><td><p>350210</p></td><td><p>Andradina</p></td><td><p>108.391,50</p></td></tr><tr><td><p>SP</p></td><td><p>350220</p></td><td><p>Angatuba</p></td><td><p>46.558,26</p></td></tr><tr><td><p>SP</p></td><td><p>350230</p></td><td><p>Anhembi</p></td><td><p>16.757,81</p></td></tr><tr><td><p>SP</p></td><td><p>350240</p></td><td><p>Anhumas</p></td><td><p>9.253,95</p></td></tr><tr><td><p>SP</p></td><td><p>350250</p></td><td><p>Aparecida</p></td><td><p>68.567,31</p></td></tr><tr><td><p>SP</p></td><td><p>350260</p></td><td><p>Aparecida d'Oeste</p></td><td><p>9.427,63</p></td></tr><tr><td><p>SP</p></td><td><p>350270</p></td><td><p>Apiaí</p></td><td><p>47.146,05</p></td></tr><tr><td><p>SP</p></td><td><p>350275</p></td><td><p>Araçariguama</p></td><td><p>42.763,50</p></td></tr><tr><td><p>SP</p></td><td><p>350280</p></td><td><p>Araçatuba</p></td><td><p>368.311,86</p></td></tr><tr><td><p>SP</p></td><td><p>350290</p></td><td><p>Araçoiaba da Serra</p></td><td><p>61.415,55</p></td></tr><tr><td><p>SP</p></td><td><p>350300</p></td><td><p>Aramina</p></td><td><p>11.183,32</p></td></tr><tr><td><p>SP</p></td><td><p>350310</p></td><td><p>Arandu</p></td><td><p>16.042,14</p></td></tr><tr><td><p>SP</p></td><td><p>350315</p></td><td><p>Arapeí</p></td><td><p>7.086,57</p></td></tr><tr><td><p>SP</p></td><td><p>350320</p></td><td><p>Araraquara</p></td><td><p>436.155,30</p></td></tr><tr><td><p>SP</p></td><td><p>350330</p></td><td><p>Araras</p></td><td><p>248.122,98</p></td></tr><tr><td><p>SP</p></td><td><p>350335</p></td><td><p>Arco-Íris</p></td><td><p>10.033,61</p></td></tr><tr><td><p>SP</p></td><td><p>350340</p></td><td><p>Arealva</p></td><td><p>15.974,28</p></td></tr><tr><td><p>SP</p></td><td><p>350350</p></td><td><p>Areias</p></td><td><p>8.935,28</p></td></tr><tr><td><p>SP</p></td><td><p>350360</p></td><td><p>Areiópolis</p></td><td><p>22.564,05</p></td></tr><tr><td><p>SP</p></td><td><p>350370</p></td><td><p>Ariranha</p></td><td><p>20.396,09</p></td></tr><tr><td><p>SP</p></td><td><p>350380</p></td><td><p>Artur Nogueira</p></td><td><p>111.827,43</p></td></tr><tr><td><p>SP</p></td><td><p>350390</p></td><td><p>Arujá</p></td><td><p>217.803,60</p></td></tr><tr><td><p>SP</p></td><td><p>350395</p></td><td><p>Aspásia</p></td><td><p>6.228,75</p></td></tr><tr><td><p>SP</p></td><td><p>350400</p></td><td><p>Assis</p></td><td><p>194.526,36</p></td></tr><tr><td><p>SP</p></td><td><p>350410</p></td><td><p>Atibaia</p></td><td><p>273.584,77</p></td></tr><tr><td><p>SP</p></td><td><p>350420</p></td><td><p>Auriflama</p></td><td><p>32.996,40</p></td></tr><tr><td><p>SP</p></td><td><p>350430</p></td><td><p>Avaí</p></td><td><p>10.900,32</p></td></tr><tr><td><p>SP</p></td><td><p>350440</p></td><td><p>Avanhandava</p></td><td><p>24.781,68</p></td></tr><tr><td><p>SP</p></td><td><p>350450</p></td><td><p>Avaré</p></td><td><p>169.115,31</p></td></tr><tr><td><p>SP</p></td><td><p>350460</p></td><td><p>Bady Bassitt</p></td><td><p>31.833,27</p></td></tr><tr><td><p>SP</p></td><td><p>350470</p></td><td><p>Balbinos</p></td><td><p>11.504,89</p></td></tr><tr><td><p>SP</p></td><td><p>350480</p></td><td><p>Bálsamo</p></td><td><p>16.836,12</p></td></tr><tr><td><p>SP</p></td><td><p>350490</p></td><td><p>Bananal</p></td><td><p>20.538,63</p></td></tr><tr><td><p>SP</p></td><td><p>350500</p></td><td><p>Barão de Antonina</p></td><td><p>8.437,07</p></td></tr><tr><td><p>SP</p></td><td><p>350510</p></td><td><p>Barbosa</p></td><td><p>13.704,39</p></td></tr><tr><td><p>SP</p></td><td><p>350520</p></td><td><p>Bariri</p></td><td><p>65.397,78</p></td></tr><tr><td><p>SP</p></td><td><p>350530</p></td><td><p>Barra Bonita</p></td><td><p>68.665,59</p></td></tr><tr><td><p>SP</p></td><td><p>350535</p></td><td><p>Barra do Chapéu</p></td><td><p>15.317,41</p></td></tr><tr><td><p>SP</p></td><td><p>350540</p></td><td><p>Barra do Turvo</p></td><td><p>17.789,42</p></td></tr><tr><td><p>SP</p></td><td><p>350550</p></td><td><p>Barretos</p></td><td><p>288.005,82</p></td></tr><tr><td><p>SP</p></td><td><p>350560</p></td><td><p>Barrinha</p></td><td><p>60.330,69</p></td></tr><tr><td><p>SP</p></td><td><p>350570</p></td><td><p>Barueri</p></td><td><p>674.185,68</p></td></tr><tr><td><p>SP</p></td><td><p>350580</p></td><td><p>Bastos</p></td><td><p>39.827,97</p></td></tr><tr><td><p>SP</p></td><td><p>350590</p></td><td><p>Batatais</p></td><td><p>116.197,20</p></td></tr><tr><td><p>SP</p></td><td><p>350600</p></td><td><p>Bauru</p></td><td><p>738.494,10</p></td></tr><tr><td><p>SP</p></td><td><p>350610</p></td><td><p>Bebedouro</p></td><td><p>168.205,72</p></td></tr><tr><td><p>SP</p></td><td><p>350620</p></td><td><p>Bento de Abreu</p></td><td><p>7.814,07</p></td></tr><tr><td><p>SP</p></td><td><p>350630</p></td><td><p>Bernardino de Campos</p></td><td><p>21.130,20</p></td></tr><tr><td><p>SP</p></td><td><p>350635</p></td><td><p>Bertioga</p></td><td><p>112.071,33</p></td></tr><tr><td><p>SP</p></td><td><p>350640</p></td><td><p>Bilac</p></td><td><p>14.811,93</p></td></tr><tr><td><p>SP</p></td><td><p>350650</p></td><td><p>Birigui</p></td><td><p>228.107,88</p></td></tr><tr><td><p>SP</p></td><td><p>350660</p></td><td><p>Biritiba-Mirim</p></td><td><p>80.118,36</p></td></tr><tr><td><p>SP</p></td><td><p>350670</p></td><td><p>Boa Esperança do Sul</p></td><td><p>27.834,03</p></td></tr><tr><td><p>SP</p></td><td><p>350680</p></td><td><p>Bocaina</p></td><td><p>24.461,75</p></td></tr><tr><td><p>SP</p></td><td><p>350690</p></td><td><p>Bofete</p></td><td><p>23.036,16</p></td></tr><tr><td><p>SP</p></td><td><p>350700</p></td><td><p>Boituva</p></td><td><p>109.449,90</p></td></tr><tr><td><p>SP</p></td><td><p>350710</p></td><td><p>Bom Jesus dos Perdões</p></td><td><p>45.403,47</p></td></tr><tr><td><p>SP</p></td><td><p>350715</p></td><td><p>Bom Sucesso de Itararé</p></td><td><p>9.051,65</p></td></tr><tr><td><p>SP</p></td><td><p>350720</p></td><td><p>Borá</p></td><td><p>8.871,87</p></td></tr><tr><td><p>SP</p></td><td><p>350730</p></td><td><p>Boracéia</p></td><td><p>14.246,84</p></td></tr><tr><td><p>SP</p></td><td><p>350740</p></td><td><p>Borborema</p></td><td><p>29.844,99</p></td></tr><tr><td><p>SP</p></td><td><p>350745</p></td><td><p>Borebi</p></td><td><p>7.441,02</p></td></tr><tr><td><p>SP</p></td><td><p>350750</p></td><td><p>Botucatu</p></td><td><p>269.411,94</p></td></tr><tr><td><p>SP</p></td><td><p>350760</p></td><td><p>Bragança Paulista</p></td><td><p>373.955,64</p></td></tr><tr><td><p>SP</p></td><td><p>350770</p></td><td><p>Braúna</p></td><td><p>11.266,21</p></td></tr><tr><td><p>SP</p></td><td><p>350775</p></td><td><p>Brejo Alegre</p></td><td><p>7.664,34</p></td></tr><tr><td><p>SP</p></td><td><p>350780</p></td><td><p>Brodowski</p></td><td><p>45.533,88</p></td></tr><tr><td><p>SP</p></td><td><p>350790</p></td><td><p>Brotas</p></td><td><p>45.091,62</p></td></tr><tr><td><p>SP</p></td><td><p>350800</p></td><td><p>Buri</p></td><td><p>37.302,93</p></td></tr><tr><td><p>SP</p></td><td><p>350810</p></td><td><p>Buritama</p></td><td><p>31.829,49</p></td></tr><tr><td><p>SP</p></td><td><p>350820</p></td><td><p>Buritizal</p></td><td><p>9.723,45</p></td></tr><tr><td><p>SP</p></td><td><p>350830</p></td><td><p>Cabrália Paulista</p></td><td><p>13.323,09</p></td></tr><tr><td><p>SP</p></td><td><p>350840</p></td><td><p>Cabreúva</p></td><td><p>97.353,49</p></td></tr><tr><td><p>SP</p></td><td><p>350850</p></td><td><p>Caçapava</p></td><td><p>207.129,57</p></td></tr><tr><td><p>SP</p></td><td><p>350860</p></td><td><p>Cachoeira Paulista</p></td><td><p>61.940,97</p></td></tr><tr><td><p>SP</p></td><td><p>350870</p></td><td><p>Caconde</p></td><td><p>35.957,25</p></td></tr><tr><td><p>SP</p></td><td><p>350880</p></td><td><p>Cafelândia</p></td><td><p>33.349,05</p></td></tr><tr><td><p>SP</p></td><td><p>350890</p></td><td><p>Caiabu</p></td><td><p>9.324,52</p></td></tr><tr><td><p>SP</p></td><td><p>350900</p></td><td><p>Caieiras</p></td><td><p>266.248,31</p></td></tr><tr><td><p>SP</p></td><td><p>350910</p></td><td><p>Caiuá</p></td><td><p>11.507,02</p></td></tr><tr><td><p>SP</p></td><td><p>350920</p></td><td><p>Cajamar</p></td><td><p>200.367,29</p></td></tr><tr><td><p>SP</p></td><td><p>350925</p></td><td><p>Cajati</p></td><td><p>54.564,30</p></td></tr><tr><td><p>SP</p></td><td><p>350930</p></td><td><p>Cajobi</p></td><td><p>19.739,16</p></td></tr><tr><td><p>SP</p></td><td><p>350940</p></td><td><p>Cajuru</p></td><td><p>48.487,95</p></td></tr><tr><td><p>SP</p></td><td><p>350945</p></td><td><p>Campina do Monte Alegre</p></td><td><p>15.682,78</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>Campinas</p></td><td><p>2.686.807,67</p></td></tr><tr><td><p>SP</p></td><td><p>350960</p></td><td><p>Campo Limpo Paulista</p></td><td><p>155.962,80</p></td></tr><tr><td><p>SP</p></td><td><p>350970</p></td><td><p>Campos do Jordão</p></td><td><p>115.097,36</p></td></tr><tr><td><p>SP</p></td><td><p>350980</p></td><td><p>Campos Novos Paulista</p></td><td><p>10.341,13</p></td></tr></table>
+| UF | CÓD. IBGE | ENTE FEDERATIVO | PFVS ANUAL (R$) |
+| --- | --- | --- | --- |
+| SP | 350000 | SES/SP | 35.434.844,67 |
+| SP | 350010 | Adamantina | 66.412,71 |
+| SP | 350020 | Adolfo | 8.521,91 |
+| SP | 350030 | Aguaí | 67.110,12 |
+| SP | 350040 | Águas da Prata | 15.316,56 |
+| SP | 350050 | Águas de Lindóia | 41.385,23 |
+| SP | 350055 | Águas de Santa Bárbara | 15.752,91 |
+| SP | 350060 | Águas de São Pedro | 12.884,38 |
+| SP | 350070 | Agudos | 69.703,20 |
+| SP | 350075 | Alambari | 15.967,56 |
+| SP | 350080 | Alfredo Marcondes | 9.302,65 |
+| SP | 350090 | Altair | 9.307,20 |
+| SP | 350100 | Altinópolis | 30.653,91 |
+| SP | 350110 | Alto Alegre | 13.090,16 |
+| SP | 350115 | Alumínio | 37.243,29 |
+| SP | 350120 | Álvares Florence | 8.735,55 |
+| SP | 350130 | Álvares Machado | 46.896,57 |
+| SP | 350140 | Álvaro de Carvalho | 14.745,63 |
+| SP | 350150 | Alvinlândia | 8.090,75 |
+| SP | 350160 | Americana | 514.911,01 |
+| SP | 350170 | Américo Brasiliense | 74.067,21 |
+| SP | 350180 | Américo de Campos | 11.636,49 |
+| SP | 350190 | Amparo | 136.960,74 |
+| SP | 350200 | Analândia | 14.533,38 |
+| SP | 350210 | Andradina | 108.391,50 |
+| SP | 350220 | Angatuba | 46.558,26 |
+| SP | 350230 | Anhembi | 16.757,81 |
+| SP | 350240 | Anhumas | 9.253,95 |
+| SP | 350250 | Aparecida | 68.567,31 |
+| SP | 350260 | Aparecida d'Oeste | 9.427,63 |
+| SP | 350270 | Apiaí | 47.146,05 |
+| SP | 350275 | Araçariguama | 42.763,50 |
+| SP | 350280 | Araçatuba | 368.311,86 |
+| SP | 350290 | Araçoiaba da Serra | 61.415,55 |
+| SP | 350300 | Aramina | 11.183,32 |
+| SP | 350310 | Arandu | 16.042,14 |
+| SP | 350315 | Arapeí | 7.086,57 |
+| SP | 350320 | Araraquara | 436.155,30 |
+| SP | 350330 | Araras | 248.122,98 |
+| SP | 350335 | Arco-Íris | 10.033,61 |
+| SP | 350340 | Arealva | 15.974,28 |
+| SP | 350350 | Areias | 8.935,28 |
+| SP | 350360 | Areiópolis | 22.564,05 |
+| SP | 350370 | Ariranha | 20.396,09 |
+| SP | 350380 | Artur Nogueira | 111.827,43 |
+| SP | 350390 | Arujá | 217.803,60 |
+| SP | 350395 | Aspásia | 6.228,75 |
+| SP | 350400 | Assis | 194.526,36 |
+| SP | 350410 | Atibaia | 273.584,77 |
+| SP | 350420 | Auriflama | 32.996,40 |
+| SP | 350430 | Avaí | 10.900,32 |
+| SP | 350440 | Avanhandava | 24.781,68 |
+| SP | 350450 | Avaré | 169.115,31 |
+| SP | 350460 | Bady Bassitt | 31.833,27 |
+| SP | 350470 | Balbinos | 11.504,89 |
+| SP | 350480 | Bálsamo | 16.836,12 |
+| SP | 350490 | Bananal | 20.538,63 |
+| SP | 350500 | Barão de Antonina | 8.437,07 |
+| SP | 350510 | Barbosa | 13.704,39 |
+| SP | 350520 | Bariri | 65.397,78 |
+| SP | 350530 | Barra Bonita | 68.665,59 |
+| SP | 350535 | Barra do Chapéu | 15.317,41 |
+| SP | 350540 | Barra do Turvo | 17.789,42 |
+| SP | 350550 | Barretos | 288.005,82 |
+| SP | 350560 | Barrinha | 60.330,69 |
+| SP | 350570 | Barueri | 674.185,68 |
+| SP | 350580 | Bastos | 39.827,97 |
+| SP | 350590 | Batatais | 116.197,20 |
+| SP | 350600 | Bauru | 738.494,10 |
+| SP | 350610 | Bebedouro | 168.205,72 |
+| SP | 350620 | Bento de Abreu | 7.814,07 |
+| SP | 350630 | Bernardino de Campos | 21.130,20 |
+| SP | 350635 | Bertioga | 112.071,33 |
+| SP | 350640 | Bilac | 14.811,93 |
+| SP | 350650 | Birigui | 228.107,88 |
+| SP | 350660 | Biritiba-Mirim | 80.118,36 |
+| SP | 350670 | Boa Esperança do Sul | 27.834,03 |
+| SP | 350680 | Bocaina | 24.461,75 |
+| SP | 350690 | Bofete | 23.036,16 |
+| SP | 350700 | Boituva | 109.449,90 |
+| SP | 350710 | Bom Jesus dos Perdões | 45.403,47 |
+| SP | 350715 | Bom Sucesso de Itararé | 9.051,65 |
+| SP | 350720 | Borá | 8.871,87 |
+| SP | 350730 | Boracéia | 14.246,84 |
+| SP | 350740 | Borborema | 29.844,99 |
+| SP | 350745 | Borebi | 7.441,02 |
+| SP | 350750 | Botucatu | 269.411,94 |
+| SP | 350760 | Bragança Paulista | 373.955,64 |
+| SP | 350770 | Braúna | 11.266,21 |
+| SP | 350775 | Brejo Alegre | 7.664,34 |
+| SP | 350780 | Brodowski | 45.533,88 |
+| SP | 350790 | Brotas | 45.091,62 |
+| SP | 350800 | Buri | 37.302,93 |
+| SP | 350810 | Buritama | 31.829,49 |
+| SP | 350820 | Buritizal | 9.723,45 |
+| SP | 350830 | Cabrália Paulista | 13.323,09 |
+| SP | 350840 | Cabreúva | 97.353,49 |
+| SP | 350850 | Caçapava | 207.129,57 |
+| SP | 350860 | Cachoeira Paulista | 61.940,97 |
+| SP | 350870 | Caconde | 35.957,25 |
+| SP | 350880 | Cafelândia | 33.349,05 |
+| SP | 350890 | Caiabu | 9.324,52 |
+| SP | 350900 | Caieiras | 266.248,31 |
+| SP | 350910 | Caiuá | 11.507,02 |
+| SP | 350920 | Cajamar | 200.367,29 |
+| SP | 350925 | Cajati | 54.564,30 |
+| SP | 350930 | Cajobi | 19.739,16 |
+| SP | 350940 | Cajuru | 48.487,95 |
+| SP | 350945 | Campina do Monte Alegre | 15.682,78 |
+| SP | 350950 | Campinas | 2.686.807,67 |
+| SP | 350960 | Campo Limpo Paulista | 155.962,80 |
+| SP | 350970 | Campos do Jordão | 115.097,36 |
+| SP | 350980 | Campos Novos Paulista | 10.341,13 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>350990</p></td><td><p>Cananéia</p></td><td><p>28.184,39</p></td></tr><tr><td><p>SP</p></td><td><p>350995</p></td><td><p>Canas</p></td><td><p>10.582,93</p></td></tr><tr><td><p>SP</p></td><td><p>351000</p></td><td><p>Cândido Mota</p></td><td><p>65.772,24</p></td></tr><tr><td><p>SP</p></td><td><p>351010</p></td><td><p>Cândido Rodrigues</p></td><td><p>7.515,21</p></td></tr><tr><td><p>SP</p></td><td><p>351015</p></td><td><p>Canitar</p></td><td><p>10.687,71</p></td></tr><tr><td><p>SP</p></td><td><p>351020</p></td><td><p>Capão Bonito</p></td><td><p>89.705,07</p></td></tr><tr><td><p>SP</p></td><td><p>351030</p></td><td><p>Capela do Alto</p></td><td><p>37.809,45</p></td></tr><tr><td><p>SP</p></td><td><p>351040</p></td><td><p>Capivari</p></td><td><p>102.623,22</p></td></tr><tr><td><p>SP</p></td><td><p>351050</p></td><td><p>Caraguatatuba</p></td><td><p>280.725,54</p></td></tr><tr><td><p>SP</p></td><td><p>351060</p></td><td><p>Carapicuíba</p></td><td><p>1.052.790,95</p></td></tr><tr><td><p>SP</p></td><td><p>351070</p></td><td><p>Cardoso</p></td><td><p>23.299,92</p></td></tr><tr><td><p>SP</p></td><td><p>351080</p></td><td><p>Casa Branca</p></td><td><p>56.972,16</p></td></tr><tr><td><p>SP</p></td><td><p>351090</p></td><td><p>Cássia dos Coqueiros</p></td><td><p>11.016,50</p></td></tr><tr><td><p>SP</p></td><td><p>351100</p></td><td><p>Castilho</p></td><td><p>38.484,18</p></td></tr><tr><td><p>SP</p></td><td><p>351110</p></td><td><p>Catanduva</p></td><td><p>228.105,99</p></td></tr><tr><td><p>SP</p></td><td><p>351120</p></td><td><p>Catiguá</p></td><td><p>14.553,00</p></td></tr><tr><td><p>SP</p></td><td><p>351130</p></td><td><p>Cedral</p></td><td><p>16.955,19</p></td></tr><tr><td><p>SP</p></td><td><p>351140</p></td><td><p>Cerqueira César</p></td><td><p>39.625,08</p></td></tr><tr><td><p>SP</p></td><td><p>351150</p></td><td><p>Cerquilho</p></td><td><p>88.325,37</p></td></tr><tr><td><p>SP</p></td><td><p>351160</p></td><td><p>Cesário Lange</p></td><td><p>33.239,43</p></td></tr><tr><td><p>SP</p></td><td><p>351170</p></td><td><p>Charqueada</p></td><td><p>31.699,08</p></td></tr><tr><td><p>SP</p></td><td><p>351190</p></td><td><p>Clementina</p></td><td><p>19.164,99</p></td></tr><tr><td><p>SP</p></td><td><p>351200</p></td><td><p>Colina</p></td><td><p>34.730,64</p></td></tr><tr><td><p>SP</p></td><td><p>351210</p></td><td><p>Colômbia</p></td><td><p>15.847,75</p></td></tr><tr><td><p>SP</p></td><td><p>351220</p></td><td><p>Conchal</p></td><td><p>56.214,45</p></td></tr><tr><td><p>SP</p></td><td><p>351230</p></td><td><p>Conchas</p></td><td><p>33.335,82</p></td></tr><tr><td><p>SP</p></td><td><p>351240</p></td><td><p>Cordeirópolis</p></td><td><p>44.968,77</p></td></tr><tr><td><p>SP</p></td><td><p>351250</p></td><td><p>Coroados</p></td><td><p>11.736,26</p></td></tr><tr><td><p>SP</p></td><td><p>351260</p></td><td><p>Coronel Macedo</p></td><td><p>10.086,43</p></td></tr><tr><td><p>SP</p></td><td><p>351270</p></td><td><p>Corumbataí</p></td><td><p>13.071,19</p></td></tr><tr><td><p>SP</p></td><td><p>351280</p></td><td><p>Cosmópolis</p></td><td><p>130.572,54</p></td></tr><tr><td><p>SP</p></td><td><p>351290</p></td><td><p>Cosmorama</p></td><td><p>13.936,86</p></td></tr><tr><td><p>SP</p></td><td><p>351300</p></td><td><p>Cotia</p></td><td><p>631.115,48</p></td></tr><tr><td><p>SP</p></td><td><p>351310</p></td><td><p>Cravinhos</p></td><td><p>65.490,39</p></td></tr><tr><td><p>SP</p></td><td><p>351320</p></td><td><p>Cristais Paulista</p></td><td><p>15.921,36</p></td></tr><tr><td><p>SP</p></td><td><p>351330</p></td><td><p>Cruzália</p></td><td><p>6.595,36</p></td></tr><tr><td><p>SP</p></td><td><p>351340</p></td><td><p>Cruzeiro</p></td><td><p>154.458,36</p></td></tr><tr><td><p>SP</p></td><td><p>351350</p></td><td><p>Cubatão</p></td><td><p>367.692,12</p></td></tr><tr><td><p>SP</p></td><td><p>351360</p></td><td><p>Cunha</p></td><td><p>41.445,81</p></td></tr><tr><td><p>SP</p></td><td><p>351370</p></td><td><p>Descalvado</p></td><td><p>63.023,94</p></td></tr><tr><td><p>SP</p></td><td><p>351380</p></td><td><p>Diadema</p></td><td><p>1.053.029,88</p></td></tr><tr><td><p>SP</p></td><td><p>351385</p></td><td><p>Dirce Reis</p></td><td><p>6.236,47</p></td></tr><tr><td><p>SP</p></td><td><p>351390</p></td><td><p>Divinolândia</p></td><td><p>23.289,29</p></td></tr><tr><td><p>SP</p></td><td><p>351400</p></td><td><p>Dobrada</p></td><td><p>16.526,16</p></td></tr><tr><td><p>SP</p></td><td><p>351410</p></td><td><p>Dois Córregos</p></td><td><p>50.823,99</p></td></tr><tr><td><p>SP</p></td><td><p>351420</p></td><td><p>Dolcinópolis</p></td><td><p>6.610,03</p></td></tr><tr><td><p>SP</p></td><td><p>351430</p></td><td><p>Dourado</p></td><td><p>19.313,21</p></td></tr><tr><td><p>SP</p></td><td><p>351440</p></td><td><p>Dracena</p></td><td><p>87.552,36</p></td></tr><tr><td><p>SP</p></td><td><p>351450</p></td><td><p>Duartina</p></td><td><p>23.717,61</p></td></tr><tr><td><p>SP</p></td><td><p>351460</p></td><td><p>Dumont</p></td><td><p>20.712,14</p></td></tr><tr><td><p>SP</p></td><td><p>351470</p></td><td><p>Echaporã</p></td><td><p>15.772,84</p></td></tr><tr><td><p>SP</p></td><td><p>351480</p></td><td><p>Eldorado</p></td><td><p>34.509,61</p></td></tr><tr><td><p>SP</p></td><td><p>351490</p></td><td><p>Elias Fausto</p></td><td><p>32.872,77</p></td></tr><tr><td><p>SP</p></td><td><p>351492</p></td><td><p>Elisiário</p></td><td><p>8.714,14</p></td></tr><tr><td><p>SP</p></td><td><p>351495</p></td><td><p>Embaúba</p></td><td><p>7.053,98</p></td></tr><tr><td><p>SP</p></td><td><p>351500</p></td><td><p>Embu</p></td><td><p>683.795,07</p></td></tr><tr><td><p>SP</p></td><td><p>351510</p></td><td><p>Embu-Guaçu</p></td><td><p>172.040,40</p></td></tr><tr><td><p>SP</p></td><td><p>351512</p></td><td><p>Emilianópolis</p></td><td><p>8.073,68</p></td></tr><tr><td><p>SP</p></td><td><p>351515</p></td><td><p>Engenheiro Coelho</p></td><td><p>36.849,33</p></td></tr><tr><td><p>SP</p></td><td><p>351518</p></td><td><p>Espírito Santo do Pinhal</p></td><td><p>83.481,30</p></td></tr><tr><td><p>SP</p></td><td><p>351519</p></td><td><p>Espírito Santo do Turvo</p></td><td><p>10.180,36</p></td></tr><tr><td><p>SP</p></td><td><p>351520</p></td><td><p>Estrela d'Oeste</p></td><td><p>16.000,74</p></td></tr><tr><td><p>SP</p></td><td><p>351530</p></td><td><p>Estrela do Norte</p></td><td><p>7.473,48</p></td></tr><tr><td><p>SP</p></td><td><p>351535</p></td><td><p>Euclides da Cunha Paulista</p></td><td><p>18.066,51</p></td></tr><tr><td><p>SP</p></td><td><p>351540</p></td><td><p>Fartura</p></td><td><p>30.292,92</p></td></tr><tr><td><p>SP</p></td><td><p>351550</p></td><td><p>Fernandópolis</p></td><td><p>129.786,30</p></td></tr><tr><td><p>SP</p></td><td><p>351560</p></td><td><p>Fernando Prestes</p></td><td><p>11.393,16</p></td></tr><tr><td><p>SP</p></td><td><p>351565</p></td><td><p>Fernão</p></td><td><p>6.180,52</p></td></tr><tr><td><p>SP</p></td><td><p>351570</p></td><td><p>Ferraz de Vasconcelos</p></td><td><p>494.139,57</p></td></tr><tr><td><p>SP</p></td><td><p>351580</p></td><td><p>Flora Rica</p></td><td><p>5.792,96</p></td></tr><tr><td><p>SP</p></td><td><p>351590</p></td><td><p>Floreal</p></td><td><p>7.691,60</p></td></tr><tr><td><p>SP</p></td><td><p>351600</p></td><td><p>Flórida Paulista</p></td><td><p>26.992,98</p></td></tr><tr><td><p>SP</p></td><td><p>351610</p></td><td><p>Florínia</p></td><td><p>11.222,15</p></td></tr><tr><td><p>SP</p></td><td><p>351620</p></td><td><p>Franca</p></td><td><p>1.136.277,93</p></td></tr><tr><td><p>SP</p></td><td><p>351630</p></td><td><p>Francisco Morato</p></td><td><p>465.173,64</p></td></tr><tr><td><p>SP</p></td><td><p>351640</p></td><td><p>Franco da Rocha</p></td><td><p>376.745,04</p></td></tr><tr><td><p>SP</p></td><td><p>351650</p></td><td><p>Gabriel Monteiro</p></td><td><p>7.470,53</p></td></tr><tr><td><p>SP</p></td><td><p>351660</p></td><td><p>Gália</p></td><td><p>16.430,11</p></td></tr><tr><td><p>SP</p></td><td><p>351670</p></td><td><p>Garça</p></td><td><p>84.259,98</p></td></tr><tr><td><p>SP</p></td><td><p>351680</p></td><td><p>Gastão Vidigal</p></td><td><p>10.158,04</p></td></tr><tr><td><p>SP</p></td><td><p>351685</p></td><td><p>Gavião Peixoto</p></td><td><p>10.113,27</p></td></tr><tr><td><p>SP</p></td><td><p>351690</p></td><td><p>General Salgado</p></td><td><p>20.697,39</p></td></tr><tr><td><p>SP</p></td><td><p>351700</p></td><td><p>Getulina</p></td><td><p>21.474,18</p></td></tr><tr><td><p>SP</p></td><td><p>351710</p></td><td><p>Glicério</p></td><td><p>10.136,36</p></td></tr><tr><td><p>SP</p></td><td><p>351720</p></td><td><p>Guaiçara</p></td><td><p>22.432,41</p></td></tr><tr><td><p>SP</p></td><td><p>351730</p></td><td><p>Guaimbê</p></td><td><p>11.369,74</p></td></tr><tr><td><p>SP</p></td><td><p>351740</p></td><td><p>Guaíra</p></td><td><p>76.142,43</p></td></tr><tr><td><p>SP</p></td><td><p>351750</p></td><td><p>Guapiaçu</p></td><td><p>39.003,93</p></td></tr><tr><td><p>SP</p></td><td><p>351760</p></td><td><p>Guapiara</p></td><td><p>36.211,72</p></td></tr><tr><td><p>SP</p></td><td><p>351770</p></td><td><p>Guará</p></td><td><p>39.843,09</p></td></tr><tr><td><p>SP</p></td><td><p>351780</p></td><td><p>Guaraçaí</p></td><td><p>16.000,74</p></td></tr><tr><td><p>SP</p></td><td><p>351790</p></td><td><p>Guaraci</p></td><td><p>20.721,96</p></td></tr><tr><td><p>SP</p></td><td><p>351800</p></td><td><p>Guarani d'Oeste</p></td><td><p>6.458,45</p></td></tr><tr><td><p>SP</p></td><td><p>351810</p></td><td><p>Guarantã</p></td><td><p>12.610,08</p></td></tr><tr><td><p>SP</p></td><td><p>351820</p></td><td><p>Guararapes</p></td><td><p>61.716,06</p></td></tr><tr><td><p>SP</p></td><td><p>351830</p></td><td><p>Guararema</p></td><td><p>78.529,94</p></td></tr><tr><td><p>SP</p></td><td><p>351840</p></td><td><p>Guaratinguetá</p></td><td><p>227.588,13</p></td></tr><tr><td><p>SP</p></td><td><p>351850</p></td><td><p>Guareí</p></td><td><p>33.171,39</p></td></tr><tr><td><p>SP</p></td><td><p>351860</p></td><td><p>Guariba</p></td><td><p>74.118,24</p></td></tr><tr><td><p>SP</p></td><td><p>351870</p></td><td><p>Guarujá</p></td><td><p>661.791,36</p></td></tr><tr><td><p>SP</p></td><td><p>351880</p></td><td><p>Guarulhos</p></td><td><p>4.449.323,54</p></td></tr><tr><td><p>SP</p></td><td><p>351885</p></td><td><p>Guatapará</p></td><td><p>14.261,94</p></td></tr><tr><td><p>SP</p></td><td><p>351890</p></td><td><p>Guzolândia</p></td><td><p>14.761,98</p></td></tr><tr><td><p>SP</p></td><td><p>351900</p></td><td><p>Herculândia</p></td><td><p>17.760,33</p></td></tr><tr><td><p>SP</p></td><td><p>351905</p></td><td><p>Holambra</p></td><td><p>31.323,51</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>Hortolândia</p></td><td><p>510.090,53</p></td></tr><tr><td><p>SP</p></td><td><p>351910</p></td><td><p>Iacanga</p></td><td><p>21.438,27</p></td></tr><tr><td><p>SP</p></td><td><p>351920</p></td><td><p>Iacri</p></td><td><p>12.180,09</p></td></tr><tr><td><p>SP</p></td><td><p>351925</p></td><td><p>Iaras</p></td><td><p>20.254,53</p></td></tr><tr><td><p>SP</p></td><td><p>351930</p></td><td><p>Ibaté</p></td><td><p>64.687,14</p></td></tr><tr><td><p>SP</p></td><td><p>351940</p></td><td><p>Ibirá</p></td><td><p>22.861,44</p></td></tr><tr><td><p>SP</p></td><td><p>351950</p></td><td><p>Ibirarema</p></td><td><p>14.250,60</p></td></tr><tr><td><p>SP</p></td><td><p>351960</p></td><td><p>Ibitinga</p></td><td><p>110.971,35</p></td></tr><tr><td><p>SP</p></td><td><p>351970</p></td><td><p>Ibiúna</p></td><td><p>169.060,89</p></td></tr><tr><td><p>SP</p></td><td><p>351980</p></td><td><p>Icém</p></td><td><p>15.331,68</p></td></tr><tr><td><p>SP</p></td><td><p>351990</p></td><td><p>Iepê</p></td><td><p>15.314,67</p></td></tr><tr><td><p>SP</p></td><td><p>352000</p></td><td><p>Igaraçu do Tietê</p></td><td><p>46.486,44</p></td></tr><tr><td><p>SP</p></td><td><p>352010</p></td><td><p>Igarapava</p></td><td><p>56.837,97</p></td></tr><tr><td><p>SP</p></td><td><p>352020</p></td><td><p>Igaratá</p></td><td><p>17.847,27</p></td></tr><tr><td><p>SP</p></td><td><p>352030</p></td><td><p>Iguape</p></td><td><p>68.536,44</p></td></tr><tr><td><p>SP</p></td><td><p>352040</p></td><td><p>Ilhabela</p></td><td><p>63.039,06</p></td></tr><tr><td><p>SP</p></td><td><p>352042</p></td><td><p>Ilha Comprida</p></td><td><p>20.139,84</p></td></tr><tr><td><p>SP</p></td><td><p>352044</p></td><td><p>Ilha Solteira</p></td><td><p>50.160,60</p></td></tr><tr><td><p>SP</p></td><td><p>352050</p></td><td><p>Indaiatuba</p></td><td><p>452.847,78</p></td></tr><tr><td><p>SP</p></td><td><p>352060</p></td><td><p>Indiana</p></td><td><p>10.242,11</p></td></tr><tr><td><p>SP</p></td><td><p>352070</p></td><td><p>Indiaporã</p></td><td><p>8.963,30</p></td></tr><tr><td><p>SP</p></td><td><p>352080</p></td><td><p>Inúbia Paulista</p></td><td><p>13.112,17</p></td></tr><tr><td><p>SP</p></td><td><p>352090</p></td><td><p>Ipaussu</p></td><td><p>30.006,37</p></td></tr><tr><td><p>SP</p></td><td><p>352100</p></td><td><p>Iperó</p></td><td><p>65.985,57</p></td></tr><tr><td><p>SP</p></td><td><p>352110</p></td><td><p>Ipeúna</p></td><td><p>17.890,12</p></td></tr><tr><td><p>SP</p></td><td><p>352115</p></td><td><p>Ipiguá</p></td><td><p>10.911,95</p></td></tr><tr><td><p>SP</p></td><td><p>352120</p></td><td><p>Iporanga</p></td><td><p>13.258,79</p></td></tr><tr><td><p>SP</p></td><td><p>352130</p></td><td><p>Ipuã</p></td><td><p>30.111,48</p></td></tr><tr><td><p>SP</p></td><td><p>352140</p></td><td><p>Iracemápolis</p></td><td><p>43.968,96</p></td></tr><tr><td><p>SP</p></td><td><p>352150</p></td><td><p>Irapuã</p></td><td><p>14.889,42</p></td></tr><tr><td><p>SP</p></td><td><p>352160</p></td><td><p>Irapuru</p></td><td><p>15.588,72</p></td></tr><tr><td><p>SP</p></td><td><p>352170</p></td><td><p>Itaberá</p></td><td><p>33.791,31</p></td></tr><tr><td><p>SP</p></td><td><p>352180</p></td><td><p>Itaí</p></td><td><p>50.134,14</p></td></tr><tr><td><p>SP</p></td><td><p>352190</p></td><td><p>Itajobi</p></td><td><p>28.814,94</p></td></tr><tr><td><p>SP</p></td><td><p>352200</p></td><td><p>Itaju</p></td><td><p>8.947,44</p></td></tr><tr><td><p>SP</p></td><td><p>352210</p></td><td><p>Itanhaém</p></td><td><p>186.408,81</p></td></tr><tr><td><p>SP</p></td><td><p>352215</p></td><td><p>Itaóca</p></td><td><p>8.196,99</p></td></tr><tr><td><p>SP</p></td><td><p>352220</p></td><td><p>Itapecerica da Serra</p></td><td><p>463.343,74</p></td></tr><tr><td><p>SP</p></td><td><p>352230</p></td><td><p>Itapetininga</p></td><td><p>302.532,30</p></td></tr><tr><td><p>SP</p></td><td><p>352240</p></td><td><p>Itapeva</p></td><td><p>236.847,30</p></td></tr><tr><td><p>SP</p></td><td><p>352250</p></td><td><p>Itapevi</p></td><td><p>578.345,04</p></td></tr><tr><td><p>SP</p></td><td><p>352260</p></td><td><p>Itapira</p></td><td><p>139.565,16</p></td></tr><tr><td><p>SP</p></td><td><p>352265</p></td><td><p>Itapirapuã Paulista</p></td><td><p>9.412,59</p></td></tr><tr><td><p>SP</p></td><td><p>352270</p></td><td><p>Itápolis</p></td><td><p>80.791,83</p></td></tr><tr><td><p>SP</p></td><td><p>352280</p></td><td><p>Itaporanga</p></td><td><p>28.661,85</p></td></tr><tr><td><p>SP</p></td><td><p>352290</p></td><td><p>Itapuí</p></td><td><p>25.738,02</p></td></tr><tr><td><p>SP</p></td><td><p>352300</p></td><td><p>Itapura</p></td><td><p>10.273,61</p></td></tr><tr><td><p>SP</p></td><td><p>352310</p></td><td><p>Itaquaquecetuba</p></td><td><p>977.688,49</p></td></tr><tr><td><p>SP</p></td><td><p>352320</p></td><td><p>Itararé</p></td><td><p>102.442,49</p></td></tr><tr><td><p>SP</p></td><td><p>352330</p></td><td><p>Itariri</p></td><td><p>34.676,38</p></td></tr><tr><td><p>SP</p></td><td><p>352340</p></td><td><p>Itatiba</p></td><td><p>220.190,67</p></td></tr><tr><td><p>SP</p></td><td><p>352350</p></td><td><p>Itatinga</p></td><td><p>40.973,58</p></td></tr><tr><td><p>SP</p></td><td><p>352360</p></td><td><p>Itirapina</p></td><td><p>33.243,21</p></td></tr><tr><td><p>SP</p></td><td><p>352370</p></td><td><p>Itirapuã</p></td><td><p>12.305,30</p></td></tr><tr><td><p>SP</p></td><td><p>352380</p></td><td><p>Itobi</p></td><td><p>14.842,17</p></td></tr><tr><td><p>SP</p></td><td><p>352390</p></td><td><p>Itu</p></td><td><p>321.596,73</p></td></tr><tr><td><p>SP</p></td><td><p>352400</p></td><td><p>Itupeva</p></td><td><p>107.788,59</p></td></tr><tr><td><p>SP</p></td><td><p>352410</p></td><td><p>Ituverava</p></td><td><p>78.272,46</p></td></tr><tr><td><p>SP</p></td><td><p>352420</p></td><td><p>Jaborandi</p></td><td><p>13.073,13</p></td></tr></table>
+| SP | 350990 | Cananéia | 28.184,39 |
+| --- | --- | --- | --- |
+| SP | 350995 | Canas | 10.582,93 |
+| SP | 351000 | Cândido Mota | 65.772,24 |
+| SP | 351010 | Cândido Rodrigues | 7.515,21 |
+| SP | 351015 | Canitar | 10.687,71 |
+| SP | 351020 | Capão Bonito | 89.705,07 |
+| SP | 351030 | Capela do Alto | 37.809,45 |
+| SP | 351040 | Capivari | 102.623,22 |
+| SP | 351050 | Caraguatatuba | 280.725,54 |
+| SP | 351060 | Carapicuíba | 1.052.790,95 |
+| SP | 351070 | Cardoso | 23.299,92 |
+| SP | 351080 | Casa Branca | 56.972,16 |
+| SP | 351090 | Cássia dos Coqueiros | 11.016,50 |
+| SP | 351100 | Castilho | 38.484,18 |
+| SP | 351110 | Catanduva | 228.105,99 |
+| SP | 351120 | Catiguá | 14.553,00 |
+| SP | 351130 | Cedral | 16.955,19 |
+| SP | 351140 | Cerqueira César | 39.625,08 |
+| SP | 351150 | Cerquilho | 88.325,37 |
+| SP | 351160 | Cesário Lange | 33.239,43 |
+| SP | 351170 | Charqueada | 31.699,08 |
+| SP | 351190 | Clementina | 19.164,99 |
+| SP | 351200 | Colina | 34.730,64 |
+| SP | 351210 | Colômbia | 15.847,75 |
+| SP | 351220 | Conchal | 56.214,45 |
+| SP | 351230 | Conchas | 33.335,82 |
+| SP | 351240 | Cordeirópolis | 44.968,77 |
+| SP | 351250 | Coroados | 11.736,26 |
+| SP | 351260 | Coronel Macedo | 10.086,43 |
+| SP | 351270 | Corumbataí | 13.071,19 |
+| SP | 351280 | Cosmópolis | 130.572,54 |
+| SP | 351290 | Cosmorama | 13.936,86 |
+| SP | 351300 | Cotia | 631.115,48 |
+| SP | 351310 | Cravinhos | 65.490,39 |
+| SP | 351320 | Cristais Paulista | 15.921,36 |
+| SP | 351330 | Cruzália | 6.595,36 |
+| SP | 351340 | Cruzeiro | 154.458,36 |
+| SP | 351350 | Cubatão | 367.692,12 |
+| SP | 351360 | Cunha | 41.445,81 |
+| SP | 351370 | Descalvado | 63.023,94 |
+| SP | 351380 | Diadema | 1.053.029,88 |
+| SP | 351385 | Dirce Reis | 6.236,47 |
+| SP | 351390 | Divinolândia | 23.289,29 |
+| SP | 351400 | Dobrada | 16.526,16 |
+| SP | 351410 | Dois Córregos | 50.823,99 |
+| SP | 351420 | Dolcinópolis | 6.610,03 |
+| SP | 351430 | Dourado | 19.313,21 |
+| SP | 351440 | Dracena | 87.552,36 |
+| SP | 351450 | Duartina | 23.717,61 |
+| SP | 351460 | Dumont | 20.712,14 |
+| SP | 351470 | Echaporã | 15.772,84 |
+| SP | 351480 | Eldorado | 34.509,61 |
+| SP | 351490 | Elias Fausto | 32.872,77 |
+| SP | 351492 | Elisiário | 8.714,14 |
+| SP | 351495 | Embaúba | 7.053,98 |
+| SP | 351500 | Embu | 683.795,07 |
+| SP | 351510 | Embu-Guaçu | 172.040,40 |
+| SP | 351512 | Emilianópolis | 8.073,68 |
+| SP | 351515 | Engenheiro Coelho | 36.849,33 |
+| SP | 351518 | Espírito Santo do Pinhal | 83.481,30 |
+| SP | 351519 | Espírito Santo do Turvo | 10.180,36 |
+| SP | 351520 | Estrela d'Oeste | 16.000,74 |
+| SP | 351530 | Estrela do Norte | 7.473,48 |
+| SP | 351535 | Euclides da Cunha Paulista | 18.066,51 |
+| SP | 351540 | Fartura | 30.292,92 |
+| SP | 351550 | Fernandópolis | 129.786,30 |
+| SP | 351560 | Fernando Prestes | 11.393,16 |
+| SP | 351565 | Fernão | 6.180,52 |
+| SP | 351570 | Ferraz de Vasconcelos | 494.139,57 |
+| SP | 351580 | Flora Rica | 5.792,96 |
+| SP | 351590 | Floreal | 7.691,60 |
+| SP | 351600 | Flórida Paulista | 26.992,98 |
+| SP | 351610 | Florínia | 11.222,15 |
+| SP | 351620 | Franca | 1.136.277,93 |
+| SP | 351630 | Francisco Morato | 465.173,64 |
+| SP | 351640 | Franco da Rocha | 376.745,04 |
+| SP | 351650 | Gabriel Monteiro | 7.470,53 |
+| SP | 351660 | Gália | 16.430,11 |
+| SP | 351670 | Garça | 84.259,98 |
+| SP | 351680 | Gastão Vidigal | 10.158,04 |
+| SP | 351685 | Gavião Peixoto | 10.113,27 |
+| SP | 351690 | General Salgado | 20.697,39 |
+| SP | 351700 | Getulina | 21.474,18 |
+| SP | 351710 | Glicério | 10.136,36 |
+| SP | 351720 | Guaiçara | 22.432,41 |
+| SP | 351730 | Guaimbê | 11.369,74 |
+| SP | 351740 | Guaíra | 76.142,43 |
+| SP | 351750 | Guapiaçu | 39.003,93 |
+| SP | 351760 | Guapiara | 36.211,72 |
+| SP | 351770 | Guará | 39.843,09 |
+| SP | 351780 | Guaraçaí | 16.000,74 |
+| SP | 351790 | Guaraci | 20.721,96 |
+| SP | 351800 | Guarani d'Oeste | 6.458,45 |
+| SP | 351810 | Guarantã | 12.610,08 |
+| SP | 351820 | Guararapes | 61.716,06 |
+| SP | 351830 | Guararema | 78.529,94 |
+| SP | 351840 | Guaratinguetá | 227.588,13 |
+| SP | 351850 | Guareí | 33.171,39 |
+| SP | 351860 | Guariba | 74.118,24 |
+| SP | 351870 | Guarujá | 661.791,36 |
+| SP | 351880 | Guarulhos | 4.449.323,54 |
+| SP | 351885 | Guatapará | 14.261,94 |
+| SP | 351890 | Guzolândia | 14.761,98 |
+| SP | 351900 | Herculândia | 17.760,33 |
+| SP | 351905 | Holambra | 31.323,51 |
+| SP | 351907 | Hortolândia | 510.090,53 |
+| SP | 351910 | Iacanga | 21.438,27 |
+| SP | 351920 | Iacri | 12.180,09 |
+| SP | 351925 | Iaras | 20.254,53 |
+| SP | 351930 | Ibaté | 64.687,14 |
+| SP | 351940 | Ibirá | 22.861,44 |
+| SP | 351950 | Ibirarema | 14.250,60 |
+| SP | 351960 | Ibitinga | 110.971,35 |
+| SP | 351970 | Ibiúna | 169.060,89 |
+| SP | 351980 | Icém | 15.331,68 |
+| SP | 351990 | Iepê | 15.314,67 |
+| SP | 352000 | Igaraçu do Tietê | 46.486,44 |
+| SP | 352010 | Igarapava | 56.837,97 |
+| SP | 352020 | Igaratá | 17.847,27 |
+| SP | 352030 | Iguape | 68.536,44 |
+| SP | 352040 | Ilhabela | 63.039,06 |
+| SP | 352042 | Ilha Comprida | 20.139,84 |
+| SP | 352044 | Ilha Solteira | 50.160,60 |
+| SP | 352050 | Indaiatuba | 452.847,78 |
+| SP | 352060 | Indiana | 10.242,11 |
+| SP | 352070 | Indiaporã | 8.963,30 |
+| SP | 352080 | Inúbia Paulista | 13.112,17 |
+| SP | 352090 | Ipaussu | 30.006,37 |
+| SP | 352100 | Iperó | 65.985,57 |
+| SP | 352110 | Ipeúna | 17.890,12 |
+| SP | 352115 | Ipiguá | 10.911,95 |
+| SP | 352120 | Iporanga | 13.258,79 |
+| SP | 352130 | Ipuã | 30.111,48 |
+| SP | 352140 | Iracemápolis | 43.968,96 |
+| SP | 352150 | Irapuã | 14.889,42 |
+| SP | 352160 | Irapuru | 15.588,72 |
+| SP | 352170 | Itaberá | 33.791,31 |
+| SP | 352180 | Itaí | 50.134,14 |
+| SP | 352190 | Itajobi | 28.814,94 |
+| SP | 352200 | Itaju | 8.947,44 |
+| SP | 352210 | Itanhaém | 186.408,81 |
+| SP | 352215 | Itaóca | 8.196,99 |
+| SP | 352220 | Itapecerica da Serra | 463.343,74 |
+| SP | 352230 | Itapetininga | 302.532,30 |
+| SP | 352240 | Itapeva | 236.847,30 |
+| SP | 352250 | Itapevi | 578.345,04 |
+| SP | 352260 | Itapira | 139.565,16 |
+| SP | 352265 | Itapirapuã Paulista | 9.412,59 |
+| SP | 352270 | Itápolis | 80.791,83 |
+| SP | 352280 | Itaporanga | 28.661,85 |
+| SP | 352290 | Itapuí | 25.738,02 |
+| SP | 352300 | Itapura | 10.273,61 |
+| SP | 352310 | Itaquaquecetuba | 977.688,49 |
+| SP | 352320 | Itararé | 102.442,49 |
+| SP | 352330 | Itariri | 34.676,38 |
+| SP | 352340 | Itatiba | 220.190,67 |
+| SP | 352350 | Itatinga | 40.973,58 |
+| SP | 352360 | Itirapina | 33.243,21 |
+| SP | 352370 | Itirapuã | 12.305,30 |
+| SP | 352380 | Itobi | 14.842,17 |
+| SP | 352390 | Itu | 321.596,73 |
+| SP | 352400 | Itupeva | 107.788,59 |
+| SP | 352410 | Ituverava | 78.272,46 |
+| SP | 352420 | Jaborandi | 13.073,13 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>352430</p></td><td><p>Jaboticabal</p></td><td><p>144.704,07</p></td></tr><tr><td><p>SP</p></td><td><p>352440</p></td><td><p>Jacareí</p></td><td><p>434.418,39</p></td></tr><tr><td><p>SP</p></td><td><p>352450</p></td><td><p>Jaci</p></td><td><p>12.998,84</p></td></tr><tr><td><p>SP</p></td><td><p>352460</p></td><td><p>Jacupiranga</p></td><td><p>36.380,86</p></td></tr><tr><td><p>SP</p></td><td><p>352470</p></td><td><p>Jaguariúna</p></td><td><p>121.250,30</p></td></tr><tr><td><p>SP</p></td><td><p>352480</p></td><td><p>Jales</p></td><td><p>92.817,90</p></td></tr><tr><td><p>SP</p></td><td><p>352490</p></td><td><p>Jambeiro</p></td><td><p>12.423,13</p></td></tr><tr><td><p>SP</p></td><td><p>352500</p></td><td><p>Jandira</p></td><td><p>306.159,84</p></td></tr><tr><td><p>SP</p></td><td><p>352510</p></td><td><p>Jardinópolis</p></td><td><p>81.088,56</p></td></tr><tr><td><p>SP</p></td><td><p>352520</p></td><td><p>Jarinu</p></td><td><p>53.940,60</p></td></tr><tr><td><p>SP</p></td><td><p>352530</p></td><td><p>Jaú</p></td><td><p>330.578,82</p></td></tr><tr><td><p>SP</p></td><td><p>352540</p></td><td><p>Jeriquara</p></td><td><p>7.991,42</p></td></tr><tr><td><p>SP</p></td><td><p>352550</p></td><td><p>Joanópolis</p></td><td><p>24.469,83</p></td></tr><tr><td><p>SP</p></td><td><p>352560</p></td><td><p>João Ramalho</p></td><td><p>9.772,55</p></td></tr><tr><td><p>SP</p></td><td><p>352570</p></td><td><p>José Bonifácio</p></td><td><p>68.414,22</p></td></tr><tr><td><p>SP</p></td><td><p>352580</p></td><td><p>Júlio Mesquita</p></td><td><p>10.095,11</p></td></tr><tr><td><p>SP</p></td><td><p>352585</p></td><td><p>Jumirim</p></td><td><p>8.384,11</p></td></tr><tr><td><p>SP</p></td><td><p>352590</p></td><td><p>Jundiaí</p></td><td><p>821.349,67</p></td></tr><tr><td><p>SP</p></td><td><p>352600</p></td><td><p>Junqueirópolis</p></td><td><p>38.467,17</p></td></tr><tr><td><p>SP</p></td><td><p>352610</p></td><td><p>Juquiá</p></td><td><p>39.261,06</p></td></tr><tr><td><p>SP</p></td><td><p>352620</p></td><td><p>Juquitiba</p></td><td><p>79.624,39</p></td></tr><tr><td><p>SP</p></td><td><p>352630</p></td><td><p>Lagoinha</p></td><td><p>10.257,36</p></td></tr><tr><td><p>SP</p></td><td><p>352640</p></td><td><p>Laranjal Paulista</p></td><td><p>52.712,10</p></td></tr><tr><td><p>SP</p></td><td><p>352650</p></td><td><p>Lavínia</p></td><td><p>21.084,84</p></td></tr><tr><td><p>SP</p></td><td><p>352660</p></td><td><p>Lavrinhas</p></td><td><p>13.513,50</p></td></tr><tr><td><p>SP</p></td><td><p>352670</p></td><td><p>Leme</p></td><td><p>191.237,76</p></td></tr><tr><td><p>SP</p></td><td><p>352680</p></td><td><p>Lençóis Paulista</p></td><td><p>126.979,65</p></td></tr><tr><td><p>SP</p></td><td><p>352690</p></td><td><p>Limeira</p></td><td><p>568.721,79</p></td></tr><tr><td><p>SP</p></td><td><p>352700</p></td><td><p>Lindóia</p></td><td><p>18.327,02</p></td></tr><tr><td><p>SP</p></td><td><p>352710</p></td><td><p>Lins</p></td><td><p>148.674,20</p></td></tr><tr><td><p>SP</p></td><td><p>352720</p></td><td><p>Lorena</p></td><td><p>166.282,20</p></td></tr><tr><td><p>SP</p></td><td><p>352725</p></td><td><p>Lourdes</p></td><td><p>6.891,26</p></td></tr><tr><td><p>SP</p></td><td><p>352730</p></td><td><p>Louveira</p></td><td><p>86.792,58</p></td></tr><tr><td><p>SP</p></td><td><p>352740</p></td><td><p>Lucélia</p></td><td><p>40.561,29</p></td></tr><tr><td><p>SP</p></td><td><p>352750</p></td><td><p>Lucianópolis</p></td><td><p>7.014,31</p></td></tr><tr><td><p>SP</p></td><td><p>352760</p></td><td><p>Luís Antônio</p></td><td><p>26.499,69</p></td></tr><tr><td><p>SP</p></td><td><p>352770</p></td><td><p>Luiziânia</p></td><td><p>11.398,95</p></td></tr><tr><td><p>SP</p></td><td><p>352780</p></td><td><p>Lupércio</p></td><td><p>9.839,02</p></td></tr><tr><td><p>SP</p></td><td><p>352790</p></td><td><p>Lutécia</p></td><td><p>7.334,53</p></td></tr><tr><td><p>SP</p></td><td><p>352800</p></td><td><p>Macatuba</p></td><td><p>32.339,79</p></td></tr><tr><td><p>SP</p></td><td><p>352810</p></td><td><p>Macaubal</p></td><td><p>15.282,54</p></td></tr><tr><td><p>SP</p></td><td><p>352820</p></td><td><p>Macedônia</p></td><td><p>8.688,65</p></td></tr><tr><td><p>SP</p></td><td><p>352830</p></td><td><p>Magda</p></td><td><p>7.957,81</p></td></tr><tr><td><p>SP</p></td><td><p>352840</p></td><td><p>Mairinque</p></td><td><p>88.011,63</p></td></tr><tr><td><p>SP</p></td><td><p>352850</p></td><td><p>Mairiporã</p></td><td><p>240.914,52</p></td></tr><tr><td><p>SP</p></td><td><p>352860</p></td><td><p>Manduri</p></td><td><p>20.603,52</p></td></tr><tr><td><p>SP</p></td><td><p>352870</p></td><td><p>Marabá Paulista</p></td><td><p>11.489,19</p></td></tr><tr><td><p>SP</p></td><td><p>352880</p></td><td><p>Maracaí</p></td><td><p>26.424,09</p></td></tr><tr><td><p>SP</p></td><td><p>352885</p></td><td><p>Marapoama</p></td><td><p>12.027,80</p></td></tr><tr><td><p>SP</p></td><td><p>352890</p></td><td><p>Mariápolis</p></td><td><p>13.099,35</p></td></tr><tr><td><p>SP</p></td><td><p>352900</p></td><td><p>Marília</p></td><td><p>444.592,26</p></td></tr><tr><td><p>SP</p></td><td><p>352910</p></td><td><p>Marinópolis</p></td><td><p>6.612,75</p></td></tr><tr><td><p>SP</p></td><td><p>352920</p></td><td><p>Martinópolis</p></td><td><p>49.372,47</p></td></tr><tr><td><p>SP</p></td><td><p>352930</p></td><td><p>Matão</p></td><td><p>155.560,23</p></td></tr><tr><td><p>SP</p></td><td><p>352940</p></td><td><p>Mauá</p></td><td><p>1.260.252,60</p></td></tr><tr><td><p>SP</p></td><td><p>352950</p></td><td><p>Mendonça</p></td><td><p>11.028,33</p></td></tr><tr><td><p>SP</p></td><td><p>352960</p></td><td><p>Meridiano</p></td><td><p>8.884,10</p></td></tr><tr><td><p>SP</p></td><td><p>352965</p></td><td><p>Mesópolis</p></td><td><p>6.339,32</p></td></tr><tr><td><p>SP</p></td><td><p>352970</p></td><td><p>Miguelópolis</p></td><td><p>41.528,97</p></td></tr><tr><td><p>SP</p></td><td><p>352980</p></td><td><p>Mineiros do Tietê</p></td><td><p>24.214,68</p></td></tr><tr><td><p>SP</p></td><td><p>352990</p></td><td><p>Miracatu</p></td><td><p>41.607,25</p></td></tr><tr><td><p>SP</p></td><td><p>353000</p></td><td><p>Mira Estrela</p></td><td><p>7.933,71</p></td></tr><tr><td><p>SP</p></td><td><p>353010</p></td><td><p>Mirandópolis</p></td><td><p>55.405,35</p></td></tr><tr><td><p>SP</p></td><td><p>353020</p></td><td><p>Mirante do Paranapanema</p></td><td><p>34.265,70</p></td></tr><tr><td><p>SP</p></td><td><p>353030</p></td><td><p>Mirassol</p></td><td><p>111.056,40</p></td></tr><tr><td><p>SP</p></td><td><p>353040</p></td><td><p>Mirassolândia</p></td><td><p>10.231,65</p></td></tr><tr><td><p>SP</p></td><td><p>353050</p></td><td><p>Mococa</p></td><td><p>670.398,66</p></td></tr><tr><td><p>SP</p></td><td><p>353060</p></td><td><p>Mogi das Cruzes</p></td><td><p>1.129.430,52</p></td></tr><tr><td><p>SP</p></td><td><p>353070</p></td><td><p>Mogi Guaçu</p></td><td><p>282.358,44</p></td></tr><tr><td><p>SP</p></td><td><p>353080</p></td><td><p>Moji Mirim</p></td><td><p>174.569,85</p></td></tr><tr><td><p>SP</p></td><td><p>353090</p></td><td><p>Mombuca</p></td><td><p>12.398,73</p></td></tr><tr><td><p>SP</p></td><td><p>353100</p></td><td><p>Monções</p></td><td><p>6.832,74</p></td></tr><tr><td><p>SP</p></td><td><p>353110</p></td><td><p>Mongaguá</p></td><td><p>102.545,73</p></td></tr><tr><td><p>SP</p></td><td><p>353120</p></td><td><p>Monte Alegre do Sul</p></td><td><p>18.316,62</p></td></tr><tr><td><p>SP</p></td><td><p>353130</p></td><td><p>Monte Alto</p></td><td><p>97.168,66</p></td></tr><tr><td><p>SP</p></td><td><p>353140</p></td><td><p>Monte Aprazível</p></td><td><p>49.587,50</p></td></tr><tr><td><p>SP</p></td><td><p>353150</p></td><td><p>Monte Azul Paulista</p></td><td><p>36.352,26</p></td></tr><tr><td><p>SP</p></td><td><p>353160</p></td><td><p>Monte Castelo</p></td><td><p>9.289,33</p></td></tr><tr><td><p>SP</p></td><td><p>353170</p></td><td><p>Monteiro Lobato</p></td><td><p>14.021,19</p></td></tr><tr><td><p>SP</p></td><td><p>353180</p></td><td><p>Monte Mor</p></td><td><p>108.183,60</p></td></tr><tr><td><p>SP</p></td><td><p>353190</p></td><td><p>Morro Agudo</p></td><td><p>60.895,80</p></td></tr><tr><td><p>SP</p></td><td><p>353200</p></td><td><p>Morungaba</p></td><td><p>29.578,31</p></td></tr><tr><td><p>SP</p></td><td><p>353205</p></td><td><p>Motuca</p></td><td><p>10.077,85</p></td></tr><tr><td><p>SP</p></td><td><p>353210</p></td><td><p>Murutinga do Sul</p></td><td><p>9.718,86</p></td></tr><tr><td><p>SP</p></td><td><p>353215</p></td><td><p>Nantes</p></td><td><p>8.059,89</p></td></tr><tr><td><p>SP</p></td><td><p>353220</p></td><td><p>Narandiba</p></td><td><p>10.213,22</p></td></tr><tr><td><p>SP</p></td><td><p>353230</p></td><td><p>Natividade da Serra</p></td><td><p>16.462,47</p></td></tr><tr><td><p>SP</p></td><td><p>353240</p></td><td><p>Nazaré Paulista</p></td><td><p>34.248,69</p></td></tr><tr><td><p>SP</p></td><td><p>353250</p></td><td><p>Neves Paulista</p></td><td><p>17.008,11</p></td></tr><tr><td><p>SP</p></td><td><p>353260</p></td><td><p>Nhandeara</p></td><td><p>21.542,22</p></td></tr><tr><td><p>SP</p></td><td><p>353270</p></td><td><p>Nipoã</p></td><td><p>10.694,07</p></td></tr><tr><td><p>SP</p></td><td><p>353280</p></td><td><p>Nova Aliança</p></td><td><p>12.887,40</p></td></tr><tr><td><p>SP</p></td><td><p>353282</p></td><td><p>Nova Campina</p></td><td><p>17.962,56</p></td></tr><tr><td><p>SP</p></td><td><p>353284</p></td><td><p>Nova Canaã Paulista</p></td><td><p>6.348,02</p></td></tr><tr><td><p>SP</p></td><td><p>353286</p></td><td><p>Nova Castilho</p></td><td><p>5.642,19</p></td></tr><tr><td><p>SP</p></td><td><p>353290</p></td><td><p>Nova Europa</p></td><td><p>20.326,95</p></td></tr><tr><td><p>SP</p></td><td><p>353300</p></td><td><p>Nova Granada</p></td><td><p>39.824,19</p></td></tr><tr><td><p>SP</p></td><td><p>353310</p></td><td><p>Nova Guataporanga</p></td><td><p>6.913,92</p></td></tr><tr><td><p>SP</p></td><td><p>353320</p></td><td><p>Nova Independência</p></td><td><p>9.203,64</p></td></tr><tr><td><p>SP</p></td><td><p>353325</p></td><td><p>Novais</p></td><td><p>11.474,85</p></td></tr><tr><td><p>SP</p></td><td><p>353330</p></td><td><p>Nova Luzitânia</p></td><td><p>13.479,52</p></td></tr><tr><td><p>SP</p></td><td><p>353340</p></td><td><p>Nova Odessa</p></td><td><p>110.049,03</p></td></tr><tr><td><p>SP</p></td><td><p>353350</p></td><td><p>Novo Horizonte</p></td><td><p>76.025,25</p></td></tr><tr><td><p>SP</p></td><td><p>353360</p></td><td><p>Nuporanga</p></td><td><p>13.874,49</p></td></tr><tr><td><p>SP</p></td><td><p>353370</p></td><td><p>Ocauçu</p></td><td><p>13.339,92</p></td></tr><tr><td><p>SP</p></td><td><p>353380</p></td><td><p>Óleo</p></td><td><p>7.155,46</p></td></tr><tr><td><p>SP</p></td><td><p>353390</p></td><td><p>Olímpia</p></td><td><p>102.129,93</p></td></tr><tr><td><p>SP</p></td><td><p>353400</p></td><td><p>Onda Verde</p></td><td><p>9.607,04</p></td></tr><tr><td><p>SP</p></td><td><p>353410</p></td><td><p>Oriente</p></td><td><p>16.295,48</p></td></tr><tr><td><p>SP</p></td><td><p>353420</p></td><td><p>Orindiúva</p></td><td><p>12.994,48</p></td></tr><tr><td><p>SP</p></td><td><p>353430</p></td><td><p>Orlândia</p></td><td><p>81.848,34</p></td></tr><tr><td><p>SP</p></td><td><p>353440</p></td><td><p>Osasco</p></td><td><p>1.951.892,73</p></td></tr><tr><td><p>SP</p></td><td><p>353450</p></td><td><p>Oscar Bressane</p></td><td><p>7.245,34</p></td></tr><tr><td><p>SP</p></td><td><p>353460</p></td><td><p>Osvaldo Cruz</p></td><td><p>74.487,64</p></td></tr><tr><td><p>SP</p></td><td><p>353470</p></td><td><p>Ourinhos</p></td><td><p>211.326,57</p></td></tr><tr><td><p>SP</p></td><td><p>353475</p></td><td><p>Ouroeste</p></td><td><p>18.705,33</p></td></tr><tr><td><p>SP</p></td><td><p>353480</p></td><td><p>Ouro Verde</p></td><td><p>15.951,60</p></td></tr><tr><td><p>SP</p></td><td><p>353490</p></td><td><p>Pacaembu</p></td><td><p>26.622,54</p></td></tr><tr><td><p>SP</p></td><td><p>353500</p></td><td><p>Palestina</p></td><td><p>23.704,38</p></td></tr><tr><td><p>SP</p></td><td><p>353510</p></td><td><p>Palmares Paulista</p></td><td><p>24.059,70</p></td></tr><tr><td><p>SP</p></td><td><p>353520</p></td><td><p>Palmeira d'Oeste</p></td><td><p>17.947,44</p></td></tr><tr><td><p>SP</p></td><td><p>353530</p></td><td><p>Palmital</p></td><td><p>41.950,44</p></td></tr><tr><td><p>SP</p></td><td><p>353540</p></td><td><p>Panorama</p></td><td><p>29.519,91</p></td></tr><tr><td><p>SP</p></td><td><p>353550</p></td><td><p>Paraguaçu Paulista</p></td><td><p>85.531,95</p></td></tr><tr><td><p>SP</p></td><td><p>353560</p></td><td><p>Paraibuna</p></td><td><p>40.707,29</p></td></tr><tr><td><p>SP</p></td><td><p>353570</p></td><td><p>Paraíso</p></td><td><p>16.257,72</p></td></tr><tr><td><p>SP</p></td><td><p>353580</p></td><td><p>Paranapanema</p></td><td><p>37.289,70</p></td></tr><tr><td><p>SP</p></td><td><p>353590</p></td><td><p>Paranapuã</p></td><td><p>9.191,85</p></td></tr><tr><td><p>SP</p></td><td><p>353600</p></td><td><p>Parapuã</p></td><td><p>20.927,97</p></td></tr><tr><td><p>SP</p></td><td><p>353610</p></td><td><p>Pardinho</p></td><td><p>12.215,90</p></td></tr><tr><td><p>SP</p></td><td><p>353620</p></td><td><p>Pariquera-Açu</p></td><td><p>36.924,93</p></td></tr><tr><td><p>SP</p></td><td><p>353625</p></td><td><p>Parisi</p></td><td><p>6.713,10</p></td></tr><tr><td><p>SP</p></td><td><p>353630</p></td><td><p>Patrocínio Paulista</p></td><td><p>27.123,39</p></td></tr><tr><td><p>SP</p></td><td><p>353640</p></td><td><p>Paulicéia</p></td><td><p>13.507,83</p></td></tr><tr><td><p>SP</p></td><td><p>353650</p></td><td><p>Paulínia</p></td><td><p>220.386,48</p></td></tr><tr><td><p>SP</p></td><td><p>353657</p></td><td><p>Paulistânia</p></td><td><p>6.249,95</p></td></tr><tr><td><p>SP</p></td><td><p>353660</p></td><td><p>Paulo de Faria</p></td><td><p>16.921,17</p></td></tr><tr><td><p>SP</p></td><td><p>353670</p></td><td><p>Pederneiras</p></td><td><p>86.388,12</p></td></tr><tr><td><p>SP</p></td><td><p>353680</p></td><td><p>Pedra Bela</p></td><td><p>15.728,40</p></td></tr><tr><td><p>SP</p></td><td><p>353690</p></td><td><p>Pedranópolis</p></td><td><p>7.129,19</p></td></tr><tr><td><p>SP</p></td><td><p>353700</p></td><td><p>Pedregulho</p></td><td><p>31.459,05</p></td></tr><tr><td><p>SP</p></td><td><p>353710</p></td><td><p>Pedreira</p></td><td><p>90.851,65</p></td></tr><tr><td><p>SP</p></td><td><p>353715</p></td><td><p>Pedrinhas Paulista</p></td><td><p>7.908,66</p></td></tr><tr><td><p>SP</p></td><td><p>353720</p></td><td><p>Pedro de Toledo</p></td><td><p>22.623,04</p></td></tr><tr><td><p>SP</p></td><td><p>353730</p></td><td><p>Penápolis</p></td><td><p>118.574,82</p></td></tr><tr><td><p>SP</p></td><td><p>353740</p></td><td><p>Pereira Barreto</p></td><td><p>48.743,10</p></td></tr><tr><td><p>SP</p></td><td><p>353750</p></td><td><p>Pereiras</p></td><td><p>19.161,50</p></td></tr><tr><td><p>SP</p></td><td><p>353760</p></td><td><p>Peruíbe</p></td><td><p>148.922,83</p></td></tr><tr><td><p>SP</p></td><td><p>353770</p></td><td><p>Piacatu</p></td><td><p>11.639,27</p></td></tr><tr><td><p>SP</p></td><td><p>353780</p></td><td><p>Piedade</p></td><td><p>104.123,88</p></td></tr><tr><td><p>SP</p></td><td><p>353790</p></td><td><p>Pilar do Sul</p></td><td><p>54.277,02</p></td></tr><tr><td><p>SP</p></td><td><p>353800</p></td><td><p>Pindamonhangaba</p></td><td><p>309.960,00</p></td></tr><tr><td><p>SP</p></td><td><p>353810</p></td><td><p>Pindorama</p></td><td><p>31.479,84</p></td></tr><tr><td><p>SP</p></td><td><p>353820</p></td><td><p>Pinhalzinho</p></td><td><p>30.000,26</p></td></tr><tr><td><p>SP</p></td><td><p>353830</p></td><td><p>Piquerobi</p></td><td><p>8.679,43</p></td></tr><tr><td><p>SP</p></td><td><p>353850</p></td><td><p>Piquete</p></td><td><p>26.414,64</p></td></tr><tr><td><p>SP</p></td><td><p>353860</p></td><td><p>Piracaia</p></td><td><p>51.012,99</p></td></tr><tr><td><p>SP</p></td><td><p>353870</p></td><td><p>Piracicaba</p></td><td><p>911.579,13</p></td></tr><tr><td><p>SP</p></td><td><p>353880</p></td><td><p>Piraju</p></td><td><p>56.303,10</p></td></tr><tr><td><p>SP</p></td><td><p>353890</p></td><td><p>Pirajuí</p></td><td><p>47.198,97</p></td></tr><tr><td><p>SP</p></td><td><p>353900</p></td><td><p>Pirangi</p></td><td><p>21.400,47</p></td></tr><tr><td><p>SP</p></td><td><p>353910</p></td><td><p>Pirapora do Bom Jesus</p></td><td><p>45.798,48</p></td></tr><tr><td><p>SP</p></td><td><p>353920</p></td><td><p>Pirapozinho</p></td><td><p>51.069,69</p></td></tr><tr><td><p>SP</p></td><td><p>353930</p></td><td><p>Pirassununga</p></td><td><p>142.645,86</p></td></tr></table>
+| SP | 352430 | Jaboticabal | 144.704,07 |
+| --- | --- | --- | --- |
+| SP | 352440 | Jacareí | 434.418,39 |
+| SP | 352450 | Jaci | 12.998,84 |
+| SP | 352460 | Jacupiranga | 36.380,86 |
+| SP | 352470 | Jaguariúna | 121.250,30 |
+| SP | 352480 | Jales | 92.817,90 |
+| SP | 352490 | Jambeiro | 12.423,13 |
+| SP | 352500 | Jandira | 306.159,84 |
+| SP | 352510 | Jardinópolis | 81.088,56 |
+| SP | 352520 | Jarinu | 53.940,60 |
+| SP | 352530 | Jaú | 330.578,82 |
+| SP | 352540 | Jeriquara | 7.991,42 |
+| SP | 352550 | Joanópolis | 24.469,83 |
+| SP | 352560 | João Ramalho | 9.772,55 |
+| SP | 352570 | José Bonifácio | 68.414,22 |
+| SP | 352580 | Júlio Mesquita | 10.095,11 |
+| SP | 352585 | Jumirim | 8.384,11 |
+| SP | 352590 | Jundiaí | 821.349,67 |
+| SP | 352600 | Junqueirópolis | 38.467,17 |
+| SP | 352610 | Juquiá | 39.261,06 |
+| SP | 352620 | Juquitiba | 79.624,39 |
+| SP | 352630 | Lagoinha | 10.257,36 |
+| SP | 352640 | Laranjal Paulista | 52.712,10 |
+| SP | 352650 | Lavínia | 21.084,84 |
+| SP | 352660 | Lavrinhas | 13.513,50 |
+| SP | 352670 | Leme | 191.237,76 |
+| SP | 352680 | Lençóis Paulista | 126.979,65 |
+| SP | 352690 | Limeira | 568.721,79 |
+| SP | 352700 | Lindóia | 18.327,02 |
+| SP | 352710 | Lins | 148.674,20 |
+| SP | 352720 | Lorena | 166.282,20 |
+| SP | 352725 | Lourdes | 6.891,26 |
+| SP | 352730 | Louveira | 86.792,58 |
+| SP | 352740 | Lucélia | 40.561,29 |
+| SP | 352750 | Lucianópolis | 7.014,31 |
+| SP | 352760 | Luís Antônio | 26.499,69 |
+| SP | 352770 | Luiziânia | 11.398,95 |
+| SP | 352780 | Lupércio | 9.839,02 |
+| SP | 352790 | Lutécia | 7.334,53 |
+| SP | 352800 | Macatuba | 32.339,79 |
+| SP | 352810 | Macaubal | 15.282,54 |
+| SP | 352820 | Macedônia | 8.688,65 |
+| SP | 352830 | Magda | 7.957,81 |
+| SP | 352840 | Mairinque | 88.011,63 |
+| SP | 352850 | Mairiporã | 240.914,52 |
+| SP | 352860 | Manduri | 20.603,52 |
+| SP | 352870 | Marabá Paulista | 11.489,19 |
+| SP | 352880 | Maracaí | 26.424,09 |
+| SP | 352885 | Marapoama | 12.027,80 |
+| SP | 352890 | Mariápolis | 13.099,35 |
+| SP | 352900 | Marília | 444.592,26 |
+| SP | 352910 | Marinópolis | 6.612,75 |
+| SP | 352920 | Martinópolis | 49.372,47 |
+| SP | 352930 | Matão | 155.560,23 |
+| SP | 352940 | Mauá | 1.260.252,60 |
+| SP | 352950 | Mendonça | 11.028,33 |
+| SP | 352960 | Meridiano | 8.884,10 |
+| SP | 352965 | Mesópolis | 6.339,32 |
+| SP | 352970 | Miguelópolis | 41.528,97 |
+| SP | 352980 | Mineiros do Tietê | 24.214,68 |
+| SP | 352990 | Miracatu | 41.607,25 |
+| SP | 353000 | Mira Estrela | 7.933,71 |
+| SP | 353010 | Mirandópolis | 55.405,35 |
+| SP | 353020 | Mirante do Paranapanema | 34.265,70 |
+| SP | 353030 | Mirassol | 111.056,40 |
+| SP | 353040 | Mirassolândia | 10.231,65 |
+| SP | 353050 | Mococa | 670.398,66 |
+| SP | 353060 | Mogi das Cruzes | 1.129.430,52 |
+| SP | 353070 | Mogi Guaçu | 282.358,44 |
+| SP | 353080 | Moji Mirim | 174.569,85 |
+| SP | 353090 | Mombuca | 12.398,73 |
+| SP | 353100 | Monções | 6.832,74 |
+| SP | 353110 | Mongaguá | 102.545,73 |
+| SP | 353120 | Monte Alegre do Sul | 18.316,62 |
+| SP | 353130 | Monte Alto | 97.168,66 |
+| SP | 353140 | Monte Aprazível | 49.587,50 |
+| SP | 353150 | Monte Azul Paulista | 36.352,26 |
+| SP | 353160 | Monte Castelo | 9.289,33 |
+| SP | 353170 | Monteiro Lobato | 14.021,19 |
+| SP | 353180 | Monte Mor | 108.183,60 |
+| SP | 353190 | Morro Agudo | 60.895,80 |
+| SP | 353200 | Morungaba | 29.578,31 |
+| SP | 353205 | Motuca | 10.077,85 |
+| SP | 353210 | Murutinga do Sul | 9.718,86 |
+| SP | 353215 | Nantes | 8.059,89 |
+| SP | 353220 | Narandiba | 10.213,22 |
+| SP | 353230 | Natividade da Serra | 16.462,47 |
+| SP | 353240 | Nazaré Paulista | 34.248,69 |
+| SP | 353250 | Neves Paulista | 17.008,11 |
+| SP | 353260 | Nhandeara | 21.542,22 |
+| SP | 353270 | Nipoã | 10.694,07 |
+| SP | 353280 | Nova Aliança | 12.887,40 |
+| SP | 353282 | Nova Campina | 17.962,56 |
+| SP | 353284 | Nova Canaã Paulista | 6.348,02 |
+| SP | 353286 | Nova Castilho | 5.642,19 |
+| SP | 353290 | Nova Europa | 20.326,95 |
+| SP | 353300 | Nova Granada | 39.824,19 |
+| SP | 353310 | Nova Guataporanga | 6.913,92 |
+| SP | 353320 | Nova Independência | 9.203,64 |
+| SP | 353325 | Novais | 11.474,85 |
+| SP | 353330 | Nova Luzitânia | 13.479,52 |
+| SP | 353340 | Nova Odessa | 110.049,03 |
+| SP | 353350 | Novo Horizonte | 76.025,25 |
+| SP | 353360 | Nuporanga | 13.874,49 |
+| SP | 353370 | Ocauçu | 13.339,92 |
+| SP | 353380 | Óleo | 7.155,46 |
+| SP | 353390 | Olímpia | 102.129,93 |
+| SP | 353400 | Onda Verde | 9.607,04 |
+| SP | 353410 | Oriente | 16.295,48 |
+| SP | 353420 | Orindiúva | 12.994,48 |
+| SP | 353430 | Orlândia | 81.848,34 |
+| SP | 353440 | Osasco | 1.951.892,73 |
+| SP | 353450 | Oscar Bressane | 7.245,34 |
+| SP | 353460 | Osvaldo Cruz | 74.487,64 |
+| SP | 353470 | Ourinhos | 211.326,57 |
+| SP | 353475 | Ouroeste | 18.705,33 |
+| SP | 353480 | Ouro Verde | 15.951,60 |
+| SP | 353490 | Pacaembu | 26.622,54 |
+| SP | 353500 | Palestina | 23.704,38 |
+| SP | 353510 | Palmares Paulista | 24.059,70 |
+| SP | 353520 | Palmeira d'Oeste | 17.947,44 |
+| SP | 353530 | Palmital | 41.950,44 |
+| SP | 353540 | Panorama | 29.519,91 |
+| SP | 353550 | Paraguaçu Paulista | 85.531,95 |
+| SP | 353560 | Paraibuna | 40.707,29 |
+| SP | 353570 | Paraíso | 16.257,72 |
+| SP | 353580 | Paranapanema | 37.289,70 |
+| SP | 353590 | Paranapuã | 9.191,85 |
+| SP | 353600 | Parapuã | 20.927,97 |
+| SP | 353610 | Pardinho | 12.215,90 |
+| SP | 353620 | Pariquera-Açu | 36.924,93 |
+| SP | 353625 | Parisi | 6.713,10 |
+| SP | 353630 | Patrocínio Paulista | 27.123,39 |
+| SP | 353640 | Paulicéia | 13.507,83 |
+| SP | 353650 | Paulínia | 220.386,48 |
+| SP | 353657 | Paulistânia | 6.249,95 |
+| SP | 353660 | Paulo de Faria | 16.921,17 |
+| SP | 353670 | Pederneiras | 86.388,12 |
+| SP | 353680 | Pedra Bela | 15.728,40 |
+| SP | 353690 | Pedranópolis | 7.129,19 |
+| SP | 353700 | Pedregulho | 31.459,05 |
+| SP | 353710 | Pedreira | 90.851,65 |
+| SP | 353715 | Pedrinhas Paulista | 7.908,66 |
+| SP | 353720 | Pedro de Toledo | 22.623,04 |
+| SP | 353730 | Penápolis | 118.574,82 |
+| SP | 353740 | Pereira Barreto | 48.743,10 |
+| SP | 353750 | Pereiras | 19.161,50 |
+| SP | 353760 | Peruíbe | 148.922,83 |
+| SP | 353770 | Piacatu | 11.639,27 |
+| SP | 353780 | Piedade | 104.123,88 |
+| SP | 353790 | Pilar do Sul | 54.277,02 |
+| SP | 353800 | Pindamonhangaba | 309.960,00 |
+| SP | 353810 | Pindorama | 31.479,84 |
+| SP | 353820 | Pinhalzinho | 30.000,26 |
+| SP | 353830 | Piquerobi | 8.679,43 |
+| SP | 353850 | Piquete | 26.414,64 |
+| SP | 353860 | Piracaia | 51.012,99 |
+| SP | 353870 | Piracicaba | 911.579,13 |
+| SP | 353880 | Piraju | 56.303,10 |
+| SP | 353890 | Pirajuí | 47.198,97 |
+| SP | 353900 | Pirangi | 21.400,47 |
+| SP | 353910 | Pirapora do Bom Jesus | 45.798,48 |
+| SP | 353920 | Pirapozinho | 51.069,69 |
+| SP | 353930 | Pirassununga | 142.645,86 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>353940</p></td><td><p>Piratininga</p></td><td><p>25.203,15</p></td></tr><tr><td><p>SP</p></td><td><p>353950</p></td><td><p>Pitangueiras</p></td><td><p>73.500,21</p></td></tr><tr><td><p>SP</p></td><td><p>353960</p></td><td><p>Planalto</p></td><td><p>10.704,46</p></td></tr><tr><td><p>SP</p></td><td><p>353970</p></td><td><p>Platina</p></td><td><p>12.583,54</p></td></tr><tr><td><p>SP</p></td><td><p>353980</p></td><td><p>Poá</p></td><td><p>291.029,76</p></td></tr><tr><td><p>SP</p></td><td><p>353990</p></td><td><p>Poloni</p></td><td><p>11.740,00</p></td></tr><tr><td><p>SP</p></td><td><p>354000</p></td><td><p>Pompéia</p></td><td><p>40.963,86</p></td></tr><tr><td><p>SP</p></td><td><p>354010</p></td><td><p>Pongaí</p></td><td><p>12.194,81</p></td></tr><tr><td><p>SP</p></td><td><p>354020</p></td><td><p>Pontal</p></td><td><p>90.035,82</p></td></tr><tr><td><p>SP</p></td><td><p>354025</p></td><td><p>Pontalinda</p></td><td><p>9.925,27</p></td></tr><tr><td><p>SP</p></td><td><p>354030</p></td><td><p>Pontes Gestal</p></td><td><p>7.214,74</p></td></tr><tr><td><p>SP</p></td><td><p>354040</p></td><td><p>Populina</p></td><td><p>9.332,62</p></td></tr><tr><td><p>SP</p></td><td><p>354050</p></td><td><p>Porangaba</p></td><td><p>18.077,85</p></td></tr><tr><td><p>SP</p></td><td><p>354060</p></td><td><p>Porto Feliz</p></td><td><p>99.238,23</p></td></tr><tr><td><p>SP</p></td><td><p>354070</p></td><td><p>Porto Ferreira</p></td><td><p>104.766,48</p></td></tr><tr><td><p>SP</p></td><td><p>354075</p></td><td><p>Potim</p></td><td><p>44.150,40</p></td></tr><tr><td><p>SP</p></td><td><p>354080</p></td><td><p>Potirendaba</p></td><td><p>32.133,78</p></td></tr><tr><td><p>SP</p></td><td><p>354085</p></td><td><p>Pracinha</p></td><td><p>9.469,08</p></td></tr><tr><td><p>SP</p></td><td><p>354090</p></td><td><p>Pradópolis</p></td><td><p>38.775,24</p></td></tr><tr><td><p>SP</p></td><td><p>354100</p></td><td><p>Praia Grande</p></td><td><p>695.270,78</p></td></tr><tr><td><p>SP</p></td><td><p>354105</p></td><td><p>Pratânia</p></td><td><p>14.826,46</p></td></tr><tr><td><p>SP</p></td><td><p>354110</p></td><td><p>Presidente Alves</p></td><td><p>9.225,44</p></td></tr><tr><td><p>SP</p></td><td><p>354120</p></td><td><p>Presidente Bernardes</p></td><td><p>26.382,56</p></td></tr><tr><td><p>SP</p></td><td><p>354130</p></td><td><p>Presidente Epitácio</p></td><td><p>82.965,33</p></td></tr><tr><td><p>SP</p></td><td><p>354140</p></td><td><p>Presidente Prudente</p></td><td><p>425.762,19</p></td></tr><tr><td><p>SP</p></td><td><p>354150</p></td><td><p>Presidente Venceslau</p></td><td><p>74.738,16</p></td></tr><tr><td><p>SP</p></td><td><p>354160</p></td><td><p>Promissão</p></td><td><p>74.666,34</p></td></tr><tr><td><p>SP</p></td><td><p>354165</p></td><td><p>Quadra</p></td><td><p>8.907,89</p></td></tr><tr><td><p>SP</p></td><td><p>354170</p></td><td><p>Quatá</p></td><td><p>26.257,77</p></td></tr><tr><td><p>SP</p></td><td><p>354180</p></td><td><p>Queiroz</p></td><td><p>8.438,65</p></td></tr><tr><td><p>SP</p></td><td><p>354190</p></td><td><p>Queluz</p></td><td><p>24.473,61</p></td></tr><tr><td><p>SP</p></td><td><p>354200</p></td><td><p>Quintana</p></td><td><p>12.479,43</p></td></tr><tr><td><p>SP</p></td><td><p>354210</p></td><td><p>Rafard</p></td><td><p>19.590,53</p></td></tr><tr><td><p>SP</p></td><td><p>354220</p></td><td><p>Rancharia</p></td><td><p>56.361,69</p></td></tr><tr><td><p>SP</p></td><td><p>354230</p></td><td><p>Redenção da Serra</p></td><td><p>8.905,41</p></td></tr><tr><td><p>SP</p></td><td><p>354240</p></td><td><p>Regente Feijó</p></td><td><p>37.771,65</p></td></tr><tr><td><p>SP</p></td><td><p>354250</p></td><td><p>Reginópolis</p></td><td><p>17.089,38</p></td></tr><tr><td><p>SP</p></td><td><p>354260</p></td><td><p>Registro</p></td><td><p>106.652,70</p></td></tr><tr><td><p>SP</p></td><td><p>354270</p></td><td><p>Restinga</p></td><td><p>13.955,76</p></td></tr><tr><td><p>SP</p></td><td><p>354280</p></td><td><p>Ribeira</p></td><td><p>8.232,78</p></td></tr><tr><td><p>SP</p></td><td><p>354290</p></td><td><p>Ribeirão Bonito</p></td><td><p>26.604,65</p></td></tr><tr><td><p>SP</p></td><td><p>354300</p></td><td><p>Ribeirão Branco</p></td><td><p>35.639,90</p></td></tr><tr><td><p>SP</p></td><td><p>354310</p></td><td><p>Ribeirão Corrente</p></td><td><p>14.053,69</p></td></tr><tr><td><p>SP</p></td><td><p>354320</p></td><td><p>Ribeirão do Sul</p></td><td><p>9.778,85</p></td></tr><tr><td><p>SP</p></td><td><p>354323</p></td><td><p>Ribeirão dos Índios</p></td><td><p>6.754,64</p></td></tr><tr><td><p>SP</p></td><td><p>354325</p></td><td><p>Ribeirão Grande</p></td><td><p>17.751,72</p></td></tr><tr><td><p>SP</p></td><td><p>354330</p></td><td><p>Ribeirão Pires</p></td><td><p>312.453,04</p></td></tr><tr><td><p>SP</p></td><td><p>354340</p></td><td><p>Ribeirão Preto</p></td><td><p>1.325.550,78</p></td></tr><tr><td><p>SP</p></td><td><p>354350</p></td><td><p>Riversul</p></td><td><p>15.115,16</p></td></tr><tr><td><p>SP</p></td><td><p>354360</p></td><td><p>Rifaina</p></td><td><p>8.605,82</p></td></tr><tr><td><p>SP</p></td><td><p>354370</p></td><td><p>Rincão</p></td><td><p>20.455,47</p></td></tr><tr><td><p>SP</p></td><td><p>354380</p></td><td><p>Rinópolis</p></td><td><p>19.085,22</p></td></tr><tr><td><p>SP</p></td><td><p>354390</p></td><td><p>Rio Claro</p></td><td><p>383.579,28</p></td></tr><tr><td><p>SP</p></td><td><p>354400</p></td><td><p>Rio das Pedras</p></td><td><p>64.137,15</p></td></tr><tr><td><p>SP</p></td><td><p>354410</p></td><td><p>Rio Grande da Serra</p></td><td><p>133.914,26</p></td></tr><tr><td><p>SP</p></td><td><p>354420</p></td><td><p>Riolândia</p></td><td><p>22.842,54</p></td></tr><tr><td><p>SP</p></td><td><p>354425</p></td><td><p>Rosana</p></td><td><p>33.632,55</p></td></tr><tr><td><p>SP</p></td><td><p>354430</p></td><td><p>Roseira</p></td><td><p>19.867,68</p></td></tr><tr><td><p>SP</p></td><td><p>354440</p></td><td><p>Rubiácea</p></td><td><p>8.029,77</p></td></tr><tr><td><p>SP</p></td><td><p>354450</p></td><td><p>Rubinéia</p></td><td><p>8.017,98</p></td></tr><tr><td><p>SP</p></td><td><p>354460</p></td><td><p>Sabino</p></td><td><p>11.141,49</p></td></tr><tr><td><p>SP</p></td><td><p>354470</p></td><td><p>Sagres</p></td><td><p>7.025,32</p></td></tr><tr><td><p>SP</p></td><td><p>354480</p></td><td><p>Sales</p></td><td><p>12.081,38</p></td></tr><tr><td><p>SP</p></td><td><p>354490</p></td><td><p>Sales Oliveira</p></td><td><p>22.001,49</p></td></tr><tr><td><p>SP</p></td><td><p>354500</p></td><td><p>Salesópolis</p></td><td><p>45.795,47</p></td></tr><tr><td><p>SP</p></td><td><p>354510</p></td><td><p>Salmourão</p></td><td><p>10.771,44</p></td></tr><tr><td><p>SP</p></td><td><p>354515</p></td><td><p>Saltinho</p></td><td><p>18.693,51</p></td></tr><tr><td><p>SP</p></td><td><p>354520</p></td><td><p>Salto</p></td><td><p>219.600,99</p></td></tr><tr><td><p>SP</p></td><td><p>354530</p></td><td><p>Salto de Pirapora</p></td><td><p>83.910,33</p></td></tr><tr><td><p>SP</p></td><td><p>354540</p></td><td><p>Salto Grande</p></td><td><p>17.552,43</p></td></tr><tr><td><p>SP</p></td><td><p>354550</p></td><td><p>Sandovalina</p></td><td><p>9.526,67</p></td></tr><tr><td><p>SP</p></td><td><p>354560</p></td><td><p>Santa Adélia</p></td><td><p>31.155,58</p></td></tr><tr><td><p>SP</p></td><td><p>354570</p></td><td><p>Santa Albertina</p></td><td><p>11.684,65</p></td></tr><tr><td><p>SP</p></td><td><p>354580</p></td><td><p>Santa Bárbara d'Oeste</p></td><td><p>362.670,21</p></td></tr><tr><td><p>SP</p></td><td><p>354600</p></td><td><p>Santa Branca</p></td><td><p>32.789,03</p></td></tr><tr><td><p>SP</p></td><td><p>354610</p></td><td><p>Santa Clara d'Oeste</p></td><td><p>6.611,49</p></td></tr><tr><td><p>SP</p></td><td><p>354620</p></td><td><p>Santa Cruz da Conceição</p></td><td><p>9.762,27</p></td></tr><tr><td><p>SP</p></td><td><p>354625</p></td><td><p>Santa Cruz da Esperança</p></td><td><p>6.720,99</p></td></tr><tr><td><p>SP</p></td><td><p>354630</p></td><td><p>Santa Cruz das Palmeiras</p></td><td><p>68.019,43</p></td></tr><tr><td><p>SP</p></td><td><p>354640</p></td><td><p>Santa Cruz do Rio Pardo</p></td><td><p>96.445,74</p></td></tr><tr><td><p>SP</p></td><td><p>354650</p></td><td><p>Santa Ernestina</p></td><td><p>15.051,87</p></td></tr><tr><td><p>SP</p></td><td><p>354660</p></td><td><p>Santa Fé do Sul</p></td><td><p>60.105,78</p></td></tr><tr><td><p>SP</p></td><td><p>354670</p></td><td><p>Santa Gertrudes</p></td><td><p>48.453,93</p></td></tr><tr><td><p>SP</p></td><td><p>354680</p></td><td><p>Santa Isabel</p></td><td><p>141.155,28</p></td></tr><tr><td><p>SP</p></td><td><p>354690</p></td><td><p>Santa Lúcia</p></td><td><p>16.552,62</p></td></tr><tr><td><p>SP</p></td><td><p>354700</p></td><td><p>Santa Maria da Serra</p></td><td><p>11.883,66</p></td></tr><tr><td><p>SP</p></td><td><p>354710</p></td><td><p>Santa Mercedes</p></td><td><p>7.696,86</p></td></tr><tr><td><p>SP</p></td><td><p>354720</p></td><td><p>Santana da Ponte Pensa</p></td><td><p>5.808,62</p></td></tr><tr><td><p>SP</p></td><td><p>354730</p></td><td><p>Santana de Parnaíba</p></td><td><p>332.355,24</p></td></tr><tr><td><p>SP</p></td><td><p>354740</p></td><td><p>Santa Rita d'Oeste</p></td><td><p>7.127,21</p></td></tr><tr><td><p>SP</p></td><td><p>354750</p></td><td><p>Santa Rita do Passa Quatro</p></td><td><p>61.703,33</p></td></tr><tr><td><p>SP</p></td><td><p>354760</p></td><td><p>Santa Rosa de Viterbo</p></td><td><p>49.266,63</p></td></tr><tr><td><p>SP</p></td><td><p>354765</p></td><td><p>Santa Salete</p></td><td><p>5.923,97</p></td></tr><tr><td><p>SP</p></td><td><p>354770</p></td><td><p>Santo Anastácio</p></td><td><p>39.746,70</p></td></tr><tr><td><p>SP</p></td><td><p>354780</p></td><td><p>Santo André</p></td><td><p>2.030.453,54</p></td></tr><tr><td><p>SP</p></td><td><p>354790</p></td><td><p>Santo Antônio da Alegria</p></td><td><p>12.906,81</p></td></tr><tr><td><p>SP</p></td><td><p>354800</p></td><td><p>Santo Antônio de Posse</p></td><td><p>43.093,89</p></td></tr><tr><td><p>SP</p></td><td><p>354805</p></td><td><p>Santo Antônio do Aracanguá</p></td><td><p>15.658,65</p></td></tr><tr><td><p>SP</p></td><td><p>354810</p></td><td><p>Santo Antônio do Jardim</p></td><td><p>15.523,77</p></td></tr><tr><td><p>SP</p></td><td><p>354820</p></td><td><p>Santo Antônio do Pinhal</p></td><td><p>12.852,00</p></td></tr><tr><td><p>SP</p></td><td><p>354830</p></td><td><p>Santo Expedito</p></td><td><p>12.013,70</p></td></tr><tr><td><p>SP</p></td><td><p>354840</p></td><td><p>Santópolis do Aguapeí</p></td><td><p>10.108,14</p></td></tr><tr><td><p>SP</p></td><td><p>354850</p></td><td><p>Santos</p></td><td><p>944.283,74</p></td></tr><tr><td><p>SP</p></td><td><p>354860</p></td><td><p>São Bento do Sapucaí</p></td><td><p>20.591,55</p></td></tr><tr><td><p>SP</p></td><td><p>354870</p></td><td><p>São Bernardo do Campo</p></td><td><p>2.279.096,42</p></td></tr><tr><td><p>SP</p></td><td><p>354880</p></td><td><p>São Caetano do Sul</p></td><td><p>402.212,16</p></td></tr><tr><td><p>SP</p></td><td><p>354890</p></td><td><p>São Carlos</p></td><td><p>525.106,32</p></td></tr><tr><td><p>SP</p></td><td><p>354900</p></td><td><p>São Francisco</p></td><td><p>7.538,50</p></td></tr><tr><td><p>SP</p></td><td><p>354910</p></td><td><p>São João da Boa Vista</p></td><td><p>170.268,21</p></td></tr><tr><td><p>SP</p></td><td><p>354920</p></td><td><p>São João das Duas Pontes</p></td><td><p>7.211,81</p></td></tr><tr><td><p>SP</p></td><td><p>354925</p></td><td><p>São João de Iracema</p></td><td><p>6.424,48</p></td></tr><tr><td><p>SP</p></td><td><p>354930</p></td><td><p>São João do Pau d'Alho</p></td><td><p>6.601,01</p></td></tr><tr><td><p>SP</p></td><td><p>354940</p></td><td><p>São Joaquim da Barra</p></td><td><p>96.240,69</p></td></tr><tr><td><p>SP</p></td><td><p>354950</p></td><td><p>São José da Bela Vista</p></td><td><p>16.792,65</p></td></tr><tr><td><p>SP</p></td><td><p>354960</p></td><td><p>São José do Barreiro</p></td><td><p>9.270,02</p></td></tr><tr><td><p>SP</p></td><td><p>354970</p></td><td><p>São José do Rio Pardo</p></td><td><p>103.447,26</p></td></tr><tr><td><p>SP</p></td><td><p>354980</p></td><td><p>São José do Rio Preto</p></td><td><p>911.720,37</p></td></tr><tr><td><p>SP</p></td><td><p>354990</p></td><td><p>São José dos Campos</p></td><td><p>1.389.083,91</p></td></tr><tr><td><p>SP</p></td><td><p>354995</p></td><td><p>São Lourenço da Serra</p></td><td><p>41.897,14</p></td></tr><tr><td><p>SP</p></td><td><p>355000</p></td><td><p>São Luís do Paraitinga</p></td><td><p>24.002,64</p></td></tr><tr><td><p>SP</p></td><td><p>355010</p></td><td><p>São Manuel</p></td><td><p>76.907,88</p></td></tr><tr><td><p>SP</p></td><td><p>355020</p></td><td><p>São Miguel Arcanjo</p></td><td><p>62.199,90</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>São Paulo</p></td><td><p>32.261.438,40</p></td></tr><tr><td><p>SP</p></td><td><p>355040</p></td><td><p>São Pedro</p></td><td><p>69.133,97</p></td></tr><tr><td><p>SP</p></td><td><p>355050</p></td><td><p>São Pedro do Turvo</p></td><td><p>14.409,36</p></td></tr><tr><td><p>SP</p></td><td><p>355060</p></td><td><p>São Roque</p></td><td><p>167.213,97</p></td></tr><tr><td><p>SP</p></td><td><p>355070</p></td><td><p>São Sebastião</p></td><td><p>161.666,82</p></td></tr><tr><td><p>SP</p></td><td><p>355080</p></td><td><p>São Sebastião da Grama</p></td><td><p>25.081,78</p></td></tr><tr><td><p>SP</p></td><td><p>355090</p></td><td><p>São Simão</p></td><td><p>28.775,25</p></td></tr><tr><td><p>SP</p></td><td><p>355100</p></td><td><p>São Vicente</p></td><td><p>967.843,41</p></td></tr><tr><td><p>SP</p></td><td><p>355110</p></td><td><p>Sarapuí</p></td><td><p>18.964,26</p></td></tr><tr><td><p>SP</p></td><td><p>355120</p></td><td><p>Sarutaiá</p></td><td><p>8.614,42</p></td></tr><tr><td><p>SP</p></td><td><p>355130</p></td><td><p>Sebastianópolis do Sul</p></td><td><p>8.527,74</p></td></tr><tr><td><p>SP</p></td><td><p>355140</p></td><td><p>Serra Azul</p></td><td><p>26.100,90</p></td></tr><tr><td><p>SP</p></td><td><p>355150</p></td><td><p>Serrana</p></td><td><p>82.763,10</p></td></tr><tr><td><p>SP</p></td><td><p>355160</p></td><td><p>Serra Negra</p></td><td><p>54.322,38</p></td></tr><tr><td><p>SP</p></td><td><p>355170</p></td><td><p>Sertãozinho</p></td><td><p>231.795,27</p></td></tr><tr><td><p>SP</p></td><td><p>355180</p></td><td><p>Sete Barras</p></td><td><p>24.670,17</p></td></tr><tr><td><p>SP</p></td><td><p>355190</p></td><td><p>Severínia</p></td><td><p>32.347,35</p></td></tr><tr><td><p>SP</p></td><td><p>355200</p></td><td><p>Silveiras</p></td><td><p>12.054,56</p></td></tr><tr><td><p>SP</p></td><td><p>355210</p></td><td><p>Socorro</p></td><td><p>81.041,57</p></td></tr><tr><td><p>SP</p></td><td><p>355220</p></td><td><p>Sorocaba</p></td><td><p>1.283.156,19</p></td></tr><tr><td><p>SP</p></td><td><p>355230</p></td><td><p>Sud Mennucci</p></td><td><p>14.615,37</p></td></tr><tr><td><p>SP</p></td><td><p>355240</p></td><td><p>Sumaré</p></td><td><p>515.983,23</p></td></tr><tr><td><p>SP</p></td><td><p>355250</p></td><td><p>Suzano</p></td><td><p>732.737,88</p></td></tr><tr><td><p>SP</p></td><td><p>355255</p></td><td><p>Suzanápolis</p></td><td><p>9.101,99</p></td></tr><tr><td><p>SP</p></td><td><p>355260</p></td><td><p>Tabapuã</p></td><td><p>23.154,39</p></td></tr><tr><td><p>SP</p></td><td><p>355270</p></td><td><p>Tabatinga</p></td><td><p>30.540,51</p></td></tr><tr><td><p>SP</p></td><td><p>355280</p></td><td><p>Taboão da Serra</p></td><td><p>704.677,68</p></td></tr><tr><td><p>SP</p></td><td><p>355290</p></td><td><p>Taciba</p></td><td><p>12.031,95</p></td></tr><tr><td><p>SP</p></td><td><p>355300</p></td><td><p>Taguaí</p></td><td><p>24.779,79</p></td></tr><tr><td><p>SP</p></td><td><p>355310</p></td><td><p>Taiaçu</p></td><td><p>12.052,17</p></td></tr><tr><td><p>SP</p></td><td><p>355320</p></td><td><p>Taiúva</p></td><td><p>11.119,05</p></td></tr><tr><td><p>SP</p></td><td><p>355330</p></td><td><p>Tambaú</p></td><td><p>43.974,63</p></td></tr><tr><td><p>SP</p></td><td><p>355340</p></td><td><p>Tanabi</p></td><td><p>48.616,47</p></td></tr><tr><td><p>SP</p></td><td><p>355350</p></td><td><p>Tapiraí</p></td><td><p>15.068,97</p></td></tr><tr><td><p>SP</p></td><td><p>355360</p></td><td><p>Tapiratiba</p></td><td><p>24.687,18</p></td></tr><tr><td><p>SP</p></td><td><p>355365</p></td><td><p>Taquaral</p></td><td><p>7.526,32</p></td></tr><tr><td><p>SP</p></td><td><p>355370</p></td><td><p>Taquaritinga</p></td><td><p>107.637,39</p></td></tr><tr><td><p>SP</p></td><td><p>355380</p></td><td><p>Taquarituba</p></td><td><p>43.923,60</p></td></tr><tr><td><p>SP</p></td><td><p>355385</p></td><td><p>Taquarivaí</p></td><td><p>11.478,72</p></td></tr><tr><td><p>SP</p></td><td><p>355390</p></td><td><p>Tarabai</p></td><td><p>17.603,02</p></td></tr><tr><td><p>SP</p></td><td><p>355395</p></td><td><p>Tarumã</p></td><td><p>27.493,83</p></td></tr><tr><td><p>SP</p></td><td><p>355400</p></td><td><p>Tatuí</p></td><td><p>241.892,18</p></td></tr></table>
+| SP | 353940 | Piratininga | 25.203,15 |
+| --- | --- | --- | --- |
+| SP | 353950 | Pitangueiras | 73.500,21 |
+| SP | 353960 | Planalto | 10.704,46 |
+| SP | 353970 | Platina | 12.583,54 |
+| SP | 353980 | Poá | 291.029,76 |
+| SP | 353990 | Poloni | 11.740,00 |
+| SP | 354000 | Pompéia | 40.963,86 |
+| SP | 354010 | Pongaí | 12.194,81 |
+| SP | 354020 | Pontal | 90.035,82 |
+| SP | 354025 | Pontalinda | 9.925,27 |
+| SP | 354030 | Pontes Gestal | 7.214,74 |
+| SP | 354040 | Populina | 9.332,62 |
+| SP | 354050 | Porangaba | 18.077,85 |
+| SP | 354060 | Porto Feliz | 99.238,23 |
+| SP | 354070 | Porto Ferreira | 104.766,48 |
+| SP | 354075 | Potim | 44.150,40 |
+| SP | 354080 | Potirendaba | 32.133,78 |
+| SP | 354085 | Pracinha | 9.469,08 |
+| SP | 354090 | Pradópolis | 38.775,24 |
+| SP | 354100 | Praia Grande | 695.270,78 |
+| SP | 354105 | Pratânia | 14.826,46 |
+| SP | 354110 | Presidente Alves | 9.225,44 |
+| SP | 354120 | Presidente Bernardes | 26.382,56 |
+| SP | 354130 | Presidente Epitácio | 82.965,33 |
+| SP | 354140 | Presidente Prudente | 425.762,19 |
+| SP | 354150 | Presidente Venceslau | 74.738,16 |
+| SP | 354160 | Promissão | 74.666,34 |
+| SP | 354165 | Quadra | 8.907,89 |
+| SP | 354170 | Quatá | 26.257,77 |
+| SP | 354180 | Queiroz | 8.438,65 |
+| SP | 354190 | Queluz | 24.473,61 |
+| SP | 354200 | Quintana | 12.479,43 |
+| SP | 354210 | Rafard | 19.590,53 |
+| SP | 354220 | Rancharia | 56.361,69 |
+| SP | 354230 | Redenção da Serra | 8.905,41 |
+| SP | 354240 | Regente Feijó | 37.771,65 |
+| SP | 354250 | Reginópolis | 17.089,38 |
+| SP | 354260 | Registro | 106.652,70 |
+| SP | 354270 | Restinga | 13.955,76 |
+| SP | 354280 | Ribeira | 8.232,78 |
+| SP | 354290 | Ribeirão Bonito | 26.604,65 |
+| SP | 354300 | Ribeirão Branco | 35.639,90 |
+| SP | 354310 | Ribeirão Corrente | 14.053,69 |
+| SP | 354320 | Ribeirão do Sul | 9.778,85 |
+| SP | 354323 | Ribeirão dos Índios | 6.754,64 |
+| SP | 354325 | Ribeirão Grande | 17.751,72 |
+| SP | 354330 | Ribeirão Pires | 312.453,04 |
+| SP | 354340 | Ribeirão Preto | 1.325.550,78 |
+| SP | 354350 | Riversul | 15.115,16 |
+| SP | 354360 | Rifaina | 8.605,82 |
+| SP | 354370 | Rincão | 20.455,47 |
+| SP | 354380 | Rinópolis | 19.085,22 |
+| SP | 354390 | Rio Claro | 383.579,28 |
+| SP | 354400 | Rio das Pedras | 64.137,15 |
+| SP | 354410 | Rio Grande da Serra | 133.914,26 |
+| SP | 354420 | Riolândia | 22.842,54 |
+| SP | 354425 | Rosana | 33.632,55 |
+| SP | 354430 | Roseira | 19.867,68 |
+| SP | 354440 | Rubiácea | 8.029,77 |
+| SP | 354450 | Rubinéia | 8.017,98 |
+| SP | 354460 | Sabino | 11.141,49 |
+| SP | 354470 | Sagres | 7.025,32 |
+| SP | 354480 | Sales | 12.081,38 |
+| SP | 354490 | Sales Oliveira | 22.001,49 |
+| SP | 354500 | Salesópolis | 45.795,47 |
+| SP | 354510 | Salmourão | 10.771,44 |
+| SP | 354515 | Saltinho | 18.693,51 |
+| SP | 354520 | Salto | 219.600,99 |
+| SP | 354530 | Salto de Pirapora | 83.910,33 |
+| SP | 354540 | Salto Grande | 17.552,43 |
+| SP | 354550 | Sandovalina | 9.526,67 |
+| SP | 354560 | Santa Adélia | 31.155,58 |
+| SP | 354570 | Santa Albertina | 11.684,65 |
+| SP | 354580 | Santa Bárbara d'Oeste | 362.670,21 |
+| SP | 354600 | Santa Branca | 32.789,03 |
+| SP | 354610 | Santa Clara d'Oeste | 6.611,49 |
+| SP | 354620 | Santa Cruz da Conceição | 9.762,27 |
+| SP | 354625 | Santa Cruz da Esperança | 6.720,99 |
+| SP | 354630 | Santa Cruz das Palmeiras | 68.019,43 |
+| SP | 354640 | Santa Cruz do Rio Pardo | 96.445,74 |
+| SP | 354650 | Santa Ernestina | 15.051,87 |
+| SP | 354660 | Santa Fé do Sul | 60.105,78 |
+| SP | 354670 | Santa Gertrudes | 48.453,93 |
+| SP | 354680 | Santa Isabel | 141.155,28 |
+| SP | 354690 | Santa Lúcia | 16.552,62 |
+| SP | 354700 | Santa Maria da Serra | 11.883,66 |
+| SP | 354710 | Santa Mercedes | 7.696,86 |
+| SP | 354720 | Santana da Ponte Pensa | 5.808,62 |
+| SP | 354730 | Santana de Parnaíba | 332.355,24 |
+| SP | 354740 | Santa Rita d'Oeste | 7.127,21 |
+| SP | 354750 | Santa Rita do Passa Quatro | 61.703,33 |
+| SP | 354760 | Santa Rosa de Viterbo | 49.266,63 |
+| SP | 354765 | Santa Salete | 5.923,97 |
+| SP | 354770 | Santo Anastácio | 39.746,70 |
+| SP | 354780 | Santo André | 2.030.453,54 |
+| SP | 354790 | Santo Antônio da Alegria | 12.906,81 |
+| SP | 354800 | Santo Antônio de Posse | 43.093,89 |
+| SP | 354805 | Santo Antônio do Aracanguá | 15.658,65 |
+| SP | 354810 | Santo Antônio do Jardim | 15.523,77 |
+| SP | 354820 | Santo Antônio do Pinhal | 12.852,00 |
+| SP | 354830 | Santo Expedito | 12.013,70 |
+| SP | 354840 | Santópolis do Aguapeí | 10.108,14 |
+| SP | 354850 | Santos | 944.283,74 |
+| SP | 354860 | São Bento do Sapucaí | 20.591,55 |
+| SP | 354870 | São Bernardo do Campo | 2.279.096,42 |
+| SP | 354880 | São Caetano do Sul | 402.212,16 |
+| SP | 354890 | São Carlos | 525.106,32 |
+| SP | 354900 | São Francisco | 7.538,50 |
+| SP | 354910 | São João da Boa Vista | 170.268,21 |
+| SP | 354920 | São João das Duas Pontes | 7.211,81 |
+| SP | 354925 | São João de Iracema | 6.424,48 |
+| SP | 354930 | São João do Pau d'Alho | 6.601,01 |
+| SP | 354940 | São Joaquim da Barra | 96.240,69 |
+| SP | 354950 | São José da Bela Vista | 16.792,65 |
+| SP | 354960 | São José do Barreiro | 9.270,02 |
+| SP | 354970 | São José do Rio Pardo | 103.447,26 |
+| SP | 354980 | São José do Rio Preto | 911.720,37 |
+| SP | 354990 | São José dos Campos | 1.389.083,91 |
+| SP | 354995 | São Lourenço da Serra | 41.897,14 |
+| SP | 355000 | São Luís do Paraitinga | 24.002,64 |
+| SP | 355010 | São Manuel | 76.907,88 |
+| SP | 355020 | São Miguel Arcanjo | 62.199,90 |
+| SP | 355030 | São Paulo | 32.261.438,40 |
+| SP | 355040 | São Pedro | 69.133,97 |
+| SP | 355050 | São Pedro do Turvo | 14.409,36 |
+| SP | 355060 | São Roque | 167.213,97 |
+| SP | 355070 | São Sebastião | 161.666,82 |
+| SP | 355080 | São Sebastião da Grama | 25.081,78 |
+| SP | 355090 | São Simão | 28.775,25 |
+| SP | 355100 | São Vicente | 967.843,41 |
+| SP | 355110 | Sarapuí | 18.964,26 |
+| SP | 355120 | Sarutaiá | 8.614,42 |
+| SP | 355130 | Sebastianópolis do Sul | 8.527,74 |
+| SP | 355140 | Serra Azul | 26.100,90 |
+| SP | 355150 | Serrana | 82.763,10 |
+| SP | 355160 | Serra Negra | 54.322,38 |
+| SP | 355170 | Sertãozinho | 231.795,27 |
+| SP | 355180 | Sete Barras | 24.670,17 |
+| SP | 355190 | Severínia | 32.347,35 |
+| SP | 355200 | Silveiras | 12.054,56 |
+| SP | 355210 | Socorro | 81.041,57 |
+| SP | 355220 | Sorocaba | 1.283.156,19 |
+| SP | 355230 | Sud Mennucci | 14.615,37 |
+| SP | 355240 | Sumaré | 515.983,23 |
+| SP | 355250 | Suzano | 732.737,88 |
+| SP | 355255 | Suzanápolis | 9.101,99 |
+| SP | 355260 | Tabapuã | 23.154,39 |
+| SP | 355270 | Tabatinga | 30.540,51 |
+| SP | 355280 | Taboão da Serra | 704.677,68 |
+| SP | 355290 | Taciba | 12.031,95 |
+| SP | 355300 | Taguaí | 24.779,79 |
+| SP | 355310 | Taiaçu | 12.052,17 |
+| SP | 355320 | Taiúva | 11.119,05 |
+| SP | 355330 | Tambaú | 43.974,63 |
+| SP | 355340 | Tanabi | 48.616,47 |
+| SP | 355350 | Tapiraí | 15.068,97 |
+| SP | 355360 | Tapiratiba | 24.687,18 |
+| SP | 355365 | Taquaral | 7.526,32 |
+| SP | 355370 | Taquaritinga | 107.637,39 |
+| SP | 355380 | Taquarituba | 43.923,60 |
+| SP | 355385 | Taquarivaí | 11.478,72 |
+| SP | 355390 | Tarabai | 17.603,02 |
+| SP | 355395 | Tarumã | 27.493,83 |
+| SP | 355400 | Tatuí | 241.892,18 |
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>355410</p></td><td><p>Taubaté</p></td><td><p>618.031,17</p></td></tr><tr><td><p>SP</p></td><td><p>355420</p></td><td><p>Tejupá</p></td><td><p>13.713,01</p></td></tr><tr><td><p>SP</p></td><td><p>355430</p></td><td><p>Teodoro Sampaio</p></td><td><p>43.307,46</p></td></tr><tr><td><p>SP</p></td><td><p>355440</p></td><td><p>Terra Roxa</p></td><td><p>17.439,03</p></td></tr><tr><td><p>SP</p></td><td><p>355450</p></td><td><p>Tietê</p></td><td><p>77.531,58</p></td></tr><tr><td><p>SP</p></td><td><p>355460</p></td><td><p>Timburi</p></td><td><p>11.191,28</p></td></tr><tr><td><p>SP</p></td><td><p>355465</p></td><td><p>Torre de Pedra</p></td><td><p>7.043,46</p></td></tr><tr><td><p>SP</p></td><td><p>355470</p></td><td><p>Torrinha</p></td><td><p>18.775,26</p></td></tr><tr><td><p>SP</p></td><td><p>355475</p></td><td><p>Trabiju</p></td><td><p>6.216,35</p></td></tr><tr><td><p>SP</p></td><td><p>355480</p></td><td><p>Tremembé</p></td><td><p>104.547,45</p></td></tr><tr><td><p>SP</p></td><td><p>355490</p></td><td><p>Três Fronteiras</p></td><td><p>11.422,06</p></td></tr><tr><td><p>SP</p></td><td><p>355495</p></td><td><p>Tuiuti</p></td><td><p>16.924,98</p></td></tr><tr><td><p>SP</p></td><td><p>355500</p></td><td><p>Tupã</p></td><td><p>124.282,62</p></td></tr><tr><td><p>SP</p></td><td><p>355510</p></td><td><p>Tupi Paulista</p></td><td><p>28.956,69</p></td></tr><tr><td><p>SP</p></td><td><p>355520</p></td><td><p>Turiúba</p></td><td><p>6.501,47</p></td></tr><tr><td><p>SP</p></td><td><p>355530</p></td><td><p>Turmalina</p></td><td><p>6.143,92</p></td></tr><tr><td><p>SP</p></td><td><p>355535</p></td><td><p>Ubarana</p></td><td><p>12.056,50</p></td></tr><tr><td><p>SP</p></td><td><p>355540</p></td><td><p>Ubatuba</p></td><td><p>166.911,57</p></td></tr><tr><td><p>SP</p></td><td><p>355550</p></td><td><p>Ubirajara</p></td><td><p>10.099,00</p></td></tr><tr><td><p>SP</p></td><td><p>355560</p></td><td><p>Uchoa</p></td><td><p>18.988,83</p></td></tr><tr><td><p>SP</p></td><td><p>355570</p></td><td><p>União Paulista</p></td><td><p>10.533,58</p></td></tr><tr><td><p>SP</p></td><td><p>355580</p></td><td><p>Urânia</p></td><td><p>17.289,72</p></td></tr><tr><td><p>SP</p></td><td><p>355590</p></td><td><p>Uru</p></td><td><p>5.369,24</p></td></tr><tr><td><p>SP</p></td><td><p>355600</p></td><td><p>Urupês</p></td><td><p>25.807,95</p></td></tr><tr><td><p>SP</p></td><td><p>355610</p></td><td><p>Valentim Gentil</p></td><td><p>24.192,00</p></td></tr><tr><td><p>SP</p></td><td><p>355620</p></td><td><p>Valinhos</p></td><td><p>277.467,66</p></td></tr><tr><td><p>SP</p></td><td><p>355630</p></td><td><p>Valparaíso</p></td><td><p>48.444,48</p></td></tr><tr><td><p>SP</p></td><td><p>355635</p></td><td><p>Vargem</p></td><td><p>21.536,79</p></td></tr><tr><td><p>SP</p></td><td><p>355640</p></td><td><p>Vargem Grande do Sul</p></td><td><p>79.965,90</p></td></tr><tr><td><p>SP</p></td><td><p>355645</p></td><td><p>Vargem Grande Paulista</p></td><td><p>136.457,10</p></td></tr><tr><td><p>SP</p></td><td><p>355650</p></td><td><p>Várzea Paulista</p></td><td><p>224.753,13</p></td></tr><tr><td><p>SP</p></td><td><p>355660</p></td><td><p>Vera Cruz</p></td><td><p>20.720,07</p></td></tr><tr><td><p>SP</p></td><td><p>355670</p></td><td><p>Vinhedo</p></td><td><p>141.993,81</p></td></tr><tr><td><p>SP</p></td><td><p>355680</p></td><td><p>Viradouro</p></td><td><p>35.256,06</p></td></tr><tr><td><p>SP</p></td><td><p>355690</p></td><td><p>Vista Alegre do Alto</p></td><td><p>19.481,56</p></td></tr><tr><td><p>SP</p></td><td><p>355695</p></td><td><p>Vitória Brasil</p></td><td><p>6.293,57</p></td></tr><tr><td><p>SP</p></td><td><p>355700</p></td><td><p>Votorantim</p></td><td><p>226.607,22</p></td></tr><tr><td><p>SP</p></td><td><p>355710</p></td><td><p>Votuporanga</p></td><td><p>175.331,52</p></td></tr><tr><td><p>SP</p></td><td><p>355715</p></td><td><p>Zacarias</p></td><td><p>7.531,00</p></td></tr><tr><td><p>SP</p></td><td><p>355720</p></td><td><p>Chavantes</p></td><td><p>23.600,43</p></td></tr><tr><td><p>SP</p></td><td><p>355730</p></td><td><p>Estiva Gerbi</p></td><td><p>20.916,63</p></td></tr><tr><td><p>TOTAL:</p></td><td><p>142.179.988,61</p></td></tr></table>
+| SP | 355410 | Taubaté | 618.031,17 |
+| --- | --- | --- | --- |
+| SP | 355420 | Tejupá | 13.713,01 |
+| SP | 355430 | Teodoro Sampaio | 43.307,46 |
+| SP | 355440 | Terra Roxa | 17.439,03 |
+| SP | 355450 | Tietê | 77.531,58 |
+| SP | 355460 | Timburi | 11.191,28 |
+| SP | 355465 | Torre de Pedra | 7.043,46 |
+| SP | 355470 | Torrinha | 18.775,26 |
+| SP | 355475 | Trabiju | 6.216,35 |
+| SP | 355480 | Tremembé | 104.547,45 |
+| SP | 355490 | Três Fronteiras | 11.422,06 |
+| SP | 355495 | Tuiuti | 16.924,98 |
+| SP | 355500 | Tupã | 124.282,62 |
+| SP | 355510 | Tupi Paulista | 28.956,69 |
+| SP | 355520 | Turiúba | 6.501,47 |
+| SP | 355530 | Turmalina | 6.143,92 |
+| SP | 355535 | Ubarana | 12.056,50 |
+| SP | 355540 | Ubatuba | 166.911,57 |
+| SP | 355550 | Ubirajara | 10.099,00 |
+| SP | 355560 | Uchoa | 18.988,83 |
+| SP | 355570 | União Paulista | 10.533,58 |
+| SP | 355580 | Urânia | 17.289,72 |
+| SP | 355590 | Uru | 5.369,24 |
+| SP | 355600 | Urupês | 25.807,95 |
+| SP | 355610 | Valentim Gentil | 24.192,00 |
+| SP | 355620 | Valinhos | 277.467,66 |
+| SP | 355630 | Valparaíso | 48.444,48 |
+| SP | 355635 | Vargem | 21.536,79 |
+| SP | 355640 | Vargem Grande do Sul | 79.965,90 |
+| SP | 355645 | Vargem Grande Paulista | 136.457,10 |
+| SP | 355650 | Várzea Paulista | 224.753,13 |
+| SP | 355660 | Vera Cruz | 20.720,07 |
+| SP | 355670 | Vinhedo | 141.993,81 |
+| SP | 355680 | Viradouro | 35.256,06 |
+| SP | 355690 | Vista Alegre do Alto | 19.481,56 |
+| SP | 355695 | Vitória Brasil | 6.293,57 |
+| SP | 355700 | Votorantim | 226.607,22 |
+| SP | 355710 | Votuporanga | 175.331,52 |
+| SP | 355715 | Zacarias | 7.531,00 |
+| SP | 355720 | Chavantes | 23.600,43 |
+| SP | 355730 | Estiva Gerbi | 20.916,63 |
+| TOTAL: | 142.179.988,61 |  |  |

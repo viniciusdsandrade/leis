@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5564/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5564/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5564"
-sha256_texto: "06706601e42c832925dfc9881e00468122a053098dffd50939bb7f761d65be06"
+sha256_texto: "8b7266b47749008d09188a5a08b10b6b864678095389a87aaf92161696e515ab"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Interpretativo Coana nº 3, de 4 de fevereiro de 2002
@@ -25,6 +25,8 @@ O COORDENADOR-GERAL DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 O regime aduaneiro especial de exportação e importação de bens destinados às atividades de pesquisa e lavra de jazidas de petróleo e de gás natural - REPETRO, instituído pelo Decreto nº 3.161, de 2 de setembro de 1999, com alterações introduzidas pelo Decreto nº 3.663, de 16 de novembro de 2000, aplica-se ao bem a seguir relacionado, por ser adequado à utilização direta nas atividades-fim para aplicação do regime, e por garantir a operacionalidade de pelo menos um dos bens constantes do anexo único à IN SRF nº 4/01, desde que não se enquadre na restrição prevista no inciso II do § 2º do art. 2º da referida Instrução Normativa.
 
-<table>   <tr>    <td>    <p>BEM</p>    </td>    <td>    <p>NCM</p>    </td>   </tr>   <tr>    <td>    <p>Sistema de bombeamento contendo motor, caixa de redução,    válvulas e uma bomba centrífuga de vazão máxima igual a 442 l/min, para    transferência de fluidos do tanque de medição para outros equipamentos    utilizados nos testes de produtividade de poços de petróleo ou de gás natural</p>    </td>    <td>    <p>8413.70.90</p>    </td>   </tr>  </table>
+| BEM | NCM |
+| --- | --- |
+| Sistema de bombeamento contendo motor, caixa de redução, válvulas e uma bomba centrífuga de vazão máxima igual a 442 l/min, para transferência de fluidos do tanque de medição para outros equipamentos utilizados nos testes de produtividade de poços de petróleo ou de gás natural | 8413.70.90 |
 
 RONALDO LÁZARO MEDINA

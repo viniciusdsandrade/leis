@@ -47,7 +47,13 @@ IV - Anexo Único:
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM</p> </td> <td> <p>Descrição</p> </td> <td> <p>MVA ST</p> </td> </tr><tr><td> <p>1.</p> </td> <td> <p>09.001.00</p> </td> <td> <p>8539</p> </td> <td> <p>Lâmpadas elétricas</p> </td> <td> <p>60,03</p> <p> </p> </td> </tr><tr><td> <p>2.</p> </td> <td> <p>09.002.00</p> </td> <td> <p>8540</p> </td> <td> <p>Lâmpadas eletrônicas</p> </td> <td> <p>102,31</p> </td> </tr><tr><td> <p>3.</p> </td> <td> <p>09.003.00</p> </td> <td> <p>8504.10.00</p> </td> <td> <p>Reatores para lâmpadas ou tubos de descargas</p> </td> <td> <p>53,13</p> </td> </tr><tr><td> <p>4.</p> </td> <td> <p>09.004.00</p> </td> <td> <p>8536.50</p> </td> <td> <p>“Starter”</p> </td> <td> <p>102,31</p> </td> </tr><tr><td> <p>5.</p> </td> <td> <p>09.005.00</p> </td> <td> <p>8543.70.99</p> </td> <td> <p>Lâmpadas de LED (Diodos Emissores de Luz)</p> </td> <td> <p>63,67</p> </td> </tr></tbody></table>
+| Item | CEST | NCM | Descrição | MVA ST |
+| --- | --- | --- | --- | --- |
+| 1. | 09.001.00 | 8539 | Lâmpadas elétricas | 60,03 |
+| 2. | 09.002.00 | 8540 | Lâmpadas eletrônicas | 102,31 |
+| 3. | 09.003.00 | 8504.10.00 | Reatores para lâmpadas ou tubos de descargas | 53,13 |
+| 4. | 09.004.00 | 8536.50 | “Starter” | 102,31 |
+| 5. | 09.005.00 | 8543.70.99 | Lâmpadas de LED (Diodos Emissores de Luz) | 63,67 |
 
 ”.
 

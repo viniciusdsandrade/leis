@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72324/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72324/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72324"
-sha256_texto: "d0918ae38ad210f3d110eac10c574fa82663f5d366d8a31f9e5e5c1561a46440"
+sha256_texto: "f926889b49e87d88e6bcabb63a46e1d28fe048c90247df46e42dfce21e87e2bd"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 26, de 15 de março de 2016
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso 
 
 **Art. 1º** Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDNEI  			DE OLIVEIRA VIANA</p>  		</td>  		<td>  			<p>094.757.407-75</p>  		</td>  		<td>  			<p>10074.720589/2015-41</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| EDNEI DE OLIVEIRA VIANA | 094.757.407-75 | 10074.720589/2015-41 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EDNEI  			DE OLIVEIRA VIANA</p>  		</td>  		<td>  			<p>094.757.407-75</p>  		</td>  		<td>  			<p>10074.720589/2015-41</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| EDNEI DE OLIVEIRA VIANA | 094.757.407-75 | 10074.720589/2015-41 |
 
 Art. 3~~º~~ Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

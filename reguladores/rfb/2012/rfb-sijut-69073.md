@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69073/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69073/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69073"
-sha256_texto: "fd898916d418cd5497486db6ea3952499ef67122eb2baab3f7ed0018b0d65f7a"
+sha256_texto: "51d37ed76b6d09184a72437e204871eb5f19425bfaf4465661043feb847cb8fc"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/JOI nº 40, de 21 de maio de 2012
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOINVILLE - SC , com delegação de c
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II, do art. 5°, da Lei nº 9.964, de 10 de abril de 2000 , inadimplência, por três meses consecutivos ou seis meses alternados, de tributos e das contribuições abrangidos pelo Refis, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table>  							<col>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>  									CNPJ  									  									</p>  								</td>  								<td>  									<p>  									NOME  									EMPRESARIAL   									</p>  								</td>  								<td>  									<p>  									PROCESSO  									  									</p>  								</td>  								<td>  									<p>  									DT.  									EFEITO   									</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>  									82.606.757/000198  									  									</p>  								</td>  								<td>  									<p>  									ROMAFER  									IND., COM. DE ROLAMENTOS E MANCAIS LTDA. ME   									</p>  								</td>  								<td>  									<p>  									10920.720770/2012-96  									  									</p>  								</td>  								<td>  									<p>  									01/06/2012  									  									</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>  									83.166.959/000129  									  									</p>  								</td>  								<td>  									<p>  									INDUSTRIAL  									FOTOMECÂNICA PALMAR LTDA   									</p>  								</td>  								<td>  									<p>  									10920.720883/2012-91  									  									</p>  								</td>  								<td>  									<p>  									01/06/2012  									  									</p>  								</td>  							</tr>  						</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 82.606.757/000198 | ROMAFER IND., COM. DE ROLAMENTOS E MANCAIS LTDA. ME | 10920.720770/2012-96 | 01/06/2012 |
+| 83.166.959/000129 | INDUSTRIAL FOTOMECÂNICA PALMAR LTDA | 10920.720883/2012-91 | 01/06/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

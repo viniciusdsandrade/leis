@@ -23,7 +23,11 @@ A Diretoria Colegiada da Agência Nacional de Vigilância Sanitária, no uso das
 
 **Art. 1º** O Anexo I da Resolução de Diretoria Colegiada - RDC nº 199, de 26 de outubro de 2006, passa a vigorar com a inclusão do medicamento a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>CONCENTRAÇÃO DO PRINCÍPIO ATIVO</p></td><td><p>SINÔNIMOS</p></td><td><p>FORMA</p><p>FARMACÊUTICA</p></td><td><p>INDICAÇÃO</p></td><td><p>MODO DE USAR</p></td><td><p>ADVERTÊNCIA</p></td><td><p>LINHA DE PRODUTO</p></td></tr><tr><td><p></p><p>Cloreto de</p><p>sódio</p><p></p><p></p></td><td><p>9 mg/mL (solução)</p></td><td><p>-</p></td><td><p>Pó para solução</p></td><td><p>Lavagem</p><p>nasal.</p></td><td><p>Uso adulto e pediátrico (Orientar sobre a forma correta de preparo e administração da solução)</p><p>Após preparo, a solução deve</p></td><td><p>Contraindicado para pacientes com antecedentes de hipersensibilidade(alergia) aos componentes da</p></td><td><p>Sólidos</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>ser utilizada por completo e não deve ser armazenada. Fazer a irrigação nasal de 3 a 4 vezes ao dia ou a critério médico utilizando o frasco</p></td><td><p>fórmula. O frasco deve ser usado apenas por um paciente, evitando a transmissão de doenças. No caso de dúvidas sobre</p></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>aplicador. Lavar o frasco com água corrente após cada utilização.</p></td><td><p>o procedimento de uso, procure um profissional da saúde.</p></td><td></td></tr></table>
+| PRODUTO | CONCENTRAÇÃO DO PRINCÍPIO ATIVO | SINÔNIMOS | FORMA<br>FARMACÊUTICA | INDICAÇÃO | MODO DE USAR | ADVERTÊNCIA | LINHA DE PRODUTO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Cloreto de<br>sódio | 9 mg/mL (solução) | - | Pó para solução | Lavagem<br>nasal. | Uso adulto e pediátrico (Orientar sobre a forma correta de preparo e administração da solução)<br>Após preparo, a solução deve | Contraindicado para pacientes com antecedentes de hipersensibilidade(alergia) aos componentes da | Sólidos |
+|  |  |  |  |  | ser utilizada por completo e não deve ser armazenada. Fazer a irrigação nasal de 3 a 4 vezes ao dia ou a critério médico utilizando o frasco | fórmula. O frasco deve ser usado apenas por um paciente, evitando a transmissão de doenças. No caso de dúvidas sobre |  |
+|  |  |  |  |  | aplicador. Lavar o frasco com água corrente após cada utilização. | o procedimento de uso, procure um profissional da saúde. |  |
 
 **Art. 2º** Esta Resolução entra em vigor em 1º de abril de 2020.
 

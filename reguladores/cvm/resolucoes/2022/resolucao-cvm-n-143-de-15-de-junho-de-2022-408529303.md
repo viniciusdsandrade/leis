@@ -39,7 +39,19 @@ INTERPRETAÇÃO TÉCNICA ICPC 08 (R1)
 
 Contabilização da Proposta de Pagamento de Dividendos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Índice</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REFERÊNCIAS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANTECEDENTES</p></td>      <td rowspan="1" colspan="1"><p>1 - 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dividendo Obrigatório</p></td>      <td rowspan="1" colspan="1"><p>1 - 5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dividendo Fixo ou Mínimo</p></td>      <td rowspan="1" colspan="1"><p>6 - 9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juros sobre o Capital Próprio</p></td>      <td rowspan="1" colspan="1"><p>10 - 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dividendo Intermediário</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSUNTOS TRATADOS</p></td>      <td rowspan="1" colspan="1"><p>14 - 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CONSENSO</p></td>      <td rowspan="1" colspan="1"><p>17 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOTA EXPLICATIVA</p></td>      <td rowspan="1" colspan="1"><p>26 - 27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>     </tr>    </tbody>   </table>
+| Índice | Item |
+| --- | --- |
+| REFERÊNCIAS |  |
+| ANTECEDENTES | 1 - 12 |
+| Dividendo Obrigatório | 1 - 5 |
+| Dividendo Fixo ou Mínimo | 6 - 9 |
+| Juros sobre o Capital Próprio | 10 - 11 |
+| Dividendo Intermediário | 12 |
+| ALCANCE | 13 |
+| ASSUNTOS TRATADOS | 14 - 16 |
+| CONSENSO | 17 - 25 |
+| NOTA EXPLICATIVA | 26 - 27 |
+| DISPOSIÇÕES TRANSITÓRIAS | 28 |
 
 Referências
 

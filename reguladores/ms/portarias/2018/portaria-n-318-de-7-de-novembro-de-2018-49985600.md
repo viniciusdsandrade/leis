@@ -29,4 +29,6 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.407804/2017-13</p></td><td><p>ANEYSI RODRIGUEZ GONGORA</p></td><td><p>5200562</p></td><td><p>GO</p></td><td><p>Itaberaí/GO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.407804/2017-13 | ANEYSI RODRIGUEZ GONGORA | 5200562 | GO | Itaberaí/GO |

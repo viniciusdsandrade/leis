@@ -25,7 +25,9 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - MAtriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>CIRION TECHNOLOGIES DO BRASIL LTDA</p></td>      <td rowspan="1" colspan="1"><p>72.843.212/0001-41</p></td>      <td rowspan="1" colspan="1"><p>São Paulo - SP</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, CE, DF, ES, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS e SP</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - MAtriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 58 | CIRION TECHNOLOGIES DO BRASIL LTDA | 72.843.212/0001-41 | São Paulo - SP | AM, AP, CE, DF, ES, MG, MS, MT, PB, PE, PR, RJ, RO, RR, RS e SP |
 
 ".
 

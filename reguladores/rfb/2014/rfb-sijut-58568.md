@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58568/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58568/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58568"
-sha256_texto: "7a7486c31f77ae766f4fcba41710ee6641a4543fcd14c19283b88fced32654be"
+sha256_texto: "590bb9cfc80f10271238a36e8eec9581090f5d4c536608396ab4fdbd371ddf72"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 32, de 21 de novembro de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE MANAUS/A
 
 Com fundamento nos §§ 4º e 5º do artigo 810 do Regulamento Aduaneiro, fica inscrito no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil, o peticionário abaixo identificado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF  			(REGISTRO)</p>  		</td>  		<td>  			<p>N.º  			DO PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>KEANDRO  			RIBEIRO TAVARES</p>  		</td>  		<td>  			<p>601.538.062-49</p>  		</td>  		<td>  			<p>12266.723694/2014-29</p>  		</td>  	</tr>  </table>
+| NOME | CPF (REGISTRO) | N.º DO PROCESSO |
+| --- | --- | --- |
+| KEANDRO RIBEIRO TAVARES | 601.538.062-49 | 12266.723694/2014-29 |
 
 Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

@@ -31,4 +31,10 @@ Maximiliano Salvadori Martinhão
 
 ## ANEXO I — RELAÇÃO DOS CANAIS CONSIGNADOS À ENTIDADE PARA EXECUTAR O SERVIÇO DE RETRANSMISSÃO DE TELEVISÃO DIGITAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Canal Digital</p></td>      <td rowspan="1" colspan="1"><p>Caráter</p></td>      <td rowspan="1" colspan="1"><p>Manifestação de Interesse</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>CRUZEIRO DO SUL</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R12443</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>FEIJÓ</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R12444</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>JORDÃO</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R12440</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>MÂNCIO LIMA</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R12450</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>SANTA ROSA DO PURUS</p></td>      <td rowspan="1" colspan="1"><p>20 (vinte)</p></td>      <td rowspan="1" colspan="1"><p>Primário</p></td>      <td rowspan="1" colspan="1"><p>SEQ-R12459</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Canal Digital | Caráter | Manifestação de Interesse |
+| --- | --- | --- | --- | --- |
+| AC | CRUZEIRO DO SUL | 20 (vinte) | Primário | SEQ-R12443 |
+| AC | FEIJÓ | 20 (vinte) | Primário | SEQ-R12444 |
+| AC | JORDÃO | 20 (vinte) | Primário | SEQ-R12440 |
+| AC | MÂNCIO LIMA | 20 (vinte) | Primário | SEQ-R12450 |
+| AC | SANTA ROSA DO PURUS | 20 (vinte) | Primário | SEQ-R12459 |

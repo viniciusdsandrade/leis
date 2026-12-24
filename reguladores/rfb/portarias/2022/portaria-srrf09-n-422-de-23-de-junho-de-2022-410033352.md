@@ -29,4 +29,10 @@ ERITON LIMA DE OLIVEIRA
 
 ANEXO único
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ARF SUSPENSA PELA PORTARIA RFB nº 180/2022</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE LOCAL DE ATENDIMENTO</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p><p>SUBORDINANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ARF</p><p>JARAGUÁ DO SUL/SC</p></td>      <td rowspan="1" colspan="1"><p>JARAGUÁ DO SUL/SC</p></td>      <td rowspan="1" colspan="1"><p>CAC JOINVILLE/SC</p></td>      <td rowspan="1" colspan="1"><p>DRF JOINVILLE/SC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>MASSARANDUBA/SC</p></td>      <td rowspan="1" colspan="1"><p>CAC JOINVILLE/SC</p></td>      <td rowspan="1" colspan="1"><p>DRF JOINVILLE/SC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SCHROEDER/SC</p></td>      <td rowspan="1" colspan="1"><p>CAC JOINVILLE/SC</p></td>      <td rowspan="1" colspan="1"><p>DRF JOINVILLE/SC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CORUPÁ/SC</p></td>      <td rowspan="1" colspan="1"><p>CAC JOINVILLE/SC</p></td>      <td rowspan="1" colspan="1"><p>DRF JOINVILLE/SC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>GUARAMIRIM/SC</p></td>      <td rowspan="1" colspan="1"><p>CAC JOINVILLE/SC</p></td>      <td rowspan="1" colspan="1"><p>DRF JOINVILLE/SC</p></td>     </tr>    </tbody>   </table>
+| ARF SUSPENSA PELA PORTARIA RFB nº 180/2022 | MUNICÍPIO | UNIDADE LOCAL DE ATENDIMENTO | UNIDADE<br>SUBORDINANTE |
+| --- | --- | --- | --- |
+| ARF<br>JARAGUÁ DO SUL/SC | JARAGUÁ DO SUL/SC | CAC JOINVILLE/SC | DRF JOINVILLE/SC |
+|  | MASSARANDUBA/SC | CAC JOINVILLE/SC | DRF JOINVILLE/SC |
+|  | SCHROEDER/SC | CAC JOINVILLE/SC | DRF JOINVILLE/SC |
+|  | CORUPÁ/SC | CAC JOINVILLE/SC | DRF JOINVILLE/SC |
+|  | GUARAMIRIM/SC | CAC JOINVILLE/SC | DRF JOINVILLE/SC |

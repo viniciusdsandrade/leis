@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70782/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70782/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70782"
-sha256_texto: "6cf132356035e66bca29646db741cacb42a96a52598911b0db9a335a6fb0b51a"
+sha256_texto: "5ef9835ba40afebbc9404157d49a3cb95175acf46bcb4c1cd83ce7f5f390eae9"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/MNS nº 1, de 5 de janeiro de 2016
@@ -29,7 +29,10 @@ DECLARA:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DAVID  			DOS SANTOS SOUZA</p>  		</td>  		<td>  			<p>008.919.582-58</p>  		</td>  		<td>  			<p>12266.723446/2015-69</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CLAUDEMIR  			FERREIRA GOMES JUNIOR</p>  		</td>  		<td>  			<p>006.486.922-99</p>  		</td>  		<td>  			<p>12266.723.447/2015-11</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| DAVID DOS SANTOS SOUZA | 008.919.582-58 | 12266.723446/2015-69 |
+| CLAUDEMIR FERREIRA GOMES JUNIOR | 006.486.922-99 | 12266.723.447/2015-11 |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

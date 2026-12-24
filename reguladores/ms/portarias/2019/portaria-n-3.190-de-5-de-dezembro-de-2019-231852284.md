@@ -45,4 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RS</p></td><td><p>430310</p></td><td><p>CACHOEIRINHA</p></td><td><p>9755969</p></td><td><p>MUNICIPAL</p></td><td><p>101119</p></td><td><p>NÃO</p></td><td><p>OPÇÃO III</p></td><td><p>8241 - UPA 24H NOVA OPCAO III</p></td><td><p>R$ 1.200.000,00</p></td></tr><tr><td><p>RS</p></td><td><p>431750</p></td><td><p>SANTO ÂNGELO</p></td><td><p>9610480</p></td><td><p>MUNICIPAL</p></td><td><p>98924</p></td><td><p>NÃO</p></td><td><p>OPÇÃO II</p></td><td><p>8267 - UPA 24H NOVA OPCAO II</p></td><td><p>R$ 900.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 2.100.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | AMAZÔNIA LEGAL | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430310 | CACHOEIRINHA | 9755969 | MUNICIPAL | 101119 | NÃO | OPÇÃO III | 8241 - UPA 24H NOVA OPCAO III | R$ 1.200.000,00 |
+| RS | 431750 | SANTO ÂNGELO | 9610480 | MUNICIPAL | 98924 | NÃO | OPÇÃO II | 8267 - UPA 24H NOVA OPCAO II | R$ 900.000,00 |
+| TOTAL | R$ 2.100.000,00 |  |  |  |  |  |  |  |  |

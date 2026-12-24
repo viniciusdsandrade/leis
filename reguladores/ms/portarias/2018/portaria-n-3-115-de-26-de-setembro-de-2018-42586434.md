@@ -51,4 +51,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>SIPAR</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>AL</p></td><td><p>Palmeira dos Índios</p></td><td><p>270630</p></td><td><p>7481624</p></td><td><p>18257</p></td><td><p>Opção V</p></td><td><p>6 (seis)</p></td><td><p>82.02</p></td><td><p>25000.059549/2018-79</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | SIPAR | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Palmeira dos Índios | 270630 | 7481624 | 18257 | Opção V | 6 (seis) | 82.02 | 25000.059549/2018-79 | R$ 1.500.000,00 | Municipal |

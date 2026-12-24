@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48487/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48487/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48487"
-sha256_texto: "296d614e608c9fc3b2908dc99651860ad99a18626457c5505af5934f5215aa04"
+sha256_texto: "ee2ce7ec8f7f479c62776c50c112801f71369898f8808e3e1041c62738675faa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 254, de 10 de dezembro de 2013
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 7.728 (sete mil setecentos e vinte oito) selos de controle, Código 9829-14, Tipo UÍSQUE, Cor AMARELO, para produto estrangeiro a ser selado no exterior, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>Unidade </p>    </td>    <td>    <p>Caixa </p>    </td>    <td>    <p>Marca comercial </p>    </td>    <td>    <p>Características do produto </p>    </td>   </tr>   <tr>    <td>    <p>2040 </p>    </td>    <td>    <p>170 </p>    </td>    <td>    <p>GROUSE </p>    </td>    <td>    <p>Uísque escocês, em caixas de    12 garrafas de 1000 ml 40 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>2040 </p>    </td>    <td>    <p>340 </p>    </td>    <td>    <p>GOLD RESERVE </p>    </td>    <td>    <p>Uísque escocês, em caixas de    06 garrafas de 1000 ml 43 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>1152 </p>    </td>    <td>    <p>192 </p>    </td>    <td>    <p>MACALLAN RUBY </p>    </td>    <td>    <p>Uísque escocês, em caixas de    06 garrafas de 700 ml 43 GL idade até 8 anos.</p>    </td>   </tr>   <tr>    <td>    <p>2496 </p>    </td>    <td>    <p>416 </p>    </td>    <td>    <p>MACALLAN AMBER </p>    </td>    <td>    <p>Uísque escocês, em caixas de    06 garrafas de 700 ml 40 GL idade até 8 anos.</p>    </td>   </tr>  </table>
+| Unidade | Caixa | Marca comercial | Características do produto |
+| --- | --- | --- | --- |
+| 2040 | 170 | GROUSE | Uísque escocês, em caixas de 12 garrafas de 1000 ml 40 GL idade até 8 anos. |
+| 2040 | 340 | GOLD RESERVE | Uísque escocês, em caixas de 06 garrafas de 1000 ml 43 GL idade até 8 anos. |
+| 1152 | 192 | MACALLAN RUBY | Uísque escocês, em caixas de 06 garrafas de 700 ml 43 GL idade até 8 anos. |
+| 2496 | 416 | MACALLAN AMBER | Uísque escocês, em caixas de 06 garrafas de 700 ml 40 GL idade até 8 anos. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

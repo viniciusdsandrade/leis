@@ -27,6 +27,8 @@ I - Constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Paqueta Calçados Ltda</p> <p>Rua Antonio Frederico Ozanan, 2601, Brigadeira</p> <p>Canoas/RS</p> <p>CEP: 92.420-360</p> </td> <td> <p>01.098.983/0134-34</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3892021</p> <p>Nome: PDV-MULTIEMPRESAS</p> <p>Versão: 5.0.0.27</p> <p>Código MD5: C6BF3B702E326E96D1E13EA9EF612921</p> <p>Data do término da análise: 13/12/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Paqueta Calçados Ltda<br>Rua Antonio Frederico Ozanan, 2601, Brigadeira<br>Canoas/RS<br>CEP: 92.420-360 | 01.098.983/0134-34 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3892021<br>Nome: PDV-MULTIEMPRESAS<br>Versão: 5.0.0.27<br>Código MD5: C6BF3B702E326E96D1E13EA9EF612921<br>Data do término da análise: 13/12/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

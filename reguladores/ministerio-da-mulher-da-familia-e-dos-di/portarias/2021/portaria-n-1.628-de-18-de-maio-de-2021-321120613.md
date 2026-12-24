@@ -33,16 +33,46 @@ DAMARES REGINA ALVES
 
 ## ANEXO I — Estrutura Atual
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--------------------------------------------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>-------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Secretário Adjunto | DAS 101.5 |
+|  | 5 | Assessor | DAS 102.4 |
+|  | 1 | Assessor | FCPE 102.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| -------------------------------------------------------------------------------------- | -------- | ------------------------- | ------------------ |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE POLÍTICAS DE PROMOÇÃO DA IGUALDADE RACIAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--------------------------------------------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>--------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| SECRETARIA NACIONAL DE POLÍTICAS DE PROMOÇÃO DA IGUALDADE RACIAL | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Secretário Adjunto | DAS 101.5 |
+|  | 2 | Assessor | DAS 102.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente | FCPE 102.2 |
+| -------------------------------------------------------------------------------------- | -------- | -------------------------- | ------------------ |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OUVIDORIA NACIONAL DE DIREITOS HUMANOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Ouvidor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--------------------------------------------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>--------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| OUVIDORIA NACIONAL DE DIREITOS HUMANOS | 1 | Ouvidor | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Assistente | DAS 102.2 |
+| -------------------------------------------------------------------------------------- | -------- | -------------------------- | ------------------ |
 
 ## ANEXO II — Estrutura Proposta
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--------------------------------------------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>-------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| SECRETARIA NACIONAL DE POLÍTICAS PARA AS MULHERES | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Secretário Adjunto | DAS 101.5 |
+|  | 5 | Assessor | DAS 102.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+| -------------------------------------------------------------------------------------- | -------- | ------------------------- | ------------------ |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA NACIONAL DE POLÍTICAS DE PROMOÇÃO DA</p><p>IGUALDADE RACIAL</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--------------------------------------------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>--------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| SECRETARIA NACIONAL DE POLÍTICAS DE PROMOÇÃO DA<br>IGUALDADE RACIAL | 1 | Secretário | DAS 101.6 |
+| --- | --- | --- | --- |
+|  | 1 | Secretário Adjunto | DAS 101.5 |
+|  | 2 | Assessor | DAS 102.4 |
+|  | 1 | Assistente | FCPE 102.2 |
+| -------------------------------------------------------------------------------------- | -------- | -------------------------- | ------------------ |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>OUVIDORIA NACIONAL DE DIREITOS HUMANOS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Ouvidor</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>--------------------------------------------------------------------------------------</p></td>      <td rowspan="1" colspan="1"><p>--------</p></td>      <td rowspan="1" colspan="1"><p>--------------------------</p></td>      <td rowspan="1" colspan="1"><p>------------------</p></td>     </tr>    </tbody>   </table>
+| OUVIDORIA NACIONAL DE DIREITOS HUMANOS | 1 | Ouvidor | DAS 101.5 |
+| --- | --- | --- | --- |
+|  | 1 | Assessor | FCPE 102.4 |
+|  | 1 | Assessor Técnico | DAS 102.3 |
+|  | 1 | Assistente | DAS 102.2 |
+| -------------------------------------------------------------------------------------- | -------- | -------------------------- | ------------------ |

@@ -27,6 +27,20 @@ C O N V Ê N I O
 
 **Cláusula primeira** O Anexo único do Convênio ICMS 77/11, de 5 de agosto de 2011, passa a vigorar com a seguinte redação:
 
-<table><tbody><tr><td colspan="2"> <p>“ANEXO ÚNICO</p> </td> </tr><tr><td> <p>UNIDADES FEDERADAS</p> </td> <td> <p>DATA</p> </td> </tr><tr><td> <p>Minas Gerais</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Mato Grosso</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Santa Catarina</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Sergipe</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>São Paulo</p> </td> <td> <p>01/01/2012</p> </td> </tr><tr><td> <p>Bahia</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Goiás</p> </td> <td> <p>01/09/2012</p> </td> </tr><tr><td> <p>Maranhão</p> </td> <td> <p>01/01/2013</p> </td> </tr><tr><td> <p>Rondônia</p> </td> <td> <p>01/03/2014</p> </td> </tr><tr><td> <p>Paraná</p> </td> <td> <p>01/08/2015</p> </td> </tr><tr><td> <p>Pernambuco</p> </td> <td> <p>01/01/2016</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">“ANEXO ÚNICO</td></tr>
+<tr><td>UNIDADES FEDERADAS</td><td>DATA</td></tr>
+<tr><td>Minas Gerais</td><td>01/01/2012</td></tr>
+<tr><td>Mato Grosso</td><td>01/01/2012</td></tr>
+<tr><td>Santa Catarina</td><td>01/01/2012</td></tr>
+<tr><td>Sergipe</td><td>01/01/2012</td></tr>
+<tr><td>São Paulo</td><td>01/01/2012</td></tr>
+<tr><td>Bahia</td><td>01/09/2012</td></tr>
+<tr><td>Goiás</td><td>01/09/2012</td></tr>
+<tr><td>Maranhão</td><td>01/01/2013</td></tr>
+<tr><td>Rondônia</td><td>01/03/2014</td></tr>
+<tr><td>Paraná</td><td>01/08/2015</td></tr>
+<tr><td>Pernambuco</td><td>01/01/2016</td></tr>
+</table>
 
 **Cláusula segunda** Este convênio entra em vigor na data de sua publicação no Diário Oficial da União.

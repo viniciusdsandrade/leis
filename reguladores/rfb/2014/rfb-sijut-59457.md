@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59457/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59457/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59457"
-sha256_texto: "4526a6181b770bd4046ac9ba8c985252de86d8095806f48edb3528b991505228"
+sha256_texto: "37a1df59e3b20122bd11b5366f4f788b6a3bee74feadfa72f04221b337761fa7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 100, de 16 de dezembro de 2014
@@ -25,7 +25,7 @@ A DELEGADA ADJUNTA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE - RS, no uso das
 
 DECLARA nula a inscrição no CNPJ, tendo em vista a constatação de vício no ato cadastral, nos termos do inciso II do art. 33 da IN RFB nº 1.470, de 30 de maio de 2014, de,
 
-<table>  	<col>  	<tr>  		<td>  			<p>FRANCISCO  			GALVAO PACHECO 38715651053 – CNPJ 20.849.405/0001-06   			</p>  		</td>  	</tr>  </table>
+FRANCISCO GALVAO PACHECO 38715651053 – CNPJ 20.849.405/0001-06
 
 A baixa a que se refere este Ato Declaratório terá efeito a partir do termo inicial de vigência do ato cadastral declarado nulo.
 

@@ -31,7 +31,15 @@ II - o encaminhamento a este Instituto, na forma da Portaria nº 1.062/PRES/INSS
 
 **Art. 2º** A partir da competência maio de 2021, o bloqueio resultante da falta de prova de vida aos beneficiários residentes no Brasil seguirá de forma escalonada, conforme sugerido no cronograma abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Competência de vencimento da comprovação de vida</p></td>      <td rowspan="1" colspan="1"><p>Competência da retomada da rotina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mar e abr/2020</p></td>      <td rowspan="1" colspan="1"><p>maio/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mai e jun/2020</p></td>      <td rowspan="1" colspan="1"><p>junho/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jul e ago/2020</p></td>      <td rowspan="1" colspan="1"><p>julho/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>set e out/2020</p></td>      <td rowspan="1" colspan="1"><p>agosto/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>nov e dez/2020</p></td>      <td rowspan="1" colspan="1"><p>setembro/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jan e fev/2021</p></td>      <td rowspan="1" colspan="1"><p>outubro/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>mar e abr/2021</p></td>      <td rowspan="1" colspan="1"><p>novembro/2021</p></td>     </tr>    </tbody>   </table>
+| Competência de vencimento da comprovação de vida | Competência da retomada da rotina |
+| --- | --- |
+| mar e abr/2020 | maio/2021 |
+| mai e jun/2020 | junho/2021 |
+| jul e ago/2020 | julho/2021 |
+| set e out/2020 | agosto/2021 |
+| nov e dez/2020 | setembro/2021 |
+| jan e fev/2021 | outubro/2021 |
+| mar e abr/2021 | novembro/2021 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

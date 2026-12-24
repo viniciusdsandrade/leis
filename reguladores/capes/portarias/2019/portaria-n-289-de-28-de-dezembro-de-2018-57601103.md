@@ -1877,7 +1877,13 @@ DOS BENEFÍCIOS
 
 1.Os benefícios associados à sua bolsa são:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Rubrica</p> 			</td> 			<td> 			<p>Parcelas (até)</p> 			</td> 			<td> 			<p>Valor Unitário IENE</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Passagem aérea</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>{VALOR AUXÍLIO DESLOCAMENTO}</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Auxílio Instalação</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>{VALOR AUXÍLIO INSTALAÇÃO}</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Auxílio Seguro-Saúde</p> 			</td> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>{VALOR SEGURO-SAÚDE}</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Mensalidade</p> 			</td> 			<td> 			<p>{parcelas}</p> 			</td> 			<td> 			<p>{VALOR MENSALIDADE}</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Adicional Localidade</p> 			</td> 			<td> 			<p>{parcelas}</p> 			</td> 			<td> 			<p>{VALOR ADICIONAL LOCALIDADE}</p> 			</td> 		</tr> 	</tbody> </table>
+| Rubrica | Parcelas (até) | Valor Unitário IENE |
+| --- | --- | --- |
+| Passagem aérea | 2 | {VALOR AUXÍLIO DESLOCAMENTO} |
+| Auxílio Instalação | 1 | {VALOR AUXÍLIO INSTALAÇÃO} |
+| Auxílio Seguro-Saúde | 1 | {VALOR SEGURO-SAÚDE} |
+| Mensalidade | {parcelas} | {VALOR MENSALIDADE} |
+| Adicional Localidade | {parcelas} | {VALOR ADICIONAL LOCALIDADE} |
 
 2\. Período da bolsa: de {INÍCIO}/{ANO INÍCIO BOLSA} a {FINAL}/{ANO TÉRMINO BOLSA}.
 

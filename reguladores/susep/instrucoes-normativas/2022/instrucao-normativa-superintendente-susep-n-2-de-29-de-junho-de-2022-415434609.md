@@ -243,4 +243,28 @@ ALEXANDRE MILANESE CAMILLO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RELATÓRIO DE VIAGEM NACIONAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Servidor:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Matrícula: DAS: Unidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>IDENTIFICAÇÃO DO AFASTAMENTO:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Autorização do Afastamento:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Percurso: Meio de Locomoção:</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Saída: Chegada: Diárias Recebidas (dias):</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>DESCRIÇÃO DA VIAGEM:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data: Atividades:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>DADOS DO BILHETE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de Ordem: Transportador: Número do Bilhete:</p><p></p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DOCUMENTOS ANEXADOS (SE NECESSÁRIO):</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data: Assinatura do Servidor:</p></td>     </tr>    </tbody>   </table>
+RELATÓRIO DE VIAGEM NACIONAL
+
+Servidor:
+
+Cargo: Matrícula: DAS: Unidade:
+
+IDENTIFICAÇÃO DO AFASTAMENTO:
+
+Autorização do Afastamento:
+
+Percurso: Meio de Locomoção:
+
+Saída: Chegada: Diárias Recebidas (dias):
+
+DESCRIÇÃO DA VIAGEM:
+
+Data: Atividades:
+
+DADOS DO BILHETE:
+
+Número de Ordem: Transportador: Número do Bilhete:
+
+DOCUMENTOS ANEXADOS (SE NECESSÁRIO):
+
+Data: Assinatura do Servidor:

@@ -59,7 +59,21 @@ ATUALIZAÇÃO MONETÁRIA DOS PRECATÓRIOS NÃO-TRIBUTÁRIOS
 
 (variação mensal do IPCA, Série Especial)
 
-<table><tr></tr><tr><td><p>MÊS</p></td><td><p>%VARIAÇÃO</p></td><td><p>FATOR DE CORREÇÃO</p></td></tr><tr><td><p>jul/19</p></td><td><p>0,0900</p></td><td><p>1,01917932807667</p></td></tr><tr><td><p>ago/19</p></td><td><p>0,0800</p></td><td><p>1,01826289147435</p></td></tr><tr><td><p>set/19</p></td><td><p>0,0900</p></td><td><p>1,01744893232848</p></td></tr><tr><td><p>out/19</p></td><td><p>0,0900</p></td><td><p>1,01653405168197</p></td></tr><tr><td><p>nov/19</p></td><td><p>0,1400</p></td><td><p>1,01561999368765</p></td></tr><tr><td><p>dez/19</p></td><td><p>1,0500</p></td><td><p>1,01420011352871</p></td></tr><tr><td><p>jan/20</p></td><td><p>0,7100</p></td><td><p>1,00366166603534</p></td></tr><tr><td><p>fev/20</p></td><td><p>0,2200</p></td><td><p>0,99658590610202</p></td></tr><tr><td><p>mar/20</p></td><td><p>0,0200</p></td><td><p>0,99439822999602</p></td></tr><tr><td><p>abr/20</p></td><td><p>-0,0100</p></td><td><p>0,99419939011800</p></td></tr><tr><td><p>mai/20</p></td><td><p>-0,5900</p></td><td><p>0,99429882000000</p></td></tr><tr><td><p>jun/20</p></td><td><p>0,0200</p></td><td><p>1,00020000000000</p></td></tr><tr><td><p>jul/20</p></td><td><p>-</p></td><td><p>1,00000000000000</p></td></tr></table>
+| MÊS | %VARIAÇÃO | FATOR DE CORREÇÃO |
+| --- | --- | --- |
+| jul/19 | 0,0900 | 1,01917932807667 |
+| ago/19 | 0,0800 | 1,01826289147435 |
+| set/19 | 0,0900 | 1,01744893232848 |
+| out/19 | 0,0900 | 1,01653405168197 |
+| nov/19 | 0,1400 | 1,01561999368765 |
+| dez/19 | 1,0500 | 1,01420011352871 |
+| jan/20 | 0,7100 | 1,00366166603534 |
+| fev/20 | 0,2200 | 0,99658590610202 |
+| mar/20 | 0,0200 | 0,99439822999602 |
+| abr/20 | -0,0100 | 0,99419939011800 |
+| mai/20 | -0,5900 | 0,99429882000000 |
+| jun/20 | 0,0200 | 1,00020000000000 |
+| jul/20 | - | 1,00000000000000 |
 
 ## ANEXO II — Proposta Orçamentária para o Exercício de 2021
 

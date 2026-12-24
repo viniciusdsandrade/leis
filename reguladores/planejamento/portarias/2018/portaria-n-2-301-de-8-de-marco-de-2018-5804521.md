@@ -91,11 +91,11 @@ Os candidatos a participar do Programa de Capacitação de Longa Duração (PCLD
 
 Para o mestrado:
 
-<table><tr></tr><tr><td><p>PF = ((TPx0,3) + (PPx0,7))</p></td></tr></table>
+PF = ((TPx0,3) + (PPx0,7))
 
 Para o doutorado:
 
-<table><tr></tr><tr><td><p>PF = ((TPx0,4) + (PPx0,6))</p></td></tr></table>
+PF = ((TPx0,4) + (PPx0,6))
 
 Onde:
 
@@ -107,7 +107,7 @@ PP = Projeto de Pesquisa e Exposição de Motivos, em uma escala de 0 a 100 pont
 
 Bloco 1: Trajetória Profissional
 
-<table><tr></tr><tr><td><p>TP = (5 x (TE / (1 + TA)))</p></td></tr></table>
+TP = (5 x (TE / (1 + TA)))
 
 Onde:
 
@@ -121,7 +121,7 @@ e TP é menor ou igual a 100.
 
 Bloco 2: Projeto de Pesquisa e Exposição de Motivos
 
-<table><tr></tr><tr><td><p>PP = Média de (A + B + C + (1,5 x D))</p></td></tr></table>
+PP = Média de (A + B + C + (1,5 x D))
 
 Média aritmética da pontuação total atribuída por cada integrante do Comitê aos quatro quesitos de análise, onde:
 
@@ -149,4 +149,14 @@ Pontue de 0 a 10, na ficha de análise, ao lado de cada critério, a fim de indi
 
 10 - Atende plenamente ao esperado.
 
-<table><tr></tr><tr><td><p>QUESITO</p></td><td><p>CRITÉRIO DE AVALIAÇÃO</p></td><td><p>PONTUAÇÃO</p></td><td><p>TOTAL</p></td><td><p>Justifique, se pontuação for £ 5</p></td></tr><tr><td><p>A. Tema -</p><p>até 20 pontos.</p></td><td><p>A1. Quão clara e coerente está a proposição do tema? (peso 1,0)</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>A2. Qual é o grau de enquadramento do tema nas áreas de interesse estabelecidas nesta Portaria? (peso 1,0)</p></td><td><p></p></td><td></td><td><p></p></td></tr><tr><td><p>B. Problema de pesquisa - até 10 pontos.</p></td><td><p>B1. Quão relevante é o problema de pesquisa proposto para a administração pública federal? (peso 1,0)</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>C. Objetivos -</p><p>até 10 pontos.</p></td><td><p>C1. Quão claros e condizentes com o problema de pesquisa estão os objetivos? (peso 1,0)</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>D. Justificativa e Exposição de Motivos - até 60 pontos.</p></td><td><p>D1. Qual o grau de relevância da pesquisa para a Administração Pública Federal? (peso 1,5)</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>D2. Qual a amplitude de aplicabilidade da pesquisa para a Administração Pública Federal? (peso 1,5)</p></td><td><p></p></td><td></td><td><p></p></td></tr><tr><td></td><td><p>D3. Qual o grau de clareza a respeito dos conhecimentos que o servidor pretende adquirir, bem como das competências que pretende desenvolver? (peso 1,5)</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>D4. Até que ponto o tema, o problema e a abordagem propostos evidenciam uma estratégia clara visando a gerar valor público? (peso 1,5)</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL GERAL DE PONTUAÇÃO</p></td><td><p></p></td><td><p></p></td></tr></table>
+| QUESITO | CRITÉRIO DE AVALIAÇÃO | PONTUAÇÃO | TOTAL | Justifique, se pontuação for £ 5 |
+| --- | --- | --- | --- | --- |
+| A. Tema -<br>até 20 pontos. | A1. Quão clara e coerente está a proposição do tema? (peso 1,0) |  |  |  |
+|  | A2. Qual é o grau de enquadramento do tema nas áreas de interesse estabelecidas nesta Portaria? (peso 1,0) |  |  |  |
+| B. Problema de pesquisa - até 10 pontos. | B1. Quão relevante é o problema de pesquisa proposto para a administração pública federal? (peso 1,0) |  |  |  |
+| C. Objetivos -<br>até 10 pontos. | C1. Quão claros e condizentes com o problema de pesquisa estão os objetivos? (peso 1,0) |  |  |  |
+| D. Justificativa e Exposição de Motivos - até 60 pontos. | D1. Qual o grau de relevância da pesquisa para a Administração Pública Federal? (peso 1,5) |  |  |  |
+|  | D2. Qual a amplitude de aplicabilidade da pesquisa para a Administração Pública Federal? (peso 1,5) |  |  |  |
+|  | D3. Qual o grau de clareza a respeito dos conhecimentos que o servidor pretende adquirir, bem como das competências que pretende desenvolver? (peso 1,5) |  |  |  |
+|  | D4. Até que ponto o tema, o problema e a abordagem propostos evidenciam uma estratégia clara visando a gerar valor público? (peso 1,5) |  |  |  |
+| TOTAL GERAL DE PONTUAÇÃO |  |  |  |  |

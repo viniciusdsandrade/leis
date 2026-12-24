@@ -23,6 +23,8 @@ Habilitação a exercer a atividade de distribuição e revendade ECF.
 
 **Nº 90 - OSecretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que estão habilitadas aexercer a atividade de distribuição e revenda de equipamentos Emissores deCupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     TRACK INFO COMERCIO E SERVICOS DE INFORMATICA  LTDA. - EPP    </p>   </td>   <td>    <p>     10.629.688/0001-27    </p>   </td>   <td>    <p>     R PINHEIRO GUIMARAES, 190                      PARQUE DA VILA PRUDENTE SÃO PAULO - SP    </p>    <p>     CEP: 03141-030    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| TRACK INFO COMERCIO E SERVICOS DE INFORMATICA LTDA. - EPP | 10.629.688/0001-27 | R PINHEIRO GUIMARAES, 190 PARQUE DA VILA PRUDENTE SÃO PAULO - SP<br>CEP: 03141-030 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

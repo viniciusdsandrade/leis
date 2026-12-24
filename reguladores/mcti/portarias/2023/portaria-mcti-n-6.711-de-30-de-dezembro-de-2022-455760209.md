@@ -35,13 +35,29 @@ PAULO CESAR REZENDE DE CARVALHO ALVIM
 
 CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DE ASSISTÊNCIA DIRETA E IMEDIATA AO MINISTRO DE ESTADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CERIM</p></td>      <td rowspan="1" colspan="1"><p>Cerimonial</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CERIM</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Assistente</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+<tr><td>CERIM</td><td>Cerimonial</td><td>1</td><td>Chefe de Assessoria</td><td>CCE 1.13</td></tr>
+<tr><td>CERIM</td><td></td><td>4</td><td>Assistente</td><td>CCE 2.07</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 ..........................................................................
 
 ## ANEXO VI — CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA DE ARTICULAÇÃO E PROMOÇÃO DA CIÊNCIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/ FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SEAPC</p></td>      <td rowspan="1" colspan="1"><p>SECRETARIA DE ARTICULAÇÃO E PROMOÇÃO DA CIÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GSAPC</p></td>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>CCE 1.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GSAPC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GSAPC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assistente Técnico</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GSAPC</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico Especializado</p></td>      <td rowspan="1" colspan="1"><p>FCE 4.04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>(...)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>SIGLA</td><td>UNIDADE</td><td>CARGO/ FUNÇÃO Nº</td><td>DENOMINAÇÃO CARGO/FUNÇÃO</td><td>CCE/FCE</td></tr>
+<tr><td>SEAPC</td><td>SECRETARIA DE ARTICULAÇÃO E PROMOÇÃO DA CIÊNCIA</td><td>1</td><td>Secretário</td><td>CCE 1.17</td></tr>
+<tr><td>GSAPC</td><td>Gabinete</td><td>1</td><td>Chefe de Gabinete</td><td>CCE 1.13</td></tr>
+<tr><td>GSAPC</td><td></td><td>1</td><td>Assessor Técnico</td><td>CCE 2.10</td></tr>
+<tr><td>GSAPC</td><td></td><td>1</td><td>Assistente Técnico</td><td>CCE 2.05</td></tr>
+<tr><td>GSAPC</td><td></td><td>1</td><td>Assessor Técnico Especializado</td><td>FCE 4.04</td></tr>
+<tr><td colspan="5">(...)</td></tr>
+</table>
 
 .............................................................................................................(NR)"
 

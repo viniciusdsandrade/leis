@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71403/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71403/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71403"
-sha256_texto: "df98c52ea397a6932648b54e6db73e994eb8f0ea155e9c8363d8814883777e5f"
+sha256_texto: "624fab190adc6ebb2e2613f994b0d6aa49255ba11bf17b610df85ae45b2678c2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 8, de 3 de fevereiro de 2016
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE NOVA IGUACU/RJ, usando de suas atribu
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>009.217.947*-97</p>  		</td>  		<td>  			<p> 031.106.719-05</p>  		</td>  		<td>  			<p>031.991.129-27</p>  		</td>  		<td>  			<p>090.735.247-25</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>054.339.779-35</p>  		</td>  		<td>  			<p>032.252.009-64</p>  		</td>  		<td>  			<p>050.674.689-55</p>  		</td>  		<td>  			<p>051.591.749-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>049.810.619-51</p>  		</td>  		<td>  			<p>054.004.129-71</p>  		</td>  		<td>  			<p>030.813.429-02</p>  		</td>  		<td>  			<p>.   			  			</p>  		</td>  	</tr>  </table>
+| 009.217.947\*-97 | 031.106.719-05 | 031.991.129-27 | 090.735.247-25 |
+| --- | --- | --- | --- |
+| 054.339.779-35 | 032.252.009-64 | 050.674.689-55 | 051.591.749-40 |
+| 049.810.619-51 | 054.004.129-71 | 030.813.429-02 | . |
 
 **Art. 2º** – Este ADE entra em vigor na data de sua publicação.
 

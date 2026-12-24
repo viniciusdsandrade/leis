@@ -63,4 +63,8 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>AM</p></td><td><p>ALVARAES</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ALVARAES</p></td><td><p>36000219554201800</p></td><td><p>38070009</p></td><td><p>128.500,00</p></td><td><p>128.500,00</p></td><td><p>10122201545250013</p></td></tr><tr><td><p>AM</p></td><td><p>ITAPIRANGA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE ITAPIRANGA-AM</p></td><td><p>36000219697201800</p></td><td><p>38070009</p></td><td><p>200.000,00</p></td><td><p>200.000,00</p></td><td><p>10122201545250013</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2 PROPOSTAS</p></td><td></td><td><p>328.500,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | ALVARAES | FUNDO MUNICIPAL DE SAUDE DE ALVARAES | 36000219554201800 | 38070009 | 128.500,00 | 128.500,00 | 10122201545250013 |
+| AM | ITAPIRANGA | FUNDO MUNICIPAL DE SAUDE DE ITAPIRANGA-AM | 36000219697201800 | 38070009 | 200.000,00 | 200.000,00 | 10122201545250013 |
+| TOTAL | 2 PROPOSTAS |  | 328.500,00 |  |  |  |  |

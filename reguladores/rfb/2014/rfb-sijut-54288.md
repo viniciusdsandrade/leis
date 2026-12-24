@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54288/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54288/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54288"
-sha256_texto: "4d5b65b71f03c6159564b7dadf5646af7bd6db7bb121e88aa6ff8e143db56cfa"
+sha256_texto: "a9970307c5f076ffc37cc0f6f5834f2f1c0208aca6ee9845882d824216e66b7d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 194, de 14 de julho de 2014
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 30/06/2014
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MEG  			YVETTE DELAHOY</p>  		</td>  		<td>  			<p>062.845.197-02</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| MEG YVETTE DELAHOY | 062.845.197-02 |
 
 **Art. 2º** - A fruição do presente benefício aplica-se aos fatos geradores que ocorrerem no período entre a data de início da vigência, acima indicada e 31 de dezembro de 2017.
 

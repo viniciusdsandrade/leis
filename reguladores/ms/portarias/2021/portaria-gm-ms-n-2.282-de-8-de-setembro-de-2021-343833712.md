@@ -33,4 +33,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ECR DESCREDENCIADAS, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>ECR DESCREDENCIADAS</p></td>      <td rowspan="1" colspan="1"><p>CREDENCIADO ATUAL APÓS DESCREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292740</p></td>      <td rowspan="1" colspan="1"><p>SALVADOR</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>230440</p></td>      <td rowspan="1" colspan="1"><p>FORTALEZA</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>521880</p></td>      <td rowspan="1" colspan="1"><p>RIO VERDE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510760</p></td>      <td rowspan="1" colspan="1"><p>RONDONÓPOLIS</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>4 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>7</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIOS</td><td>ECR DESCREDENCIADAS</td><td>CREDENCIADO ATUAL APÓS DESCREDENCIAMENTO</td></tr>
+<tr><td>BA</td><td>292740</td><td>SALVADOR</td><td>3</td><td>5</td></tr>
+<tr><td>CE</td><td>230440</td><td>FORTALEZA</td><td>4</td><td>2</td></tr>
+<tr><td>GO</td><td>521880</td><td>RIO VERDE</td><td>1</td><td>0</td></tr>
+<tr><td>MT</td><td>510760</td><td>RONDONÓPOLIS</td><td>1</td><td>0</td></tr>
+<tr><td>TOTAL</td><td colspan="2">4 MUNICÍPIOS</td><td>9</td><td>7</td></tr>
+</table>

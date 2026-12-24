@@ -39,7 +39,13 @@ NÍVEL C: 24.28
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HC da FMUSP Instituto do Coração Incor São Paulo / Fundação Zerbini</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 50.644.053/0001-13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2071568</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Dr. Eneas de Carvalho Aguiar, nº 44, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: HC da FMUSP Instituto do Coração Incor São Paulo / Fundação Zerbini
+
+II - CNPJ: 50.644.053/0001-13
+
+III - CNES: 2071568
+
+IV - endereço: Avenida Dr. Eneas de Carvalho Aguiar, nº 44, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 05.403-000.
 
 **Art. 2º** A classificação concedida ao estabelecimento de saúde, por meio desta Portaria, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017.
 

@@ -21,7 +21,10 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Juatuba</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>3070</p></td>      <td rowspan="1" colspan="1"><p>18/04/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.032410/2024-42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Guariba</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>4.557</p></td>      <td rowspan="1" colspan="1"><p>28/03/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.032389/2024-85</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| MG | Juatuba | Chuvas Intensas - 1.3.2.1.4 | 3070 | 18/04/2024 | 59051.032410/2024-42 |
+| SP | Guariba | Chuvas Intensas - 1.3.2.1.4 | 4.557 | 28/03/2024 | 59051.032389/2024-85 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50101/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50101/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50101"
-sha256_texto: "034e310f3edb2b8c31053b293428991c5a6e1a4ae23dab7337080bee120893bb"
+sha256_texto: "dc3c98d3362eb5f7c64473e154bdc857bb032f937d10c7314d8d328106f761c4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MGA nº 1, de 18 de fevereiro de 2014
@@ -43,8 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>750.148.909-20</p>    </td>   </tr>  </table>
+750.148.909-20
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>02.677.747/0001-04</p>    </td>   </tr>  </table>
+02.677.747/0001-04

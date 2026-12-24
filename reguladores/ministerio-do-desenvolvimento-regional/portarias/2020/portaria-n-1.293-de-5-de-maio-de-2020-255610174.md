@@ -23,7 +23,14 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de ENXURRADAS, COBRADE: 1.2.2.0.0, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Barras</p></td></tr><tr><td><p>2</p></td><td><p>Batalha</p></td></tr><tr><td><p>3</p></td><td><p>Brasileira</p></td></tr><tr><td><p>4</p></td><td><p>Buriti dos Lopes</p></td></tr><tr><td><p>5</p></td><td><p>Esperantina</p></td></tr><tr><td><p>6</p></td><td><p>Piripiri</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Barras |
+| 2 | Batalha |
+| 3 | Brasileira |
+| 4 | Buriti dos Lopes |
+| 5 | Esperantina |
+| 6 | Piripiri |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

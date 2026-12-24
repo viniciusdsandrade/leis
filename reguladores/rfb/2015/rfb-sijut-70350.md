@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70350/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70350/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70350"
-sha256_texto: "505d8b1dc2318b22e70446083bb75e3ab339408c101e18a705f3f99b8c50b3ce"
+sha256_texto: "477157865ddf894edf8d085313c4a6c7ac389094c235e772c89126ffcd796b07"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/PEL nº 130, de 14 de dezembro de 2015
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PELOTAS – RS, tendo em vista a comp
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>90.787.904/0001-00</p>  			</td>  			<td>  				<p>TRANSPORTADORA  				PORTICO LTDA - ME</p>  			</td>  			<td>  				<p>11040.720204/2015-03</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>89.316.939/0001-73</p>  			</td>  			<td>  				<p>CONCRETOS  				CARVALHO INDUSTRIA E COMERCIO LTDA</p>  			</td>  			<td>  				<p>11040.720203/2015-51</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 90.787.904/0001-00 | TRANSPORTADORA PORTICO LTDA - ME | 11040.720204/2015-03 |
+| 89.316.939/0001-73 | CONCRETOS CARVALHO INDUSTRIA E COMERCIO LTDA | 11040.720203/2015-51 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,10 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 **Art.1º** Ficam alterados, na Tabela de Procedimentos do SUS, os atributos dos medicamentos pertencentes ao Componente Especializado da Assistência Farmacêutica (CEAF), a seguir relacionados:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td><td rowspan="1" colspan="1"><p>ALTERAR ATRIBUTOS</p></td></tr><tr><td rowspan="1" colspan="1"><p>06.04.53.001-3 AZATIOPRINA 50 mg (POR COMPRIMIDO)</p></td><td rowspan="1" colspan="1"><p>Inclui CID 10: M05.0; M05.3; M05.8; M06.0; M06.8</p></td></tr><tr><td rowspan="1" colspan="1"><p>06.04.78.001-0 - INSULINA ANÁLOGA DE AÇÃO RÁPIDA 100 UI/ML (TUBETES DE 3 ml)</p></td><td rowspan="1" colspan="1"><p>Quantidade máxima De: 05 para 13</p></td></tr></table>
+| CÓDIGO/NOME | ALTERAR ATRIBUTOS |
+| --- | --- |
+| 06.04.53.001-3 AZATIOPRINA 50 mg (POR COMPRIMIDO) | Inclui CID 10: M05.0; M05.3; M05.8; M06.0; M06.8 |
+| 06.04.78.001-0 - INSULINA ANÁLOGA DE AÇÃO RÁPIDA 100 UI/ML (TUBETES DE 3 ml) | Quantidade máxima De: 05 para 13 |
 
 **Art. 2º** Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS, a adoção das providências necessárias no sentido de adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS (SIGTAP), e o Repositório de Terminologia em Saúde (RTS), com vistas a implantar as alterações definidas nesta Portaria.
 

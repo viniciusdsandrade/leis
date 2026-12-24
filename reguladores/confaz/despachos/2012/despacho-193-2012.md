@@ -25,6 +25,9 @@ baixado_em: 2026-11-28
 
 Nº 193 - O SecretárioExecutivo do Conselho Nacional de Política Fazendária- CONFAZ , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 03de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>           <strong>       DENOMINAÇÃO       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       ENDEREÇO       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           CHOPP LEGAL LTDA      </p><p></p>            </td>   <td>    <p>           04.503.944/0001-32      </p><p></p>            </td>   <td>    <p>           Rua Coronel Teófilo, nº 352, Lj. 2 a 6      </p><p></p>             <p>           Centro      </p><p></p>             <p>           Barbacena-MG      </p><p></p>             <p>           CEP: 36200-044      </p><p></p>            </td>  </tr><tr><td>    <p>           RAFAEL LOPES SOARES 01579416632      </p><p></p>            </td>   <td>    <p>           14.358.588/0001-64      </p><p></p>            </td>   <td>    <p>           Rua 22 de Maio, 17      </p><p></p>             <p>           Centro      </p><p></p>             <p>           Ubá-MG      </p><p></p>             <p>           CEP: 36500-000      </p><p></p>            </td>  </tr></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| CHOPP LEGAL LTDA | 04.503.944/0001-32 | Rua Coronel Teófilo, nº 352, Lj. 2 a 6<br>Centro<br>Barbacena-MG<br>CEP: 36200-044 |
+| RAFAEL LOPES SOARES 01579416632 | 14.358.588/0001-64 | Rua 22 de Maio, 17<br>Centro<br>Ubá-MG<br>CEP: 36500-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

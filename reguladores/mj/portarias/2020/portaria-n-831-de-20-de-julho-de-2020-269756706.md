@@ -29,11 +29,33 @@ a) QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃO E DAS FUNÇÕES DE CONFIANÇA DA
 
 ................................................................................
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Regional Nordeste II</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Coordenador</p></td><td rowspan="1" colspan="1"><p>DAS 101.3</p></td></tr><tr><td rowspan="1" colspan="1"><p>Divisão</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>DAS 101.2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FCPE 101.1</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Regional João Pessoa</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Coordenador</p></td><td rowspan="1" colspan="1"><p>DAS 101.3</p></td></tr><tr><td rowspan="1" colspan="1"><p>Divisão</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>DAS 101.2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FCPE 101.1</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Regional Dourados</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Coordenador</p></td><td rowspan="1" colspan="1"><p>DAS 101.3</p></td></tr><tr><td rowspan="1" colspan="1"><p>Divisão</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>DAS 101.2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FCPE 101.1</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| Regional Nordeste II | 1 | Coordenador | DAS 101.3 |
+| --- | --- | --- | --- |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+|  | 7 |  | FG-3 |
+| Regional João Pessoa | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+|  | 7 |  | FG-3 |
+| Regional Dourados | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+|  | 7 |  | FG-3 |
 
 ...............................................................................
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Regional Passo Fundo</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Coordenador</p></td><td rowspan="1" colspan="1"><p>DAS 101.3</p></td></tr><tr><td rowspan="1" colspan="1"><p>Divisão</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>DAS 101.2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FCPE 101.1</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Regional Guarapuava</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Coordenador</p></td><td rowspan="1" colspan="1"><p>DAS 101.3</p></td></tr><tr><td rowspan="1" colspan="1"><p>Divisão</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>DAS 101.2</p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>FCPE 101.1</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>7</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>FG-3</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>COORDENAÇÕES DAS FRENTES DE PROTEÇÃO ETNOAMBIENTAL</p></td><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>Coordenador</p></td><td rowspan="1" colspan="1"><p>DAS 101.3</p></td></tr><tr><td rowspan="1" colspan="1"><p>Serviço</p></td><td rowspan="1" colspan="1"><p>14</p></td><td rowspan="1" colspan="1"><p>Chefe</p></td><td rowspan="1" colspan="1"><p>DAS 101.1</p></td></tr></table>
+| Regional Passo Fundo | 1 | Coordenador | DAS 101.3 |
+| --- | --- | --- | --- |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+|  | 7 |  | FG-3 |
+| Regional Guarapuava | 1 | Coordenador | DAS 101.3 |
+| Divisão | 1 | Chefe | DAS 101.2 |
+| Serviço | 4 | Chefe | FCPE 101.1 |
+|  | 7 |  | FG-3 |
+| COORDENAÇÕES DAS FRENTES DE PROTEÇÃO ETNOAMBIENTAL | 11 | Coordenador | DAS 101.3 |
+| Serviço | 14 | Chefe | DAS 101.1 |
 
 ..................................................................... (NR)
 

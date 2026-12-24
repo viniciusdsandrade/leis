@@ -43,7 +43,14 @@ e) de R$1.410,00 (mil quatrocentos e dez reais) para sociedades acima de 4 (quat
 
 Em reais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="2"><p>Profissionais</p></td>      <td rowspan="1" colspan="5"><p>Organizações Contábeis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Contador</p></td>      <td rowspan="1" colspan="1"><p>Técnico em Contabilidade</p></td>      <td rowspan="1" colspan="5"><p>Sociedades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SLU</p></td>      <td rowspan="1" colspan="1"><p>2 sócios</p></td>      <td rowspan="1" colspan="1"><p>3 sócios</p></td>      <td rowspan="1" colspan="1"><p>4 sócios</p></td>      <td rowspan="1" colspan="1"><p>Acima de 4 sócios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 31/1/2022</p></td>      <td rowspan="1" colspan="1"><p>506,00</p></td>      <td rowspan="1" colspan="1"><p>453,00</p></td>      <td rowspan="1" colspan="1"><p>251,00</p></td>      <td rowspan="1" colspan="1"><p>506,00</p></td>      <td rowspan="1" colspan="1"><p>760,00</p></td>      <td rowspan="1" colspan="1"><p>1.015,00</p></td>      <td rowspan="1" colspan="1"><p>1.269,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 28/2/2022</p></td>      <td rowspan="1" colspan="1"><p>534,00</p></td>      <td rowspan="1" colspan="1"><p>478,00</p></td>      <td rowspan="1" colspan="1"><p>265,00</p></td>      <td rowspan="1" colspan="1"><p>534,00</p></td>      <td rowspan="1" colspan="1"><p>802,00</p></td>      <td rowspan="1" colspan="1"><p>1.072,00</p></td>      <td rowspan="1" colspan="1"><p>1.339,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Prazos</td><td colspan="2">Profissionais</td><td colspan="5">Organizações Contábeis</td></tr>
+<tr><td></td><td>Contador</td><td>Técnico em Contabilidade</td><td colspan="5">Sociedades</td></tr>
+<tr><td></td><td></td><td></td><td>SLU</td><td>2 sócios</td><td>3 sócios</td><td>4 sócios</td><td>Acima de 4 sócios</td></tr>
+<tr><td>Até 31/1/2022</td><td>506,00</td><td>453,00</td><td>251,00</td><td>506,00</td><td>760,00</td><td>1.015,00</td><td>1.269,00</td></tr>
+<tr><td>Até 28/2/2022</td><td>534,00</td><td>478,00</td><td>265,00</td><td>534,00</td><td>802,00</td><td>1.072,00</td><td>1.339,00</td></tr>
+</table>
 
 **§ 2º** Os valores das anuidades estabelecidos para o período de 1º de janeiro de 2022 a 28 de fevereiro de 2022 serão, exclusivamente, para pagamento em cota única.
 
@@ -83,7 +90,18 @@ IV - nos casos de concessão, restabelecimento não abrangido pelo parágrafo ú
 
 Em reais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MULTAS (Art. 27 do Decreto-Lei n.º 9.295/1946)</p></td>      <td rowspan="1" colspan="2"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Mínimo</p></td>      <td rowspan="1" colspan="1"><p>Máximo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alínea "a" - infração aos artigos 12 e 26</p></td>      <td rowspan="1" colspan="1"><p>503,00</p></td>      <td rowspan="1" colspan="1"><p>5.030,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>alínea "b" - infração aos artigos 15 e 20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Profissional</p></td>      <td rowspan="1" colspan="1"><p>503,00</p></td>      <td rowspan="1" colspan="1"><p>5.030,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoa física não profissional</p></td>      <td rowspan="1" colspan="1"><p>503,00</p></td>      <td rowspan="1" colspan="1"><p>5.030,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organizações contábeis</p></td>      <td rowspan="1" colspan="1"><p>1.006,00</p></td>      <td rowspan="1" colspan="1"><p>10.060,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoas jurídicas não contábeis</p></td>      <td rowspan="1" colspan="1"><p>1.006,00</p></td>      <td rowspan="1" colspan="1"><p>10.060,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>alínea "c" - infração aos demais artigos</p></td>      <td rowspan="1" colspan="1"><p>503,00</p></td>      <td rowspan="1" colspan="1"><p>2.515,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>MULTAS (Art. 27 do Decreto-Lei n.º 9.295/1946)</td><td colspan="2">VALOR</td></tr>
+<tr><td></td><td>Mínimo</td><td>Máximo</td></tr>
+<tr><td>alínea "a" - infração aos artigos 12 e 26</td><td>503,00</td><td>5.030,00</td></tr>
+<tr><td colspan="3">alínea "b" - infração aos artigos 15 e 20</td></tr>
+<tr><td>Profissional</td><td>503,00</td><td>5.030,00</td></tr>
+<tr><td>Pessoa física não profissional</td><td>503,00</td><td>5.030,00</td></tr>
+<tr><td>Organizações contábeis</td><td>1.006,00</td><td>10.060,00</td></tr>
+<tr><td>Pessoas jurídicas não contábeis</td><td>1.006,00</td><td>10.060,00</td></tr>
+<tr><td>alínea "c" - infração aos demais artigos</td><td>503,00</td><td>2.515,00</td></tr>
+</table>
 
 **Art. 10.** A multa de infração poderá ser paga em até 18 (dezoito) parcelas mensais, atualizadas monetariamente pelo IPCA.
 
@@ -97,7 +115,15 @@ Em reais
 
 Em reais
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TAXAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Profissionais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro e alterações e certidões requeridas</p></td>      <td rowspan="1" colspan="1"><p>50,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carteira de Identidade Profissional ou sua substituição*</p></td>      <td rowspan="1" colspan="1"><p>40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organizações contábeis</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro e alterações</p></td>      <td rowspan="1" colspan="1"><p>128,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>TAXAS</td><td>VALOR</td></tr>
+<tr><td colspan="2">Profissionais</td></tr>
+<tr><td>Registro e alterações e certidões requeridas</td><td>50,00</td></tr>
+<tr><td>Carteira de Identidade Profissional ou sua substituição*</td><td>40,00</td></tr>
+<tr><td>Organizações contábeis</td><td></td></tr>
+<tr><td>Registro e alterações</td><td>128,00</td></tr>
+</table>
 
 **Art. 12.** Para fins de ressarcimento de custos, o CRC poderá cobrar pela reprodução de documentos requeridos pelo interessado.
 

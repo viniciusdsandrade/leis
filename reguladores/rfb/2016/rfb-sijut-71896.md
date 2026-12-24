@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71896/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71896/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71896"
-sha256_texto: "5cc74e5dfa8e2fcfb45af4b84a727d9c8abc1083798f0278f22560cc0aa2e5a6"
+sha256_texto: "3047b1af76133bc97ac59dfb9ef9d5e0a4f2ae20b7b341b4ac6de8da1d66ef47"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 46, de 26 de fevereiro de 2016
@@ -25,7 +25,10 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A NULIDADE DO ATO CADASTRAL das inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme artigo 33, II (constatação de vício no ato cadastral) e parágrafos, da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>10010.030285/0715-74</p>  			</td>  			<td>  				<p>22.299.423/0001-97</p>  			</td>  			<td>  				<p>MONICA  				MODESTO DA SILVA 03380694703</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>15463.722471/2015-97</p>  			</td>  			<td>  				<p>07.132.102/0001-00</p>  			</td>  			<td>  				<p>GOLDEN  				WOOD INVESTMENTS CORP</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10010.030285/0715-74 | 22.299.423/0001-97 | MONICA MODESTO DA SILVA 03380694703 |
+| 15463.722471/2015-97 | 07.132.102/0001-00 | GOLDEN WOOD INVESTMENTS CORP |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entra em vigor na data de sua publicação.
 

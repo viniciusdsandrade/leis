@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47679/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47679/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47679"
-sha256_texto: "82dd764e635d0c2448e4b29ddf616f08c48e5307adc91a877cf97b0e5487a882"
+sha256_texto: "7a74d6682cf19511c435bce500fd3966555c8982fcea21cb016aae95cd1ead65"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/DIV nº 50, de 5 de novembro de 2013
@@ -25,7 +25,11 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM DIVINÓPOLIS, com delegação de comp
 
 **Art. 1º** Tornar sem efeito a exclusão do Programa de Recuperação Fiscal-REFIS as pessoas jurídicas relacionadas no quadro abaixo tendo em vista que seu domicílio fiscal não está abrangido pela circunscrição da DRF Divinópolis, tornando sem efeito, para estes contribuinte, a Portaria DRF Divinópolis nº 41, de 4 de setembro de 2013. .
 
-<table>   <tr>    <td>    <p>NOME EMPRESA </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>Ferroeste Industrial Ltda </p>    </td>    <td>    <p>20.150.090/0001-04 </p>    </td>    <td>    <p>12882.000391/2012-13 </p>    </td>   </tr>   <tr>    <td>    <p>Fornac Forjas Nacionais SA </p>    </td>    <td>    <p>16.716.128/0001-96 </p>    </td>    <td>    <p>12882.000221/2013-10 </p>    </td>   </tr>   <tr>    <td>    <p>Castanheira Consultoria e    Informática </p>    </td>    <td>    <p>01.485.056/0001-46 </p>    </td>    <td>    <p>12882.000326/0001-61 </p>    </td>   </tr>  </table>
+| NOME EMPRESA | CNPJ | PROCESSO |
+| --- | --- | --- |
+| Ferroeste Industrial Ltda | 20.150.090/0001-04 | 12882.000391/2012-13 |
+| Fornac Forjas Nacionais SA | 16.716.128/0001-96 | 12882.000221/2013-10 |
+| Castanheira Consultoria e Informática | 01.485.056/0001-46 | 12882.000326/0001-61 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,11 +23,15 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>009 - SP</p></td>      <td rowspan="1" colspan="1"><p>Walter Marques Esteves</p></td>      <td rowspan="1" colspan="1"><p>03.016</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 009 - SP | Walter Marques Esteves | 03.016 |
 
 ANIMAIS E AVES SILVESTRES:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1208 - SP</p></td>      <td rowspan="1" colspan="1"><p>Carolina Aparecida Ramos</p></td>      <td rowspan="1" colspan="1"><p>49.577</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 1208 - SP | Carolina Aparecida Ramos | 49.577 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação.
 

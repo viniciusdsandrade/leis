@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR DO MINISTÉRIO DA INDÚSTRIA, COMÉRCIO EXTE
 
 "XCIII - Resolução CAMEX nº 91, de 7 de dezembro de 2018, publicada no D.O.U. de 10 de dezembro de 2018:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>5402.47.10</p></td><td><p>Crus</p></td><td><p>2%</p></td><td><p>2.200 toneladas</p></td><td><p>02/01/2019 a 01/01/2020</p></td></tr><tr><td></td><td><p>Ex 001- Filamento elástico bicomponente de poliésteres, não texturizado, denominado "Elastomultiéster"</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 5402.47.10 | Crus | 2% | 2.200 toneladas | 02/01/2019 a 01/01/2020 |
+|  | Ex 001- Filamento elástico bicomponente de poliésteres, não texturizado, denominado "Elastomultiéster" |  |  |  |
 
 .....................................................................................
 

@@ -51,4 +51,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Código de incentivo</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>AL</p></td><td><p>Delmiro Gouveia</p></td><td><p>270240</p></td><td><p>7641117</p></td><td><p>66934</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.116914/2015-15</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Código de incentivo | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | Delmiro Gouveia | 270240 | 7641117 | 66934 | Opção V | 82.02 | 25000.116914/2015-15 | R$ 1.500.000,00 | Municipal |

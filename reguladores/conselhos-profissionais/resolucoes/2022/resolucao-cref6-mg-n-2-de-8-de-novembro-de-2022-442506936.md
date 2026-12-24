@@ -183,28 +183,51 @@ Marco Túlio Maciel Pinheiro.
 
 Dos valores da diária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Classificação do Cargo/Emprego/Função</strong></p></td>      <td rowspan="1" colspan="1"><p>Capital</p></td>      <td rowspan="1" colspan="1"><p>Interior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 650,00</p></td>      <td rowspan="1" colspan="1"><p>R$600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 450,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Funcionários enquadrados na tabela de nível médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de cargo em comissão</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ocupantes de função gratificada</p></td>      <td rowspan="1" colspan="1"><p>R$ 500,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 450,00</p></td>     </tr>    </tbody>   </table>
+| **Classificação do Cargo/Emprego/Função** | Capital | Interior |
+| --- | --- | --- |
+| Conselheiros, convidados e representantes autorizados | R$ 650,00 | R$600,00 |
+| Funcionários enquadrados na tabela de nível superior | R$ 450,00 | R$ 400,00 |
+| Funcionários enquadrados na tabela de nível médio | R$ 300,00 | R$ 250,00 |
+| Ocupantes de cargo em comissão | R$ 500,00 | R$ 450,00 |
+| Ocupantes de função gratificada | R$ 500,00 | R$ 450,00 |
 
 TABELA II
 
 Dos valores do auxílio representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação do Cargo/Emprego/Função</p></td>      <td rowspan="1" colspan="1"><p>Capital</p></td>      <td rowspan="1" colspan="1"><p><strong>Interior</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conselheiros, convidados e representantes autorizados</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>     </tr>    </tbody>   </table>
+| Classificação do Cargo/Emprego/Função | Capital | **Interior** |
+| --- | --- | --- |
+| Conselheiros, convidados e representantes autorizados | R$ 350,00 | R$ 300,00 |
 
 TABELA III
 
 Dos valores da verba de representação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Forma</strong></p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação de forma presencial</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Representação em ambiente virtual</p></td>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>     </tr>    </tbody>   </table>
+| **Forma** | Valor |
+| --- | --- |
+| Representação de forma presencial | Até R$ 1.000,00 |
+| Representação em ambiente virtual | R$ 350,00 |
 
 TABELA IV
 
 Dos valores da gratificação por presença
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Capital</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Interior</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 350,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 300,00</p></td>     </tr>    </tbody>   </table>
+| **Capital** | **Interior** |
+| --- | --- |
+| R$ 350,00 | R$ 300,00 |
 
 TABELA V
 
 Dos valores de deslocamento terrestre
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Distância</strong></p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 51 km a 100 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 242,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 101 km a 150 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 339,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 151 km a 200 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 420,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 201 km a 300 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 582,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 301 km a 400 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 646,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 401 km a 500 km da cidade de domicílio</p></td>      <td rowspan="1" colspan="1"><p>R$ 743,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Acima de 501 km da cidade de domicílio R$ 743,90 + R$ 48,76 a cada 50 km de distância entre as cidades.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td><strong>Distância</strong></td><td>Valor</td></tr>
+<tr><td>De 51 km a 100 km da cidade de domicílio</td><td>R$ 242,40</td></tr>
+<tr><td>De 101 km a 150 km da cidade de domicílio</td><td>R$ 339,91</td></tr>
+<tr><td>De 151 km a 200 km da cidade de domicílio</td><td>R$ 420,71</td></tr>
+<tr><td>De 201 km a 300 km da cidade de domicílio</td><td>R$ 582,30</td></tr>
+<tr><td>De 301 km a 400 km da cidade de domicílio</td><td>R$ 646,38</td></tr>
+<tr><td>De 401 km a 500 km da cidade de domicílio</td><td>R$ 743,90</td></tr>
+<tr><td colspan="2">Acima de 501 km da cidade de domicílio R$ 743,90 + R$ 48,76 a cada 50 km de distância entre as cidades.</td></tr>
+</table>

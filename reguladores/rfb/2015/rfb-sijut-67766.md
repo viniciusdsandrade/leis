@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67766/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67766/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67766"
-sha256_texto: "a75221c53437b947ffc1203d3ea91b9c0cb38f00b125784f8d6c936035aa0888"
+sha256_texto: "0d5f9788176f2a96f7d0c2857e9c4478175a1a44c4304f021484ac45882478a5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 20, de 11 de setembro de 2015
@@ -25,6 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM JOÃO PESSOA, no uso das atribuiçõe
 
 Artigo Único. Fica autorizado o fornecimento de 8.640 selos de controle do tipo UÍSQUE AMARELO ao estabelecimento importador LD Licínio Dias Importações Ltda., inscrito no CNPJ sob nº 04.401.145/0001-55, para selagem pelo fabricante no exterior, de 8.640 garrafas, abaixo identificados:
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Requerimento</p>  			</td>  			<td>  				<p>Capacidade</p>  			</td>  			<td>  				<p>Quantidade</p>  			</td>  			<td>  				  				Marca  				Comercial  			</td>  		</tr>  		<tr>  			<td>  				<p>002/2015</p>  			</td>  			<td>  				<p>1000ml</p>  			</td>  			<td>  				<p>8.640</p>  			</td>  			<td>  				<p>GRAND  				MACNISH 8 ANOS</p>  			</td>  		</tr>  		<tr>  			<td>  				<p><br>  				</p>  			</td>  			<td>  				<p>TOTAL</p>  			</td>  			<td>  				<p><br>  				</p>  			</td>  			<td>  				<p> </p>  			</td>  		</tr>  	</table>
+| Requerimento | Capacidade | Quantidade | Marca Comercial |
+| --- | --- | --- | --- |
+| 002/2015 | 1000ml | 8.640 | GRAND MACNISH 8 ANOS |
+|  | TOTAL |  |  |
 
 JOSE HONORATO DE SOUZA

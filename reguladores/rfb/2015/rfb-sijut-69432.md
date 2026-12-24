@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69432/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69432/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69432"
-sha256_texto: "04e8ee67b9d38768c933da3701443663432cadda45d2a9f092707d80d6fb6d29"
+sha256_texto: "de7ddce06d7eb8526e1bb06fbe57b2926b5f00d4a35931b8bf97f5a22b08afc1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 203, de 11 de novembro de 2015
@@ -29,7 +29,9 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 05,
 
 a
 
-<table>  						<col>  						<col>  						<col>  						<col>  						<col>  						<tr>  							<td>  								<p>Descrição  								do Produto</p>  							</td>  							<td>  								<p>Marca  								Comercial</p>  							</td>  							<td>  								<p>Classificação  								Fiscal</p>  							</td>  							<td>  								<p>Tipo  								do Recipiente</p>  							</td>  							<td>  								<p>Capacidade  								do Recipiente</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>Cooler  								com Vinho Rosado e Suco de Pêssego</p>  							</td>  							<td>  								<p>Bela  								Itália</p>  							</td>  							<td>  								<p>2206.00.90</p>  							</td>  							<td>  								<p>retornável</p>  							</td>  							<td>  								<p>4.500  								ml</p>  							</td>  						</tr>  					</table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Cooler com Vinho Rosado e Suco de Pêssego | Bela Itália | 2206.00.90 | retornável | 4.500 ml |
 
 “
 

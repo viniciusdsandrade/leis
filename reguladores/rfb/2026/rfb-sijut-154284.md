@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154284
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154284/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154284"
-sha256_texto: "a67f01fc5ead4e0efc70337ddb93d1f7e8ae13569f7a315db40f3655f5a84e2b"
+sha256_texto: "a357a783931efb90cf958f2b587961927ae2dfd35287fd69d64f442491cb902a"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/BHE nº 112, de 22 de outubro de 2026
@@ -29,7 +29,23 @@ O DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE/MG, no us
 
 Art. 2º
 
-<table>   <tr>    <td>    <p>NCM</p>    </td>    <td>    <p>PRODUTO</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>REGISTRO    MAPA</p>    </td>   </tr>   <tr>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>Bebida    Alcoólica Mista</p>    </td>    <td>    <p>Bebida    Alcoólica Mista Decisão - Amora e Framboesa</p>    </td>    <td>    <p>MG    004534-9.000001</p>    </td>   </tr>   <tr>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>Bebida    Alcoólica Mista</p>    </td>    <td>    <p>Bebida    Alcoólica Mista Decisão - Maçã Verde</p>    </td>    <td>    <p>MG    004534-9.000002</p>    </td>   </tr>   <tr>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>Bebida    Alcoólica Mista</p>    </td>    <td>    <p>Bebida    Alcoólica Mista Decisão - Bananinha</p>    </td>    <td>    <p>MG    004534-9.000004</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique</p>    </td>    <td>    <p>Cachaça    Biribinha - Carvalho</p>    </td>    <td>    <p>MG    004534-9.000005</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique</p>    </td>    <td>    <p>Cachaça    do Mineiro - Carvalho</p>    </td>    <td>    <p>MG    004534-9.000006</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique</p>    </td>    <td>    <p>Cachaça    do Mineiro - Inox</p>    </td>    <td>    <p>MG    004534-9.000007</p>    </td>   </tr>   <tr>    <td>    <p>2208.90.00</p>    </td>    <td>    <p>Bebida    Alcoólica Mista</p>    </td>    <td>    <p>Bebida    Alcoólica Mista Decisão - Canelinha</p>    </td>    <td>    <p>MG    004534-9.000008</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique</p>    </td>    <td>    <p>Cachaça    de Alambique Prazerosa - Carvalho</p>    </td>    <td>    <p>MG    004534-9.000009</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Prazerosa    - Carvalho Especial</p>    </td>    <td>    <p>MG    004534-9.000010</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Lapinga -    Jequitibá</p>    </td>    <td>    <p>MG    004534-9.000011</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Lapinga -    Carvalho</p>    </td>    <td>    <p>MG    004534-9.000012</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Lapinga -    Umburana</p>    </td>    <td>    <p>MG    004534-9.000013</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça</p>    </td>    <td>    <p>Cachaça    Biribinha</p>    </td>    <td>    <p>MG    004534-9.000014</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique</p>    </td>    <td>    <p>Sabinópolis    - Amburana</p>    </td>    <td>    <p>MG    004534-9.000015</p>    </td>   </tr>   <tr>    <td>    <p>2208.40.00</p>    </td>    <td>    <p>Cachaça    de alambique</p>    </td>    <td>    <p>Homens de    Honra - Carvalho</p>    </td>    <td>    <p>MG    004534-9.000016</p>    </td>   </tr>  </table>
+| NCM | PRODUTO | MARCA COMERCIAL | REGISTRO MAPA |
+| --- | --- | --- | --- |
+| 2208.90.00 | Bebida Alcoólica Mista | Bebida Alcoólica Mista Decisão - Amora e Framboesa | MG 004534-9.000001 |
+| 2208.90.00 | Bebida Alcoólica Mista | Bebida Alcoólica Mista Decisão - Maçã Verde | MG 004534-9.000002 |
+| 2208.90.00 | Bebida Alcoólica Mista | Bebida Alcoólica Mista Decisão - Bananinha | MG 004534-9.000004 |
+| 2208.40.00 | Cachaça de alambique | Cachaça Biribinha - Carvalho | MG 004534-9.000005 |
+| 2208.40.00 | Cachaça de alambique | Cachaça do Mineiro - Carvalho | MG 004534-9.000006 |
+| 2208.40.00 | Cachaça de alambique | Cachaça do Mineiro - Inox | MG 004534-9.000007 |
+| 2208.90.00 | Bebida Alcoólica Mista | Bebida Alcoólica Mista Decisão - Canelinha | MG 004534-9.000008 |
+| 2208.40.00 | Cachaça de alambique | Cachaça de Alambique Prazerosa - Carvalho | MG 004534-9.000009 |
+| 2208.40.00 | Cachaça | Prazerosa - Carvalho Especial | MG 004534-9.000010 |
+| 2208.40.00 | Cachaça | Lapinga - Jequitibá | MG 004534-9.000011 |
+| 2208.40.00 | Cachaça | Lapinga - Carvalho | MG 004534-9.000012 |
+| 2208.40.00 | Cachaça | Lapinga - Umburana | MG 004534-9.000013 |
+| 2208.40.00 | Cachaça | Cachaça Biribinha | MG 004534-9.000014 |
+| 2208.40.00 | Cachaça de alambique | Sabinópolis - Amburana | MG 004534-9.000015 |
+| 2208.40.00 | Cachaça de alambique | Homens de Honra - Carvalho | MG 004534-9.000016 |
 
 **Art. 3º** A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

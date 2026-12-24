@@ -27,14 +27,20 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>DESEMPENHO CONSULTORIA DE INFORMÁTICA LTDA - ME</p> </td> <td> <p>05.258.974/0001-93</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1952016 nome: SAV MODULO FISCAL  versão: 3.241.300 código MD-5:</p> <p>2FF27B12F2EC3F5FDB4B17CCC7A2DF90</p> <p>*SAVMF</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| DESEMPENHO CONSULTORIA DE INFORMÁTICA LTDA - ME | 05.258.974/0001-93 | Laudo de Análise Funcional de PAF-ECF número:POL1952016 nome: SAV MODULO FISCAL versão: 3.241.300 código MD-5:<br>2FF27B12F2EC3F5FDB4B17CCC7A2DF90<br>\*SAVMF |
 
 2\. Universidade Católica Dom Bosco - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ODEON INFORMÁTICA LTDA</p> </td> <td> <p>00.329.228/0001-20</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UDB0122016 nome: Phoenix Sys PAF: versão: 4.0  código MD-5:</p> <p>0DFA7ADDE20B0DE5B08AB528E09D087B</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ODEON INFORMÁTICA LTDA | 00.329.228/0001-20 | Laudo de Análise Funcional de PAF-ECF número: UDB0122016 nome: Phoenix Sys PAF: versão: 4.0 código MD-5:<br>0DFA7ADDE20B0DE5B08AB528E09D087B |
 
 3\. Faculdades Integradas Espírito Santense - FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EXODUS TECNOLOGIA LTDA - ME</p> </td> <td> <p>06.265.512/0001-66</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:</p> <p> FAE0232016  nome: EXODUS PDV versão:</p> <p>6.0.0.1 código MD-5:</p> <p>4E445EEB4BECCE77B3BB07F45C5DD440</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EXODUS TECNOLOGIA LTDA - ME | 06.265.512/0001-66 | Laudo de Análise Funcional de PAF-ECF número:<br>FAE0232016 nome: EXODUS PDV versão:<br>6.0.0.1 código MD-5:<br>4E445EEB4BECCE77B3BB07F45C5DD440 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

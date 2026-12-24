@@ -23,7 +23,24 @@ O DIRETOR - PRESIDENTE SUBSTITUTO DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no us
 
 **Art. 1º** Ficam revogadas as seguintes portarias:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Número da Portaria ANCINE</p></td><td rowspan="1" colspan="1"><p>Data da Portaria</p></td><td rowspan="1" colspan="1"><p>Data da publicação no Diário Oficial da União</p></td></tr><tr><td rowspan="1" colspan="1"><p>483-E</p></td><td rowspan="1" colspan="1"><p>30/09/2019</p></td><td rowspan="1" colspan="1"><p>01/10/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>27-E</p></td><td rowspan="1" colspan="1"><p>15/01/2019</p></td><td rowspan="1" colspan="1"><p>17/01/2019</p></td></tr><tr><td rowspan="1" colspan="1"><p>64-E</p></td><td rowspan="1" colspan="1"><p>09/01/2018</p></td><td rowspan="1" colspan="1"><p>12/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>399-E</p></td><td rowspan="1" colspan="1"><p>27/12/2017</p></td><td rowspan="1" colspan="1"><p>03/01/2018</p></td></tr><tr><td rowspan="1" colspan="1"><p>41-E</p></td><td rowspan="1" colspan="1"><p>15/03/2017</p></td><td rowspan="1" colspan="1"><p>28/03/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2-E</p></td><td rowspan="1" colspan="1"><p>02/01/2017</p></td><td rowspan="1" colspan="1"><p>04/01/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>1-E</p></td><td rowspan="1" colspan="1"><p>02/01/2017</p></td><td rowspan="1" colspan="1"><p>04/01/2017</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>04/01/2016</p></td><td rowspan="1" colspan="1"><p>05/01/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>04/01/2016</p></td><td rowspan="1" colspan="1"><p>05/01/2016</p></td></tr><tr><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>15/01/2015</p></td><td rowspan="1" colspan="1"><p>16/01/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>05/01/2015</p></td><td rowspan="1" colspan="1"><p>06/01/2015</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>09/01/2014</p></td><td rowspan="1" colspan="1"><p>10/01/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>09/01/2014</p></td><td rowspan="1" colspan="1"><p>10/01/2014</p></td></tr><tr><td rowspan="1" colspan="1"><p>262</p></td><td rowspan="1" colspan="1"><p>04/10/2013</p></td><td rowspan="1" colspan="1"><p>07/10/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>09/01/2013</p></td><td rowspan="1" colspan="1"><p>11/01/2013</p></td></tr><tr><td rowspan="1" colspan="1"><p>180</p></td><td rowspan="1" colspan="1"><p>15/06/2011</p></td><td rowspan="1" colspan="1"><p>16/06/2011</p></td></tr></table>
+| Número da Portaria ANCINE | Data da Portaria | Data da publicação no Diário Oficial da União |
+| --- | --- | --- |
+| 483-E | 30/09/2019 | 01/10/2019 |
+| 27-E | 15/01/2019 | 17/01/2019 |
+| 64-E | 09/01/2018 | 12/01/2018 |
+| 399-E | 27/12/2017 | 03/01/2018 |
+| 41-E | 15/03/2017 | 28/03/2017 |
+| 2-E | 02/01/2017 | 04/01/2017 |
+| 1-E | 02/01/2017 | 04/01/2017 |
+| 2 | 04/01/2016 | 05/01/2016 |
+| 1 | 04/01/2016 | 05/01/2016 |
+| 5 | 15/01/2015 | 16/01/2015 |
+| 1 | 05/01/2015 | 06/01/2015 |
+| 2 | 09/01/2014 | 10/01/2014 |
+| 1 | 09/01/2014 | 10/01/2014 |
+| 262 | 04/10/2013 | 07/10/2013 |
+| 4 | 09/01/2013 | 11/01/2013 |
+| 180 | 15/06/2011 | 16/06/2011 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

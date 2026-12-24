@@ -33,4 +33,7 @@ CAMILO SOBREIRA DE SANTANA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO CURSO</p></td>      <td rowspan="1" colspan="1"><p>ATO AUTORIZATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>21236</p></td>      <td rowspan="1" colspan="1"><p>Portaria MEC nº 271, de 3 de março de 2000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ciências Contábeis, bacharelado</p></td>      <td rowspan="1" colspan="1"><p>100140</p></td>      <td rowspan="1" colspan="1"><p>Portaria SESu/MEC nº 24, de 10 de janeiro de 2007</p></td>     </tr>    </tbody>   </table>
+| CURSO | CÓDIGO DO CURSO | ATO AUTORIZATIVO |
+| --- | --- | --- |
+| Administração, bacharelado | 21236 | Portaria MEC nº 271, de 3 de março de 2000 |
+| Ciências Contábeis, bacharelado | 100140 | Portaria SESu/MEC nº 24, de 10 de janeiro de 2007 |

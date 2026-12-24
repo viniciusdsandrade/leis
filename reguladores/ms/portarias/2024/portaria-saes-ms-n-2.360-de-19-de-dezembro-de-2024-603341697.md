@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 AM 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Getúlio Vargas (HUGV)/ Empresa Brasileira de Serviços Hospitalares (EBSERH)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0011-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2017644</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Tomás de Vila Nova, nº 300, Bairro: Centro, Manaus/AM, CEP: 69.020-545.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 AM 02
+
+I - denominação: Hospital Universitário Getúlio Vargas (HUGV)/ Empresa Brasileira de Serviços Hospitalares (EBSERH)
+
+II - CNPJ: 15.126.437/0011-15
+
+III - CNES: 2017644
+
+IV - endereço: Rua Tomás de Vila Nova, nº 300, Bairro: Centro, Manaus/AM, CEP: 69.020-545.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -49,7 +57,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 AM 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rose Mary Diniz Santim, oftalmologista, CRM 2593 - AM.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 AM 02
+
+I - responsável técnico: Rose Mary Diniz Santim, oftalmologista, CRM 2593 - AM.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

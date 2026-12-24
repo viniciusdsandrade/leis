@@ -37,4 +37,31 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>COD.IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>TOTAL R$</p></td></tr><tr><td><p>MA</p></td><td><p>210000</p></td><td><p>Gestão Estadual SES/MA</p></td><td><p>4.212.500,00</p></td></tr><tr><td><p>MA</p></td><td><p>210005</p></td><td><p>Açailândia</p></td><td><p>502.825,28</p></td></tr><tr><td><p>MA</p></td><td><p>210047</p></td><td><p>Alto Alegre do Pindaré</p></td><td><p>57.297,31</p></td></tr><tr><td><p>MA</p></td><td><p>210060</p></td><td><p>Amarante do Maranhão</p></td><td><p>199.544,35</p></td></tr><tr><td><p>MA</p></td><td><p>210095</p></td><td><p>Arame</p></td><td><p>128.194,81</p></td></tr><tr><td><p>MA</p></td><td><p>210100</p></td><td><p>Arari</p></td><td><p>71.303,91</p></td></tr><tr><td><p>MA</p></td><td><p>210140</p></td><td><p>Balsas</p></td><td><p>420.650,30</p></td></tr><tr><td><p>MA</p></td><td><p>210150</p></td><td><p>Barão de Grajaú</p></td><td><p>124.986,02</p></td></tr><tr><td><p>MA</p></td><td><p>210160</p></td><td><p>Barra do Corda</p></td><td><p>350.601,94</p></td></tr><tr><td><p>MA</p></td><td><p>210232</p></td><td><p>Buriticupu</p></td><td><p>185.104,00</p></td></tr><tr><td><p>MA</p></td><td><p>210280</p></td><td><p>Carolina</p></td><td><p>26.275,54</p></td></tr><tr><td><p>MA</p></td><td><p>210350</p></td><td><p>Colinas</p></td><td><p>197.581,56</p></td></tr><tr><td><p>MA</p></td><td><p>210360</p></td><td><p>Coroatá</p></td><td><p>131.085,56</p></td></tr><tr><td><p>MA</p></td><td><p>210520</p></td><td><p>Igarapé Grande</p></td><td><p>175.977,93</p></td></tr><tr><td><p>MA</p></td><td><p>210570</p></td><td><p>Lago da Pedra</p></td><td><p>176.862,60</p></td></tr><tr><td><p>MA</p></td><td><p>210810</p></td><td><p>Paulo Ramos</p></td><td><p>59.453,10</p></td></tr><tr><td><p>MA</p></td><td><p>210860</p></td><td><p>Pinheiro</p></td><td><p>181.936,15</p></td></tr><tr><td><p>MA</p></td><td><p>210900</p></td><td><p>Porto Franco</p></td><td><p>104.569,09</p></td></tr><tr><td><p>MA</p></td><td><p>210960</p></td><td><p>Rosário</p></td><td><p>196.864,56</p></td></tr><tr><td><p>MA</p></td><td><p>210990</p></td><td><p>Santa Inês</p></td><td><p>256.688,36</p></td></tr><tr><td><p>MA</p></td><td><p>211000</p></td><td><p>Santa Luzia</p></td><td><p>103.564,49</p></td></tr><tr><td><p>MA</p></td><td><p>211020</p></td><td><p>Santa Rita</p></td><td><p>101.318,83</p></td></tr><tr><td><p>MA</p></td><td><p>211120</p></td><td><p>São José de Ribamar</p></td><td><p>153.812,67</p></td></tr><tr><td><p>MA</p></td><td><p>211200</p></td><td><p>Tasso Fragoso</p></td><td><p>126.775,74</p></td></tr><tr><td><p>MA</p></td><td><p>211300</p></td><td><p>Vitorino Freire</p></td><td><p>179.225,91</p></td></tr><tr><td><p>TOTAL</p></td><td><p>8.425.000,00</p></td></tr></table>
+| UF | COD.IBGE | MUNICÍPIO | TOTAL R$ |
+| --- | --- | --- | --- |
+| MA | 210000 | Gestão Estadual SES/MA | 4.212.500,00 |
+| MA | 210005 | Açailândia | 502.825,28 |
+| MA | 210047 | Alto Alegre do Pindaré | 57.297,31 |
+| MA | 210060 | Amarante do Maranhão | 199.544,35 |
+| MA | 210095 | Arame | 128.194,81 |
+| MA | 210100 | Arari | 71.303,91 |
+| MA | 210140 | Balsas | 420.650,30 |
+| MA | 210150 | Barão de Grajaú | 124.986,02 |
+| MA | 210160 | Barra do Corda | 350.601,94 |
+| MA | 210232 | Buriticupu | 185.104,00 |
+| MA | 210280 | Carolina | 26.275,54 |
+| MA | 210350 | Colinas | 197.581,56 |
+| MA | 210360 | Coroatá | 131.085,56 |
+| MA | 210520 | Igarapé Grande | 175.977,93 |
+| MA | 210570 | Lago da Pedra | 176.862,60 |
+| MA | 210810 | Paulo Ramos | 59.453,10 |
+| MA | 210860 | Pinheiro | 181.936,15 |
+| MA | 210900 | Porto Franco | 104.569,09 |
+| MA | 210960 | Rosário | 196.864,56 |
+| MA | 210990 | Santa Inês | 256.688,36 |
+| MA | 211000 | Santa Luzia | 103.564,49 |
+| MA | 211020 | Santa Rita | 101.318,83 |
+| MA | 211120 | São José de Ribamar | 153.812,67 |
+| MA | 211200 | Tasso Fragoso | 126.775,74 |
+| MA | 211300 | Vitorino Freire | 179.225,91 |
+| TOTAL | 8.425.000,00 |  |  |

@@ -455,19 +455,95 @@ Presidente do Conselho
 
 ## ANEXO I
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td><td rowspan="1" colspan="1"><p>LIMITE MÁXIMO (BASE SECA)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Aldrin</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Hexaclorociclo-hexanos incluindo lindano</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Bifenilas Policloradas (PCB)</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Clordano</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Clordecona</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dibenzofuranos policlorados (PCDF)</p></td><td rowspan="1" colspan="1"><p>15 μg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dibenzo-p-dioxinas policloradas (PCDD)</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Dicloro-difenil tricloroetano (DDT)</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dieldrin</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Endossulfam</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Endrin</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Heptacloro</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mirex</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pentaclorobenzeno</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Pentaclorofenol</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Toxafeno</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Hexaclorobenzeno</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Naftalenos policlorados</p></td><td rowspan="1" colspan="1"><p>10 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Hexabromobifenil</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Hexaclorobutadieno</p></td><td rowspan="1" colspan="1"><p>100 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Éter tetrabromodifenílico</p></td><td rowspan="1" colspan="1"><p>Soma das concentrações = 1000 mg/kg</p></td></tr><tr><td rowspan="1" colspan="1"><p>Éter pentabromodifenílico</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Éter hexabromodifenílico</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Éter heptabromodifenílico</p></td><td rowspan="1" colspan="1"></td></tr><tr><td rowspan="1" colspan="1"><p>Ácido perfluoroctano sulfônico e seus derivados</p></td><td rowspan="1" colspan="1"><p>50 mg/kg</p></td></tr></table>
+| SUBSTÂNCIA | LIMITE MÁXIMO (BASE SECA) |
+| --- | --- |
+| Aldrin | 50 mg/kg |
+| Hexaclorociclo-hexanos incluindo lindano | 50 mg/kg |
+| Bifenilas Policloradas (PCB) | 50 mg/kg |
+| Clordano | 50 mg/kg |
+| Clordecona | 50 mg/kg |
+| Dibenzofuranos policlorados (PCDF) | 15 μg/kg |
+| Dibenzo-p-dioxinas policloradas (PCDD) |  |
+| Dicloro-difenil tricloroetano (DDT) | 50 mg/kg |
+| Dieldrin | 50 mg/kg |
+| Endossulfam | 50 mg/kg |
+| Endrin | 50 mg/kg |
+| Heptacloro | 50 mg/kg |
+| Mirex | 50 mg/kg |
+| Pentaclorobenzeno | 50 mg/kg |
+| Pentaclorofenol | 50 mg/kg |
+| Toxafeno | 50 mg/kg |
+| Hexaclorobenzeno | 50 mg/kg |
+| Naftalenos policlorados | 10 mg/kg |
+| Hexabromobifenil | 50 mg/kg |
+| Hexaclorobutadieno | 100 mg/kg |
+| Éter tetrabromodifenílico | Soma das concentrações = 1000 mg/kg |
+| Éter pentabromodifenílico |  |
+| Éter hexabromodifenílico |  |
+| Éter heptabromodifenílico |  |
+| Ácido perfluoroctano sulfônico e seus derivados | 50 mg/kg |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Combustíveis Tradicionais</p></td></tr><tr><td rowspan="1" colspan="1"><p>Carvão Mineral</p></td></tr><tr><td rowspan="1" colspan="1"><p>Gás Natural</p></td></tr><tr><td rowspan="1" colspan="1"><p>Óleos Combustíveis</p></td></tr><tr><td rowspan="1" colspan="1"><p>Briquetes de Carvão</p></td></tr><tr><td rowspan="1" colspan="1"><p>Coque de petróleo e coques residuais da gaseificação de carvão</p></td></tr><tr><td rowspan="1" colspan="1"><p>Metanol, etanol</p></td></tr><tr><td rowspan="1" colspan="1"><p>Moinha de carvão</p></td></tr></table>
+Combustíveis Tradicionais
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Combustíveis e matérias-primas alternativos não sujeitos à aplicação desta Resolução</p></td></tr><tr><td rowspan="1" colspan="1"><p>Casca de arroz.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Serragem de madeira não tratada.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos vegetais provenientes de atividade agrícola, como bagaço de cana-de-açúcar, palha de arroz, trigo e similares.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos vegetais provenientes da indústria de transformação de produtos alimentícios, como cascas, bagaços de cítricos, cítricos utilizados para extração de óleos essenciais etc.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos vegetais fibrosos provenientes da produção de pasta virgem e de papel.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos de madeira, com exceção dos resíduos de madeira que possam conter compostos orgânicos halogenados ou metais pesados resultantes de tratamento com conservantes ou revestimento.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Sucatas de metais ferrosos e não-ferrosos, como pós, carepas, cavacos, limalhas etc., classificadas como resíduos não perigosos pela NBR 10004 da ABNT, ou norma que venha a substitui-la.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos de materiais têxteis classificados como resíduos não perigosos pela NBR 10004 da ABNT, ou norma que venha a substitui-la.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos de obras de construção civil e demolição.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos de refratários, vidros, material têxtil, como mangas filtrantes e estopas, EPIs, borracha, cabos elétricos, plásticos, papel e papelão, óleos e graxas, com exceção daqueles passíveis de rerrefino, conforme Resolução CONAMA nº 362/2005 e outros gerados na própria unidade coprocessadora, passíveis de coprocessamento.</p></td></tr><tr><td rowspan="1" colspan="1"><p>Resíduos provenientes do processo de triagem das cooperativas e associações de catadores e triadores de materiais recicláveis submetidos a alguma forma de separação prévia de resíduos recicláveis, e que atendam aos requisitos constantes do forno já licenciado para coprocessamento de CDR.</p></td></tr></table>
+Carvão Mineral
+
+Gás Natural
+
+Óleos Combustíveis
+
+Briquetes de Carvão
+
+Coque de petróleo e coques residuais da gaseificação de carvão
+
+Metanol, etanol
+
+Moinha de carvão
+
+Combustíveis e matérias-primas alternativos não sujeitos à aplicação desta Resolução
+
+Casca de arroz.
+
+Serragem de madeira não tratada.
+
+Resíduos vegetais provenientes de atividade agrícola, como bagaço de cana-de-açúcar, palha de arroz, trigo e similares.
+
+Resíduos vegetais provenientes da indústria de transformação de produtos alimentícios, como cascas, bagaços de cítricos, cítricos utilizados para extração de óleos essenciais etc.
+
+Resíduos vegetais fibrosos provenientes da produção de pasta virgem e de papel.
+
+Resíduos de madeira, com exceção dos resíduos de madeira que possam conter compostos orgânicos halogenados ou metais pesados resultantes de tratamento com conservantes ou revestimento.
+
+Sucatas de metais ferrosos e não-ferrosos, como pós, carepas, cavacos, limalhas etc., classificadas como resíduos não perigosos pela NBR 10004 da ABNT, ou norma que venha a substitui-la.
+
+Resíduos de materiais têxteis classificados como resíduos não perigosos pela NBR 10004 da ABNT, ou norma que venha a substitui-la.
+
+Resíduos de obras de construção civil e demolição.
+
+Resíduos de refratários, vidros, material têxtil, como mangas filtrantes e estopas, EPIs, borracha, cabos elétricos, plásticos, papel e papelão, óleos e graxas, com exceção daqueles passíveis de rerrefino, conforme Resolução CONAMA nº 362/2005 e outros gerados na própria unidade coprocessadora, passíveis de coprocessamento.
+
+Resíduos provenientes do processo de triagem das cooperativas e associações de catadores e triadores de materiais recicláveis submetidos a alguma forma de separação prévia de resíduos recicláveis, e que atendam aos requisitos constantes do forno já licenciado para coprocessamento de CDR.
 
 ## ANEXO III
 
 Limites de emissão de poluentes atmosféricos provenientes de fornos rotativos de produção de clínquer utilizados para atividades de coprocessamento de resíduos para a produção de cimento.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Poluente</p></td><td rowspan="1" colspan="1"><p>Limites Máximos de Emissão¹</p></td></tr><tr><td rowspan="1" colspan="1"><p>Material Particulado</p></td><td rowspan="1" colspan="1"><p>50 mg/Nm₃ corrigido a 11% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>HCl</p></td><td rowspan="1" colspan="1"><p>10 mg/Nm₃ corrigido a 10% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>HF</p></td><td rowspan="1" colspan="1"><p>5 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>THC (expresso como propano)²</p></td><td rowspan="1" colspan="1"><p>39 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>Mercúrio (Hg)</p></td><td rowspan="1" colspan="1"><p>0,05 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>Chumbo (Pb)</p></td><td rowspan="1" colspan="1"><p>0,35 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>Cádmio (Cd)</p></td><td rowspan="1" colspan="1"><p>0,10 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>Tálio (Tl)</p></td><td rowspan="1" colspan="1"><p>0,10 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>(As+Be+Co+Ni+Se+Te)</p></td><td rowspan="1" colspan="1"><p>1,4 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>(As+Be+Co+Cr+Cu+Mn+Ni+Pb+Sb+Se+Sn+Te+Zn)</p></td><td rowspan="1" colspan="1"><p>7,0 mg/Nm₃ corrigido a 7% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>NOx (expresso como NO2)³</p></td><td rowspan="1" colspan="1"><p>800 mg/Nm₃ corrigido a 10% O₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>SOx (medido como SO₂ )</p></td><td rowspan="1" colspan="1"><p>280 mg/Nm₃ corrigido a 11% de O₂ ,exceto quando o enxofre for proveniente da matéria-prima. Nesses casos, o limite máximo se baseará no valor de SOx calculado da seguinte forma:</p><p>- Para um teor de até 0,2% de SO₃ na farinha: 400 mg/Nm³, expresso como SO₂ ;</p><p>- Para um teor entre 0,2% e 0,4% de SO3 na farinha, conforme a fórmula abaixo:</p><p>400 /Nm³+ (%SO₃ -0,2).4000 mg/Nm³, expresso como SO₂ ;</p><p>- Para um teor acima de 0,4% de SO₃ na farinha: 1.200 mg/Nm³, expresso como SO₂</p></td></tr><tr><td rowspan="1" colspan="1"><p>Dioxinas e furanos⁴</p></td><td rowspan="1" colspan="1"><p>0,1 ng/Nm³ corrigido a 10% O₂</p></td></tr></table>
+| Poluente | Limites Máximos de Emissão¹ |
+| --- | --- |
+| Material Particulado | 50 mg/Nm₃ corrigido a 11% O₂ |
+| HCl | 10 mg/Nm₃ corrigido a 10% O₂ |
+| HF | 5 mg/Nm₃ corrigido a 7% O₂ |
+| THC (expresso como propano)² | 39 mg/Nm₃ corrigido a 7% O₂ |
+| Mercúrio (Hg) | 0,05 mg/Nm₃ corrigido a 7% O₂ |
+| Chumbo (Pb) | 0,35 mg/Nm₃ corrigido a 7% O₂ |
+| Cádmio (Cd) | 0,10 mg/Nm₃ corrigido a 7% O₂ |
+| Tálio (Tl) | 0,10 mg/Nm₃ corrigido a 7% O₂ |
+| (As+Be+Co+Ni+Se+Te) | 1,4 mg/Nm₃ corrigido a 7% O₂ |
+| (As+Be+Co+Cr+Cu+Mn+Ni+Pb+Sb+Se+Sn+Te+Zn) | 7,0 mg/Nm₃ corrigido a 7% O₂ |
+| NOx (expresso como NO2)³ | 800 mg/Nm₃ corrigido a 10% O₂ |
+| SOx (medido como SO₂ ) | 280 mg/Nm₃ corrigido a 11% de O₂ ,exceto quando o enxofre for proveniente da matéria-prima. Nesses casos, o limite máximo se baseará no valor de SOx calculado da seguinte forma:<br>- Para um teor de até 0,2% de SO₃ na farinha: 400 mg/Nm³, expresso como SO₂ ;<br>- Para um teor entre 0,2% e 0,4% de SO3 na farinha, conforme a fórmula abaixo:<br>400 /Nm³+ (%SO₃ -0,2).4000 mg/Nm³, expresso como SO₂ ;<br>- Para um teor acima de 0,4% de SO₃ na farinha: 1.200 mg/Nm³, expresso como SO₂ |
+| Dioxinas e furanos⁴ | 0,1 ng/Nm³ corrigido a 10% O₂ |
 
 ¹ Valores expressos nas condições normais de temperatura e pressão (0ºC e 1 atm), em base seca.
 

@@ -37,7 +37,21 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 08 SP 28</p></td></tr><tr><td><p>II - membro: José Ulysses Amigo Filho, hematologista e hemoterapeuta, CRM 83229;</p><p>III - membro: Nelson Hamerschlack, hematologista e hemoterapeuta, CRM 34315;</p></td></tr><tr><td><p>IV - membro: Breno Moreno de Gusmão, hematologista e hemoterapeuta, CRM 166471;</p><p>V - membro: Fábio Pires de Souza Santos, hematologista e hemoterapeuta, CRM 108253;</p></td></tr><tr><td><p>VI - membro: Ricardo Helman, hematologista e hemoterapeuta, CRM 113042;</p><p>VII - membro: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634;</p></td></tr><tr><td><p>VIII - membro: Andreza Alice Feitosa Ribeiro, hematologista e hemoterapeuta, CRM 21623.</p></td></tr></table>
+I - Nº do SNT 1 21 08 SP 28
+
+II - membro: José Ulysses Amigo Filho, hematologista e hemoterapeuta, CRM 83229;
+
+III - membro: Nelson Hamerschlack, hematologista e hemoterapeuta, CRM 34315;
+
+IV - membro: Breno Moreno de Gusmão, hematologista e hemoterapeuta, CRM 166471;
+
+V - membro: Fábio Pires de Souza Santos, hematologista e hemoterapeuta, CRM 108253;
+
+VI - membro: Ricardo Helman, hematologista e hemoterapeuta, CRM 113042;
+
+VII - membro: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634;
+
+VIII - membro: Andreza Alice Feitosa Ribeiro, hematologista e hemoterapeuta, CRM 21623.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 726 SAS/MS, de 9 de junho de 2016, publicada no Diário Oficial da União nº 110, de 10 de junho de 2016, Seção 1, página 77, o membro a seguir:
 
@@ -45,7 +59,9 @@ CÓRNEA/ESCLERA: 24.07
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 01 GO 02</p></td></tr><tr><td><p>II - membro: Louise Rodrigues Cândido, oftalmologista, CRM 10912.</p></td></tr></table>
+I - Nº do SNT 1 11 01 GO 02
+
+II - membro: Louise Rodrigues Cândido, oftalmologista, CRM 10912.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

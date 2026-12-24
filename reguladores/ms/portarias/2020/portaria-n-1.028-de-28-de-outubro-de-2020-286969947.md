@@ -37,7 +37,13 @@ NÍVEL A: 24.26
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericordia de Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.815.000/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2237253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Prof Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericordia de Porto Alegre
+
+II - CNPJ: 92.815.000/0001-68
+
+III - CNES: 2237253
+
+IV - endereço: Rua Prof Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090
 
 **Art. 2º** A classificação concedida para estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, terá validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -37,9 +37,33 @@ RIM/PÂNCREAS: 24.05
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 31 15 PR 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730- 150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 31 15 PR 06
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 15 PR 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Nertan Luiz Tefilli, cirurgião geral e do aparelho digestivo, CRM 20297 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Igor Luna Peixoto, cirurgião geral e do aparelho digestivo, CRM 29925 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Paulo Eduardo Dietrich Jaworski, cirurgião geral e urologista, CRM 23663 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Murilo Minoru Murata, cirurgião geral e urologista, CRM 23816 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista e metabologista, CRM 3228 - PR.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730- 150.
+
+Nº do SNT: 1 31 15 PR 04
+
+I - responsável técnico: Nertan Luiz Tefilli, cirurgião geral e do aparelho digestivo, CRM 20297 - PR;
+
+II - membro: Igor Luna Peixoto, cirurgião geral e do aparelho digestivo, CRM 29925 - PR;
+
+III - membro: Paulo Eduardo Dietrich Jaworski, cirurgião geral e urologista, CRM 23663 - PR;
+
+IV - membro: Murilo Minoru Murata, cirurgião geral e urologista, CRM 23816 - PR;
+
+V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705 - PR;
+
+VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370 - PR;
+
+VII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704 - PR;
+
+VIII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista e metabologista, CRM 3228 - PR.
 
 **Art. 2º** Ficam excluídos o estabelecimento de saúde autorizado por meio do art. 8º e sua respectiva equipe de transplante de pâncreas, constante no art. 17 da Portaria SAES/MS nº 74, de 8 de março de 2022, publicada no Diário Oficial da União nº 49, de 14 de março de 2022, seção 1, página 92 e 93:
 
@@ -47,9 +71,33 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 32 15 PR 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.967.551/0021-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015245</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730- 150.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 32 15 PR 08
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 15 PR 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Nertan Luiz Tefilli, cirurgião geral e do aparelho digestivo, CRM 20297 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Igor Luna Peixoto, cirurgião geral e do aparelho digestivo, CRM 29925 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Paulo Eduardo Dietrich Jaworski, cirurgião geral e urologista, CRM 23663 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Murilo Minoru Murata, cirurgião geral e urologista, CRM 23816 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista e metabologista, CRM 3228 - PR.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Universitário Evangélico Mackenzie / Instituto Presbiteriano Mackenzie
+
+II - CNPJ: 60.967.551/0021-02
+
+III - CNES: 0015245
+
+IV - endereço: Augusto Stellfeld, nº 1.908, Bairro: Bigorrilho, Curitiba/PR, CEP: 80.730- 150.
+
+Nº do SNT: 1 32 15 PR 06
+
+I - responsável técnico: Nertan Luiz Tefilli, cirurgião geral e do aparelho digestivo, CRM 20297 - PR;
+
+II - membro: Igor Luna Peixoto, cirurgião geral e do aparelho digestivo, CRM 29925 - PR;
+
+III - membro: Paulo Eduardo Dietrich Jaworski, cirurgião geral e urologista, CRM 23663 - PR;
+
+IV - membro: Murilo Minoru Murata, cirurgião geral e urologista, CRM 23816 - PR;
+
+V - membro: Carolina Maria Pozzi, nefrologista, CRM 19705 - PR;
+
+VI - membro: Miguel Carlos Riella, nefrologista, CRM 2370 - PR;
+
+VII - membro: Alberto David Fadul Filho, anestesiologista, CRM 26704 - PR;
+
+VIII - membro: Mirnaluci Paulino Ribeiro Gama, endocrinologista e metabologista, CRM 3228 - PR.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

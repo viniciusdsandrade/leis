@@ -33,7 +33,15 @@ TERCIO ISSAMI TOKANO
 
 "CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DO GABINETE DO MINISTRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLAS</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NE/DAS/FCPE/FG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE DO MINISTRO</p></td>      <td rowspan="1" colspan="1"><p>GM</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Gabinete</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>........................................................................................................" (NR)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE</td><td>SIGLAS</td><td>CARGO/FUNÇÃO Nº</td><td>DENOMINAÇÃO</td><td>NE/DAS/FCPE/FG</td></tr>
+<tr><td>GABINETE DO MINISTRO</td><td>GM</td><td>1</td><td>Chefe de Gabinete</td><td>DAS 101.5</td></tr>
+<tr><td></td><td></td><td>3</td><td>Assessor</td><td>DAS 102.4</td></tr>
+<tr><td></td><td></td><td>1</td><td>Assessor</td><td>FCPE 102.4</td></tr>
+<tr><td></td><td></td><td>1</td><td>Assessor Técnico</td><td>DAS 102.3</td></tr>
+<tr><td colspan="5">........................................................................................................" (NR)</td></tr>
+</table>
 
 ## ANEXO II
 
@@ -41,7 +49,18 @@ TERCIO ISSAMI TOKANO
 
 "CARGOS EM COMISSÃO E FUNÇÕES DE CONFIANÇA DA SECRETARIA-EXECUTIVA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLAS</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NE/DAS/FCPE/FG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo</p></td>      <td rowspan="1" colspan="1"><p>NE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Secretário-Executivo Adjunto</p></td>      <td rowspan="1" colspan="1"><p>DAS 101.6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor Técnico</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="5"><p>......................................................................................................................." (NR)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UNIDADE</td><td>SIGLAS</td><td>CARGO/FUNÇÃO Nº</td><td>DENOMINAÇÃO</td><td>NE/DAS/FCPE/FG</td></tr>
+<tr><td>SECRETARIA-EXECUTIVA</td><td>SE</td><td>1</td><td>Secretário-Executivo</td><td>NE</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>1</td><td>Secretário-Executivo Adjunto</td><td>DAS 101.6</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td>3</td><td>Assessor</td><td>DAS 102.4</td></tr>
+<tr><td></td><td></td><td>2</td><td>Assessor</td><td>FCPE 102.4</td></tr>
+<tr><td></td><td></td><td>1</td><td>Assessor Técnico</td><td>DAS 102.3</td></tr>
+<tr><td colspan="5">......................................................................................................................." (NR)</td></tr>
+</table>
 
 ## ANEXO III
 
@@ -49,4 +68,10 @@ TERCIO ISSAMI TOKANO
 
 "QUADRO DE PERMUTAS ENTRE CARGOS EM COMISSÃO DO GRUPO-DIREÇÃO E ASSESSORAMENTO SUPERIORES - DAS E FUNÇÕES COMISSIONADAS DO PODER EXECUTIVO - FCPE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO DO ANEXO NA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CARGO</p></td>      <td rowspan="1" colspan="1"><p>CARGO DE ACORDO COM O DECRETO 9.662/2019 DAS/FCPE</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO ATUAL (APÓS PERMUTA)</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DO ANEXO NA PORTARIA</p></td>      <td rowspan="1" colspan="1"><p>NOME DO CARGO</p></td>      <td rowspan="1" colspan="1"><p>CARGO DE ACORDO COM O DECRETO 9.662/2019 DAS/FCPE</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO ATUAL (APÓS PERMUTA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>.................................................................................................................................................</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANEXO VI</p></td>      <td rowspan="1" colspan="1"><p>Assessor do Gabinete do Ministro</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>      <td rowspan="1" colspan="1"><p>ANEXO VII</p></td>      <td rowspan="1" colspan="1"><p>Assessor da Secretaria-Executiva</p></td>      <td rowspan="1" colspan="1"><p>FCPE 102.4</p></td>      <td rowspan="1" colspan="1"><p>DAS 102.4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="8"><p>"(NR)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>NÚMERO DO ANEXO NA PORTARIA</td><td>NOME DO CARGO</td><td>CARGO DE ACORDO COM O DECRETO 9.662/2019 DAS/FCPE</td><td>SITUAÇÃO ATUAL (APÓS PERMUTA)</td><td>NÚMERO DO ANEXO NA PORTARIA</td><td>NOME DO CARGO</td><td>CARGO DE ACORDO COM O DECRETO 9.662/2019 DAS/FCPE</td><td>SITUAÇÃO ATUAL (APÓS PERMUTA)</td></tr>
+<tr><td colspan="8">.................................................................................................................................................</td></tr>
+<tr><td>ANEXO VI</td><td>Assessor do Gabinete do Ministro</td><td>DAS 102.4</td><td>FCPE 102.4</td><td>ANEXO VII</td><td>Assessor da Secretaria-Executiva</td><td>FCPE 102.4</td><td>DAS 102.4</td></tr>
+<tr><td colspan="8">"(NR)</td></tr>
+</table>

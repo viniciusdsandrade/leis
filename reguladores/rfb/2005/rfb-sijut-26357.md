@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/26357/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/26357/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "26357"
-sha256_texto: "8354c4711d102c98705c1f79f8ce64b3d291a6edc5a9a6bb61dd90e08aefb53d"
+sha256_texto: "64c684556ce74482080cb5ceed9c45c5925cffd9cb62a02973d722c687a89b2b"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 300, de 2 de setembro de 2005
@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso de suas atribuições e tendo em vista o
 
 PERÍODO META GIFA-PRÓ-LABORE ARRECADAÇÃO EFETIVA ÍNDICE REALIZAÇÃO DA META até julho 2005 179.565 189.593 105,58%
 
-<table>   <tbody><tr>    <td>    <p>PERÍODO </p>       </td>    <td>    <p>META GIFA-PRÓ-LABORE </p>      </td>    <td>    <p>ARRECADAÇÃO EFETIVA </p>      </td>    <td>     <p>ÍNDICE REALIZAÇÃO DA META </p>      </td>    </tr>   <tr>    <td>    <p>até julho    2005 </p>      </td>    <td>     <p>179.565 </p>      </td>    <td>    <p>189.593 </p>      </td>    <td>    <p>105,58% </p>            </td>    </tr>  </tbody></table>
+| PERÍODO | META GIFA-PRÓ-LABORE | ARRECADAÇÃO EFETIVA | ÍNDICE REALIZAÇÃO DA META |
+| --- | --- | --- | --- |
+| até julho 2005 | 179.565 | 189.593 | 105,58% |
 
 **Art. 2º** Para fins de atribuição da GIFA institucional, referente ao período de avaliação correspondente ao mês de julho de 2005, o percentual a ser atribuído aos ex-integrantes da Carreira Auditoria da Receita Federal é de 35% (trinta e cinco por cento), conforme art. 2º do Decreto nº 5.189, de 19 de agosto de 2004.
 

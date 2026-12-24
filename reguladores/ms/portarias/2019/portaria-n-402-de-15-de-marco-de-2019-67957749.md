@@ -37,4 +37,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>MG</p></td><td><p>313280</p></td><td><p>Itambé do Mato Dentro</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| MG | 313280 | Itambé do Mato Dentro |

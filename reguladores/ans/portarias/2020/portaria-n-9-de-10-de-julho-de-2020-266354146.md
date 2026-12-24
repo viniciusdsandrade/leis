@@ -27,4 +27,7 @@ JOÃO LUIS BARROCA DE ANDREA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PERÍODO DO TELETRABALHO:</p></td><td><p>01/04/2020 À 30/06/2020</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMINISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>01/2019</p></td><td><p>OUVID</p></td><td><p>1</p></td><td><p>148%</p></td></tr></table>
+| PERÍODO DO TELETRABALHO: | 01/04/2020 À 30/06/2020 |  |  |
+| --- | --- | --- | --- |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMINISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 01/2019 | OUVID | 1 | 148% |

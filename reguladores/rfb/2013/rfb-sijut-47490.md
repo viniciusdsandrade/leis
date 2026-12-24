@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47490/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47490/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47490"
-sha256_texto: "9065ed033770f98862e4e5fb249fb696ec25deb12c4e13193d953a4ba41e98d4"
+sha256_texto: "3d8733a0ffab001742be0d5b16bbd72ca284fe9d16f999da805e78c0efeb1a91"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 70, de 31 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>03.691.720/0001-39</p>    </td>    <td>    <p>CM - CONSERVADORA MUNDIAL LTDA</p>    </td>    <td>    <p>10580.728.979/2013-87</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.691.720/0001-39 | CM - CONSERVADORA MUNDIAL LTDA | 10580.728.979/2013-87 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

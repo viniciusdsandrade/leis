@@ -25,7 +25,18 @@ O Secretário-Executivo da Secretaria-Executiva do Conselho Nacional de Polític
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CALENDÁRIO 2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;</p><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;</p><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</p></td>      <td rowspan="1" colspan="1"><p>MÊS DE TRANSMISSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>JUN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>3 e 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>3, 4, 5 e 6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - a</p></td>      <td rowspan="1" colspan="1"><p>Até dia 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - b</p></td>      <td rowspan="1" colspan="1"><p>Até dia 23</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CALENDÁRIO 2024</td></tr>
+<tr><td>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA DO CONVÊNIO ICMS 110/07;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 199/22;<br>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEGUNDA DO CONVÊNIO ICMS 15/23</td><td>MÊS DE TRANSMISSÃO</td></tr>
+<tr><td></td><td>JUN</td></tr>
+<tr><td>I</td><td>3 e 4</td></tr>
+<tr><td>II</td><td>5</td></tr>
+<tr><td>III</td><td>6</td></tr>
+<tr><td>IV</td><td>3, 4, 5 e 6</td></tr>
+<tr><td>V - a</td><td>Até dia 13</td></tr>
+<tr><td>V - b</td><td>Até dia 23</td></tr>
+</table>
 
 ".
 

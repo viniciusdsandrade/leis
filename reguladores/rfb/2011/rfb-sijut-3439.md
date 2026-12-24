@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3439/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3439/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3439"
-sha256_texto: "27bcd744dfa8fc2e6e1997b91cee52a982c920c40e78477d6d1508c8c36bf2e9"
+sha256_texto: "00f4a0b6ba3bb1f916f8df5cf5b2f267d2773b0141d269335d4788392de49344"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 6, de 18 de abril de 2011
@@ -25,7 +25,14 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confe
 
 **Art. 1º** Os valores de ressarcimento dos selos de controle, por milheiro de unidades, relativos às bebidas sujeitas à selagem de que trata a Instrução Normativa SRF nº 504, de 3 de fevereiro de 2005, são os seguintes:
 
-<table>    <tbody>      <tr>        <td>          <p>SUBGRUPO</p>          <div>          </div>        </td>        <td>          <p>SELO</p>          <div>          </div>        </td>        <td>          <p>VALOR           POR MILHEIRO</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Uísque</p>          <div>          </div>        </td>        <td>          <p>Verde           Azul<br>          Vermelho<br>          Amarelo</p>          <div>          </div>        </td>        <td>          <p>R$           37,00</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Uísque           Miniatura</p>          <div>          </div>        </td>        <td>          <p>Verde           Azul<br>          Vermelho<br>          Amarelo</p>          <div>          </div>        </td>        <td>          <p>R$           10,50</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Bebidas           Alcoólicas</p>          <div>          </div>        </td>        <td>          <p>Laranja<br>          Cinza<br>          Marrom<br>          Verde<br>          Vermelho<br>          Azul<br>          Marinho</p>          <div>          </div>        </td>        <td>          <p>R$           37,00</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Bebidas           Alcoólicas Miniaturas</p>          <div>          </div>        </td>        <td>          <p>Verde<br>          Vermelho<br>          Azul<br>          Marinho</p>          <div>          </div>        </td>        <td>          <p>R$           10,50</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Aguardente</p>          <div>          </div>        </td>        <td>          <p>Laranja<br>          Azul<br>          Violeta</p>          <div>          </div>        </td>        <td>          <p>R$           37,00</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Vinho</p>          <div>          </div>        </td>        <td>          <p>Verde<br>          Vermelho<br>          Amarelo</p>          <div>          </div>        </td>        <td>          <p>R$           37,00</p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| SUBGRUPO | SELO | VALOR POR MILHEIRO |
+| --- | --- | --- |
+| Uísque | Verde Azul<br>Vermelho<br>Amarelo | R$ 37,00 |
+| Uísque Miniatura | Verde Azul<br>Vermelho<br>Amarelo | R$ 10,50 |
+| Bebidas Alcoólicas | Laranja<br>Cinza<br>Marrom<br>Verde<br>Vermelho<br>Azul<br>Marinho | R$ 37,00 |
+| Bebidas Alcoólicas Miniaturas | Verde<br>Vermelho<br>Azul<br>Marinho | R$ 10,50 |
+| Aguardente | Laranja<br>Azul<br>Violeta | R$ 37,00 |
+| Vinho | Verde<br>Vermelho<br>Amarelo | R$ 37,00 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

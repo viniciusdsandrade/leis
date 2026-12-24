@@ -27,7 +27,9 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, na sua 185ª Reunião
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>8.1</p> </td> <td> <p>SubGT Geração e Compartilhamento de Conhecimento</p> </td> <td> <p>Viabilizar a criação de página na internet, no âmbito do CONFAZ, em espaço de acesso comum às Corregedorias e ao seu público-alvo, observadas as restrições pertinentes, contendo a legislação específica de todas as unidades federadas, opinativos e pareceres, pesquisas de doutrina e jurisprudência, estudos realizados, modelos de documentos, entre outros.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 8.1 | SubGT Geração e Compartilhamento de Conhecimento | Viabilizar a criação de página na internet, no âmbito do CONFAZ, em espaço de acesso comum às Corregedorias e ao seu público-alvo, observadas as restrições pertinentes, contendo a legislação específica de todas as unidades federadas, opinativos e pareceres, pesquisas de doutrina e jurisprudência, estudos realizados, modelos de documentos, entre outros. |
 
 ”.
 

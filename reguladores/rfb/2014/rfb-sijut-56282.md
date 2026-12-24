@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56282/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56282/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56282"
-sha256_texto: "a5373db47b1059f6adae3e09b95622cbecd2a2f1c5cec8a23b4ee03e41254ca7"
+sha256_texto: "dd1cc4af220967dae799e9d8876178504266d5547364fac852442a314297b8dc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/UBL nº 26, de 15 de setembro de 2014
@@ -25,7 +25,23 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM UBERLÂNDIA-MG, no uso das atribuiç�
 
 **Art. 1º** – Autorizar o fornecimento de 2.178 (dois mil, cento e setenta e oito) selos de controle tipo Vinho, cor amarela, para selagem pelo fornecedor estrangeiro (Casa Santa Vitória Sociedade Agro-Industrial S/A, situado em Herdade da Malhada, Santa Vitória, Portugal) à empresa JARDINS DE SANTA EULÁLIA IMPORTAÇÃO E EXPORTAÇÃO LTDA, CNPJ nº 19.472.446/0001-47, inscrita no Registro Especial como estabelecimento importador de bebidas alcoólicas, sob o nº 06109/0048, conforme discriminado abaixo:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Produtos  					(em garrafas de vidro)</p>  				</td>  				<td>  					<p>Marca  					Comercial</p>  				</td>  				<td>  					<p>Quant.</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 14,0% Versátil Tinto</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>660</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 375 ml, vol 14,0% Versátil Tinto</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>24</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 5,0 Lt, vol  14,0% Versátil Tinto</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>74</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 13,5% Versátil Rosé</p>  				</td>  				<td>  					<p>Rosé  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>300</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 375 ml, vol 13,0% Versátil Branco</p>  				</td>  				<td>  					<p>Branco  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>24</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 5,0 Lt. vol 13,0% Vinho Branco</p>  				</td>  				<td>  					<p>Branco  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>70</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 14,0% Santa Vitória Reserva</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2012</p>  				</td>  				<td>  					<p>468</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 13,5% Santa Vitória Reserva</p>  				</td>  				<td>  					<p>Rosé  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>258</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 13,0% Santa Vitória Sauvignon</p>  				</td>  				<td>  					<p>Branco  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>60</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 13,0% Santa Vitória Syrah</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2013</p>  				</td>  				<td>  					<p>60</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 14,0% Santa Vitória Cabernet   					</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2010</p>  				</td>  				<td>  					<p>30</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 14,0% Santa Vitória Touriga</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2012</p>  				</td>  				<td>  					<p>30</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 14,0% Santa Vitória Gran Rsv</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2011</p>  				</td>  				<td>  					<p>60</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 13,5% Santa Vitória Gran Rsv</p>  				</td>  				<td>  					<p>Branco  					Regional Alentejano 2012</p>  				</td>  				<td>  					<p>42</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>Garrafas  					de 750 ml, vol 14,0% Inevitável Tinto</p>  				</td>  				<td>  					<p>Tinto  					Regional Alentejano 2008</p>  				</td>  				<td>  					<p>18</p>  				</td>  			</tr>  		</table>
+| Produtos (em garrafas de vidro) | Marca Comercial | Quant. |
+| --- | --- | --- |
+| Garrafas de 750 ml, vol 14,0% Versátil Tinto | Tinto Regional Alentejano 2013 | 660 |
+| Garrafas de 375 ml, vol 14,0% Versátil Tinto | Tinto Regional Alentejano 2013 | 24 |
+| Garrafas de 5,0 Lt, vol 14,0% Versátil Tinto | Tinto Regional Alentejano 2013 | 74 |
+| Garrafas de 750 ml, vol 13,5% Versátil Rosé | Rosé Regional Alentejano 2013 | 300 |
+| Garrafas de 375 ml, vol 13,0% Versátil Branco | Branco Regional Alentejano 2013 | 24 |
+| Garrafas de 5,0 Lt. vol 13,0% Vinho Branco | Branco Regional Alentejano 2013 | 70 |
+| Garrafas de 750 ml, vol 14,0% Santa Vitória Reserva | Tinto Regional Alentejano 2012 | 468 |
+| Garrafas de 750 ml, vol 13,5% Santa Vitória Reserva | Rosé Regional Alentejano 2013 | 258 |
+| Garrafas de 750 ml, vol 13,0% Santa Vitória Sauvignon | Branco Regional Alentejano 2013 | 60 |
+| Garrafas de 750 ml, vol 13,0% Santa Vitória Syrah | Tinto Regional Alentejano 2013 | 60 |
+| Garrafas de 750 ml, vol 14,0% Santa Vitória Cabernet | Tinto Regional Alentejano 2010 | 30 |
+| Garrafas de 750 ml, vol 14,0% Santa Vitória Touriga | Tinto Regional Alentejano 2012 | 30 |
+| Garrafas de 750 ml, vol 14,0% Santa Vitória Gran Rsv | Tinto Regional Alentejano 2011 | 60 |
+| Garrafas de 750 ml, vol 13,5% Santa Vitória Gran Rsv | Branco Regional Alentejano 2012 | 42 |
+| Garrafas de 750 ml, vol 14,0% Inevitável Tinto | Tinto Regional Alentejano 2008 | 18 |
 
 **Art. 2º** - Este Ato Declaratório entra em vigor na data de sua publicação.
 

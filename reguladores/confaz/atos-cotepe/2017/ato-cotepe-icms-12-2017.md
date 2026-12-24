@@ -27,7 +27,11 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>ALGAR TELECOM S.A.</p> </td> <td> <p>71.208.516/0001-74</p> </td> <td> <p>Uberlândia - MG</p> </td> <td> <p>AC, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>GT GROUP INTERNACIONAL BRASIL TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>05.663.379/0001-33</p> </td> <td> <p>SÃO PAULO _SP</p> </td> <td> <p>AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RO, RR, RN, RS, SC, SE, SP</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>VIPWAY SERVIÇOS DE TELECOMUNICAÇÕES LTDA.</p> </td> <td> <p>06.128.103/0001-18</p> </td> <td> <p>Santos - SP</p> </td> <td> <p>AM, AP, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 16 | ALGAR TELECOM S.A. | 71.208.516/0001-74 | Uberlândia - MG | AC, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
+| 45 | GT GROUP INTERNACIONAL BRASIL TELECOMUNICAÇÕES LTDA | 05.663.379/0001-33 | SÃO PAULO \_SP | AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RO, RR, RN, RS, SC, SE, SP |
+| 104 | VIPWAY SERVIÇOS DE TELECOMUNICAÇÕES LTDA. | 06.128.103/0001-18 | Santos - SP | AM, AP, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF |
 
 ”.
 
@@ -35,7 +39,9 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>COMPUSERVICE EMPREENDIMENTOS LTDA</p> </td> <td> <p>02.985.578/00010001-70</p> </td> <td> <p>MACAPÁ_AP</p> </td> <td> <p>AP</p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 141 | COMPUSERVICE EMPREENDIMENTOS LTDA | 02.985.578/00010001-70 | MACAPÁ\_AP | AP |
 
 ”.
 

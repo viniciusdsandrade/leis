@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52691/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52691/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52691"
-sha256_texto: "0469a4d13a1ae26ca3204ba41eb255aed14323a5d28878236e862ebec3ff57cf"
+sha256_texto: "946843af3f9f84fe0f7c84b85879e9c82e065d72d540796e7b885bf86a2886df"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 19, de 21 de maio de 2014
@@ -25,7 +25,13 @@ O Delegado da Receita Federal do Brasil em Salvador/BA, no uso das atribuições
 
 **Art. 1º** - Concedida Inscrição no Registro Especial instituída pelo art. 1º do Decreto-lei nº 1.593, de 1977, com a redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, para estabelecimentos produtores, engarrafadores, cooperativas de produtores, estabelecimentos comerciais atacadistas e importadores de bebidas alcoólicas relacionadas no Anexo I da IN-RFB nº 1.432, de 26 de dezembro de 2013, ao estabelecimento abaixo identificado, sob os números e nas atividades que especifica:
 
-<table>   <tr>    <td>    <p>Nome empresarial</p>    </td>    <td>    <p>Monte Alegre Indústria e    Comércio Ltda - EPP</p>    </td>   </tr>   <tr>    <td>    <p>Endereço </p>    </td>    <td>    <p>Via DICA, anel II, nº 0161,    Cia Sul, Simões Filho-Ba. 43700-000</p>    </td>   </tr>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>10.930.370/0001-81</p>    </td>   </tr>   <tr>    <td>    <p>Processo administrativo</p>    </td>    <td>    <p>10580.722847/2014-22</p>    </td>   </tr>   <tr>    <td>    <p>Nº Registros Especiais</p>    </td>    <td>    <p>05101/69 (Produtor) e    05101/70 (Engarrafador)</p>    </td>   </tr>   <tr>    <td>    <p>Atividades</p>    </td>    <td>    <p>Produtor e Engarrafador</p>    </td>   </tr>  </table>
+| Nome empresarial | Monte Alegre Indústria e Comércio Ltda - EPP |
+| --- | --- |
+| Endereço | Via DICA, anel II, nº 0161, Cia Sul, Simões Filho-Ba. 43700-000 |
+| CNPJ | 10.930.370/0001-81 |
+| Processo administrativo | 10580.722847/2014-22 |
+| Nº Registros Especiais | 05101/69 (Produtor) e 05101/70 (Engarrafador) |
+| Atividades | Produtor e Engarrafador |
 
 **Art. 2º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

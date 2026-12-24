@@ -21,7 +21,12 @@ A PRESIDENTE EM EXERCÍCIO DA FUNDAÇÃO JORGE DUPRAT FIGUEIREDO DE SEGURANÇA E
 
 **Art. 1º** Aprovar as metas globais para o quinto ciclo de avaliação de desempenho referente ao período de 1º de março de 2020 a 28 de fevereiro de 2021 para fins de apuração da Gratificação de Desempenho de Atividade de Ciência e Tecnologia (GDACT).
 
-<table><tr></tr><tr><td><p>Descrição das Metas Globais</p></td><td><p>Valor Numérico a ser Atingido no Final do Período de Avaliação</p></td><td><p>Unidade de Medida</p></td></tr><tr><td><p>Monitorar a execução dos projetos, atividades, cursos e eventos planejados para 2020</p></td><td><p>100</p></td><td><p>Percentual</p></td></tr><tr><td><p>Desenvolver estudos e pesquisas visando à melhoria das condições de trabalho e proposição de políticas públicas de prevenção em segurança e saúde no trabalho</p></td><td><p>25</p></td><td><p>Relatórios de estudos e pesquisas finalizados e aprovados pela autoridade competente</p></td></tr><tr><td><p>Elaborar cursos com conteúdo relacionado à formação em segurança e saúde no trabalho na modalidade de ensino à distância</p></td><td><p>3</p></td><td><p>Unidade</p></td></tr><tr><td><p>Incrementar o Índice de Governança e Gestão da Fundacentro - IGG-F</p></td><td><p>20</p></td><td><p>Percentual</p></td></tr></table>
+| Descrição das Metas Globais | Valor Numérico a ser Atingido no Final do Período de Avaliação | Unidade de Medida |
+| --- | --- | --- |
+| Monitorar a execução dos projetos, atividades, cursos e eventos planejados para 2020 | 100 | Percentual |
+| Desenvolver estudos e pesquisas visando à melhoria das condições de trabalho e proposição de políticas públicas de prevenção em segurança e saúde no trabalho | 25 | Relatórios de estudos e pesquisas finalizados e aprovados pela autoridade competente |
+| Elaborar cursos com conteúdo relacionado à formação em segurança e saúde no trabalho na modalidade de ensino à distância | 3 | Unidade |
+| Incrementar o Índice de Governança e Gestão da Fundacentro - IGG-F | 20 | Percentual |
 
 **Art. 2º** - Esta Portaria entra em vigor na data de sua publicação.
 

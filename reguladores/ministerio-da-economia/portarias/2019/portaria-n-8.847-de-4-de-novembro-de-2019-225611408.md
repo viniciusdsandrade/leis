@@ -37,7 +37,57 @@ CARLOS ALEXANDRE DA COSTA
 
 Unidade: Serviço Nacional de Aprendizagem do Cooperativismo
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>30000000</p></td><td><p>DESPESAS CORRENTES</p></td><td><p>471.496.550,21</p></td></tr><tr><td><p>31000000</p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>119.791.830,25</p></td></tr><tr><td><p>31900000</p></td><td><p>APLICAÇÕES DIRETAS - PESSOAL</p></td><td><p>119.791.830,25</p></td></tr><tr><td><p>31900800</p></td><td><p>OUTROS BENEFÍCIOS ASSISTENCIAIS</p></td><td><p>4.409.932,88</p></td></tr><tr><td><p>31901100</p></td><td><p>VENCIMENTOS E VANTAGENS FIXAS</p></td><td><p>73.347.803,49</p></td></tr><tr><td><p>31901300</p></td><td><p>OBRIGAÇÕES PATRONAIS</p></td><td><p>25.396.726,20</p></td></tr><tr><td><p>31901600</p></td><td><p>OUTRAS DESPESAS VARIÁVEIS</p></td><td><p>15.248.416,65</p></td></tr><tr><td><p>31909400</p></td><td><p>INDENIZAÇÕES TRABALHISTAS</p></td><td><p>1.388.951,03</p></td></tr><tr><td><p>33000000</p></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>351.704.719,96</p></td></tr><tr><td><p>33200000</p></td><td><p>TRANSFERÊNCIAS À UNIÃO</p></td><td><p>-</p></td></tr><tr><td><p>33204100</p></td><td><p>CONTRIBUIÇÕES À UNIÃO</p></td><td><p>-</p></td></tr><tr><td><p>33300000</p></td><td><p>TRANSFERÊNCIAS AOS ESTADOS E AO DF</p></td><td><p>-</p></td></tr><tr><td><p>33304100</p></td><td><p>CONTRIBUIÇÕES AOS ESTADOS, DF E ENTIDADES</p></td><td><p>-</p></td></tr><tr><td><p>33400000</p></td><td><p>TRANSFERÊNCIAS A MUNICÍPIOS</p></td><td><p>-</p></td></tr><tr><td><p>33404100</p></td><td><p>CONTRIBUIÇÕES AOS MUNICÍPIOS E ENTIDADES</p></td><td><p>-</p></td></tr><tr><td><p>33500000</p></td><td><p>TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS</p></td><td><p>30.483.121,63</p></td></tr><tr><td><p>33504100</p></td><td><p>CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS</p></td><td><p>30.483.121,63</p></td></tr><tr><td><p>33600000</p></td><td><p>TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS COM FINS LUCRATIVOS</p></td><td><p>-</p></td></tr><tr><td><p>33604100</p></td><td><p>CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS COM FINS LUCRATIVOS</p></td><td><p>-</p></td></tr><tr><td><p>33900000</p></td><td><p>APLICAÇÕES DIRETAS - CORRENTES</p></td><td><p>321.221.598,33</p></td></tr><tr><td><p>33900400</p></td><td><p>CONTRATAÇÃO POR TEMPO DETERMINADO</p></td><td><p>28.000,00</p></td></tr><tr><td><p>33901400</p></td><td><p>DIÁRIAS</p></td><td><p>17.763.555,33</p></td></tr><tr><td><p>33901800</p></td><td><p>AUXÍLIO FINANCEIRO A ESTUDANTES</p></td><td><p>33.503.017,17</p></td></tr><tr><td><p>33903000</p></td><td><p>MATERIAL DE CONSUMO</p></td><td><p>10.937.537,54</p></td></tr><tr><td><p>33903100</p></td><td><p>PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTROS</p></td><td><p>275.105,00</p></td></tr><tr><td><p>33903200</p></td><td><p>MATERIAL DE DISTRIBUIÇÃO GRATUITA</p></td><td><p>5.043.334,31</p></td></tr><tr><td><p>33903300</p></td><td><p>PASSAGENS E DESPESAS COM LOCOMOÇÃO</p></td><td><p>24.870.339,57</p></td></tr><tr><td><p>33903500</p></td><td><p>SERVIÇOS DE CONSULTORIA</p></td><td><p>4.968.056,32</p></td></tr><tr><td><p>33903600</p></td><td><p>OUTROS SERVIÇOS DE TERCEIROS - PF</p></td><td><p>4.902.429,16</p></td></tr><tr><td><p>33903900</p></td><td><p>OUTROS SERVIÇOS DE TERCEIROS - PJ</p></td><td><p>215.739.429,15</p></td></tr><tr><td><p>33904700</p></td><td><p>OBRIGAÇÕES TRIBUTÁRIAS E CONTRIBUTIVAS</p></td><td><p>1.594.196,17</p></td></tr><tr><td><p>33909300</p></td><td><p>INDENIZAÇÕES E RESTITUIÇÕES</p></td><td><p>1.596.598,61</p></td></tr><tr><td><p>40000000</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p>15.170.244,96</p></td></tr><tr><td><p>44000000</p></td><td><p>INVESTIMENTOS</p></td><td><p>15.170.244,96</p></td></tr><tr><td><p>44500000</p></td><td><p>TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVESTIMENTOS</p></td><td><p>-</p></td></tr><tr><td><p>44504100</p></td><td><p>CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVESTIMENTOS</p></td><td><p>-</p></td></tr><tr><td><p>44900000</p></td><td><p>APLICAÇÕES DIRETAS - INVESTIMENTOS</p></td><td><p>15.170.244,96</p></td></tr><tr><td><p>44903900</p></td><td><p>OUTROS SERVIÇOS DE TERCEIROS - PJ</p></td><td><p>2.620.482,21</p></td></tr><tr><td><p>44905100</p></td><td><p>OBRAS E INSTALAÇÕES</p></td><td><p>-</p></td></tr><tr><td><p>44905200</p></td><td><p>EQUIPAMENTOS E MATERIAL PERMANENTE</p></td><td><p>7.070.866,69</p></td></tr><tr><td><p>44906100</p></td><td><p>AQUISIÇÃO DE IMÓVEIS</p></td><td><p>5.478.896,06</p></td></tr><tr><td><p>45000000</p></td><td><p>INVERSÕES FINANCEIRAS</p></td><td><p>-</p></td></tr><tr><td><p>45500000</p></td><td><p>TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVERSÕES</p></td><td><p>-</p></td></tr><tr><td><p>45504100</p></td><td><p>CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVERSÕES</p></td><td><p>-</p></td></tr><tr><td><p>45900000</p></td><td><p>APLICAÇÕES DIRETAS - INVERSÕES</p></td><td><p>-</p></td></tr><tr><td><p>45906100</p></td><td><p>AQUISIÇÃO DE IMÓVEIS</p></td><td><p>-</p></td></tr><tr><td><p>45906200</p></td><td><p>AQUISIÇÃO DE BENS PARA REVENDA</p></td><td><p>-</p></td></tr><tr><td><p>45906600</p></td><td><p>CONCESSÃO DE EMPRÉSTIMOS E FINACIAMENTOS</p></td><td><p>-</p></td></tr><tr><td><p>TOTAL</p></td><td><p>486.666.795,17</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO | VALOR |
+| --- | --- | --- |
+| 30000000 | DESPESAS CORRENTES | 471.496.550,21 |
+| 31000000 | PESSOAL E ENCARGOS SOCIAIS | 119.791.830,25 |
+| 31900000 | APLICAÇÕES DIRETAS - PESSOAL | 119.791.830,25 |
+| 31900800 | OUTROS BENEFÍCIOS ASSISTENCIAIS | 4.409.932,88 |
+| 31901100 | VENCIMENTOS E VANTAGENS FIXAS | 73.347.803,49 |
+| 31901300 | OBRIGAÇÕES PATRONAIS | 25.396.726,20 |
+| 31901600 | OUTRAS DESPESAS VARIÁVEIS | 15.248.416,65 |
+| 31909400 | INDENIZAÇÕES TRABALHISTAS | 1.388.951,03 |
+| 33000000 | OUTRAS DESPESAS CORRENTES | 351.704.719,96 |
+| 33200000 | TRANSFERÊNCIAS À UNIÃO | - |
+| 33204100 | CONTRIBUIÇÕES À UNIÃO | - |
+| 33300000 | TRANSFERÊNCIAS AOS ESTADOS E AO DF | - |
+| 33304100 | CONTRIBUIÇÕES AOS ESTADOS, DF E ENTIDADES | - |
+| 33400000 | TRANSFERÊNCIAS A MUNICÍPIOS | - |
+| 33404100 | CONTRIBUIÇÕES AOS MUNICÍPIOS E ENTIDADES | - |
+| 33500000 | TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS | 30.483.121,63 |
+| 33504100 | CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS | 30.483.121,63 |
+| 33600000 | TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS COM FINS LUCRATIVOS | - |
+| 33604100 | CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS COM FINS LUCRATIVOS | - |
+| 33900000 | APLICAÇÕES DIRETAS - CORRENTES | 321.221.598,33 |
+| 33900400 | CONTRATAÇÃO POR TEMPO DETERMINADO | 28.000,00 |
+| 33901400 | DIÁRIAS | 17.763.555,33 |
+| 33901800 | AUXÍLIO FINANCEIRO A ESTUDANTES | 33.503.017,17 |
+| 33903000 | MATERIAL DE CONSUMO | 10.937.537,54 |
+| 33903100 | PREMIAÇÕES CULTURAIS, ARTÍSTICAS, CIENTÍFICAS, DESPORTIVAS E OUTROS | 275.105,00 |
+| 33903200 | MATERIAL DE DISTRIBUIÇÃO GRATUITA | 5.043.334,31 |
+| 33903300 | PASSAGENS E DESPESAS COM LOCOMOÇÃO | 24.870.339,57 |
+| 33903500 | SERVIÇOS DE CONSULTORIA | 4.968.056,32 |
+| 33903600 | OUTROS SERVIÇOS DE TERCEIROS - PF | 4.902.429,16 |
+| 33903900 | OUTROS SERVIÇOS DE TERCEIROS - PJ | 215.739.429,15 |
+| 33904700 | OBRIGAÇÕES TRIBUTÁRIAS E CONTRIBUTIVAS | 1.594.196,17 |
+| 33909300 | INDENIZAÇÕES E RESTITUIÇÕES | 1.596.598,61 |
+| 40000000 | DESPESAS DE CAPITAL | 15.170.244,96 |
+| 44000000 | INVESTIMENTOS | 15.170.244,96 |
+| 44500000 | TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVESTIMENTOS | - |
+| 44504100 | CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVESTIMENTOS | - |
+| 44900000 | APLICAÇÕES DIRETAS - INVESTIMENTOS | 15.170.244,96 |
+| 44903900 | OUTROS SERVIÇOS DE TERCEIROS - PJ | 2.620.482,21 |
+| 44905100 | OBRAS E INSTALAÇÕES | - |
+| 44905200 | EQUIPAMENTOS E MATERIAL PERMANENTE | 7.070.866,69 |
+| 44906100 | AQUISIÇÃO DE IMÓVEIS | 5.478.896,06 |
+| 45000000 | INVERSÕES FINANCEIRAS | - |
+| 45500000 | TRANSFERÊNCIAS A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVERSÕES | - |
+| 45504100 | CONTRIBUIÇÕES A INSTITUIÇÕES PRIVADAS SEM FINS LUCRATIVOS - INVERSÕES | - |
+| 45900000 | APLICAÇÕES DIRETAS - INVERSÕES | - |
+| 45906100 | AQUISIÇÃO DE IMÓVEIS | - |
+| 45906200 | AQUISIÇÃO DE BENS PARA REVENDA | - |
+| 45906600 | CONCESSÃO DE EMPRÉSTIMOS E FINACIAMENTOS | - |
+| TOTAL | 486.666.795,17 |  |
 
 RECEITAS
 
@@ -45,7 +95,62 @@ RECEITAS
 
 Unidade: Serviço Nacional de Aprendizagem do Cooperativismo
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>ESPECIFICAÇÃO</p></td><td><p>VALOR</p></td></tr><tr><td><p>10000000</p></td><td><p>RECEITAS CORRENTES</p></td><td><p>457.084.625,40</p></td></tr><tr><td><p>12000000</p></td><td><p>RECEITAS DE CONTRIBUIÇÕES</p></td><td><p>358.329.597,72</p></td></tr><tr><td><p>12100000</p></td><td><p>CONTRIBUIÇÕES SOCIAIS</p></td><td><p>358.329.597,72</p></td></tr><tr><td><p>12104401</p></td><td><p>CONTRIBUIÇÃO SESCOOP</p></td><td><p>358.329.597,72</p></td></tr><tr><td><p>12104402</p></td><td><p>ADICIONAL À CONTRIBUIÇÃO</p></td><td><p>-</p></td></tr><tr><td><p>13000000</p></td><td><p>RECEITAS PATRIMONIAIS</p></td><td><p>31.480.585,83</p></td></tr><tr><td><p>13100000</p></td><td><p>RECEITAS IMOBILIARIAS</p></td><td><p>1.306.561,56</p></td></tr><tr><td><p>13110001</p></td><td><p>ALUGUÉIS</p></td><td><p>1.306.561,56</p></td></tr><tr><td><p>13200000</p></td><td><p>RECEITAS DE VALORES MOBILIARIOS</p></td><td><p>30.174.024,27</p></td></tr><tr><td><p>13210001</p></td><td><p>JUROS DE TITULOS DE RENDA</p></td><td><p>30.174.024,27</p></td></tr><tr><td><p>13900000</p></td><td><p>OUTRAS RECEITAS PATRIMONIAIS</p></td><td><p>-</p></td></tr><tr><td><p>13900001</p></td><td><p>OUTRAS RECEITAS PATRIMONIAIS</p></td><td><p>-</p></td></tr><tr><td><p>16000000</p></td><td><p>RECEITAS DE SERVIÇOS</p></td><td><p>1.602.129,00</p></td></tr><tr><td><p>16001601</p></td><td><p>SERVIÇOS EDUCACIONAIS</p></td><td><p>1.393.388,00</p></td></tr><tr><td><p>16001901</p></td><td><p>SERVIÇOS RECREATIVOS E CULTURAIS</p></td><td><p>-</p></td></tr><tr><td><p>16002001</p></td><td><p>SERVIÇOS DE CONSULTORIA, ASSISTÊNCIA TÉCNICA E ANALISE DE PROJETOS</p></td><td><p>-</p></td></tr><tr><td><p>16002201</p></td><td><p>SERVIÇOS DE ESTUDOS E PESQUISAS</p></td><td><p>-</p></td></tr><tr><td><p>16009901</p></td><td><p>OUTRAS RECEITAS DE SERVIÇOS</p></td><td><p>208.741,00</p></td></tr><tr><td><p>17000000</p></td><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>62.915.657,00</p></td></tr><tr><td><p>17300000</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES</p></td><td><p>62.892.657,00</p></td></tr><tr><td><p>17300001</p></td><td><p>TRANSFERÊNCIAS REGULAMENTARES</p></td><td><p>62.892.657,00</p></td></tr><tr><td><p>17300002</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>-</p></td></tr><tr><td><p>17300003</p></td><td><p>OUTRAS TRANSFERÊNCIAS CORRENTES</p></td><td><p>-</p></td></tr><tr><td><p>17600000</p></td><td><p>TRANSFERÊNCIAS DE CONVÊNIOS</p></td><td><p>23.000,00</p></td></tr><tr><td><p>17610001</p></td><td><p>TRANSFERÊNCIAS DE CONVÊNIOS COM A UNIÃO E ENTIDADES</p></td><td><p>10.000,00</p></td></tr><tr><td><p>17620001</p></td><td><p>TRANSFERÊNCIAS DE CONVÊNIOS DOS ESTADOS, DF E SUAS ENTIDADES</p></td><td><p>-</p></td></tr><tr><td><p>17630001</p></td><td><p>TRANSFERÊNCIAS DE CONVÊNIOS DOS MUNICÍPIOS E SUAS ENTIDADES</p></td><td><p>-</p></td></tr><tr><td><p>17640001</p></td><td><p>TRANSFERÊNCIAS DE CONVÊNIO DE INSTITUIÇÕES PRIVADAS</p></td><td><p>13.000,00</p></td></tr><tr><td><p>19000000</p></td><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p>31.812.473,62</p></td></tr><tr><td><p>19100000</p></td><td><p>MULTAS E JUROS DE MORA</p></td><td><p>1.592.757,88</p></td></tr><tr><td><p>19190001</p></td><td><p>MULTAS E JUROS DE MORA</p></td><td><p>1.592.757,88</p></td></tr><tr><td><p>19200000</p></td><td><p>INDENIZAÇÕES E RESTITUIÇÕES</p></td><td><p>98.367,00</p></td></tr><tr><td><p>19219901</p></td><td><p>OUTRAS INDENIZAÇÕES</p></td><td><p>69.167,00</p></td></tr><tr><td><p>19220001</p></td><td><p>OUTRAS RESTITUIÇÕES</p></td><td><p>29.200,00</p></td></tr><tr><td><p>19900000</p></td><td><p>RECEITAS CORRENTES DIVERSAS</p></td><td><p>30.121.348,74</p></td></tr><tr><td><p>19909901</p></td><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p>1.065.530,97</p></td></tr><tr><td><p>20000000</p></td><td><p>RECEITAS DE CAPITAL</p></td><td><p>226.352,00</p></td></tr><tr><td><p>22000000</p></td><td><p>ALIENAÇÃO DE BENS</p></td><td><p>226.352,00</p></td></tr><tr><td><p>22100000</p></td><td><p>ALIENAÇÃO DE BENS MÓVEIS</p></td><td><p>152.467,00</p></td></tr><tr><td><p>22190001</p></td><td><p>ALIENAÇÃO DE OUTROS BENS MÓVEIS</p></td><td><p>152.467,00</p></td></tr><tr><td><p>22190002</p></td><td><p>ALIENAÇÃO DE OUTROS BENS INTANGÍVEIS</p></td><td><p>-</p></td></tr><tr><td><p>22200000</p></td><td><p>ALIENAÇÃO DE BENS IMÓVEIS</p></td><td><p>73.885,00</p></td></tr><tr><td><p>22290001</p></td><td><p>ALIENAÇÃO DE OUTROS BENS IMÓVEIS</p></td><td><p>73.885,00</p></td></tr><tr><td><p>24000000</p></td><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>-</p></td></tr><tr><td><p>24300000</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>-</p></td></tr><tr><td><p>24300001</p></td><td><p>TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>-</p></td></tr><tr><td><p>24700000</p></td><td><p>TRANSFERÊNCIAS DE CONVÊNIOS</p></td><td><p>-</p></td></tr><tr><td><p>24740001</p></td><td><p>TRANSFERÊNCIAS DE CONVÊNIOS DE INSTITUIÇÕES PRIVADAS</p></td><td><p>-</p></td></tr><tr><td><p>25000000</p></td><td><p>OUTRAS RECEITAS DE CAPITAL</p></td><td><p>-</p></td></tr><tr><td><p>25900000</p></td><td><p>OUTRAS RECEITAS DE CAPITAL</p></td><td><p>-</p></td></tr><tr><td><p>25900001</p></td><td><p>OUTRAS RECEITAS DE CAPITAL</p></td><td><p>-</p></td></tr><tr><td><p>SUB-TOTAL</p></td><td><p>457.310.977,40</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES</p></td><td><p>29.355.817,77</p></td></tr><tr><td><p>TOTAL</p></td><td><p>486.666.795,17</p></td></tr></table>
+| CÓDIGO | ESPECIFICAÇÃO | VALOR |
+| --- | --- | --- |
+| 10000000 | RECEITAS CORRENTES | 457.084.625,40 |
+| 12000000 | RECEITAS DE CONTRIBUIÇÕES | 358.329.597,72 |
+| 12100000 | CONTRIBUIÇÕES SOCIAIS | 358.329.597,72 |
+| 12104401 | CONTRIBUIÇÃO SESCOOP | 358.329.597,72 |
+| 12104402 | ADICIONAL À CONTRIBUIÇÃO | - |
+| 13000000 | RECEITAS PATRIMONIAIS | 31.480.585,83 |
+| 13100000 | RECEITAS IMOBILIARIAS | 1.306.561,56 |
+| 13110001 | ALUGUÉIS | 1.306.561,56 |
+| 13200000 | RECEITAS DE VALORES MOBILIARIOS | 30.174.024,27 |
+| 13210001 | JUROS DE TITULOS DE RENDA | 30.174.024,27 |
+| 13900000 | OUTRAS RECEITAS PATRIMONIAIS | - |
+| 13900001 | OUTRAS RECEITAS PATRIMONIAIS | - |
+| 16000000 | RECEITAS DE SERVIÇOS | 1.602.129,00 |
+| 16001601 | SERVIÇOS EDUCACIONAIS | 1.393.388,00 |
+| 16001901 | SERVIÇOS RECREATIVOS E CULTURAIS | - |
+| 16002001 | SERVIÇOS DE CONSULTORIA, ASSISTÊNCIA TÉCNICA E ANALISE DE PROJETOS | - |
+| 16002201 | SERVIÇOS DE ESTUDOS E PESQUISAS | - |
+| 16009901 | OUTRAS RECEITAS DE SERVIÇOS | 208.741,00 |
+| 17000000 | TRANSFERÊNCIAS CORRENTES | 62.915.657,00 |
+| 17300000 | TRANSFERÊNCIAS DE INSTITUIÇÕES | 62.892.657,00 |
+| 17300001 | TRANSFERÊNCIAS REGULAMENTARES | 62.892.657,00 |
+| 17300002 | TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS | - |
+| 17300003 | OUTRAS TRANSFERÊNCIAS CORRENTES | - |
+| 17600000 | TRANSFERÊNCIAS DE CONVÊNIOS | 23.000,00 |
+| 17610001 | TRANSFERÊNCIAS DE CONVÊNIOS COM A UNIÃO E ENTIDADES | 10.000,00 |
+| 17620001 | TRANSFERÊNCIAS DE CONVÊNIOS DOS ESTADOS, DF E SUAS ENTIDADES | - |
+| 17630001 | TRANSFERÊNCIAS DE CONVÊNIOS DOS MUNICÍPIOS E SUAS ENTIDADES | - |
+| 17640001 | TRANSFERÊNCIAS DE CONVÊNIO DE INSTITUIÇÕES PRIVADAS | 13.000,00 |
+| 19000000 | OUTRAS RECEITAS CORRENTES | 31.812.473,62 |
+| 19100000 | MULTAS E JUROS DE MORA | 1.592.757,88 |
+| 19190001 | MULTAS E JUROS DE MORA | 1.592.757,88 |
+| 19200000 | INDENIZAÇÕES E RESTITUIÇÕES | 98.367,00 |
+| 19219901 | OUTRAS INDENIZAÇÕES | 69.167,00 |
+| 19220001 | OUTRAS RESTITUIÇÕES | 29.200,00 |
+| 19900000 | RECEITAS CORRENTES DIVERSAS | 30.121.348,74 |
+| 19909901 | OUTRAS RECEITAS CORRENTES | 1.065.530,97 |
+| 20000000 | RECEITAS DE CAPITAL | 226.352,00 |
+| 22000000 | ALIENAÇÃO DE BENS | 226.352,00 |
+| 22100000 | ALIENAÇÃO DE BENS MÓVEIS | 152.467,00 |
+| 22190001 | ALIENAÇÃO DE OUTROS BENS MÓVEIS | 152.467,00 |
+| 22190002 | ALIENAÇÃO DE OUTROS BENS INTANGÍVEIS | - |
+| 22200000 | ALIENAÇÃO DE BENS IMÓVEIS | 73.885,00 |
+| 22290001 | ALIENAÇÃO DE OUTROS BENS IMÓVEIS | 73.885,00 |
+| 24000000 | TRANSFERÊNCIAS DE CAPITAL | - |
+| 24300000 | TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS | - |
+| 24300001 | TRANSFERÊNCIAS DE INSTITUIÇÕES PRIVADAS | - |
+| 24700000 | TRANSFERÊNCIAS DE CONVÊNIOS | - |
+| 24740001 | TRANSFERÊNCIAS DE CONVÊNIOS DE INSTITUIÇÕES PRIVADAS | - |
+| 25000000 | OUTRAS RECEITAS DE CAPITAL | - |
+| 25900000 | OUTRAS RECEITAS DE CAPITAL | - |
+| 25900001 | OUTRAS RECEITAS DE CAPITAL | - |
+| SUB-TOTAL | 457.310.977,40 |  |
+|  | RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES | 29.355.817,77 |
+| TOTAL | 486.666.795,17 |  |
 
 ## ANEXO II — DETALHAMENTO DA DESPESA ORÇAMENTÁRIA
 
@@ -55,7 +160,11 @@ Objetivo: Apoio à Gestão do Sistema
 
 Indicador: Metas de Desempenho
 
-<table><tr></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td></td></tr><tr><td><p>11</p></td><td><p>122</p></td><td><p>5406 GESTÃO INTERNA</p></td><td><p>Valor alocado na gestão do sistema em relação ao total do orçamento</p></td><td><p>34,93%</p></td><td><p>169.977.793,04</p></td></tr><tr><td><p>TOTAL DO PROGRAMA</p></td><td><p>169.977.793,04</p></td></tr></table>
+| Função | Subfunção | Ação | Meta de Desempenho | Valor |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Produto (Unidade) | Meta |  |
+| 11 | 122 | 5406 GESTÃO INTERNA | Valor alocado na gestão do sistema em relação ao total do orçamento | 34,93% | 169.977.793,04 |
+| TOTAL DO PROGRAMA | 169.977.793,04 |  |  |  |  |
 
 Programa: 5200 - PROFISSIONALIZAÇÃO E SUSTENTABILIDADE
 
@@ -63,7 +172,11 @@ Objetivo: Executar os Objetivos Estratégicos Finalísticos do Sistema
 
 Indicador: Metas de Desempenho
 
-<table><tr></tr><tr><td><p>Função</p></td><td><p>Subfunção</p></td><td><p>Ação</p></td><td><p>Meta de Desempenho</p></td><td><p>Valor</p></td></tr><tr><td></td><td></td><td></td><td><p>Produto (Unidade)</p></td><td><p>Meta</p></td><td></td></tr><tr><td><p>11</p></td><td><p>333</p></td><td><p>5205 FORMAÇÃO, PROMOÇÃO E MONITORAMENTO</p></td><td><p>Valor alocado nas atividades finalísticas em relação ao total do orçamento</p></td><td><p>65,07%</p></td><td><p>316.689.002,13</p></td></tr><tr><td><p>TOTAL DO PROGRAMA</p></td><td><p>316.689.002,13</p></td></tr></table>
+| Função | Subfunção | Ação | Meta de Desempenho | Valor |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  | Produto (Unidade) | Meta |  |
+| 11 | 333 | 5205 FORMAÇÃO, PROMOÇÃO E MONITORAMENTO | Valor alocado nas atividades finalísticas em relação ao total do orçamento | 65,07% | 316.689.002,13 |
+| TOTAL DO PROGRAMA | 316.689.002,13 |  |  |  |  |
 
 ## ANEXO III — DETALHAMENTO DAS AÇÕES
 
@@ -71,11 +184,22 @@ Indicador: Metas de Desempenho
 
 Unidade: Serviço Nacional de Aprendizagem do Cooperativismo
 
-<table><tr></tr><tr><td><p>Funcional</p></td><td><p>Programática</p></td><td><p>Programa/Ação/Produto</p></td><td><p>Valor</p></td><td><p>Grupo de Despesa</p></td><td><p>Detalhamento do Valor</p></td></tr><tr><td><p>11 - TRABALHO</p></td><td><p>122.5400</p></td><td><p>APOIO À GESTÃO</p></td><td><p>169.977.793,04</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>73.500.356,90</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>82.696.843,63</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>INVESTIMENTOS</p></td><td><p>13.780.592,51</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>333.5200</p></td><td><p>PROFISSIONALIZAÇÃO E SUSTENTABILIDADE</p></td><td><p>316.689.002,13</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>46.291.473,35</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>OUTRAS DESPESAS CORRENTES</p></td><td><p>269.007.876,33</p></td></tr><tr><td></td><td></td><td></td><td></td><td><p>INVESTIMENTOS</p></td><td><p>1.389.652,45</p></td></tr></table>
+| Funcional | Programática | Programa/Ação/Produto | Valor | Grupo de Despesa | Detalhamento do Valor |
+| --- | --- | --- | --- | --- | --- |
+| 11 - TRABALHO | 122.5400 | APOIO À GESTÃO | 169.977.793,04 |  |  |
+|  |  |  |  | PESSOAL E ENCARGOS SOCIAIS | 73.500.356,90 |
+|  |  |  |  | OUTRAS DESPESAS CORRENTES | 82.696.843,63 |
+|  |  |  |  | INVESTIMENTOS | 13.780.592,51 |
+|  | 333.5200 | PROFISSIONALIZAÇÃO E SUSTENTABILIDADE | 316.689.002,13 |  |  |
+|  |  |  |  | PESSOAL E ENCARGOS SOCIAIS | 46.291.473,35 |
+|  |  |  |  | OUTRAS DESPESAS CORRENTES | 269.007.876,33 |
+|  |  |  |  | INVESTIMENTOS | 1.389.652,45 |
 
 TOTAL POR GRUPO DE DESPESA
 
-<table><tr></tr><tr><td><p>Total</p></td><td><p>Pessoal e Encargos Sociais</p></td><td><p>Outras Despesas Correntes</p></td><td><p>Investimentos</p></td></tr><tr><td><p>486.666.795,17</p></td><td><p>119.791.830,25</p></td><td><p>351.704.719,96</p></td><td><p>15.170.244,96</p></td></tr></table>
+| Total | Pessoal e Encargos Sociais | Outras Despesas Correntes | Investimentos |
+| --- | --- | --- | --- |
+| 486.666.795,17 | 119.791.830,25 | 351.704.719,96 | 15.170.244,96 |
 
 ## ANEXO IV — DEMONSTRATIVO DA RECEITA E DA DESPESA SEGUNDO AS CATEGORIAS ECONÔMICAS
 
@@ -83,4 +207,21 @@ TOTAL POR GRUPO DE DESPESA
 
 Unidade: Serviço Nacional de Aprendizagem do Cooperativismo
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>DESPESAS</p></td></tr><tr><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td><td><p>Especificação</p></td><td><p>Parcial</p></td><td><p>Total</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITAS CORRENTES</p></td><td><p></p></td><td><p>457.084.625,40</p></td><td><p>DESPESAS CORRENTES</p></td><td><p></p></td><td><p>471.496.550,21</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITA DE CONTRIBUIÇÕES</p></td><td><p>358.329.597,72</p></td><td></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>119.791.830,25</p></td><td></td></tr><tr><td><p>RECEITAS PATRIMONIAIS</p></td><td><p>31.480.585,83</p></td><td></td><td><p>OUTRAS DESP. CORRENTES</p></td><td><p>351.704.719,96</p></td><td></td></tr><tr><td><p>RECEITAS DE SERVIÇOS</p></td><td><p>1.602.129,00</p></td><td></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>TRANSFERÊNCIAS CORRENTES</p></td><td><p>62.915.657,00</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>OUTRAS RECEITAS CORRENTES</p></td><td><p>2.756.655,85</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>457.084.625,40</p></td><td><p>TOTAL</p></td><td><p></p></td><td><p>471.496.550,21</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECEITA DE CAPITAL</p></td><td><p></p></td><td><p>226.352,00</p></td><td><p>DESPESAS DE CAPITAL</p></td><td><p></p></td><td><p>15.170.244,96</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>ALIENAÇÃO DE BENS</p></td><td><p>226.352,00</p></td><td></td><td><p>INVESTIMENTOS</p></td><td><p>15.170.244,96</p></td><td></td></tr><tr><td><p>TRANSFERÊNCIAS DE CAPITAL</p></td><td><p>-</p></td><td></td><td><p></p></td><td><p></p></td><td></td></tr><tr><td><p>OUTRAS RECEITAS DE CAPITAL</p></td><td><p>-</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p></p></td><td><p></p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>226.352,00</p></td><td><p>TOTAL</p></td><td><p></p></td><td><p>15.170.244,96</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>SUB-TOTAL</p></td><td><p>457.310.977,40</p></td><td><p>SUB-TOTAL</p></td><td><p>486.666.795,17</p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES</p></td><td><p>29.355.817,77</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>486.666.795,17</p></td><td><p>TOTAL GERAL</p></td><td><p>486.666.795,17</p></td></tr></table>
+| RECEITAS | DESPESAS |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Especificação | Parcial | Total | Especificação | Parcial | Total |
+| RECEITAS CORRENTES |  | 457.084.625,40 | DESPESAS CORRENTES |  | 471.496.550,21 |
+| RECEITA DE CONTRIBUIÇÕES | 358.329.597,72 |  | PESSOAL E ENCARGOS SOCIAIS | 119.791.830,25 |  |
+| RECEITAS PATRIMONIAIS | 31.480.585,83 |  | OUTRAS DESP. CORRENTES | 351.704.719,96 |  |
+| RECEITAS DE SERVIÇOS | 1.602.129,00 |  |  |  |  |
+| TRANSFERÊNCIAS CORRENTES | 62.915.657,00 |  |  |  |  |
+| OUTRAS RECEITAS CORRENTES | 2.756.655,85 |  |  |  |  |
+| TOTAL |  | 457.084.625,40 | TOTAL |  | 471.496.550,21 |
+| RECEITA DE CAPITAL |  | 226.352,00 | DESPESAS DE CAPITAL |  | 15.170.244,96 |
+| ALIENAÇÃO DE BENS | 226.352,00 |  | INVESTIMENTOS | 15.170.244,96 |  |
+| TRANSFERÊNCIAS DE CAPITAL | - |  |  |  |  |
+| OUTRAS RECEITAS DE CAPITAL | - |  |  |  |  |
+| TOTAL |  | 226.352,00 | TOTAL |  | 15.170.244,96 |
+| SUB-TOTAL | 457.310.977,40 | SUB-TOTAL | 486.666.795,17 |  |  |
+| RECURSOS ARRECADADOS EM EXERCÍCIOS ANTERIORES | 29.355.817,77 |  |  |  |  |
+| TOTAL GERAL | 486.666.795,17 | TOTAL GERAL | 486.666.795,17 |  |  |

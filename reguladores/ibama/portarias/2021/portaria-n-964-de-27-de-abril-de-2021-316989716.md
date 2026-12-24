@@ -115,7 +115,9 @@ P4: Número de animais destinados pelo CETAS x 100
 
 Número de animais recebidos pelo CETAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74 %</p></td>      <td rowspan="1" colspan="1"><p>75 %</p></td>      <td rowspan="1" colspan="1"><p>76 %</p></td>      <td rowspan="1" colspan="1"><p>77 %</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 74 % | 75 % | 76 % | 77 % |
 
 INDICADOR 2 - RASTREABILIDADE DA MADEIRA NACIONAL
 
@@ -141,7 +143,9 @@ P3: Quantidade de municípios com acessos ao SINAFLOR concedidos x 100
 
 Total de municípios que solicitaram adesão ao SINAFLOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5 %</p></td>      <td rowspan="1" colspan="1"><p>25 %</p></td>      <td rowspan="1" colspan="1"><p>45 %</p></td>      <td rowspan="1" colspan="1"><p>60 %</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 5 % | 25 % | 45 % | 60 % |
 
 INDICADOR 3 - CONTROLE DA EMISSÃO DE POLUENTES
 
@@ -167,7 +171,9 @@ P3: Número de acidentes com ações de controle ambiental x 100
 
 Número de acidentes ocorridos em empreendimentos licenciados pelo Ibama com vazamento de produtos perigosos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40 %</p></td>      <td rowspan="1" colspan="1"><p>60 %</p></td>      <td rowspan="1" colspan="1"><p>70 %</p></td>      <td rowspan="1" colspan="1"><p>80 %</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 40 % | 60 % | 70 % | 80 % |
 
 INDICADOR 5 - MODERNIZAÇÃO DOS INSTRUMENTOS DO LICENCIAMENTO E DA QUALIDADE AMBIENTAL
 
@@ -189,7 +195,9 @@ P2: Solicitações analisadas em sistema próprio do LAF x 100
 
 Total de solicitações analisadas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15 %</p></td>      <td rowspan="1" colspan="1"><p>35 %</p></td>      <td rowspan="1" colspan="1"><p>50 %</p></td>      <td rowspan="1" colspan="1"><p>63 %</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 15 % | 35 % | 50 % | 63 % |
 
 INDICADOR 6 - TRANSFORMAGOV (PERSPECTIVA DE EFICIÊNCIA ADMINISTRATIVA)
 
@@ -225,7 +233,9 @@ P5: Etapas da implementação de organização e tratamento do acervo documental
 
 Total de etapas para a implementação de organização e tratamento do acervo documental do Ibama nas Supes e UT
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18 %</p></td>      <td rowspan="1" colspan="1"><p>48 %</p></td>      <td rowspan="1" colspan="1"><p>66 %</p></td>      <td rowspan="1" colspan="1"><p>80 %</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 18 % | 48 % | 66 % | 80 % |
 
 Para a fórmula de cálculo, considera-se que, em 2020, pelo menos 3 Unidades já devem ter implementado o Taxigov; em 2021, pelo menos 11 Unidades deverão implementar o Taxigov; em 2022, pelo menos 17 Unidades deverão implementar o Taxigov; e em 2023, as 27 Unidades deverão contar com o Taxigov implementado.
 
@@ -253,4 +263,6 @@ P3: 100 - (Número de processos extintos pela prescrição no período corrente 
 
 Média de processos extintos pela prescrição nos últimos três anos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META 2020</p></td>      <td rowspan="1" colspan="1"><p>META 2021</p></td>      <td rowspan="1" colspan="1"><p>META 2022</p></td>      <td rowspan="1" colspan="1"><p>META 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10 %</p></td>      <td rowspan="1" colspan="1"><p>25 %</p></td>      <td rowspan="1" colspan="1"><p>50 %</p></td>      <td rowspan="1" colspan="1"><p>80 %</p></td>     </tr>    </tbody>   </table>
+| META 2020 | META 2021 | META 2022 | META 2023 |
+| --- | --- | --- | --- |
+| 10 % | 25 % | 50 % | 80 % |

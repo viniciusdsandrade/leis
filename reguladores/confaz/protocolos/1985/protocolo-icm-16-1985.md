@@ -224,7 +224,12 @@ Redação original, efeitos até 31.07.13.
 
 I – com relação ao § 1º:
 
-<table><tbody><tr><td rowspan="2"> <p> </p> </td> <td colspan="3"> <p>Alíquota interna na unidade federada de destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>19%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>45,66%</p> </td> <td> <p>47,44%</p> </td> <td> <p>49,26%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>37,83%</p> </td> <td> <p>39,51%</p> </td> <td> <p>41,23%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>45,66%</td><td>47,44%</td><td>49,26%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>37,83%</td><td>39,51%</td><td>41,23%</td></tr>
+</table>
 
 II – nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 
@@ -374,13 +379,23 @@ Nova redação dada ao Anexo Único pelo Prot. ICMS 5/09, efeitos a partir de 01
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>ESPECIFICAÇÃO</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>aparelhos de barbear</p> </td> <td> <p>8212.10.20</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>lâminas de barbear</p> </td> <td> <p>8212.20.10</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>isqueiros de bolso, a gás, não recarregáveis</p> </td> <td> <p>9613.10.00</p> </td> </tr></tbody></table>
+| ITEM | ESPECIFICAÇÃO | CÓDIGO NCM/SH |
+| --- | --- | --- |
+| I | aparelhos de barbear | 8212.10.20 |
+| II | lâminas de barbear | 8212.20.10 |
+| III | isqueiros de bolso, a gás, não recarregáveis | 9613.10.00 |
 
 Redação anterior dada ao Anexo pelo Prot. ICMS 14/00, efeitos de 01.08.00 a 31.05.09.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td></td> <td> <p>ESPECIFICAÇÃO</p> </td> <td> <p>CÓDIGO NBM/SH</p> </td> </tr><tr><td> <p>I</p> </td> <td> <p>navalhas e aparelhos de barbear</p> <p>- aparelhos</p> </td> <td> <p>8212.10.20</p> </td> </tr><tr><td rowspan="2"> <p>II</p> </td> <td rowspan="2"> <p>lâminas de barbear de segurança, incluídos os esboços em tiras</p> <p>- lâminas</p> </td> <td></td> </tr><tr><td> <p>8212.20.10</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>isqueiros de bolso, a gás, não recarregáveis</p> </td> <td> <p>9613.10.00</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td>ESPECIFICAÇÃO</td><td>CÓDIGO NBM/SH</td></tr>
+<tr><td>I</td><td>navalhas e aparelhos de barbear<br>- aparelhos</td><td>8212.10.20</td></tr>
+<tr><td rowspan="2">II</td><td rowspan="2">lâminas de barbear de segurança, incluídos os esboços em tiras<br>- lâminas</td><td></td></tr>
+<tr><td>8212.20.10</td></tr>
+<tr><td>III</td><td>isqueiros de bolso, a gás, não recarregáveis</td><td>9613.10.00</td></tr>
+</table>
 
 Redação original, efeitos até 25.03.98.
 

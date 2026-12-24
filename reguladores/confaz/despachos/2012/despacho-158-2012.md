@@ -25,6 +25,9 @@ baixado_em: 2026-11-28
 
 Nº 158 - O SecretárioExecutivo do Conselho Nacional de Política Fazendária- CONFAZ , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento aodisposto na cláusula décima sétima do Convênio ICMS 09/09 , de 03de abril de 2009, torna público que estão habilitados a exercer a atividade dedistribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) osseguintes estabelecimentos:
 
-<table><tr><td>    <p>           <strong>       DENOMINAÇÃO       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       CNPJ       </strong></p><p></p>                  </td>   <td>    <p>           <strong>       ENDEREÇO       </strong></p><p></p>                  </td>  </tr><tr><td>    <p>           RESTEQ RESOLVE TECNOLOGIA E EQUIPAMENTOS LTDA      </p><p></p>            </td>   <td>    <p>           13.917.412/0001-32      </p><p></p>            </td>   <td>    <p>           Av. Marques de Itu, 408 – CJ55      </p><p></p>             <p>           Vila Buarque      </p><p></p>             <p>           São Paulo-SP      </p><p></p>             <p>           CEP: 01.223-000      </p><p></p>            </td>  </tr><tr><td>    <p>           MARCO TÚLIO MEIRELES GONTIJO 92058515153      </p><p></p>            </td>   <td>    <p>           13.712.731/0001-01      </p><p></p>            </td>   <td>    <p>           Rua S-5, nº 700, Qd. 18, Lt. 06-09, Apt. 402 – Setor Bela  Vista      </p><p></p>             <p>           Goiânia-GO      </p><p></p>             <p>           CEP: 74.823-460                </p><p></p>            </td>  </tr></table>
+| **DENOMINAÇÃO** | **CNPJ** | **ENDEREÇO** |
+| --- | --- | --- |
+| RESTEQ RESOLVE TECNOLOGIA E EQUIPAMENTOS LTDA | 13.917.412/0001-32 | Av. Marques de Itu, 408 – CJ55<br>Vila Buarque<br>São Paulo-SP<br>CEP: 01.223-000 |
+| MARCO TÚLIO MEIRELES GONTIJO 92058515153 | 13.712.731/0001-01 | Rua S-5, nº 700, Qd. 18, Lt. 06-09, Apt. 402 – Setor Bela Vista<br>Goiânia-GO<br>CEP: 74.823-460 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

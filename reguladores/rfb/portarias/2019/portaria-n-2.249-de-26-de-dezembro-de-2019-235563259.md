@@ -49,4 +49,8 @@ JOSÉ BARROSO TOSTES NETO
 
 UNIDADES DA SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL COM ATIVIDADES SUSPENSAS A PARTIR DE 1 DE JANEIRO DE 2020
 
-<table><tr></tr><tr><td></td><td><p>Região Fiscal</p></td><td><p>Unidade</p></td><td><p>Sigla</p></td><td><p>UF</p></td></tr><tr><td><p>1</p></td><td><p>3ª</p></td><td><p>ARF - Acaraú</p></td><td><p>ARF/ACA</p></td><td><p>CE</p></td></tr><tr><td><p>2</p></td><td><p>3ª</p></td><td><p>Posto - Tianguá</p></td><td><p>POSTO/TGA</p></td><td><p>CE</p></td></tr><tr><td><p>3</p></td><td><p>3ª</p></td><td><p>Posto - Aracati</p></td><td><p>POSTO/ATI</p></td><td><p>CE</p></td></tr></table>
+|  | Região Fiscal | Unidade | Sigla | UF |
+| --- | --- | --- | --- | --- |
+| 1 | 3ª | ARF - Acaraú | ARF/ACA | CE |
+| 2 | 3ª | Posto - Tianguá | POSTO/TGA | CE |
+| 3 | 3ª | Posto - Aracati | POSTO/ATI | CE |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57308/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57308/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57308"
-sha256_texto: "d1c7e7f1868b549d0c308a38001405d7d9e1d0c729bdcc417998c9a4f8d4fd28"
+sha256_texto: "04d7071258ae5f50457b7766d756e0303f473eca9a56ee4cc860f32ca3399c6c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 180, de 14 de outubro de 2014
@@ -45,12 +45,41 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>CNPJ:  			02.979.014/0001-24 (VINHO BOM DE TAÇA  			LTDA - ME) (PJ04)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>02.979.014/0001-24</p>  		</td>  		<td>  			<p>BOM  			DE TAÇA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 02.979.014/0001-24 (VINHO BOM DE TAÇA LTDA - ME) (PJ04)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>02.979.014/0001-24</td><td>BOM DE TAÇA</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>E</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>CNPJ:  			07.809.855/0001-07 (VINÍCOLA  			SANTA AUGUSTA LTDA - ME) (PJ16)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.809.855/0001-07</p>  		</td>  		<td>  			<p>CATTACINI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.10.90</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 07.809.855/0001-07 (VINÍCOLA SANTA AUGUSTA LTDA - ME) (PJ16)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>07.809.855/0001-07</td><td>CATTACINI</td><td>De 671ml até 1000ml</td><td>2204.10.90</td><td>O</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>CNPJ:  			12.678.989/0001-76 (VINHOS DUELO LTDA)  			(PJ64)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			MENTA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			GROSELHA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			LIMÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			MARACUJÁ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			TANGERINA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			PESSEGO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			MORANGO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.678.989/0001-76</p>  		</td>  		<td>  			<p>DUELO  			MAÇÃ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>E</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 12.678.989/0001-76 (VINHOS DUELO LTDA) (PJ64)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO MENTA</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO GROSELHA</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO LIMÃO</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO MARACUJÁ</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO TANGERINA</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO PESSEGO</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO MORANGO</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+<tr><td>12.678.989/0001-76</td><td>DUELO MAÇÃ</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>E</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>CNPJ:  			82.875.212/0001-87 (VINÍCOLA  			FARINA LTDA - ME) (PJ36)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>82.875.212/0001-87</p>  		</td>  		<td>  			<p>DEL  			TUNNEL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 82.875.212/0001-87 (VINÍCOLA FARINA LTDA - ME) (PJ36)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>82.875.212/0001-87</td><td>DEL TUNNEL</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>J</td></tr>
+</table>
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>CNPJ:  			86.552.676/0001-03 (VINHOS RANDON LTDA)  			(PJ54)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>86.552.676/0001-03</p>  		</td>  		<td>  			<p>CANTINHO  			DO VALE COQUETEL COMPOSTO</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>86.552.676/0001-03</p>  		</td>  		<td>  			<p>CANTINHO  			DO VALE COQUETEL COMPOSTO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>86.552.676/0001-03</p>  		</td>  		<td>  			<p>CANTINHO  			DO VALE COQUETEL COMPOSTO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 86.552.676/0001-03 (VINHOS RANDON LTDA) (PJ54)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>86.552.676/0001-03</td><td>CANTINHO DO VALE COQUETEL COMPOSTO</td><td>Acima de 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>86.552.676/0001-03</td><td>CANTINHO DO VALE COQUETEL COMPOSTO</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>86.552.676/0001-03</td><td>CANTINHO DO VALE COQUETEL COMPOSTO</td><td>De 376ml até 670ml</td><td>2206.00.90</td><td>C</td></tr>
+</table>

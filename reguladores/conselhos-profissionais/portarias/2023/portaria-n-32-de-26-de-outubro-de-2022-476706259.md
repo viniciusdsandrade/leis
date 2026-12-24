@@ -27,7 +27,14 @@ considerando, o disposto no art. 4º Resolução 356, de 29.09.2015, resolve:
 
 **Art. 1°** - Estabelecer novos valores para os serviços de defensoria dativa pelo CRMV-MG, nos seguintes valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Locais</p></td>      <td rowspan="1" colspan="1"><p>Valor em R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Apresentação de Defesa.</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Comparecimento nas Audiências de Instrução¹.</p></td>      <td rowspan="1" colspan="1"><p>250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Apresentação de Alegações Finais.</p></td>      <td rowspan="1" colspan="1"><p>200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV Comparecimento a Sessão de Julgamento¹</p></td>      <td rowspan="1" colspan="1"><p>300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Apresentação de Recurso ou de Contrarrazões</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - Comparecimento a Sessão de Julgamento no CFMV¹</p></td>      <td rowspan="1" colspan="1"><p>250,00</p></td>     </tr>    </tbody>   </table>
+| Locais | Valor em R$ |
+| --- | --- |
+| I - Apresentação de Defesa. | 600,00 |
+| II - Comparecimento nas Audiências de Instrução¹. | 250,00 |
+| III - Apresentação de Alegações Finais. | 200,00 |
+| IV Comparecimento a Sessão de Julgamento¹ | 300,00 |
+| V - Apresentação de Recurso ou de Contrarrazões | 600,00 |
+| VI - Comparecimento a Sessão de Julgamento no CFMV¹ | 250,00 |
 
 Observação: ¹O pagamento se dá caso ocorra o comparecimento em todas as Audiências de mesmo objetivo e do mesmo Processo.
 

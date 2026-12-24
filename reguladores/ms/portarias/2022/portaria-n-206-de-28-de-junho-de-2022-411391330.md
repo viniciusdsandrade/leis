@@ -43,7 +43,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 DF 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Vinícius Burnett Aboud Souza da Eira, hematologista, CRM 23144 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 DF 06
+
+III - membro: Vinícius Burnett Aboud Souza da Eira, hematologista, CRM 23144 - DF.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 15, da Portaria SAS/MS nº 1.691, de 24 de outubro de 2018, publicada no Diário Oficial da União nº 212, de 05 de novembro de 2018, seção 1, página 69, o membro a seguir:
 
@@ -51,7 +53,9 @@ PULMÃO: 24.10
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 06 RS 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVI - membro: Frances Kopplin Crespo, pneumologista, CRM 40749 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 06 RS 08
+
+XXVI - membro: Frances Kopplin Crespo, pneumologista, CRM 40749 - RS.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 4º, da Portaria SAES/MS nº 950, de 29 de setembro de 2020, publicada no Diário Oficial da União nº 192, de 06 de outubro de 2020, seção 1, página 51, o membro a seguir:
 
@@ -59,7 +63,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 12 PR 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Laércio Marcos Siolari Turcato, ortopedista e traumatologista, CRM 33072 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 12 PR 03
+
+III - membro: Laércio Marcos Siolari Turcato, ortopedista e traumatologista, CRM 33072 - PR.
 
 **Art. 4º** Ficam incluídos na equipe de transplante habilitada pelo art. 7º, da Portaria SAES/MS nº 183, de 28 de fevereiro de 2020, publicada no Diário Oficial da União nº 44, de 05 de março de 2020, seção 1, página 132, os membros a seguir:
 
@@ -67,7 +73,11 @@ PÂNCREAS: 24.04
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 03 PR 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 32 03 PR 07
+
+XIV - membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104 - PR;
+
+XV - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.
 
 **Art. 5º** Ficam incluídos na equipe de transplante habilitada pelo art. 2º, da Portaria SAES/MS nº 03, de 05 de janeiro de 2021, publicada no Diário Oficial da União nº 5, de 08 de janeiro de 2021, seção 1, página 63, os membros a seguir:
 
@@ -75,7 +85,11 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 03 PR 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 03 PR 09
+
+XVII - membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104 - PR;
+
+XVIII - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.
 
 **Art. 6º** Ficam incluídos na equipe de transplante habilitada pelo art. 5º, da Portaria SAES/MS nº 430, de 14 de abril de 2021, publicada no Diário Oficial da União nº 72, de 19 de abril de 2021, seção 1, página 63, os membros a seguir:
 
@@ -83,7 +97,11 @@ RIM/PÂNCREAS: 24.05
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 00 PR 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 00 PR 08
+
+XIX - membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104 - PR;
+
+XX - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.
 
 **Art. 7º** Ficam incluídos na equipe de transplante habilitada pelo art. 2º, da Portaria SAES/MS nº 325, de 26 de março de 2021, publicada no Diário Oficial da União nº 66, de 09 de abril de 2021, seção 1, página 183, os membros a seguir:
 
@@ -91,7 +109,11 @@ FÍGADO: 24.09
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 09 PR 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI- membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104-PR.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 09 PR 05
+
+XVI- membro: Eduardo Bastos Alexandre, cirurgião geral, CRM 34104-PR.
+
+XVII - membro: Paolla Hampel Pires, cirurgiã geral, CRM 41264-PR.
 
 **Art. 8º** Esta Portaria entra em vigor na data de sua publicação.
 

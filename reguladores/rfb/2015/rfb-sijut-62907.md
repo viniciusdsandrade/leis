@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62907/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62907/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62907"
-sha256_texto: "c32d5ecbecb270a8c441a1b94bab9b834cba8e982b846471297270db5aa0c287"
+sha256_texto: "0e73f8d53a8fd1631a6ecde2d9f3f3ec27c9325ebdf9ed971dbc296c057ecbe2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CGD nº 4, de 2 de abril de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que lhe confere 
 
 **Art. 1º** Fica excluído do Cadastro Nacional de Pessoa Física (CPF) a pessoa Física, a seguir identificada, em virtude de ter incorrido em hipótese de exclusão de ofício, em decorrência de Determinação Judicial Processo nº 0015348-80.2013.815.0011 da 2º Vara Criminal da Comarca de Campina Grande/PB, conforme Sentença datada de 02 de junho de 2014 pela Meritíssima Juíza de Direito Ana Christina Soares Penazzi Coelho, por utilização de Documento Falso enquadrando-se dessa forma no que prevê o art.304 do código Penal.
 
-<table>  	<col>  	<tr>  		<td>  			<p><strong>Nome  			: JONAS CORDEIRO DOS SANTOS</strong></p>  		</td>  	</tr>  	<tr>  		<td>  			<p><strong>CPF:  			700.528.464-07</strong></p>  		</td>  	</tr>  </table>
+**Nome : JONAS CORDEIRO DOS SANTOS**
+
+**CPF: 700.528.464-07**
 
 **Art. 2º** Os efeitos da exclusão dar-se-ão a partir do dia 2º de junho de 2014.
 

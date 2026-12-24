@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1896/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1896/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1896"
-sha256_texto: "a237e4c363c8b55e57865020895221d5dfb57adefacb0a4db5a4ada1c50366a6"
+sha256_texto: "3a4f5d4dc58d2ccca36eb7063b1a833619edf90b55b6938e82ade137b2ca86a9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 45, de 11 de maio de 1998
@@ -27,6 +27,6 @@ Declara que os produtos relacionados neste Ato Declaratório, para efeito de cá
 
 CGC MARCA COMERCIAL CÓDIGO TIPI/NCM CAPACIDADE LETRA 01.731.172/0001-06 Capricho 2205.10.00 600ml B 01.731.172/0001-06 Capricho 2208.90.00ex10 600ml D 01.731.172/0001-06 Capricho 2205.10.00 900ml E 79.387.379/0001-94 Burigo 2205.10.00 900ml 01.172.180/0001-51 São Braz 2208.90.00ex3 900ml 01.731.172/0001-06 Capricho 2208.90.00ex10 800ml G 79.387.379/0001-94 Burigo 2208.90.00ex4 900ml 79.387.379/0001-94 Burigo 2208.90.00ex10 900ml 01.731.172/0001-06 Aklov 2208.60.00 600ml I 79.387.379/0001-94 Burigo 2208.90.00ex11 900ml 01.731.172/0001-06 Aklov 2208.60.00 900ml L 79.387.379/0001-94 Stalak 2208.60.00 900ml
 
-<table>      <tbody>        <tr>          <td>                 CGC         MARCA COMERCIAL CÓDIGO TIPI/NCM  CAPACIDADE LETRA  01.731.172/0001-06   Capricho     2205.10.00      600ml      B  01.731.172/0001-06   Capricho     2208.90.00ex10  600ml      D  01.731.172/0001-06   Capricho     2205.10.00      900ml      E  79.387.379/0001-94   Burigo       2205.10.00      900ml  01.172.180/0001-51   São Braz     2208.90.00ex3   900ml  01.731.172/0001-06   Capricho     2208.90.00ex10  800ml      G  79.387.379/0001-94   Burigo       2208.90.00ex4   900ml  79.387.379/0001-94   Burigo       2208.90.00ex10  900ml  01.731.172/0001-06   Aklov        2208.60.00      600ml      I  79.387.379/0001-94   Burigo       2208.90.00ex11  900ml  01.731.172/0001-06   Aklov        2208.60.00      900ml      L  79.387.379/0001-94   Stalak       2208.60.00      900ml          </td>        </tr>      </tbody>    </table>
+CGC MARCA COMERCIAL CÓDIGO TIPI/NCM CAPACIDADE LETRA 01.731.172/0001-06 Capricho 2205.10.00 600ml B 01.731.172/0001-06 Capricho 2208.90.00ex10 600ml D 01.731.172/0001-06 Capricho 2205.10.00 900ml E 79.387.379/0001-94 Burigo 2205.10.00 900ml 01.172.180/0001-51 São Braz 2208.90.00ex3 900ml 01.731.172/0001-06 Capricho 2208.90.00ex10 800ml G 79.387.379/0001-94 Burigo 2208.90.00ex4 900ml 79.387.379/0001-94 Burigo 2208.90.00ex10 900ml 01.731.172/0001-06 Aklov 2208.60.00 600ml I 79.387.379/0001-94 Burigo 2208.90.00ex11 900ml 01.731.172/0001-06 Aklov 2208.60.00 900ml L 79.387.379/0001-94 Stalak 2208.60.00 900ml
 
 EVERARDO MACIEL

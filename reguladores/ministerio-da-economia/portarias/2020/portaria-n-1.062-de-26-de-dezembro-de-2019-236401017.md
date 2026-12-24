@@ -37,43 +37,64 @@ Inscrição SUFRAMA: 200129473
 
 Razão Social: ENVISION INDUSTRIA DE PRODUTOS ELETRÔNICOS LTDA
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>1931</p></td><td><p>DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO)</p></td><td><p>0310/2011</p></td><td><p>PORTARIA</p></td><td><p>27/09/2011</p></td><td><p>Implantação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1931 | DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO) | 0310/2011 | PORTARIA | 27/09/2011 | Implantação |
 
 Inscrição SUFRAMA: 201529017
 
 Razão Social: PHILCO ELETRONICOS S/A
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0045</p></td><td><p>FORNO DE MICROONDAS</p></td><td><p>0047/2014</p></td><td><p>RESOLUÇÃO</p></td><td><p>05/06/2014</p></td><td><p>Implantação</p></td></tr><tr><td><p>1233</p></td><td><p>RÁDIO COM REPRODUTOR DE CD/DVD/VCD</p></td><td><p>0047/2014</p></td><td><p>RESOLUÇÃO</p></td><td><p>05/06/2014</p></td><td><p>Implantação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0045 | FORNO DE MICROONDAS | 0047/2014 | RESOLUÇÃO | 05/06/2014 | Implantação |
+| 1233 | RÁDIO COM REPRODUTOR DE CD/DVD/VCD | 0047/2014 | RESOLUÇÃO | 05/06/2014 | Implantação |
 
 Inscrição SUFRAMA: 200120832
 
 Razão Social: PHILCO ELETRÔNICOS S.A
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0066</p></td><td><p>CAIXA ACÚSTICA</p></td><td><p>0043/2016</p></td><td><p>RESOLUÇÃO</p></td><td><p>15/04/2016</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0066 | CAIXA ACÚSTICA | 0043/2016 | RESOLUÇÃO | 15/04/2016 | Diversificação |
 
 Inscrição SUFRAMA: 200168339
 
 Razão Social: SAMSUNG ELETRONICA DA AMAZONIA LTDA
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0107</p></td><td><p>RECEPTOR DE SINAL DE TELEVISÃO VIA CABO</p></td><td><p>0169/2014</p></td><td><p>PORTARIA</p></td><td><p>29/06/2014</p></td><td><p>Diversificação</p></td></tr><tr><td><p>2033</p></td><td><p>TELEVISOR EM CORES COM TELA DE LUMINESCÊNCIA ORGÂNICA (OLED)</p></td><td><p>0167/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>17/10/2013</p></td><td><p>Diversificação</p></td></tr><tr><td><p>2083</p></td><td><p>CENTRAL DE ARMAZENAMENTO MULTIMÍDIA, SEM DISPOSITIVO DE VISUALIZAÇÃO "MEDIA CENTER"</p></td><td><p>0406/2013</p></td><td><p>PORTARIA</p></td><td><p>08/10/2013</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0107 | RECEPTOR DE SINAL DE TELEVISÃO VIA CABO | 0169/2014 | PORTARIA | 29/06/2014 | Diversificação |
+| 2033 | TELEVISOR EM CORES COM TELA DE LUMINESCÊNCIA ORGÂNICA (OLED) | 0167/2013 | RESOLUÇÃO | 17/10/2013 | Diversificação |
+| 2083 | CENTRAL DE ARMAZENAMENTO MULTIMÍDIA, SEM DISPOSITIVO DE VISUALIZAÇÃO "MEDIA CENTER" | 0406/2013 | PORTARIA | 08/10/2013 | Diversificação |
 
 Inscrição SUFRAMA: 200115995
 
 Razão Social: MK ELETRODOMESTICOS MONDIAL S.A
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>1712</p></td><td><p>AUTORRÁDIO COM DVD PLAYER</p></td><td><p>0208/2014</p></td><td><p>PORTARIA</p></td><td><p>27/06/2014</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1712 | AUTORRÁDIO COM DVD PLAYER | 0208/2014 | PORTARIA | 27/06/2014 | Diversificação |
 
 Inscrição SUFRAMA: 200130668
 
 Razão Social: PANASONIC DO BRASIL LIMITADA
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0425</p></td><td><p>OBRAS DE FERRO AÇO (PEÇAS ESTAMPADAS E/OU FORJADAS E/OU SOLDADAS)</p></td><td><p>0126/2016</p></td><td><p>RESOLUÇÃO</p></td><td><p>26/08/2016</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0931</p></td><td><p>SUBCONJUNTO CHASSI MONTADO PARA APARELHO DE ÁUDIO OU VÍDEO</p></td><td><p>0035/2016</p></td><td><p>PORTARIA</p></td><td><p>25/01/2016</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1533</p></td><td><p>PARTES E PEÇAS ESTAMPADAS E/OU FORMATADAS PARA CICLOMOTORES, MOTONETAS, MOTOCICLETAS, TRICICLOS E QUADRICICLOS</p></td><td><p>0126/2016</p></td><td><p>RESOLUÇÃO</p></td><td><p>26/08/2016</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1931</p></td><td><p>DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO)</p></td><td><p>0395/2016</p></td><td><p>PORTARIA</p></td><td><p>10/08/2016</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0425 | OBRAS DE FERRO AÇO (PEÇAS ESTAMPADAS E/OU FORJADAS E/OU SOLDADAS) | 0126/2016 | RESOLUÇÃO | 26/08/2016 | Diversificação |
+| 0931 | SUBCONJUNTO CHASSI MONTADO PARA APARELHO DE ÁUDIO OU VÍDEO | 0035/2016 | PORTARIA | 25/01/2016 | Diversificação |
+| 1533 | PARTES E PEÇAS ESTAMPADAS E/OU FORMATADAS PARA CICLOMOTORES, MOTONETAS, MOTOCICLETAS, TRICICLOS E QUADRICICLOS | 0126/2016 | RESOLUÇÃO | 26/08/2016 | Diversificação |
+| 1931 | DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO) | 0395/2016 | PORTARIA | 10/08/2016 | Diversificação |
 
 Inscrição SUFRAMA: 200111019
 
 Razão Social: SEMP AMAZONAS S.A
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>1233</p></td><td><p>RÁDIO COM REPRODUTOR DE CD/DVD/VCD</p></td><td><p>0056/2011</p></td><td><p>PORTARIA</p></td><td><p>23/02/2011</p></td><td><p>Inclusão</p></td></tr><tr><td><p>1856</p></td><td><p>DIGITAL VIDEO DISC - DVD PLAYER BLU RAY</p></td><td><p>0156/2011</p></td><td><p>PORTARIA</p></td><td><p>04/05/2011</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 1233 | RÁDIO COM REPRODUTOR DE CD/DVD/VCD | 0056/2011 | PORTARIA | 23/02/2011 | Inclusão |
+| 1856 | DIGITAL VIDEO DISC - DVD PLAYER BLU RAY | 0156/2011 | PORTARIA | 04/05/2011 | Diversificação |
 
 ## ANEXO II — ENQUADRAMENTO NO ART. 47 DA RES. Nº 204/2019
 
@@ -81,28 +102,70 @@ Inscrição SUFRAMA: 200120832
 
 Razão Social: PHILCO ELETRÔNICOS S.A
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0004</p></td><td><p>TELEVISOR EM CORES</p></td><td><p>0013/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>28/02/2012</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0089</p></td><td><p>TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS</p></td><td><p>0112/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>19/08/2013</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0307</p></td><td><p>MICROCOMPUTADOR PORTÁTIL</p></td><td><p>0270/2011</p></td><td><p>RESOLUÇÃO</p></td><td><p>27/10/2011</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0309</p></td><td><p>UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP)</p></td><td><p>0399/2011</p></td><td><p>PORTARIA</p></td><td><p>21/12/2011</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0320</p></td><td><p>MONITOR DE VÍDEO COM TELA DE CRISTAL LÍQUIDO (USO EM INFORMÁTICA)</p></td><td><p>0179/2011</p></td><td><p>RESOLUÇÃO</p></td><td><p>28/07/2011</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1233</p></td><td><p>RÁDIO COM REPRODUTOR DE CD/DVD/VCD</p></td><td><p>0228/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>18/10/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1297</p></td><td><p>TELEVISOR COM TELA DE PLASMA</p></td><td><p>0280/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>10/12/2012</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1987</p></td><td><p>MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC"</p></td><td><p>0151/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>17/10/2013</p></td><td><p>Ampliação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0004 | TELEVISOR EM CORES | 0013/2012 | RESOLUÇÃO | 28/02/2012 | Ampliação |
+| 0089 | TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS | 0112/2013 | RESOLUÇÃO | 19/08/2013 | Diversificação |
+| 0307 | MICROCOMPUTADOR PORTÁTIL | 0270/2011 | RESOLUÇÃO | 27/10/2011 | Ampliação |
+| 0309 | UNIDADE DIGITAL DE PROCESSAMENTO DE PEQUENO PORTE MONTADA EM UM MESMO CORPO OU GABINETE - (UCP) | 0399/2011 | PORTARIA | 21/12/2011 | Diversificação |
+| 0320 | MONITOR DE VÍDEO COM TELA DE CRISTAL LÍQUIDO (USO EM INFORMÁTICA) | 0179/2011 | RESOLUÇÃO | 28/07/2011 | Diversificação |
+| 1233 | RÁDIO COM REPRODUTOR DE CD/DVD/VCD | 0228/2012 | RESOLUÇÃO | 18/10/2012 | Diversificação |
+| 1297 | TELEVISOR COM TELA DE PLASMA | 0280/2012 | RESOLUÇÃO | 10/12/2012 | Diversificação |
+| 1987 | MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC" | 0151/2013 | RESOLUÇÃO | 17/10/2013 | Ampliação |
 
 Inscrição SUFRAMA: 200168339
 
 Razão Social: SAMSUNG ELETRONICA DA AMAZONIA LTDA
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0091</p></td><td><p>CÂMERA DE VÍDEO ("CAMCORDER")</p></td><td><p>0101/2011</p></td><td><p>RESOLUÇÃO</p></td><td><p>20/05/2011</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0105</p></td><td><p>RÁDIO COM GRAVADOR/ REPRODUTOR DE FITAS CASSETES MAGNÉTICAS E TOCA-DISCOS DIGITAL A LASER</p></td><td><p>0097/2008</p></td><td><p>RESOLUÇÃO</p></td><td><p>29/04/2008</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0780</p></td><td><p>CÂMERA DE VÍDEO DE IMAGENS FIXAS</p></td><td><p>0185/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/08/2012</p></td><td><p>Ampliação</p></td></tr><tr><td><p>1270</p></td><td><p>RÁDIO COM REPRODUTOR DE CD/DVD COMBINADO COM AMPLIFICADOR "HOME THEATER"</p></td><td><p>0175/2010</p></td><td><p>RESOLUÇÃO</p></td><td><p>26/08/2010</p></td><td><p>Implantação</p></td></tr><tr><td><p>1856</p></td><td><p>DIGITAL VIDEO DISC - DVD PLAYER BLU RAY</p></td><td><p>0314/2009</p></td><td><p>RESOLUÇÃO</p></td><td><p>10/12/2009</p></td><td><p>Ampliação</p></td></tr><tr><td><p>2035</p></td><td><p>CÂMERA FOTOGRÁFICA DIGITAL PROFISSIONAL</p></td><td><p>0221/2012</p></td><td><p>RESOLUÇÃO</p></td><td><p>18/10/2012</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0091 | CÂMERA DE VÍDEO ("CAMCORDER") | 0101/2011 | RESOLUÇÃO | 20/05/2011 | Ampliação |
+| 0105 | RÁDIO COM GRAVADOR/ REPRODUTOR DE FITAS CASSETES MAGNÉTICAS E TOCA-DISCOS DIGITAL A LASER | 0097/2008 | RESOLUÇÃO | 29/04/2008 | Ampliação |
+| 0780 | CÂMERA DE VÍDEO DE IMAGENS FIXAS | 0185/2012 | RESOLUÇÃO | 30/08/2012 | Ampliação |
+| 1270 | RÁDIO COM REPRODUTOR DE CD/DVD COMBINADO COM AMPLIFICADOR "HOME THEATER" | 0175/2010 | RESOLUÇÃO | 26/08/2010 | Implantação |
+| 1856 | DIGITAL VIDEO DISC - DVD PLAYER BLU RAY | 0314/2009 | RESOLUÇÃO | 10/12/2009 | Ampliação |
+| 2035 | CÂMERA FOTOGRÁFICA DIGITAL PROFISSIONAL | 0221/2012 | RESOLUÇÃO | 18/10/2012 | Diversificação |
 
 Inscrição SUFRAMA: 200142410
 
 Razão Social: LG ELECTRONICS DO BRASIL LTDA.
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0100</p></td><td><p>AUTORRÁDIO COM TOCA-DISCOS DIGITAL A LASER</p></td><td><p>0344/2009</p></td><td><p>PORTARIA</p></td><td><p>19/08/2009</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1297</p></td><td><p>TELEVISOR COM TELA DE PLASMA</p></td><td><p>0011/2008</p></td><td><p>RESOLUÇÃO</p></td><td><p>28/02/2008</p></td><td><p>Ampliação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0100 | AUTORRÁDIO COM TOCA-DISCOS DIGITAL A LASER | 0344/2009 | PORTARIA | 19/08/2009 | Diversificação |
+| 1297 | TELEVISOR COM TELA DE PLASMA | 0011/2008 | RESOLUÇÃO | 28/02/2008 | Ampliação |
 
 Inscrição SUFRAMA: 200130668
 
 Razão Social: PANASONIC DO BRASIL LIMITADA
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0046</p></td><td><p>APARELHO TELEFÔNICO POR FIO NÃO COMBINADO COM OUTROS APARELHOS</p></td><td><p>0060/2001</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/01/2001</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0052</p></td><td><p>CENTRAL AUTOMÁTICA PARA COMUTAÇÃO ELETRÔNICA DE LINHAS TELEFÔNICAS</p></td><td><p>0205/2010</p></td><td><p>RESOLUÇÃO</p></td><td><p>26/08/2010</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0361</p></td><td><p>PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA)</p></td><td><p>0205/2010</p></td><td><p>RESOLUÇÃO</p></td><td><p>26/08/2010</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0932</p></td><td><p>SUBCONJUNTO PAINEL FRONTAL PARA APARELHO DE ÁUDIO OU VÍDEO</p></td><td><p>0011/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>28/02/2013</p></td><td><p>Ampliação</p></td></tr><tr><td><p>1113</p></td><td><p>APARELHO TELEFÔNICO POR FIO, CONJUGADO COM APARELHO TELEFÔNICO SEM FIO</p></td><td><p>0182/2011</p></td><td><p>RESOLUÇÃO</p></td><td><p>28/07/2011</p></td><td><p>Diversificação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0046 | APARELHO TELEFÔNICO POR FIO NÃO COMBINADO COM OUTROS APARELHOS | 0060/2001 | RESOLUÇÃO | 30/01/2001 | Diversificação |
+| 0052 | CENTRAL AUTOMÁTICA PARA COMUTAÇÃO ELETRÔNICA DE LINHAS TELEFÔNICAS | 0205/2010 | RESOLUÇÃO | 26/08/2010 | Diversificação |
+| 0361 | PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA) | 0205/2010 | RESOLUÇÃO | 26/08/2010 | Diversificação |
+| 0932 | SUBCONJUNTO PAINEL FRONTAL PARA APARELHO DE ÁUDIO OU VÍDEO | 0011/2013 | RESOLUÇÃO | 28/02/2013 | Ampliação |
+| 1113 | APARELHO TELEFÔNICO POR FIO, CONJUGADO COM APARELHO TELEFÔNICO SEM FIO | 0182/2011 | RESOLUÇÃO | 28/07/2011 | Diversificação |
 
 Inscrição SUFRAMA: 200111019
 
 Razão Social: SEMP AMAZONAS S.A.
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Produto</p></td><td><p>Nro.Doc.</p></td><td><p>Tipo Doc.</p></td><td><p>Data Doc.</p></td><td><p>Tipo Projeto</p></td></tr><tr><td><p>0004</p></td><td><p>TELEVISOR EM CORES</p></td><td><p>0312/1994</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/01/2001</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0066</p></td><td><p>CAIXA ACÚSTICA</p></td><td><p>0378/2004</p></td><td><p>RESOLUÇÃO</p></td><td><p>14/12/2004</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0077</p></td><td><p>DIGITAL VIDEO DISC - DVD PLAYER</p></td><td><p>0077/1998</p></td><td><p>RESOLUÇÃO</p></td><td><p>03/07/1998</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0089</p></td><td><p>TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS</p></td><td><p>0216/2007</p></td><td><p>RESOLUÇÃO</p></td><td><p>31/10/2007</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0105</p></td><td><p>RÁDIO COM GRAVADOR/ REPRODUTOR DE FITAS CASSETES MAGNÉTICAS E TOCA-DISCOS DIGITAL A LASER</p></td><td><p>0312/1994</p></td><td><p>RESOLUÇÃO</p></td><td><p>13/12/1994</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0106</p></td><td><p>RÁDIO COM TOCA-DISCOS DIGITAL A LASER</p></td><td><p>0025/2011</p></td><td><p>RESOLUÇÃO</p></td><td><p>24/02/2011</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0115</p></td><td><p>PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA)</p></td><td><p>0172/1998</p></td><td><p>RESOLUÇÃO</p></td><td><p>30/12/1998</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0307</p></td><td><p>MICROCOMPUTADOR PORTÁTIL</p></td><td><p>0123/2013</p></td><td><p>RESOLUÇÃO</p></td><td><p>19/08/2013</p></td><td><p>Ampliação</p></td></tr><tr><td><p>0320</p></td><td><p>MONITOR DE VÍDEO COM TELA DE CRISTAL LÍQUIDO (USO EM INFORMÁTICA)</p></td><td><p>0308/2005</p></td><td><p>RESOLUÇÃO</p></td><td><p>01/11/2005</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0361</p></td><td><p>PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA)</p></td><td><p>0308/2005</p></td><td><p>RESOLUÇÃO</p></td><td><p>01/11/2005</p></td><td><p>Diversificação</p></td></tr><tr><td><p>0589</p></td><td><p>CONTROLE REMOTO PARA APARELHOS ELÉTRICOS E ELETRÔNICOS</p></td><td><p>0001/2001</p></td><td><p>PORTARIA</p></td><td><p>09/01/2001</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1248</p></td><td><p>TELEVISOR EM CORES COM TELA DE CRISTAL LÍQUIDO</p></td><td><p>0120/2008</p></td><td><p>RESOLUÇÃO</p></td><td><p>29/04/2008</p></td><td><p>Ampliação</p></td></tr><tr><td><p>1270</p></td><td><p>RÁDIO COM REPRODUTOR DE CD/DVD COMBINADO COM AMPLIFICADOR "HOME THEATER"</p></td><td><p>0113/2009</p></td><td><p>PORTARIA</p></td><td><p>26/03/2009</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1755</p></td><td><p>RECEPTOR DE SINAL DE TELEVISÃO VIA TRANSMISSÃO LOCAL TERRESTRE</p></td><td><p>0147/2008</p></td><td><p>RESOLUÇÃO</p></td><td><p>19/06/2008</p></td><td><p>Ampliação</p></td></tr><tr><td><p>1931</p></td><td><p>DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO)</p></td><td><p>0555/2015</p></td><td><p>PORTARIA</p></td><td><p>13/11/2015</p></td><td><p>Diversificação</p></td></tr><tr><td><p>1987</p></td><td><p>MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC"</p></td><td><p>0346/2014</p></td><td><p>PORTARIA</p></td><td><p>09/09/2014</p></td><td><p>Ampliação</p></td></tr></table>
+| Código | Produto | Nro.Doc. | Tipo Doc. | Data Doc. | Tipo Projeto |
+| --- | --- | --- | --- | --- | --- |
+| 0004 | TELEVISOR EM CORES | 0312/1994 | RESOLUÇÃO | 30/01/2001 | Ampliação |
+| 0066 | CAIXA ACÚSTICA | 0378/2004 | RESOLUÇÃO | 14/12/2004 | Diversificação |
+| 0077 | DIGITAL VIDEO DISC - DVD PLAYER | 0077/1998 | RESOLUÇÃO | 03/07/1998 | Diversificação |
+| 0089 | TELEFONE CELULAR DIGITAL COMBINADO OU NÃO COM OUTRAS TECNOLOGIAS | 0216/2007 | RESOLUÇÃO | 31/10/2007 | Diversificação |
+| 0105 | RÁDIO COM GRAVADOR/ REPRODUTOR DE FITAS CASSETES MAGNÉTICAS E TOCA-DISCOS DIGITAL A LASER | 0312/1994 | RESOLUÇÃO | 13/12/1994 | Ampliação |
+| 0106 | RÁDIO COM TOCA-DISCOS DIGITAL A LASER | 0025/2011 | RESOLUÇÃO | 24/02/2011 | Ampliação |
+| 0115 | PLACA DE CIRCUITO IMPRESSO MONTADA (EXCETO DE USO EM INFORMÁTICA) | 0172/1998 | RESOLUÇÃO | 30/12/1998 | Ampliação |
+| 0307 | MICROCOMPUTADOR PORTÁTIL | 0123/2013 | RESOLUÇÃO | 19/08/2013 | Ampliação |
+| 0320 | MONITOR DE VÍDEO COM TELA DE CRISTAL LÍQUIDO (USO EM INFORMÁTICA) | 0308/2005 | RESOLUÇÃO | 01/11/2005 | Diversificação |
+| 0361 | PLACA DE CIRCUITO IMPRESSO MONTADA (DE USO EM INFORMÁTICA) | 0308/2005 | RESOLUÇÃO | 01/11/2005 | Diversificação |
+| 0589 | CONTROLE REMOTO PARA APARELHOS ELÉTRICOS E ELETRÔNICOS | 0001/2001 | PORTARIA | 09/01/2001 | Diversificação |
+| 1248 | TELEVISOR EM CORES COM TELA DE CRISTAL LÍQUIDO | 0120/2008 | RESOLUÇÃO | 29/04/2008 | Ampliação |
+| 1270 | RÁDIO COM REPRODUTOR DE CD/DVD COMBINADO COM AMPLIFICADOR "HOME THEATER" | 0113/2009 | PORTARIA | 26/03/2009 | Diversificação |
+| 1755 | RECEPTOR DE SINAL DE TELEVISÃO VIA TRANSMISSÃO LOCAL TERRESTRE | 0147/2008 | RESOLUÇÃO | 19/06/2008 | Ampliação |
+| 1931 | DISPOSITIVO DE CRISTAL LÍQUIDO PARA PRODUTOS DE NCM 8528 (TELEVISORES E MONITORES DE VÍDEO) | 0555/2015 | PORTARIA | 13/11/2015 | Diversificação |
+| 1987 | MICROCOMPUTADOR PORTÁTIL, SEM TECLADO FÍSICO, COM TELA SENSÍVEL AO TOQUE ("TOUCH SCREEN") - "TABLET PC" | 0346/2014 | PORTARIA | 09/09/2014 | Ampliação |

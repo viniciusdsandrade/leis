@@ -37,4 +37,7 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Protocolo</p></td><td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td><td rowspan="1" colspan="1"><p>Agente Financeiro</p></td><td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td></tr><tr><td rowspan="1" colspan="1"><p>Novo Santo Antônio</p></td><td rowspan="1" colspan="1"><p>PI</p></td><td rowspan="1" colspan="1"><p>3407.24.0606/2018</p></td><td rowspan="1" colspan="1"><p>Obras de Qualificação Viária e Elaboração de Estudos e Projetos</p></td><td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td><td rowspan="1" colspan="1"><p>3.833.112,62</p></td></tr><tr><td rowspan="1" colspan="1"><p>Goiatuba</p></td><td rowspan="1" colspan="1"><p>GO</p></td><td rowspan="1" colspan="1"><p>3354.24.2905/2018</p></td><td rowspan="1" colspan="1"><p>Obras de Qualificação Viária e Elaboração de Estudos e Projetos</p></td><td rowspan="1" colspan="1"><p>Caixa Econômica Federal</p></td><td rowspan="1" colspan="1"><p>13.817.270,44</p><p></p></td></tr></table>
+| Município | UF | Protocolo | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- |
+| Novo Santo Antônio | PI | 3407.24.0606/2018 | Obras de Qualificação Viária e Elaboração de Estudos e Projetos | Caixa Econômica Federal | 3.833.112,62 |
+| Goiatuba | GO | 3354.24.2905/2018 | Obras de Qualificação Viária e Elaboração de Estudos e Projetos | Caixa Econômica Federal | 13.817.270,44 |

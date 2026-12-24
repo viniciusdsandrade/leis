@@ -23,10 +23,12 @@ O REITOR DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeado pelo Decreto de 30
 
 Onde se lê: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ</p></td>      <td rowspan="1" colspan="1"><p>FG-06</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ</p></td>     </tr>    </tbody>   </table>
+| S/FG | LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ | FG-06 | LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ |
+| --- | --- | --- | --- |
 
 Leia-se: [...]
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>S/FG</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ</p></td>      <td rowspan="1" colspan="1"><p>FG-04</p></td>      <td rowspan="1" colspan="1"><p>LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ</p></td>     </tr>    </tbody>   </table>
+| S/FG | LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ | FG-04 | LABORATÓRIO DE PESCA SUSTENTÁVEL E A ESTAÇÃO DE PISCICULTURA CONTINENTAL JOHEI KOIKE - LPSEJK. DEPAQ |
+| --- | --- | --- | --- |
 
 MARCELO BRITO CARNEIRO LEÃO

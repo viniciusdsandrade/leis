@@ -23,10 +23,23 @@ A Presidente do CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS, no uso de su
 
 REFORMULAÇÃO ORÇAMENTÁRIA SINTÉTICA EXERCÍCIO DE 2018 - (EM REAIS)
 
-<table><tr></tr><tr><td><p>6.3.1</p></td><td><p>DESPESAS CORRENTES</p></td><td></td><td><p>33. 022 .149 , 00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>12.607.709,00</p></td><td></td></tr><tr><td><p>6.3.1.2</p></td><td><p>Benefícios Assistenciais</p></td><td><p>500,00</p></td><td></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>13.201.250,00</p></td><td></td></tr><tr><td><p>6.3.1.4</p></td><td><p>Financeiras</p></td><td><p>326.000,00</p></td><td></td></tr><tr><td><p>6.3.1.5</p></td><td><p>Transferências</p></td><td><p>280.000,00</p></td><td></td></tr><tr><td><p>6.3.1.6</p></td><td><p>Tributárias e Contributivas</p></td><td><p>6.469.900,00</p></td><td></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>136.790,00</p></td><td></td></tr><tr><td><p>6.3.2</p></td><td><p>DESPESAS DE CAPITAL</p></td><td></td><td><p>1. 697 .851 ,00</p></td></tr><tr><td><p>6.3.2.1</p></td><td><p>Investimentos</p></td><td><p>1.697.851,00</p></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td></td><td><p>34 . 720 .000,00</p></td></tr></table>
+| 6.3.1 | DESPESAS CORRENTES |  | 33. 022 .149 , 00 |
+| --- | --- | --- | --- |
+| 6.3.1.1 | Pessoal e Encargos | 12.607.709,00 |  |
+| 6.3.1.2 | Benefícios Assistenciais | 500,00 |  |
+| 6.3.1.3 | Uso de Bens e Serviços | 13.201.250,00 |  |
+| 6.3.1.4 | Financeiras | 326.000,00 |  |
+| 6.3.1.5 | Transferências | 280.000,00 |  |
+| 6.3.1.6 | Tributárias e Contributivas | 6.469.900,00 |  |
+| 6.3.1.9 | Outras Despesas Correntes | 136.790,00 |  |
+| 6.3.2 | DESPESAS DE CAPITAL |  | 1. 697 .851 ,00 |
+| 6.3.2.1 | Investimentos | 1.697.851,00 |  |
+|  | TOTAL |  | 34 . 720 .000,00 |
 
 RECURSOS UTILIZADOS:
 
-<table><tr></tr><tr><td><p>Anulações parciais e/ou totais de diversas rubricas de despesas.............................</p></td><td><p>933.000,00</p></td></tr><tr><td></td><td></td></tr><tr><td><p>Contador Mauro Benedito Primeiro</p><p>Gerente de Contabilidade</p><p>CRCMG nº 054453/O - CPF nº 682100946-53</p></td><td></td></tr></table>
+| Anulações parciais e/ou totais de diversas rubricas de despesas............................. | 933.000,00 |
+| --- | --- |
+| Contador Mauro Benedito Primeiro<br>Gerente de Contabilidade<br>CRCMG nº 054453/O - CPF nº 682100946-53 |  |
 
 Rosa Maria de Abreu Barros

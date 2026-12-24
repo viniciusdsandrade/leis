@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49850/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49850/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49850"
-sha256_texto: "a6dfa55d5c368ff8266f4cbd118f1d5d7391b98745ccdad779269c7f0d9b6489"
+sha256_texto: "446e85b09a582e47959aebf380b20d4a4ace38fc8ab0d603549090dec82f3f54"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 5, de 6 de fevereiro de 2014
@@ -43,4 +43,5 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento in
 
 Relação de CNPJ das 03 (três) pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.817.531/0001-34 </p>    </td>    <td>    <p>02.728.631/0001-57 </p>    </td>    <td>    <p>27.021.104/0001-39 </p>    </td>   </tr>  </table>
+| 01.817.531/0001-34 | 02.728.631/0001-57 | 27.021.104/0001-39 |
+| --- | --- | --- |

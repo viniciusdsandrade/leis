@@ -45,7 +45,9 @@ ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 64\. TERAPIA ANTINEOPLÁSICA ORAL PARA TRATAMENTO DO CÂNCER (COM DIRETRIZ DE UTILIZAÇÃO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abiraterona, Acetato de</p></td>      <td rowspan="1" colspan="1"><p>Próstata</p></td>      <td rowspan="1" colspan="1"><p>Associada ou não ao docetaxel, para o tratamento de pacientes com câncer de próstata metastático sensível à castração (CPSCm).</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | LOCALIZAÇÃO | INDICAÇÃO |
+| --- | --- | --- |
+| Abiraterona, Acetato de | Próstata | Associada ou não ao docetaxel, para o tratamento de pacientes com câncer de próstata metastático sensível à castração (CPSCm). |
 
 65\. TERAPIA IMUNOBIOLÓGICA ENDOVENOSA, INTRAMUSCULAR OU SUBCUTÂNEA (COM DIRETRIZ DE UTILIZAÇÃO)
 
@@ -55,4 +57,6 @@ ANEXO II DA RESOLUÇÃO NORMATIVA Nº 465/2021
 
 158\. TERAPIA MEDICAMENTOSA INJETÁVEL AMBULATORIAL (COM DIRETRIZ DE UTILIZAÇÃO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>SUBSTÂNCIA</p></td>      <td rowspan="1" colspan="1"><p>INDICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ganciclovir</p></td>      <td rowspan="1" colspan="1"><p>Tratamento de infecções causadas por Citomegalovírus (CMV) em indivíduos imunossuprimidos pelo Vírus da Imunodeficiência Humana (HIV).</p></td>     </tr>    </tbody>   </table>
+| SUBSTÂNCIA | INDICAÇÃO |
+| --- | --- |
+| Ganciclovir | Tratamento de infecções causadas por Citomegalovírus (CMV) em indivíduos imunossuprimidos pelo Vírus da Imunodeficiência Humana (HIV). |

@@ -51,4 +51,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Cód</p></td><td><p>NUP-SEI</p></td><td><p>Valor anual de renovação</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>MG</p></td><td><p>Divinópolis</p></td><td><p>312230</p></td><td><p>7469144</p></td><td><p>Opção VIII</p></td><td><p>82.03</p></td><td><p>25000.174506/2014-99</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td><td><p>15729</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Cód | NUP-SEI | Valor anual de renovação | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Divinópolis | 312230 | 7469144 | Opção VIII | 82.03 | 25000.174506/2014-99 | R$ 3.000.000,00 | Municipal | 15729 |

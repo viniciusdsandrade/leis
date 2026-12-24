@@ -25,6 +25,8 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 184 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 3 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p> </p> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>BIGGI COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA ME</p> </td> <td> <p>03.720.552/0001-62</p> </td> <td> <p> Rua das Gardênias 185 -  SL 03  Valinhos - SP</p> <p>CEP: 13.273-350</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| BIGGI COMÉRCIO E SERVIÇOS DE INFORMÁTICA LTDA ME | 03.720.552/0001-62 | Rua das Gardênias 185 - SL 03 Valinhos - SP<br>CEP: 13.273-350 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

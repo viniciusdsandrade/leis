@@ -45,13 +45,17 @@ Considerando a correspondente avaliação da Coordenação-Geral de Atenção Es
 
 **Art. 1º** Fica desabilitado, no âmbito da Política Nacional de Atenção Oftalmológica, o seguinte estabelecimento para realização do Tratamento do Glaucoma com Medicamentos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>292380</p></td>      <td rowspan="1" colspan="1"><p>PARIPIRANGA</p></td>      <td rowspan="1" colspan="1"><p>POLICLINICA MOISES ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>7553811</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 292380 | PARIPIRANGA | POLICLINICA MOISES ANDRADE | 7553811 | MUNICIPAL | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA |
 
 **Parágrafo único.** Fica excluído o e excluído do código de habilitação 05.06 do estabelecimento de saúde descrito no art. 1º.
 
 **Art. 2º** Fica habilitado, no âmbito da Política Nacional de Atenção Oftalmológica, o estabelecimento de saúde descrito a seguir, para realização do Tratamento do Glaucoma com Medicamentos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>290100</p></td>      <td rowspan="1" colspan="1"><p>AMARGOSA</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO DE OLHOS ADI NASCIMENTO</p></td>      <td rowspan="1" colspan="1"><p>9258442</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | 290100 | AMARGOSA | INSTITUTO DE OLHOS ADI NASCIMENTO | 9258442 | ESTADUAL | 05.06 - TRATAMENTO DO GLAUCOMA COM MEDICAMENTOS NO AMBITO DA POLITICA NACIONAL DE ATENÇÃO OFTALMOLOGICA |
 
 **Parágrafo único.** Não haverá recurso novo para esta habilitação, uma vez que a Portaria GM/MS nº 3011, de 10 de novembro de 2017 e a Portaria GM/MS nº 2.141, de 12 de julho de 2018, já destinou ao Município executor em seu Teto MAC, recurso financeiro para assistência aos pacientes acometidos de glaucoma.
 

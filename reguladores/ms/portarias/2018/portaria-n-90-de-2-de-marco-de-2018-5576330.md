@@ -27,4 +27,7 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE / RG</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>YAMIL OVIDIO GONZALEZ MARTINEZ</p></td><td><p>V994551M</p></td><td><p>3100606</p></td><td><p>25000.402943/2017-51</p></td></tr><tr><td><p>PABLO SEBASTIAN GUADALUPE GONZALEZ</p></td><td><p>43479919</p></td><td><p>4300638</p></td><td><p>25000.078144/2014-14</p></td></tr></table>
+| NOME | RNE / RG | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| YAMIL OVIDIO GONZALEZ MARTINEZ | V994551M | 3100606 | 25000.402943/2017-51 |
+| PABLO SEBASTIAN GUADALUPE GONZALEZ | 43479919 | 4300638 | 25000.078144/2014-14 |

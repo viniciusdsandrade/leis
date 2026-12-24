@@ -31,4 +31,6 @@ FELIPE PROENÇO DE OLIVEIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.221307/2018-19</p></td>      <td rowspan="1" colspan="1"><p>XXX.411.136.XX</p></td>      <td rowspan="1" colspan="1"><p>SOLANGE FERREIRA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2101320</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>SÃO LUIS</p></td>      <td rowspan="1" colspan="1"><p>13/02/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.221307/2018-19 | XXX.411.136.XX | SOLANGE FERREIRA DA SILVA | 2101320 | MA | SÃO LUIS | 13/02/2023 |

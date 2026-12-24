@@ -115,14 +115,47 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Carolina Ferreira Szczerbacki</p></td><td><p>CPF: 054.526.597-57</p></td></tr><tr><td><p>Representante legal: Alexandre Lima Nogueira</p></td><td><p>CPF: 095.280.267-88</p></td></tr><tr><td><p>Responsável técnico: Marcos Ferreira Meireles</p></td><td><p>CPF: 043.032.987-35</p></td></tr><tr><td><p>Contador: Erika Caleia Bernardo</p></td><td><p>CPF: 078.094.057-13</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>66.631.660,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>12.814.540,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.803.800,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>82.250.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>64.285.250,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>12.363.280,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.705.070,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>79.353.600,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de junho de 2022 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Carolina Ferreira Szczerbacki | CPF: 054.526.597-57 |
+| Representante legal: Alexandre Lima Nogueira | CPF: 095.280.267-88 |
+| Responsável técnico: Marcos Ferreira Meireles | CPF: 043.032.987-35 |
+| Contador: Erika Caleia Bernardo | CPF: 078.094.057-13 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 66.631.660,00 |
+| Serviços | 12.814.540,00 |
+| Outros | 2.803.800,00 |
+| Total (1) | 82.250.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 64.285.250,00 |
+| Serviços | 12.363.280,00 |
+| Outros | 2.705.070,00 |
+| Total (2) | 79.353.600,00 |
+| Período de execução do projeto: De 1º de junho de 2022 a 1º de janeiro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Rio Energy Fundo de Investimento em Participações Multiestratégia</p></td><td><p>CNPJ</p><p>17.142.169/0001-89</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Rio Energy Fundo de Investimento em Participações Multiestratégia | CNPJ<br>17.142.169/0001-89 | Participação<br>100% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Serra da Babilônia C</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>245.253</p></td><td><p>8.767.227</p></td></tr><tr><td><p>2</p></td><td><p>245.193</p></td><td><p>8.767.037</p></td></tr><tr><td><p>3</p></td><td><p>245.133</p></td><td><p>8.766.846</p></td></tr><tr><td><p>4</p></td><td><p>245.043</p></td><td><p>8.766.586</p></td></tr><tr><td><p>5</p></td><td><p>244.987</p></td><td><p>8.766.371</p></td></tr><tr><td><p>6</p></td><td><p>244.904</p></td><td><p>8.766.169</p></td></tr><tr><td><p>7</p></td><td><p>244.837</p></td><td><p>8.765.936</p></td></tr><tr><td><p>8</p></td><td><p>244.813</p></td><td><p>8.765.640</p></td></tr><tr><td><p>9</p></td><td><p>244.804</p></td><td><p>8.765.420</p></td></tr><tr><td><p>10</p></td><td><p>244.780</p></td><td><p>8.765.200</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Serra da Babilônia C |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 245.253 | 8.767.227 |
+| 2 | 245.193 | 8.767.037 |
+| 3 | 245.133 | 8.766.846 |
+| 4 | 245.043 | 8.766.586 |
+| 5 | 244.987 | 8.766.371 |
+| 6 | 244.904 | 8.766.169 |
+| 7 | 244.837 | 8.765.936 |
+| 8 | 244.813 | 8.765.640 |
+| 9 | 244.804 | 8.765.420 |
+| 10 | 244.780 | 8.765.200 |
 
 Fuso/Datum: 24S/SIRGAS2000

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69200/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69200/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69200"
-sha256_texto: "8383f3f14f38b07ce851cab785641809f3e72434001cf71153320c44d90b54ea"
+sha256_texto: "ebd5268252d322a5c2bb696398fe1c00f165dc3d78e3a7d4fb6c4209a8efaa8f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 64, de 15 de outubro de 2015
@@ -27,7 +27,9 @@ O AUDITOR-FISCAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL em Joaçaba-SC abaixo
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica</p>  		</td>  		<td>  			<p> CNPJ  			N.º   			</p>  		</td>  		<td>  			<p>Data  			de início dos Efeitos da Exclusão</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>COMÉRCIO  			DE BEBIDAS TAPAJOS EIRELI - ME</p>  		</td>  		<td>  			<p>05.791.418/0001-88</p>  		</td>  		<td>  			<p>01/04/2013</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica | CNPJ N.º | Data de início dos Efeitos da Exclusão |
+| --- | --- | --- |
+| COMÉRCIO DE BEBIDAS TAPAJOS EIRELI - ME | 05.791.418/0001-88 | 01/04/2013 |
 
 **Art. 2º.** Os efeitos da exclusão dar-se-ão a partir da data indicada acima, ficando impedida de realizar nova opção por esse regime pelos 3 (três) anos-calendário seguintes, conforme determina o artigo 29, §1º da Lei Complementar 123 de 14/12/2006, observadas as alterações posteriores e o disciplinado no art. 75 da Resolução CGSN nº 94/2011.
 

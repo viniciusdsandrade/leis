@@ -29,6 +29,9 @@ JOÃO INÁCIO RIBEIRO ROMA NETO
 
 META GLOBAL - 3º CICLO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Autorizado (Lei + Créditos)</p><p>Liberado para Empenho</p></td>      <td rowspan="1" colspan="1"><p>Empenhado</p></td>      <td rowspan="1" colspan="1"><p>Meta Prevista</p></td>      <td rowspan="1" colspan="1"><p>Meta Atingida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2020 - jan a dez</p></td>      <td rowspan="1" colspan="1"><p>R$ 85.717.805.292</p></td>      <td rowspan="1" colspan="1"><p>R$ 85.454.186.151</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2021 - jan a nov</p></td>      <td rowspan="1" colspan="1"><p>R$ 96.353.739.330</p></td>      <td rowspan="1" colspan="1"><p>R$ 88.896.405.316</p></td>      <td rowspan="1" colspan="1"><p>*92%</p></td>      <td rowspan="1" colspan="1"><p>92,3%</p></td>     </tr>    </tbody>   </table>
+| Período | Autorizado (Lei + Créditos)<br>Liberado para Empenho | Empenhado | Meta Prevista | Meta Atingida |
+| --- | --- | --- | --- | --- |
+| 2020 - jan a dez | R$ 85.717.805.292 | R$ 85.454.186.151 | 100% | 100% |
+| 2021 - jan a nov | R$ 96.353.739.330 | R$ 88.896.405.316 | \*92% | 92,3% |
 
 \* Metodologia: o cálculo da meta de 92% para o período de janeiro a novembro de 2021 decorre da proporção de 8% (8%\*11) ao mês, considerando finalizar o exercício com 100% do valor autorizado empenhado.

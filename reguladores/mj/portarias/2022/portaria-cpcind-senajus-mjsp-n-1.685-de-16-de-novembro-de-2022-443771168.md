@@ -19,7 +19,27 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 1.685, DE 16 DE NOVEMBRO DE 2022
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Novela: VALOR DA VIDA (Portugal - 2018)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): André Carvalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Sérgio Graciano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): TVI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Material Analisado: Monitoramento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Drogas, Violência e Conteúdo Sexual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.002099/2022-21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: RÁDIO E TELEVISÃO BANDEIRANTES S.A.</p></td>     </tr>    </tbody>   </table>
+Novela: VALOR DA VIDA (Portugal - 2018)
+
+Produtor(es): André Carvalho
+
+Diretor(es): Sérgio Graciano
+
+Distribuidor(es): TVI
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama
+
+Tipo de Material Analisado: Monitoramento
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Drogas, Violência e Conteúdo Sexual
+
+Processo: 08017.002099/2022-21
+
+Requerente: RÁDIO E TELEVISÃO BANDEIRANTES S.A.
 
 Em face da urgência de alteração da autoclassificação exibida, franqueia-se o prazo de 24 (vinte e quatro) horas para a utilização da classificação indicativa atribuída por esta Coordenação de Política de Classificação Indicativa.
 

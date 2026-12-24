@@ -105,7 +105,10 @@ IV - isentas dos defeitos, mofada, ardida ou rançosa ou azeda, germinada, carun
 
 Tabela única: Limites máximos de tolerância dos requisitos mínimos, expresso em % número de produto ou em peso.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Total dos defeitos mofado, ardido ou rançoso ou azedo, germinado, carunchado e chocho</p></td>      <td rowspan="1" colspan="1"><p>£ 5,0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total do defeito mofado isoladamente</p></td>      <td rowspan="1" colspan="1"><p>£ 0,5%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de impurezas</p></td>      <td rowspan="1" colspan="1"><p>£ 1,0%</p></td>     </tr>    </tbody>   </table>
+| Total dos defeitos mofado, ardido ou rançoso ou azedo, germinado, carunchado e chocho | £ 5,0% |
+| --- | --- |
+| Total do defeito mofado isoladamente | £ 0,5% |
+| Total de impurezas | £ 1,0% |
 
 **Art. 6º** As amêndoas, castanhas, nozes e frutas secas que não atenderem ao disposto no art. 5º desta Portaria, serão consideradas desconformes e não poderão ser comercializadas como se apresentam, devendo ser repassadas ou destruídas.
 

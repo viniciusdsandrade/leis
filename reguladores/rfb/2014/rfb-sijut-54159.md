@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54159/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54159/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54159"
-sha256_texto: "03de2fdf385a401fd0793f404ea0957de79b7007ced34b8d8182e4532dfce0e8"
+sha256_texto: "6fa37e934efc10516411e44f5d345664a477e57e073ac3462a8d6c8a04259968"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/FNS nº 12, de 1º de julho de 2014
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso da compe
 
 **Art. 1º** Conceder Registro de Ajudante de Despachante Aduaneiro, em razão da solicitação do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>e-PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>223.705.609-91</p>  		</td>  		<td>  			<p>Gumildes  			Rupert Ribeiro</p>  		</td>  		<td>  			<p>12719.720674/2014-21</p>  		</td>  	</tr>  </table>
+| CPF | NOME | e-PROCESSO |
+| --- | --- | --- |
+| 223.705.609-91 | Gumildes Rupert Ribeiro | 12719.720674/2014-21 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

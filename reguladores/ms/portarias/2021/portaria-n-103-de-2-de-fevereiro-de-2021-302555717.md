@@ -41,7 +41,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 00 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital do Coração / CMC Central Médica Cascavel Eireli</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 08.911.792/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2738252</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Carlos de Carvalho, n° 4191, Bairro: Centro, Cascavel/PR, CEP: 85.807-680.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 00 PR 02
+
+I - denominação: Hospital do Coração / CMC Central Médica Cascavel Eireli
+
+II - CNPJ: 08.911.792/0001-68
+
+III - CNES: 2738252
+
+IV - endereço: Rua Carlos de Carvalho, n° 4191, Bairro: Centro, Cascavel/PR, CEP: 85.807-680.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,21 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 PR 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Milton Tatsuo Tanaka, urologista, CRM 7704 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Jose Barbosa Mendes Junior, urologista, CRM 10621 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alex Sato Tanaka, urologista, CRM 24595 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Fabio Luiz de Souza, urologista, CRM 29439 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Noris Regina dos Santos Rohde, nefrologista, CRM 12967 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Hi Kyung Ann, nefrologista, CRM 7078 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Fabio Henrique Motter, anestesiologista, CRM 26843 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 PR 18
+
+I - responsável técnico: Milton Tatsuo Tanaka, urologista, CRM 7704 - PR;
+
+II - membro: Jose Barbosa Mendes Junior, urologista, CRM 10621 - PR;
+
+III - membro: Alex Sato Tanaka, urologista, CRM 24595 - PR;
+
+IV - membro: Fabio Luiz de Souza, urologista, CRM 29439 - PR;
+
+V - membro: Noris Regina dos Santos Rohde, nefrologista, CRM 12967 - PR;
+
+VI - membro: Hi Kyung Ann, nefrologista, CRM 7078 - PR;
+
+VII - membro: Fabio Henrique Motter, anestesiologista, CRM 26843 - PR.
 
 **Art. 3°** As renovações de autorizações concedidas por meio desta Portaria - para estabelecimento de saúde e equipe especializada - terão validade de um ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

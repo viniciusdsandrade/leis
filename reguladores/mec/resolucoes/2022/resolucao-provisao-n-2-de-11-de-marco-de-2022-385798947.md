@@ -21,10 +21,20 @@ A Presidente do Conselho Universitário da Universidade Federal de Ouro Preto, n
 
 Artigo Único. Retificar a Resolução CEPE nº 7.592, que homologou o resultado final do Concurso Público de Provas e Títulos de que trata o Edital PROAD nº 24/2018 (01) DEDIR / EDTM, que passa a figurar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AMPLA CONCORRÊNCIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nota final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renata Barbosa de Almeida</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>33,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liana Amin Lima da Silva</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>33,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciana Fernandes Berlini</p></td>      <td rowspan="1" colspan="1"><p>3°</p></td>      <td rowspan="1" colspan="1"><p>32,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carla Vasconcelos Carvalho</p></td>      <td rowspan="1" colspan="1"><p>4°</p></td>      <td rowspan="1" colspan="1"><p>32,58</p></td>     </tr>    </tbody>   </table>
+| AMPLA CONCORRÊNCIA |  |  |
+| --- | --- | --- |
+| Nome | Classificação | Nota final |
+| Renata Barbosa de Almeida | 1º | 33,61 |
+| Liana Amin Lima da Silva | 2º | 33,17 |
+| Luciana Fernandes Berlini | 3° | 32,95 |
+| Carla Vasconcelos Carvalho | 4° | 32,58 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CANDIDATOS QUE SE DECLARARAM NEGROS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não houve aprovado</p></td>     </tr>    </tbody>   </table>
+CANDIDATOS QUE SE DECLARARAM NEGROS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CANDIDATOS COM DEFICIÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Não houve aprovado</p></td>     </tr>    </tbody>   </table>
+Não houve aprovado
+
+CANDIDATOS COM DEFICIÊNCIA
+
+Não houve aprovado
 
 CLÁUDIA APARECIDA MARLIÉRE DE LIMA

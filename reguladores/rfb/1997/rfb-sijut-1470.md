@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1470/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1470/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1470"
-sha256_texto: "942d948d81a0e7c276916cd10574eb16a9b6981719a209f07f4847e7e9e2a442"
+sha256_texto: "861ae5087b1f05567fc1128f7bb87b3ca390b843020d9ee9736da82bd73b5e61"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 29, de 3 de junho de 1997
@@ -27,6 +27,6 @@ Declara que os produtos relacionados neste Ato Declaratório, para efeito de cá
 
 CGC MARCA CÓDIGO CAP. LETRA COMERCIAL TIPI/NCM 26.756.593/0001-04 São Braz 2208.90.00 600 ml C 26.756.593/0001-04 São Braz 2208.90.00 970 ml G
 
-<table>      <tbody>        <tr>          <td>                   CGC              MARCA       CÓDIGO     CAP. LETRA                      COMERCIAL    TIPI/NCM  26.756.593/0001-04   São Braz   2208.90.00  600 ml  C  26.756.593/0001-04   São Braz   2208.90.00  970 ml  G          </td>        </tr>      </tbody>    </table>
+CGC MARCA CÓDIGO CAP. LETRA COMERCIAL TIPI/NCM 26.756.593/0001-04 São Braz 2208.90.00 600 ml C 26.756.593/0001-04 São Braz 2208.90.00 970 ml G
 
 EVERADO MACIEL

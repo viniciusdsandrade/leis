@@ -29,27 +29,40 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ADM Informática ltda</p> </td> <td> <p>72.195316/0001-97</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2632017, nome:</p> <p>ADMECF, versão: 5.0, código MD-5:</p> <p>AOAAA417843278DE3990SF73B3AC2D99</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ADM Informática ltda | 72.195316/0001-97 | Laudo de Análise Funcional de PAF-ECF número: UNO2632017, nome:<br>ADMECF, versão: 5.0, código MD-5:<br>AOAAA417843278DE3990SF73B3AC2D99 |
 
 2\. Fundação Visconde De Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>ATLLAS COMERCIO DE SISTEMAS DE INFORMAÇÃO LTDA - ME</p> </td> <td> <p>08.080041/000147</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: FVC0532017, nome:</p> <p>SGIPDV, versão: 7.03, código MD-5:</p> <p>4F9239100A15BDE9B9A400245A9DDADD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ATLLAS COMERCIO DE SISTEMAS DE INFORMAÇÃO LTDA - ME | 08.080041/000147 | Laudo de Análise Funcional de PAF-ECF número: FVC0532017, nome:<br>SGIPDV, versão: 7.03, código MD-5:<br>4F9239100A15BDE9B9A400245A9DDADD |
 
 3\. Pontifícia Universidade Católica do Rio Grande Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Cantú, Stange &amp; Cia Ltda</p> </td> <td> <p>00.113002/0001</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PRS0132017, nome:</p> <p>Zada, versão: 6, código MD-5:</p> <p>Bb008f7698afd290b52b00e4a96683b</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Cantú, Stange &amp; Cia Ltda | 00.113002/0001 | Laudo de Análise Funcional de PAF-ECF número: PRS0132017, nome:<br>Zada, versão: 6, código MD-5:<br>Bb008f7698afd290b52b00e4a96683b |
 
 4\. Pontifícia Universidade Católica de São Paulo – PUC SP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>TDS Tecnologia de Informação LTDA</p> <p> </p> </td> <td> <p>08.381654/0001-14</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0182017, nome:</p> <p>SELF SYSTEM, versão: 04ª03, código MD-5:</p> <p>FDA8A960BD3FEC405EDE8923</p> </td> </tr><tr><td> <p> </p> <p>Onesys Tecnologia e Comunicação LTDA. - ME</p> <p> </p> </td> <td> <p>09.616205/0001-70</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: PSP0192017, nome:</p> <p>CONNEXONE, versão: 1.0.000, código MD- 5 :332e9743c6fd09ca4a34a8de3d94313c</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TDS Tecnologia de Informação LTDA | 08.381654/0001-14 | Laudo de Análise Funcional de PAF-ECF número: PSP0182017, nome:<br>SELF SYSTEM, versão: 04ª03, código MD-5:<br>FDA8A960BD3FEC405EDE8923 |
+| Onesys Tecnologia e Comunicação LTDA. - ME | 09.616205/0001-70 | Laudo de Análise Funcional de PAF-ECF número: PSP0192017, nome:<br>CONNEXONE, versão: 1.0.000, código MD- 5 :332e9743c6fd09ca4a34a8de3d94313c |
 
 5\. Fundaçâo Universitária do Desenvolvimento do Oeste – UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SGBR SISTEMAS LTDA - EPP</p> <p> </p> </td> <td> <p>17.089.484/0001-90</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNO2642017, nome:</p> <p>SG MASTER PDV, versão: X4, código MD-5:</p> <p>D229041 B28B603B8543095560COD9FF8</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SGBR SISTEMAS LTDA - EPP | 17.089.484/0001-90 | Laudo de Análise Funcional de PAF-ECF número: UNO2642017, nome:<br>SG MASTER PDV, versão: X4, código MD-5:<br>D229041 B28B603B8543095560COD9FF8 |
 
 6\. UNISUL - Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p> LCL SISTEMA LTDA</p> </td> <td> <p>03645757000120</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: UNS0092017, nome:</p> <p>AGILY, versão: 3.0, código MD-5:</p> <p>78d60ad3f171ff0d51322bfdab5819d1</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LCL SISTEMA LTDA | 03645757000120 | Laudo de Análise Funcional de PAF-ECF número: UNS0092017, nome:<br>AGILY, versão: 3.0, código MD-5:<br>78d60ad3f171ff0d51322bfdab5819d1 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA.
 

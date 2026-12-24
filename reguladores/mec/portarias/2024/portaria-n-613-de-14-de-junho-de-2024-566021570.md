@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Daniel de Abreu Pereira Uhr</p></td>      <td rowspan="1" colspan="1"><p>10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Júlia Gallego Ziero Uhr</p></td>      <td rowspan="1" colspan="1"><p>9,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Daniel de Abreu Pereira Uhr | 10,00 |
+| 2º | Júlia Gallego Ziero Uhr | 9,60 |
 
 Lista de pessoas candidatas negras:
 

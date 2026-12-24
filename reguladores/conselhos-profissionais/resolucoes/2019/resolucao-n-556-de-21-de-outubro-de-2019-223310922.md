@@ -25,19 +25,31 @@ O Conselho Federal de Fonoaudiologia, no uso das atribuições conferidas pela L
 
 CRFa 5ª Região
 
-<table><tr></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>1.400.000,00</p></td><td><p>Despesas Correntes</p></td><td><p>1.390.000,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>37.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>47.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>1.437.000,00</p></td><td><p>Total Geral</p></td><td><p>1.437.000,00</p></td></tr></table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 1.400.000,00 | Despesas Correntes | 1.390.000,00 |
+| Receitas de Capital | 37.000,00 | Despesas de Capital | 47.000,00 |
+| Total Geral | 1.437.000,00 | Total Geral | 1.437.000,00 |
 
 **Art. 2º** Aprovar a 2ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 6ª Região, exercício 2019, conforme abaixo:
 
 CRFa 6ª Região
 
-<table><tr></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>2.248.260,00</p></td><td><p>Despesas Correntes</p></td><td><p>2.248.260,00</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>90.000,00</p></td><td><p>Despesas de Capital</p></td><td><p>90.000,00</p></td></tr><tr><td><p>Total Geral</p></td><td><p>2.338.260,00</p></td><td><p>Total Geral</p></td><td><p>2.338.260,00</p></td></tr></table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 2.248.260,00 | Despesas Correntes | 2.248.260,00 |
+| Receitas de Capital | 90.000,00 | Despesas de Capital | 90.000,00 |
+| Total Geral | 2.338.260,00 | Total Geral | 2.338.260,00 |
 
 **Art. 3º** Aprovar a 1ª Reformulação Orçamentária do Conselho Regional de Fonoaudiologia 6ª Região, exercício 2019, conforme abaixo:
 
 CRFa 9ª Região
 
-<table><tr></tr><tr><td><p>Discriminação da Receita</p></td><td><p>Valor R$</p></td><td><p>Discriminação da Despesa</p></td><td><p>Valor R$</p></td></tr><tr><td><p>Receitas Correntes</p></td><td><p>982.695,29</p></td><td><p>Despesas Correntes</p></td><td><p>971.445,89</p></td></tr><tr><td><p>Receitas de Capital</p></td><td><p>0,00</p></td><td><p>Despesas de Capital</p></td><td><p>11.240,40</p></td></tr><tr><td><p>Total Geral</p></td><td><p>982.695,29</p></td><td><p>Total Geral</p></td><td><p>982.695,29</p></td></tr></table>
+| Discriminação da Receita | Valor R$ | Discriminação da Despesa | Valor R$ |
+| --- | --- | --- | --- |
+| Receitas Correntes | 982.695,29 | Despesas Correntes | 971.445,89 |
+| Receitas de Capital | 0,00 | Despesas de Capital | 11.240,40 |
+| Total Geral | 982.695,29 | Total Geral | 982.695,29 |
 
 **Art. 4º** Esta Resolução entrará em vigor na data de sua publicação.
 

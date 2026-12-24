@@ -71,7 +71,17 @@ Para as contratações de seguro rural, cujo segurado seja mutuário do Programa
 
 XX. RESUMO DOS LIMITES E PERCENTUAIS DE SUBVENÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Grupos de atividades</p></td>      <td rowspan="1" colspan="1"><p>Percentual de subvenção</p></td>      <td rowspan="1" colspan="1"><p>Limite anual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grãos</p></td>      <td rowspan="1" colspan="1"><p>Soja</p></td>      <td rowspan="1" colspan="1"><p>20%</p></td>      <td rowspan="1" colspan="1"><p>R$ 60.000,00</p><p>( POR GRUPO )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>40%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Frutas, Olerícolas, Café e Cana-de-açúcar</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Florestas</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Pecuário</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Aquicultura</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Limite anual R$ 120.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Grupos de atividades</td><td>Percentual de subvenção</td><td>Limite anual</td></tr>
+<tr><td>Grãos</td><td>Soja</td><td>20%</td><td>R$ 60.000,00<br>( POR GRUPO )</td></tr>
+<tr><td></td><td>Demais</td><td>40%</td><td></td></tr>
+<tr><td colspan="2">Frutas, Olerícolas, Café e Cana-de-açúcar</td><td></td><td></td></tr>
+<tr><td colspan="2">Florestas</td><td></td><td></td></tr>
+<tr><td colspan="2">Pecuário</td><td></td><td></td></tr>
+<tr><td colspan="2">Aquicultura</td><td></td><td></td></tr>
+<tr><td colspan="4">Limite anual R$ 120.000,00</td></tr>
+</table>
 
 Regiões Norte e Nordeste: 30% de subvenção ao prêmio para a soja e 45% para as demais atividades.
 

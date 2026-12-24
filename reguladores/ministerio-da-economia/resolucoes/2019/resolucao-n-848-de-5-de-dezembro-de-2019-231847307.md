@@ -39,7 +39,13 @@ O Presidente do Conselho Deliberativo do Fundo de Amparo ao Trabalhador - CODEFA
 
 "Art. 1º Aprovar a distribuição dos recursos do orçamento anual do Fundo de Amparo ao Trabalhador, alocados para a ação Qualificação Social e Profissional de Trabalhadores, entre as modalidades do Programa Brasileiro de Qualificação Social e Profissional - QUALIFICA BRASIL, conforme proposta elaborada pelo Ministério da Economia, a seguir:
 
-<table><tr></tr><tr><td><p>Modalidade</p></td><td><p>% dos recursos</p></td></tr><tr><td><p>Qualificação Presencial</p></td><td><p>No máximo 50%</p></td></tr><tr><td><p>Qualificação à Distância</p></td><td><p>0%</p></td></tr><tr><td><p>Passaporte Qualificação</p></td><td><p>0%</p></td></tr><tr><td><p>Certificação Profissional</p></td><td><p>0%</p></td></tr><tr><td><p>Fomento a Estratégias de Empregabilidade</p></td><td><p>No máximo 90%</p></td></tr></table>
+| Modalidade | % dos recursos |
+| --- | --- |
+| Qualificação Presencial | No máximo 50% |
+| Qualificação à Distância | 0% |
+| Passaporte Qualificação | 0% |
+| Certificação Profissional | 0% |
+| Fomento a Estratégias de Empregabilidade | No máximo 90% |
 
 ...................................................... (NR)
 

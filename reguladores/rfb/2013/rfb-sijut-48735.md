@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48735/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48735/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48735"
-sha256_texto: "86c1c4bc0a651d3d291dd902eafcfd5ad76b416fc84e5001a65886a4ba38609f"
+sha256_texto: "7aad4778c5190e01e9a43e5be970a17e7c9458d4ce30c3f311fa8ac22e4b1288"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 31, de 19 de dezembro de 2013
@@ -33,4 +33,7 @@ LUIZ GONZAGA VENTURA LEITE JÚNIOR
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>ENQUADRAMENTO (letra)</p>    </td>   </tr>   <tr>    <td>    <p>16.730.137/0001-31 </p>    </td>    <td>    <p>CAVE D'MARC CABERNET (VINHO    COMUM) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>16.730.137/0001-31 </p>    </td>    <td>    <p>ALBA BAGACEIRA </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.20.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 16.730.137/0001-31 | CAVE D'MARC CABERNET (VINHO COMUM) | De 671ml até 1000ml | 2204.21.00 | C |
+| 16.730.137/0001-31 | ALBA BAGACEIRA | De 376ml até 670ml | 2208.20.00 | L |

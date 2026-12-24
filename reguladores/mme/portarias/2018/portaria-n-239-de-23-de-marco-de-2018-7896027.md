@@ -37,4 +37,40 @@ VICTOR HUGO FRONER BICCA
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 			<td> 			<p><strong>Faixas de fatores (Índice de Enriquecimento - IE)</strong></p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p><strong>Fator de Ajuste</strong></p> 			</td> 			<td> 			<p>"<strong>IE"</strong>- Índice de Enriquecimento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Vanádio</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1,1</p> 			</td> 			<td> 			<p>&lt;= 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>&gt; 2 até &lt;= 4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0,9</p> 			</td> 			<td> 			<p>&gt; 4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Nióbio</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1,1</p> 			</td> 			<td> 			<p>&lt;= 30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>&gt; 30 até &lt;= 60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0,9</p> 			</td> 			<td> 			<p>&gt; 60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Níquel sulfetado</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1,1</p> 			</td> 			<td> 			<p>&lt;= 10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>&gt; 10 até &lt;= 15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0,9</p> 			</td> 			<td> 			<p>&gt; 15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Zinco sulfetado</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1,1</p> 			</td> 			<td> 			<p>&lt;= 8</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>&gt; 8 até &lt;= 15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0,9</p> 			</td> 			<td> 			<p>&gt; 15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Zinco Silicatado</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1,1</p> 			</td> 			<td> 			<p>&lt;= 2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>&gt; 2 até &lt;= 4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0,9</p> 			</td> 			<td> 			<p>&gt; 4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Fosfato</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1,1</p> 			</td> 			<td> 			<p>&lt;= 2,5</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>&gt; 2,5 até &lt;= 4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0,9</p> 			</td> 			<td> 			<p>&gt; 4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Magnesita (Sínter de magnesita)</strong></p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1,1</p> 			</td> 			<td> 			<p>&lt;= 1,1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>&gt; 1,1 até &lt;= 1,3</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>0,9</p> 			</td> 			<td> 			<p>&gt; 1,3</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p><strong>Níquel lateritico/silicatado</strong>: fator de ajuste 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Cobalto</strong>: fator de ajuste 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Calcario (cimento)</strong>: fator de ajuste 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Salgema</strong>: fator de ajuste 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Argila bauxítica (Chamotte):</strong>fator de ajuste 1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p><strong>Argila (Cimento)</strong>: fator de ajuste 1</p> 			</td> 		</tr> 	</tbody> </table>
+| **Faixas de fatores (Índice de Enriquecimento - IE)** |  |
+| --- | --- |
+| **Fator de Ajuste** | "**IE"**- Índice de Enriquecimento |
+| **Vanádio** |  |
+| 1,1 | &lt;= 2 |
+| 1 | &gt; 2 até &lt;= 4 |
+| 0,9 | &gt; 4 |
+| **Nióbio** |  |
+| 1,1 | &lt;= 30 |
+| 1 | &gt; 30 até &lt;= 60 |
+| 0,9 | &gt; 60 |
+| **Níquel sulfetado** |  |
+| 1,1 | &lt;= 10 |
+| 1 | &gt; 10 até &lt;= 15 |
+| 0,9 | &gt; 15 |
+| **Zinco sulfetado** |  |
+| 1,1 | &lt;= 8 |
+| 1 | &gt; 8 até &lt;= 15 |
+| 0,9 | &gt; 15 |
+| **Zinco Silicatado** |  |
+| 1,1 | &lt;= 2 |
+| 1 | &gt; 2 até &lt;= 4 |
+| 0,9 | &gt; 4 |
+| **Fosfato** |  |
+| 1,1 | &lt;= 2,5 |
+| 1 | &gt; 2,5 até &lt;= 4 |
+| 0,9 | &gt; 4 |
+| **Magnesita (Sínter de magnesita)** |  |
+| 1,1 | &lt;= 1,1 |
+| 1 | &gt; 1,1 até &lt;= 1,3 |
+| 0,9 | &gt; 1,3 |
+| **Níquel lateritico/silicatado**: fator de ajuste 1 |  |
+| **Cobalto**: fator de ajuste 1 |  |
+| **Calcario (cimento)**: fator de ajuste 1 |  |
+| **Salgema**: fator de ajuste 1 |  |
+| **Argila bauxítica (Chamotte):**fator de ajuste 1 |  |
+| **Argila (Cimento)**: fator de ajuste 1 |  |

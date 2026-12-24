@@ -29,6 +29,10 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Markus Berger Oliveira</p></td>      <td rowspan="1" colspan="1"><p>9,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Syed Shah Hassan</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Fabiana Cardoso Vilela Giusti</p></td>      <td rowspan="1" colspan="1"><p>9,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Markus Berger Oliveira | 9,80 |
+| 2º | Syed Shah Hassan | 9,40 |
+| 3º | Fabiana Cardoso Vilela Giusti | 9,00 |
 
 CARLA CERDOTE DA SILVA

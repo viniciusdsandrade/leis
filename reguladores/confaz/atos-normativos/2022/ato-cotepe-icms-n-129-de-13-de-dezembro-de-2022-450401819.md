@@ -29,7 +29,9 @@ CONSIDERANDO os valores da média móvel dos preços médios praticados ao consu
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GAC</p><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GAP</p><p>(R$/ litro)</p></td>      <td rowspan="1" colspan="1"><p>GLP (P13)</p><p>(R$/kg)</p></td>      <td rowspan="1" colspan="1"><p>GLP</p><p>(R$/kg)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>*4,8385</p></td>      <td rowspan="1" colspan="1"><p>*4,8385</p></td>      <td rowspan="1" colspan="1"><p>*6,2731</p></td>      <td rowspan="1" colspan="1"><p>*6,2731</p></td>     </tr>    </tbody>   </table>
+| ITEM | UF | GAC<br>(R$/ litro) | GAP<br>(R$/ litro) | GLP (P13)<br>(R$/kg) | GLP<br>(R$/kg) |
+| --- | --- | --- | --- | --- | --- |
+| 10 | MA | \*4,8385 | \*4,8385 | \*6,2731 | \*6,2731 |
 
 ".
 

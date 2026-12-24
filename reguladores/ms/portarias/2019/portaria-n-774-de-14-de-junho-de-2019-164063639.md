@@ -35,7 +35,15 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 00 SP 22</p></td></tr><tr><td><p>II - denominação: Hospital Sírio Libanês</p></td></tr><tr><td><p>III - CNPJ: 61.590.410/0001-24</p></td></tr><tr><td><p>IV - CNES: 2079127</p></td></tr><tr><td><p>V - endereço: Rua Dona Adma Jafet, n° 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.</p></td></tr></table>
+I - Nº do SNT: 2 01 00 SP 22
+
+II - denominação: Hospital Sírio Libanês
+
+III - CNPJ: 61.590.410/0001-24
+
+IV - CNES: 2079127
+
+V - endereço: Rua Dona Adma Jafet, n° 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de pâncreas ao estabelecimento de saúde a seguir identificado:
 
@@ -43,7 +51,15 @@ PÂNCREAS: 24.04
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 32 11 SP 19</p></td></tr><tr><td><p>II - denominação: Hospital Sírio Libanês</p></td></tr><tr><td><p>III - CNPJ: 61.590.410/0001-24</p></td></tr><tr><td><p>IV - CNES: 2079127</p></td></tr><tr><td><p>V - endereço: Rua Dona Adma Jafet, n° 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.</p></td></tr></table>
+I - Nº do SNT: 2 32 11 SP 19
+
+II - denominação: Hospital Sírio Libanês
+
+III - CNPJ: 61.590.410/0001-24
+
+IV - CNES: 2079127
+
+V - endereço: Rua Dona Adma Jafet, n° 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.
 
 **Art. 3º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano aos estabelecimento de saúde a seguir identificado:
 
@@ -51,7 +67,15 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 02 SP 11</p></td></tr><tr><td><p>II - denominação: Hospital Sírio Libanês</p></td></tr><tr><td><p>III - CNPJ: 61.590.410/0001-24</p></td></tr><tr><td><p>IV - CNES: 2079127</p></td></tr><tr><td><p>V - endereço: Rua Dona Adma Jafet, n° 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.</p></td></tr></table>
+I - Nº do SNT 2 11 02 SP 11
+
+II - denominação: Hospital Sírio Libanês
+
+III - CNPJ: 61.590.410/0001-24
+
+IV - CNES: 2079127
+
+V - endereço: Rua Dona Adma Jafet, n° 91, Bairro: Cerqueira Cesar, São Paulo/SP, CEP: 01.308-050.
 
 **Art. 4º** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

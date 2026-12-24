@@ -23,6 +23,9 @@ Habilitação a exercer a atividade de distribuição e revendade ECF.
 
 **Nº 122 - OSecretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que estão habilitadas aexercer a atividade de distribuição e revenda de equipamentos Emissores deCupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     DS Carvalho Tecnologia Ltda    </p>   </td>   <td>    <p>     10.286.992/0001-19    </p>   </td>   <td>    <p>     Trv. Augusto de Almeida, 44, Sala 321, Centro  , Três Rios, RJ                     </p>    <p>     CEP: 25804-130    </p>   </td>  </tr><tr><td>    <p>     J Andrades Industria e Comercio Gráfico Ltda    </p>    <p>           </p><p></p>       </td>   <td>    <p>     62.115.217/0001-02    </p>   </td>   <td>    <p>     Rua Bandeirantes, 155/167 – Vila Conceição    </p>    <p>     Diadema, SP      </p>    <p>     CEP: 09912-230    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| DS Carvalho Tecnologia Ltda | 10.286.992/0001-19 | Trv. Augusto de Almeida, 44, Sala 321, Centro , Três Rios, RJ<br>CEP: 25804-130 |
+| J Andrades Industria e Comercio Gráfico Ltda | 62.115.217/0001-02 | Rua Bandeirantes, 155/167 – Vila Conceição<br>Diadema, SP<br>CEP: 09912-230 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -25,11 +25,15 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 Quadro 1. Mestrado Profissional em Metrologia e Qualidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bruno Leite Calazans Costa</p></td>      <td rowspan="1" colspan="1"><p>2020</p></td>      <td rowspan="1" colspan="1"><p>Maio/2022 a Setembro/2022</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Bruno Leite Calazans Costa | 2020 | Maio/2022 a Setembro/2022 |
 
 Quadro 2. Doutorado em Acadêmico em Metrologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aluno(a) Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Turma</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Paulo Fernandes Liberto Linares</p></td>      <td rowspan="1" colspan="1"><p>2021</p></td>      <td rowspan="1" colspan="1"><p>Agosto/2022 a Julho/2023</p></td>     </tr>    </tbody>   </table>
+| Aluno(a) Bolsista | Turma | Período de Renovação |
+| --- | --- | --- |
+| Luis Paulo Fernandes Liberto Linares | 2021 | Agosto/2022 a Julho/2023 |
 
 **Art. 2º** A vigência da bolsa terá duração de acordo com o prazo regulamentar dos cursos, bem como estará condicionada à disponibilidade orçamentária e financeira do Inmetro.
 

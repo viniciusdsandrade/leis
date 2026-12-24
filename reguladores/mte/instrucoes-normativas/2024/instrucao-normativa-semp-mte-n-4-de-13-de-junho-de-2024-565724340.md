@@ -269,33 +269,84 @@ MAGNO LAVIGNE
 
 1º Indicador - ESFORÇO (ATENDIMENTO AO/S PÚBLICO/S PRIORITÁRIO/S; NEXO ENTRE DEMANDA E CURSO OFERTADO; SINERGIA COM OS SETORES ECONÔMICOS ESTRATÉGICOS)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>EM PARTE</p></td>     </tr>    </tbody>   </table>
+| SIM | NÃO | EM PARTE |
+| --- | --- | --- |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Atendimento ao público prioritário</p><p>Públicos prioritários:</p><p>beneficiários do seguro-desemprego;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trabalhadores desempregados cadastrados no banco de dados do SINE;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Trabalhadores empregados e desempregados afetados por processo de modernização tecnológica, choques comerciais e ou outras formas de restruturação econômica produtiva;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>beneficiários de políticas de inclusão social, como o CadÚnico, e de políticas de integração e desenvolvimento regional e local;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>internos e egressos do sistema prisional e de medidas socioeducativas;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trabalhadores resgatados de regime de trabalho forçado ou reduzido à condição análoga à de escravo;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>familiares de egressos do trabalho infantil;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trabalhadores de setores considerados estratégicos da economia, na perspectiva do desenvolvimento sustentável e da geração de trabalho, emprego e renda;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trabalhadores rurais; pescadores artesanais; aprendizes; estagiários;</p><p>pessoas com deficiências; idosos;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>trabalhadores cooperativados, em condição associativa ou autogestionada, e empreendedores individuais e coletivos;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>jovens; mulheres; negros; e LGBTQIAPN+;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Povos e comunidades tradicionais, Trabalhadores domésticos</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+1. Atendimento ao público prioritário
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Alinhamento dos cursos em relação às demandas do mundo do trabalho (local, regional, territorial, nacional)</p><p>- realização de diagnósticos e estudos prospectivos da demanda de trabalho e de qualificação social e profissional;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Cursos ofertados no campo dos setores econômicos estratégicos</p><p>- as ações de qualificação social e profissional devem estar em convergência com os setores econômicos estratégicos na perspectiva presente e futura.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+Públicos prioritários:
+
+beneficiários do seguro-desemprego;
+
+trabalhadores desempregados cadastrados no banco de dados do SINE;
+
+Trabalhadores empregados e desempregados afetados por processo de modernização tecnológica, choques comerciais e ou outras formas de restruturação econômica produtiva;
+
+beneficiários de políticas de inclusão social, como o CadÚnico, e de políticas de integração e desenvolvimento regional e local;
+
+internos e egressos do sistema prisional e de medidas socioeducativas;
+
+trabalhadores resgatados de regime de trabalho forçado ou reduzido à condição análoga à de escravo;
+
+familiares de egressos do trabalho infantil;
+
+trabalhadores de setores considerados estratégicos da economia, na perspectiva do desenvolvimento sustentável e da geração de trabalho, emprego e renda;
+
+trabalhadores rurais; pescadores artesanais; aprendizes; estagiários;
+
+pessoas com deficiências; idosos;
+
+trabalhadores cooperativados, em condição associativa ou autogestionada, e empreendedores individuais e coletivos;
+
+jovens; mulheres; negros; e LGBTQIAPN+;
+
+Povos e comunidades tradicionais, Trabalhadores domésticos
+
+2. Alinhamento dos cursos em relação às demandas do mundo do trabalho (local, regional, territorial, nacional)
+
+- realização de diagnósticos e estudos prospectivos da demanda de trabalho e de qualificação social e profissional;
+
+3. Cursos ofertados no campo dos setores econômicos estratégicos
+
+- as ações de qualificação social e profissional devem estar em convergência com os setores econômicos estratégicos na perspectiva presente e futura.
 
 2º Indicador - QUALIDADE PEDAGÓGICA (CURRÍCULO MÍNIMO CUMPRIDO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>SIM</p></td>      <td rowspan="1" colspan="1"><p>NÃO</p></td>      <td rowspan="1" colspan="1"><p>EM PARTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4. Qualidade pedagógica curricular</p><p>Os cursos de Iniciação Profissional ministrados no âmbito dos projetos de Qualificação Social e Profissional deverão contemplar carga-horária mínima de 40 horas para conteúdos básicos compreendendo, pelo menos, os seguintes temas:</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - comunicação oral e escrita, leitura e compreensão de textos;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - raciocínio lógico-matemático;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - saúde e segurança no trabalho;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - direitos humanos, sociais e trabalhistas;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - relações interpessoais no trabalho;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - orientação profissional;</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIIresponsabilidade socioambiental; e VIII - letramento digital</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+|  | SIM | NÃO | EM PARTE |
+| --- | --- | --- | --- |
+| 4. Qualidade pedagógica curricular<br>Os cursos de Iniciação Profissional ministrados no âmbito dos projetos de Qualificação Social e Profissional deverão contemplar carga-horária mínima de 40 horas para conteúdos básicos compreendendo, pelo menos, os seguintes temas: |  |  |  |
+| I - comunicação oral e escrita, leitura e compreensão de textos; |  |  |  |
+| II - raciocínio lógico-matemático; |  |  |  |
+| III - saúde e segurança no trabalho; |  |  |  |
+| IV - direitos humanos, sociais e trabalhistas; |  |  |  |
+| V - relações interpessoais no trabalho; |  |  |  |
+| VI - orientação profissional; |  |  |  |
+| VIIresponsabilidade socioambiental; e VIII - letramento digital |  |  |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>5. Cumprimento da carga horária dos conhecimentos específicos da qualificação</p><p>6. Cumprimento da carga horária mínima de 30% para as aulas práticas</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+5. Cumprimento da carga horária dos conhecimentos específicos da qualificação
+
+6. Cumprimento da carga horária mínima de 30% para as aulas práticas
 
 3º Indicador - RESULTADO (PLANEJADO X REALIZADO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>7. Quantidade cursos</p></td>      <td rowspan="1" colspan="1"><p>Planejados</p></td>      <td rowspan="1" colspan="1"><p>Ofertados</p></td>      <td rowspan="1" colspan="1"><p>Executados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8.Quantidade de Cursistas</p></td>      <td rowspan="1" colspan="1"><p>Esperados</p></td>      <td rowspan="1" colspan="1"><p>Matriculados</p></td>      <td rowspan="1" colspan="1"><p>Concluintes</p></td>     </tr>    </tbody>   </table>
+| 7. Quantidade cursos | Planejados | Ofertados | Executados |
+| --- | --- | --- | --- |
+| 8.Quantidade de Cursistas | Esperados | Matriculados | Concluintes |
 
 4º Indicador - EFICIÊNCIA (RELATÓRIO FINAL)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>9.Valor Investidos</p></td>      <td rowspan="1" colspan="1"><p>dos</p></td>      <td rowspan="1" colspan="1"><p>Recursos</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo Cursos Executados</p></td>      <td rowspan="1" colspan="1"><p>de</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo de Cursistas Concluintes</p></td>     </tr>    </tbody>   </table>
+| 9.Valor Investidos | dos | Recursos | Quantitativo Cursos Executados | de | Quantitativo de Cursistas Concluintes |
+| --- | --- | --- | --- | --- | --- |
 
 5º Indicador - EFICÁCIA (RELATÓRIO FINAL)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>10.Quantitativo de Cursos Oferecidos</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo de Vagas Oferecidas</p></td>      <td rowspan="1" colspan="1"><p>Quantitativo de Matrículas</p></td>     </tr>    </tbody>   </table>
+| 10.Quantitativo de Cursos Oferecidos | Quantitativo de Vagas Oferecidas | Quantitativo de Matrículas |
+| --- | --- | --- |
 
 6º Indicador - EFETIVIDADE SOCIAL (ACOMPANHAMENTO PÓS QUALIFICAÇÃO)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>11.Impactos gerados na vida do trabalhador</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de trabalhadores que conseguiu emprego formal</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de trabalhadores que conseguiu uma ocupação remunerada</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de trabalhadores que passou a frequentar escola regular (estudar)</p></td>      <td rowspan="1" colspan="1"><p>Quantidade de trabalhadores que passou a fazer outros cursos de qualificação social e profissional</p></td>     </tr>    </tbody>   </table>
+| 11.Impactos gerados na vida do trabalhador | Quantidade de trabalhadores que conseguiu emprego formal | Quantidade de trabalhadores que conseguiu uma ocupação remunerada | Quantidade de trabalhadores que passou a frequentar escola regular (estudar) | Quantidade de trabalhadores que passou a fazer outros cursos de qualificação social e profissional |
+| --- | --- | --- | --- | --- |
 
 ## ANEXO II — DOS ELEMENTOS DE DESPESAS AUTORIZADOS PARA AS AÇÕES QSP - FUNDO A FUNDO
 

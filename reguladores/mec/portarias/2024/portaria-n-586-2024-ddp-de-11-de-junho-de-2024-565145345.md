@@ -29,6 +29,11 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Carlos Alberto Cioce Sampaio</p></td>      <td rowspan="1" colspan="1"><p>9,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Leonardo Maltchik Garcia</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Sílvio Santos Júnior</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Tamara Silvana Menuzzi Diverio</p></td>      <td rowspan="1" colspan="1"><p>8,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Carlos Alberto Cioce Sampaio | 9,80 |
+| 2º | Leonardo Maltchik Garcia | 8,80 |
+| 3º | Sílvio Santos Júnior | 8,40 |
+| 4º | Tamara Silvana Menuzzi Diverio | 8,40 |
 
 CARLA CERDOTE DA SILVA

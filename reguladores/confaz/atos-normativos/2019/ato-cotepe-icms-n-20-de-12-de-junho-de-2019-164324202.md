@@ -23,7 +23,16 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 176ª reunião ord
 
 **Art. 1º** Fica alterado o Anexo Único do Ato COTEPE/ICMS 47/18, de 20 de setembro de 2018, na coluna referente ao "Mês de Transmissão" de "julho", que passa a vigorar com a seguinte redação:
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2019</p></td></tr><tr><td><p>INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JUL</p></td></tr><tr><td><p>I</p></td><td><p>1</p></td></tr><tr><td><p>II</p></td><td><p>2 e 3</p></td></tr><tr><td><p>III</p></td><td><p>4</p></td></tr><tr><td><p>IV</p></td><td><p>1,2,3,4</p></td></tr><tr><td><p>V - a</p></td><td><p>Até dia 13</p></td></tr><tr><td><p>V - b</p></td><td><p>Até dia 23</p></td></tr></table>
+| CALENDÁRIO 2019 |  |
+| --- | --- |
+| INCISOS DO § 1° DA CLÁUSULA VIGÉSIMA SEXTA | MÊS DE TRANSMISSÃO |
+|  | JUL |
+| I | 1 |
+| II | 2 e 3 |
+| III | 4 |
+| IV | 1,2,3,4 |
+| V - a | Até dia 13 |
+| V - b | Até dia 23 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

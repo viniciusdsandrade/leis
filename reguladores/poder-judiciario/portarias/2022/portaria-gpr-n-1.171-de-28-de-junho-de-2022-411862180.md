@@ -21,7 +21,9 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>item</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>código FC/CJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>nível, descrição e origem FC/CJ</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>nível, descrição e destino FC/CJ</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>4840</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo Permanente de Plantão Judicial - NUPLA</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo Permanente de Gestão de Metas de 1º Grau - NUPMETAS1</p></td>     </tr>    </tbody>   </table>
+| **item** | **código FC/CJ** | **nível, descrição e origem FC/CJ** | **nível, descrição e destino FC/CJ** |
+| --- | --- | --- | --- |
+| 1 | 4840 | FC-02 do Núcleo Permanente de Plantão Judicial - NUPLA | FC-02 do Núcleo Permanente de Gestão de Metas de 1º Grau - NUPMETAS1 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

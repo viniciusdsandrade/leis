@@ -21,6 +21,8 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>Origem (Nível/Descrição/Localização FC)</p></td>      <td rowspan="1" colspan="1"><p>Destino (Nível/Descrição/Localização FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5937</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Consultoria Jurídica Administrativa-CJA</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria da Ouvidoria Geral-SEOVG</p></td>     </tr>    </tbody>   </table>
+| item | código FC | Origem (Nível/Descrição/Localização FC) | Destino (Nível/Descrição/Localização FC) |
+| --- | --- | --- | --- |
+| 1 | 5937 | FC-05 da Consultoria Jurídica Administrativa-CJA | FC-05 da Secretaria da Ouvidoria Geral-SEOVG |
 
 Des. CRUZ MACEDO

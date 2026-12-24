@@ -39,7 +39,13 @@ CÓRNEA/ESCLERA: 24.07
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 04 GO 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Francisco Weliton Rodrigues, oftalmologista, CRM 6528 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Anicézio de Paula Ribeiro, oftalmologista, CRM 12394 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Mayana Freitas Lopes Favoran, oftalmologista, CRM 15487 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 04 GO 14
+
+I - responsável técnico: Francisco Weliton Rodrigues, oftalmologista, CRM 6528 - GO;
+
+II - membro: Anicézio de Paula Ribeiro, oftalmologista, CRM 12394 - GO;
+
+III - membro: Mayana Freitas Lopes Favoran, oftalmologista, CRM 15487 - GO.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

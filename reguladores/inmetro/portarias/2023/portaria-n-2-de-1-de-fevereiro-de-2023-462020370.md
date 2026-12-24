@@ -23,7 +23,18 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** - Tornar pública a renovação de bolsas concedidas a pesquisadores e técnicos selecionados no âmbito do Edital 1/2021, listados no quadro abaixo, por um período de até 12 (doze) meses, a contar de 02/01/2023, conforme disponibilidade orçamentária e financeira, objetivando a continuidade das atividades de pesquisa e desenvolvimento em Infraestrutura da Qualidade, no Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>BOLSISTA</p></td>      <td rowspan="1" colspan="1"><p>NÍVEL DA BOLSA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Christiano Passoni Cardoso</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ekeveliny Amabile Veschi</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Giulia Gall Delgado de Souza</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gonzalo Guillermo Visbal Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-2A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jeferson André Chaves Chedid</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lucas Lima Ramos Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Oscar de Souza Monteiro</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regina Cássia Mattos de Paula</p></td>      <td rowspan="1" colspan="1"><p>DCT-3B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo de Oliveira Garcia Soares</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Solange Rodrigues Ferreira</p></td>      <td rowspan="1" colspan="1"><p>DCT-3C 100%</p></td>     </tr>    </tbody>   </table>
+| BOLSISTA | NÍVEL DA BOLSA |
+| --- | --- |
+| Christiano Passoni Cardoso | DCT-5A 100% |
+| Ekeveliny Amabile Veschi | DCT-3C 100% |
+| Giulia Gall Delgado de Souza | DCT-5B 100% |
+| Gonzalo Guillermo Visbal Silva | DCT-2A 100% |
+| Jeferson André Chaves Chedid | DCT-3B 100% |
+| Lucas Lima Ramos Ferreira | DCT-5B 100% |
+| Oscar de Souza Monteiro | DCT-7A 100% |
+| Regina Cássia Mattos de Paula | DCT-3B 100% |
+| Rodrigo de Oliveira Garcia Soares | DCT-5B 100% |
+| Solange Rodrigues Ferreira | DCT-3C 100% |
 
 **Art. 2º** - Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

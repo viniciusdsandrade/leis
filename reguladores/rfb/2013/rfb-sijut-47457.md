@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47457/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47457/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47457"
-sha256_texto: "9181646e08a7eddcfa7cecb4b347c5faede00f19214f0e1f403e359be940f22c"
+sha256_texto: "1ef5593cf7fdeb1ddfc4992907d0c2a23608986d8ebac48ca5b896eb61d3f90a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 233, de 31 de outubro de 2013
@@ -25,6 +25,12 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso
 
 Artigo único. Fica autorizado o fornecimento de 3.240 selos de controle Vinho Amarelo ao estabelecimento importador Layoanny Importadora Ltda, inscrito no CNPJ sob nº 15.803.934/0001-39 e Registro Especial de Importador nº 10106/417 para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Vina Catrala, Ruta Lo Orozco s/n, Km 10, Casablanca – Chile.
 
-<table>   <tr>    <td>    <p>Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Graduação    Alcoólica</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Unidades    Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Chardonnay Grand Reserva Limited Edition</p>    </td>    <td>    <p>Catrala</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14º</p>    </td>    <td>    <p>2010</p>    </td>    <td>    <p>240</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Gewurztraminer Limited Edition</p>    </td>    <td>    <p>Catrala</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14º</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>840</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Branco Seco Fino Sauvignon Blanc Limited Edition</p>    </td>    <td>    <p>Catrala</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>13,5º</p>    </td>    <td>    <p>2011</p>    </td>    <td>    <p>1.200</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Merlot Grand Reserve Limited Edition</p>    </td>    <td>    <p>Catrala</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14º</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>360</p>    </td>   </tr>   <tr>    <td>    <p>Vinho    Tinto Seco Fino Pinot Noir   Grand    Reserva Limited Edition</p>    </td>    <td>    <p>Catrala</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>14º</p>    </td>    <td>    <p>2009</p>    </td>    <td>    <p>600</p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino Chardonnay Grand Reserva Limited Edition | Catrala | 750 ml | 14º | 2010 | 240 |
+| Vinho Branco Seco Fino Gewurztraminer Limited Edition | Catrala | 750 ml | 14º | 2013 | 840 |
+| Vinho Branco Seco Fino Sauvignon Blanc Limited Edition | Catrala | 750 ml | 13,5º | 2011 | 1.200 |
+| Vinho Tinto Seco Fino Merlot Grand Reserve Limited Edition | Catrala | 750 ml | 14º | 2009 | 360 |
+| Vinho Tinto Seco Fino Pinot Noir Grand Reserva Limited Edition | Catrala | 750 ml | 14º | 2009 | 600 |
 
 VALMOR JOSÉ LÁZZARI

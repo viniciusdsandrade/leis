@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>SP</p></td><td><p>Agudos</p></td><td><p>350070</p></td><td><p>9009523</p></td><td><p>Opção III</p></td><td><p>4 (quatro)</p></td><td><p>82.41</p></td><td><p>25000.062257/2018-13</p></td><td><p>R$ 1.200.000,00</p></td><td><p>Municipal</p></td><td><p>18314</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Agudos | 350070 | 9009523 | Opção III | 4 (quatro) | 82.41 | 25000.062257/2018-13 | R$ 1.200.000,00 | Municipal | 18314 |

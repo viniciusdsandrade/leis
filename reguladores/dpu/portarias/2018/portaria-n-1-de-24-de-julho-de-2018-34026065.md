@@ -21,7 +21,23 @@ A CORREGEDORA-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, in
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table><tr></tr><tr><td><p><strong>Unidades</strong></p></td><td><p><strong>Datas</strong></p></td></tr><tr><td><p>Ribeirão Preto/SP</p></td><td><p>30 e 31 de julho</p></td></tr><tr><td><p>Campinas/SP</p></td><td><p>02 e 03 de agosto</p></td></tr><tr><td><p>Sorocaba/SP</p></td><td><p>06 e 07 de agosto</p></td></tr><tr><td><p>Registro/SP</p></td><td><p>09 e 10 de agosto</p></td></tr><tr><td><p>Mogi das Cruzes</p></td><td><p>27 e 28 de agosto</p></td></tr><tr><td><p>São José dos Campos</p></td><td><p>28 e 29 de agosto</p></td></tr><tr><td><p>São Bernardo do Campo</p></td><td><p>30 e 31 de agosto</p></td></tr><tr><td><p>Manaus/AM</p></td><td><p>17, 18 e 19 de setembro</p></td></tr><tr><td><p>Boa Vista/RO</p></td><td><p>20 e 21 de setembro</p></td></tr><tr><td><p>Rio Branco/AC</p></td><td><p>22, 23 e 24 de outubro</p></td></tr><tr><td><p>Porto Velho/RO</p></td><td><p>24, 25 e 26 de outubro</p></td></tr><tr><td><p>Altamira/PA</p></td><td><p>19 e 20 de novembro</p></td></tr><tr><td><p>Santarém/PA</p></td><td><p>22 e 23 de novembro</p></td></tr><tr><td><p>Belém/PA</p></td><td><p>26, 27, 28 e 29 de novembro</p></td></tr><tr><td><p>Macapá/AP</p></td><td><p>29 e 30 de novembro</p></td></tr></table>
+| **Unidades** | **Datas** |
+| --- | --- |
+| Ribeirão Preto/SP | 30 e 31 de julho |
+| Campinas/SP | 02 e 03 de agosto |
+| Sorocaba/SP | 06 e 07 de agosto |
+| Registro/SP | 09 e 10 de agosto |
+| Mogi das Cruzes | 27 e 28 de agosto |
+| São José dos Campos | 28 e 29 de agosto |
+| São Bernardo do Campo | 30 e 31 de agosto |
+| Manaus/AM | 17, 18 e 19 de setembro |
+| Boa Vista/RO | 20 e 21 de setembro |
+| Rio Branco/AC | 22, 23 e 24 de outubro |
+| Porto Velho/RO | 24, 25 e 26 de outubro |
+| Altamira/PA | 19 e 20 de novembro |
+| Santarém/PA | 22 e 23 de novembro |
+| Belém/PA | 26, 27, 28 e 29 de novembro |
+| Macapá/AP | 29 e 30 de novembro |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará, sempre que possível, uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67523/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67523/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67523"
-sha256_texto: "07db9de9e80b3f8c56b78c68fe0c734d085c2cfbc32666bf82a021284974cd58"
+sha256_texto: "79bb33f89218dfe3a2da674df168c98432b7999a56dcec4a03d8ecd326c9e06f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/REC nº 12, de 2 de setembro de 2015
@@ -25,7 +25,13 @@ O Inspetor da Receita Federal do Brasil no Recife, no uso da competência que lh
 
 INCLUIR no Registro de Ajudantes de Despachantes Aduaneiros as pessoas físicas:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INSCRIÇÃO  			Nº</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.641</p>  		</td>  		<td>  			<p>Marco  			Aurélio Coutinho Estela de Melo   			</p>  		</td>  		<td>  			<p>041.469.254-36</p>  		</td>  		<td>  			<p>10480.726634/2015-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.642</p>  		</td>  		<td>  			<p>Rafael  			Figueiredo Pedrosa</p>  		</td>  		<td>  			<p>097.125.784-10</p>  		</td>  		<td>  			<p>10480.727496/2015-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.643</p>  		</td>  		<td>  			<p>Marcelo  			José Meira Nunes</p>  		</td>  		<td>  			<p>334.071.424-04</p>  		</td>  		<td>  			<p>10480.727765/2015-83</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.644</p>  		</td>  		<td>  			<p>Suane  			Santos de França</p>  		</td>  		<td>  			<p>103.771.114-90</p>  		</td>  		<td>  			<p>10480.728013/2015-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>4A.0.645</p>  		</td>  		<td>  			<p>Marco  			Aurélio Vieira de Sousa</p>  		</td>  		<td>  			<p>224.930.978-74</p>  		</td>  		<td>  			<p>10480.728087/2015-76</p>  		</td>  	</tr>  </table>
+| INSCRIÇÃO Nº | NOME | CPF | PROCESSO Nº |
+| --- | --- | --- | --- |
+| 4A.0.641 | Marco Aurélio Coutinho Estela de Melo | 041.469.254-36 | 10480.726634/2015-89 |
+| 4A.0.642 | Rafael Figueiredo Pedrosa | 097.125.784-10 | 10480.727496/2015-55 |
+| 4A.0.643 | Marcelo José Meira Nunes | 334.071.424-04 | 10480.727765/2015-83 |
+| 4A.0.644 | Suane Santos de França | 103.771.114-90 | 10480.728013/2015-30 |
+| 4A.0.645 | Marco Aurélio Vieira de Sousa | 224.930.978-74 | 10480.728087/2015-76 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

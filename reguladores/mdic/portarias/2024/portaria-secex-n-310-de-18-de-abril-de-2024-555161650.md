@@ -25,7 +25,10 @@ A SECRETÁRIA DE COMÉRCIO EXTERIOR, DO MINISTÉRIO DO DESENVOLVIMENTO, INDÚSTR
 
 "Art. 33-A. A cota frango e peru in natura, concedida pela União Europeia por meio do Regulamento (CE) nº 1385/2007, de 26 de novembro de 2007, pelo Regulamento de Execução (UE) nº 2019/386, de 11 de março de 2019, pelo Regulamento de Execução (UE) 2020/761, de 17 de dezembro de 2019, pelo Regulamento de Execução (UE) nº 2021/760, de 7 de maio de 2021, pela Decisão (UE) 2023/1056 do Conselho, de 25 de maio de 2023, pelo Regulamento de Execução (UE) 2023/1629, de 9 de agosto de 2023, e pelo Regulamento de Execução (UE) 2024/567, de 14 de fevereiro de 2024, compreende as seguintes cotas específicas, seus respectivos contingentes anuais, países de destino e tarifas específicas e ad valorem aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo da Cota</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO NCM</p></td>      <td rowspan="1" colspan="1"><p>CONTINGENTE</p></td>      <td rowspan="1" colspan="1"><p>TARIFA INTRACOTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09.4410</p></td>      <td rowspan="1" colspan="1"><p>0207.14.00</p></td>      <td rowspan="1" colspan="1"><p>Pedaços e miudezas, comestíveis de galos/galinhas, congelados</p></td>      <td rowspan="1" colspan="1"><p>15.050 toneladas, por ano, para a União Europeia.</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09.4420</p></td>      <td rowspan="1" colspan="1"><p>0207.27.00</p></td>      <td rowspan="1" colspan="1"><p>Carnes de peruas/perus, em pedaços e miudezas, congeladas</p></td>      <td rowspan="1" colspan="1"><p>4..420 toneladas, por ano, para a União Europeia.</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>     </tr>    </tbody>   </table>
+| Tipo da Cota | CLASSIFICAÇÃO NCM | DESCRIÇÃO NCM | CONTINGENTE | TARIFA INTRACOTA |
+| --- | --- | --- | --- | --- |
+| 09.4410 | 0207.14.00 | Pedaços e miudezas, comestíveis de galos/galinhas, congelados | 15.050 toneladas, por ano, para a União Europeia. | 0% |
+| 09.4420 | 0207.27.00 | Carnes de peruas/perus, em pedaços e miudezas, congeladas | 4..420 toneladas, por ano, para a União Europeia. | 0% |
 
 " (NR)
 

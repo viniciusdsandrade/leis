@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>PROGRAMA</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>PORTE</p></td>      <td rowspan="1" colspan="1"><p>PROPOSTA SISMOB</p></td>      <td rowspan="1" colspan="1"><p>NUP/SEI</p></td>      <td rowspan="1" colspan="1"><p>HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA PROPOSTA</p><p>(R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR REPASSADO</p><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>2012 PAC2</p></td>      <td rowspan="1" colspan="1"><p>FERRAZ DE VASCONCELOS</p></td>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>12240.956000/1120-01</p></td>      <td rowspan="1" colspan="1"><p>25000.105620/2012-15</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.344/GM/MS, DE 29 DE JUNHO DE 2012</p></td>      <td rowspan="1" colspan="1"><p>2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | PROGRAMA | MUNICÍPIO | PORTE | PROPOSTA SISMOB | NUP/SEI | HABILITAÇÃO | VALOR DA PROPOSTA<br>(R$) | VALOR REPASSADO<br>(R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 2012 PAC2 | FERRAZ DE VASCONCELOS | II | 12240.956000/1120-01 | 25000.105620/2012-15 | PORTARIA Nº 1.344/GM/MS, DE 29 DE JUNHO DE 2012 | 2.000.000,00 | 200.000,00 |

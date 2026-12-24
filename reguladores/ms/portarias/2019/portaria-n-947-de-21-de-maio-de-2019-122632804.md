@@ -43,4 +43,6 @@ JOÃO GABBARDO REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Tipo</p></td><td><p>Fundo para repasse</p></td><td><p>Portaria de Habilitação em custeio</p></td><td><p>Valor anual a ser restabelecido</p></td></tr><tr><td><p>GO</p></td><td><p>Doverlândia</p></td><td><p>520725</p></td><td><p>6698670</p></td><td><p>USB</p></td><td><p>Municipal</p></td><td><p>Portaria nº 306/GM/MS, de 25 de fevereiro de 2011</p></td><td><p>R$ 157.500,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Tipo | Fundo para repasse | Portaria de Habilitação em custeio | Valor anual a ser restabelecido |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Doverlândia | 520725 | 6698670 | USB | Municipal | Portaria nº 306/GM/MS, de 25 de fevereiro de 2011 | R$ 157.500,00 |

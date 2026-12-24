@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47639/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47639/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47639"
-sha256_texto: "e46a647cda12a7b4a80e89262879aee18192814a2e63693236826ad675ecc810"
+sha256_texto: "cec86b7d496206efdc057ab1d4cee87caf8c19172c81bf6c8b0bd88aa726a895"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MOS nº 12, de 8 de novembro de 2013
@@ -43,4 +43,8 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>04.333.914/0001-25 </p>    </td>    <td>    <p>CONSTRUTORA AFONSO BEZERRA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>08.532.996/0001-98 </p>    </td>    <td>    <p>MARISAL LTDA </p>    </td>   </tr>   <tr>    <td>    <p>09.098.146/0001-96 </p>    </td>    <td>    <p>INSTITUTO DE MAMA DE MOSSORO    LTDA - ME </p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 04.333.914/0001-25 | CONSTRUTORA AFONSO BEZERRA LTDA - ME |
+| 08.532.996/0001-98 | MARISAL LTDA |
+| 09.098.146/0001-96 | INSTITUTO DE MAMA DE MOSSORO LTDA - ME |

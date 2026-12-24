@@ -43,4 +43,6 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 Cronograma
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Projeto</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de publicação de edital</p></td>      <td rowspan="1" colspan="1"><p>Estimativa de leilão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-153/158/163/280/282/470/480/SC SC-108/110/114/120/135/155/157/163/280/283/350/ 355/370/386/410/412/416/417/418/421/445/452/453/480/486</p></td>      <td rowspan="1" colspan="1"><p>2º Semestre de 2023</p></td>      <td rowspan="1" colspan="1"><p>2º Semestre de 2023</p></td>     </tr>    </tbody>   </table>
+| Projeto | Estimativa de publicação de edital | Estimativa de leilão |
+| --- | --- | --- |
+| BR-153/158/163/280/282/470/480/SC SC-108/110/114/120/135/155/157/163/280/283/350/ 355/370/386/410/412/416/417/418/421/445/452/453/480/486 | 2º Semestre de 2023 | 2º Semestre de 2023 |

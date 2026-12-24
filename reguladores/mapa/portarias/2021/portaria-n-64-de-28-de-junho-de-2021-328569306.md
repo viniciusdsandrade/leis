@@ -21,6 +21,8 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DO
 
 Habilitar o Médico Veterinário abaixo discriminado para realizar a emissão de Guia de Trânsito Animal/GTA para aves, suídeos, equídeos e ruminantes em eventos com aglomeração animal no âmbito do Estado do Pará, no(s) município(s) de Santana do Araguaia, Redenção, Pau D'Arco, Cumaru do Norte, Santa Maria das Barreiras e Conceição do Araguaia, conforme prevê a Instrução Normativa nº 22, de 20 de junho de 2013:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-primário</p></td>      <td rowspan="1" colspan="1"><p>UF-VP</p></td>      <td rowspan="1" colspan="1"><p>N° CRMV-VS</p></td>      <td rowspan="1" colspan="1"><p>UF-VS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gildon Brito Pimentel</p></td>      <td rowspan="1" colspan="1"><p>04125</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>xxx</p></td>      <td rowspan="1" colspan="1"><p>xxx</p></td>     </tr>    </tbody>   </table>
+| NOME | N° CRMV-primário | UF-VP | N° CRMV-VS | UF-VS |
+| --- | --- | --- | --- | --- |
+| Gildon Brito Pimentel | 04125 | PA | xxx | xxx |
 
 LUIZ PINTO DE OLIVEIRA

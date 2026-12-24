@@ -23,7 +23,9 @@ O Presidente da COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Projeto, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1. Nome: Projeto de Expansão e Aperfeiçoamento da Educação Infantil e do Ensino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fundamental em Florianópolis - 2ª Fase - (PRAEB - 2)</p></td>     </tr>    </tbody>   </table>
+1. Nome: Projeto de Expansão e Aperfeiçoamento da Educação Infantil e do Ensino
+
+Fundamental em Florianópolis - 2ª Fase - (PRAEB - 2)
 
 2\. Mutuário: Município de Florianópolis - SC
 

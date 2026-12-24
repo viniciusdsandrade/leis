@@ -45,4 +45,6 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>CE</p></td><td><p>Caucaia</p></td><td><p>230370</p></td><td><p>93463092</p></td><td><p>Opção VIII</p></td><td><p>9 (nove)</p></td><td><p>82.43</p></td><td><p>25000.017593//2018-10</p></td><td><p>3.000.000,00</p></td><td><p>Municipal</p></td><td><p>18088</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CE | Caucaia | 230370 | 93463092 | Opção VIII | 9 (nove) | 82.43 | 25000.017593//2018-10 | 3.000.000,00 | Municipal | 18088 |

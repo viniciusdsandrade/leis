@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57157/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57157/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57157"
-sha256_texto: "c2bad9966896910b84690518961a587b4f2b074751ce635df65eba55361ad212"
+sha256_texto: "687e43c54ac1a3ed38fdac95ce3c063b1882766f8afc2728169ca4746e505481"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 39, de 7 de outubro de 2014
@@ -29,7 +29,11 @@ DECLARA:
 
 **Art. 2º** Cancelado o número do Registro Especial do estabelecimento abaixo indicado, na atividade de Usuário – UP 08114/00035 concedido pelo ADE nº 045/2010.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO:  			  			</p>  		</td>  		<td>  			<p>GT  			EDITORA E GRÁFICA LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CPF/CNPJ:  			  			</p>  		</td>  		<td>  			<p>64.133.119/0001-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENDEREÇO:  			  			</p>  		</td>  		<td>  			<p>RUA  			ANTONIO BENTO, 92 – BAIRRO SANTA PAULA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>CEP:   			09520-050 — SÃO CAETANO DO SUL – SP</p>  		</td>  	</tr>  </table>
+| INTERESSADO: | GT EDITORA E GRÁFICA LTDA |
+| --- | --- |
+| CPF/CNPJ: | 64.133.119/0001-15 |
+| ENDEREÇO: | RUA ANTONIO BENTO, 92 – BAIRRO SANTA PAULA |
+|  | CEP: 09520-050 — SÃO CAETANO DO SUL – SP |
 
 **Art. 3º** Fica vedada a concessão de novo Registro Especial, pelo prazo de 5 (cinco) anos-calendário, ao estabelecimento supracitado, conforme artigo 7º, § 4º da Instrução Normativa RFB nº 976, de 7 de dezembro de 2009.
 

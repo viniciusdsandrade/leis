@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55988/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55988/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55988"
-sha256_texto: "0ec69a218918775b5ecd81dc63906af10803f0c95f38f96579db431485b6aba9"
+sha256_texto: "76a758f010ed9d6aa138d6528297c44cd764def35f1a30248ce7beb7d1425ff9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 7, de 9 de setembro de 2014
@@ -25,7 +25,13 @@ O Inspetor - Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortal
 
 **Art. 1º** Incluídos no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>SILVIA  				BELCHIOR DE SOUZA FERNANDES</p>  			</td>  			<td>  				<p>000.156.503-67</p>  			</td>  			<td>  				<p>11131.720977/2014-81</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>DIÊGO  				BARBOSA DA SILVA</p>  			</td>  			<td>  				<p>605.681.183-24</p>  			</td>  			<td>  				<p>11131.720797/2014-08</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>FABRÍCIO  				MENDES VEIGA</p>  			</td>  			<td>  				<p>331.654.998-61</p>  			</td>  			<td>  				<p>11131.720804/2014-63</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CARLOS  				EDUARDO BARROSO ROCHA</p>  			</td>  			<td>  				<p>003.272.963-48</p>  			</td>  			<td>  				<p>11131.720981/2014-40</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>IPIO  				DOS SANTOS CORREA</p>  			</td>  			<td>  				<p>097.453.466-83</p>  			</td>  			<td>  				<p>11131.721048/2014-90</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| SILVIA BELCHIOR DE SOUZA FERNANDES | 000.156.503-67 | 11131.720977/2014-81 |
+| DIÊGO BARBOSA DA SILVA | 605.681.183-24 | 11131.720797/2014-08 |
+| FABRÍCIO MENDES VEIGA | 331.654.998-61 | 11131.720804/2014-63 |
+| CARLOS EDUARDO BARROSO ROCHA | 003.272.963-48 | 11131.720981/2014-40 |
+| IPIO DOS SANTOS CORREA | 097.453.466-83 | 11131.721048/2014-90 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro retromencionados deverão, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Despachante Aduaneiro e Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADE-COANA nº 27, de 17 de setembro de 2013.
 

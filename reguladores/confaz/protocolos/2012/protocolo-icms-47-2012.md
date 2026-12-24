@@ -31,6 +31,8 @@ Altera o Protocolo ICMS 188, de 11 de dezembro de 2009, que dispõe sobre a subs
 
 XI – OUTROS
 
-<table><tr><td>     <p>             <strong>        ITEM        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        NCM/SH        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        DESCRIÇÃO        </strong></p><p></p>                      </td>   </tr><tr><td>     <p>             "14       </p><p></p>               </td>    <td>     <p>             2924.29.91 2925.11.00 2929.90.11 2905.43.00 2905.44.00    2940.00.93 1702.19.00 1702.30.19 2106.90.30 3824.90.89                   </p><p></p>               </td>    <td>     <p>             Edulcorantes em geral (aspartame,    sacarina e seus sais, acido ciclamico de sódio e seus sais, manitol,    d-glucitol, sorbitol, polialcool, maltitol) em embalagem de conteúdo igual ou    inferior a 5 litros"       </p><p></p>               </td>   </tr></table>
+| **ITEM** | **NCM/SH** | **DESCRIÇÃO** |
+| --- | --- | --- |
+| "14 | 2924.29.91 2925.11.00 2929.90.11 2905.43.00 2905.44.00 2940.00.93 1702.19.00 1702.30.19 2106.90.30 3824.90.89 | Edulcorantes em geral (aspartame, sacarina e seus sais, acido ciclamico de sódio e seus sais, manitol, d-glucitol, sorbitol, polialcool, maltitol) em embalagem de conteúdo igual ou inferior a 5 litros" |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.

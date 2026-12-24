@@ -41,4 +41,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>PORTARIA DE HABILITAÇÃO EM CUSTEIO</p></td><td><p>INCENTIVO FINANCEIRO DE CUSTEIO ANUAL R$</p></td><td><p>VALOR DO REPASSE A SER SUSPENSO ANUAL R$</p></td></tr><tr><td><p>293135</p></td><td><p>BA</p></td><td><p>TEIXEIRA DE FREITAS</p></td><td><p>2301318</p></td><td><p>MUNICIPAL</p></td><td><p>Portaria nº 1.141/GM/MS, de 26 de maio de 2014</p></td><td><p>R$ 3.600.000,00</p></td><td><p>R$ 3.600.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | PORTARIA DE HABILITAÇÃO EM CUSTEIO | INCENTIVO FINANCEIRO DE CUSTEIO ANUAL R$ | VALOR DO REPASSE A SER SUSPENSO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 293135 | BA | TEIXEIRA DE FREITAS | 2301318 | MUNICIPAL | Portaria nº 1.141/GM/MS, de 26 de maio de 2014 | R$ 3.600.000,00 | R$ 3.600.000,00 |

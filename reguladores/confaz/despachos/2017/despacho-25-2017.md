@@ -27,19 +27,29 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>EMC SISTEMAS LTDA</p> </td> <td> <p>04.507.969/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0132017, nome:</p> <p>Frente de Loja EMC, versão: 9.1.0.0, código MD5: 9ED644F96CB2793897F38DE2F59B69BD *SISTEMA</p> </td> </tr><tr><td> <p>IASIS INFORMÁTICA AVANÇADA SISTEMAS LTDA ME</p> </td> <td> <p>26.368.869/000187</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL2082016, nome:</p> <p>TSVENDA, versão: 1.0, código MD5: 9FCFFD3AD22130B67FB23FDB5F48D831 * TSVENDA</p> </td> </tr><tr><td> <p>NET INFORMÁTICA E AUTOMAÇÃO LTDA</p> </td> <td> <p>41.061.227/0001-24</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0122017, nome:</p> <p>Caixa 2000, versão: 8.9.0.0, código MD5: DC7F90AA614FBFA7E290CD2C7D8EB6AF *CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EMC SISTEMAS LTDA | 04.507.969/0001-04 | Laudo de Análise Funcional PAF-ECF número: POL0132017, nome:<br>Frente de Loja EMC, versão: 9.1.0.0, código MD5: 9ED644F96CB2793897F38DE2F59B69BD \*SISTEMA |
+| IASIS INFORMÁTICA AVANÇADA SISTEMAS LTDA ME | 26.368.869/000187 | Laudo de Análise Funcional PAF-ECF número: POL2082016, nome:<br>TSVENDA, versão: 1.0, código MD5: 9FCFFD3AD22130B67FB23FDB5F48D831 \* TSVENDA |
+| NET INFORMÁTICA E AUTOMAÇÃO LTDA | 41.061.227/0001-24 | Laudo de Análise Funcional PAF-ECF número: POL0122017, nome:<br>Caixa 2000, versão: 8.9.0.0, código MD5: DC7F90AA614FBFA7E290CD2C7D8EB6AF \*CAIXA |
 
 2\. Universidade federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TRILINK TECNOLOGIA LTDA-ME</p> </td> <td> <p>26.769.047/0001-08</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0012017, nome:Syspro ERP, versão: 1.0.0.0, código MD5: 839b13710b0cafa98c2606cea9a6abc8</p> <p>*SysproClient</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TRILINK TECNOLOGIA LTDA-ME | 26.769.047/0001-08 | Laudo de Análise Funcional PAF-ECF número: UFG0012017, nome:Syspro ERP, versão: 1.0.0.0, código MD5: 839b13710b0cafa98c2606cea9a6abc8<br>\*SysproClient |
 
 3\. Universidade Potiguar - UNP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ALFA COMERCIAL DE MAQUINAS LTDA</p> </td> <td> <p>04.212.717.0001-58</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNP1722017, nome: MAXIFRENTEPDV, versão: 2017.2.10, código MD5:</p> <p>711E42EB044F0AFC0FED59629F3A0D59</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ALFA COMERCIAL DE MAQUINAS LTDA | 04.212.717.0001-58 | Laudo de Análise Funcional PAF-ECF número: UNP1722017, nome: MAXIFRENTEPDV, versão: 2017.2.10, código MD5:<br>711E42EB044F0AFC0FED59629F3A0D59 |
 
 4\. Universiade Luterana do Brasil - ULB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>INFO WORD TECNOLOGIA E INFORMATICA LTDA ME</p> </td> <td> <p>00.959.246/0001-95</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: ULB0022016R2, nome: AUTOMAFACIL PDV, versão:5.0.0, código MD5:</p> <p>80437C109826AB652DC46AFFD4E509D3</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| INFO WORD TECNOLOGIA E INFORMATICA LTDA ME | 00.959.246/0001-95 | Laudo de Análise Funcional PAF-ECF número: ULB0022016R2, nome: AUTOMAFACIL PDV, versão:5.0.0, código MD5:<br>80437C109826AB652DC46AFFD4E509D3 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO A SER DESABILITADO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO</p></td><td><p>Nº DE LEITOS RECLASSIFICADOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL - ACRÉSCIMO</p></td></tr><tr><td><p>PB</p></td><td><p>250750</p></td><td><p>JOÃO PESSOA</p></td><td><p>HOSPITAL UNIVERSITÁRIO LAURO WANDERLEY</p></td><td><p>2400243</p></td><td><p>MUNICIPAL</p></td><td><p>107375</p></td><td><p>TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>TIPO III</p></td><td><p>26.04 - UTI III ADULTO</p></td><td><p>14</p></td><td><p>14</p></td><td><p>R$ 122.272,08</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO A SER DESABILITADO | TIPO | CÓDIGO E DESCRIÇÃO DA RECLASSIFICAÇÃO | Nº DE LEITOS RECLASSIFICADOS | TOTAL DE Nº LEITOS | VALOR ANUAL - ACRÉSCIMO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 250750 | JOÃO PESSOA | HOSPITAL UNIVERSITÁRIO LAURO WANDERLEY | 2400243 | MUNICIPAL | 107375 | TIPO II | 26.01 - UTI II ADULTO | TIPO III | 26.04 - UTI III ADULTO | 14 | 14 | R$ 122.272,08 |

@@ -35,7 +35,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 16 GO 03</p></td></tr><tr><td><p>VII - membro: Janduy Gil de Sousa Silva, cirurgiã geral, CRM 20493.</p></td></tr></table>
+Nº do SNT 1 01 16 GO 03
+
+VII - membro: Janduy Gil de Sousa Silva, cirurgiã geral, CRM 20493.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 11 da Portaria nº 637/SAS/MS, de 28 de maio de 2019, publicada no Diário Oficial da União nº 104, de 31 de maio de 2019, Seção 1, páginas 62 e 63, o membro a seguir:
 
@@ -43,7 +45,9 @@ RIM: 24.08
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 17 GO 02</p></td></tr><tr><td><p>VIII - membro: Bruno Ferreira Russo, cirurgião geral, CRM 24888.</p></td></tr></table>
+Nº do SNT 1 01 17 GO 02
+
+VIII - membro: Bruno Ferreira Russo, cirurgião geral, CRM 24888.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 4° da Portaria nº 1.403/SAS/MS, de 5 de setembro de 2018, publicada no Diário Oficial da União nº 177, de 13 de setembro de 2018, Seção 1, página 80, o membro a seguir:
 
@@ -51,7 +55,9 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 11 01 PR 22</p></td></tr><tr><td><p>XI - membro: Gustavo Yuzo Gapski Yamamoto, oftalmologista, CRM 32213.</p></td></tr></table>
+Nº do SNT 1 11 01 PR 22
+
+XI - membro: Gustavo Yuzo Gapski Yamamoto, oftalmologista, CRM 32213.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

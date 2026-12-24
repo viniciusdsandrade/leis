@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>YELINA IZQUIERDO RODRIGUEZ</p></td><td><p>V970061Y</p></td><td><p>5000038</p></td><td><p>25000.219906/2013-50</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| YELINA IZQUIERDO RODRIGUEZ | V970061Y | 5000038 | 25000.219906/2013-50 |

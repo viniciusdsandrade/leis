@@ -43,4 +43,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150140</p></td>      <td rowspan="1" colspan="1"><p>BELEM</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL REGIONAL PÚBLICO DR. ABELARDO SANTOS</p></td>      <td rowspan="1" colspan="1"><p>9917322</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>154108</p></td>      <td rowspan="1" colspan="1"><p>15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE</p><p>15.05 - ATENCAO ESPECIALIZADA EM DRC COM DIALISE PERITONEAL</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150140 | BELEM | HOSPITAL REGIONAL PÚBLICO DR. ABELARDO SANTOS | 9917322 | ESTADUAL | 154108 | 15.04 - ATENÇÃO ESPECIALIZADA EM DRC COM HEMODIALISE<br>15.05 - ATENCAO ESPECIALIZADA EM DRC COM DIALISE PERITONEAL |

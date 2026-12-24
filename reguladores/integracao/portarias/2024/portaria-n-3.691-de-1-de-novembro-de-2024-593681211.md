@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Itaipulândia</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>318</p></td>      <td rowspan="1" colspan="1"><p>17/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038427/2024-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>Faxinal</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>12.031</p></td>      <td rowspan="1" colspan="1"><p>02/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038307/2024-14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Hulha Negra</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>2.777</p></td>      <td rowspan="1" colspan="1"><p>09/10/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038549/2024-08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>Pinheiro Machado</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>1395</p></td>      <td rowspan="1" colspan="1"><p>27/09/2024</p></td>      <td rowspan="1" colspan="1"><p>59051.038550/2024-24</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PR | Itaipulândia | Vendaval - 1.3.2.1.5 | 318 | 17/10/2024 | 59051.038427/2024-11 |
+| PR | Faxinal | Estiagem - 1.4.1.1.0 | 12.031 | 02/10/2024 | 59051.038307/2024-14 |
+| RS | Hulha Negra | Chuvas Intensas - 1.3.2.1.4 | 2.777 | 09/10/2024 | 59051.038549/2024-08 |
+| RS | Pinheiro Machado | Chuvas Intensas - 1.3.2.1.4 | 1395 | 27/09/2024 | 59051.038550/2024-24 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

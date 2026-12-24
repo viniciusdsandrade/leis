@@ -21,6 +21,12 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Londrina/PR</p></td>      <td rowspan="1" colspan="1"><p>04 e 05 de outubro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caruaru/PE</p></td>      <td rowspan="1" colspan="1"><p>14 e 15 de outubro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recife/PE</p></td>      <td rowspan="1" colspan="1"><p>18 a 22 de outubro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cascavel/PR</p></td>      <td rowspan="1" colspan="1"><p>26 e 27 de outubro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belo Horizonte/MG</p></td>      <td rowspan="1" colspan="1"><p>08 a 11 de novembro de 2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Umuarama/PR</p></td>      <td rowspan="1" colspan="1"><p>22 e 23 de novembro de 2021</p></td>     </tr>    </tbody>   </table>
+| Londrina/PR | 04 e 05 de outubro de 2021 |
+| --- | --- |
+| Caruaru/PE | 14 e 15 de outubro de 2021 |
+| Recife/PE | 18 a 22 de outubro de 2021 |
+| Cascavel/PR | 26 e 27 de outubro de 2021 |
+| Belo Horizonte/MG | 08 a 11 de novembro de 2021 |
+| Umuarama/PR | 22 e 23 de novembro de 2021 |
 
 Fabiano Caetano Prestes

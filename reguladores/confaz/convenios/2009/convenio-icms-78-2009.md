@@ -31,7 +31,10 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p> 13 </p><p></p>  </td> <td> <p> 3004.90.69 </p><p></p>  </td> <td> <p> Erlotinib 25 mg </p><p></p>  </td> </tr><tr><td> <p> 14 </p><p></p>  </td> <td> <p> 3004.90.69 </p><p></p>  </td> <td> <p> Erlotinib 100 mg </p><p></p>  </td> </tr><tr><td> <p> 42 </p><p></p>  </td> <td> <p> 3004.90.69 </p><p></p>  </td> <td> <p> Cloridrato de Erlotinibe </p><p></p>  </td> </tr></tbody></table>
+| 13 | 3004.90.69 | Erlotinib 25 mg |
+| --- | --- | --- |
+| 14 | 3004.90.69 | Erlotinib 100 mg |
+| 42 | 3004.90.69 | Cloridrato de Erlotinibe |
 
 ”.
 

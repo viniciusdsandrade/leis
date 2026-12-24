@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 MG 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 18 MG 05
+
+IV - membro: Bárbara Soeiro Monteiro, oftalmologista, CRM 65160 - MG.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 8° da Portaria nº 1.158/SAES/MS, de 7 de outubro de 2019, publicada no Diário Oficial da União nº 197, de 10 de outubro de 2019, Seção 1, páginas 108 e 109, os membros a seguir:
 
@@ -45,7 +47,11 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 16 RJ 52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Leonardo da Silva Giorgetta, cirurgião geral, CRM 895989 - RJ.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Viviane Akerman Stefanelli, cirurgiã geral, CRM 908550 - RJ.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 16 RJ 52
+
+X - membro: Leonardo da Silva Giorgetta, cirurgião geral, CRM 895989 - RJ.
+
+XI - membro: Viviane Akerman Stefanelli, cirurgiã geral, CRM 908550 - RJ.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

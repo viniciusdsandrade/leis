@@ -49,4 +49,25 @@ PROGRAMA LUZ PARA TODOS
 
 ORÇAMENTO DA CDE - ANO DE 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>META FÍSICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>4.348</p></td>      <td rowspan="1" colspan="1"><p>146.184.748,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>4.918</p></td>      <td rowspan="1" colspan="1"><p>260.637.662,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>9.452</p></td>      <td rowspan="1" colspan="1"><p>308.494.407,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>13.300</p></td>      <td rowspan="1" colspan="1"><p>798.174.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>1.000</p></td>      <td rowspan="1" colspan="1"><p>66.144.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>315</p></td>      <td rowspan="1" colspan="1"><p>10.080.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>4.634</p></td>      <td rowspan="1" colspan="1"><p>260.118.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>1.696</p></td>      <td rowspan="1" colspan="1"><p>52.877.938,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>40.192</p></td>      <td rowspan="1" colspan="1"><p>1.585.779.335,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"><p>3.840.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>7.344</p></td>      <td rowspan="1" colspan="1"><p>372.849.843,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>221</p></td>      <td rowspan="1" colspan="1"><p>16.056.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>2.561</p></td>      <td rowspan="1" colspan="1"><p>144.534.658,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>4.387</p></td>      <td rowspan="1" colspan="1"><p>134.998.117,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>2.624</p></td>      <td rowspan="1" colspan="1"><p>158.635.680,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>97.112</p></td>      <td rowspan="1" colspan="1"><p>4.319.404.390,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>RESTITUIÇÕES - CDE (LPT)</p></td>      <td rowspan="1" colspan="1"><p>370.017.792,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>ORÇAMENTO CDE - 2025</p></td>      <td rowspan="1" colspan="1"><p>3.949.386.598,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>META FÍSICA</td><td>VALOR (R$)</td></tr>
+<tr><td>AC</td><td>4.348</td><td>146.184.748,50</td></tr>
+<tr><td>AP</td><td>4.918</td><td>260.637.662,00</td></tr>
+<tr><td>AM</td><td>9.452</td><td>308.494.407,15</td></tr>
+<tr><td>BA</td><td>13.300</td><td>798.174.000,00</td></tr>
+<tr><td>CE</td><td>1.000</td><td>66.144.000,00</td></tr>
+<tr><td>GO</td><td>315</td><td>10.080.000,00</td></tr>
+<tr><td>MA</td><td>4.634</td><td>260.118.000,00</td></tr>
+<tr><td>MT</td><td>1.696</td><td>52.877.938,40</td></tr>
+<tr><td>PA</td><td>40.192</td><td>1.585.779.335,55</td></tr>
+<tr><td>PB</td><td>120</td><td>3.840.000,00</td></tr>
+<tr><td>PI</td><td>7.344</td><td>372.849.843,10</td></tr>
+<tr><td>RJ</td><td>221</td><td>16.056.000,00</td></tr>
+<tr><td>RO</td><td>2.561</td><td>144.534.658,50</td></tr>
+<tr><td>RR</td><td>4.387</td><td>134.998.117,20</td></tr>
+<tr><td>TO</td><td>2.624</td><td>158.635.680,00</td></tr>
+<tr><td>TOTAL</td><td>97.112</td><td>4.319.404.390,40</td></tr>
+<tr><td colspan="2">RESTITUIÇÕES - CDE (LPT)</td><td>370.017.792,00</td></tr>
+<tr><td colspan="2">ORÇAMENTO CDE - 2025</td><td>3.949.386.598,40</td></tr>
+</table>

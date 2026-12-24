@@ -23,11 +23,15 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, na sua 190ª Reunião Ord
 
 **Art. 1º** O item 18 do Anexo único do Ato COTEPE/ICMS nº 19, de 18 de dezembro de 2007, passa a vigorar com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>NOME DA FERROVIA</p></td>      <td rowspan="1" colspan="1"><p>ESTADOS ABRANGIDOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Rumo Malha Norte S.A</p></td>      <td rowspan="1" colspan="1"><p>FERRONORTE</p></td>      <td rowspan="1" colspan="1"><p>Mato Grosso, Mato Grosso do Sul e São Paulo</p></td>     </tr>    </tbody>   </table>
+| ITEM | EMPRESA | NOME DA FERROVIA | ESTADOS ABRANGIDOS |
+| --- | --- | --- | --- |
+| 18 | Rumo Malha Norte S.A | FERRONORTE | Mato Grosso, Mato Grosso do Sul e São Paulo |
 
 **Art. 2º** O item 26 fica incluído no Anexo Único do Ato COTEPE/ICMS nº 19/07 com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>NOME DA FERROVIA</p></td>      <td rowspan="1" colspan="1"><p>ESTADOS ABRANGIDOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Rumo S.A.</p></td>      <td rowspan="1" colspan="1"><p>Senador Vicente Emílio Vuolo</p></td>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>     </tr>    </tbody>   </table>
+| ITEM | EMPRESA | NOME DA FERROVIA | ESTADOS ABRANGIDOS |
+| --- | --- | --- | --- |
+| 26 | Rumo S.A. | Senador Vicente Emílio Vuolo | Mato Grosso |
 
 **Art. 3º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

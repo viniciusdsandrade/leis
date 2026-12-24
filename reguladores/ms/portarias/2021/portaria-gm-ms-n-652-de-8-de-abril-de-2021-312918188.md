@@ -29,4 +29,6 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE OBRA</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA CANCELAMENTO</p></td>      <td rowspan="1" colspan="1"><p>DATA CANCELAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Itaeté</p></td>      <td rowspan="1" colspan="1"><p>UBS - Construção</p></td>      <td rowspan="1" colspan="1"><p>11245691000113002</p></td>      <td rowspan="1" colspan="1"><p>2.130</p></td>      <td rowspan="1" colspan="1"><p>12/07/2018</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | TIPO DE OBRA | Nº PROPOSTA | PORTARIA CANCELAMENTO | DATA CANCELAMENTO |
+| --- | --- | --- | --- | --- | --- |
+| BA | Itaeté | UBS - Construção | 11245691000113002 | 2.130 | 12/07/2018 |

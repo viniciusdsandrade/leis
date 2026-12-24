@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44795/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44795/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44795"
-sha256_texto: "d85cd282e5f2866aa749e9e5a9477b90ce0ba1848411ad724e73052ae6a36181"
+sha256_texto: "3d7d5bc33d2fcfb657abeb45570449e8012ce8adc632c4d5605b7a51aa5d3b3c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 27, de 6 de agosto de 2013
@@ -27,7 +27,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 2º** O estabelecimento supra identificado está autorizado a engarrafar os produtos discriminados a seguir:
 
-<table>   <tr>    <td>    <p>PRODUTO </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DO RE CIPIENTE(ml)</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Bordô </p>    </td>    <td>    <p>VINHOS DALLAROSA </p>    </td>    <td>    <p>750 e 4.600 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Niágara </p>    </td>    <td>    <p>VINHOS DALLAROSA </p>    </td>    <td>    <p>750 e 4.600 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Suave </p>    </td>    <td>    <p>VINHOS DALLAROSA </p>    </td>    <td>    <p>750 e 4.600 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Suave </p>    </td>    <td>    <p>VINHOS DALLAROSA </p>    </td>    <td>    <p>750 e 4.600 </p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RE CIPIENTE(ml) |
+| --- | --- | --- |
+| Vinho Tinto de Mesa Seco Bordô | VINHOS DALLAROSA | 750 e 4.600 |
+| Vinho Branco de Mesa Seco Niágara | VINHOS DALLAROSA | 750 e 4.600 |
+| Vinho Tinto de Mesa Suave | VINHOS DALLAROSA | 750 e 4.600 |
+| Vinho Branco de Mesa Suave | VINHOS DALLAROSA | 750 e 4.600 |
 
 **Art. 3º** O presente registro poderá ser cancelado a qualquer tempo em caso de desatendimento ou inobservância, pelo estabelecimento, dos requisitos que condicionaram sua concessão.
 

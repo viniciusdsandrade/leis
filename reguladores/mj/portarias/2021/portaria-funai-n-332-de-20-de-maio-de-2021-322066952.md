@@ -33,8 +33,60 @@ MARCELO AUGUSTO XAVIER DA SILVA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO REGIONAL</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Alto Purus</p></td>      <td rowspan="1" colspan="1"><p>CR-Apur</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Amapá e Norte do Pará</p></td>      <td rowspan="1" colspan="1"><p>CR-ANP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Araguaia Tocantins</p></td>      <td rowspan="1" colspan="1"><p>CR-ATO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Baixo São Francisco</p></td>      <td rowspan="1" colspan="1"><p>CR-BSF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Campo Grande</p></td>      <td rowspan="1" colspan="1"><p>CR-CGR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Centro Leste do Pará</p></td>      <td rowspan="1" colspan="1"><p>CR-CLPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Dourados</p></td>      <td rowspan="1" colspan="1"><p>CR-DOU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Guarapuava</p></td>      <td rowspan="1" colspan="1"><p>CR-GPV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Interior Sul</p></td>      <td rowspan="1" colspan="1"><p>CR - INTS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional de Cacoal</p></td>      <td rowspan="1" colspan="1"><p>CR-CAC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional de Cuiabá</p></td>      <td rowspan="1" colspan="1"><p>CR-CGB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional de Guajará Mirim</p></td>      <td rowspan="1" colspan="1"><p>CR-GJM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional de Ji-Paraná</p></td>      <td rowspan="1" colspan="1"><p>CR-JPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional João Pessoa</p></td>      <td rowspan="1" colspan="1"><p>CR-JPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional de Manaus</p></td>      <td rowspan="1" colspan="1"><p>CR-MAO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional de Minas Gerais e Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>CR-MGES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional do Alto Solimões</p></td>      <td rowspan="1" colspan="1"><p>CR-AS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional do Baixo Tocantins</p></td>      <td rowspan="1" colspan="1"><p>CR-BTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional do Juruá</p></td>      <td rowspan="1" colspan="1"><p>CR-JUR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional do Maranhão</p></td>      <td rowspan="1" colspan="1"><p>CR-MA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional do Rio Negro</p></td>      <td rowspan="1" colspan="1"><p>CR-RNG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional do Tapajós</p></td>      <td rowspan="1" colspan="1"><p>CR-TPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional do Vale do Javari</p></td>      <td rowspan="1" colspan="1"><p>CR-VJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Kayapó Sul do Pará</p></td>      <td rowspan="1" colspan="1"><p>CR-KSPA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Litoral Sudeste</p></td>      <td rowspan="1" colspan="1"><p>CR-LISE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Litoral Sul</p></td>      <td rowspan="1" colspan="1"><p>CR-LIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Madeira</p></td>      <td rowspan="1" colspan="1"><p>CR-MAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Médio Purus</p></td>      <td rowspan="1" colspan="1"><p>CR-Mpur</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Nordeste I</p></td>      <td rowspan="1" colspan="1"><p>CR-NE-I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Nordeste II</p></td>      <td rowspan="1" colspan="1"><p>CR-NE-II</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Noroeste do Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>CR-NOMT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Norte do Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>CR-NMT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Passo Fundo</p></td>      <td rowspan="1" colspan="1"><p>CR-PFD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Ponta Porã</p></td>      <td rowspan="1" colspan="1"><p>CR-PP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Ribeirão Cascalheira</p></td>      <td rowspan="1" colspan="1"><p>CR-RC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Roraima</p></td>      <td rowspan="1" colspan="1"><p>CR-RR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Sul da Bahia</p></td>      <td rowspan="1" colspan="1"><p>CR-SBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Xavante</p></td>      <td rowspan="1" colspan="1"><p>CR-XAV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Regional Xingú</p></td>      <td rowspan="1" colspan="1"><p>CR-XIN</p></td>     </tr>    </tbody>   </table>
+| COORDENAÇÃO REGIONAL | SIGLA |
+| --- | --- |
+| Coordenação Regional Alto Purus | CR-Apur |
+| Coordenação Regional Amapá e Norte do Pará | CR-ANP |
+| Coordenação Regional Araguaia Tocantins | CR-ATO |
+| Coordenação Regional Baixo São Francisco | CR-BSF |
+| Coordenação Regional Campo Grande | CR-CGR |
+| Coordenação Regional Centro Leste do Pará | CR-CLPA |
+| Coordenação Regional Dourados | CR-DOU |
+| Coordenação Regional Guarapuava | CR-GPV |
+| Coordenação Regional Interior Sul | CR - INTS |
+| Coordenação Regional de Cacoal | CR-CAC |
+| Coordenação Regional de Cuiabá | CR-CGB |
+| Coordenação Regional de Guajará Mirim | CR-GJM |
+| Coordenação Regional de Ji-Paraná | CR-JPR |
+| Coordenação Regional João Pessoa | CR-JPA |
+| Coordenação Regional de Manaus | CR-MAO |
+| Coordenação Regional de Minas Gerais e Espírito Santo | CR-MGES |
+| Coordenação Regional do Alto Solimões | CR-AS |
+| Coordenação Regional do Baixo Tocantins | CR-BTO |
+| Coordenação Regional do Juruá | CR-JUR |
+| Coordenação Regional do Maranhão | CR-MA |
+| Coordenação Regional do Rio Negro | CR-RNG |
+| Coordenação Regional do Tapajós | CR-TPJ |
+| Coordenação Regional do Vale do Javari | CR-VJ |
+| Coordenação Regional Kayapó Sul do Pará | CR-KSPA |
+| Coordenação Regional Litoral Sudeste | CR-LISE |
+| Coordenação Regional Litoral Sul | CR-LIS |
+| Coordenação Regional Madeira | CR-MAD |
+| Coordenação Regional Médio Purus | CR-Mpur |
+| Coordenação Regional Nordeste I | CR-NE-I |
+| Coordenação Regional Nordeste II | CR-NE-II |
+| Coordenação Regional Noroeste do Mato Grosso | CR-NOMT |
+| Coordenação Regional Norte do Mato Grosso | CR-NMT |
+| Coordenação Regional Passo Fundo | CR-PFD |
+| Coordenação Regional Ponta Porã | CR-PP |
+| Coordenação Regional Ribeirão Cascalheira | CR-RC |
+| Coordenação Regional Roraima | CR-RR |
+| Coordenação Regional Sul da Bahia | CR-SBA |
+| Coordenação Regional Xavante | CR-XAV |
+| Coordenação Regional Xingú | CR-XIN |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>COORDENAÇÃO DE FRENTE DE PROTEÇÃO ETNOAMBIENTAL - UF</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Awá - MA</p></td>      <td rowspan="1" colspan="1"><p>CFPE-Awá</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Cuminapanema - PA</p></td>      <td rowspan="1" colspan="1"><p>CFPE - CPM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Envira - AC</p></td>      <td rowspan="1" colspan="1"><p>CFPE - EVA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Guaporé - RO</p></td>      <td rowspan="1" colspan="1"><p>CFPE - GPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Madeira-Purus - AM</p></td>      <td rowspan="1" colspan="1"><p>CFPE - Madpur</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Madeirinha-Juruena - MT</p></td>      <td rowspan="1" colspan="1"><p>CFPE - MJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Médio Xingu - PA</p></td>      <td rowspan="1" colspan="1"><p>CFPE - MX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Uru-Eu-Wau-Wau - RO</p></td>      <td rowspan="1" colspan="1"><p>CFPE - UEWW</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Vale do Javari - AM</p></td>      <td rowspan="1" colspan="1"><p>CFPE - VJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Waimiri-Atroari - AM</p></td>      <td rowspan="1" colspan="1"><p>CFPE - WA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Frente de Proteção Etnoambiental Yanomami e Ye'kuana - RR</p></td>      <td rowspan="1" colspan="1"><p>CFPE - YY</p></td>     </tr>    </tbody>   </table>
+| COORDENAÇÃO DE FRENTE DE PROTEÇÃO ETNOAMBIENTAL - UF | SIGLA |
+| --- | --- |
+| Coordenação de Frente de Proteção Etnoambiental Awá - MA | CFPE-Awá |
+| Coordenação de Frente de Proteção Etnoambiental Cuminapanema - PA | CFPE - CPM |
+| Coordenação de Frente de Proteção Etnoambiental Envira - AC | CFPE - EVA |
+| Coordenação de Frente de Proteção Etnoambiental Guaporé - RO | CFPE - GPE |
+| Coordenação de Frente de Proteção Etnoambiental Madeira-Purus - AM | CFPE - Madpur |
+| Coordenação de Frente de Proteção Etnoambiental Madeirinha-Juruena - MT | CFPE - MJ |
+| Coordenação de Frente de Proteção Etnoambiental Médio Xingu - PA | CFPE - MX |
+| Coordenação de Frente de Proteção Etnoambiental Uru-Eu-Wau-Wau - RO | CFPE - UEWW |
+| Coordenação de Frente de Proteção Etnoambiental Vale do Javari - AM | CFPE - VJ |
+| Coordenação de Frente de Proteção Etnoambiental Waimiri-Atroari - AM | CFPE - WA |
+| Coordenação de Frente de Proteção Etnoambiental Yanomami e Ye'kuana - RR | CFPE - YY |

@@ -45,4 +45,8 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>U</strong>F</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL R$</p></td><td><p>VALOR MENSAL R$</p></td></tr><tr><td><p>SP</p><p></p></td><td><p>355030</p><p></p></td><td><p>São Paulo / SP</p><p></p></td><td><p>Municipal</p><p></p></td><td><p>Redes Regionais de Atenção à Saúde (RRAS 6 São Paulo)</p><p></p></td><td><p>Hospitalar</p></td><td><p>V</p></td><td><p>PRT nº 2.951/GM/MS de 21 de dezembro de 2012 (DOU de 24/12/2012)</p><p></p></td><td><p>2765985</p></td><td><p>1.301.400,00</p></td><td><p>108.450,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>Ambulatorial</p></td><td><p>V</p></td><td></td><td><p>3003159</p></td><td><p>594.000,00</p></td><td><p>49.500,00</p></td></tr><tr><td><p>TOTAL R$</p></td><td><p>1.895.400,00</p></td><td><p>157.950,00</p><p></p></td></tr></table>
+| **U**F | IBGE | MUNICÍPIO / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA | CNES | VALOR ANUAL R$ | VALOR MENSAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 355030 | São Paulo / SP | Municipal | Redes Regionais de Atenção à Saúde (RRAS 6 São Paulo) | Hospitalar | V | PRT nº 2.951/GM/MS de 21 de dezembro de 2012 (DOU de 24/12/2012) | 2765985 | 1.301.400,00 | 108.450,00 |
+|  |  |  |  |  | Ambulatorial | V |  | 3003159 | 594.000,00 | 49.500,00 |
+| TOTAL R$ | 1.895.400,00 | 157.950,00 |  |  |  |  |  |  |  |  |

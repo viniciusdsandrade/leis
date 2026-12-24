@@ -35,4 +35,18 @@ CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2024
 
 PESSOAL E ENCARGOS SOCIAIS
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$1,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>LIMITE MENSAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Janeiro</p></td>      <td rowspan="1" colspan="1"><p>667.799.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até fevereiro</p></td>      <td rowspan="1" colspan="1"><p>1.173.098.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até março</p></td>      <td rowspan="1" colspan="1"><p>1.678.397.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até abril</p></td>      <td rowspan="1" colspan="1"><p>2.183.696.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até maio</p></td>      <td rowspan="1" colspan="1"><p>2.688.995.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até junho</p></td>      <td rowspan="1" colspan="1"><p>3.194.294.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até julho</p></td>      <td rowspan="1" colspan="1"><p>3.699.593.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até agosto</p></td>      <td rowspan="1" colspan="1"><p>4.204.892.00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até setembro</p></td>      <td rowspan="1" colspan="1"><p>4.710.191.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até outubro</p></td>      <td rowspan="1" colspan="1"><p>5.215.490.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até novembro</p></td>      <td rowspan="1" colspan="1"><p>5.721.593.427</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até dezembro</p></td>      <td rowspan="1" colspan="1"><p>6.203.392.427</p></td>     </tr>    </tbody>   </table>
+|  | R$1,00 |
+| --- | --- |
+| MÊS | LIMITE MENSAL |
+| Janeiro | 667.799.00 |
+| Até fevereiro | 1.173.098.00 |
+| Até março | 1.678.397.00 |
+| Até abril | 2.183.696.00 |
+| Até maio | 2.688.995.00 |
+| Até junho | 3.194.294.00 |
+| Até julho | 3.699.593.00 |
+| Até agosto | 4.204.892.00 |
+| Até setembro | 4.710.191.000 |
+| Até outubro | 5.215.490.000 |
+| Até novembro | 5.721.593.427 |
+| Até dezembro | 6.203.392.427 |

@@ -43,4 +43,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO / ESTADO</p></td><td><p>GESTÃO</p></td><td><p>CENTRAL DE REGULAÇÃO</p></td><td><p>TIPO DE CENTRAL</p></td><td><p>PORTE</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>CNES</p></td><td><p>VALOR ANUAL R$</p></td><td><p>VALOR MENSAL</p><p>R$</p></td></tr><tr><td><p>PE</p></td><td><p>260410</p></td><td><p>Caruaru / Pernambuco</p></td><td><p>Municipal</p></td><td><p>IV Regional de Saúde</p></td><td><p>Ambulatorial</p></td><td><p>III</p></td><td><p>Portaria nº 802/GM/MS, de 18 de junho de 2015 (DOU de 19/06/2015)</p></td><td><p>2819260</p></td><td><p>334.800,00</p></td><td><p>27.900,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO / ESTADO | GESTÃO | CENTRAL DE REGULAÇÃO | TIPO DE CENTRAL | PORTE | PORTARIA DE HABILITAÇÃO | CNES | VALOR ANUAL R$ | VALOR MENSAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PE | 260410 | Caruaru / Pernambuco | Municipal | IV Regional de Saúde | Ambulatorial | III | Portaria nº 802/GM/MS, de 18 de junho de 2015 (DOU de 19/06/2015) | 2819260 | 334.800,00 | 27.900,00 |

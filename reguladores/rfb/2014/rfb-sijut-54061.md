@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54061/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54061/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54061"
-sha256_texto: "8c35be2c96a766f0745ab84ec86f2f01cb9cc32b103914f84d5ef5b4a95d76bd"
+sha256_texto: "ccf986d2c47cb7f88ff9aa1c7a52b40f3d0d5d38cdd1f31f7bf22c77ff23c204"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JUN nº 22, de 14 de junho de 2014
@@ -37,4 +37,14 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10.378.371/0001-65</p>  		</td>  		<td>  			<p>MAJUÍ  			- MEL E LIMÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>33.856.394/0018-81</p>  		</td>  		<td>  			<p>MONTILLA  			ESQUENTE MEL E LIMÃO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>FLOR  			DA MONTANHA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>FLOR  			DA MONTANHA - CHOCOLATE</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>FLOR  			DA MONTANHA - ABACAXI</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>FLOR  			DA MONTANHA - COCO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>FLOR  			DA MONTANHA - JABUTICABA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>FLOR  			DA MONTANHA - LEITE</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>44.698.041/0001-79</p>  		</td>  		<td>  			<p>FLOR  			DA MONTANHA - MARACUJA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>L</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 10.378.371/0001-65 | MAJUÍ - MEL E LIMÃO | De 671ml até 1000ml | 2208.90.00 | Q |
+| 33.856.394/0018-81 | MONTILLA ESQUENTE MEL E LIMÃO | De 671ml até 1000ml | 2208.90.00 | N |
+| 44.698.041/0001-79 | FLOR DA MONTANHA | De 376ml até 670ml | 2208.90.00 | L |
+| 44.698.041/0001-79 | FLOR DA MONTANHA - CHOCOLATE | De 376ml até 670ml | 2208.90.00 | L |
+| 44.698.041/0001-79 | FLOR DA MONTANHA - ABACAXI | De 376ml até 670ml | 2208.90.00 | L |
+| 44.698.041/0001-79 | FLOR DA MONTANHA - COCO | De 376ml até 670ml | 2208.90.00 | L |
+| 44.698.041/0001-79 | FLOR DA MONTANHA - JABUTICABA | De 376ml até 670ml | 2208.90.00 | L |
+| 44.698.041/0001-79 | FLOR DA MONTANHA - LEITE | De 376ml até 670ml | 2208.90.00 | L |
+| 44.698.041/0001-79 | FLOR DA MONTANHA - MARACUJA | De 376ml até 670ml | 2208.90.00 | L |

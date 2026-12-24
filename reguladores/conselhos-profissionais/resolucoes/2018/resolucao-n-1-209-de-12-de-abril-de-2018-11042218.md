@@ -27,11 +27,17 @@ Considerando a deliberação do Plenário do CFMV na 311ª Sessão Plenária Ord
 
 I - 1ª Reformulação do CRMV-BA:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>3.764.664,00</p></td><td><p>Despesa Corrente</p></td><td><p>3.764.664,00</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>350.000,00</p></td><td><p>Despesa de Capital</p></td><td><p>350.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4.114.664,00</p></td><td><p>TOTAL</p></td><td><p>4.114.664,00</p></td></tr></table>
+| Receita Corrente | 3.764.664,00 | Despesa Corrente | 3.764.664,00 |
+| --- | --- | --- | --- |
+| Receita de Capital | 350.000,00 | Despesa de Capital | 350.000,00 |
+| TOTAL | 4.114.664,00 | TOTAL | 4.114.664,00 |
 
 II - 1ª Reformulação do CRMV-SP:
 
-<table><tr></tr><tr><td><p>Receita Corrente</p></td><td><p>25.274.718,60</p></td><td><p>Despesa Corrente</p></td><td><p>25.532.839,37</p></td></tr><tr><td><p>Receita de Capital</p></td><td><p>8.858.120,77</p></td><td><p>Despesa de Capital</p></td><td><p>8.600.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>34.132.839,37</p></td><td><p>TOTAL</p></td><td><p>34.132.839,37</p></td></tr></table>
+| Receita Corrente | 25.274.718,60 | Despesa Corrente | 25.532.839,37 |
+| --- | --- | --- | --- |
+| Receita de Capital | 8.858.120,77 | Despesa de Capital | 8.600.000,00 |
+| TOTAL | 34.132.839,37 | TOTAL | 34.132.839,37 |
 
 **Art. 2º** Esta Resolução entra em vigor na data da sua publicação no DOU.
 

@@ -37,7 +37,9 @@ Considerando o Parecer Técnico nº 493-SEI/2017, Coordenação-Geral de Urgênc
 
 **Art. 1º** Fica habilitado o Município de Uruguaiana (RS) a receber incentivo financeiro de custeio, referente à Motolância destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), para a Base Descentralizada de Uruguaiana (RS), conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Número Proposta</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>RS</p></td><td><p>Uruguaiana</p></td><td><p>432240</p></td><td><p>7755651</p></td><td><p>Motocicleta (Motolância)</p></td><td><p>Municipal</p></td><td><p>82.48</p></td><td><p>6704</p></td><td><p>84.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | Gestão | Código | Número Proposta | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Uruguaiana | 432240 | 7755651 | Motocicleta (Motolância) | Municipal | 82.48 | 6704 | 84.000,00 |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 84.000,00 (oitenta e quatro mil reais), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado do Rio Grande do Sul e Município de Uruguaiana (RS).
 

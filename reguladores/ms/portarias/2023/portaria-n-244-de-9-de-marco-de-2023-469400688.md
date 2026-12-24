@@ -39,9 +39,71 @@ PÂNCREAS: 24.04
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 32 01 RS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Irmandade da Santa Casa de Misericórdia de Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 92.815.000/0001-68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2237253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Prof. Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 32 01 RS 01
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 32 15 RS 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Guido Pio Cracco Cantisani, cirurgião geral, CRM 3153 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Auri Ferreira dos Santos, nefrologista, CRM 19067 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alexandre Losekann, nefrologista, CRM 12337-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Cynthia Keitel da Silva, nefrologista, CRM 32933-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Clotilde Druck Garcia, nefrologista, CRM 8924-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Dolores Bender, nefrologista, CRM 7288-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Daniela Carlotto Seelig, nefrologista, CRM 25636-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Elizete Keitel, nefrologista, CRM 16190-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Fernando Fogliato Santos Lima, anestesiologista, CRM 21926-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Gisele Meinerz, nefrologista, CRM 32389-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Guillermo Kiss, cirurgião geral, CRM 23546-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: João Jorge de Oliveira Bianchini, nefrologista, CRM 3267-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: João Carlos Goldani, nefrologista, CRM 5225-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Juliana Alves Manhaes de Andrade, nefrologista, CRM 34214-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: João Augusto Fraga Júnior, anestesiologista, CRM 25985-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Lenara Golbert, endocrinologista e metabologista, CRM 21551-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Marcelo Martins Souto, cirurgião geral, CRM 34840-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII- membro: Maria Lúcia Zonotelli , cirurgiã geral, CRM 13752-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Maria Eugênia Cavalheiro Marques, anestesiologista, CRM 21226-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XX- membro: Maurício Holleben Vargas, anestesiologista, CRM 18036-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXI - membro: Patricia Campos D'almeida Bianco, nefrologista, CRM 22726-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXII - membro: Roberta Weisheimer Rohde, nefrologista, CRM 30211-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIII - membro: Rafael Gabardo Ritter, anestesiologista, CRM 21790-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXIV - membro: Rosana Mussoi Bruno, nefrologista, CRM 13215-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXV - membro: Valter Duro Garcia, nefrologista, CRM 7258-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVI - membro: Viviane de Barros Bittencourt, nefrologista, CRM 14750-RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVII - membro: William Foerster Silvano, cirurgião geral, CRM 39257-RS.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Irmandade da Santa Casa de Misericórdia de Porto Alegre
+
+II - CNPJ: 92.815.000/0001-68
+
+III - CNES: 2237253
+
+IV - endereço: Rua Prof. Annes Dias, nº 295, Bairro: Centro, Porto Alegre/RS, CEP: 90.020-090.
+
+Nº do SNT: 1 32 15 RS 03
+
+I - responsável técnico: Guido Pio Cracco Cantisani, cirurgião geral, CRM 3153 - RS;
+
+II - membro: Auri Ferreira dos Santos, nefrologista, CRM 19067 - RS;
+
+III - membro: Alexandre Losekann, nefrologista, CRM 12337-RS;
+
+IV - membro: Cynthia Keitel da Silva, nefrologista, CRM 32933-RS;
+
+V - membro: Clotilde Druck Garcia, nefrologista, CRM 8924-RS;
+
+VI - membro: Dolores Bender, nefrologista, CRM 7288-RS;
+
+VII - membro: Daniela Carlotto Seelig, nefrologista, CRM 25636-RS;
+
+VIII - membro: Elizete Keitel, nefrologista, CRM 16190-RS;
+
+IX - membro: Fernando Fogliato Santos Lima, anestesiologista, CRM 21926-RS;
+
+X - membro: Gisele Meinerz, nefrologista, CRM 32389-RS;
+
+XI - membro: Guillermo Kiss, cirurgião geral, CRM 23546-RS;
+
+XII - membro: João Jorge de Oliveira Bianchini, nefrologista, CRM 3267-RS;
+
+XIII - membro: João Carlos Goldani, nefrologista, CRM 5225-RS;
+
+XIV - membro: Juliana Alves Manhaes de Andrade, nefrologista, CRM 34214-RS;
+
+XV - membro: João Augusto Fraga Júnior, anestesiologista, CRM 25985-RS;
+
+XVI - membro: Lenara Golbert, endocrinologista e metabologista, CRM 21551-RS;
+
+XVII - membro: Marcelo Martins Souto, cirurgião geral, CRM 34840-RS;
+
+XVIII- membro: Maria Lúcia Zonotelli , cirurgiã geral, CRM 13752-RS;
+
+XIX - membro: Maria Eugênia Cavalheiro Marques, anestesiologista, CRM 21226-RS;
+
+XX- membro: Maurício Holleben Vargas, anestesiologista, CRM 18036-RS;
+
+XXI - membro: Patricia Campos D'almeida Bianco, nefrologista, CRM 22726-RS;
+
+XXII - membro: Roberta Weisheimer Rohde, nefrologista, CRM 30211-RS;
+
+XXIII - membro: Rafael Gabardo Ritter, anestesiologista, CRM 21790-RS;
+
+XXIV - membro: Rosana Mussoi Bruno, nefrologista, CRM 13215-RS;
+
+XXV - membro: Valter Duro Garcia, nefrologista, CRM 7258-RS;
+
+XXVI - membro: Viviane de Barros Bittencourt, nefrologista, CRM 14750-RS;
+
+XXVII - membro: William Foerster Silvano, cirurgião geral, CRM 39257-RS.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

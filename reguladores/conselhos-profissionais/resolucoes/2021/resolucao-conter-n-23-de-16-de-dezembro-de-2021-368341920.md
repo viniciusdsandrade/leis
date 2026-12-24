@@ -155,6 +155,21 @@ Diretor-Secretário
 
 TABELA DE VALORES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DOS AGENTES FISCAIS DURANTE SUAS</p><p>ATIVIDADES FISCALIZATÓRIAS EM SUA JURISDIÇÃO (*)</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA</p></td>      <td rowspan="1" colspan="1"><p>LIMITES DE VALORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETONS</em>- CONSELHEIROS FEDERAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 390,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETONS</em>EM REUNIÕES VIRTUAIS- CONSELHEIROS FEDERAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 273,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETONS</em>- CONSELHEIROS REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 334,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><em>JETONS</em>EM REUNIÕES VIRTUAIS- CONSELHEIROS REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 234,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DE CONSELHEIROS FEDERAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 780,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DE CONSELHEIROS REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 668,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA DOS EMPREGADOS E DEMAIS CONVIDADOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 557,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA INTERNACIONAL (AMÉRICA DO SUL)</p></td>      <td rowspan="1" colspan="1"><p>US$ 400,00 (DÓLAR AMERICANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIÁRIA INTERNACIONAL (DEMAIS PAÍSES)</p></td>      <td rowspan="1" colspan="1"><p>US$ 600,00 (DÓLAR AMERICANO)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO DE REPRESENTAÇÃO - CONTER</p></td>      <td rowspan="1" colspan="1"><p>R$ 390,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO DE REPRESENTAÇÃO - REGIONAIS</p></td>      <td rowspan="1" colspan="1"><p>R$ 334,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUXÍLIO DE REPRESENTAÇÃO - DEMAIS CONVIDADOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 278,50</p></td>     </tr>    </tbody>   </table>
+| CATEGORIA | VALOR |
+| --- | --- |
+| DIÁRIA DOS AGENTES FISCAIS DURANTE SUAS<br>ATIVIDADES FISCALIZATÓRIAS EM SUA JURISDIÇÃO (\*) | R$ 400,00 |
+| CATEGORIA | LIMITES DE VALORES |
+| *JETONS*- CONSELHEIROS FEDERAIS | R$ 390,00 |
+| *JETONS*EM REUNIÕES VIRTUAIS- CONSELHEIROS FEDERAIS | R$ 273,00 |
+| *JETONS*- CONSELHEIROS REGIONAIS | R$ 334,00 |
+| *JETONS*EM REUNIÕES VIRTUAIS- CONSELHEIROS REGIONAIS | R$ 234,00 |
+| DIÁRIA DE CONSELHEIROS FEDERAIS | R$ 780,00 |
+| DIÁRIA DE CONSELHEIROS REGIONAIS | R$ 668,00 |
+| DIÁRIA DOS EMPREGADOS E DEMAIS CONVIDADOS | R$ 557,00 |
+| DIÁRIA INTERNACIONAL (AMÉRICA DO SUL) | US$ 400,00 (DÓLAR AMERICANO) |
+| DIÁRIA INTERNACIONAL (DEMAIS PAÍSES) | US$ 600,00 (DÓLAR AMERICANO) |
+| AUXÍLIO DE REPRESENTAÇÃO - CONTER | R$ 390,00 |
+| AUXÍLIO DE REPRESENTAÇÃO - REGIONAIS | R$ 334,00 |
+| AUXÍLIO DE REPRESENTAÇÃO - DEMAIS CONVIDADOS | R$ 278,50 |
 
 (\*) valores poderão ser corrigidos com base em pesquisa de preço de mercado, sede Brasília-DF.

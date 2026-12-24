@@ -23,7 +23,34 @@ O SECRETÁRIO ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINIST
 
 Art. 1oProrrogar a aplicação do direito antidumping definitivo, por um prazo de até 5 (cinco) anos, aplicado às importações brasileiras de tubos de aço carbono, sem costura, de condução (line pipe), utilizados para oleodutos e gasodutos, com diâmetro externo superior a 5 (cinco) polegadas nominais (141,3 mm), mas não superior a 14 (quatorze) polegadas nominais (355,6 mm), comumente classificadas no item 7304.19.00 da Nomenclatura Comum do MERCOSUL - NCM, originárias da China, a ser recolhido sob a forma de alíquota específica fixada em dólares estadunidenses por tonelada, nos montantes abaixo especificados:
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (em US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Yangzhou Lontrin Steel Tube Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Anhui Tianda Oil Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baoshan Iron &amp; Steel Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baosteel Group Corporation</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baotou Iron &amp; Steel (Group) Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Cangzhou Qiancheng Steel-Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>CNBM International Corporation</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Etco (China) International Trading Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Haitai Group Hai Qi Steel International Co. Ltd</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Hebei New Sinda Pipes Manufacture Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>HebeiShengtian Group Seamless Steel Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Hengyang Valin Steel Tube Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Jiangsu ShijiTianyuan Import &amp; Export Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>JingjiangRongxiang Metal Material Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>LinyiSanyuan Steel Pipe Industri Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shandong LiaochengZgl Metal Manuf Co Lt.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Cabada Steel International Trading Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Haitai Steel Tube (Group) Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Minmetals Materials &amp; Products Corp</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Wuxi Special Steel Material Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Wuxi Zhenda Special Steel Tube Manufacturing Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yangzhou Chengde Steel Pipe Co, Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yantai Huaneng Steel Pipe Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yantai Shuanghuan Commodity Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>835,47</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (em US$/t) |
+| --- | --- | --- |
+| China | Yangzhou Lontrin Steel Tube Co. Ltd. | 778,99 |
+|  | Anhui Tianda Oil Pipe Co., Ltd. | 778,99 |
+|  | Baoshan Iron &amp; Steel Co., Ltd. | 778,99 |
+|  | Baosteel Group Corporation | 778,99 |
+|  | Baotou Iron &amp; Steel (Group) Co., Ltd. | 778,99 |
+|  | Cangzhou Qiancheng Steel-Pipe Co., Ltd. | 778,99 |
+|  | CNBM International Corporation | 778,99 |
+|  | Etco (China) International Trading Co., Ltd. | 778,99 |
+|  | Haitai Group Hai Qi Steel International Co. Ltd | 778,99 |
+|  | Hebei New Sinda Pipes Manufacture Co., Ltd. | 778,99 |
+|  | HebeiShengtian Group Seamless Steel Pipe Co., Ltd. | 778,99 |
+|  | Hengyang Valin Steel Tube Co., Ltd. | 778,99 |
+|  | Jiangsu ShijiTianyuan Import &amp; Export Co. Ltd. | 778,99 |
+|  | JingjiangRongxiang Metal Material Co., Ltd. | 778,99 |
+|  | LinyiSanyuan Steel Pipe Industri Co., Ltd. | 778,99 |
+|  | Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd. | 778,99 |
+|  | Shandong LiaochengZgl Metal Manuf Co Lt. | 778,99 |
+|  | Shanghai Cabada Steel International Trading Co. Ltd. | 778,99 |
+|  | Shanghai Haitai Steel Tube (Group) Co., Ltd. | 778,99 |
+|  | Shanghai Minmetals Materials &amp; Products Corp | 778,99 |
+|  | Wuxi Special Steel Material Co., Ltd. | 778,99 |
+|  | Wuxi Zhenda Special Steel Tube Manufacturing Co., Ltd. | 778,99 |
+|  | Yangzhou Chengde Steel Pipe Co, Ltd. | 778,99 |
+|  | Yantai Huaneng Steel Pipe Co. Ltd. | 778,99 |
+|  | Yantai Shuanghuan Commodity Co., Ltd. | 778,99 |
+|  | Demais empresas | 835,47 |
 
 Art. 2oTornar públicos os fatos que justificaram a decisão, conforme consta do Anexo I.
 
@@ -43,13 +70,45 @@ Tendo sido verificada a existência de dumping nessas exportações para o Brasi
 
 Direito antidumping aplicado por meio da Resolução CAMEX no94, de 2013
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Yangzhou Lontrin Steel Tube Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Anhui Tianda Oil Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baoshan Iron &amp; Steel Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baosteel Group Corporation</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baotou Iron &amp; Steel (Group) Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Cangzhou Qiancheng Steel-Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>CNBM International Corporation</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Etco (China) International Trading Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Haitai Group Hai Qi Steel International Co. Ltd</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Hebei New Sinda Pipes Manufacture Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>HebeiShengtian Group Seamless Steel Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Hengyang Valin Steel Tube Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Jiangsu ShijiTianyuan Import &amp; Export Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>JingjiangRongxiang Metal Material Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>LinyiSanyuan Steel Pipe Industri Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shandong LiaochengZgl Metal Manuf Co Lt.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Cabada Steel International Trading Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Haitai Steel Tube (Group) Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Minmetals Materials &amp; Products Corp</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Wuxi Special Steel Material Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Wuxi Zhenda Special Steel Tube Manufacturing Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yangzhou Chengde Steel Pipe Co, Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yantai Huaneng Steel Pipe Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yantai Shuanghuan Commodity Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>835,47</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (US$/t) |
+| --- | --- | --- |
+| China | Yangzhou Lontrin Steel Tube Co. Ltd. | 778,99 |
+|  | Anhui Tianda Oil Pipe Co., Ltd. | 778,99 |
+|  | Baoshan Iron &amp; Steel Co., Ltd. | 778,99 |
+|  | Baosteel Group Corporation | 778,99 |
+|  | Baotou Iron &amp; Steel (Group) Co., Ltd. | 778,99 |
+|  | Cangzhou Qiancheng Steel-Pipe Co., Ltd. | 778,99 |
+|  | CNBM International Corporation | 778,99 |
+|  | Etco (China) International Trading Co., Ltd. | 778,99 |
+|  | Haitai Group Hai Qi Steel International Co. Ltd | 778,99 |
+|  | Hebei New Sinda Pipes Manufacture Co., Ltd. | 778,99 |
+|  | HebeiShengtian Group Seamless Steel Pipe Co., Ltd. | 778,99 |
+|  | Hengyang Valin Steel Tube Co., Ltd. | 778,99 |
+|  | Jiangsu ShijiTianyuan Import &amp; Export Co. Ltd. | 778,99 |
+|  | JingjiangRongxiang Metal Material Co., Ltd. | 778,99 |
+|  | LinyiSanyuan Steel Pipe Industri Co., Ltd. | 778,99 |
+|  | Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd. | 778,99 |
+|  | Shandong LiaochengZgl Metal Manuf Co Lt. | 778,99 |
+|  | Shanghai Cabada Steel International Trading Co. Ltd. | 778,99 |
+|  | Shanghai Haitai Steel Tube (Group) Co., Ltd. | 778,99 |
+|  | Shanghai Minmetals Materials &amp; Products Corp | 778,99 |
+|  | Wuxi Special Steel Material Co., Ltd. | 778,99 |
+|  | Wuxi Zhenda Special Steel Tube Manufacturing Co., Ltd. | 778,99 |
+|  | Yangzhou Chengde Steel Pipe Co, Ltd. | 778,99 |
+|  | Yantai Huaneng Steel Pipe Co. Ltd. | 778,99 |
+|  | Yantai Shuanghuan Commodity Co., Ltd. | 778,99 |
+|  | Demais empresas | 835,47 |
 
 1.2 Da aplicação de medidas de defesa comercial em produtos correlatos
 
 Ainda que não se trate de produto objeto da revisão, cumpre listar o rol de produtos correlatos cujas medidas de antidumping foram aplicadas pelo governo brasileiro e permanecem em vigor:
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Origem</p></td><td><p>Ato Normativo</p></td><td><p>Prazo de Vigência</p></td></tr><tr><td><p>Tubos de aço carbono sem costura, com diâmetro de até 5 polegadas</p></td><td><p>Ucrânia</p></td><td><p>Resolução CAMEX nº 106 - DOU de 24/11/2014</p></td><td><p>24/11/2019</p></td></tr><tr><td><p>Tubos de aço carbono não ligado</p></td><td><p>China</p></td><td><p>Resolução CAMEX nº 65 - DOU de 21/07/2016</p></td><td><p>21/07/2021</p></td></tr><tr><td><p>Tubos de aço carbono sem costura, com diâmetro de até 5 polegadas</p></td><td><p>Romênia</p></td><td><p>Resolução CAMEX nº 67 - DOU de 22/08/2017</p></td><td><p>22/08/2022</p></td></tr><tr><td><p>Tubos de aço carbono sem costura, com diâmetro de até 5 polegadas</p></td><td><p>China</p></td><td><p>Resolução CAMEX nº 66 - DOU de 22/08/2017</p></td><td><p>22/08/2022</p></td></tr></table>
+| Produto | Origem | Ato Normativo | Prazo de Vigência |
+| --- | --- | --- | --- |
+| Tubos de aço carbono sem costura, com diâmetro de até 5 polegadas | Ucrânia | Resolução CAMEX nº 106 - DOU de 24/11/2014 | 24/11/2019 |
+| Tubos de aço carbono não ligado | China | Resolução CAMEX nº 65 - DOU de 21/07/2016 | 21/07/2021 |
+| Tubos de aço carbono sem costura, com diâmetro de até 5 polegadas | Romênia | Resolução CAMEX nº 67 - DOU de 22/08/2017 | 22/08/2022 |
+| Tubos de aço carbono sem costura, com diâmetro de até 5 polegadas | China | Resolução CAMEX nº 66 - DOU de 22/08/2017 | 22/08/2022 |
 
 2\. DA REVISÃO
 
@@ -113,7 +172,13 @@ Em atenção ao § 9odo art. 175 do Decreto no8.058, de 2013, a versão restrita
 
 No dia 18 de abril de 2019, foi publicada no DOU a Circular SECEX no24, de 17 de abril de 2019, por meio da qual a Secretaria de Comércio Exterior (SECEX) tornou públicos os prazos a que fazem referência os arts. 59 a 63 do Decreto no8.058, de 2013, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>Disposição legal - Decreto n o 8.058, de 2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>art.59</p></td><td><p>Encerramento da fase probatória da revisão</p></td><td><p>23 de maio 2019</p></td></tr><tr><td><p>art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td><td><p>12 de junho de 2019</p></td></tr><tr><td><p>art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td><td><p>2 de julho de 2019</p></td></tr><tr><td><p>art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td><td><p>22 de julho de 2019</p></td></tr><tr><td><p>art. 63</p></td><td><p>Expedição do parecer de determinação final</p></td><td><p>8 de agosto de 2019</p></td></tr></table>
+| Disposição legal - Decreto n o 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art.59 | Encerramento da fase probatória da revisão | 23 de maio 2019 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 12 de junho de 2019 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 2 de julho de 2019 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 22 de julho de 2019 |
+| art. 63 | Expedição do parecer de determinação final | 8 de agosto de 2019 |
 
 As partes interessadas da presente revisão foram notificadas por meio dos Ofícios de nos2.431 a 2.508/2019/CGSC/SDCOM/SECEX, de 23 de abril de 2019, sobre a publicação da referida circular.
 
@@ -173,11 +238,20 @@ Os tubos de aço carbono, sem costura, objeto da revisão, obedecem normalmente 
 
 Normas técnicas em vigor internacionalmente
 
-<table><tr></tr><tr><td><p>Norma</p></td><td><p>Instituição Normalizadora</p></td></tr><tr><td><p>API 5L</p></td><td><p>American Petroleum Institute</p></td></tr><tr><td><p>DNV OS F-101</p></td><td><p>Det Norske Veritas (DNV)</p></td></tr><tr><td><p>CSA-Z245.1</p></td><td><p>Canadian Standards Association (CSA)</p></td></tr><tr><td><p>ISO 3183</p></td><td><p>International Organization for Standardization (ISO)</p></td></tr></table>
+| Norma | Instituição Normalizadora |
+| --- | --- |
+| API 5L | American Petroleum Institute |
+| DNV OS F-101 | Det Norske Veritas (DNV) |
+| CSA-Z245.1 | Canadian Standards Association (CSA) |
+| ISO 3183 | International Organization for Standardization (ISO) |
 
 Cabe esclarecer, ainda, que o produto similar pode atender a determinada combinação de uma das normas acima com outras normas, como a ASTM A53, ASTM A106, NBR 6321, ASTM A333 etc., quando são definidas, por exemplo, como API 5L/ASTM A106, API 5L/ASTM A106/NBR 6321 ou API 5L/ASTM A53. As principais normas associadas estão apresentadas a seguir:
 
-<table><tr></tr><tr><td><p>Norma</p></td><td><p>Instituição Normalizadora</p></td></tr><tr><td><p>ASTM A 106 /</p><p>NBR 6321</p></td><td><p>American Society for Testing and Materials (ASTM) /</p><p>Associação Brasileira de Normas Técnicas (ABNT)</p></td></tr><tr><td><p>ASTM A 53 /</p><p>NBR 5590</p></td><td><p>American Society for Testing and Materials (ASTM) /</p><p>Associação Brasileira de Normas Técnicas (ABNT)</p></td></tr><tr><td><p>ASTM A 333</p></td><td><p>American Society for Testing and Materials (ASTM)</p></td></tr></table>
+| Norma | Instituição Normalizadora |
+| --- | --- |
+| ASTM A 106 /<br>NBR 6321 | American Society for Testing and Materials (ASTM) /<br>Associação Brasileira de Normas Técnicas (ABNT) |
+| ASTM A 53 /<br>NBR 5590 | American Society for Testing and Materials (ASTM) /<br>Associação Brasileira de Normas Técnicas (ABNT) |
+| ASTM A 333 | American Society for Testing and Materials (ASTM) |
 
 Segundo a peticionária, no Brasil vigoram as normas ABNT NBR 5590 e ABNT NBR 6321, equivalentes, respectivamente, às normas norte-americana ASTM-A53 e ASTM-A-106, com o objetivo de certificação de tubos de aço carbono para usos comuns e na condução de fluidos e aplicação para serviços em alta temperatura, também respectivamente.
 
@@ -273,7 +347,11 @@ O produto objeto da investigação é normalmente classificado no subitem tarif�
 
 Cabe destacar que os produtos classificados na NCM 7304.19.00 estão sujeitos às seguintes preferências tarifárias:
 
-<table><tr></tr><tr><td><p>País/Bloco</p></td><td><p>Base Legal</p></td><td><p>Preferência Tarifária</p></td></tr><tr><td><p>Argentina</p></td><td><p>ACE 18</p></td><td><p>100%</p></td></tr><tr><td><p>Paraguai</p></td><td><p>ACE 18</p></td><td><p>100%</p></td></tr><tr><td><p>Uruguai</p></td><td><p>ACE 18</p></td><td><p>100%</p></td></tr></table>
+| País/Bloco | Base Legal | Preferência Tarifária |
+| --- | --- | --- |
+| Argentina | ACE 18 | 100% |
+| Paraguai | ACE 18 | 100% |
+| Uruguai | ACE 18 | 100% |
 
 3.4 Da similaridade
 
@@ -327,7 +405,27 @@ Calculou-se o valor normal construído para a China por meio da soma do custo de
 
 Valor Normal Construído da China (US$/t) [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Despesa</p></td><td><p>Valor</p></td></tr><tr><td><p>Matérias-primas (ferrosos, redutores, ligas, outros materiais e créditos/sucatas)</p></td><td><p>510,75</p></td></tr><tr><td><p>Outros insumos</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Gás natural</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Distribuição interna de gás</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Energia Elétrica</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Distribuição interna de energia elétrica</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outras Utilidades</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Variáveis</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Mão de Obra Direta</p></td><td><p>30,80</p></td></tr><tr><td><p>Custos Fixos Manutenção e Apoio</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Fixos</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo Depreciação e amortização</p></td><td><p>84,17</p></td></tr><tr><td><p>Custo de Produção</p></td><td><p>1.379,05</p></td></tr><tr><td><p>Despesas Gerais e Administrativas (inclui taxas e impostos administrativos)</p></td><td><p>63,44</p></td></tr><tr><td><p>Despesas Construídas Comerciais (inclui taxas e comissões)</p></td><td><p>19,31</p></td></tr><tr><td><p>Despesas Construídas Financeiras</p></td><td><p>19,31</p></td></tr><tr><td><p>Custo de Produção + Despesas Operacionais</p></td><td><p>1.481,11</p></td></tr><tr><td><p>Lucro Operacional</p></td><td><p>127,38</p></td></tr><tr><td><p>Valor Normal Construído</p></td><td><p>1.608,49</p></td></tr></table>
+| Despesa | Valor |
+| --- | --- |
+| Matérias-primas (ferrosos, redutores, ligas, outros materiais e créditos/sucatas) | 510,75 |
+| Outros insumos | [CONF] |
+| Gás natural | [CONF] |
+| Distribuição interna de gás | [CONF] |
+| Energia Elétrica | [CONF] |
+| Distribuição interna de energia elétrica | [CONF] |
+| Outras Utilidades | [CONF] |
+| Outros Custos Variáveis | [CONF] |
+| Mão de Obra Direta | 30,80 |
+| Custos Fixos Manutenção e Apoio | [CONF] |
+| Outros Custos Fixos | [CONF] |
+| Custo Depreciação e amortização | 84,17 |
+| Custo de Produção | 1.379,05 |
+| Despesas Gerais e Administrativas (inclui taxas e impostos administrativos) | 63,44 |
+| Despesas Construídas Comerciais (inclui taxas e comissões) | 19,31 |
+| Despesas Construídas Financeiras | 19,31 |
+| Custo de Produção + Despesas Operacionais | 1.481,11 |
+| Lucro Operacional | 127,38 |
+| Valor Normal Construído | 1.608,49 |
 
 5.1.2 Do valor normal construído internado
 
@@ -343,7 +441,17 @@ Por fim, para fins de início, o valor CIF internado foi convertido de US$ para 
 
 Valor Normal CIF internado da China
 
-<table><tr></tr><tr><td><p>Valor Normal Construído (US$/t) (a)</p></td><td><p>1.608,49</p></td></tr><tr><td><p>Frete internacional (US$/t) (b)</p></td><td><p>107,56</p></td></tr><tr><td><p>Seguro internacional (US$/t) (c)</p></td><td><p>0,34</p></td></tr><tr><td><p>Valor Normal CIF (US$/t) (d) = (a) + (b) + (c)</p></td><td><p>1.716,39</p></td></tr><tr><td><p>Imposto de importação (US$/t) (e) = (d) x 16%</p></td><td><p>274,62</p></td></tr><tr><td><p>AFRMM (US$/t) (f) = frete internacional x 25%</p></td><td><p>26,89</p></td></tr><tr><td><p>Despesas de internação (US$/t) (g) = (d) x 2%</p></td><td><p>34,33</p></td></tr><tr><td><p>Valor Normal CIF internado (US$/t) (h) = (d) + (e) + (f) + (g)</p></td><td><p>2.052,23</p></td></tr><tr><td><p>Paridade média (i)</p></td><td><p>3,22</p></td></tr><tr><td><p>Valor normal CIF internado (R$/t) (j) = (h) x (i)</p></td><td><p>6.602,40</p></td></tr></table>
+| Valor Normal Construído (US$/t) (a) | 1.608,49 |
+| --- | --- |
+| Frete internacional (US$/t) (b) | 107,56 |
+| Seguro internacional (US$/t) (c) | 0,34 |
+| Valor Normal CIF (US$/t) (d) = (a) + (b) + (c) | 1.716,39 |
+| Imposto de importação (US$/t) (e) = (d) x 16% | 274,62 |
+| AFRMM (US$/t) (f) = frete internacional x 25% | 26,89 |
+| Despesas de internação (US$/t) (g) = (d) x 2% | 34,33 |
+| Valor Normal CIF internado (US$/t) (h) = (d) + (e) + (f) + (g) | 2.052,23 |
+| Paridade média (i) | 3,22 |
+| Valor normal CIF internado (R$/t) (j) = (h) x (i) | 6.602,40 |
 
 Desse modo, para fins de início desta revisão, apurou-se o valor normal para a China, internalizado no mercado brasileiro, no montante de R$ 6.602,40/t (seis mil e seiscentos e dois reais e quarenta centavos por tonelada).
 
@@ -357,7 +465,9 @@ Para fins de início da revisão, considerou-se que o preço da indústria domé
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(R$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(R$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(R$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>6.602,40</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Valor Normal CIF Internado<br>(R$/t)<br>(a) | Preço da Indústria Doméstica<br>(R$/t)<br>(b) | Diferença Absoluta<br>(R$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 6.602,40 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
 
 Uma vez que o valor normal na condição CIF internado do produto originário da China superou o preço de venda da indústria doméstica, concluiu-se que os produtores/exportadores chineses necessitariam, a fim de conseguir competir no mercado brasileiro, praticar preço de exportação inferior ao seu valor normal e, por conseguinte, retomar a prática de dumping.
 
@@ -399,7 +509,16 @@ Ressalte-se que, no decorrer da verificação, valores referentes às rubricas d
 
 Custo de manutenção e apoio pela peticionária [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Custos de Manutenção e Apoio</p></td><td><p>Valor</p></td></tr><tr><td><p>Outros custos fixos - Mão-de-obra de manutenção</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros custos fixos - Apoio de área Peticionária (R$) - Total em P5</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros custos fixos - Apoio da empresa Peticionária (R$) - Total em P5</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Total Custos Fixos Manutenção e Apoio Peticionária (R$) (a) - Total em P5</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo (R$) Peticionária Mão de Obra Direta (b) - Total em P5</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Relação a/b (%)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo de mão de obra direta (US$/t)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo Fixo Manutenção e Apoio (US$/t)</p></td><td><p>[CONF]</p></td></tr></table>
+| Custos de Manutenção e Apoio | Valor |
+| --- | --- |
+| Outros custos fixos - Mão-de-obra de manutenção | [CONF] |
+| Outros custos fixos - Apoio de área Peticionária (R$) - Total em P5 | [CONF] |
+| Outros custos fixos - Apoio da empresa Peticionária (R$) - Total em P5 | [CONF] |
+| Total Custos Fixos Manutenção e Apoio Peticionária (R$) (a) - Total em P5 | [CONF] |
+| Custo (R$) Peticionária Mão de Obra Direta (b) - Total em P5 | [CONF] |
+| Relação a/b (%) | [CONF] |
+| Custo de mão de obra direta (US$/t) | [CONF] |
+| Custo Fixo Manutenção e Apoio (US$/t) | [CONF] |
 
 Também foram realizadas alterações, durante a verificação in loco, das rubricas "outros custos fixos" e "outros custos CPV" (gastos lançados diretamente no resultado e não apropriados especificamente aos produtos).
 
@@ -407,13 +526,34 @@ Por essa razão, foi necessário rever o custo total dessas rubricas, considerad
 
 Valor de outros custos fixos [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Outros custos fixos</p></td><td><p>Valor</p></td></tr><tr><td><p>Outros Custos Fixos Peticionária (R$) - Total em P5</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Fixos - Outros Custos CPV Peticionária (R$) - Total em P5</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Fixos Peticionária (R$) - Total em P5 (a)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo (R$) Peticionária Mão de Obra Direta (b) - Total em P5</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Relação a/b (%)</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo mão de obra direta (US$/t)</p></td><td><p>30,80</p></td></tr><tr><td><p>Outros Custos Fixos (US$/t)</p></td><td><p>[CONF]</p></td></tr></table>
+| Outros custos fixos | Valor |
+| --- | --- |
+| Outros Custos Fixos Peticionária (R$) - Total em P5 | [CONF] |
+| Outros Custos Fixos - Outros Custos CPV Peticionária (R$) - Total em P5 | [CONF] |
+| Outros Custos Fixos Peticionária (R$) - Total em P5 (a) | [CONF] |
+| Custo (R$) Peticionária Mão de Obra Direta (b) - Total em P5 | [CONF] |
+| Relação a/b (%) | [CONF] |
+| Custo mão de obra direta (US$/t) | 30,80 |
+| Outros Custos Fixos (US$/t) | [CONF] |
 
 O quadro a seguir resume a composição do custo de produção construído de tubos de aço carbono, para a China, já incorporadas as modificações realizadas durante a verificação in loco:
 
 Quadro-resumo de custos construídos [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Resumo Custo Outros Insumos, Utilidades, Mão-de-obra, Depreciação Construído</p></td><td><p>US$/t</p></td></tr><tr><td><p>Matérias-primas (ferrosos, redutores, ligas, outros materiais e créditos/sucatas)</p></td><td><p>510,75</p></td></tr><tr><td><p>Outros Insumos</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Gás Natural</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Distribuição interna de gás</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Energia Elétrica</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Distribuição interna de energia elétrica</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outras Utilidades</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Variáveis</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Mão de Obra Direta</p></td><td><p>30,80</p></td></tr><tr><td><p>Custos Fixos Manutenção e Apoio</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Fixos</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo de Produção (sem depreciação e amortização) (US$/t)</p></td><td><p>1.294,71</p></td></tr></table>
+| Resumo Custo Outros Insumos, Utilidades, Mão-de-obra, Depreciação Construído | US$/t |
+| --- | --- |
+| Matérias-primas (ferrosos, redutores, ligas, outros materiais e créditos/sucatas) | 510,75 |
+| Outros Insumos | [CONF] |
+| Gás Natural | [CONF] |
+| Distribuição interna de gás | [CONF] |
+| Energia Elétrica | [CONF] |
+| Distribuição interna de energia elétrica | [CONF] |
+| Outras Utilidades | [CONF] |
+| Outros Custos Variáveis | [CONF] |
+| Mão de Obra Direta | 30,80 |
+| Custos Fixos Manutenção e Apoio | [CONF] |
+| Outros Custos Fixos | [CONF] |
+| Custo de Produção (sem depreciação e amortização) (US$/t) | 1.294,71 |
 
 No tocante aos valores de depreciação e amortização, insta recordar que, para fins de início de revisão, foram utilizados os dados da empresa produtora de tubos de aço Baoshan Iron & Steel Co. relativos ao período de janeiro a setembro de 2017, tendo em vista a disponibilidade do dado desagregado para a referida rubrica, ainda que tal informe financeiro fosse referente a um período inferior a doze meses.
 
@@ -423,37 +563,84 @@ Nesse contexto, foi apurada a relação existente entre os valores de depreciaç
 
 Custo de depreciação e amortização
 
-<table><tr></tr><tr><td><p>Depreciação e amortização (CNY) (a) - Baosteel (Jan-dez 2017)</p></td><td><p>18.340.000.000</p></td></tr><tr><td><p>Custo operacional (CNY) (b) - Baosteel (Jan-dez 2017)</p></td><td><p>248.425.102.399.15</p></td></tr><tr><td><p>Custo operacional sem depreciação e amortização (CNY) (c=a-b) - Baosteel (Jan-dez/2017)</p></td><td><p>230.085.102.399.15</p></td></tr><tr><td><p>Relação (a)/(c) (%)</p></td><td><p>8,0%</p></td></tr><tr><td><p>Custo de produção sem depreciação e amortização (US$/t)</p></td><td><p>1.294,71</p></td></tr><tr><td><p>Custo de depreciação e amortização (US$/t)</p></td><td><p>103,20</p></td></tr></table>
+| Depreciação e amortização (CNY) (a) - Baosteel (Jan-dez 2017) | 18.340.000.000 |
+| --- | --- |
+| Custo operacional (CNY) (b) - Baosteel (Jan-dez 2017) | 248.425.102.399.15 |
+| Custo operacional sem depreciação e amortização (CNY) (c=a-b) - Baosteel (Jan-dez/2017) | 230.085.102.399.15 |
+| Relação (a)/(c) (%) | 8,0% |
+| Custo de produção sem depreciação e amortização (US$/t) | 1.294,71 |
+| Custo de depreciação e amortização (US$/t) | 103,20 |
 
 Obtém-se, assim, o seguinte custo de produção, incluindo depreciação e amortização:
 
 Custo de produção com depreciação e amortização
 
-<table><tr></tr><tr><td><p>Resumo Custo Construído (incluindo Depreciação e Amortização)</p></td><td><p>US$/t</p></td></tr><tr><td><p>Custo de Produção (sem depreciação e amortização) (US$/t)</p></td><td><p>1.294,71</p></td></tr><tr><td><p>Custo construído de depreciação e amortização (US$/t)</p></td><td><p>103,20</p></td></tr><tr><td><p>Custo de Produção (incluindo depreciação e amortização) (US$/t)</p></td><td><p>1.397,91</p></td></tr></table>
+| Resumo Custo Construído (incluindo Depreciação e Amortização) | US$/t |
+| --- | --- |
+| Custo de Produção (sem depreciação e amortização) (US$/t) | 1.294,71 |
+| Custo construído de depreciação e amortização (US$/t) | 103,20 |
+| Custo de Produção (incluindo depreciação e amortização) (US$/t) | 1.397,91 |
 
 Tendo em vista a alteração do custo de produção (incluído a depreciação e a amortização), foi necessário recalcular o valor das despesas, cujos cálculos atualizados estão apresentados no quadro a seguir:
 
 Despesas operacionais
 
-<table><tr></tr><tr><td><p>Despesas Operacionais (Baosteel)</p></td><td><p>Valor</p></td></tr><tr><td><p>Custo de Produção (incluindo depreciação e amortização) (US$/t)</p></td><td><p>1.397,91</p></td></tr><tr><td><p>Despesas Gerais e Administrativas (inclui taxas e impostos administrativos) (% sobre Custo de Produção)</p></td><td><p>4,6%</p></td></tr><tr><td><p>Despesas Construídas Gerais e Administrativas (US$/t)</p></td><td><p>64,78</p></td></tr><tr><td><p>Despesas Comerciais (inclui taxas e comissões) (% sobre Custo de Produção)</p></td><td><p>1,4%</p></td></tr><tr><td><p>Despesas Construídas Comerciais (inclui taxas e comissões) (US$/t)</p></td><td><p>18,97</p></td></tr><tr><td><p>Despesas Financeiras (% sobre Custo de Produção)</p></td><td><p>1,4%</p></td></tr><tr><td><p>Despesas Construídas Financeiras (US$/t)</p></td><td><p>18,97</p></td></tr><tr><td><p>Total Despesas/Receitas Operacionais (US$/t)</p></td><td><p>102,71</p></td></tr></table>
+| Despesas Operacionais (Baosteel) | Valor |
+| --- | --- |
+| Custo de Produção (incluindo depreciação e amortização) (US$/t) | 1.397,91 |
+| Despesas Gerais e Administrativas (inclui taxas e impostos administrativos) (% sobre Custo de Produção) | 4,6% |
+| Despesas Construídas Gerais e Administrativas (US$/t) | 64,78 |
+| Despesas Comerciais (inclui taxas e comissões) (% sobre Custo de Produção) | 1,4% |
+| Despesas Construídas Comerciais (inclui taxas e comissões) (US$/t) | 18,97 |
+| Despesas Financeiras (% sobre Custo de Produção) | 1,4% |
+| Despesas Construídas Financeiras (US$/t) | 18,97 |
+| Total Despesas/Receitas Operacionais (US$/t) | 102,71 |
 
 A partir da metodologia descrita acima, obteve-se o seguinte custo de produção, incluindo depreciação e amortização, bem como as despesas administrativas, comerciais e financeiras:
 
 Custo de produção (incluindo depreciação, amortização e despesas operacionais)
 
-<table><tr></tr><tr><td><p>Resumo Custo Construído (incluindo Depreciação, Amortização e Despesas Operacionais)</p></td><td><p>US$/t</p></td></tr><tr><td><p>Custo de Produção (incluindo depreciação e amortização) (US$/t)</p></td><td><p>1.397,91</p></td></tr><tr><td><p>Total Despesas/Receitas Operacionais (US$/t)</p></td><td><p>102,71</p></td></tr><tr><td><p>Custo Construído (incluindo Depreciação, Amortização e Despesas Operacionais) (US$/t)</p></td><td><p>1.500,62</p></td></tr></table>
+| Resumo Custo Construído (incluindo Depreciação, Amortização e Despesas Operacionais) | US$/t |
+| --- | --- |
+| Custo de Produção (incluindo depreciação e amortização) (US$/t) | 1.397,91 |
+| Total Despesas/Receitas Operacionais (US$/t) | 102,71 |
+| Custo Construído (incluindo Depreciação, Amortização e Despesas Operacionais) (US$/t) | 1.500,62 |
 
 Consequentemente, o lucro operacional também foi recalculado, já que o mesmo fora apurado tendo por base a aplicação do percentual da margem de lucro (8,6%), sobre o custo de produção, incluindo depreciação, amortização e despesas operacionais. O quadro a seguir resume o cálculo:
 
 Lucro operacional
 
-<table><tr></tr><tr><td><p>Margem de lucro</p></td><td><p>Valor</p></td></tr><tr><td><p>Margem de lucro operacional (% sobre Custo de Produção)</p></td><td><p>8,6%</p></td></tr><tr><td><p>Custo construído de produção + Despesas/Receitas Operacionais (US$/t)</p></td><td><p>1.500,62</p></td></tr><tr><td><p>Lucro Operacional</p></td><td><p>128,41</p></td></tr></table>
+| Margem de lucro | Valor |
+| --- | --- |
+| Margem de lucro operacional (% sobre Custo de Produção) | 8,6% |
+| Custo construído de produção + Despesas/Receitas Operacionais (US$/t) | 1.500,62 |
+| Lucro Operacional | 128,41 |
 
 Considerando os valores apresentados nos itens precedentes, calculou-se o valor normal construído para a China para fins de determinação final, conforme tabela a seguir:
 
 Valor Normal Construído da China (US$/t) [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Despesa</p></td><td><p>Valor</p></td></tr><tr><td><p>Matérias-primas (ferrosos, redutores, ligas, outros materiais e créditos/sucatas)</p></td><td><p>510,75</p></td></tr><tr><td><p>Outros insumos</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Gás natural</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Distribuição interna de gás</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Energia Elétrica</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Distribuição interna de energia elétrica</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outras Utilidades</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Variáveis</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Mão de Obra Direta</p></td><td><p>30,80</p></td></tr><tr><td><p>Custos Fixos Manutenção e Apoio</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Outros Custos Fixos</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Custo Depreciação e amortização</p></td><td><p>103,20</p></td></tr><tr><td><p>Custo de Produção</p></td><td><p>1.397,91</p></td></tr><tr><td><p>Despesas Gerais e Administrativas (inclui taxas e impostos administrativos)</p></td><td><p>64,78</p></td></tr><tr><td><p>Despesas Construídas Comerciais (inclui taxas e comissões)</p></td><td><p>18,97</p></td></tr><tr><td><p>Despesas Construídas Financeiras</p></td><td><p>18,97</p></td></tr><tr><td><p>Custo de Produção + Despesas Operacionais</p></td><td><p>1.500,62</p></td></tr><tr><td><p>Lucro Operacional</p></td><td><p>128,41</p></td></tr><tr><td><p>Valor Normal Construído</p></td><td><p>1.629,03</p></td></tr></table>
+| Despesa | Valor |
+| --- | --- |
+| Matérias-primas (ferrosos, redutores, ligas, outros materiais e créditos/sucatas) | 510,75 |
+| Outros insumos | [CONF] |
+| Gás natural | [CONF] |
+| Distribuição interna de gás | [CONF] |
+| Energia Elétrica | [CONF] |
+| Distribuição interna de energia elétrica | [CONF] |
+| Outras Utilidades | [CONF] |
+| Outros Custos Variáveis | [CONF] |
+| Mão de Obra Direta | 30,80 |
+| Custos Fixos Manutenção e Apoio | [CONF] |
+| Outros Custos Fixos | [CONF] |
+| Custo Depreciação e amortização | 103,20 |
+| Custo de Produção | 1.397,91 |
+| Despesas Gerais e Administrativas (inclui taxas e impostos administrativos) | 64,78 |
+| Despesas Construídas Comerciais (inclui taxas e comissões) | 18,97 |
+| Despesas Construídas Financeiras | 18,97 |
+| Custo de Produção + Despesas Operacionais | 1.500,62 |
+| Lucro Operacional | 128,41 |
+| Valor Normal Construído | 1.629,03 |
 
 5.2.3.2 Do valor normal construído internado
 
@@ -467,7 +654,15 @@ Para o cálculo das despesas de internação no Brasil foi considerado o mesmo p
 
 Valor Normal CIF internado da China
 
-<table><tr></tr><tr><td><p>Valor Normal Construído (US$/t) (a)</p></td><td><p>1.629,03</p></td></tr><tr><td><p>Frete internacional (US$/t) (b)</p></td><td><p>107,56</p></td></tr><tr><td><p>Seguro internacional (US$/t) (c)</p></td><td><p>0,34</p></td></tr><tr><td><p>Valor Normal CIF (US$/t) (d) = (a) + (b) + (c)</p></td><td><p>1.736,93</p></td></tr><tr><td><p>Imposto de importação (US$/t) (e) = (d) x 16%</p></td><td><p>277,91</p></td></tr><tr><td><p>AFRMM (US$/t) (f) = frete internacional x 25%</p></td><td><p>26,89</p></td></tr><tr><td><p>Despesas de internação (US$/t) (g) = (d) x 2%</p></td><td><p>34,74</p></td></tr><tr><td><p>Valor Normal CIF internado (US$/t) (h) = (d) + (e) + (f) + (g)</p></td><td><p>2.076,47</p></td></tr></table>
+| Valor Normal Construído (US$/t) (a) | 1.629,03 |
+| --- | --- |
+| Frete internacional (US$/t) (b) | 107,56 |
+| Seguro internacional (US$/t) (c) | 0,34 |
+| Valor Normal CIF (US$/t) (d) = (a) + (b) + (c) | 1.736,93 |
+| Imposto de importação (US$/t) (e) = (d) x 16% | 277,91 |
+| AFRMM (US$/t) (f) = frete internacional x 25% | 26,89 |
+| Despesas de internação (US$/t) (g) = (d) x 2% | 34,74 |
+| Valor Normal CIF internado (US$/t) (h) = (d) + (e) + (f) + (g) | 2.076,47 |
 
 Para fins de determinação final, optou-se por manter o valor normal CIF internado em dólares com vistas a manter uma uniformização dos cálculos efetuados neste Documento.
 
@@ -483,7 +678,9 @@ Para o seu cálculo, deduziram-se do preço bruto praticado pela indústria dom�
 
 Apresenta-se, a seguir, o valor normal na condição CIF internado, o preço da indústria doméstica na condição ex fabrica, e a diferença entre ambos (em termos absolutos e relativos).
 
-<table><tr></tr><tr><td><p>Valor Normal CIF Internado</p><p>(US$/t)</p><p>(a)</p></td><td><p>Preço da Indústria Doméstica</p><p>(US$/t)</p><p>(b)</p></td><td><p>Diferença Absoluta</p><p>(US$/t)</p><p>(c) = (a) - (b)</p></td><td><p>Diferença Relativa</p><p>(%)</p><p>(d) = (c) / (b)</p></td></tr><tr><td><p>2.076,47</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td><td><p>[RESTRITO]</p></td></tr></table>
+| Valor Normal CIF Internado<br>(US$/t)<br>(a) | Preço da Indústria Doméstica<br>(US$/t)<br>(b) | Diferença Absoluta<br>(US$/t)<br>(c) = (a) - (b) | Diferença Relativa<br>(%)<br>(d) = (c) / (b) |
+| --- | --- | --- | --- |
+| 2.076,47 | [RESTRITO] | [RESTRITO] | [RESTRITO] |
 
 Desse modo, para fins de determinação final, apurou-se que a diferença na comparação entre o valor normal internalizado no mercado brasileiro e o preço da indústria doméstica foi US$ [RESTRITO], demonstrando, portanto, que, caso o direito antidumping seja extinto, para que as importações chinesas sejam competitivas em relação ao produto similar nacional, muito provavelmente haverá a retomada da prática de dumping nas exportações de tubos de aço carbono da China para o Brasil.
 
@@ -493,13 +690,31 @@ De acordo com o art. 107 c/c o art. 103 do Decreto no8.058, de 2013, a determina
 
 Inicialmente, para fins de avaliação do potencial exportador da China, foram obtidas informações nos sítios eletrônicos de produtores/exportadores do produto objeto da revisão a respeito de sua capacidade de produção anual, conforme detalhado no quadro abaixo:
 
-<table><tr></tr><tr><td><p>Empresa</p></td><td><p>Capacidade de Produção (t/ano)</p></td></tr><tr><td><p>Tianjin Pipe Group Corporation (TPCO)</p></td><td><p>3.500.000</p></td></tr><tr><td><p>Hengyang Valin Steel Tube Co. Ltd.</p></td><td><p>1.200.000</p></td></tr><tr><td><p>Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd.</p></td><td><p>1.500.000</p></td></tr><tr><td><p>Yangzhou Lontrin Steel Tube Co., Ltd</p></td><td><p>700.000</p></td></tr><tr><td><p>Kingruiman (Beijing) International Investment Co.</p></td><td><p>800.000</p></td></tr><tr><td><p>Yantai Lubao Steel Pipe Co., Ltd.</p></td><td><p>300.000</p></td></tr><tr><td><p>Jiangsu HongYi Steel Pipe Co., Ltd. / Changzhou HongYi Steel Pipe Co., Ltd.</p></td><td><p>61.000</p></td></tr><tr><td><p>Yancheng Steel Tube Co., Ltd.</p></td><td><p>60.000</p></td></tr><tr><td><p>Dexin Steel Tube (China) Co., Ltd.</p></td><td><p>30.000</p></td></tr><tr><td><p>Linyi Sanyuan Steel Pipe Industry Co., Ltd</p></td><td><p>200.000</p></td></tr><tr><td><p>Jiangsu Zhenda Steel Tube Group</p></td><td><p>1.000.000</p></td></tr><tr><td><p>TOTAL</p></td><td><p>9.351.000</p></td></tr></table>
+| Empresa | Capacidade de Produção (t/ano) |
+| --- | --- |
+| Tianjin Pipe Group Corporation (TPCO) | 3.500.000 |
+| Hengyang Valin Steel Tube Co. Ltd. | 1.200.000 |
+| Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd. | 1.500.000 |
+| Yangzhou Lontrin Steel Tube Co., Ltd | 700.000 |
+| Kingruiman (Beijing) International Investment Co. | 800.000 |
+| Yantai Lubao Steel Pipe Co., Ltd. | 300.000 |
+| Jiangsu HongYi Steel Pipe Co., Ltd. / Changzhou HongYi Steel Pipe Co., Ltd. | 61.000 |
+| Yancheng Steel Tube Co., Ltd. | 60.000 |
+| Dexin Steel Tube (China) Co., Ltd. | 30.000 |
+| Linyi Sanyuan Steel Pipe Industry Co., Ltd | 200.000 |
+| Jiangsu Zhenda Steel Tube Group | 1.000.000 |
+| TOTAL | 9.351.000 |
 
 Ainda que se trate apenas de informações parciais a respeito de capacidade instalada, não sendo possível especificar se a capacidade acima informada será totalmente voltada à fabricação do produto objeto da revisão, tais dados não podem ser desprezados, tendo em vista que, apenas considerando as onze empresas listadas acima, estas totalizam uma capacidade instalada de produção de 9,35 milhões de toneladas de tubos de aço sem costura, equivalente a [RESTRITO] vezes o mercado brasileiro em P5.
 
 Tendo em vista tratar-se de informações de determinadas empresas, buscaram-se informações acerca das exportações mundiais de tubos de aço carbono. Nesse sentido, apurou-se, por meio de acesso ao sítio eletrônico TradeMap, as quantidades totais exportadas pela China de produtos classificados na subposição 7304.19 do SH, comparando-se com as exportações mundiais do referido código. A evolução das referidas exportações foi extraída contemplando os anos de 2013 a 2017, uma vez que os dados de exportação mensais/trimestrais mundiais não estavam disponíveis para consulta. Ressalta-se que houve pequena alteração em relação aos volumes exportados expostos no Parecer de Início da revisão, tendo em vista a atualização dos dados disponíveis no Trade Map.
 
-<table><tr></tr><tr><td><p>Volume exportado (t) (Subposição 7304.19 do SH)</p></td></tr><tr><td><p>Exportadores</p></td><td><p>2013</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td></tr><tr><td><p>China (A)</p></td><td><p>2.153.914</p></td><td><p>2.261.934</p></td><td><p>2.235.763</p></td><td><p>2.070.748</p></td><td><p>1.966.576</p></td></tr><tr><td><p>Mundo (B)</p></td><td><p>4.175.089</p></td><td><p>4.297.765</p></td><td><p>3.656.868</p></td><td><p>3.364.964</p></td><td><p>3.498.462</p></td></tr><tr><td><p>A/B</p></td><td><p>51,6%</p></td><td><p>52,6%</p></td><td><p>61,1%</p></td><td><p>61,5%</p></td><td><p>56,2%</p></td></tr></table>
+| Volume exportado (t) (Subposição 7304.19 do SH) |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Exportadores | 2013 | 2014 | 2015 | 2016 | 2017 |
+| China (A) | 2.153.914 | 2.261.934 | 2.235.763 | 2.070.748 | 1.966.576 |
+| Mundo (B) | 4.175.089 | 4.297.765 | 3.656.868 | 3.364.964 | 3.498.462 |
+| A/B | 51,6% | 52,6% | 61,1% | 61,5% | 56,2% |
 
 Da análise do quadro acima, conclui-se que o volume exportado pela China é bastante expressivo (superior a 50% das exportações mundiais da referida subposição em todos os períodos), de modo que excede em muito o volume aferido para o mercado brasileiro de tubos de aço carbono, conforme item 6.2 deste documento (o volume exportado pela China em 2017 correspondeu a [RESTRITO] vezes o mercado do período de análise de retomada de dumping).
 
@@ -559,7 +774,18 @@ Importações totais
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>20,8</p></td><td><p>12,9</p></td><td><p>1,0</p></td><td><p>0,1</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>20,8</p></td><td><p>12,9</p></td><td><p>1,0</p></td><td><p>0,1</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>25.953,5</p></td><td><p>42,4</p></td><td><p>3.512,0</p></td><td><p>5.692,2</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>46,7</p></td><td><p>81,4</p></td><td><p>56,0</p></td><td><p>64,8</p></td></tr><tr><td><p>Malásia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>319,8</p></td></tr><tr><td><p>Rússia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>75,5</p></td><td><p>20,3</p></td><td><p>17,0</p></td><td><p>12,7</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>129,0</p></td><td><p>37,0</p></td><td><p>8,5</p></td><td><p>14,0</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>144,4</p></td><td><p>31,0</p></td><td><p>24,1</p></td><td><p>55,8</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>55,9</p></td><td><p>18,0</p></td><td><p>7,5</p></td><td><p>15,9</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| China | 100,0 | 20,8 | 12,9 | 1,0 | 0,1 |
+| Total sob Análise | 100,0 | 20,8 | 12,9 | 1,0 | 0,1 |
+| Índia | 100,0 | 25.953,5 | 42,4 | 3.512,0 | 5.692,2 |
+| Itália | 100,0 | 46,7 | 81,4 | 56,0 | 64,8 |
+| Malásia | - | - | 100,0 | - | 319,8 |
+| Rússia | - | - | - | - | 100,0 |
+| Ucrânia | 100,0 | 75,5 | 20,3 | 17,0 | 12,7 |
+| Demais Países\* | 100,0 | 129,0 | 37,0 | 8,5 | 14,0 |
+| Total Exceto sob Análise | 100,0 | 144,4 | 31,0 | 24,1 | 55,8 |
+| Total Geral | 100,0 | 55,9 | 18,0 | 7,5 | 15,9 |
 
 O volume das importações brasileiras de tubo de aço carbono objeto do direito diminuiu contínua e significativamente até P5, sendo praticamente nulo em P5: 79,2% de P1 para P2, 38,1% de P2 para P3, 92,4% de P3 para P4 e 90,7% de P4 para P5. Assim, ao se considerar todo o período de análise, observou-se diminuição acumulada no volume importado do produto objeto do direito de 99,9%.
 
@@ -577,13 +803,35 @@ Valor das importações totais [RESTRITO]
 
 Em número-índice de Mil US$ CIF
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>23,2</p></td><td><p>20,7</p></td><td><p>3,3</p></td><td><p>3,0</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>23,2</p></td><td><p>20,7</p></td><td><p>3,3</p></td><td><p>3,0</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>6.686,8</p></td><td><p>60,8</p></td><td><p>659,6</p></td><td><p>1.316,7</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>59,0</p></td><td><p>57,9</p></td><td><p>45,3</p></td><td><p>57,7</p></td></tr><tr><td><p>Malásia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>304,7</p></td></tr><tr><td><p>Rússia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>72,6</p></td><td><p>20,1</p></td><td><p>14,5</p></td><td><p>10,1</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>578,4</p></td><td><p>122,4</p></td><td><p>41,0</p></td><td><p>28,1</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>363,9</p></td><td><p>79,9</p></td><td><p>34,9</p></td><td><p>41,8</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>178,4</p></td><td><p>47,7</p></td><td><p>17,7</p></td><td><p>20,7</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| China | 100,0 | 23,2 | 20,7 | 3,3 | 3,0 |
+| Total sob Análise | 100,0 | 23,2 | 20,7 | 3,3 | 3,0 |
+| Índia | 100,0 | 6.686,8 | 60,8 | 659,6 | 1.316,7 |
+| Itália | 100,0 | 59,0 | 57,9 | 45,3 | 57,7 |
+| Malásia | - | - | 100,0 | - | 304,7 |
+| Rússia | - | - | - | - | 100,0 |
+| Ucrânia | 100,0 | 72,6 | 20,1 | 14,5 | 10,1 |
+| Demais Países\* | 100,0 | 578,4 | 122,4 | 41,0 | 28,1 |
+| Total Exceto sob Análise | 100,0 | 363,9 | 79,9 | 34,9 | 41,8 |
+| Total Geral | 100,0 | 178,4 | 47,7 | 17,7 | 20,7 |
 
 Preço das importações totais [RESTRITO]
 
 Em número-índice de US$ CIF / t
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>China</p></td><td><p>100,0</p></td><td><p>111,7</p></td><td><p>160,9</p></td><td><p>342,2</p></td><td><p>3.322,0</p></td></tr><tr><td><p>Total sob Análise</p></td><td><p>100,0</p></td><td><p>111,7</p></td><td><p>160,9</p></td><td><p>342,2</p></td><td><p>3.322,0</p></td></tr><tr><td><p>Índia</p></td><td><p>100,0</p></td><td><p>25,8</p></td><td><p>143,6</p></td><td><p>18,8</p></td><td><p>23,1</p></td></tr><tr><td><p>Itália</p></td><td><p>100,0</p></td><td><p>126,3</p></td><td><p>71,2</p></td><td><p>81,0</p></td><td><p>89,0</p></td></tr><tr><td><p>Malásia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>95,3</p></td></tr><tr><td><p>Rússia</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>-</p></td><td><p>100,0</p></td></tr><tr><td><p>Ucrânia</p></td><td><p>100,0</p></td><td><p>96,1</p></td><td><p>99,1</p></td><td><p>85,2</p></td><td><p>79,5</p></td></tr><tr><td><p>Demais Países*</p></td><td><p>100,0</p></td><td><p>448,5</p></td><td><p>330,8</p></td><td><p>482,0</p></td><td><p>201,2</p></td></tr><tr><td><p>Total Exceto sob Análise</p></td><td><p>100,0</p></td><td><p>252,1</p></td><td><p>257,4</p></td><td><p>145,0</p></td><td><p>75,0</p></td></tr><tr><td><p>Total Geral</p></td><td><p>100,0</p></td><td><p>319,2</p></td><td><p>264,4</p></td><td><p>235,1</p></td><td><p>130,0</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| China | 100,0 | 111,7 | 160,9 | 342,2 | 3.322,0 |
+| Total sob Análise | 100,0 | 111,7 | 160,9 | 342,2 | 3.322,0 |
+| Índia | 100,0 | 25,8 | 143,6 | 18,8 | 23,1 |
+| Itália | 100,0 | 126,3 | 71,2 | 81,0 | 89,0 |
+| Malásia | - | - | 100,0 | - | 95,3 |
+| Rússia | - | - | - | - | 100,0 |
+| Ucrânia | 100,0 | 96,1 | 99,1 | 85,2 | 79,5 |
+| Demais Países\* | 100,0 | 448,5 | 330,8 | 482,0 | 201,2 |
+| Total Exceto sob Análise | 100,0 | 252,1 | 257,4 | 145,0 | 75,0 |
+| Total Geral | 100,0 | 319,2 | 264,4 | 235,1 | 130,0 |
 
 Observou-se que o preço CIF médio por tonelada das importações de tubos de aço carbono da origem investigada aumento 3.222% em P5, comparativamente a P1. Isso porque a quantidade vendida em P5 foi praticamente nula, causando distorção no preço médio. Na série, houve aumentos sucessivos: 11,7% de P1 para P2, 44% de P2 para P3, 112,7% de P3 para P4, e 870,7% de P4 para P5.
 
@@ -599,7 +847,13 @@ Mercado Brasileiro [RESTRITO]
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td></td><td><p>Vendas Indústria Doméstica</p></td><td><p>Importações Origens Investigadas</p></td><td><p>Importações Outras Origens</p></td><td><p>Mercado Brasileiro</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>41,6</p></td><td><p>20,8</p></td><td><p>144,4</p></td><td><p>45,4</p></td></tr><tr><td><p>P3</p></td><td><p>46,7</p></td><td><p>12,9</p></td><td><p>31,0</p></td><td><p>39,0</p></td></tr><tr><td><p>P4</p></td><td><p>23,4</p></td><td><p>1,0</p></td><td><p>24,1</p></td><td><p>19,1</p></td></tr><tr><td><p>P5</p></td><td><p>21,1</p></td><td><p>0,1</p></td><td><p>55,8</p></td><td><p>19,7</p></td></tr></table>
+|  | Vendas Indústria Doméstica | Importações Origens Investigadas | Importações Outras Origens | Mercado Brasileiro |
+| --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 41,6 | 20,8 | 144,4 | 45,4 |
+| P3 | 46,7 | 12,9 | 31,0 | 39,0 |
+| P4 | 23,4 | 1,0 | 24,1 | 19,1 |
+| P5 | 21,1 | 0,1 | 55,8 | 19,7 |
 
 Observou-se que o mercado brasileiro de tubos de aço carbono apresentou o seguinte comportamento: diminuiu 54,6% de P1 para P2, 14,1% de P2 para P3, e 51% de P3 para P4, tendo se elevado em 3% de P4 para P5. Durante todo o período analisado, de P1 a P5, o mercado brasileiro apresentou redução de 80,3%.
 
@@ -615,7 +869,13 @@ Participação das Importações no Mercado Brasileiro [RESTRITO]
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td></td><td><p>Mercado</p><p>Brasileiro (A)</p></td><td><p>Importações</p><p>Origens investigadas (B)</p></td><td><p>Participação no Mercado Brasileiro (%) (B/A)</p></td><td><p>Importações outras origens (C)</p></td><td><p>Participação no Mercado Brasileiro (%) (C/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>45,4</p></td><td><p>20,8</p></td><td><p>45,8</p></td><td><p>144,4</p></td><td><p>317,7</p></td></tr><tr><td><p>P3</p></td><td><p>39,0</p></td><td><p>12,9</p></td><td><p>33,0</p></td><td><p>31,0</p></td><td><p>79,5</p></td></tr><tr><td><p>P4</p></td><td><p>19,1</p></td><td><p>1,0</p></td><td><p>5,1</p></td><td><p>24,1</p></td><td><p>125,9</p></td></tr><tr><td><p>P5</p></td><td><p>19,7</p></td><td><p>0,1</p></td><td><p>0,5</p></td><td><p>55,8</p></td><td><p>283,2</p></td></tr></table>
+|  | Mercado<br>Brasileiro (A) | Importações<br>Origens investigadas (B) | Participação no Mercado Brasileiro (%) (B/A) | Importações outras origens (C) | Participação no Mercado Brasileiro (%) (C/A) |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 45,4 | 20,8 | 45,8 | 144,4 | 317,7 |
+| P3 | 39,0 | 12,9 | 33,0 | 31,0 | 79,5 |
+| P4 | 19,1 | 1,0 | 5,1 | 24,1 | 125,9 |
+| P5 | 19,7 | 0,1 | 0,5 | 55,8 | 283,2 |
 
 Relativamente a P1, a participação das importações investigadas no mercado brasileiro diminuiu [RESTRITO] p.p., em P5. Essa queda foi recorrente durante todo o período de análise, de modo que a participação das importações de tubos de aço carbono da China no mercado brasileiro caiu [RESTRITO] p.p. de P1 para P2, [RESTRITO] p.p. de P2 para P3 e [RESTRITO] p.p. de P3 para P4 e [RESTRITO] p.p. de P4 para P5, sendo praticamente [RESTRITO] a participação no último período.
 
@@ -629,7 +889,13 @@ Relação entre as importações investigadas e a produção nacional [RESTRITO]
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td></td><td><p>Produção Nacional (A)</p></td><td><p>Importações origens Investigadas (B)</p></td><td><p>Relação (%) (B/A)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>73,5</p></td><td><p>20,8</p></td><td><p>28,3</p></td></tr><tr><td><p>P3</p></td><td><p>70,1</p></td><td><p>12,9</p></td><td><p>18,3</p></td></tr><tr><td><p>P4</p></td><td><p>47,4</p></td><td><p>1,0</p></td><td><p>2,0</p></td></tr><tr><td><p>P5</p></td><td><p>175,0</p></td><td><p>0,1</p></td><td><p>0,1</p></td></tr></table>
+|  | Produção Nacional (A) | Importações origens Investigadas (B) | Relação (%) (B/A) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 73,5 | 20,8 | 28,3 |
+| P3 | 70,1 | 12,9 | 18,3 |
+| P4 | 47,4 | 1,0 | 2,0 |
+| P5 | 175,0 | 0,1 | 0,1 |
 
 Observou-se que a relação entre as importações objeto de análise e a produção nacional de tubos de aço carbono foi de queda constante, com reduções de [RESTRITO] p.p. de P1 para P2, [RESTRITO] p.p. de P2 para P3 e [RESTRITO] p.p. de P3 para P4 e [RESTRITO] p.p. de P4 para P5. Ao considerar-se todo o período de análise, essa relação, que era de [RESTRITO]% em P1, passou a [RESTRITO]% em P5, representando queda acumulada de [RESTRITO] p.p.
 
@@ -685,7 +951,13 @@ Vendas da Indústria Doméstica [RESTRITO]
 
 Em número-índice
 
-<table><tr></tr><tr><td></td><td><p>Vendas</p><p>Totais (t)</p></td><td><p>Vendas no Mercado Interno (t)</p></td><td><p>Participação</p><p>no Total (%)</p></td><td><p>Vendas no</p><p>Mercado Externo (t)</p></td><td><p>Participação no Total</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>77,3</p></td><td><p>41,6</p></td><td><p>53,9</p></td><td><p>125,0</p></td><td><p>161,8</p></td></tr><tr><td><p>P3</p></td><td><p>73,9</p></td><td><p>46,7</p></td><td><p>63,2</p></td><td><p>110,3</p></td><td><p>149,2</p></td></tr><tr><td><p>P4</p></td><td><p>53,2</p></td><td><p>23,4</p></td><td><p>43,9</p></td><td><p>93,2</p></td><td><p>175,1</p></td></tr><tr><td><p>P5</p></td><td><p>157,0</p></td><td><p>21,1</p></td><td><p>13,4</p></td><td><p>339,0</p></td><td><p>215,9</p></td></tr></table>
+|  | Vendas<br>Totais (t) | Vendas no Mercado Interno (t) | Participação<br>no Total (%) | Vendas no<br>Mercado Externo (t) | Participação no Total<br>(%) |
+| --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 77,3 | 41,6 | 53,9 | 125,0 | 161,8 |
+| P3 | 73,9 | 46,7 | 63,2 | 110,3 | 149,2 |
+| P4 | 53,2 | 23,4 | 43,9 | 93,2 | 175,1 |
+| P5 | 157,0 | 21,1 | 13,4 | 339,0 | 215,9 |
 
 Observou-se que o volume de vendas destinado ao mercado interno diminuiu 58,4% de P1 para P2, cresceu 12,2%% de P2 para P3, reduziu 50% de P3 para P4 e teve outra queda de P4 para P5, de 9,7%. Ao se considerar todo o período de investigação, o volume de vendas da indústria doméstica para o mercado interno decresceu 78,9% em P5, comparativamente a P1.
 
@@ -701,7 +973,13 @@ Participação das Vendas da Indústria Doméstica no Mercado Brasileiro [RESTRI
 
 Em número-índice
 
-<table><tr></tr><tr><td></td><td><p>Vendas no Mercado Interno</p><p>(t)</p></td><td><p>Mercado Brasileiro</p><p>(t)</p></td><td><p>Participação</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>41,6</p></td><td><p>45,4</p></td><td><p>91,6</p></td></tr><tr><td><p>P3</p></td><td><p>46,7</p></td><td><p>39,0</p></td><td><p>119,7</p></td></tr><tr><td><p>P4</p></td><td><p>23,4</p></td><td><p>19,1</p></td><td><p>122,1</p></td></tr><tr><td><p>P5</p></td><td><p>21,1</p></td><td><p>19,7</p></td><td><p>107,0</p></td></tr></table>
+|  | Vendas no Mercado Interno<br>(t) | Mercado Brasileiro<br>(t) | Participação<br>(%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 41,6 | 45,4 | 91,6 |
+| P3 | 46,7 | 39,0 | 119,7 |
+| P4 | 23,4 | 19,1 | 122,1 |
+| P5 | 21,1 | 19,7 | 107,0 |
 
 Quando considerados os extremos da série, de P1 a P5, a participação das vendas da indústria doméstica no mercado brasileiro aumentou [RESTRITO] p.p. A referida participação apresentou a seguinte evolução durante o período analisado: diminuição de [RESTRITO] p.p. de P1 para P2, aumento de [RESTRITO] p.p. de P2 para P3, aumento de [RESTRITO] p.p. de P3 pra P4 e redução de [RESTRITO] p.p. de P4 para P5.
 
@@ -727,7 +1005,13 @@ Capacidade Instalada, Produção e Grau de Ocupação
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Capacidade Instalada Efetiva</p></td><td><p>Produção (Produto Similar)</p></td><td><p>Produção (Outros Produtos)</p></td><td><p>Grau de ocupação (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>92,1</p></td><td><p>73,5</p></td><td><p>97,4</p></td><td><p>102,1</p></td></tr><tr><td><p>P3</p></td><td><p>73,6</p></td><td><p>70,1</p></td><td><p>51,9</p></td><td><p>73,9</p></td></tr><tr><td><p>P4</p></td><td><p>91,7</p></td><td><p>47,4</p></td><td><p>91,4</p></td><td><p>93,1</p></td></tr><tr><td><p>P5</p></td><td><p>164,4</p></td><td><p>175,0</p></td><td><p>148,5</p></td><td><p>92,5</p></td></tr></table>
+| Período | Capacidade Instalada Efetiva | Produção (Produto Similar) | Produção (Outros Produtos) | Grau de ocupação (%) |
+| --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | 100,0 |
+| P2 | 92,1 | 73,5 | 97,4 | 102,1 |
+| P3 | 73,6 | 70,1 | 51,9 | 73,9 |
+| P4 | 91,7 | 47,4 | 91,4 | 93,1 |
+| P5 | 164,4 | 175,0 | 148,5 | 92,5 |
 
 O volume de produção do produto similar da indústria doméstica diminuiu 26,5% de P1 para P2, 4,6% de P2 para P3 e 32,4% de P3 para P4. No último intervalo, de P4 para P5, a produção aumentou 268,9%, impulsionada pelo aumento das exportações da indústria doméstica. De P1 para P5, o volume de produção aumentou 75%.
 
@@ -745,7 +1029,13 @@ Estoques
 
 Em número-índice de toneladas
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Produção</p><p>(+)</p></td><td><p>Vendas Mercado Interno (-)</p></td><td><p>Vendas Mercado Externo (-)</p></td><td><p>Importações/</p><p>Revendas (+/-)</p></td><td><p>Outras Entradas/ Saídas</p></td><td><p>Estoque Final</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>-</p></td><td><p>(100,0)</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>73,5</p></td><td><p>41,6</p></td><td><p>125,0</p></td><td><p>(100,0)</p></td><td><p>(128,5)</p></td><td><p>81,4</p></td></tr><tr><td><p>P3</p></td><td><p>70,1</p></td><td><p>46,7</p></td><td><p>110,3</p></td><td><p>-</p></td><td><p>(227,4)</p></td><td><p>30,6</p></td></tr><tr><td><p>P4</p></td><td><p>47,4</p></td><td><p>23,4</p></td><td><p>93,2</p></td><td><p>-</p></td><td><p>91,2</p></td><td><p>36,8</p></td></tr><tr><td><p>P5</p></td><td><p>175,0</p></td><td><p>21,1</p></td><td><p>339,0</p></td><td><p>-</p></td><td><p>(709,1)</p></td><td><p>145,2</p></td></tr></table>
+| Período | Produção<br>(+) | Vendas Mercado Interno (-) | Vendas Mercado Externo (-) | Importações/<br>Revendas (+/-) | Outras Entradas/ Saídas | Estoque Final |
+| --- | --- | --- | --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 | - | (100,0) | 100,0 |
+| P2 | 73,5 | 41,6 | 125,0 | (100,0) | (128,5) | 81,4 |
+| P3 | 70,1 | 46,7 | 110,3 | - | (227,4) | 30,6 |
+| P4 | 47,4 | 23,4 | 93,2 | - | 91,2 | 36,8 |
+| P5 | 175,0 | 21,1 | 339,0 | - | (709,1) | 145,2 |
 
 Registre-se que as vendas no mercado interno e no mercado externo já estão líquidas de devoluções. As outras entradas/saídas referem-se a movimentações relativas a desclassificações, estornos, diferença de inventários, entre outros de menor relevância.
 
@@ -759,7 +1049,13 @@ Relação Estoque Final/Produção [RESTRITO]
 
 Em número-índice
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Estoque Final (t) (A)</p></td><td><p>Produção (t) (B)</p></td><td><p>Relação (A/B) (%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>81,4</p></td><td><p>73,5</p></td><td><p>110,7</p></td></tr><tr><td><p>P3</p></td><td><p>30,6</p></td><td><p>70,1</p></td><td><p>43,6</p></td></tr><tr><td><p>P4</p></td><td><p>36,8</p></td><td><p>47,4</p></td><td><p>77,7</p></td></tr><tr><td><p>P5</p></td><td><p>145,2</p></td><td><p>175,0</p></td><td><p>83,0</p></td></tr></table>
+| Período | Estoque Final (t) (A) | Produção (t) (B) | Relação (A/B) (%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 81,4 | 73,5 | 110,7 |
+| P3 | 30,6 | 70,1 | 43,6 |
+| P4 | 36,8 | 47,4 | 77,7 |
+| P5 | 145,2 | 175,0 | 83,0 |
 
 A relação estoque final/produção aumentou [RESTRITO] p.p. de P1 para P2, reduziu [RESTRITO] p.p. de P2 para P3, e se elevou em [RESTRITO] p.p. de P3 para P4 e [RESTRITO] p.p. de P4 para P5. Comparativamente a P1, a relação estoque final/produção diminuiu [RESTRITO] p.p. em P5.
 
@@ -773,7 +1069,11 @@ Número de Empregados [RESTRITO]
 
 Em número-índice
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>70,3</p></td><td><p>118,9</p></td><td><p>98,9</p></td><td><p>132,9</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>65,4</p></td><td><p>113,5</p></td><td><p>75,0</p></td><td><p>80,8</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>69,6</p></td><td><p>118,1</p></td><td><p>95,4</p></td><td><p>125,3</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Linha de Produção | 100,0 | 70,3 | 118,9 | 98,9 | 132,9 |
+| Administração e Vendas | 100,0 | 65,4 | 113,5 | 75,0 | 80,8 |
+| Total | 100,0 | 69,6 | 118,1 | 95,4 | 125,3 |
 
 Verificou-se que o número de empregados que atuam na linha de produção diminuiu 29,5% de P1 para P2 e aumentou 68,8% de P2 para P3. Já de P3 para P4, o número de empregados diminuiu 16,8%, o que se modificou no interregno seguinte, de P4 para P5, quando houve aumento de 34,4%. Relativamente a P1, observou-se, em P5, aumento de 33,1% nesse número.
 
@@ -787,7 +1087,13 @@ Produtividade por empregado ligado à produção [RESTRITO]
 
 Em número-índice
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Empregados ligados à produção (n)</p></td><td><p>Produção (t)</p></td><td><p>Produtividade (t/n)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>70,3</p></td><td><p>73,5</p></td><td><p>104,6</p></td></tr><tr><td><p>P3</p></td><td><p>118,9</p></td><td><p>70,1</p></td><td><p>59,0</p></td></tr><tr><td><p>P4</p></td><td><p>98,9</p></td><td><p>47,4</p></td><td><p>48,0</p></td></tr><tr><td><p>P5</p></td><td><p>132,9</p></td><td><p>175,0</p></td><td><p>131,6</p></td></tr></table>
+| Período | Empregados ligados à produção (n) | Produção (t) | Produtividade (t/n) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 70,3 | 73,5 | 104,6 |
+| P3 | 118,9 | 70,1 | 59,0 |
+| P4 | 98,9 | 47,4 | 48,0 |
+| P5 | 132,9 | 175,0 | 131,6 |
 
 A produtividade por empregado ligado à produção cresceu 4,6 % de P1 para P2, tendo diminuído 46,3% de P2 para P3, apresentando nova queda de 18,7% de P3 para P4. Já de P4 para P5, houve aumento de 174,5% na produtividade por empregado ligado à produção da indústria doméstica. Considerando-se todo o período de análise de dano, este indicador apresentou elevação de 31,7%.
 
@@ -797,7 +1103,11 @@ Massa Salarial [CONFIDENCIAL]
 
 Em número-índice de mil R$ atualizados
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Linha de Produção</p></td><td><p>100,0</p></td><td><p>72,9</p></td><td><p>117,3</p></td><td><p>77,4</p></td><td><p>141,6</p></td></tr><tr><td><p>Administração e Vendas</p></td><td><p>100,0</p></td><td><p>70,3</p></td><td><p>117,9</p></td><td><p>65,2</p></td><td><p>91,7</p></td></tr><tr><td><p>Total</p></td><td><p>100,0</p></td><td><p>72,3</p></td><td><p>117,5</p></td><td><p>74,6</p></td><td><p>130,0</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Linha de Produção | 100,0 | 72,9 | 117,3 | 77,4 | 141,6 |
+| Administração e Vendas | 100,0 | 70,3 | 117,9 | 65,2 | 91,7 |
+| Total | 100,0 | 72,3 | 117,5 | 74,6 | 130,0 |
 
 Sobre o comportamento da massa salarial dos empregados da linha de produção, observou-se o seguinte comportamento: diminuição de 27,1% de P1 para P2, aumento de 60,9% de P2 para P3, retração de 34% de P3 para P4 e elevação de 82,9% de P4 para P5. Na análise dos extremos da série, a massa salarial dos empregados relacionados à linha de produção aumentou 41,6%.
 
@@ -815,7 +1125,14 @@ Receita Líquida [CONFIDENCIAL]
 
 Em número-índice de mil R$ atualizados
 
-<table><tr></tr><tr><td><p></p></td><td><p>---</p></td><td><p>Mercado Interno</p></td><td><p>Mercado Externo</p></td></tr><tr><td><p></p></td><td><p>Receita Total</p></td><td><p>Valor</p></td><td><p>% total</p></td><td><p>Valor</p></td><td><p>% total</p></td></tr><tr><td><p>P1</p></td><td><p>[CONF]</p></td><td><p>100,0</p></td><td><p>[CONF]</p></td><td><p>100,0</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P2</p></td><td><p>[CONF]</p></td><td><p>45,4</p></td><td><p>[CONF]</p></td><td><p>164,2</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P3</p></td><td><p>[CONF]</p></td><td><p>36,1</p></td><td><p>[CONF]</p></td><td><p>219,7</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P4</p></td><td><p>[CONF]</p></td><td><p>16,5</p></td><td><p>[CONF]</p></td><td><p>115,7</p></td><td><p>[CONF]</p></td></tr><tr><td><p>P5</p></td><td><p>[CONF]</p></td><td><p>18,4</p></td><td><p>[CONF]</p></td><td><p>454,0</p></td><td><p>[CONF]</p></td></tr></table>
+|  | --- | Mercado Interno | Mercado Externo |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Receita Total | Valor | % total | Valor | % total |
+| P1 | [CONF] | 100,0 | [CONF] | 100,0 | [CONF] |
+| P2 | [CONF] | 45,4 | [CONF] | 164,2 | [CONF] |
+| P3 | [CONF] | 36,1 | [CONF] | 219,7 | [CONF] |
+| P4 | [CONF] | 16,5 | [CONF] | 115,7 | [CONF] |
+| P5 | [CONF] | 18,4 | [CONF] | 454,0 | [CONF] |
 
 Conforme tabela anterior, a receita líquida, em reais atualizados, referente às vendas no mercado interno diminuiu de P1 para P2, de P2 para P3 e de P3 para P4, respectivamente, 54,6%, 20,5% e 54,3%, crescendo somente de P4 para P5, 11,3%. Ao se analisar os extremos da série, verificou-se diminuição de 81,6% da receita líquida obtida com as vendas da indústria doméstica no mercado interno.
 
@@ -831,7 +1148,13 @@ Preço Médio de Venda da Indústria Doméstica [CONFIDENCIAL]
 
 Em número-índice de R$ atualizados/t
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Preço de Venda Mercado Interno</p></td><td><p>Preço de Venda Mercado Externo</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>109,0</p></td><td><p>131,4</p></td></tr><tr><td><p>P3</p></td><td><p>77,2</p></td><td><p>199,3</p></td></tr><tr><td><p>P4</p></td><td><p>70,6</p></td><td><p>124,1</p></td></tr><tr><td><p>P5</p></td><td><p>87,0</p></td><td><p>133,9</p></td></tr></table>
+| Período | Preço de Venda Mercado Interno | Preço de Venda Mercado Externo |
+| --- | --- | --- |
+| P1 | 100,0 | 100,0 |
+| P2 | 109,0 | 131,4 |
+| P3 | 77,2 | 199,3 |
+| P4 | 70,6 | 124,1 |
+| P5 | 87,0 | 133,9 |
 
 O preço médio de venda no mercado interno apresentou o seguinte comportamento: aumento de 9% de P1 para P2, seguido de quedas de 29,1% de P2 para P3 e de 8,6% de P3 para P4. No período seguinte, observou-se aumento de 23,3% no preço médio de venda da indústria doméstica no mercado interno de P4 para P5. Considerados os extremos da série, houve queda acumulada de 13% neste preço.
 
@@ -845,7 +1168,19 @@ Demonstrativo de Resultados [CONFIDENCIAL]
 
 Em números-índices de mil R$ atualizados
 
-<table><tr></tr><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>45,4</p></td><td><p>36,1</p></td><td><p>16,5</p></td><td><p>18,4</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>43,4</p></td><td><p>55,7</p></td><td><p>22,3</p></td><td><p>22,7</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>62,0</p></td><td><p>(129,4)</p></td><td><p>(32,2)</p></td><td><p>(18,0)</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>37,9</p></td><td><p>35,3</p></td><td><p>26,6</p></td><td><p>29,1</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>47,3</p></td><td><p>45,7</p></td><td><p>19,0</p></td><td><p>14,1</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>54,1</p></td><td><p>50,7</p></td><td><p>16,5</p></td><td><p>8,9</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>(100,0)</p></td><td><p>(90,6)</p></td><td><p>(126,8)</p></td><td><p>32,0</p></td><td><p>61,1</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>44,1</p></td><td><p>62,4</p></td><td><p>10,7</p></td><td><p>12,1</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>174,3</p></td><td><p>(897,1)</p></td><td><p>(306,2)</p></td><td><p>(237,8)</p></td></tr><tr><td><p>Resultado Op. s/RF</p></td><td><p>(100,0)</p></td><td><p>1.199,9</p></td><td><p>(15.919,5)</p></td><td><p>(4.197,5)</p></td><td><p>(2.664,4)</p></td></tr><tr><td><p>Resultado Op. s/RF e OD</p></td><td><p>100,0</p></td><td><p>88,1</p></td><td><p>(498,0)</p></td><td><p>(137,2)</p></td><td><p>(81,6)</p></td></tr></table>
+| --- | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Receita Líquida | 100,0 | 45,4 | 36,1 | 16,5 | 18,4 |
+| CPV | 100,0 | 43,4 | 55,7 | 22,3 | 22,7 |
+| Resultado Bruto | 100,0 | 62,0 | (129,4) | (32,2) | (18,0) |
+| Despesas Operacionais | 100,0 | 37,9 | 35,3 | 26,6 | 29,1 |
+| Despesas administrativas | 100,0 | 47,3 | 45,7 | 19,0 | 14,1 |
+| Despesas com vendas | 100,0 | 54,1 | 50,7 | 16,5 | 8,9 |
+| Resultado financeiro (RF) | (100,0) | (90,6) | (126,8) | 32,0 | 61,1 |
+| Outras despesas (OD) | 100,0 | 44,1 | 62,4 | 10,7 | 12,1 |
+| Resultado Operacional | 100,0 | 174,3 | (897,1) | (306,2) | (237,8) |
+| Resultado Op. s/RF | (100,0) | 1.199,9 | (15.919,5) | (4.197,5) | (2.664,4) |
+| Resultado Op. s/RF e OD | 100,0 | 88,1 | (498,0) | (137,2) | (81,6) |
 
 As despesas e receitas operacionais foram rateadas conforme a participação da receita das vendas de tubos de aço carbono sobre a receita operacional líquida total da empresa.
 
@@ -863,7 +1198,12 @@ Margens de Lucro [CONFIDENCIAL]
 
 Em números-índices de %
 
-<table><tr></tr><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Margem Bruta</p></td><td><p>100,0</p></td><td><p>136,7</p></td><td><p>(358,9)</p></td><td><p>(195,0)</p></td><td><p>(98,2)</p></td></tr><tr><td><p>Margem Operacional</p></td><td><p>100,0</p></td><td><p>384,2</p></td><td><p>(2.487,8)</p></td><td><p>(1.856,4)</p></td><td><p>(1.295,2)</p></td></tr><tr><td><p>Margem Operacional s/RF</p></td><td><p>(100,0)</p></td><td><p>2.645,3</p></td><td><p>(44.148,5)</p></td><td><p>(25.448,9)</p></td><td><p>(14.514,5)</p></td></tr><tr><td><p>Margem Operacional s/RF e OD</p></td><td><p>100,0</p></td><td><p>194,2</p></td><td><p>(1.381,0)</p></td><td><p>(832,0)</p></td><td><p>(444,4)</p></td></tr></table>
+| --- | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Margem Bruta | 100,0 | 136,7 | (358,9) | (195,0) | (98,2) |
+| Margem Operacional | 100,0 | 384,2 | (2.487,8) | (1.856,4) | (1.295,2) |
+| Margem Operacional s/RF | (100,0) | 2.645,3 | (44.148,5) | (25.448,9) | (14.514,5) |
+| Margem Operacional s/RF e OD | 100,0 | 194,2 | (1.381,0) | (832,0) | (444,4) |
 
 A margem bruta se elevou [CONFIDENCIAL] p.p. de P1 para P2. Já de P2 para P3, passou-se do lucro ao prejuízo, tendo havido queda de [CONFIDENCIAL] p.p. Em P4 e P5 a margem bruta se elevou, respectivamente, [CONFIDENCIAL] p.p. e [CONFIDENCIAL] p.p., sempre em relação ao período anterior, mas ainda assim operou no negativo. Na comparação de P5 com P1, a margem bruta da indústria doméstica reduziu-se em [CONFIDENCIAL] p.p.
 
@@ -879,7 +1219,19 @@ Demonstrativo de Resultados [CONFIDENCIAL]
 
 Em números-índices de atualizados/t
 
-<table><tr></tr><tr><td><p>---</p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Receita Líquida</p></td><td><p>100,0</p></td><td><p>109,0</p></td><td><p>77,2</p></td><td><p>70,6</p></td><td><p>87,0</p></td></tr><tr><td><p>CPV</p></td><td><p>100,0</p></td><td><p>104,2</p></td><td><p>119,3</p></td><td><p>95,3</p></td><td><p>107,5</p></td></tr><tr><td><p>Resultado Bruto</p></td><td><p>100,0</p></td><td><p>149,0</p></td><td><p>(277,2)</p></td><td><p>(137,6)</p></td><td><p>(85,5)</p></td></tr><tr><td><p>Despesas Operacionais</p></td><td><p>100,0</p></td><td><p>91,1</p></td><td><p>75,6</p></td><td><p>114,0</p></td><td><p>138,0</p></td></tr><tr><td><p>Despesas administrativas</p></td><td><p>100,0</p></td><td><p>113,7</p></td><td><p>97,9</p></td><td><p>81,4</p></td><td><p>66,9</p></td></tr><tr><td><p>Despesas com vendas</p></td><td><p>100,0</p></td><td><p>130,0</p></td><td><p>108,6</p></td><td><p>70,8</p></td><td><p>42,1</p></td></tr><tr><td><p>Resultado financeiro (RF)</p></td><td><p>(100,0)</p></td><td><p>(217,6)</p></td><td><p>(271,5)</p></td><td><p>136,9</p></td><td><p>289,4</p></td></tr><tr><td><p>Outras despesas (OD)</p></td><td><p>100,0</p></td><td><p>106,0</p></td><td><p>133,6</p></td><td><p>45,9</p></td><td><p>57,6</p></td></tr><tr><td><p>Resultado Operacional</p></td><td><p>100,0</p></td><td><p>418,6</p></td><td><p>(1.921,1)</p></td><td><p>(1.310,2)</p></td><td><p>(1.127,0)</p></td></tr><tr><td><p>Resultado Operac. s/RF</p></td><td><p>(100,0)</p></td><td><p>2.882,6</p></td><td><p>(34.091,4)</p></td><td><p>(17.960,9)</p></td><td><p>(12.629,7)</p></td></tr><tr><td><p>Resultado Operac. s/RF e OD</p></td><td><p>100,0</p></td><td><p>211,6</p></td><td><p>(1.066,4)</p></td><td><p>(587,2)</p></td><td><p>(386,7)</p></td></tr></table>
+| --- | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Receita Líquida | 100,0 | 109,0 | 77,2 | 70,6 | 87,0 |
+| CPV | 100,0 | 104,2 | 119,3 | 95,3 | 107,5 |
+| Resultado Bruto | 100,0 | 149,0 | (277,2) | (137,6) | (85,5) |
+| Despesas Operacionais | 100,0 | 91,1 | 75,6 | 114,0 | 138,0 |
+| Despesas administrativas | 100,0 | 113,7 | 97,9 | 81,4 | 66,9 |
+| Despesas com vendas | 100,0 | 130,0 | 108,6 | 70,8 | 42,1 |
+| Resultado financeiro (RF) | (100,0) | (217,6) | (271,5) | 136,9 | 289,4 |
+| Outras despesas (OD) | 100,0 | 106,0 | 133,6 | 45,9 | 57,6 |
+| Resultado Operacional | 100,0 | 418,6 | (1.921,1) | (1.310,2) | (1.127,0) |
+| Resultado Operac. s/RF | (100,0) | 2.882,6 | (34.091,4) | (17.960,9) | (12.629,7) |
+| Resultado Operac. s/RF e OD | 100,0 | 211,6 | (1.066,4) | (587,2) | (386,7) |
 
 O CPV unitário apresentou aumentos de 4,2% e 14,5% de P1 para P2 e de P2 para P3, respectivamente. De P3 para P4, observou-se queda de 20,1% do indicador, seguida de novo aumento de P4 para P5 (12,8%). Quando comparados os extremos da série, o CPV unitário acumulou aumento de 7,5%.
 
@@ -901,7 +1253,20 @@ Evolução dos Custos [CONFIDENCIAL]
 
 Em números-índices de R$ atualizados/t
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>1. Custos Variáveis</p></td><td><p>100,0</p></td><td><p>99,9</p></td><td><p>97,8</p></td><td><p>85,1</p></td><td><p>82,6</p></td></tr><tr><td><p>1.1 Matéria-prima1</p></td><td><p>100,0</p></td><td><p>96,6</p></td><td><p>88,5</p></td><td><p>70,9</p></td><td><p>72,8</p></td></tr><tr><td><p>1.2 Outros Insumos2</p></td><td><p>100,0</p></td><td><p>104,8</p></td><td><p>112,1</p></td><td><p>130,1</p></td><td><p>117,8</p></td></tr><tr><td><p>1.3 Utilidades3</p></td><td><p>100,0</p></td><td><p>105,2</p></td><td><p>135,2</p></td><td><p>128,8</p></td><td><p>118,7</p></td></tr><tr><td><p>1.4 Outros custos variáveis4</p></td><td><p>100,0</p></td><td><p>102,3</p></td><td><p>86,5</p></td><td><p>65,5</p></td><td><p>62,0</p></td></tr><tr><td><p>2. Custos Fixos</p></td><td><p>100,0</p></td><td><p>91,5</p></td><td><p>138,9</p></td><td><p>140,7</p></td><td><p>133,0</p></td></tr><tr><td><p>Mão de obra direta</p></td><td><p>100,0</p></td><td><p>109,0</p></td><td><p>148,4</p></td><td><p>139,7</p></td><td><p>93,5</p></td></tr><tr><td><p>Depreciação</p></td><td><p>100,0</p></td><td><p>111,1</p></td><td><p>233,9</p></td><td><p>234,3</p></td><td><p>191,3</p></td></tr><tr><td><p>Mão de obra manutenção</p></td><td><p>100,0</p></td><td><p>123,7</p></td><td><p>169,0</p></td><td><p>182,0</p></td><td><p>136,0</p></td></tr><tr><td><p>Apoio de área</p></td><td><p>100,0</p></td><td><p>109,2</p></td><td><p>147,1</p></td><td><p>115,1</p></td><td><p>77,5</p></td></tr><tr><td><p>Outros custos fixos5</p></td><td><p>100,0</p></td><td><p>67,5</p></td><td><p>114,1</p></td><td><p>144,0</p></td><td><p>176,6</p></td></tr><tr><td><p>3. Custo de Produção (1+2)</p></td><td><p>100,0</p></td><td><p>96,0</p></td><td><p>116,9</p></td><td><p>111,0</p></td><td><p>106,1</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| 1. Custos Variáveis | 100,0 | 99,9 | 97,8 | 85,1 | 82,6 |
+| 1.1 Matéria-prima1 | 100,0 | 96,6 | 88,5 | 70,9 | 72,8 |
+| 1.2 Outros Insumos2 | 100,0 | 104,8 | 112,1 | 130,1 | 117,8 |
+| 1.3 Utilidades3 | 100,0 | 105,2 | 135,2 | 128,8 | 118,7 |
+| 1.4 Outros custos variáveis4 | 100,0 | 102,3 | 86,5 | 65,5 | 62,0 |
+| 2. Custos Fixos | 100,0 | 91,5 | 138,9 | 140,7 | 133,0 |
+| Mão de obra direta | 100,0 | 109,0 | 148,4 | 139,7 | 93,5 |
+| Depreciação | 100,0 | 111,1 | 233,9 | 234,3 | 191,3 |
+| Mão de obra manutenção | 100,0 | 123,7 | 169,0 | 182,0 | 136,0 |
+| Apoio de área | 100,0 | 109,2 | 147,1 | 115,1 | 77,5 |
+| Outros custos fixos5 | 100,0 | 67,5 | 114,1 | 144,0 | 176,6 |
+| 3. Custo de Produção (1+2) | 100,0 | 96,0 | 116,9 | 111,0 | 106,1 |
 
 1Nota: A rubrica "matéria-prima" inclui ferrosos, redutores sólidos, adições/fundentes, outros materiais empregados, créditos sucata/resíduos.
 
@@ -923,7 +1288,13 @@ A relação entre o custo e o preço, explicitada na tabela seguinte, indica a p
 
 Participação do Custo no Preço de Venda [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Custo (A)</p><p>(R$ atualizados/t)</p></td><td><p>Preço no Mercado Interno (B) (em número-índice de R$ atualizados/t)</p></td><td><p>(A) / (B)</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>96,0</p></td><td><p>109,0</p></td><td><p>88,1</p></td></tr><tr><td><p>P3</p></td><td><p>116,9</p></td><td><p>77,2</p></td><td><p>151,4</p></td></tr><tr><td><p>P4</p></td><td><p>111,0</p></td><td><p>70,6</p></td><td><p>157,2</p></td></tr><tr><td><p>P5</p></td><td><p>106,1</p></td><td><p>87,0</p></td><td><p>121,9</p></td></tr></table>
+| Período | Custo (A)<br>(R$ atualizados/t) | Preço no Mercado Interno (B) (em número-índice de R$ atualizados/t) | (A) / (B)<br>(%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 96,0 | 109,0 | 88,1 |
+| P3 | 116,9 | 77,2 | 151,4 |
+| P4 | 111,0 | 70,6 | 157,2 |
+| P5 | 106,1 | 87,0 | 121,9 |
 
 A participação do custo no preço de venda apresentou a seguinte evolução: diminuiu [CONFIDENCIAL] p.p. de P1 para P2, aumentou [CONFIDENCIAL] p.p. de P2 para P3, aumentou [CONFIDENCIAL] p.p. de P3 para P4 e diminuiu [CONFIDENCIAL] p.p. de P4 para P5. Relativamente a P1, a participação do custo no preço de venda no mercado interno aumentou [CONFIDENCIAL] p.p.
 
@@ -935,7 +1306,13 @@ Por essa razão, apresenta-se a relação entre o custo e o preço, explicitada 
 
 Participação do Custo no Preço de Venda [CONFIDENCIAL]
 
-<table><tr></tr><tr><td><p>Período</p></td><td><p>Custo (A)</p><p>(R$ atualizados/t)</p></td><td><p>Preço no Mercado Interno (B) (em número-índice de R$ atualizados/t)</p></td><td><p>(A) / (B)</p><p>(%)</p></td></tr><tr><td><p>P1</p></td><td><p>100,0</p></td><td><p>100,0</p></td><td><p>100,0</p></td></tr><tr><td><p>P2</p></td><td><p>102,5</p></td><td><p>109,0</p></td><td><p>94,1</p></td></tr><tr><td><p>P3</p></td><td><p>113,2</p></td><td><p>77,2</p></td><td><p>146,4</p></td></tr><tr><td><p>P4</p></td><td><p>119,6</p></td><td><p>70,6</p></td><td><p>169,5</p></td></tr><tr><td><p>P5</p></td><td><p>115,3</p></td><td><p>87,0</p></td><td><p>132,5</p></td></tr></table>
+| Período | Custo (A)<br>(R$ atualizados/t) | Preço no Mercado Interno (B) (em número-índice de R$ atualizados/t) | (A) / (B)<br>(%) |
+| --- | --- | --- | --- |
+| P1 | 100,0 | 100,0 | 100,0 |
+| P2 | 102,5 | 109,0 | 94,1 |
+| P3 | 113,2 | 77,2 | 146,4 |
+| P4 | 119,6 | 70,6 | 169,5 |
+| P5 | 115,3 | 87,0 | 132,5 |
 
 A participação do custo no preço de venda apresentou a seguinte evolução: diminuiu [CONFIDENCIAL] p.p. de P1 para P2, aumentou [CONFIDENCIAL] p.p. de P2 para P3, aumentou [CONFIDENCIAL] p.p. de P3 para P4 e diminuiu [CONFIDENCIAL] p.p. de P4 para P5. Relativamente a P1, a participação do custo no preço de venda no mercado interno aumentou [CONFIDENCIAL] p.p.
 
@@ -947,7 +1324,12 @@ Fluxo de Caixa [CONFIDENCIAL]
 
 Em números-índices de mil R$ atualizados
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Caixa Líquido Gerado pelas Atividades Operacionais</p></td><td><p>100,0</p></td><td><p>(46,6)</p></td><td><p>(55,1)</p></td><td><p>172,9</p></td><td><p>(18,7)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Investimentos</p></td><td><p>(100,0)</p></td><td><p>(178,3)</p></td><td><p>(197,6)</p></td><td><p>(1.607,3)</p></td><td><p>(1.760,7)</p></td></tr><tr><td><p>Caixa Líquido das Atividades de Financiamento</p></td><td><p>100,0</p></td><td><p>88,4</p></td><td><p>(21,0)</p></td><td><p>21,2</p></td><td><p>348,5</p></td></tr><tr><td><p>Aumento (Redução) Líquido (a) nas Disponibilidades</p></td><td><p>100,0</p></td><td><p>(6,2)</p></td><td><p>(60,7)</p></td><td><p>(8,8)</p></td><td><p>(3,0)</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Caixa Líquido Gerado pelas Atividades Operacionais | 100,0 | (46,6) | (55,1) | 172,9 | (18,7) |
+| Caixa Líquido das Atividades de Investimentos | (100,0) | (178,3) | (197,6) | (1.607,3) | (1.760,7) |
+| Caixa Líquido das Atividades de Financiamento | 100,0 | 88,4 | (21,0) | 21,2 | 348,5 |
+| Aumento (Redução) Líquido (a) nas Disponibilidades | 100,0 | (6,2) | (60,7) | (8,8) | (3,0) |
 
 Observou-se que o caixa líquido total gerado nas atividades da indústria doméstica, inicialmente positivo em P1, caiu 106,2%, passando a ser negativo em P2. De P2 para P3, o indicador piorou 882,2%. De P3 para P4, contudo, observou-se variação positiva de 85,4%, assim como de P4 para P5 de 65,5%. Quando considerados os extremos da série (de P1 para P5), constatou-se piora de 103% no indicador, que culminou em déficit de caixa gerado pela empresa.
 
@@ -961,7 +1343,11 @@ Retorno dos Investimentos [CONFIDENCIAL]
 
 Em números-índices de mil R$ atualizados
 
-<table><tr></tr><tr><td><p></p></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Lucro Líquido (A)</p></td><td><p>100,0</p></td><td><p>69,2</p></td><td><p>20,1</p></td><td><p>16,7</p></td><td><p>(1,0)</p></td></tr><tr><td><p>Ativo Total (B)</p></td><td><p>100,0</p></td><td><p>107,3</p></td><td><p>95,6</p></td><td><p>96,1</p></td><td><p>91,9</p></td></tr><tr><td><p>Retorno (A/B) (%)</p></td><td><p>100,0</p></td><td><p>64,5</p></td><td><p>21,0</p></td><td><p>17,4</p></td><td><p>(1,1)</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Lucro Líquido (A) | 100,0 | 69,2 | 20,1 | 16,7 | (1,0) |
+| Ativo Total (B) | 100,0 | 107,3 | 95,6 | 96,1 | 91,9 |
+| Retorno (A/B) (%) | 100,0 | 64,5 | 21,0 | 17,4 | (1,1) |
 
 A taxa de retorno sobre investimentos da indústria doméstica apresentou trajetória de queda durante todos os períodos: decresceu [CONFIDENCIAL] p.p. de P1 para P2, [CONFIDENCIAL] p.p. de P2 para P3, [CONFIDENCIAL] p.p. de P3 para P4 e [CONFIDENCIAL]p.p. de P4 para P5. Considerando os extremos do período de análise de indícios de dano, houve queda de [CONFIDENCIAL] p.p. do indicador em questão.
 
@@ -979,7 +1365,14 @@ Capacidade de captar recursos ou investimentos [CONFIDENCIAL]
 
 Em números-índices de mil R$ atualizados
 
-<table><tr></tr><tr><td></td><td><p>P1</p></td><td><p>P2</p></td><td><p>P3</p></td><td><p>P4</p></td><td><p>P5</p></td></tr><tr><td><p>Ativo Circulante</p></td><td><p>100,0</p></td><td><p>116,0</p></td><td><p>71,2</p></td><td><p>112,0</p></td><td><p>105,8</p></td></tr><tr><td><p>Ativo Realizável a Longo Prazo</p></td><td><p>100,0</p></td><td><p>99,8</p></td><td><p>102,3</p></td><td><p>59,6</p></td><td><p>65,2</p></td></tr><tr><td><p>Passivo Circulante</p></td><td><p>100,0</p></td><td><p>106,2</p></td><td><p>50,2</p></td><td><p>93,8</p></td><td><p>86,6</p></td></tr><tr><td><p>Passivo Não Circulante</p></td><td><p>100,0</p></td><td><p>102,1</p></td><td><p>108,9</p></td><td><p>844,8</p></td><td><p>218,7</p></td></tr><tr><td><p>Índice de Liquidez Geral</p></td><td><p>100,0</p></td><td><p>103,4</p></td><td><p>144,4</p></td><td><p>46,1</p></td><td><p>85,1</p></td></tr><tr><td><p>Índice de Liquidez Corrente</p></td><td><p>100,0</p></td><td><p>109,2</p></td><td><p>141,8</p></td><td><p>119,4</p></td><td><p>122,1</p></td></tr></table>
+|  | P1 | P2 | P3 | P4 | P5 |
+| --- | --- | --- | --- | --- | --- |
+| Ativo Circulante | 100,0 | 116,0 | 71,2 | 112,0 | 105,8 |
+| Ativo Realizável a Longo Prazo | 100,0 | 99,8 | 102,3 | 59,6 | 65,2 |
+| Passivo Circulante | 100,0 | 106,2 | 50,2 | 93,8 | 86,6 |
+| Passivo Não Circulante | 100,0 | 102,1 | 108,9 | 844,8 | 218,7 |
+| Índice de Liquidez Geral | 100,0 | 103,4 | 144,4 | 46,1 | 85,1 |
+| Índice de Liquidez Corrente | 100,0 | 109,2 | 141,8 | 119,4 | 122,1 |
 
 O índice de liquidez geral apresentou a seguinte trajetória: aumento de 3,6% de P1 para P2, aumento de 39,7% de P2 para P3 e redução de 68,3% de P3 para P4. Já para P4 para P5 houve novo aumento de 85,7%. Ao se considerar todo o período de análise, de P1 para P5, esse indicador diminuiu 14,9%.
 
@@ -1075,25 +1468,75 @@ O preço de venda da indústria doméstica no mercado interno foi obtido a parti
 
 A tabela seguinte demonstra o cálculo da subcotação considerando (i) o preço médio ponderado de exportação da China para o mundo:
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação - Média para o Mundo</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço Unitário</p></td></tr><tr><td><p>(A) Preço FOB para Mundo (US$/t)</p></td><td><p>797,86</p></td></tr><tr><td><p>(B) Frete internacional (US$/t)</p></td><td><p>107,56</p></td></tr><tr><td><p>(C) Seguro internacional (US$/t)</p></td><td><p>0,34</p></td></tr><tr><td><p>(D) Preço CIF (A+B+C)</p></td><td><p>905,75</p></td></tr><tr><td><p>(E) Imposto de Importação (16% * D) (US$/t)</p></td><td><p>144,92</p></td></tr><tr><td><p>(F) AFRMM (25% * B) (US$/t)</p></td><td><p>26,89</p></td></tr><tr><td><p>(G) Despesas de Internação (2% * D) (US$/t)</p></td><td><p>18,11</p></td></tr><tr><td><p>(H) Preço CIF Internado (D+E+F+G) (US$/t)</p></td><td><p>1.095,67</p></td></tr><tr><td><p>(I) Preço da Indústria Doméstica (US$/t)</p></td><td><p>[REST]</p></td></tr><tr><td><p>(J) Subcotação (US$/t) (I-H)</p></td><td><p>[REST]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação - Média para o Mundo |  |
+| --- | --- |
+| Rubrica | Preço Unitário |
+| (A) Preço FOB para Mundo (US$/t) | 797,86 |
+| (B) Frete internacional (US$/t) | 107,56 |
+| (C) Seguro internacional (US$/t) | 0,34 |
+| (D) Preço CIF (A+B+C) | 905,75 |
+| (E) Imposto de Importação (16% \* D) (US$/t) | 144,92 |
+| (F) AFRMM (25% \* B) (US$/t) | 26,89 |
+| (G) Despesas de Internação (2% \* D) (US$/t) | 18,11 |
+| (H) Preço CIF Internado (D+E+F+G) (US$/t) | 1.095,67 |
+| (I) Preço da Indústria Doméstica (US$/t) | [REST] |
+| (J) Subcotação (US$/t) (I-H) | [REST] |
 
 Da análise da tabela anterior, depreende-se que, no caso da retomada dos volumes de exportação da China para o Brasil, o preço CIF internado provavelmente praticado nas importações daquela origem estaria subcotado em relação ao preço da indústria doméstica.
 
 Após, seguindo com o exercício, foi realizado o cálculo da subcotação considerando-se (ii) o preço médio ponderado praticado para os dez principais destinos, e (iii) o preço médio ponderado praticado para os cinco principais destinos das exportações chinesas de tubos de aço carbono.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação (US$/t) - Top 10 e Top 5</p></td></tr><tr><td></td><td><p>Top 10</p></td><td><p>Top 5</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço Unitário (US$/t)</p></td></tr><tr><td><p>(A) Preço FOB (US$/t)</p></td><td><p>799,85</p></td><td><p>831,48</p></td></tr><tr><td><p>(B) Frete Internacional (US$/t)</p></td><td><p>107,56</p></td><td><p>107,56</p></td></tr><tr><td><p>(C) Seguro internacional (US$/t)</p></td><td><p>0,34</p></td><td><p>0,34</p></td></tr><tr><td><p>(D) Preço CIF (A+B+C)</p></td><td><p>907,75</p></td><td><p>939,38</p></td></tr><tr><td><p>(E) Imposto de Importação (16% * D) (US$/t)</p></td><td><p>145,24</p></td><td><p>150,30</p></td></tr><tr><td><p>(F) AFRMM (25% * B) (US$/t)</p></td><td><p>26,89</p></td><td><p>26,89</p></td></tr><tr><td><p>(G) Despesas de Internação (2% * D) (US$/t)</p></td><td><p>18,16</p></td><td><p>18,79</p></td></tr><tr><td><p>(H) Preço CIF Internado (D+E+F+G) (US$/t)</p></td><td><p>1.098,04</p></td><td><p>1.135,36</p></td></tr><tr><td><p>(I) Preço da Indústria Doméstica (US$/t)</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td></tr><tr><td><p>(J) Subcotação (I -H) (US$/t)</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação (US$/t) - Top 10 e Top 5 |  |  |
+| --- | --- | --- |
+|  | Top 10 | Top 5 |
+| Rubrica | Preço Unitário (US$/t) |  |
+| (A) Preço FOB (US$/t) | 799,85 | 831,48 |
+| (B) Frete Internacional (US$/t) | 107,56 | 107,56 |
+| (C) Seguro internacional (US$/t) | 0,34 | 0,34 |
+| (D) Preço CIF (A+B+C) | 907,75 | 939,38 |
+| (E) Imposto de Importação (16% \* D) (US$/t) | 145,24 | 150,30 |
+| (F) AFRMM (25% \* B) (US$/t) | 26,89 | 26,89 |
+| (G) Despesas de Internação (2% \* D) (US$/t) | 18,16 | 18,79 |
+| (H) Preço CIF Internado (D+E+F+G) (US$/t) | 1.098,04 | 1.135,36 |
+| (I) Preço da Indústria Doméstica (US$/t) | [REST] | [REST] |
+| (J) Subcotação (I -H) (US$/t) | [REST] | [REST] |
 
 Verificou-se que, caso a China praticasse para o Brasil os preços exibidos nos cenários apresentados acima, haveria subcotação em relação ao preço da indústria doméstica.
 
 Após, foi realizado o cálculo da subcotação (iv) para os cinco primeiros destinos de forma individualizada, seguindo a mesma metodologia descrita anteriormente. O cálculo encontra-se demonstrado na tabela abaixo.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação (US$/t) - 5 principais destinos</p></td></tr><tr><td></td><td><p>Kuwait</p></td><td><p>Argélia</p></td><td><p>Irã</p></td><td><p>EAU</p></td><td><p>Indonésia</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço Unitário (US$/t)</p></td></tr><tr><td><p>(A) Preço FOB</p></td><td><p>662,74</p></td><td><p>1.302,47</p></td><td><p>821,68</p></td><td><p>740,04</p></td><td><p>671,7</p></td></tr><tr><td><p>(B) Frete internacional (US$/t)</p></td><td><p>107,56</p></td><td><p>107,56</p></td><td><p>107,56</p></td><td><p>107,56</p></td><td><p>107,56</p></td></tr><tr><td><p>(C) Seguro internacional (US$/t)</p></td><td><p>0,34</p></td><td><p>0,34</p></td><td><p>0,34</p></td><td><p>0,34</p></td><td><p>0,34</p></td></tr><tr><td><p>(D) Preço CIF (A+B+C)</p></td><td><p>770,64</p></td><td><p>1.410,37</p></td><td><p>929,58</p></td><td><p>847,94</p></td><td><p>779,60</p></td></tr><tr><td><p>(E) Imposto de Importação (16% * C)</p></td><td><p>123,30</p></td><td><p>225,66</p></td><td><p>148,73</p></td><td><p>135,67</p></td><td><p>124,74</p></td></tr><tr><td><p>(F) AFRMM (25% * B)</p></td><td><p>26,89</p></td><td><p>26,89</p></td><td><p>26,89</p></td><td><p>26,89</p></td><td><p>26,89</p></td></tr><tr><td><p>(G) Despesas de Internação (2% * C)</p></td><td><p>15,41</p></td><td><p>28,21</p></td><td><p>18,59</p></td><td><p>16,96</p></td><td><p>15,59</p></td></tr><tr><td><p>(H) Preço CIF Internado (D+E+F+G)</p></td><td><p>936,25</p></td><td><p>1.691,13</p></td><td><p>1.123,79</p></td><td><p>1.027,46</p></td><td><p>946,82</p></td></tr><tr><td><p>(I) Preço da Indústria Doméstica</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td></tr><tr><td><p>(J) Subcotação (I-H)</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td><td><p>[REST]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação (US$/t) - 5 principais destinos |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Kuwait | Argélia | Irã | EAU | Indonésia |
+| Rubrica | Preço Unitário (US$/t) |  |  |  |  |
+| (A) Preço FOB | 662,74 | 1.302,47 | 821,68 | 740,04 | 671,7 |
+| (B) Frete internacional (US$/t) | 107,56 | 107,56 | 107,56 | 107,56 | 107,56 |
+| (C) Seguro internacional (US$/t) | 0,34 | 0,34 | 0,34 | 0,34 | 0,34 |
+| (D) Preço CIF (A+B+C) | 770,64 | 1.410,37 | 929,58 | 847,94 | 779,60 |
+| (E) Imposto de Importação (16% \* C) | 123,30 | 225,66 | 148,73 | 135,67 | 124,74 |
+| (F) AFRMM (25% \* B) | 26,89 | 26,89 | 26,89 | 26,89 | 26,89 |
+| (G) Despesas de Internação (2% \* C) | 15,41 | 28,21 | 18,59 | 16,96 | 15,59 |
+| (H) Preço CIF Internado (D+E+F+G) | 936,25 | 1.691,13 | 1.123,79 | 1.027,46 | 946,82 |
+| (I) Preço da Indústria Doméstica | [REST] | [REST] | [REST] | [REST] | [REST] |
+| (J) Subcotação (I-H) | [REST] | [REST] | [REST] | [REST] | [REST] |
 
 Nos cenários observados na tabela anterior, identificou-se que, caso a China praticasse o preço observado em suas exportações de tubos de aço carbono para o Kuwait, Irã, Emirados Árabes Unidos (EAU) e Indonésia, seria constatada subcotação em relação ao preço da indústria doméstica, enquanto não seria observada subcotação com base nos preços praticados para a Argélia. A participação de cada país no volume total das exportações chinesas de tubos de aço carbono em 2017, em volume, foi de 15,2%, 8,8%, 8,4%, 7,2% e 5,3% respectivamente aos Kuwait, Argélia, Irã, Emirados Árabes Unidos (EAU) e Indonésia.
 
 Após, sob a ótica dos países situados na América do Sul, foi realizado o cálculo da subcotação considerando o (v) preço médio ponderado praticado pela China para Argentina, Bolívia, Chile, Colômbia, Equador, Paraguai, Peru, Suriname, Uruguai e Venezuela. Sublinhe-se que, em conjunto, esses países receberam somente 5,6% do total exportado de tubos de aço carbono pela China em 2017. O cálculo encontra-se demonstrado na tabela abaixo.
 
-<table><tr><td><p>Preço Médio CIF Internado e Subcotação (US$/t) - América do Sul</p></td></tr><tr><td><p>Rubrica</p></td><td><p>Preço Unitário</p></td></tr><tr><td><p>(A) Preço FOB (US$/t)</p></td><td><p>703,13</p></td></tr><tr><td><p>(B) Frete internacional (US$/t)</p></td><td><p>107,56</p></td></tr><tr><td><p>(C) Seguro internacional (US$/t)</p></td><td><p>0,34</p></td></tr><tr><td><p>(D) Preço CIF (A+B+C)</p></td><td><p>811,37</p></td></tr><tr><td><p>(E) Imposto de Importação (16% * D) (US$/t)</p></td><td><p>129,82</p></td></tr><tr><td><p>(F) AFRMM (25% * B) (US$/t)</p></td><td><p>26,89</p></td></tr><tr><td><p>(G) Despesas de Internação (2% * D) (US$/t)</p></td><td><p>16,23</p></td></tr><tr><td><p>(H) Preço CIF Internado (D+E+F+G) (US$/t)</p></td><td><p>984,31</p></td></tr><tr><td><p>(I) Preço da Indústria Doméstica (US$/t)</p></td><td><p>[REST]</p></td></tr><tr><td><p>(J) Subcotação (US$/t) (I-H)</p></td><td><p>[REST]</p></td></tr></table>
+| Preço Médio CIF Internado e Subcotação (US$/t) - América do Sul |  |
+| --- | --- |
+| Rubrica | Preço Unitário |
+| (A) Preço FOB (US$/t) | 703,13 |
+| (B) Frete internacional (US$/t) | 107,56 |
+| (C) Seguro internacional (US$/t) | 0,34 |
+| (D) Preço CIF (A+B+C) | 811,37 |
+| (E) Imposto de Importação (16% \* D) (US$/t) | 129,82 |
+| (F) AFRMM (25% \* B) (US$/t) | 26,89 |
+| (G) Despesas de Internação (2% \* D) (US$/t) | 16,23 |
+| (H) Preço CIF Internado (D+E+F+G) (US$/t) | 984,31 |
+| (I) Preço da Indústria Doméstica (US$/t) | [REST] |
+| (J) Subcotação (US$/t) (I-H) | [REST] |
 
 Observa-se que, caso a China viesse a praticar para o Brasil o preço médio ponderado praticado para os demais países da América do Sul, essas importações entrariam no mercado brasileiro subcotadas em relação ao preço da indústria doméstica.
 
@@ -1375,4 +1818,31 @@ Em razão de o volume de importações sujeitas à medida ter sido insignificant
 
 Direito Antidumping Definitivo
 
-<table><tr></tr><tr><td><p>Origem</p></td><td><p>Produtor/Exportador</p></td><td><p>Direito Antidumping Definitivo (US$/t)</p></td></tr><tr><td><p>China</p></td><td><p>Yangzhou Lontrin Steel Tube Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Anhui Tianda Oil Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baoshan Iron &amp; Steel Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baosteel Group Corporation</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Baotou Iron &amp; Steel (Group) Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Cangzhou Qiancheng Steel-Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>CNBM International Corporation</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Etco (China) International Trading Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Haitai Group Hai Qi Steel International Co. Ltd</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Hebei New Sinda Pipes Manufacture Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>HebeiShengtian Group Seamless Steel Pipe Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Hengyang Valin Steel Tube Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Jiangsu ShijiTianyuan Import &amp; Export Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>JingjiangRongxiang Metal Material Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>LinyiSanyuan Steel Pipe Industri Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shandong LiaochengZgl Metal Manuf Co Lt.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Cabada Steel International Trading Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Haitai Steel Tube (Group) Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Shanghai Minmetals Materials &amp; Products Corp</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Wuxi Special Steel Material Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Wuxi Zhenda Special Steel Tube Manufacturing Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yangzhou Chengde Steel Pipe Co, Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yantai Huaneng Steel Pipe Co. Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Yantai Shuanghuan Commodity Co., Ltd.</p></td><td><p>778,99</p></td></tr><tr><td></td><td><p>Demais empresas</p></td><td><p>835,47</p></td></tr></table>
+| Origem | Produtor/Exportador | Direito Antidumping Definitivo (US$/t) |
+| --- | --- | --- |
+| China | Yangzhou Lontrin Steel Tube Co. Ltd. | 778,99 |
+|  | Anhui Tianda Oil Pipe Co., Ltd. | 778,99 |
+|  | Baoshan Iron &amp; Steel Co., Ltd. | 778,99 |
+|  | Baosteel Group Corporation | 778,99 |
+|  | Baotou Iron &amp; Steel (Group) Co., Ltd. | 778,99 |
+|  | Cangzhou Qiancheng Steel-Pipe Co., Ltd. | 778,99 |
+|  | CNBM International Corporation | 778,99 |
+|  | Etco (China) International Trading Co., Ltd. | 778,99 |
+|  | Haitai Group Hai Qi Steel International Co. Ltd | 778,99 |
+|  | Hebei New Sinda Pipes Manufacture Co., Ltd. | 778,99 |
+|  | HebeiShengtian Group Seamless Steel Pipe Co., Ltd. | 778,99 |
+|  | Hengyang Valin Steel Tube Co., Ltd. | 778,99 |
+|  | Jiangsu ShijiTianyuan Import &amp; Export Co. Ltd. | 778,99 |
+|  | JingjiangRongxiang Metal Material Co., Ltd. | 778,99 |
+|  | LinyiSanyuan Steel Pipe Industri Co., Ltd. | 778,99 |
+|  | Pangang Group Chengdu Steel &amp; Vanadium Co., Ltd. | 778,99 |
+|  | Shandong LiaochengZgl Metal Manuf Co Lt. | 778,99 |
+|  | Shanghai Cabada Steel International Trading Co. Ltd. | 778,99 |
+|  | Shanghai Haitai Steel Tube (Group) Co., Ltd. | 778,99 |
+|  | Shanghai Minmetals Materials &amp; Products Corp | 778,99 |
+|  | Wuxi Special Steel Material Co., Ltd. | 778,99 |
+|  | Wuxi Zhenda Special Steel Tube Manufacturing Co., Ltd. | 778,99 |
+|  | Yangzhou Chengde Steel Pipe Co, Ltd. | 778,99 |
+|  | Yantai Huaneng Steel Pipe Co. Ltd. | 778,99 |
+|  | Yantai Shuanghuan Commodity Co., Ltd. | 778,99 |
+|  | Demais empresas | 835,47 |

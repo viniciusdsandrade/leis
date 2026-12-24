@@ -163,7 +163,11 @@ A (nome da DISTRIBUIDORA), CNPJ (00.000.000/0000-00), com sede (endereço comple
 
 Tabela 25 - Curva de carga dos consumidores de baixa tensão
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Informação</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Periodicidade</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF ou CNPJ (IDENTIFICADOR)</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De acordo com o cronograma da RTP</p></td>      <td rowspan="1" colspan="1"><p>Curvas de carga do consumidor que compõe a Rede-Tipo anteriormente à etapa de agregação das curvas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>    </tbody>   </table>
+| Informação | Especificação | Unidade | Periodicidade | Observação |
+| --- | --- | --- | --- | --- |
+| ... | ... | ... | ... | ... |
+| CPF ou CNPJ (IDENTIFICADOR) |  |  | De acordo com o cronograma da RTP | Curvas de carga do consumidor que compõe a Rede-Tipo anteriormente à etapa de agregação das curvas |
+| ... | ... | ... | ... | ... |
 
 "(NR)
 
@@ -177,7 +181,10 @@ Observação: Estes dados devem estar relacionados ao número de identificação
 
 Tabela 38 - Distribuições das interrupções
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Informação</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>      <td rowspan="1" colspan="1"><p>Unidade</p></td>      <td rowspan="1" colspan="1"><p>Periodicidade</p></td>      <td rowspan="1" colspan="1"><p>Observação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de identificação da unidade consumidora ou central geradora favorecida</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Quando solicitada</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>    </tbody>   </table>
+| Informação | Especificação | Unidade | Periodicidade | Observação |
+| --- | --- | --- | --- | --- |
+| Número de identificação da unidade consumidora ou central geradora favorecida |  |  | Quando solicitada |  |
+| ... | ... | ... | ... | ... |
 
 "(NR)
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49917/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49917/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49917"
-sha256_texto: "9eaa9d815391f75a4867b7de1d73e83fb14202e7cb2ae2c21f5e32607cf736ec"
+sha256_texto: "78ca325a5b7214c2b122c43d28498c9170b57d55eb79dafaee8558a16da8abf9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 2, de 11 de fevereiro de 2014
@@ -25,7 +25,9 @@ O Inspetor-Chefe da Alfândega da Receita Federal do Brasil do Porto de Fortalez
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>Nome do Interessado </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Nº do Processo Administrativo </p>    </td>   </tr>   <tr>    <td>    <p>ARGEU PRAXEDES ANDRADE</p>    </td>    <td>    <p>028.406.703-21</p>    </td>    <td>    <p>11131.720093/ 2014- 27</p>    </td>   </tr>  </table>
+| Nome do Interessado | CPF | Nº do Processo Administrativo |
+| --- | --- | --- |
+| ARGEU PRAXEDES ANDRADE | 028.406.703-21 | 11131.720093/ 2014- 27 |
 
 **Art. 2º** O Ajudante de Despachante Aduaneiro retromencionado deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudante de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 08/06/2012, publicado no DOU de 11/06/2012, alterado pelo ADECOANA nº 27, de 17 de setembro de 2013, publicado no DOU de 18/09/2013.
 

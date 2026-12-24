@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30654/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30654/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30654"
-sha256_texto: "eaf1dc1602d26faf5e71bcd0f478e6de54eb32a68c49ddf9c122a3aefc08b3bc"
+sha256_texto: "993299c7f9dfdc2cb6c94d5bbf4c2cb1ee589c31226997fc3dcfbc62801cd293"
 baixado_em: "2026-10-21"
 ---
 # Portaria Sutri nº 3066, de 1º de julho de 2011
@@ -35,4 +35,14 @@ ANEXO ÚNICO
 
 Relação de processos a serem transferidos da DRJ Ribeirão Preto (SP) para a DRJ Brasília (DF)
 
-<table>    <tbody><tr>     <td>     <p>10840.721063/2011-26</p>     </td>          <td>       <p>15940.000729/2010-13</p>     </td>         </tr>    <tr>     <td>     <p>11444.001524/2010-03</p>     </td>          <td>       <p>15940.000847/2010-21</p>     </td>         </tr>    <tr>     <td>     <p>13830.720059/2011-58</p>     </td>          <td>       <p>15940.000992/2010-11</p>     </td>         </tr>    <tr>     <td>     <p>13830.720320/2011-10</p>     </td>          <td>       <p>15956.000024/2011-16</p>     </td>         </tr>    <tr>     <td>     <p>13855.003939/2010-05</p>     </td>          <td>       <p>15956.000128/2010-31</p>     </td>         </tr>    <tr>     <td>     <p>13888.000182/2011-93</p>     </td>          <td>       <p>15956.000735/2010-00</p>     </td>         </tr>    <tr>     <td>     <p>13888.004694/2010-48</p>     </td>          <td>       <p>15956.720016/2011-81</p>     </td>         </tr>    <tr>     <td>     <p>13888.721299/2011-12</p>     </td>          <td>       <p>16004.000891/2009-41</p>     </td>         </tr>    <tr>     <td>     <p>15868.000272/2010-67</p>     </td>          <td>       <p>16004.720045/2011-65</p>     </td>         </tr>    <tr>     <td>     <p>15940.000069/2011-51</p>     </td>          <td>       <p>16024.000157/2010-87</p>     </td>         </tr>   </tbody></table>
+| 10840.721063/2011-26 | 15940.000729/2010-13 |
+| --- | --- |
+| 11444.001524/2010-03 | 15940.000847/2010-21 |
+| 13830.720059/2011-58 | 15940.000992/2010-11 |
+| 13830.720320/2011-10 | 15956.000024/2011-16 |
+| 13855.003939/2010-05 | 15956.000128/2010-31 |
+| 13888.000182/2011-93 | 15956.000735/2010-00 |
+| 13888.004694/2010-48 | 15956.720016/2011-81 |
+| 13888.721299/2011-12 | 16004.000891/2009-41 |
+| 15868.000272/2010-67 | 16004.720045/2011-65 |
+| 15940.000069/2011-51 | 16024.000157/2010-87 |

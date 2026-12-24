@@ -33,7 +33,10 @@ Considerando a manifestação da Secretaria Municipal de Saúde de Santa Cruz do
 
 **Art. 1º** Fica habilitada a Unidade de Pronto Atendimento (UPA 24h José Vieira Filho, Opção VII, nova), no Município Santa Cruz do Capibaribe (PE), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>261250</p></td><td><p>PE</p></td><td><p>SANTA CRUZ DO CAPIBARIBE</p></td><td><p>7764480</p></td><td><p>MUNICIPAL</p></td><td><p>14862</p></td><td><p>VII</p></td><td><p>82.70 - UPA 24H NOVA OPCAO VII</p></td><td><p>2.598.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.598.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 261250 | PE | SANTA CRUZ DO CAPIBARIBE | 7764480 | MUNICIPAL | 14862 | VII | 82.70 - UPA 24H NOVA OPCAO VII | 2.598.000,00 |
+| TOTAL | 2.598.000,00 |  |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC, no montante anual de R$ 2.598.000,00 (dois milhões e quinhentos e noventa e oito mil reais) a ser incorporado ao limite financeiro do Estado de Pernambuco e Município de Santa Cruz do Capibaribe.
 

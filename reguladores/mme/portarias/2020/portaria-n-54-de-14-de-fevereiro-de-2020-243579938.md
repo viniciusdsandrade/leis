@@ -33,4 +33,6 @@ REIVE BARROS DOS SANTOS
 
 ## ANEXO I — GARANTIA FÍSICA DE ENERGIA DA USINA TERMELÉTRICA DENOMINADA Ute GNA I (antiga novo tempo gna ii)
 
-<table><tr></tr><tr><td><p>Usina</p></td><td><p>UF</p></td><td><p>Potência Instalada (MW)</p></td><td><p>FCmáx (%)</p></td><td><p>TEIF (%)</p></td><td><p>IP (%)</p></td><td><p>Inflexibilidade (MW médios)</p></td><td><p>Garantia Física de Energia Vigente (MW médios)</p></td><td><p>Variação de Garantia Física de Energia (MW médios)</p></td><td><p>Garantia Física Nova - Total (MW médios)</p></td></tr><tr><td><p>UTE GNA I</p></td><td><p>RJ</p></td><td><p>1.338,3</p></td><td><p>100</p></td><td><p>2,00</p></td><td><p>2,00</p></td><td><p>0,0</p></td><td><p>611,9 (Portaria SPE/MME nº 210, de 14/05/2015)</p></td><td><p>87,6</p></td><td><p>699,5</p></td></tr></table>
+| Usina | UF | Potência Instalada (MW) | FCmáx (%) | TEIF (%) | IP (%) | Inflexibilidade (MW médios) | Garantia Física de Energia Vigente (MW médios) | Variação de Garantia Física de Energia (MW médios) | Garantia Física Nova - Total (MW médios) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UTE GNA I | RJ | 1.338,3 | 100 | 2,00 | 2,00 | 0,0 | 611,9 (Portaria SPE/MME nº 210, de 14/05/2015) | 87,6 | 699,5 |

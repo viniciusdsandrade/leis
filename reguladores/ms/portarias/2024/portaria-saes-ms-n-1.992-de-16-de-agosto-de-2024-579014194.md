@@ -43,9 +43,19 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 04 DF 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Órgãos e Tecidos do Distrito Federal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.394.700/0019-37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3206874</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: SMHS Quadra 101, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 04 DF 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Micheline Borges Lucas Cresta, oftalmologista - CRM 12736-DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Adriana Cristina Gaeta de Aquino Costa, oftalmologista - CRM 9171-DF.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: Banco de Órgãos e Tecidos do Distrito Federal
+
+II - CNPJ: 00.394.700/0019-37
+
+III - CNES: 3206874
+
+IV - Endereço: SMHS Quadra 101, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.
+
+I - Responsável Técnico: Micheline Borges Lucas Cresta, oftalmologista - CRM 12736-DF;
+
+II - Responsável Técnico Substituto: Adriana Cristina Gaeta de Aquino Costa, oftalmologista - CRM 9171-DF.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Tecido Musculoesquelético do estabelecimento de saúde a seguir identificado:
 
@@ -53,9 +63,19 @@ BANCO DE TECIDO MUSCULOESQUELÉTICO: 24.15
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 52 04 RJ 13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação MS Inst Nacional de Traumato Ortopedia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.394.544/0212-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2273276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Brasil, n° 500, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.940-070.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 52 04 RJ 13
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Rafael Augusto Dantas Prinz, ortopedista e traumatologista, CRM 52675474 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Gabriel Pimenta de Moraes Neto, ortopedista e traumatologista, CRM 52561501 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - Denominação MS Inst Nacional de Traumato Ortopedia
+
+II - CNPJ: 00.394.544/0212-63
+
+III - CNES: 2273276
+
+IV - Endereço: Avenida Brasil, n° 500, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.940-070.
+
+I - Responsável Técnico: Rafael Augusto Dantas Prinz, ortopedista e traumatologista, CRM 52675474 - RJ;
+
+II - Responsável Técnico Substituto: Gabriel Pimenta de Moraes Neto, ortopedista e traumatologista, CRM 52561501 - RJ.
 
 **Art. 3º** Fica concedida renovação de autorização ao Banco de Pele do estabelecimento de saúde a seguir identificado:
 
@@ -63,9 +83,19 @@ BANCO DE PELE: 24.19
 
 RIO DE JANEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 53 17 RJ 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: MS Inst Nacional de Traumato Ortopedia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.394.544/0212-63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2273276</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Avenida Brasil, n° 500, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.940-070.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 53 17 RJ 07
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Responsável Técnico: Sandra Araujo Baião Mesquita de Sousa, cirurgiã plástica, CRM 52740250 - RJ;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Responsável Técnico Substituto: Ivan Demolinari de Miranda, cirurgião geral e plástico, CRM 52912875 - RJ.</p></td>     </tr>    </tbody>   </table>
+I - Denominação: MS Inst Nacional de Traumato Ortopedia
+
+II - CNPJ: 00.394.544/0212-63
+
+III - CNES: 2273276
+
+IV - Endereço: Avenida Brasil, n° 500, Bairro: São Cristóvão, Rio de Janeiro/RJ, CEP: 20.940-070.
+
+I - Responsável Técnico: Sandra Araujo Baião Mesquita de Sousa, cirurgiã plástica, CRM 52740250 - RJ;
+
+II - Responsável Técnico Substituto: Ivan Demolinari de Miranda, cirurgião geral e plástico, CRM 52912875 - RJ.
 
 **Art. 4º** As renovações de autorizações concedidas por meio desta Portaria terão validade de 2 (dois) anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -31,7 +31,16 @@ KÁTIA HELENA SERAFINA CRUZ SCHWEICKARDT
 
 CRONOGRAMA DE ADESÃO E PACTUAÇÃO - 2024
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FASE</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADESÃO</p></td>      <td rowspan="1" colspan="1"><p>12/08/2024 - 31/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PACTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>2/09/2024 - 31/10/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REDISTRIBUIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>4/11/2024 - 15/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA DA 1ª PARCELA</p></td>      <td rowspan="1" colspan="1"><p>Após o defeso eleitoral - até 31/12/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DECLARAÇÃO DE MATRÍCULAS</p></td>      <td rowspan="1" colspan="1"><p>13/01/2025 - 9/05/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIA DA 2ª PARCELA</p></td>      <td rowspan="1" colspan="1"><p>Até 30/06/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>POLÍTICA DE EDUCAÇÃO EM TEMPO INTEGRAL E NORMA EXARADA PELO CONSELHO DE EDUCAÇÃO*</p></td>      <td rowspan="1" colspan="1"><p>Até 30/06/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REGISTRO DAS MATRÍCULAS NO CENSO ESCOLAR</p></td>      <td rowspan="1" colspan="1"><p>Conforme o cronograma do Censo Escolar</p></td>     </tr>    </tbody>   </table>
+| FASE | PERÍODO |
+| --- | --- |
+| ADESÃO | 12/08/2024 - 31/10/2024 |
+| PACTUAÇÃO | 2/09/2024 - 31/10/2024 |
+| REDISTRIBUIÇÃO | 4/11/2024 - 15/11/2024 |
+| TRANSFERÊNCIA DA 1ª PARCELA | Após o defeso eleitoral - até 31/12/2024 |
+| DECLARAÇÃO DE MATRÍCULAS | 13/01/2025 - 9/05/2025 |
+| TRANSFERÊNCIA DA 2ª PARCELA | Até 30/06/2025 |
+| POLÍTICA DE EDUCAÇÃO EM TEMPO INTEGRAL E NORMA EXARADA PELO CONSELHO DE EDUCAÇÃO\* | Até 30/06/2025 |
+| REGISTRO DAS MATRÍCULAS NO CENSO ESCOLAR | Conforme o cronograma do Censo Escolar |
 
 \* Válido para entes que não cumpriram com o disposto no art. 6º, da Portaria 1.495, de 2 de agosto de 2023, conforme cronograma do Ciclo 2023/2024.
 

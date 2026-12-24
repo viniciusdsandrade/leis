@@ -245,6 +245,7 @@ OBSERVAÇÃO: Obrigações não exaustivas, podendo ser incluídas outras, espec
 
 14.2. Este Contrato deverá ser assinado por duas testemunhas do ato em 2 (duas) vias físicas, de igual teor e forma, ou digitalmente, em 1 (um) arquivo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REPRESENTANTE DA CONTRATADA</p></td>      <td rowspan="1" colspan="1"><p>REPRESENTANTE DA CONTRATANTE</p></td>     </tr>    </tbody>   </table>
+| REPRESENTANTE DA CONTRATADA | REPRESENTANTE DA CONTRATANTE |
+| --- | --- |
 
 Testemunhas:

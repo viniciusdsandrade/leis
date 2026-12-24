@@ -57,4 +57,13 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>NUP-SEI</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>330080</p></td><td><p>RJ</p></td><td><p>CACHOEIRAS DE MACACU</p></td><td><p>9208097</p></td><td><p>MUNICIPAL</p></td><td><p>18306</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>25000.072583/2018-39</p></td><td><p>105.528,00</p></td></tr><tr><td><p>330390</p></td><td></td><td><p>PETRÓPOLIS</p></td><td><p>7609833</p></td><td></td><td><p>14797</p></td><td><p>CRU</p></td><td></td><td><p>25000.197019/2018-28</p></td><td><p>271.488,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7869339</p></td><td></td><td><p>40493</p></td><td><p>USA</p></td><td></td><td></td><td><p>116.652,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7837054</p></td><td></td><td><p>40533</p></td><td><p>USB</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7874359</p></td><td></td><td><p>40555</p></td><td><p>USB</p></td><td></td><td></td><td><p>105.528,00</p></td></tr><tr><td><p>330610</p></td><td></td><td><p>VALENÇA</p></td><td><p>7237871</p></td><td><p></p></td><td><p>68454</p></td><td><p>USB</p></td><td></td><td><p>25000.175636/2018-72</p></td><td><p>105.528,00</p></td></tr><tr><td></td><td></td><td></td><td><p>7241844</p></td><td><p></p></td><td><p>68455</p></td><td><p>USA</p></td><td></td><td></td><td><p>116.652,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>926.904,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | NUP-SEI | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330080 | RJ | CACHOEIRAS DE MACACU | 9208097 | MUNICIPAL | 18306 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | 25000.072583/2018-39 | 105.528,00 |
+| 330390 |  | PETRÓPOLIS | 7609833 |  | 14797 | CRU |  | 25000.197019/2018-28 | 271.488,00 |
+|  |  |  | 7869339 |  | 40493 | USA |  |  | 116.652,00 |
+|  |  |  | 7837054 |  | 40533 | USB |  |  | 105.528,00 |
+|  |  |  | 7874359 |  | 40555 | USB |  |  | 105.528,00 |
+| 330610 |  | VALENÇA | 7237871 |  | 68454 | USB |  | 25000.175636/2018-72 | 105.528,00 |
+|  |  |  | 7241844 |  | 68455 | USA |  |  | 116.652,00 |
+| TOTAL |  | 926.904,00 |  |  |  |  |  |  |  |

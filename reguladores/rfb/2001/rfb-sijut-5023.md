@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5023/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5023/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5023"
-sha256_texto: "a4a15afaa13c15b33e322fd46748684a706f88a6622cf832a2f1e7071681e599"
+sha256_texto: "5675dc12127e45f4bc42c99a06ab3e9c40e2635440ae1f905f074b8eccca838d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 59, de 13 de novembro de 2001
@@ -31,4 +31,16 @@ ANEXO ÚNICO
 
 Nome do veículo: Kombi Versão: standard Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool) Cilindradas: 1.584 cm3 Marca: VW Fabricante: Volkswagen do Brasil Ltda Ano/modelo: 2002
 
-<table>   <tr>    <td>    <p>Nome do veículo: Kombi<br>    Versão: standard<br>    Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor    Tipo de Ignição: por centelha (gasolina e álcool)<br>    Cilindradas: 1.584 cm³<br>    Marca: VW<br>    Fabricante: Volkswagen do Brasil Ltda<br>    Ano/modelo: 2002</p>    </td>   </tr>  </table>
+Nome do veículo: Kombi
+
+Versão: standard
+
+Capacidade de transporte: 9 (nove) pessoas sentadas, incluindo o condutor Tipo de Ignição: por centelha (gasolina e álcool)
+
+Cilindradas: 1.584 cm³
+
+Marca: VW
+
+Fabricante: Volkswagen do Brasil Ltda
+
+Ano/modelo: 2002

@@ -27,4 +27,9 @@ FABIO LYRIO SANTOS
 
 Área de Estudo/Disciplina: EDUCAÇÃO ESPECIAL - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-11</p></td>      <td rowspan="1" colspan="1"><p>Neygila Cristina Costa dos Santos</p></td>      <td rowspan="1" colspan="1"><p>62,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-14</p></td>      <td rowspan="1" colspan="1"><p>Regina Maria da Silva</p></td>      <td rowspan="1" colspan="1"><p>60,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-17</p></td>      <td rowspan="1" colspan="1"><p>Karla Ribeiro de Freitas Dias</p></td>      <td rowspan="1" colspan="1"><p>58,40</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E-01</p></td>      <td rowspan="1" colspan="1"><p>Jessica Loss Dias da Silva</p></td>      <td rowspan="1" colspan="1"><p>54,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| E-11 | Neygila Cristina Costa dos Santos | 62,00 | 1º |
+| E-14 | Regina Maria da Silva | 60,00 | 2º |
+| E-17 | Karla Ribeiro de Freitas Dias | 58,40 | 3º |
+| E-01 | Jessica Loss Dias da Silva | 54,80 | 4º |

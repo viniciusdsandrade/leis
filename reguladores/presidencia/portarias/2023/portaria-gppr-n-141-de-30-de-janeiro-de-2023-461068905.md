@@ -29,4 +29,77 @@ MARCO AURÉLIO SANTANA RIBEIRO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE PESSOAL DO PRESIDENTE DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>GPPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE ADJUNTO DE GESTÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>GAGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE GESTÃO INTERNA</p></td>      <td rowspan="1" colspan="1"><p>DGI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Administração Interna</p></td>      <td rowspan="1" colspan="1"><p>CGAI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE DOCUMENTAÇÃO HISTÓRICA</p></td>      <td rowspan="1" colspan="1"><p>DDH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral Administrativa</p></td>      <td rowspan="1" colspan="1"><p>CGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral Técnica</p></td>      <td rowspan="1" colspan="1"><p>CGT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA CURATORIAL DOS PALÁCIOS PRESIDENCIAIS</p></td>      <td rowspan="1" colspan="1"><p>DCPP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral Administrativa</p></td>      <td rowspan="1" colspan="1"><p>CGA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral Técnica</p></td>      <td rowspan="1" colspan="1"><p>CGT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE ADJUNTO DE AGENDA</p></td>      <td rowspan="1" colspan="1"><p>GAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE ADJUNTO DE INFORMAÇÕES EM APOIO À DECISÃO</p></td>      <td rowspan="1" colspan="1"><p>GAIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL DE APOIO AO PROCESSO DECISÓRIO</p></td>      <td rowspan="1" colspan="1"><p>AEPD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AJUDÂNCIA DE ORDENS</p></td>      <td rowspan="1" colspan="1"><p>AJO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CERIMONIAL DA PRESIDÊNCIA DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>CPR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA EXTRAORDINÁRIA DE SEGURANÇA IMEDIATA DO PRESIDENTE DA REPÚBLICA</p></td>      <td rowspan="1" colspan="1"><p>SESP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABINETE</p></td>      <td rowspan="1" colspan="1"><p>GAB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Análise e Expedição de Documentos</p></td>      <td rowspan="1" colspan="1"><p>CAED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Controle de Demandas e Atividades Programadas</p></td>      <td rowspan="1" colspan="1"><p>DIDAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Administrativo</p></td>      <td rowspan="1" colspan="1"><p>SAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA ESPECIAL</p></td>      <td rowspan="1" colspan="1"><p>ASSEG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ARTICULAÇÃO PARA SEGURANÇA</p></td>      <td rowspan="1" colspan="1"><p>DIART</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Articulação Estratégica</p></td>      <td rowspan="1" colspan="1"><p>COART</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Administrativo</p></td>      <td rowspan="1" colspan="1"><p>SAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Articulação Institucional e Internacional</p></td>      <td rowspan="1" colspan="1"><p>CGAIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Relações Institucionais</p></td>      <td rowspan="1" colspan="1"><p>CORIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Doutrina e Capacitação</p></td>      <td rowspan="1" colspan="1"><p>CGCAP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão de Conhecimento</p></td>      <td rowspan="1" colspan="1"><p>COGEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Comunicação Estratégica</p></td>      <td rowspan="1" colspan="1"><p>CGEST</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Divulgação de Informações Institucionais</p></td>      <td rowspan="1" colspan="1"><p>CODIT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE ADMINISTRAÇÃO E LOGÍSTICA</p></td>      <td rowspan="1" colspan="1"><p>DLOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Articulação Logística</p></td>      <td rowspan="1" colspan="1"><p>COLOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Administrativo</p></td>      <td rowspan="1" colspan="1"><p>SAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Logística</p></td>      <td rowspan="1" colspan="1"><p>CGLOG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Administração</p></td>      <td rowspan="1" colspan="1"><p>COAD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Materiais</p></td>      <td rowspan="1" colspan="1"><p>DMAT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Mobilização de Pessoal</p></td>      <td rowspan="1" colspan="1"><p>CGMOB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Recrutamento</p></td>      <td rowspan="1" colspan="1"><p>COREC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Planejamento</p></td>      <td rowspan="1" colspan="1"><p>CGPLAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Gestão Estratégica</p></td>      <td rowspan="1" colspan="1"><p>CGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Orçamento e Finanças</p></td>      <td rowspan="1" colspan="1"><p>DIOF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE SEGURANÇA IMEDIATA</p></td>      <td rowspan="1" colspan="1"><p>DSI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Articulação para a Segurança Imediata</p></td>      <td rowspan="1" colspan="1"><p>CASI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Administrativo</p></td>      <td rowspan="1" colspan="1"><p>SAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Operações de Segurança Imediata</p></td>      <td rowspan="1" colspan="1"><p>CGSI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Planejamento de Segurança Imediata</p></td>      <td rowspan="1" colspan="1"><p>CPSI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Planejamento de Segurança Imediata</p></td>      <td rowspan="1" colspan="1"><p>DIPLAN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Execução de Segurança Imediata</p></td>      <td rowspan="1" colspan="1"><p>CESI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Execução de Segurança Imediata</p></td>      <td rowspan="1" colspan="1"><p>DIEX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Inteligência</p></td>      <td rowspan="1" colspan="1"><p>CGIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Inteligência</p></td>      <td rowspan="1" colspan="1"><p>COIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Análise de Risco</p></td>      <td rowspan="1" colspan="1"><p>DAR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Contra-Inteligência</p></td>      <td rowspan="1" colspan="1"><p>DCIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Segurança das Instalações</p></td>      <td rowspan="1" colspan="1"><p>CGSIN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Cooperação Interinstitucional</p></td>      <td rowspan="1" colspan="1"><p>DCOI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIRETORIA DE SEGURANÇA DE EVENTOS E VIAGENS</p></td>      <td rowspan="1" colspan="1"><p>DSEV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Monitoramento e Padronização</p></td>      <td rowspan="1" colspan="1"><p>COMP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Administrativo</p></td>      <td rowspan="1" colspan="1"><p>SAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Segurança de Viagens</p></td>      <td rowspan="1" colspan="1"><p>CGSV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Planejamento de Segurança de Viagens</p></td>      <td rowspan="1" colspan="1"><p>COPV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Articulação para Segurança de Viagens</p></td>      <td rowspan="1" colspan="1"><p>COAV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Segurança de Eventos</p></td>      <td rowspan="1" colspan="1"><p>CGSE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Planejamento de Segurança de Eventos na Capital Federal</p></td>      <td rowspan="1" colspan="1"><p>CODF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Transporte Aéreo</p></td>      <td rowspan="1" colspan="1"><p>CGTAER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Meios Aéreos</p></td>      <td rowspan="1" colspan="1"><p>CMAER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ESCRITÓRIO DE REPRESENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ER</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Administração e Logística</p></td>      <td rowspan="1" colspan="1"><p>COAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Gestão</p></td>      <td rowspan="1" colspan="1"><p>DGES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Administrativo</p></td>      <td rowspan="1" colspan="1"><p>SAA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação Operacional</p></td>      <td rowspan="1" colspan="1"><p>COOP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divisão de Preparo e Emprego</p></td>      <td rowspan="1" colspan="1"><p>DIPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço de Apoio Administrativo</p></td>      <td rowspan="1" colspan="1"><p>SAA</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | SIGLA |
+| --- | --- |
+| GABINETE PESSOAL DO PRESIDENTE DA REPÚBLICA | GPPR |
+| GABINETE ADJUNTO DE GESTÃO INTERNA | GAGI |
+| DIRETORIA DE GESTÃO INTERNA | DGI |
+| Coordenação-Geral de Administração Interna | CGAI |
+| DIRETORIA DE DOCUMENTAÇÃO HISTÓRICA | DDH |
+| Coordenação-Geral Administrativa | CGA |
+| Coordenação-Geral Técnica | CGT |
+| DIRETORIA CURATORIAL DOS PALÁCIOS PRESIDENCIAIS | DCPP |
+| Coordenação-Geral Administrativa | CGA |
+| Coordenação-Geral Técnica | CGT |
+| GABINETE ADJUNTO DE AGENDA | GAA |
+| GABINETE ADJUNTO DE INFORMAÇÕES EM APOIO À DECISÃO | GAIA |
+| ASSESSORIA ESPECIAL DE APOIO AO PROCESSO DECISÓRIO | AEPD |
+| AJUDÂNCIA DE ORDENS | AJO |
+| CERIMONIAL DA PRESIDÊNCIA DA REPÚBLICA | CPR |
+| SECRETARIA EXTRAORDINÁRIA DE SEGURANÇA IMEDIATA DO PRESIDENTE DA REPÚBLICA | SESP |
+| GABINETE | GAB |
+| Coordenação de Análise e Expedição de Documentos | CAED |
+| Divisão de Controle de Demandas e Atividades Programadas | DIDAP |
+| Serviço de Apoio Administrativo | SAA |
+| ASSESSORIA ESPECIAL | ASSEG |
+| DIRETORIA DE ARTICULAÇÃO PARA SEGURANÇA | DIART |
+| Coordenação de Articulação Estratégica | COART |
+| Serviço de Apoio Administrativo | SAA |
+| Coordenação-Geral de Articulação Institucional e Internacional | CGAIN |
+| Coordenação de Relações Institucionais | CORIN |
+| Coordenação-Geral de Doutrina e Capacitação | CGCAP |
+| Coordenação de Gestão de Conhecimento | COGEC |
+| Coordenação-Geral de Comunicação Estratégica | CGEST |
+| Coordenação de Divulgação de Informações Institucionais | CODIT |
+| DIRETORIA DE ADMINISTRAÇÃO E LOGÍSTICA | DLOG |
+| Coordenação de Articulação Logística | COLOG |
+| Serviço de Apoio Administrativo | SAA |
+| Coordenação-Geral de Logística | CGLOG |
+| Coordenação de Administração | COAD |
+| Divisão de Materiais | DMAT |
+| Coordenação-Geral de Mobilização de Pessoal | CGMOB |
+| Coordenação de Recrutamento | COREC |
+| Coordenação-Geral de Planejamento | CGPLAN |
+| Coordenação de Gestão Estratégica | CGE |
+| Divisão de Orçamento e Finanças | DIOF |
+| DIRETORIA DE SEGURANÇA IMEDIATA | DSI |
+| Coordenação de Articulação para a Segurança Imediata | CASI |
+| Serviço de Apoio Administrativo | SAA |
+| Coordenação-Geral de Operações de Segurança Imediata | CGSI |
+| Coordenação de Planejamento de Segurança Imediata | CPSI |
+| Divisão de Planejamento de Segurança Imediata | DIPLAN |
+| Coordenação de Execução de Segurança Imediata | CESI |
+| Divisão de Execução de Segurança Imediata | DIEX |
+| Coordenação-Geral de Inteligência | CGIN |
+| Coordenação de Inteligência | COIN |
+| Divisão de Análise de Risco | DAR |
+| Divisão de Contra-Inteligência | DCIN |
+| Coordenação-Geral de Segurança das Instalações | CGSIN |
+| Divisão de Cooperação Interinstitucional | DCOI |
+| DIRETORIA DE SEGURANÇA DE EVENTOS E VIAGENS | DSEV |
+| Coordenação de Monitoramento e Padronização | COMP |
+| Serviço de Apoio Administrativo | SAA |
+| Coordenação-Geral de Segurança de Viagens | CGSV |
+| Coordenação de Planejamento de Segurança de Viagens | COPV |
+| Coordenação de Articulação para Segurança de Viagens | COAV |
+| Coordenação-Geral de Segurança de Eventos | CGSE |
+| Coordenação de Planejamento de Segurança de Eventos na Capital Federal | CODF |
+| Coordenação-Geral de Transporte Aéreo | CGTAER |
+| Coordenação de Meios Aéreos | CMAER |
+| ESCRITÓRIO DE REPRESENTAÇÃO | ER |
+| Coordenação de Administração e Logística | COAL |
+| Divisão de Gestão | DGES |
+| Serviço de Apoio Administrativo | SAA |
+| Coordenação Operacional | COOP |
+| Divisão de Preparo e Emprego | DIPE |
+| Serviço de Apoio Administrativo | SAA |

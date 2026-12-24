@@ -41,7 +41,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 12 RS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Associação Hospitalar Beneficente São Vicente de Paulo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 92.021.062/0001-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2246988</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Teixeira Soares, 808, Centro, Passo Fundo - RS, CEP: 99.010-080.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 12 RS 01
+
+II - Denominação: Associação Hospitalar Beneficente São Vicente de Paulo
+
+III - CNPJ: 92.021.062/0001-06
+
+IV - CNES: 2246988
+
+V - Endereço: Rua Teixeira Soares, 808, Centro, Passo Fundo - RS, CEP: 99.010-080.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de 2 (dois) anos.
 

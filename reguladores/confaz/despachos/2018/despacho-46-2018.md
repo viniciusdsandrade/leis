@@ -49,7 +49,12 @@ O arquivo XML enviado passará pela validação do XML Schema Definition, o XSD,
 
 A assinatura digital deve ser implementada utilizando-se o padrão XML Digital Signature, o XMLDSig, com certificado emitido por entidade credenciada pela Infra-estrutura de Chaves Públicas Brasileira, o ICP-Brasil, contendo o CNPJ do usuário do PAF-ECF e seguindo os padrões:
 
-<table><tbody><tr><td> <p>Sintaxe</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>CanonicalizationMethod</p> </td> <td> <p>http://www.w3.org/TR/2001/REC-xml-c14n-20010315</p> </td> </tr><tr><td> <p>SignatureMethod </p> </td> <td> <p>http://www.w3.org/2000/09/xmldsig#rsa-sha1</p> </td> </tr><tr><td> <p>Transform algorithm</p> </td> <td> <p>http://www.w3.org/2000/09/xmldsig#enveloped-signature</p> </td> </tr><tr><td> <p>DigestMethod</p> </td> <td> <p> http://www.w3.org/2000/09/xmldsig#sha1</p> </td> </tr></tbody></table>
+| Sintaxe |  |
+| --- | --- |
+| CanonicalizationMethod | http://www.w3.org/TR/2001/REC-xml-c14n-20010315 |
+| SignatureMethod | http://www.w3.org/2000/09/xmldsig#rsa-sha1 |
+| Transform algorithm | http://www.w3.org/2000/09/xmldsig#enveloped-signature |
+| DigestMethod | http://www.w3.org/2000/09/xmldsig#sha1 |
 
 Tabela 1: Padrões do XMLDSig
 
@@ -57,7 +62,8 @@ Tabela 1: Padrões do XMLDSig
 
 O formato dos campos das mensagens XML é definido segundo a tabela a seguir. Cada coluna representa uma informação de formato do campo.
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>For</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocor</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Descrição</p> </td> </tr></tbody></table>
+| # | Campo | For | Pai | Tipo | Ocor | Tam | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
 Tabela 2: Descrição dos campos
 
@@ -73,7 +79,10 @@ Nome do campo.
 
 Formato do campo. Valores possíveis:
 
-<table><tbody><tr><td> <p>Valor</p> </td> <td> <p>Significado</p> </td> <td> <p>Exemplo</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Elemento do XML</p> </td> <td> <p>&lt;Elemento&gt;&lt;/Elemento&gt;</p> <p>&lt;Elemento /&gt;</p> </td> </tr><tr><td> <p>A</p> </td> <td> <p>Atributo do elemento XML</p> </td> <td> <p>&lt;Elemento Atributo="valor-do-atributo"&gt;</p> </td> </tr></tbody></table>
+| Valor | Significado | Exemplo |
+| --- | --- | --- |
+| E | Elemento do XML | &lt;Elemento&gt;&lt;/Elemento&gt;<br>&lt;Elemento /&gt; |
+| A | Atributo do elemento XML | &lt;Elemento Atributo="valor-do-atributo"&gt; |
 
 Tabela 3: Coluna For
 
@@ -81,7 +90,11 @@ Tabela 3: Coluna For
 
 Emento pai. Os valores correspondem a coluna #. Exemplo:
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>For</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocor</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>CampoA</p> </td> <td> <p>E</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>CampoB</p> </td> <td> <p>E</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>CampoC</p> </td> <td> <p>A</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| # | Campo | For | Pai | Tipo | Ocor | Tam | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | CampoA | E |  |  |  |  |  |  |
+| 2 | CampoB | E | 1 |  |  |  |  |  |
+| 3 | CampoC | A | 2 |  |  |  |  |  |
 
 Tabela 4: Coluna Pai
 
@@ -99,7 +112,13 @@ XML gerado:
 
 Tipo de dado do elemento ou do atributo. Valores possíveis:
 
-<table><tbody><tr><td> <p>Tipo</p> </td> <td> <p>Descrição</p> </td> <td> <p>Exemplo</p> </td> </tr><tr><td> <p>N</p> </td> <td> <p>Número</p> </td> <td> <p>0123456789</p> </td> </tr><tr><td> <p>A</p> </td> <td> <p>Alfanumérico</p> </td> <td> <p>0123456789abcdEFG&amp;</p> </td> </tr><tr><td> <p>B</p> </td> <td> <p>Booleano</p> </td> <td> <p>true, false</p> </td> </tr><tr><td> <p>E</p> </td> <td> <p>Enumerador com valores pré-definidos</p> </td> <td> <p>I, N, F, T, S</p> </td> </tr><tr><td> <p>D</p> </td> <td> <p>Data, no formato aaaa-MM-dd</p> </td> <td> <p>2001-02-01<br>1992-11-11</p> </td> </tr></tbody></table>
+| Tipo | Descrição | Exemplo |
+| --- | --- | --- |
+| N | Número | 0123456789 |
+| A | Alfanumérico | 0123456789abcdEFG&amp; |
+| B | Booleano | true, false |
+| E | Enumerador com valores pré-definidos | I, N, F, T, S |
+| D | Data, no formato aaaa-MM-dd | 2001-02-01<br>1992-11-11 |
 
 Tabela 5: Coluna Tipo
 
@@ -107,7 +126,12 @@ Tabela 5: Coluna Tipo
 
 Ocorrência permitida do elemento ou do atributo. Valores possíveis:
 
-<table><tbody><tr><td> <p>Ocor</p> </td> <td> <p>Descrição</p> </td> <td> <p>Exemplo</p> </td> </tr><tr><td> <p>0+</p> </td> <td> <p>Zero ou mais ocorrências</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>1+</p> </td> <td> <p>Uma ou mais ocorrências</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>x,  x=1,2,3...</p> </td> <td> <p>‘x’ ocorrências</p> </td> <td> <p>1 = 1 ocorrência<br>2 = 2 ocorrências</p> </td> </tr><tr><td> <p>x-y,   x,y=1,2,3...</p> </td> <td> <p>Ocorrência mínima (x) e ocorrência máxima (y)</p> </td> <td> <p>1-5 = no mínimo 1 e no máximo 5 ocorrências</p> </td> </tr></tbody></table>
+| Ocor | Descrição | Exemplo |
+| --- | --- | --- |
+| 0+ | Zero ou mais ocorrências |  |
+| 1+ | Uma ou mais ocorrências |  |
+| x, x=1,2,3... | ‘x’ ocorrências | 1 = 1 ocorrência<br>2 = 2 ocorrências |
+| x-y, x,y=1,2,3... | Ocorrência mínima (x) e ocorrência máxima (y) | 1-5 = no mínimo 1 e no máximo 5 ocorrências |
 
 Tabela 6: Coluna Ocor
 
@@ -115,7 +139,11 @@ Tabela 6: Coluna Ocor
 
 Indica o tamanho do campo, expresso em número de caracteres. Valores possíveis:
 
-<table><tbody><tr><td> <p>Tam</p> </td> <td> <p>Descrição</p> </td> <td> <p>Exemplo</p> </td> </tr><tr><td> <p>x</p> </td> <td> <p>Tamanho fixo. Preenchendo-se os zeros não significativos caso o tipo seja numérico</p> </td> <td> <p>14</p> </td> </tr><tr><td> <p>x-y</p> </td> <td> <p>Tamanho mínimo e máximo</p> </td> <td> <p>1-20 = comporta valores que vão de 1 a 20 caracteres</p> <p>Exemplo:<br>N, 1-10: valor mínimo: 0; valor máximo: 9999999999</p> <p>A, 1-5: tamanho mínimo: ‘a’; tamanho máximo: ‘abcde’</p> </td> </tr><tr><td> <p>*</p> </td> <td> <p>Sem limite de tamanho definido. O limite de tamanho será verificado na recepção por questões de segurança.</p> </td> <td> <p>-</p> </td> </tr></tbody></table>
+| Tam | Descrição | Exemplo |
+| --- | --- | --- |
+| x | Tamanho fixo. Preenchendo-se os zeros não significativos caso o tipo seja numérico | 14 |
+| x-y | Tamanho mínimo e máximo | 1-20 = comporta valores que vão de 1 a 20 caracteres<br>Exemplo:<br>N, 1-10: valor mínimo: 0; valor máximo: 9999999999<br>A, 1-5: tamanho mínimo: ‘a’; tamanho máximo: ‘abcde’ |
+| \* | Sem limite de tamanho definido. O limite de tamanho será verificado na recepção por questões de segurança. | - |
 
 Tabela 7: Coluna Tam
 
@@ -125,7 +153,9 @@ Quantidade de casas decimais do campo. O número de casas decimais é extra ao t
 
 Exemplo:
 
-<table><tbody><tr><td> <p>Tamanho</p> </td> <td> <p>Exemplo</p> </td> </tr><tr><td> <p>Tipo = N<br>Dec = 2Tamanho = 20<br>Legenda: há 20 números antes da vírgula, seguidos de 2 após</p> </td> <td> <p>0,01</p> <p>1,23</p> <p>300,00</p> <p>12345678901234567890,00</p> <p> </p> </td> </tr></tbody></table>
+| Tamanho | Exemplo |
+| --- | --- |
+| Tipo = N<br>Dec = 2Tamanho = 20<br>Legenda: há 20 números antes da vírgula, seguidos de 2 após | 0,01<br>1,23<br>300,00<br>12345678901234567890,00 |
 
 Tabela 8: Coluna Dec
 
@@ -141,7 +171,45 @@ Todos os xmls enviados deverão ser compactados no formato zip.
 
 Enviar o XML a seguir, compactado em formato zip.
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>For</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocor</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>xml</p> </td> <td> <p>E</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Especificação do documento XML. Conteúdo fixo deve ser &lt;?xml version="1.0" encoding="utf-8" ?&gt;</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>ReducaoZ</p> </td> <td> <p>E</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Elemento raiz da mensagem</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Versao</p> </td> <td> <p>A</p> </td> <td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-10</p> </td> <td> <p> </p> </td> <td> <p>Versão do leiaute da mensagem. A mais atual é a 1.0</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Mensagem</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Elemento que contém a mensagem</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Estabelecimento</p> </td> <td> <p>E</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Estabelecimento usuário do ECF</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Ie</p> </td> <td> <p>E</p> </td> <td> <p>5</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p> </p> </td> <td> <p>Inscrição Estadual do estabelecimento,  usuário do ECF</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>PafEcf</p> </td> <td> <p>E</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>PAF-ECF</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>NumeroCredenciamento</p> </td> <td> <p>E</p> </td> <td> <p>7</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>15</p> </td> <td> <p> </p> </td> <td> <p>Número do credenciamento do PAF-ECF na unidade federativa que autorizou seu uso, quando aplicável.</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Ecf</p> </td> <td> <p>E</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>ECF</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>NumeroFabricacao</p> </td> <td> <p>E</p> </td> <td> <p>9</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Número de fabricação do ECF</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>DadosReducaoZ</p> </td> <td> <p>E</p> </td> <td> <p>9</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Dados da redução Z</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>DataReferencia</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>10</p> </td> <td> <p> </p> </td> <td> <p>Data da movimentação</p> <p>Formato: aaaa-MM-dd</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>DataHoraEmissao</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Data e hora da emissão</p> <p>Formato: aaaa-MM-ddThh:mm:ss</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>CRZ</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> <td> <p>Nº do Contador de Redução Z relativo à respectiva Redução Z</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>COO</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>6 ou 9</p> </td> <td> <p> </p> </td> <td> <p>Nº do Contador de Ordem de Operação relativo à respectiva Redução Z.</p> <p>O número de caracteres é correspondente ao convênio do ECF:</p> <p>85/01 -&gt; 6</p> <p>09/09 -&gt; 9</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>CRO</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>3</p> </td> <td> <p> </p> </td> <td> <p>Nº do Contador de Reinício de Operação relativo à respectiva Redução Z</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>VendaBrutaDiaria</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>14</p> </td> <td> <p> </p> </td> <td> <p>Valor acumulado no totalizador Venda Bruta Diária relativo à respectiva Redução Z<br><br></p> <p>Por exemplo: R$ 1.654,99 será <br>00000000165499 </p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>GT</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>18</p> </td> <td> <p> </p> </td> <td> <p>Valor acumulado no Totalizador Geral </p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>TotalizadoresParciais</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>TotalizadorParcial</p> </td> <td> <p>E</p> </td> <td> <p>19</p> </td> <td> <p> </p> </td> <td> <p>1+</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Totalizador parcial</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Nome</p> </td> <td> <p>E</p> </td> <td> <p>20</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Identificação de cada Totalizador Parcial </p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Valor</p> </td> <td> <p>E</p> </td> <td> <p>20</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-9</p> </td> <td> <p>2</p> </td> <td> <p>Valor acumulado em cada Totalizador Parcial</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>ProdutosServicos</p> </td> <td> <p>E</p> </td> <td> <p>20</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>Produto</p> </td> <td> <p>E</p> </td> <td> <p>23</p> </td> <td> <p> </p> </td> <td> <p>0+</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Contém os elementos que descrevem  um produto</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>Servico</p> </td> <td> <p>E</p> </td> <td> <p>23</p> </td> <td> <p> </p> </td> <td> <p>0+</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Contém os elementos que descrevem  um serviço</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Descricao</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Descrição do produto ou do serviço relativa ao código do produto ou do serviço</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>CodigoGTIN</p> </td> <td> <p>E</p> </td> <td> <p>24</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>0-4000</p> </td> <td> <p> </p> </td> <td> <p>Código GTIN – Número Global de Item Comercial, conforme o convênio ICMS 09/09, cláusula 54, requisito 13</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>CodigoCEST</p> </td> <td> <p>E</p> </td> <td> <p>24</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>0-4000</p> </td> <td> <p> </p> </td> <td> <p>Código CEST – Especificador da Substituição Tributária, conforme o convênio ICMS 09/09, cláusula 54, requisito 13</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>CodigoNCMSH</p> </td> <td> <p>E</p> </td> <td> <p>24</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Código NCM/SH – Nomenclatura Comum do Mercosul / Sistema Harmonizado, conforme o convênio ICMS 09/09, cláusula 54, requisito 13</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>CodigoProprio</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Código próprio da mercadoria ou do serviço, conforme o convênio ICMS 09/09, cláusula 54, requisito 13, § 1°</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Quantidade</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-7</p> </td> <td> <p>0-6</p> </td> <td> <p>Quantidade do produto ou do serviço</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Unidade</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Unidade de medida relativa ao código do produto ou serviço</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>ValorDesconto</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>Valor acumulado dos descontos concedidos sobre a mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>ValorAcrescimo</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>Valor acumulado dos acréscimos aplicados sobre a mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>ValorCancelamento</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>Valor acumulado dos cancelamentos aplicados sobre a mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>ValorTotalLiquido</p> </td> <td> <p>E</p> </td> <td> <p>24<br>25</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>Valor total líquido da mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>Signature</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Assinatura digital</p> </td> </tr></tbody></table>
+| # | Campo | For | Pai | Tipo | Ocor | Tam | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | xml | E |  |  | 1 |  |  | Especificação do documento XML. Conteúdo fixo deve ser &lt;?xml version="1.0" encoding="utf-8" ?&gt; |
+| 2 | ReducaoZ | E |  |  | 1 |  |  | Elemento raiz da mensagem |
+| 3 | Versao | A | 2 | A | 1 | 1-10 |  | Versão do leiaute da mensagem. A mais atual é a 1.0 |
+| 4 | Mensagem | E | 2 |  | 1 |  |  | Elemento que contém a mensagem |
+| 5 | Estabelecimento | E | 4 |  | 1 |  |  | Estabelecimento usuário do ECF |
+| 6 | Ie | E | 5 | A | 1 | 1-20 |  | Inscrição Estadual do estabelecimento, usuário do ECF |
+| 7 | PafEcf | E | 4 |  | 1 |  |  | PAF-ECF |
+| 8 | NumeroCredenciamento | E | 7 | N | 1 | 15 |  | Número do credenciamento do PAF-ECF na unidade federativa que autorizou seu uso, quando aplicável. |
+| 9 | Ecf | E | 4 |  | 1 |  |  | ECF |
+| 10 | NumeroFabricacao | E | 9 | A | 1 | 1-4000 |  | Número de fabricação do ECF |
+| 11 | DadosReducaoZ | E | 9 | A | 1 |  |  | Dados da redução Z |
+| 12 | DataReferencia | E | 11 | A | 1 | 10 |  | Data da movimentação<br>Formato: aaaa-MM-dd |
+| 13 | DataHoraEmissao | E | 11 | A | 1 |  |  | Data e hora da emissão<br>Formato: aaaa-MM-ddThh:mm:ss |
+| 14 | CRZ | E | 11 | N | 1 | 4 |  | Nº do Contador de Redução Z relativo à respectiva Redução Z |
+| 15 | COO | E | 11 | N | 1 | 6 ou 9 |  | Nº do Contador de Ordem de Operação relativo à respectiva Redução Z.<br>O número de caracteres é correspondente ao convênio do ECF:<br>85/01 -&gt; 6<br>09/09 -&gt; 9 |
+| 16 | CRO | E | 11 | N | 1 | 3 |  | Nº do Contador de Reinício de Operação relativo à respectiva Redução Z |
+| 17 | VendaBrutaDiaria | E | 11 | N | 1 | 14 |  | Valor acumulado no totalizador Venda Bruta Diária relativo à respectiva Redução Z<br>Por exemplo: R$ 1.654,99 será<br>00000000165499 |
+| 18 | GT | E | 11 | N | 1 | 18 |  | Valor acumulado no Totalizador Geral |
+| 19 | TotalizadoresParciais | E | 11 |  | 1 |  |  |  |
+| 20 | TotalizadorParcial | E | 19 |  | 1+ |  |  | Totalizador parcial |
+| 21 | Nome | E | 20 | A | 1 | 1-4000 |  | Identificação de cada Totalizador Parcial |
+| 22 | Valor | E | 20 | N | 1 | 1-9 | 2 | Valor acumulado em cada Totalizador Parcial |
+| 23 | ProdutosServicos | E | 20 |  | 1 |  |  |  |
+| 24 | Produto | E | 23 |  | 0+ |  |  | Contém os elementos que descrevem um produto |
+| 25 | Servico | E | 23 |  | 0+ |  |  | Contém os elementos que descrevem um serviço |
+| 26 | Descricao | E | 24<br>25 | A | 1 | 1-4000 |  | Descrição do produto ou do serviço relativa ao código do produto ou do serviço |
+| 27 | CodigoGTIN | E | 24 | A | 1 | 0-4000 |  | Código GTIN – Número Global de Item Comercial, conforme o convênio ICMS 09/09, cláusula 54, requisito 13 |
+| 28 | CodigoCEST | E | 24 | A | 1 | 0-4000 |  | Código CEST – Especificador da Substituição Tributária, conforme o convênio ICMS 09/09, cláusula 54, requisito 13 |
+| 29 | CodigoNCMSH | E | 24 | A | 1 | 1-4000 |  | Código NCM/SH – Nomenclatura Comum do Mercosul / Sistema Harmonizado, conforme o convênio ICMS 09/09, cláusula 54, requisito 13 |
+| 30 | CodigoProprio | E | 24<br>25 | A | 1 | 1-4000 |  | Código próprio da mercadoria ou do serviço, conforme o convênio ICMS 09/09, cláusula 54, requisito 13, § 1° |
+| 31 | Quantidade | E | 24<br>25 | N | 1 | 1-7 | 0-6 | Quantidade do produto ou do serviço |
+| 32 | Unidade | E | 24<br>25 | A | 1 | 1-4000 |  | Unidade de medida relativa ao código do produto ou serviço |
+| 33 | ValorDesconto | E | 24<br>25 | N | 1 | 1-20 | 2 | Valor acumulado dos descontos concedidos sobre a mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo |
+| 34 | ValorAcrescimo | E | 24<br>25 | N | 1 | 1-20 | 2 | Valor acumulado dos acréscimos aplicados sobre a mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo |
+| 35 | ValorCancelamento | E | 24<br>25 | N | 1 | 1-20 | 2 | Valor acumulado dos cancelamentos aplicados sobre a mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo |
+| 36 | ValorTotalLiquido | E | 24<br>25 | N | 1 | 1-20 | 2 | Valor total líquido da mercadoria ou serviço cujo valor foi acumulado no Totalizador Parcial respectivo |
+| 37 | Signature | E | 2 | A | 1 |  |  | Assinatura digital |
 
 Tabela 8: Descrição do formato da mensagem envio de Redução Z
 
@@ -151,13 +219,52 @@ Enviar o XML abaixo, compactado em formato zip.
 
 O estoque deve compreender sempre um mês completo, como: 31 de janeiro ou 31 de março.
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>For</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocor</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>xml</p> </td> <td> <p>E</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Especificação do documento XML. Conteúdo fixo deve ser &lt;?xml version="1.0" encoding="utf-8" ?&gt;</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Estoque</p> </td> <td> <p>E</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Elemento raiz</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Versao</p> </td> <td> <p>A</p> </td> <td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-10</p> </td> <td> <p> </p> </td> <td> <p>Versão do leiaute da mensagem. A mais atual é a 1.0</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Mensagem</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Elemento que contém a mensagem</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Estabelecimento</p> </td> <td> <p>E</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Estabelecimento usuário do ECF</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Ie</p> </td> <td> <p>E</p> </td> <td> <p>5</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>*</p> </td> <td> <p> </p> </td> <td> <p>Inscrição Estadual do estabelecimento,  usuário do ECF.</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>PafEcf</p> </td> <td> <p>E</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>PAF-ECF</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>NumeroCredenciamento</p> </td> <td> <p>E</p> </td> <td> <p>7</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-15</p> </td> <td> <p> </p> </td> <td> <p>Código do PAF-ECF na unidade federativa que autorizou seu uso, quando aplicável</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>DadosEstoque</p> </td> <td> <p>E</p> </td> <td> <p>4</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>DataReferencia</p> </td> <td> <p>E</p> </td> <td> <p>9</p> </td> <td> <p>D</p> </td> <td> <p>1</p> </td> <td> <p>10</p> </td> <td> <p> </p> </td> <td> <p>Data de referência do Estoque. Será sempre o último dia de cada mês.</p> <p>Formato: aaaa-MM-dd</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Produtos</p> </td> <td> <p>E</p> </td> <td> <p>9</p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Nó contendo a lista de produtos contidos no estoque</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Produto</p> </td> <td> <p>E</p> </td> <td> <p>11</p> </td> <td> <p> </p> </td> <td> <p>0+</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Produto do estoque</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Descricao</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Descrição do produto</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>CodigoGTIN</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>0-4000</p> </td> <td> <p> </p> </td> <td> <p>Código GTIN – Número Global de Item Comercial, conforme o convênio ICMS 09/09, cláusula 54, requisito 13</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>CodigoCEST</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>0-4000</p> </td> <td> <p> </p> </td> <td> <p>Código CEST – Especificador da Substituição Tributária, conforme o convênio ICMS 09/09, cláusula 54, requisito 13</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>CodigoNCMSH</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Código NCM/SH – Nomenclatura Comum do Mercosul / Sistema Harmonizado, conforme o convênio ICMS 09/09, cláusula 54, requisito 13</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>CodigoProprio</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Código próprio da mercadoria, conforme o convênio ICMS 09/09, cláusula 54, requisito 13, § 1°</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Quantidade</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>3</p> </td> <td> <p>Quantidade do produto</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>QuantidadeTotalAquisicao</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>3</p> </td> <td> <p>Quantidade total adquirida</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Unidade</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-4000</p> </td> <td> <p> </p> </td> <td> <p>Unidade de medida utilizada para armazenagem no estoque</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>ValorUnitario</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>3</p> </td> <td> <p>Valor bruto unitário do produto</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>ValorTotalAquisicao</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>Valor total de aquisição do produto</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>ValorTotalICMSDebitoFornecedor</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>Valor total do ICMS informado como débito da operação ou prestação praticada pelo fornecedor da mercadoria, quando for o caso</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>ValorBaseCalculoICMSST</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>A base de cálculo do ICMS devido por substituição tributária da mercadoria, quando for o caso</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>ValorTotalICMSST</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-20</p> </td> <td> <p>2</p> </td> <td> <p>O Valor total do ICMS devido por substituição tributária da mercadoria, quando for o caso</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>SituacaoTributaria</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>E</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Enumerador:</p> <p>Isento<br>Nao tributado<br>Substituicao tributaria<br>Tributado pelo ICMS<br>Tributado pelo ISSQN</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Aliquota</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>0-2</p> </td> <td> <p>2</p> </td> <td> <p>Nas opções não tributado, isento e  substituição tributária, deixar em branco.</p> <p>Exemplo:<br>7,00 = 7,00%<br>17,00 = 17,00%</p> <p>Formato de elemento em branco: https://www.w3.org/TR/REC-xml/#sec-starttags</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>IsArredondado</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>B</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Se há arredondamento no campo ValorUnitario.</p> <p>true = houve arredondamento<br>false = não houve arredondamento</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Ippt</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>E</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Enumerador:</p> <p>Proprio<br>Terceiros</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>SituacaoEstoque</p> </td> <td> <p>E</p> </td> <td> <p>12</p> </td> <td> <p>E</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Enumerador:</p> <p>Positivo<br>Negativo</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Signature</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Assinatura digital</p> </td> </tr></tbody></table>
+| # | Campo | For | Pai | Tipo | Ocor | Tam | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | xml | E |  |  | 1 |  |  | Especificação do documento XML. Conteúdo fixo deve ser &lt;?xml version="1.0" encoding="utf-8" ?&gt; |
+| 2 | Estoque | E |  |  | 1 |  |  | Elemento raiz |
+| 3 | Versao | A | 2 | A | 1 | 1-10 |  | Versão do leiaute da mensagem. A mais atual é a 1.0 |
+| 4 | Mensagem | E | 2 |  | 1 |  |  | Elemento que contém a mensagem |
+| 5 | Estabelecimento | E | 4 |  | 1 |  |  | Estabelecimento usuário do ECF |
+| 6 | Ie | E | 5 | N | 1 | \* |  | Inscrição Estadual do estabelecimento, usuário do ECF. |
+| 7 | PafEcf | E | 4 |  | 1 |  |  | PAF-ECF |
+| 8 | NumeroCredenciamento | E | 7 | N | 1 | 1-15 |  | Código do PAF-ECF na unidade federativa que autorizou seu uso, quando aplicável |
+| 9 | DadosEstoque | E | 4 |  | 1 |  |  |  |
+| 10 | DataReferencia | E | 9 | D | 1 | 10 |  | Data de referência do Estoque. Será sempre o último dia de cada mês.<br>Formato: aaaa-MM-dd |
+| 11 | Produtos | E | 9 |  | 1 |  |  | Nó contendo a lista de produtos contidos no estoque |
+| 12 | Produto | E | 11 |  | 0+ |  |  | Produto do estoque |
+| 13 | Descricao | E | 12 | A | 1 | 1-4000 |  | Descrição do produto |
+| 14 | CodigoGTIN | E | 12 | A | 1 | 0-4000 |  | Código GTIN – Número Global de Item Comercial, conforme o convênio ICMS 09/09, cláusula 54, requisito 13 |
+| 15 | CodigoCEST | E | 12 | A | 1 | 0-4000 |  | Código CEST – Especificador da Substituição Tributária, conforme o convênio ICMS 09/09, cláusula 54, requisito 13 |
+| 16 | CodigoNCMSH | E | 12 | A | 1 | 1-4000 |  | Código NCM/SH – Nomenclatura Comum do Mercosul / Sistema Harmonizado, conforme o convênio ICMS 09/09, cláusula 54, requisito 13 |
+| 17 | CodigoProprio | E | 12 | A | 1 | 1-4000 |  | Código próprio da mercadoria, conforme o convênio ICMS 09/09, cláusula 54, requisito 13, § 1° |
+| 18 | Quantidade | E | 12 | N | 1 | 1-20 | 3 | Quantidade do produto |
+| 19 | QuantidadeTotalAquisicao | E | 12 | N | 1 | 1-20 | 3 | Quantidade total adquirida |
+| 20 | Unidade | E | 12 | A | 1 | 1-4000 |  | Unidade de medida utilizada para armazenagem no estoque |
+| 21 | ValorUnitario | E | 12 | N | 1 | 1-20 | 3 | Valor bruto unitário do produto |
+| 22 | ValorTotalAquisicao | E | 12 | N | 1 | 1-20 | 2 | Valor total de aquisição do produto |
+| 23 | ValorTotalICMSDebitoFornecedor | E | 12 | N | 1 | 1-20 | 2 | Valor total do ICMS informado como débito da operação ou prestação praticada pelo fornecedor da mercadoria, quando for o caso |
+| 24 | ValorBaseCalculoICMSST | E | 12 | N | 1 | 1-20 | 2 | A base de cálculo do ICMS devido por substituição tributária da mercadoria, quando for o caso |
+| 25 | ValorTotalICMSST | E | 12 | N | 1 | 1-20 | 2 | O Valor total do ICMS devido por substituição tributária da mercadoria, quando for o caso |
+| 26 | SituacaoTributaria | E | 12 | E | 1 |  |  | Enumerador:<br>Isento<br>Nao tributado<br>Substituicao tributaria<br>Tributado pelo ICMS<br>Tributado pelo ISSQN |
+| 27 | Aliquota | E | 12 | N | 1 | 0-2 | 2 | Nas opções não tributado, isento e substituição tributária, deixar em branco.<br>Exemplo:<br>7,00 = 7,00%<br>17,00 = 17,00%<br>Formato de elemento em branco: https://www.w3.org/TR/REC-xml/#sec-starttags |
+| 28 | IsArredondado | E | 12 | B | 1 |  |  | Se há arredondamento no campo ValorUnitario.<br>true = houve arredondamento<br>false = não houve arredondamento |
+| 29 | Ippt | E | 12 | E | 1 |  |  | Enumerador:<br>Proprio<br>Terceiros |
+| 30 | SituacaoEstoque | E | 12 | E | 1 |  |  | Enumerador:<br>Positivo<br>Negativo |
+| 31 | Signature | E | 2 | A | 1 |  |  | Assinatura digital |
 
 Tabela 9: Descrição do formato da mensagem envio de Estoque
 
 3.1.3 Resposta de Envio de Redução Z e de Estoque
 
-<table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>For</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocor</p> </td> <td> <p>Tam</p> </td> <td> <p>Dec</p> </td> <td> <p>Descrição</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>xml</p> </td> <td> <p>E</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Especificação do documento XML</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Resposta</p> </td> <td> <p>E</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p>Elemento raiz </p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Recibo</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>1-100</p> </td> <td> <p> </p> </td> <td> <p>Elemento que identifica a resposta ao envio de uma Redução Z</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>SituacaoProcessamentoCodigo</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1</p> </td> <td> <p> </p> </td> <td> <p>Código do estado do processamento:<br><br>0 - Aguardando; <br>1 - Sucesso; <br>2 - Erro.</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>SituacaoProcessamentoDescricao</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p>N</p> </td> <td> <p>1</p> </td> <td> <p>1-100000</p> </td> <td> <p> </p> </td> <td> <p>Descrição do estado: </p> <p>Aguardando, Sucesso, Erro</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Mensagem</p> </td> <td> <p>E</p> </td> <td> <p>2</p> </td> <td> <p>A</p> </td> <td> <p>1</p> </td> <td> <p>*</p> </td> <td> <p> </p> </td> <td> <p>Mensagem descritiva, caso haja erro no processamento</p> </td> </tr></tbody></table>
+| # | Campo | For | Pai | Tipo | Ocor | Tam | Dec | Descrição |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | xml | E |  |  | 1 |  |  | Especificação do documento XML |
+| 2 | Resposta | E |  |  | 1 |  |  | Elemento raiz |
+| 3 | Recibo | E | 2 | A | 1 | 1-100 |  | Elemento que identifica a resposta ao envio de uma Redução Z |
+| 4 | SituacaoProcessamentoCodigo | E | 2 | N | 1 | 1 |  | Código do estado do processamento:<br>0 - Aguardando;<br>1 - Sucesso;<br>2 - Erro. |
+| 5 | SituacaoProcessamentoDescricao | E | 2 | N | 1 | 1-100000 |  | Descrição do estado:<br>Aguardando, Sucesso, Erro |
+| 6 | Mensagem | E | 2 | A | 1 | \* |  | Mensagem descritiva, caso haja erro no processamento |
 
 Tabela 10: Descrição do formato da mensagem de resposta de envio de Redução Z e de Estoque
 

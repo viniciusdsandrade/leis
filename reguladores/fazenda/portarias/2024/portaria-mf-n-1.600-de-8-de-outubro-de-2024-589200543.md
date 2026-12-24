@@ -29,7 +29,12 @@ FERNANDO HADDAD
 
 ## Anexo I — Acréscimo ao Anexo II do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DISCRICIONÁRIAS, NAS FONTES DO TESOURO ESPECIFICADAS (1)(2)(3)(4)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>55000 Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome</td><td>38.000</td><td>38.000</td><td>38.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 
@@ -43,7 +48,12 @@ FERNANDO HADDAD
 
 Redução no Anexo V do Decreto Nº 11.927, de 22 de fevereiro de 2024 - VALORES AUTORIZADOS PARA PAGAMENTO DE DESPESAS DE EMENDAS DE COMISSÃO (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 8), NAS FONTES TESOURO ESPECIFICADAS (1)(2)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Emendas de Comissão</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>      <td rowspan="1" colspan="1"><p>38.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>Emendas de Comissão</td><td>38.000</td><td>38.000</td><td>38.000</td></tr>
+</table>
 
 1\. Pagamentos relativos às dotações constantes da Lei Orçamentária de 2024 e aos restos a pagar.
 

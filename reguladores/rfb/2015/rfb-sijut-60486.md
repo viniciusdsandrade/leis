@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60486/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60486/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60486"
-sha256_texto: "4d5ffe9193c4c14596cf2bcfb74c563bfba5dd9963c1c3381832becd19dab90e"
+sha256_texto: "c34e0c203ddc9397d8e3eae8d67215e163f6e342daff49944d6944823d971a0f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 1, de 23 de janeiro de 2015
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>73.589.590/0001-03</p>  		</td>  		<td>  			<p>-</p>  		</td>  	</tr>  </table>
+| 73.589.590/0001-03 | - |
+| --- | --- |

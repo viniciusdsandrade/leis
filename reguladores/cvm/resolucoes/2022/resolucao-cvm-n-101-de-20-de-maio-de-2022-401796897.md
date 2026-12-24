@@ -39,7 +39,19 @@ Custos de Empréstimos
 
 Correlação às Normas Internacionais de Contabilidade - IAS 23 (IASB - BV 2011)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>5 - 7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECONHECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>8 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custos de empréstimos elegíveis à capitalização</p></td>      <td rowspan="1" colspan="1"><p>10 - 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Excesso do valor contábil do ativo qualificável sobre o montante recuperável</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início da capitalização</p></td>      <td rowspan="1" colspan="1"><p>17 - 19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Suspensão da capitalização</p></td>      <td rowspan="1" colspan="1"><p>20 - 21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cessação da capitalização</p></td>      <td rowspan="1" colspan="1"><p>22 - 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>27 - 30</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 4 |
+| DEFINIÇÕES | 5 - 7 |
+| RECONHECIMENTO | 8 - 25 |
+| Custos de empréstimos elegíveis à capitalização | 10 - 15 |
+| Excesso do valor contábil do ativo qualificável sobre o montante recuperável | 16 |
+| Início da capitalização | 17 - 19 |
+| Suspensão da capitalização | 20 - 21 |
+| Cessação da capitalização | 22 - 25 |
+| DIVULGAÇÃO | 26 |
+| DISPOSIÇÕES TRANSITÓRIAS | 27 - 30 |
 
 Objetivo
 

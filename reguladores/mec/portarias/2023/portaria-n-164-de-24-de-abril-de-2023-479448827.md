@@ -27,24 +27,48 @@ OCTAVIO CAVALARI JUNIOR
 
 Área de Estudo/Disciplina: Administração - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Fabio Konishi</p></td>      <td rowspan="1" colspan="1"><p>84,70</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Attawan Guerino Locatel Suela</p></td>      <td rowspan="1" colspan="1"><p>55,20</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Marco Antônio Diniz Lourenço</p></td>      <td rowspan="1" colspan="1"><p>54,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 4 | Fabio Konishi | 84,70 | 1º |
+| 2 | Attawan Guerino Locatel Suela | 55,20 | 2º |
+| 7 | Marco Antônio Diniz Lourenço | 54,20 | 3º |
 
 Área de Estudo/Disciplina: Biologia - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Nelson Túlio Lage Pena</p></td>      <td rowspan="1" colspan="1"><p>77,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Cassia de Carvalho</p></td>      <td rowspan="1" colspan="1"><p>76,82</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Andressa Antônio de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>75,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Roger Rodrigues Guimarães</p></td>      <td rowspan="1" colspan="1"><p>71,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Larissa Souza Vianna</p></td>      <td rowspan="1" colspan="1"><p>67,88</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 9 | Nelson Túlio Lage Pena | 77,20 | 1º |
+| 6 | Cassia de Carvalho | 76,82 | 2º |
+| 15 | Andressa Antônio de Oliveira | 75,00 | 3º |
+| 18 | Roger Rodrigues Guimarães | 71,00 | 4º |
+| 19 | Larissa Souza Vianna | 67,88 | 5º |
 
 Área de Estudo/Disciplina: Física - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Wellington Gasperacco</p></td>      <td rowspan="1" colspan="1"><p>64,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 3 | Wellington Gasperacco | 64,20 | 1º |
 
 Área de Estudo/Disciplina: História - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Sami de Figueiredo Maciel</p></td>      <td rowspan="1" colspan="1"><p>66,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Anne Kareninne Souza Castelo Branco</p></td>      <td rowspan="1" colspan="1"><p>56,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Michael Sullevan Gomes Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>55,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Rafael Borges Deminicis</p></td>      <td rowspan="1" colspan="1"><p>52,88</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 8 | Sami de Figueiredo Maciel | 66,00 | 1º |
+| 7 | Anne Kareninne Souza Castelo Branco | 56,00 | 2º |
+| 9 | Michael Sullevan Gomes Rodrigues | 55,80 | 3º |
+| 13 | Rafael Borges Deminicis | 52,88 | 4º |
 
 Área de Estudo/Disciplina: Matemática - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Jonatthan Bayer</p></td>      <td rowspan="1" colspan="1"><p>67,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Edvane de Oliveira Baltazar</p></td>      <td rowspan="1" colspan="1"><p>60,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 13 | Jonatthan Bayer | 67,20 | 1º |
+| 7 | Edvane de Oliveira Baltazar | 60,40 | 2º |
 
 Área de Estudo/Disciplina: Sociologia - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Candidato</p></td>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Emanuel Vieira de Assis</p></td>      <td rowspan="1" colspan="1"><p>76,56</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Wanderley Maycon Lange</p></td>      <td rowspan="1" colspan="1"><p>70,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Rodrigo de Carvalho Nippes</p></td>      <td rowspan="1" colspan="1"><p>59,16</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Candidato | Pontos | Classificação |
+| --- | --- | --- | --- |
+| 4 | Emanuel Vieira de Assis | 76,56 | 1º |
+| 9 | Wanderley Maycon Lange | 70,80 | 2º |
+| 6 | Rodrigo de Carvalho Nippes | 59,16 | 3º |

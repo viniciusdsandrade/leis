@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57635/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57635/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57635"
-sha256_texto: "2ad01512fde3af41c234c165b71237ce9c86acf8beb21038d7eb2aa9d0bd5ef1"
+sha256_texto: "2db42ac607d3e3acff347fbc8eef7efbdba58028ec114f62546221f01f77e065"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 149, de 15 de outubro de 2014
@@ -25,6 +25,8 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM RECIFE/PE, no uso das atribuições que
 
 Art. Único. Tornar cancelada a inscrição no CPF de número abaixo indicado, por determinação judicial.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF  			CANCELADO</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>703.123.164-70</p>  		</td>  		<td>  			<p>ADEILDO  			ABDIAS TORRES DOS SANTOS</p>  		</td>  	</tr>  </table>
+| CPF CANCELADO | CONTRIBUINTE |
+| --- | --- |
+| 703.123.164-70 | ADEILDO ABDIAS TORRES DOS SANTOS |
 
 EMÍLIO GERMANI JUNIOR

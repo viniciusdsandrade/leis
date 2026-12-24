@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46133/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46133/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46133"
-sha256_texto: "208c04c36cd53e5d217fada6b0ef589d836749f169c932edbd733240d86da244"
+sha256_texto: "2b2ce4e6c9f0025f50fe0b61dbb4c93856a37b004254536987279274147be32b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 179, de 17 de setembro de 2013
@@ -25,6 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL NO RECIFE - PE, no uso das atrib
 
 1\. Autorizar o fornecimento de 4.500(quatro mil e quinhentos) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, à empresa BACARDI-MARTINI DO BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob o nº 04101/045, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados:
 
-<table>   <tr>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Características do Produto </p>    </td>    <td>    <p>Quantidade de Unidade </p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S WHITE LABEL </p>    </td>    <td>    <p>Caixas de 12 garrafas de    1.000 ml, 40GL, idade até 8 anos</p>    </td>    <td>    <p>3.000 </p>    </td>   </tr>   <tr>    <td>    <p>DEWAR'S SPECIAL RESERVE </p>    </td>    <td>    <p>Caixas de 6 garrafas de    1.000 ml, 40GL, idade até 12  anos</p>    </td>    <td>    <p>1.500 </p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| DEWAR'S WHITE LABEL | Caixas de 12 garrafas de 1.000 ml, 40GL, idade até 8 anos | 3.000 |
+| DEWAR'S SPECIAL RESERVE | Caixas de 6 garrafas de 1.000 ml, 40GL, idade até 12 anos | 1.500 |
 
 PAULO JOSÉ ANTUNES DE LIRA

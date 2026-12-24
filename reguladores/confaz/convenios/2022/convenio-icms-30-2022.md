@@ -45,7 +45,9 @@ I - o item 15 ao Anexo I:
 
 “**ANEXO I**
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Campo Verde</p> </td> <td> <p>09.364.737/0001-68</p> </td> <td> <p>Associação Social Amigos da Solidariedade (ASAS)</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 15 | Campo Verde | 09.364.737/0001-68 | Associação Social Amigos da Solidariedade (ASAS) |
 
 ”;
 
@@ -55,7 +57,9 @@ II – o Anexo III:
 
 (Entidades Beneficiadas do Estado do Piauí)
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Parnaíba</p> <p> - PI</p> </td> <td> <p>06.705.990/0001-40</p> </td> <td> <p>Hospital e Maternidade Marques Basto</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 1 | Parnaíba<br>- PI | 06.705.990/0001-40 | Hospital e Maternidade Marques Basto |
 
 ”.
 

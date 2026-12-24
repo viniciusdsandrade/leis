@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.215795/2013-11</p></td>      <td rowspan="1" colspan="1"><p>XXX.992.631-XX</p></td>      <td rowspan="1" colspan="1"><p>SERGIO SANTIAGO GONZALEZ VARONA</p></td>      <td rowspan="1" colspan="1"><p>1705628</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>DISTRITO SANITARIO ESPECIAL INDIGENA TOCANTINS</p></td>      <td rowspan="1" colspan="1"><p>08/01/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.215795/2013-11 | XXX.992.631-XX | SERGIO SANTIAGO GONZALEZ VARONA | 1705628 | TO | DISTRITO SANITARIO ESPECIAL INDIGENA TOCANTINS | 08/01/2024 |

@@ -109,13 +109,33 @@ CARLOS ROBERTO LUPI
 
 ANEXO I(Anexo III à Portaria MPS nº 1400, de 27 de maio de 2024)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ente Federativo:</p></td>      <td rowspan="1" colspan="1"><p>UF:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ do Ente Federativo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Órgão ou Entidade Gestora do RPPS:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CNPJ do Órgão ou Entidade Gestora do RPPS:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Ente Federativo:</td><td>UF:</td></tr>
+<tr><td colspan="2">CNPJ do Ente Federativo:</td></tr>
+<tr><td colspan="2">Órgão ou Entidade Gestora do RPPS:</td></tr>
+<tr><td colspan="2">CNPJ do Órgão ou Entidade Gestora do RPPS:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Inclusão ( ) Exclusão ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome Completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail¹ (indicar dois): 1º_______________________________ 2º___________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>Telefones:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Inclusão ( ) Exclusão ( )</td></tr>
+<tr><td colspan="2">Nome Completo:</td></tr>
+<tr><td colspan="2">E-mail¹ (indicar dois): 1º_______________________________ 2º___________________________</td></tr>
+<tr><td>CPF:</td><td>Telefones:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Inclusão ( ) Exclusão ( )</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Nome Completo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>E-mail¹ (indicar dois): 1º_______________________________ 2º___________________________</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CPF:</p></td>      <td rowspan="1" colspan="1"><p>Telefones:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Inclusão ( ) Exclusão ( )</td></tr>
+<tr><td colspan="2">Nome Completo:</td></tr>
+<tr><td colspan="2">E-mail¹ (indicar dois): 1º_______________________________ 2º___________________________</td></tr>
+<tr><td>CPF:</td><td>Telefones:</td></tr>
+</table>
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>¹ Deverá ser indicado e-mail de uso privativo para cada gestor de acesso, não podendo ser utilizado e-mails departamentais ou compartilhados, pois o sistema Comprev exige o cadastro de e-mail único para cada CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local, data.</p></td>     </tr>    </tbody>   </table>
+¹ Deverá ser indicado e-mail de uso privativo para cada gestor de acesso, não podendo ser utilizado e-mails departamentais ou compartilhados, pois o sistema Comprev exige o cadastro de e-mail único para cada CPF
+
+Local, data.
 
 NOME DO RESPONSÁVEL LEGAL DO ADERENTE OU REPRESENTANTE DO RPPS
 

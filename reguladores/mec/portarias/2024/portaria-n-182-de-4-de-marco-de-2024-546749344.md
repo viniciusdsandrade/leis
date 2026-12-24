@@ -21,9 +21,29 @@ A REITORA DA UNIVERSIDADE FEDERAL DO RECÔNCAVO DA BAHIA, no uso de suas atribui
 
 Homologar o resultado do concurso público para provimento de cargos da carreira de Técnicos-Administrativos em Educação desta Universidade, para os cargos 401: Médico Veterinário - Clínica Veterinária e 402: Médico Veterinário - Anestesiologia Veterinária, regulado pelo Edital nº 01/2023, publicado no D.O.U. nº 130, de 11/07/2023, e suas retificações, conforme discriminado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>401: MÉDICO VETERINÁRIO - CLÍNICA VETERINÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ADONY QUERUBINO DE ANDRADE NETO</p></td>      <td rowspan="1" colspan="1"><p>8630033144</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LAYANNE DUARTE FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>8630023530</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAYUMI SANTOS BOTELHO ONO</p></td>      <td rowspan="1" colspan="1"><p>8630005323</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAICON PEREIRA LENTS</p></td>      <td rowspan="1" colspan="1"><p>8630037097</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MATHEUS DE ALMEIDA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8630037590</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS DA SILVA FERREIRA GOMES</p></td>      <td rowspan="1" colspan="1"><p>8630000115</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">401: MÉDICO VETERINÁRIO - CLÍNICA VETERINÁRIA</td></tr>
+<tr><td>NOME</td><td>INSCRIÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>ADONY QUERUBINO DE ANDRADE NETO</td><td>8630033144</td><td>1</td></tr>
+<tr><td>LAYANNE DUARTE FERREIRA</td><td>8630023530</td><td>2</td></tr>
+<tr><td>MAYUMI SANTOS BOTELHO ONO</td><td>8630005323</td><td>3</td></tr>
+<tr><td>MAICON PEREIRA LENTS</td><td>8630037097</td><td>4</td></tr>
+<tr><td>MATHEUS DE ALMEIDA SANTOS</td><td>8630037590</td><td>5</td></tr>
+<tr><td>LUCAS DA SILVA FERREIRA GOMES</td><td>8630000115</td><td>6</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>402: MÉDICO VETERINÁRIO - ANESTESIOLOGIA VETERINÁRIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEBORA PASSOS HINOJOSA SCHAFFER</p></td>      <td rowspan="1" colspan="1"><p>8640003582</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MAYNARA KALYA FERREIRA LIMA</p></td>      <td rowspan="1" colspan="1"><p>8640003743</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BÁRBARA CÁSSIA PINTO SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8640037628</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KLEYTON DOMINGOS DE MELO</p></td>      <td rowspan="1" colspan="1"><p>8640022350</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINE PEREIRA CORREIA</p></td>      <td rowspan="1" colspan="1"><p>8640000649</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>KATYANNE GOMES DA SILVA GOMES</p></td>      <td rowspan="1" colspan="1"><p>8640006363</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">402: MÉDICO VETERINÁRIO - ANESTESIOLOGIA VETERINÁRIA</td></tr>
+<tr><td>NOME</td><td>INSCRIÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>DEBORA PASSOS HINOJOSA SCHAFFER</td><td>8640003582</td><td>1</td></tr>
+<tr><td>MAYNARA KALYA FERREIRA LIMA</td><td>8640003743</td><td>2</td></tr>
+<tr><td>BÁRBARA CÁSSIA PINTO SANTOS</td><td>8640037628</td><td>3</td></tr>
+<tr><td>KLEYTON DOMINGOS DE MELO</td><td>8640022350</td><td>4</td></tr>
+<tr><td>CAROLINE PEREIRA CORREIA</td><td>8640000649</td><td>5</td></tr>
+<tr><td>KATYANNE GOMES DA SILVA GOMES</td><td>8640006363</td><td>6</td></tr>
+</table>
 
 1\. Para a convocação dos candidatos, será obedecida a classificação divulgada nesta Portaria de Homologação de Resultado Final, conforme critérios estabelecidos no item 17 do Edital de Abertura nº 01/2023.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39544/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39544/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39544"
-sha256_texto: "287c3649573c36a40adf0e209b3242c8e0562f581694156f55f79f2af233c729"
+sha256_texto: "3cde421ce3499b601958d2caea85209b3997a88eb8461c1c04ed73ebd67beee2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/POA nº 1, de 14 de fevereiro de 2013
@@ -25,7 +25,9 @@ O INSPETOR CHEFE DA INSPETORIA DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no 
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>032.396.810-48 </p>    </td>    <td>    <p>VITOR CARDOSO DA SILVA </p>    </td>    <td>    <p>10521.720111/2013-33 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 032.396.810-48 | VITOR CARDOSO DA SILVA | 10521.720111/2013-33 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

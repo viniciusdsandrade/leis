@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado do Pern
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>PERNAMBUCO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>PE</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>26.574.808/0001-76</p> </td> <td> <p>0765563-01</p> </td> <td> <p>MEG DISTRIBUIDORA DE COMBUSTIVEIS LTDA</p> </td> <td> <p>1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>PERNAMBUCO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>10</td><td>PE</td><td>EAC</td><td>IMPORTAÇÃO</td><td>26.574.808/0001-76</td><td>0765563-01</td><td>MEG DISTRIBUIDORA DE COMBUSTIVEIS LTDA</td><td>1º.06.2023</td></tr>
+</table>
 
 ”.
 

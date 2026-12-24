@@ -33,6 +33,17 @@ Des. CRUZ MACEDO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>CJ1*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cartórios Judiciais</p></td>      <td rowspan="1" colspan="1"><p>154*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juizado Especial</p></td>      <td rowspan="1" colspan="1"><p>60*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corregedoria</p></td>      <td rowspan="1" colspan="1"><p>20*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete de Desembargador</p></td>      <td rowspan="1" colspan="1"><p>48*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete de Juiz Substituto de 2º Grau</p></td>      <td rowspan="1" colspan="1"><p>11*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete de Juiz de Turma Recursal</p></td>      <td rowspan="1" colspan="1"><p>12*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Presidência</p></td>      <td rowspan="1" colspan="1"><p>31*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Primeira Vice-Presidência</p></td>      <td rowspan="1" colspan="1"><p>5*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Segunda Vice-Presidência</p></td>      <td rowspan="1" colspan="1"><p>4*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>345*</p></td>     </tr>    </tbody>   </table>
+| Grupo | CJ1\* |
+| --- | --- |
+| Cartórios Judiciais | 154\* |
+| Juizado Especial | 60\* |
+| Corregedoria | 20\* |
+| Gabinete de Desembargador | 48\* |
+| Gabinete de Juiz Substituto de 2º Grau | 11\* |
+| Gabinete de Juiz de Turma Recursal | 12\* |
+| Presidência | 31\* |
+| Primeira Vice-Presidência | 5\* |
+| Segunda Vice-Presidência | 4\* |
+| TOTAL | 345\* |
 
 \* Os cargos indicados com \* referem-se aos transformados nos termos da Resolução 07 de 17 de maio de 2022.

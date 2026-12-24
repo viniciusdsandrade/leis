@@ -31,7 +31,9 @@ CONVÊNIO
 
 **PRODUTOS DE PERFUMARIA E DE HIGIENE PESSOAL E COSMÉTICOS**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>43.0</p> </td> <td> <p>20.043.00</p> </td> <td> <p>4818.10.00</p> </td> <td> <p>Papel higiênico - folha dupla, tripla e quádrupla</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 43.0 | 20.043.00 | 4818.10.00 | Papel higiênico - folha dupla, tripla e quádrupla |
 
 ”.
 

@@ -67,7 +67,11 @@ III - os financiamentos concedidos no âmbito do FCO Pantanal terão limites fin
 
 Tabela 10 - FCO Rural e Empresarial - Limites Financiáveis para investimentos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regiões Porte</p></td>      <td rowspan="1" colspan="1"><p>FCO PANTANAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>ATÉ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mini/MEI/Micro/Pequeno</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequeno-Médio</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+| Regiões Porte | FCO PANTANAL |
+| --- | --- |
+|  | ATÉ |
+| Mini/MEI/Micro/Pequeno | 100% |
+| Pequeno-Médio | 100% |
 
 Observação:
 
@@ -79,11 +83,23 @@ V - os financiamentos concedidos, no âmbito do FCO Pantanal, terão limites dif
 
 Tabela 11 - Limite Financiáveis para Capital de giro/Custeio associado - FCO Pantanal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte</p></td>      <td rowspan="1" colspan="2"><p>% Permitido com relação ao valor financiado pelo FCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mini/MEI/Micro/Pequeno</p></td>      <td rowspan="1" colspan="2"><p>até 40 %</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequeno-Médio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Porte</td><td colspan="2">% Permitido com relação ao valor financiado pelo FCO</td></tr>
+<tr><td>Mini/MEI/Micro/Pequeno</td><td colspan="2">até 40 %</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>Pequeno-Médio</td><td></td><td></td></tr>
+</table>
 
 Tabela 12 - FCO Empresarial - Limite Financiáveis para Capital de giro dissociado - FCO Pantanal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte</p></td>      <td rowspan="1" colspan="2"><p>% Permitido com relação ao valor financiado pelo FCO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mini/MEI/Micro/Pequeno</p></td>      <td rowspan="1" colspan="2"><p>até 40 %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequeno-Médio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Porte</td><td colspan="2">% Permitido com relação ao valor financiado pelo FCO</td></tr>
+<tr><td>Mini/MEI/Micro/Pequeno</td><td colspan="2">até 40 %</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td>Pequeno-Médio</td><td></td><td></td></tr>
+</table>
 
 Observação:
 
@@ -91,7 +107,12 @@ Observação:
 
 VI - os financiamentos concedidos, no âmbito do FCO Pantanal, terão limites diferenciados de capital de giro/custeio dissociado, conforme apresentado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte</p></td>      <td rowspan="1" colspan="1"><p>TETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempreendedor Individual (MEI) - FCO Pantanal</p></td>      <td rowspan="1" colspan="1"><p>até R$ 35 mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Microempresa - FCO Pantanal</p></td>      <td rowspan="1" colspan="1"><p>até R$ 600 mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequena Empresa - FCO Pantanal</p></td>      <td rowspan="1" colspan="1"><p>até R$ 1.200 mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequena-Média Empresa - FCO Pantanal</p></td>      <td rowspan="1" colspan="1"><p>até R$ 1.800 m</p></td>     </tr>    </tbody>   </table>
+| Porte | TETO |
+| --- | --- |
+| Microempreendedor Individual (MEI) - FCO Pantanal | até R$ 35 mil |
+| Microempresa - FCO Pantanal | até R$ 600 mil |
+| Pequena Empresa - FCO Pantanal | até R$ 1.200 mil |
+| Pequena-Média Empresa - FCO Pantanal | até R$ 1.800 m |
 
 Observação:
 
@@ -103,6 +124,15 @@ VIII - os produtores rurais que se enquadrarem nas Condições Especiais FCO Pan
 
 Tabela 13 - Taxas de juros - FCO Pantanal
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="2"><p>Taxa efetiva de juros prefixada</p><p>Taxa pós fixada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porte</p></td>      <td rowspan="1" colspan="2"><p>Encargos Financeiros (% ao ano)</p></td>      <td rowspan="1" colspan="2"><p>Encargo Financeiros (% ao ano)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Sem bônus de adimplência referente à Alínea</p><p>"b"</p></td>      <td rowspan="1" colspan="1"><p>Com bônus de adimplência Referente à alínea "b"</p></td>      <td rowspan="1" colspan="1"><p>Parte fixa acrescida do Fator de Atualização Monetária (FAM)</p></td>      <td rowspan="1" colspan="1"><p>Com bônus de adimplência Parte fixa acrescida do Fator de Atualização Monetária (FAM)</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mini</p></td>      <td rowspan="1" colspan="1"><p>6,30</p></td>      <td rowspan="1" colspan="1"><p>6,08</p></td>      <td rowspan="1" colspan="1"><p>1,39+FAM</p></td>      <td rowspan="1" colspan="1"><p>1,18+FAM</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequeno</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pequeno-Médio</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td colspan="2">Taxa efetiva de juros prefixada<br>Taxa pós fixada</td></tr>
+<tr><td></td><td colspan="2"></td><td colspan="2"></td></tr>
+<tr><td>Porte</td><td colspan="2">Encargos Financeiros (% ao ano)</td><td colspan="2">Encargo Financeiros (% ao ano)</td></tr>
+<tr><td></td><td>Sem bônus de adimplência referente à Alínea<br>"b"</td><td>Com bônus de adimplência Referente à alínea "b"</td><td>Parte fixa acrescida do Fator de Atualização Monetária (FAM)</td><td>Com bônus de adimplência Parte fixa acrescida do Fator de Atualização Monetária (FAM)</td></tr>
+<tr><td>Mini</td><td>6,30</td><td>6,08</td><td>1,39+FAM</td><td>1,18+FAM</td></tr>
+<tr><td>Pequeno</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Pequeno-Médio</td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 **Art. 2º** A Superintendência do Desenvolvimento do Centro-Oeste terá trinta dias, a partir da aprovação desta Resolução, para adequar o Sistema de Cartas-Consulta Digitais do FCO às Condições Especiais FCO Pantanal.

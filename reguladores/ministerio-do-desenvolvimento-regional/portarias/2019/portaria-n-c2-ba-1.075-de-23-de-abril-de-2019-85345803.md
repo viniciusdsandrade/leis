@@ -23,7 +23,152 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0, a emergência nos municípios relacionados abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Nº</p> 			</td> 			<td> 			<p>MUNICÍPIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>01</p> 			</td> 			<td> 			<p>Acari</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>02</p> 			</td> 			<td> 			<p>Assú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>03</p> 			</td> 			<td> 			<p>Afonso Bezerra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>04</p> 			</td> 			<td> 			<p>Água Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>05</p> 			</td> 			<td> 			<p>Alexandria</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>06</p> 			</td> 			<td> 			<p>Almino Afonso</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>07</p> 			</td> 			<td> 			<p>Alto dos Rodrigues</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>08</p> 			</td> 			<td> 			<p>Angicos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>09</p> 			</td> 			<td> 			<p>Antônio Martins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Apodi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Areia Branca</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Baraúnas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>13</p> 			</td> 			<td> 			<p>Barcelona</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>14</p> 			</td> 			<td> 			<p>Bento Fernandes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>15</p> 			</td> 			<td> 			<p>Bodó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>16</p> 			</td> 			<td> 			<p>Brejinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>17</p> 			</td> 			<td> 			<p>Boa Saúde</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>18</p> 			</td> 			<td> 			<p>Bom Jesus</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>19</p> 			</td> 			<td> 			<p>Caiçara do Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>20</p> 			</td> 			<td> 			<p>Caiçara do Rio do Vento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>21</p> 			</td> 			<td> 			<p>Caicó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>22</p> 			</td> 			<td> 			<p>Campo Redondo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>23</p> 			</td> 			<td> 			<p>Caraúbas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>24</p> 			</td> 			<td> 			<p>Carnaúba dos Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>25</p> 			</td> 			<td> 			<p>Carnaubais</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>26</p> 			</td> 			<td> 			<p>Cerro Corá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>27</p> 			</td> 			<td> 			<p>Coronel Ezequiel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>28</p> 			</td> 			<td> 			<p>Campo Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>29</p> 			</td> 			<td> 			<p>Coronel João Pessoa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>30</p> 			</td> 			<td> 			<p>Cruzeta</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>31</p> 			</td> 			<td> 			<p>Currais Novos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>32</p> 			</td> 			<td> 			<p>Doutor Severiano</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>33</p> 			</td> 			<td> 			<p>Encanto</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>34</p> 			</td> 			<td> 			<p>Equador</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>35</p> 			</td> 			<td> 			<p>Espírito Santo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>36</p> 			</td> 			<td> 			<p>Felipe Guerra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>37</p> 			</td> 			<td> 			<p>Fernando Pedroza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>38</p> 			</td> 			<td> 			<p>Florânia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>39</p> 			</td> 			<td> 			<p>Francisco Dantas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>40</p> 			</td> 			<td> 			<p>Frutuoso Gomes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>41</p> 			</td> 			<td> 			<p>Galinhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>42</p> 			</td> 			<td> 			<p>Governador Dix-Sept Rosado</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>43</p> 			</td> 			<td> 			<p>Grossos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>44</p> 			</td> 			<td> 			<p>Guamaré</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>45</p> 			</td> 			<td> 			<p>Ielmo Marinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>46</p> 			</td> 			<td> 			<p>Ipanguaçu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>47</p> 			</td> 			<td> 			<p>Ipueira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>48</p> 			</td> 			<td> 			<p>Itajá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>49</p> 			</td> 			<td> 			<p>Itaú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>50</p> 			</td> 			<td> 			<p>Jaçanã</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>51</p> 			</td> 			<td> 			<p>Jandaíra</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>52</p> 			</td> 			<td> 			<p>Janduís</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>53</p> 			</td> 			<td> 			<p>Japi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>54</p> 			</td> 			<td> 			<p>Jardim de Angicos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>55</p> 			</td> 			<td> 			<p>Jardim de Piranhas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>56</p> 			</td> 			<td> 			<p>Jardim do Seridó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>57</p> 			</td> 			<td> 			<p>João Câmara</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>58</p> 			</td> 			<td> 			<p>João Dias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>59</p> 			</td> 			<td> 			<p>José da Penha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>60</p> 			</td> 			<td> 			<p>Jucurutu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>61</p> 			</td> 			<td> 			<p>Lagoa Nova</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>62</p> 			</td> 			<td> 			<p>Lagoa Salgada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>63</p> 			</td> 			<td> 			<p>Lagoa D`Anta</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>64</p> 			</td> 			<td> 			<p>Lagoa de Pedras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>65</p> 			</td> 			<td> 			<p>Lagoa de Velhos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>66</p> 			</td> 			<td> 			<p>Lajes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>67</p> 			</td> 			<td> 			<p>Lajes Pintadas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>68</p> 			</td> 			<td> 			<p>Lucrécia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>69</p> 			</td> 			<td> 			<p>Luís Gomes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>70</p> 			</td> 			<td> 			<p>Macaíba</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>71</p> 			</td> 			<td> 			<p>Major Sales</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>72</p> 			</td> 			<td> 			<p>Marcelino Vieira</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>73</p> 			</td> 			<td> 			<p>Martins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>74</p> 			</td> 			<td> 			<p>Messias Targino</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>75</p> 			</td> 			<td> 			<p>Montanhas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>76</p> 			</td> 			<td> 			<p>Monte das Gameleiras</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>77</p> 			</td> 			<td> 			<p>Monte Alegre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>78</p> 			</td> 			<td> 			<p>Mossoró</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>79</p> 			</td> 			<td> 			<p>Macau</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>80</p> 			</td> 			<td> 			<p>Nova Cruz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>81</p> 			</td> 			<td> 			<p>Olho-D`Água dos Borges</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>82</p> 			</td> 			<td> 			<p>Ouro Branco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>83</p> 			</td> 			<td> 			<p>Passagem</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>84</p> 			</td> 			<td> 			<p>Paraná</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>85</p> 			</td> 			<td> 			<p>Paraú</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>86</p> 			</td> 			<td> 			<p>Parazinho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>87</p> 			</td> 			<td> 			<p>Parelhas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>88</p> 			</td> 			<td> 			<p>Passa e Fica</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>89</p> 			</td> 			<td> 			<p>Patu</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>90</p> 			</td> 			<td> 			<p>Pau dos Ferros</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>91</p> 			</td> 			<td> 			<p>Pedra Preta</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>92</p> 			</td> 			<td> 			<p>Pedro Avelino</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>93</p> 			</td> 			<td> 			<p>Pedro Velho</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>94</p> 			</td> 			<td> 			<p>Pendências</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>95</p> 			</td> 			<td> 			<p>Pilões</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>96</p> 			</td> 			<td> 			<p>Poço Branco</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>97</p> 			</td> 			<td> 			<p>Portalegre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>98</p> 			</td> 			<td> 			<p>Porto do Mangue</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>99</p> 			</td> 			<td> 			<p>Serra Caiada</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>100</p> 			</td> 			<td> 			<p>Rafael Fernandes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>101</p> 			</td> 			<td> 			<p>Rafael Godeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>102</p> 			</td> 			<td> 			<p>Riacho da Cruz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>103</p> 			</td> 			<td> 			<p>Riacho de Santana</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>104</p> 			</td> 			<td> 			<p>Riachuelo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>105</p> 			</td> 			<td> 			<p>Rodolfo Fernandes</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>106</p> 			</td> 			<td> 			<p>Ruy Barbosa</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>107</p> 			</td> 			<td> 			<p>Santa Cruz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>108</p> 			</td> 			<td> 			<p>Santa Maria</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>109</p> 			</td> 			<td> 			<p>Santana do Matos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>110</p> 			</td> 			<td> 			<p>Santana do Seridó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>111</p> 			</td> 			<td> 			<p>Santo Antônio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>112</p> 			</td> 			<td> 			<p>São Bento do Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>113</p> 			</td> 			<td> 			<p>São Bento do Trairí</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>114</p> 			</td> 			<td> 			<p>São Fernando</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>115</p> 			</td> 			<td> 			<p>São Francisco do Oeste</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>116</p> 			</td> 			<td> 			<p>São João do Sabugi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>117</p> 			</td> 			<td> 			<p>São José do Campestre</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>118</p> 			</td> 			<td> 			<p>São José do Seridó</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>119</p> 			</td> 			<td> 			<p>São Miguel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>120</p> 			</td> 			<td> 			<p>São Paulo do Potengi</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>121</p> 			</td> 			<td> 			<p>São Pedro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>122</p> 			</td> 			<td> 			<p>São Rafael</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>123</p> 			</td> 			<td> 			<p>São Tomé</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>124</p> 			</td> 			<td> 			<p>São Vicente</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>125</p> 			</td> 			<td> 			<p>Senador Elói de Souza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>126</p> 			</td> 			<td> 			<p>Serra Negra do Norte</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>127</p> 			</td> 			<td> 			<p>Serra de São Bento</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>128</p> 			</td> 			<td> 			<p>Serra do Mel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>129</p> 			</td> 			<td> 			<p>Serrinha dos Pintos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>130</p> 			</td> 			<td> 			<p>Serrinha</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>131</p> 			</td> 			<td> 			<p>Severiano Melo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>132</p> 			</td> 			<td> 			<p>Sítio Novo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>133</p> 			</td> 			<td> 			<p>Taboleiro Grande</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>134</p> 			</td> 			<td> 			<p>Tangará</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>135</p> 			</td> 			<td> 			<p>Tenente Ananias</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>136</p> 			</td> 			<td> 			<p>Tenente Laurentino Cruz</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>137</p> 			</td> 			<td> 			<p>Tibau</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>138</p> 			</td> 			<td> 			<p>Timbaúba dos Batistas</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>139</p> 			</td> 			<td> 			<p>Triunfo Potiguar</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>140</p> 			</td> 			<td> 			<p>Umarizal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>141</p> 			</td> 			<td> 			<p>Upanema</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>142</p> 			</td> 			<td> 			<p>Várzea</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>143</p> 			</td> 			<td> 			<p>Venha-Ver</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>144</p> 			</td> 			<td> 			<p>Viçosa</p> 			</td> 		</tr> 	</tbody> </table>
+| Nº | MUNICÍPIOS |
+| --- | --- |
+| 01 | Acari |
+| 02 | Assú |
+| 03 | Afonso Bezerra |
+| 04 | Água Nova |
+| 05 | Alexandria |
+| 06 | Almino Afonso |
+| 07 | Alto dos Rodrigues |
+| 08 | Angicos |
+| 09 | Antônio Martins |
+| 10 | Apodi |
+| 11 | Areia Branca |
+| 12 | Baraúnas |
+| 13 | Barcelona |
+| 14 | Bento Fernandes |
+| 15 | Bodó |
+| 16 | Brejinho |
+| 17 | Boa Saúde |
+| 18 | Bom Jesus |
+| 19 | Caiçara do Norte |
+| 20 | Caiçara do Rio do Vento |
+| 21 | Caicó |
+| 22 | Campo Redondo |
+| 23 | Caraúbas |
+| 24 | Carnaúba dos Dantas |
+| 25 | Carnaubais |
+| 26 | Cerro Corá |
+| 27 | Coronel Ezequiel |
+| 28 | Campo Grande |
+| 29 | Coronel João Pessoa |
+| 30 | Cruzeta |
+| 31 | Currais Novos |
+| 32 | Doutor Severiano |
+| 33 | Encanto |
+| 34 | Equador |
+| 35 | Espírito Santo |
+| 36 | Felipe Guerra |
+| 37 | Fernando Pedroza |
+| 38 | Florânia |
+| 39 | Francisco Dantas |
+| 40 | Frutuoso Gomes |
+| 41 | Galinhos |
+| 42 | Governador Dix-Sept Rosado |
+| 43 | Grossos |
+| 44 | Guamaré |
+| 45 | Ielmo Marinho |
+| 46 | Ipanguaçu |
+| 47 | Ipueira |
+| 48 | Itajá |
+| 49 | Itaú |
+| 50 | Jaçanã |
+| 51 | Jandaíra |
+| 52 | Janduís |
+| 53 | Japi |
+| 54 | Jardim de Angicos |
+| 55 | Jardim de Piranhas |
+| 56 | Jardim do Seridó |
+| 57 | João Câmara |
+| 58 | João Dias |
+| 59 | José da Penha |
+| 60 | Jucurutu |
+| 61 | Lagoa Nova |
+| 62 | Lagoa Salgada |
+| 63 | Lagoa D\`Anta |
+| 64 | Lagoa de Pedras |
+| 65 | Lagoa de Velhos |
+| 66 | Lajes |
+| 67 | Lajes Pintadas |
+| 68 | Lucrécia |
+| 69 | Luís Gomes |
+| 70 | Macaíba |
+| 71 | Major Sales |
+| 72 | Marcelino Vieira |
+| 73 | Martins |
+| 74 | Messias Targino |
+| 75 | Montanhas |
+| 76 | Monte das Gameleiras |
+| 77 | Monte Alegre |
+| 78 | Mossoró |
+| 79 | Macau |
+| 80 | Nova Cruz |
+| 81 | Olho-D\`Água dos Borges |
+| 82 | Ouro Branco |
+| 83 | Passagem |
+| 84 | Paraná |
+| 85 | Paraú |
+| 86 | Parazinho |
+| 87 | Parelhas |
+| 88 | Passa e Fica |
+| 89 | Patu |
+| 90 | Pau dos Ferros |
+| 91 | Pedra Preta |
+| 92 | Pedro Avelino |
+| 93 | Pedro Velho |
+| 94 | Pendências |
+| 95 | Pilões |
+| 96 | Poço Branco |
+| 97 | Portalegre |
+| 98 | Porto do Mangue |
+| 99 | Serra Caiada |
+| 100 | Rafael Fernandes |
+| 101 | Rafael Godeiro |
+| 102 | Riacho da Cruz |
+| 103 | Riacho de Santana |
+| 104 | Riachuelo |
+| 105 | Rodolfo Fernandes |
+| 106 | Ruy Barbosa |
+| 107 | Santa Cruz |
+| 108 | Santa Maria |
+| 109 | Santana do Matos |
+| 110 | Santana do Seridó |
+| 111 | Santo Antônio |
+| 112 | São Bento do Norte |
+| 113 | São Bento do Trairí |
+| 114 | São Fernando |
+| 115 | São Francisco do Oeste |
+| 116 | São João do Sabugi |
+| 117 | São José do Campestre |
+| 118 | São José do Seridó |
+| 119 | São Miguel |
+| 120 | São Paulo do Potengi |
+| 121 | São Pedro |
+| 122 | São Rafael |
+| 123 | São Tomé |
+| 124 | São Vicente |
+| 125 | Senador Elói de Souza |
+| 126 | Serra Negra do Norte |
+| 127 | Serra de São Bento |
+| 128 | Serra do Mel |
+| 129 | Serrinha dos Pintos |
+| 130 | Serrinha |
+| 131 | Severiano Melo |
+| 132 | Sítio Novo |
+| 133 | Taboleiro Grande |
+| 134 | Tangará |
+| 135 | Tenente Ananias |
+| 136 | Tenente Laurentino Cruz |
+| 137 | Tibau |
+| 138 | Timbaúba dos Batistas |
+| 139 | Triunfo Potiguar |
+| 140 | Umarizal |
+| 141 | Upanema |
+| 142 | Várzea |
+| 143 | Venha-Ver |
+| 144 | Viçosa |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

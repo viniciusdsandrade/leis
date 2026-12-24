@@ -55,21 +55,33 @@ Considerando que o registro da ART é um instrumento de valorização do profiss
 
 **Art. 2º** As anuidades de pessoas físicas correspondem aos seguintes valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 577,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nível Médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 288,55</p></td>     </tr>    </tbody>   </table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 577,11 |
+| b) Nível Médio | R$ 288,55 |
 
 **§ 1º** As anuidades poderão ser pagas em cota única da seguinte forma:
 
 a) com 10% (dez por cento) de desconto, até 31 de janeiro de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 519,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nível Médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 259,70</p></td>     </tr>    </tbody>   </table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 519,40 |
+| b) Nível Médio | R$ 259,70 |
 
 b) com 5% (cinco por cento) de desconto, até 28 de fevereiro de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 548,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nível Médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 274,12</p></td>     </tr>    </tbody>   </table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 548,25 |
+| b) Nível Médio | R$ 274,12 |
 
 c) sem desconto, até 31 de março de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 577,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nível Médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 288,55</p></td>     </tr>    </tbody>   </table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 577,11 |
+| b) Nível Médio | R$ 288,55 |
 
 **§ 2º** No caso de pagamento de cota única em atraso incidirá sobre o valor correção pelo INPC/IBGE, acumulada entre a data do vencimento até o seu pagamento, ao mês ou fração; juros de 1% (um por cento) ao mês e acréscimo de 20% (vinte por cento) a título de mora. A mora será calculada sobre o valor corrigido.
 
@@ -77,15 +89,24 @@ c) sem desconto, até 31 de março de 2021:
 
 a) em 5 parcelas iguais, mensais e sucessivas, com vencimentos em 31 de janeiro, 28 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 115,42</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nível Médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 57,71</p></td>     </tr>    </tbody>   </table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 115,42 |
+| b) Nível Médio | R$ 57,71 |
 
 b) em 4 parcelas iguais, mensais e sucessivas, com vencimentos em 28 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2020:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 144,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nível Médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 72,14</p></td>     </tr>    </tbody>   </table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 144,28 |
+| b) Nível Médio | R$ 72,14 |
 
 c) em 3 parcelas iguais, mensais e sucessivas, com vencimentos em 31 de março, 30 de abril e 31 de maio de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL</p></td>      <td rowspan="1" colspan="1"><p>VALOR EM R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Nível Superior</p></td>      <td rowspan="1" colspan="1"><p>R$ 192,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Nível Médio</p></td>      <td rowspan="1" colspan="1"><p>R$ 96,18</p></td>     </tr>    </tbody>   </table>
+| NÍVEL | VALOR EM R$ |
+| --- | --- |
+| a) Nível Superior | R$ 192,37 |
+| b) Nível Médio | R$ 96,18 |
 
 **§ 4º** Sobre a parcela vencida em 28 de fevereiro de 2021, incidirá sobre o valor correção pelo INPC/IBGE, acumulada entre a data do vencimento até o seu pagamento, ao mês ou fração; juros de 1% (um por cento) ao mês.
 
@@ -141,21 +162,56 @@ Parágrafo Único. As devoluções de numerários, de qualquer natureza, ocorrer
 
 **Art. 8º** O valor da anuidade de pessoa jurídica para o exercício de 2021 será determinado em função do valor do seu capital social, conforme tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>FAIXA CAPITAL SOCIAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>ANUAL (R$)</p></td>      <td rowspan="1" colspan="3"><p>PAGAMENTO EM COTA ÚNICA (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Até 31/01/2021</p><p>com 10% desc.</p></td>      <td rowspan="1" colspan="1"><p>Até 28/02/2021</p><p>com 5% desc.</p></td>      <td rowspan="1" colspan="1"><p>Até 31/03/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>      <td rowspan="1" colspan="1"><p>R$ 491,25</p></td>      <td rowspan="1" colspan="1"><p>R$ 518,55</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De 50.000,01 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.091,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 982,51</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.037,10</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.091,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>De 200.000,01 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.637,53</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.473,78</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.555,65</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.637,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>De 500.000,01 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.183,34</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.965,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.074,17</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.183,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>De 1.000.000.01 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.729,20</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.456,28</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.592,74</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.729,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>De 2.000.000,01 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.275,02</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.947,52</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.111,27</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.275,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Acima 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.366,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.930,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.148,35</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.366,68</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>FAIXA</td><td>FAIXA CAPITAL SOCIAL (R$)</td><td>VALOR<br>ANUAL (R$)</td><td colspan="3">PAGAMENTO EM COTA ÚNICA (R$)</td></tr>
+<tr><td></td><td></td><td></td><td>Até 31/01/2021<br>com 10% desc.</td><td>Até 28/02/2021<br>com 5% desc.</td><td>Até 31/03/2021</td></tr>
+<tr><td>1</td><td>Até 50.000,00</td><td>R$ 545,84</td><td>R$ 491,25</td><td>R$ 518,55</td><td>R$ 545,84</td></tr>
+<tr><td>2</td><td>De 50.000,01 até 200.000,00</td><td>R$ 1.091,68</td><td>R$ 982,51</td><td>R$ 1.037,10</td><td>R$ 1.091,68</td></tr>
+<tr><td>3</td><td>De 200.000,01 até 500.000,00</td><td>R$ 1.637,53</td><td>R$ 1.473,78</td><td>R$ 1.555,65</td><td>R$ 1.637,53</td></tr>
+<tr><td>4</td><td>De 500.000,01 até 1.000.000,00</td><td>R$ 2.183,34</td><td>R$ 1.965,01</td><td>R$ 2.074,17</td><td>R$ 2.183,34</td></tr>
+<tr><td>5</td><td>De 1.000.000.01 até 2.000.000,00</td><td>R$ 2.729,20</td><td>R$ 2.456,28</td><td>R$ 2.592,74</td><td>R$ 2.729,20</td></tr>
+<tr><td>6</td><td>De 2.000.000,01 até 10.000.000,00</td><td>R$ 3.275,02</td><td>R$ 2.947,52</td><td>R$ 3.111,27</td><td>R$ 3.275,02</td></tr>
+<tr><td>7</td><td>Acima 10.000.000,00</td><td>R$ 4.366,68</td><td>R$ 3.930,01</td><td>R$ 4.148,35</td><td>R$ 4.366,68</td></tr>
+</table>
 
 **§ 1º.** As anuidades poderão ser recolhidas de forma parcelada conforme abaixo:
 
 a) cinco parcelas com valores iguais e vencimentos em 31 de janeiro, 28 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>FAIXA CAPITAL SOCIAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>5 PARCELAS IGUAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De 50.000,01 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.091,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 218,34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>De 200.000,01 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.637,53</p></td>      <td rowspan="1" colspan="1"><p>R$ 327,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>De 500.000,01 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.183,34</p></td>      <td rowspan="1" colspan="1"><p>R$ 436,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>De 1.000.000,01 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.729,20</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>De 2.000.000,01 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.275,02</p></td>      <td rowspan="1" colspan="1"><p>R$ 655,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Acima 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.366,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 873,34</p></td>     </tr>    </tbody>   </table>
+| FAIXA | FAIXA CAPITAL SOCIAL (R$) | VALOR<br>ANUAL (R$) | 5 PARCELAS IGUAIS |
+| --- | --- | --- | --- |
+| 1 | Até 50.000,00 | R$ 545,84 | R$ 109,17 |
+| 2 | De 50.000,01 até 200.000,00 | R$ 1.091,68 | R$ 218,34 |
+| 3 | De 200.000,01 até 500.000,00 | R$ 1.637,53 | R$ 327,51 |
+| 4 | De 500.000,01 até 1.000.000,00 | R$ 2.183,34 | R$ 436,67 |
+| 5 | De 1.000.000,01 até 2.000.000,00 | R$ 2.729,20 | R$ 545,84 |
+| 6 | De 2.000.000,01 até 10.000.000,00 | R$ 3.275,02 | R$ 655,00 |
+| 7 | Acima 10.000.000,00 | R$ 4.366,68 | R$ 873,34 |
 
 b) quatro parcelas com valores iguais e vencimentos em 28 de fevereiro, 31 de março, 30 de abril e 31 de maio de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>FAIXA CAPITAL SOCIAL</p><p>(R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>4 PARCELAS IGUAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>      <td rowspan="1" colspan="1"><p>R$ 136,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De 50.000,01 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.091,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 272,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>De 200.000,01 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.637,53</p></td>      <td rowspan="1" colspan="1"><p>R$ 409,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>De 500.000,01 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.183,34</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>De 1.000.000,01 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.729,20</p></td>      <td rowspan="1" colspan="1"><p>R$ 682,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>De 2.000.000,01 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.275,02</p></td>      <td rowspan="1" colspan="1"><p>R$ 818,76</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Acima 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.366,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.091,67</p></td>     </tr>    </tbody>   </table>
+| FAIXA | FAIXA CAPITAL SOCIAL<br>(R$) | VALOR<br>ANUAL (R$) | 4 PARCELAS IGUAIS |
+| --- | --- | --- | --- |
+| 1 | Até 50.000,00 | R$ 545,84 | R$ 136,46 |
+| 2 | De 50.000,01 até 200.000,00 | R$ 1.091,68 | R$ 272,92 |
+| 3 | De 200.000,01 até 500.000,00 | R$ 1.637,53 | R$ 409,38 |
+| 4 | De 500.000,01 até 1.000.000,00 | R$ 2.183,34 | R$ 545,84 |
+| 5 | De 1.000.000,01 até 2.000.000,00 | R$ 2.729,20 | R$ 682,30 |
+| 6 | De 2.000.000,01 até 10.000.000,00 | R$ 3.275,02 | R$ 818,76 |
+| 7 | Acima 10.000.000,00 | R$ 4.366,68 | R$ 1.091,67 |
 
 c) três parcelas com valores iguais e vencimentos em 31 de março, 30 de abril e 31 de maio de 2021:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>FAIXA CAPITAL SOCIAL</p><p>(R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p><p>ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>3 PARCELAS IGUAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>      <td rowspan="1" colspan="1"><p>R$ 181,95</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De 50.000,01 até 200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.091,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 363,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>De 200.000,01 até 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.637,53</p></td>      <td rowspan="1" colspan="1"><p>R$ 545,84</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>De 500.000,01 até 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.183,34</p></td>      <td rowspan="1" colspan="1"><p>R$ 727,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>De 1.000.000,01 até 2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.729,20</p></td>      <td rowspan="1" colspan="1"><p>R$ 909,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>De 2.000.000,01 até 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.275,02</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.091,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Acima 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.366,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.455,56</p></td>     </tr>    </tbody>   </table>
+| FAIXA | FAIXA CAPITAL SOCIAL<br>(R$) | VALOR<br>ANUAL (R$) | 3 PARCELAS IGUAIS |
+| --- | --- | --- | --- |
+| 1 | Até 50.000,00 | R$ 545,84 | R$ 181,95 |
+| 2 | De 50.000,01 até 200.000,00 | R$ 1.091,68 | R$ 363,89 |
+| 3 | De 200.000,01 até 500.000,00 | R$ 1.637,53 | R$ 545,84 |
+| 4 | De 500.000,01 até 1.000.000,00 | R$ 2.183,34 | R$ 727,78 |
+| 5 | De 1.000.000,01 até 2.000.000,00 | R$ 2.729,20 | R$ 909,73 |
+| 6 | De 2.000.000,01 até 10.000.000,00 | R$ 3.275,02 | R$ 1.091,67 |
+| 7 | Acima 10.000.000,00 | R$ 4.366,68 | R$ 1.455,56 |
 
 **Art. 9º** As formas de pagamento da anuidade de pessoa jurídica serão as mesmas estabelecidas para pessoa física, no que tange aos encargos e mora por atraso.
 
@@ -187,13 +243,34 @@ II - se a elevação ocorrer no exercício vigente, o valor da anuidade na nova 
 
 Tabela A - Tabela de valor de contrato aplicado à ART de obra ou serviço
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>TABELA A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>OBRA OU SERVIÇO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>CONTRATO (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 8.000,00</p></td>      <td rowspan="1" colspan="1"><p>88,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De 8.000,01 até 15.000,00</p></td>      <td rowspan="1" colspan="1"><p>155,38</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Acima de 15.000,00</p></td>      <td rowspan="1" colspan="1"><p>233,94</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TABELA A</td></tr>
+<tr><td colspan="3">OBRA OU SERVIÇO</td></tr>
+<tr><td>FAIXA</td><td>CONTRATO (R$)</td><td>VALOR (R$)</td></tr>
+<tr><td>1</td><td>Até 8.000,00</td><td>88,78</td></tr>
+<tr><td>2</td><td>De 8.000,01 até 15.000,00</td><td>155,38</td></tr>
+<tr><td>3</td><td>Acima de 15.000,00</td><td>233,94</td></tr>
+</table>
 
 Tabela B - Tabela de valor de contrato aplicado à ART de obra ou serviço de rotina
 
 (ART múltipla)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>TABELA B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>OBRA OU SERVIÇO DE ROTINA</p></td>      <td rowspan="1" colspan="1"><p>VALOR ÍTEM DA ART</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FAIXA</p></td>      <td rowspan="1" colspan="1"><p>CONTRATO (R$)</p></td>      <td rowspan="1" colspan="1"><p>(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até 200,00</p></td>      <td rowspan="1" colspan="1"><p>1,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De 200,01 até 300,00</p></td>      <td rowspan="1" colspan="1"><p>3,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>De 300,01 até 500,00</p></td>      <td rowspan="1" colspan="1"><p>5,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>De 500,01 até 1.000,00</p></td>      <td rowspan="1" colspan="1"><p>8,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>De 1.000,01 até 2.000,00</p></td>      <td rowspan="1" colspan="1"><p>14,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>De 2.000,01 até 3.000,00</p></td>      <td rowspan="1" colspan="1"><p>21,06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>De 3.000,01 até 4.000,00</p></td>      <td rowspan="1" colspan="1"><p>28,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Acima de 4.000,00</p></td>      <td rowspan="1" colspan="1"><p>Tabela A</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TABELA B</td></tr>
+<tr><td colspan="2">OBRA OU SERVIÇO DE ROTINA</td><td>VALOR ÍTEM DA ART</td></tr>
+<tr><td>FAIXA</td><td>CONTRATO (R$)</td><td>(R$)</td></tr>
+<tr><td>1</td><td>Até 200,00</td><td>1,72</td></tr>
+<tr><td>2</td><td>De 200,01 até 300,00</td><td>3,50</td></tr>
+<tr><td>3</td><td>De 300,01 até 500,00</td><td>5,22</td></tr>
+<tr><td>4</td><td>De 500,01 até 1.000,00</td><td>8,74</td></tr>
+<tr><td>5</td><td>De 1.000,01 até 2.000,00</td><td>14,05</td></tr>
+<tr><td>6</td><td>De 2.000,01 até 3.000,00</td><td>21,06</td></tr>
+<tr><td>7</td><td>De 3.000,01 até 4.000,00</td><td>28,25</td></tr>
+<tr><td>8</td><td>Acima de 4.000,00</td><td>Tabela A</td></tr>
+</table>
 
 **§ 1º** O valor da ART referente à execução de obra incidirá sobre o valor do custo da obra, baseado no cálculo do valor mínimo do metro quadrado da construção civil publicado pelo Sinduscon-Rio.
 
@@ -365,7 +442,32 @@ XLIII - Laudo, avaliação, vistoria de equipamentos elétricos, mecânicos e eq
 
 **Art. 25º** Os valores de serviços serão cobradas pelo Crea-RJ, conforme tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TABELA DE SERVIÇOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO</p></td>      <td rowspan="1" colspan="1"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="2"><p>Pessoa Jurídica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Registro principal (matriz) ou registro secundário (filial, sucursal etc.)</p></td>      <td rowspan="1" colspan="1"><p>265,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Visto de registro</p></td>      <td rowspan="1" colspan="1"><p>132,57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Interrupção de registro, cancelamento de registro a pedido</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Emissão de certidão de registro e quitação de pessoa jurídica</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>Emissão de certidão de quaisquer outros documentos e anotações</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F</p></td>      <td rowspan="1" colspan="1"><p>Requerimento de registro de obra intelectual</p></td>      <td rowspan="1" colspan="1"><p>332,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="2"><p>Pessoa Física</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>Registro profissional</p></td>      <td rowspan="1" colspan="1"><p>86,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>Visto de registro</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>Expedição de carteira de identidade profissional</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>Expedição de 2ª via ou substituição de carteira de identidade profissional</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>Emissão de certidão de registro ou quitação de pessoa física</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F</p></td>      <td rowspan="1" colspan="1"><p>Emissão de certidão até 20 ARTs</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>G</p></td>      <td rowspan="1" colspan="1"><p>Emissão de certidão acima de 20 ARTs</p></td>      <td rowspan="1" colspan="1"><p>110,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>H</p></td>      <td rowspan="1" colspan="1"><p>Emissão de CAT sem registro de atestado até 20 ARTs</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Emissão de CAT sem registro de atestado acima de 20 ARTs</p></td>      <td rowspan="1" colspan="1"><p>110,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>J</p></td>      <td rowspan="1" colspan="1"><p>Emissão de CAT com registro de atestado</p></td>      <td rowspan="1" colspan="1"><p>89,67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>K</p></td>      <td rowspan="1" colspan="1"><p>Emissão de certidão de quaisquer outros documentos e anotações</p></td>      <td rowspan="1" colspan="1"><p>54,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>L</p></td>      <td rowspan="1" colspan="1"><p>Análise de requerimento de regularização de obra ou serviço ou incorporação de atividade concluída no país ou no exterior ao acervo técnico por contrato.</p></td>      <td rowspan="1" colspan="1"><p>332,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M</p></td>      <td rowspan="1" colspan="1"><p>Requerimento de registro de obra intelectual</p></td>      <td rowspan="1" colspan="1"><p>332,18</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td></td><td>TABELA DE SERVIÇOS</td><td></td></tr>
+<tr><td>ITEM</td><td>SERVIÇO</td><td>R$</td></tr>
+<tr><td>I</td><td colspan="2">Pessoa Jurídica</td></tr>
+<tr><td>A</td><td>Registro principal (matriz) ou registro secundário (filial, sucursal etc.)</td><td>265,92</td></tr>
+<tr><td>B</td><td>Visto de registro</td><td>132,57</td></tr>
+<tr><td>C</td><td>Interrupção de registro, cancelamento de registro a pedido</td><td>54,60</td></tr>
+<tr><td>D</td><td>Emissão de certidão de registro e quitação de pessoa jurídica</td><td>54,60</td></tr>
+<tr><td>E</td><td>Emissão de certidão de quaisquer outros documentos e anotações</td><td>54,60</td></tr>
+<tr><td>F</td><td>Requerimento de registro de obra intelectual</td><td>332,18</td></tr>
+<tr><td>II</td><td colspan="2">Pessoa Física</td></tr>
+<tr><td>A</td><td>Registro profissional</td><td>86,55</td></tr>
+<tr><td>B</td><td>Visto de registro</td><td>54,60</td></tr>
+<tr><td>C</td><td>Expedição de carteira de identidade profissional</td><td>54,60</td></tr>
+<tr><td>D</td><td>Expedição de 2ª via ou substituição de carteira de identidade profissional</td><td>54,60</td></tr>
+<tr><td>E</td><td>Emissão de certidão de registro ou quitação de pessoa física</td><td>54,60</td></tr>
+<tr><td>F</td><td>Emissão de certidão até 20 ARTs</td><td>54,60</td></tr>
+<tr><td>G</td><td>Emissão de certidão acima de 20 ARTs</td><td>110,73</td></tr>
+<tr><td>H</td><td>Emissão de CAT sem registro de atestado até 20 ARTs</td><td>54,60</td></tr>
+<tr><td>I</td><td>Emissão de CAT sem registro de atestado acima de 20 ARTs</td><td>110,73</td></tr>
+<tr><td>J</td><td>Emissão de CAT com registro de atestado</td><td>89,67</td></tr>
+<tr><td>K</td><td>Emissão de certidão de quaisquer outros documentos e anotações</td><td>54,60</td></tr>
+<tr><td>L</td><td>Análise de requerimento de regularização de obra ou serviço ou incorporação de atividade concluída no país ou no exterior ao acervo técnico por contrato.</td><td>332,18</td></tr>
+<tr><td>M</td><td>Requerimento de registro de obra intelectual</td><td>332,18</td></tr>
+</table>
 
 **§ 1º** O profissional e pessoa jurídica gozarão de isenção das taxas de serviços disponibilizados pelo Crea-RJ por meio eletrônico.
 
@@ -405,7 +507,16 @@ IV - caso a pessoa jurídica esteja quite com a anuidade do exercício anterior,
 
 **Art. 31.** Os valores das multas estipuladas nas alíneas "a", "b", "c", "d" e "e" do art. 73 da Lei nº 5.194, de 1966, e no art. 3º da Lei nº 6.496, de 1977, serão cobrados conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>MULTA POR EXERCÍCIO ILEGAL DA PROFISSÃO</p><p>ART. 73 DA LEI Nº 5.194/1966</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALÍNEA</p></td>      <td rowspan="1" colspan="2"><p>REFERÊNCIA</p></td>      <td rowspan="1" colspan="2"><p>R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>0,10</p></td>      <td rowspan="1" colspan="1"><p>0,30</p></td>      <td rowspan="1" colspan="1"><p>234,63</p></td>      <td rowspan="1" colspan="1"><p>703,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>0,30</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>      <td rowspan="1" colspan="1"><p>703,90</p></td>      <td rowspan="1" colspan="1"><p>1.407,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1.173,17</p></td>      <td rowspan="1" colspan="1"><p>2.346,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>      <td rowspan="1" colspan="1"><p>1,00</p></td>      <td rowspan="1" colspan="1"><p>1.173,17</p></td>      <td rowspan="1" colspan="1"><p>2.346,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E</p></td>      <td rowspan="1" colspan="1"><p>0,50</p></td>      <td rowspan="1" colspan="1"><p>3,00</p></td>      <td rowspan="1" colspan="1"><p>1.173,17</p></td>      <td rowspan="1" colspan="1"><p>7.039,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">MULTA POR EXERCÍCIO ILEGAL DA PROFISSÃO<br>ART. 73 DA LEI Nº 5.194/1966</td></tr>
+<tr><td>ALÍNEA</td><td colspan="2">REFERÊNCIA</td><td colspan="2">R$</td></tr>
+<tr><td>A</td><td>0,10</td><td>0,30</td><td>234,63</td><td>703,90</td></tr>
+<tr><td>B</td><td>0,30</td><td>0,60</td><td>703,90</td><td>1.407,80</td></tr>
+<tr><td>C</td><td>0,50</td><td>1,00</td><td>1.173,17</td><td>2.346,33</td></tr>
+<tr><td>D</td><td>0,50</td><td>1,00</td><td>1.173,17</td><td>2.346,33</td></tr>
+<tr><td>E</td><td>0,50</td><td>3,00</td><td>1.173,17</td><td>7.039,00</td></tr>
+</table>
 
 **§ 1º** As multas referidas neste artigo serão aplicadas em dobro nos casos de reincidência e de nova reincidência.
 
@@ -421,7 +532,13 @@ IV - caso a pessoa jurídica esteja quite com a anuidade do exercício anterior,
 
 **Art. 33.** Com relação aos parcelamentos de débitos vencidos de anuidades, tanto de pessoas físicas quanto jurídicas, as regras são as contidas no quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE EXERCÍCIOS A PARCELAR</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE PARCELAS POR EXERCÍCIO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE MÁXIMA DE PARCELAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| QUANTIDADE DE EXERCÍCIOS A PARCELAR | QUANTIDADE DE PARCELAS POR EXERCÍCIO | QUANTIDADE MÁXIMA DE PARCELAS |
+| --- | --- | --- |
+| 1 | 5 | 5 |
+| 2 | 3 | 6 |
+| 3 | 2 | 6 |
+| 4 | 2 | 8 |
+| 5 | 2 | 10 |
 
 **Art. 34.** Com relação aos de débitos vencidos de autos de infração, tanto de profissionais como de pessoas jurídicas ou de leigos, aplicar-se-á a atualização monetária sobre o valor originário, com base na variação do INPC/IBGE, bem como 1% (um por cento) de juros de mora, ao mês, também sobre o valor originário. Deverão, ainda, serem somados os encargos de dívida ativa amigável ou judicial, de 10%(dez por cento) ou 20%(vinte por cento), respectivamente.
 

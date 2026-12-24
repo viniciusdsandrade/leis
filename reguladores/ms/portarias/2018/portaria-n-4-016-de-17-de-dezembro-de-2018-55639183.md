@@ -31,11 +31,15 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 Unidade de Tratamento Intensivo - UTI Tipo II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS 26.03 - UTI PEDIÁTRICA TIPO II - NOVOS -</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>RN</p></td><td><p>NATAL</p></td><td><p>HUOL - Hospital Universitário Onofre Lopes - Universidade Federal do Rio Grande do Norte - Natal/RN</p></td><td><p>2653982</p></td><td><p>14.907</p></td><td><p>Municipal</p></td><td><p>5</p></td><td><p>698.931,20</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | Proposta SAIPS | GESTÃO | LEITOS 26.03 - UTI PEDIÁTRICA TIPO II - NOVOS - | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | NATAL | HUOL - Hospital Universitário Onofre Lopes - Universidade Federal do Rio Grande do Norte - Natal/RN | 2653982 | 14.907 | Municipal | 5 | 698.931,20 |
 
 Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS 28.03 - Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>RN</p></td><td><p>NATAL</p></td><td><p>Maternidade Escola Januario Cicco - Universidade Federal do Rio Grande do Norte - Natal/RN</p></td><td><p>2409208</p></td><td><p>13.562</p></td><td><p>Municipal</p></td><td><p>10</p></td><td><p>492.750,00</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | Proposta SAIPS | GESTÃO | LEITOS 28.03 - Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | NATAL | Maternidade Escola Januario Cicco - Universidade Federal do Rio Grande do Norte - Natal/RN | 2409208 | 13.562 | Municipal | 10 | 492.750,00 |
 
 **Art. 2º** Determinar que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título IV, terão suspensos os efeitos de seu cadastramento.
 

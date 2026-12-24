@@ -23,11 +23,19 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV - SP nº</p></td></tr><tr><td><p>1115 - SP</p></td><td><p>André Lucas Silva Masculi</p></td><td><p>48.013</p></td></tr><tr><td><p>1116 - SP</p></td><td><p>Guilherme Rosseto de Freitas</p></td><td><p>45.954</p></td></tr></table>
+| Número | Médico Veterinário | CRMV - SP nº |
+| --- | --- | --- |
+| 1115 - SP | André Lucas Silva Masculi | 48.013 |
+| 1116 - SP | Guilherme Rosseto de Freitas | 45.954 |
 
 EQUÍDEOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV - SP nº</p></td></tr><tr><td><p>684 - SP</p></td><td><p>Victória Bertinato Ribaldo</p></td><td><p>28.924</p></td></tr><tr><td><p>1117 - SP</p></td><td><p>Camila Gabriela Pereira Gonçalves</p></td><td><p>22.488</p></td></tr><tr><td><p>1118 - SP</p></td><td><p>Isabel Rodrigues da Cruz</p></td><td><p>45.520</p></td></tr><tr><td><p>1119 - SP</p></td><td><p>Rafael Gonçalves Fernandes</p></td><td><p>42.322</p></td></tr></table>
+| Número | Médico Veterinário | CRMV - SP nº |
+| --- | --- | --- |
+| 684 - SP | Victória Bertinato Ribaldo | 28.924 |
+| 1117 - SP | Camila Gabriela Pereira Gonçalves | 22.488 |
+| 1118 - SP | Isabel Rodrigues da Cruz | 45.520 |
+| 1119 - SP | Rafael Gonçalves Fernandes | 42.322 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2021 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

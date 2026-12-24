@@ -53,4 +53,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>AL</p></td><td><p>270010</p></td><td><p>ÁGUA BRANCA</p></td><td><p>CAPS I Joyce de Mille</p></td><td><p>3798593</p></td><td><p>MUNICIPAL</p></td><td><p>81.04 - IAE - PI</p></td><td><p>57.742,20</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AL | 270010 | ÁGUA BRANCA | CAPS I Joyce de Mille | 3798593 | MUNICIPAL | 81.04 - IAE - PI | 57.742,20 |

@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.146370/2023-18</p></td>      <td rowspan="1" colspan="1"><p>XXX.767.502-XX</p></td>      <td rowspan="1" colspan="1"><p>ANA VERA BATISTA PORTELA</p></td>      <td rowspan="1" colspan="1"><p>3105850</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>CONTAGEM</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.146370/2023-18 | XXX.767.502-XX | ANA VERA BATISTA PORTELA | 3105850 | MG | CONTAGEM | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.146370/2023-18</p></td>      <td rowspan="1" colspan="1"><p>XXX.767.502-XX</p></td>      <td rowspan="1" colspan="1"><p>ANA VERA BATISTA PORTELA</p></td>      <td rowspan="1" colspan="1"><p>1205637</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>MARECHAL THAUMATURGO</p></td>      <td rowspan="1" colspan="1"><p>16/10/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.146370/2023-18 | XXX.767.502-XX | ANA VERA BATISTA PORTELA | 1205637 | AC | MARECHAL THAUMATURGO | 16/10/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

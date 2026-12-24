@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60640/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60640/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60640"
-sha256_texto: "521f955004767ee13560d21222796019d95812192031af6015c68f5205c94328"
+sha256_texto: "36ba8b0f371c74cd5b44a2c30e0aed4eceb0c66738830faa0d365a0b98ee9127"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 15, de 28 de janeiro de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro de Pessoas Físicas (CPF) abaixo identificada, com efeitos ex tunc, a partir da data de inscrição mencionada, tendo em vista a constatação de fraude na inscrição ou mesmo hipótese de inexistência da pessoa física, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CONTRIBUINTE</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>DATA  				DE INSCRIÇÃO</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>AYRTON  				PRECOMA NETTO</p>  			</td>  			<td>  				<p>028.220.037-18</p>  			</td>  			<td>  				<p>10/06/2005</p>  			</td>  			<td>  				<p>10980.001357/2007-57</p>  			</td>  		</tr>  	</table>
+| CONTRIBUINTE | CPF | DATA DE INSCRIÇÃO | PROCESSO |
+| --- | --- | --- | --- |
+| AYRTON PRECOMA NETTO | 028.220.037-18 | 10/06/2005 | 10980.001357/2007-57 |
 
 ARTHUR CEZAR ROCHA CAZELLA

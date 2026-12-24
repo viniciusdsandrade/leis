@@ -21,14 +21,44 @@ PORTARIA ME Nº 5.623, DE 22 DE JUNHO DE 2022 (\*)
 
 **Art. 3º** A cada indicador econômico-financeiro estabelecido no art. 2º, será atribuída uma letra (A, B ou C) que representará a classificação parcial do ente naquele indicador, conforme o enquadramento apresentado nas faixas de valores da tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Faixas de Valor</p></td>      <td rowspan="1" colspan="1"><p>Classificação Parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endividamento</p></td>      <td rowspan="1" colspan="1"><p>DC</p></td>      <td rowspan="1" colspan="1"><p>DC &lt; 60%</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>60% ≤ DC &lt; 100%</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DC ≥ 100%</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poupança Corrente</p></td>      <td rowspan="1" colspan="1"><p>PC</p></td>      <td rowspan="1" colspan="1"><p>PC &lt; 85%</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>85% ≤ PC &lt; 95%</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PC ≥ 95%</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liquidez</p></td>      <td rowspan="1" colspan="1"><p>IL</p></td>      <td rowspan="1" colspan="1"><p>IL &lt; 1</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>IL ≥ 1</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>    </tbody>   </table>
+| Indicador | Sigla | Faixas de Valor | Classificação Parcial |
+| --- | --- | --- | --- |
+| Endividamento | DC | DC &lt; 60% | A |
+|  |  | 60% ≤ DC &lt; 100% | B |
+|  |  | DC ≥ 100% | C |
+| Poupança Corrente | PC | PC &lt; 85% | A |
+|  |  | 85% ≤ PC &lt; 95% | B |
+|  |  | PC ≥ 95% | C |
+| Liquidez | IL | IL &lt; 1 | A |
+|  |  | IL ≥ 1 | C |
 
 **Art. 4º** A classificação final da capacidade de pagamento do ente será determinada a partir da combinação das classificações parciais dos três indicadores feita nos termos do disposto no art. 3º, conforme a tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>CLASSIFICAÇÃO PARCIAL DO INDICADOR</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO FINAL DA CAPACIDADE DE PAGAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ENDIVIDAMENTO</p></td>      <td rowspan="1" colspan="1"><p>POUPANÇA CORRENTE</p></td>      <td rowspan="1" colspan="1"><p>LIQUIDEZ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>D</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Demais combinações de classificações parciais</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">CLASSIFICAÇÃO PARCIAL DO INDICADOR</td><td>CLASSIFICAÇÃO FINAL DA CAPACIDADE DE PAGAMENTO</td></tr>
+<tr><td>ENDIVIDAMENTO</td><td>POUPANÇA CORRENTE</td><td>LIQUIDEZ</td><td></td></tr>
+<tr><td>A</td><td>A</td><td>A</td><td>A</td></tr>
+<tr><td>B</td><td>A</td><td>A</td><td>B</td></tr>
+<tr><td>C</td><td>A</td><td>A</td><td></td></tr>
+<tr><td>A</td><td>B</td><td>A</td><td></td></tr>
+<tr><td>B</td><td>B</td><td>A</td><td></td></tr>
+<tr><td>C</td><td>B</td><td>A</td><td></td></tr>
+<tr><td>C</td><td>C</td><td>C</td><td>D</td></tr>
+<tr><td colspan="3">Demais combinações de classificações parciais</td><td>C</td></tr>
+</table>
 
 **Art. 21.** Para as análises de capacidade de pagamento realizadas até 31 de dezembro de 2022 a tabela de classificação parcial dos indicadores que consta do art. 3º será substituída pela seguinte tabela:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Indicador</p></td>      <td rowspan="1" colspan="1"><p>Sigla</p></td>      <td rowspan="1" colspan="1"><p>Faixas de Valor</p></td>      <td rowspan="1" colspan="1"><p>Classificação Parcial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endividamento</p></td>      <td rowspan="1" colspan="1"><p>DC</p></td>      <td rowspan="1" colspan="1"><p>DC &lt; 60%</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>60% ≤ DC &lt; 150%</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DC ≥ 150%</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Poupança Corrente</p></td>      <td rowspan="1" colspan="1"><p>PC</p></td>      <td rowspan="1" colspan="1"><p>PC &lt; 90%</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>90% ≤ PC &lt; 95%</p></td>      <td rowspan="1" colspan="1"><p>B</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PC ≥ 95%</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Liquidez</p></td>      <td rowspan="1" colspan="1"><p>IL</p></td>      <td rowspan="1" colspan="1"><p>IL &lt; 1</p></td>      <td rowspan="1" colspan="1"><p>A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>IL ≥ 1</p></td>      <td rowspan="1" colspan="1"><p>C</p></td>     </tr>    </tbody>   </table>
+| Indicador | Sigla | Faixas de Valor | Classificação Parcial |
+| --- | --- | --- | --- |
+| Endividamento | DC | DC &lt; 60% | A |
+|  |  | 60% ≤ DC &lt; 150% | B |
+|  |  | DC ≥ 150% | C |
+| Poupança Corrente | PC | PC &lt; 90% | A |
+|  |  | 90% ≤ PC &lt; 95% | B |
+|  |  | PC ≥ 95% | C |
+| Liquidez | IL | IL &lt; 1 | A |
+|  |  | IL ≥ 1 | C |
 
 Republicada em parte por ter saído no DOU de 24-6-2022, Seção 1, páginas 33 a 35, com incorreção.

@@ -27,7 +27,9 @@ CONSIDERANDO esgotado o prazo estabelecido pelo art. 24, § 1º da Resolução n
 
 **Art. 1º** Suspender, por 90 dias, com base no art. 25, inciso II, do Decreto nº 6.008/2006.; disciplinado pelo § 4º do art. 27 da Resolução SUFRAMA nº 71, de 6 de maio de 2016, os incentivos fiscais concedidos às linhas dos produtos de informática, abaixo listados, da empresa TCT MOBILE - TELEFONE LTDA., beneficiária do incentivo previsto no art. 2° da Lei n° 8.387, de 30 de dezembro de 1991, onde não ocorreu a implementação Programa de Participação dos Trabalhadores nos Lucros ou Resultados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DO PRODUTO /</p><p>CÓDIGO SUFRAMA /NCM</p></td>      <td rowspan="1" colspan="1"><p>DOCUMENTO APROBATÓRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone celular digital combinado ou não com outras tecnologias/0089/8517.12.31</p></td>      <td rowspan="1" colspan="1"><p>Portaria Interministerial ME/MCTI nº 12.357, de 18 de outubro de 2021</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO DO PRODUTO /<br>CÓDIGO SUFRAMA /NCM | DOCUMENTO APROBATÓRIO |
+| --- | --- |
+| Telefone celular digital combinado ou não com outras tecnologias/0089/8517.12.31 | Portaria Interministerial ME/MCTI nº 12.357, de 18 de outubro de 2021 |
 
 **Art. 2º** A suspensão vigorará até que sejam adimplidas as obrigações, hipótese em que se dará a reabilitação, ou, caso contrário, expire-se o prazo estabelecido, quando serão cancelados os benefícios por meio de Resolução do Conselho de Administração da SUFRAMA - CAS, com ressarcimento previsto em legislação, relativo aos tributos do período de inadimplemento.
 

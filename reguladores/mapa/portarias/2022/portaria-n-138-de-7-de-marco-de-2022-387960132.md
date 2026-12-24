@@ -27,4 +27,10 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MIRIAN DENISE SCHALEMBERG</p></td>      <td rowspan="1" colspan="1"><p>15089</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RAFAEL AZAMBUJA SÁ</p></td>      <td rowspan="1" colspan="1"><p>20021</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NATÁLIA SZCZEPANIAK</p></td>      <td rowspan="1" colspan="1"><p>20178</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCIANO IGNÁCIO CHAVES</p></td>      <td rowspan="1" colspan="1"><p>19022</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCIO WALTRICK FLORES</p></td>      <td rowspan="1" colspan="1"><p>17795</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| MIRIAN DENISE SCHALEMBERG | 15089 | RS |
+| RAFAEL AZAMBUJA SÁ | 20021 | RS |
+| NATÁLIA SZCZEPANIAK | 20178 | RS |
+| LUCIANO IGNÁCIO CHAVES | 19022 | RS |
+| MARCIO WALTRICK FLORES | 17795 | RS |

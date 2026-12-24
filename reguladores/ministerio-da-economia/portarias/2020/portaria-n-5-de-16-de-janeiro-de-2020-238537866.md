@@ -25,7 +25,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 "II - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 27, de 30 de dezembro de 2019, publicada no D.O.U. de 09 de janeiro de 2020, retificada no D.O.U. de 13 de janeiro de 2020:
 
-<table><tr></tr><tr><td><p>CÓDIGO NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA DO II</p></td><td><p>QUANTIDADE</p></td><td><p>VIGÊNCIA</p></td></tr><tr><td><p>2833.11.10</p></td><td><p>Anidro</p></td><td><p>2%</p></td><td><p>910.000 toneladas</p></td><td><p>31/01/2020 a 30/01/2021</p></td></tr><tr><td></td><td><p>Ex 001 - Para fabricação de detergentes em pó por secagem em torre spray e por dry mix</p></td><td></td><td></td><td></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 2833.11.10 | Anidro | 2% | 910.000 toneladas | 31/01/2020 a 30/01/2021 |
+|  | Ex 001 - Para fabricação de detergentes em pó por secagem em torre spray e por dry mix |  |  |  |
 
 ................................................
 

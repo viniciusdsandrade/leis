@@ -27,24 +27,87 @@ AMARO LUIZ DE OLIVEIRA GOMES
 
 ## ANEXO I
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>20.944.074</p></td></tr></table>
+| ANEXO I | Outras Alterações Orçamentárias |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 20.944.074 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 20.944.074 |
+| 6.2.1.0.00.00 - Tesouro | 20.944.074 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 20.944.074 |
+| TOTAL GERAL | 20.944.074 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
 
-<table><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>20.944.074</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>20.944.074</p></td></tr></table>
+| TOTAL DE RECEITAS DE CAPITAL | 20.944.074 |
+| --- | --- |
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 20.944.074 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 20.944.074 |
+| 6.2.1.0.00.00 - Tesouro | 20.944.074 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 20.944.074 |
+| TOTAL GERAL | 20.944.074 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>20.944.074</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td></td></tr><tr><td><p>UNIDADE: 24214 - Empresa Brasileira de Correios e Telégrafos - ECT</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>20.944.074</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 20.944.074 |
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |
+| UNIDADE: 24214 - Empresa Brasileira de Correios e Telégrafos - ECT |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 20.944.074 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 20.944.074 |
+| 6.2.1.0.00.00 - Tesouro | 20.944.074 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 20.944.074 |
+| TOTAL GERAL | 20.944.074 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>20.944.074</p><p></p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 20.944.074 |
 
 ## ANEXO II
 
-<table><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>20.944.074</p></td></tr></table>
+| ANEXO II | Outras Alterações Orçamentárias |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 20.944.074 |
+| 6.1.0.0.00.00 - Recursos Próprios | 20.944.074 |
+| 6.1.1.0.00.00 - Geração Própria | 20.944.074 |
+| TOTAL GERAL | 20.944.074 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>20.944.074</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 20.944.074 |
+| --- | --- |
 
-<table><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>20.944.074</p></td></tr></table>
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| --- | --- |
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 20.944.074 |
+| 6.1.0.0.00.00 - Recursos Próprios | 20.944.074 |
+| 6.1.1.0.00.00 - Geração Própria | 20.944.074 |
+| TOTAL GERAL | 20.944.074 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações</p></td><td></td></tr><tr><td><p>UNIDADE: 24214 - Empresa Brasileira de Correios e Telégrafos - ECT</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>20.944.074</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>20.944.074</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 20.944.074 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 24000 - Ministério da Ciência, Tecnologia, Inovações e Comunicações |  |
+| UNIDADE: 24214 - Empresa Brasileira de Correios e Telégrafos - ECT |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 20.944.074 |
+| 6.1.0.0.00.00 - Recursos Próprios | 20.944.074 |
+| 6.1.1.0.00.00 - Geração Própria | 20.944.074 |
+| TOTAL GERAL | 20.944.074 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>20.944.074</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 20.944.074 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |

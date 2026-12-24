@@ -31,4 +31,353 @@ SIDRACK DE OLIVEIRA CORREIA NETO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p><strong>SEQ.</strong></p></td><td><p><strong>ENDEREÇO</strong></p></td><td><p><strong>TAXA OCUPAÇÃO</strong></p></td></tr><tr><td><p>1</p></td><td><p>AOS 1, BL B, AP 505</p></td><td><p>294,00</p></td></tr><tr><td><p>2</p></td><td><p>AOS 1, BL G, AP 608 e 615</p></td><td><p>278,00</p></td></tr><tr><td><p>3</p></td><td><p>QND 32 e 34 QNJ 52</p></td><td><p>157,00</p></td></tr><tr><td><p>4</p></td><td><p>SHCE/S 1103, BL B, AP 302</p></td><td><p>174,00</p></td></tr><tr><td><p>5</p></td><td><p>SHCE/S 1105, BL F, AP 203</p></td><td><p>181,00</p></td></tr><tr><td><p>6</p></td><td><p>SHCE/S 1105, BL G, AP 106</p></td><td><p>187,00</p></td></tr><tr><td><p>7</p></td><td><p>SHCE/S 1105, BL. D, AP. 102</p></td><td><p>181,00</p></td></tr><tr><td><p>8</p></td><td><p>SHCE/S 1109, BL A e F</p></td><td><p>181,00</p></td></tr><tr><td><p>9</p></td><td><p>SHCE/S 1109, BL D, AP 306</p></td><td><p>187,00</p></td></tr><tr><td><p>10</p></td><td><p>SHCE/S 1109, BL H, AP 302</p></td><td><p>181,00</p></td></tr><tr><td><p>11</p></td><td><p>SHCE/S 1111, BL A, AP 404</p></td><td><p>183,00</p></td></tr><tr><td><p>12</p></td><td><p>SHCE/S 1201, BL B, C e F</p></td><td><p>187,00</p></td></tr><tr><td><p>13</p></td><td><p>SHCE/S 1205, BL A, AP 201</p></td><td><p>189,00</p></td></tr><tr><td><p>14</p></td><td><p>SHCE/S 1205, BL D, AP 406</p></td><td><p>185,00</p></td></tr><tr><td><p>15</p></td><td><p>SHCE/S 1205, BL E, AP 103</p></td><td><p>181,00</p></td></tr><tr><td><p>16</p></td><td><p>SHCE/S 1205, BL E, AP 105 e 304</p></td><td><p>182,00</p></td></tr><tr><td><p>17</p></td><td><p>SHCE/S 1209, BL B, AP 301</p></td><td><p>193,00</p></td></tr><tr><td><p>18</p></td><td><p>SHCE/S 1209, BL C, AP 102</p></td><td><p>182,00</p></td></tr><tr><td><p>19</p></td><td><p>SHCE/S 1209, BL F, AP 204</p></td><td><p>190,00</p></td></tr><tr><td><p>20</p></td><td><p>SHCE/S 1209, BL G, AP 203</p></td><td><p>190,00</p></td></tr><tr><td><p>21</p></td><td><p>SHCE/S 1209, BL J, AP 403</p></td><td><p>190,00</p></td></tr><tr><td><p>22</p></td><td><p>SHCE/S 1209, BL J, AP 406</p></td><td><p>193,00</p></td></tr><tr><td><p>23</p></td><td><p>SHCE/S 1211, BL A, AP 203</p></td><td><p>188,00</p></td></tr><tr><td><p>24</p></td><td><p>SHCE/S 1305, BL B, AP 402</p></td><td><p>176,00</p></td></tr><tr><td><p>25</p></td><td><p>SHCE/S 1307, BL B, AP 401</p></td><td><p>193,00</p></td></tr><tr><td><p>26</p></td><td><p>SHCE/S 1307, BL D, AP 402</p></td><td><p>181,00</p></td></tr><tr><td><p>27</p></td><td><p>SHCE/S 1309, BL A, AP 101</p></td><td><p>190,00</p></td></tr><tr><td><p>28</p></td><td><p>SHCE/S 1309, BL A, AP 302</p></td><td><p>182,00</p></td></tr><tr><td><p>29</p></td><td><p>SHCE/S 1311, BL A, AP 303</p></td><td><p>188,00</p></td></tr><tr><td><p>30</p></td><td><p>SHCE/S 1405, BL B, AP 202</p></td><td><p>181,00</p></td></tr><tr><td><p>31</p></td><td><p>SHCE/S 1405, BL C</p></td><td><p>181,00</p></td></tr><tr><td><p>32</p></td><td><p>SHCE/S 1405, BL D, AP 104</p></td><td><p>182,00</p></td></tr><tr><td><p>33</p></td><td><p>SHCE/S 809, BL A, AP 103</p></td><td><p>180,00</p></td></tr><tr><td><p>34</p></td><td><p>SHCE/S 909, BL A, AP 201</p></td><td><p>188,00</p></td></tr><tr><td><p>35</p></td><td><p>SHCE/S 911, BL A, AP 103</p></td><td><p>176,00</p></td></tr><tr><td><p>36</p></td><td><p>SHCE/S 913, BL A, AP 305</p></td><td><p>182,00</p></td></tr><tr><td><p>37</p></td><td><p>SHCE/S 913, BL E, AP 304</p></td><td><p>182,00</p></td></tr><tr><td><p>38</p></td><td><p>SHCE/S 913, BL E, AP 401</p></td><td><p>187,00</p></td></tr><tr><td><p>39</p></td><td><p>SHCE/S 913, BL F, AP 401</p></td><td><p>180,00</p></td></tr><tr><td><p>40</p></td><td><p>SHCGN 704, BL. G, AP. 504</p></td><td><p>470,00</p></td></tr><tr><td><p>41</p></td><td><p>SHCGN 715, BL P, AP 303</p></td><td><p>280,00</p></td></tr><tr><td><p>42</p></td><td><p>SHCGN 716, BL A, AP 307 e 506</p></td><td><p>241,00</p></td></tr><tr><td><p>43</p></td><td><p>SHCGN 716, BL A, AP 511</p></td><td><p>242,00</p></td></tr><tr><td><p>44</p></td><td><p>SHIGS 712, CJ O, CASA 24</p></td><td><p>389,00</p></td></tr><tr><td><p>45</p></td><td><p>SHIGS 713, CJ Z, CASA 51</p></td><td><p>319,00</p></td></tr><tr><td><p>46</p></td><td><p>SHIS QI 13, CJ 2, CASA 8</p></td><td><p>1.331,00</p></td></tr><tr><td><p>47</p></td><td><p>SHIS QI 15, CJ 10, CASA 18</p></td><td><p>1.543,00</p></td></tr><tr><td><p>48</p></td><td><p>SHIS QI 9, CJ 11, CASA 21</p></td><td><p>1.152,00</p></td></tr><tr><td><p>49</p></td><td><p>SHIS QI 9, CJ 9, CASA 9</p></td><td><p>1.197,00</p></td></tr><tr><td><p>50</p></td><td><p>SHIS QL 09 CJ 11 LT 21</p></td><td><p>1.152,00</p></td></tr><tr><td><p>51</p></td><td><p>SHIS QL 10, CJ 9, CASA 16</p></td><td><p>1.290,00</p></td></tr><tr><td><p>52</p></td><td><p>SHIS QL 12, CJ 11, CASA 3</p></td><td><p>2.840,00</p></td></tr><tr><td><p>53</p></td><td><p>SHIS QL 12, CJ 11, CASA 5</p></td><td><p>3.153,00</p></td></tr><tr><td><p>54</p></td><td><p>SHIS QL 12, CJ 13, CASA 5</p></td><td><p>3.223,00</p></td></tr><tr><td><p>55</p></td><td><p>SHIS QL 12, CJ 15, CASA 1</p></td><td><p>2.817,00</p></td></tr><tr><td><p>56</p></td><td><p>SHIS QL 12, CJ 15, CASA 4</p></td><td><p>3.220,00</p></td></tr><tr><td><p>57</p></td><td><p>SHIS QL 13 CJ 2 LT 8</p></td><td><p>1.197,00</p></td></tr><tr><td><p>58</p></td><td><p>SHIS QL 14, CJ 10, CASA 6</p></td><td><p>1.434,00</p></td></tr><tr><td><p>59</p></td><td><p>SHIS QL 6, CJ 6, CASA 11</p></td><td><p>1.075,00</p></td></tr><tr><td><p>60</p></td><td><p>SQN 104, BL A, AP 303</p></td><td><p>459,00</p></td></tr><tr><td><p>61</p></td><td><p>SQN 104, BL B, AP 102, 307, 407 e 602</p></td><td><p>459,00</p></td></tr><tr><td><p>62</p></td><td><p>SQN 104, BL B, AP 108</p></td><td><p>464,00</p></td></tr><tr><td><p>63</p></td><td><p>SQN 104, BL C, D, E e F</p></td><td><p>462,00</p></td></tr><tr><td><p>64</p></td><td><p>SQN 104, BL E, AP 203</p></td><td><p>462,00</p></td></tr><tr><td><p>65</p></td><td><p>SQN 104, BL G, AP 304</p></td><td><p>645,00</p></td></tr><tr><td><p>66</p></td><td><p>SQN 104, BL H</p></td><td><p>462,00</p></td></tr><tr><td><p>67</p></td><td><p>SQN 104, BL I, AP 204, 507 e 607</p></td><td><p>453,00</p></td></tr><tr><td><p>68</p></td><td><p>SQN 104, BL K, AP 101, 106 e 107</p></td><td><p>453,00</p></td></tr><tr><td><p>69</p></td><td><p>SQN 105, BL A, B, D, E, F e G</p></td><td><p>462,00</p></td></tr><tr><td><p>70</p></td><td><p>SQN 105, BL G, AP 101</p></td><td><p>468,00</p></td></tr><tr><td><p>71</p></td><td><p>SQN 105, BL H e C</p></td><td><p>362,00</p></td></tr><tr><td><p>72</p></td><td><p>SQN 105, BL I e J</p></td><td><p>453,00</p></td></tr><tr><td><p>73</p></td><td><p>SQN 106, BL A, B e C</p></td><td><p>444,00</p></td></tr><tr><td><p>74</p></td><td><p>SQN 106, BL D, E, F, G e H</p></td><td><p>677,00</p></td></tr><tr><td><p>75</p></td><td><p>SQN 106, BL I, J e K</p></td><td><p>755,00</p></td></tr><tr><td><p>76</p></td><td><p>SQN 108, BL A, AP 401 e 408</p></td><td><p>547,00</p></td></tr><tr><td><p>77</p></td><td><p>SQN 108, BL A, B, C, D, E, F e G</p></td><td><p>541,00</p></td></tr><tr><td><p>78</p></td><td><p>SQN 108, BL C, AP 501</p></td><td><p>547,00</p></td></tr><tr><td><p>79</p></td><td><p>SQN 108, BL H, AP 102, 103, 203, 406 e 502</p></td><td><p>522,00</p></td></tr><tr><td><p>80</p></td><td><p>SQN 108, BL H, AP 501</p></td><td><p>547,00</p></td></tr><tr><td><p>81</p></td><td><p>SQN 108, BL H, AP 508</p></td><td><p>528,00</p></td></tr><tr><td><p>82</p></td><td><p>SQN 108, BL K, AP 201</p></td><td><p>528,00</p></td></tr><tr><td><p>83</p></td><td><p>SQN 112, BL A, B, C, E, F, G e H</p></td><td><p>543,00</p></td></tr><tr><td><p>84</p></td><td><p>SQN 112, BL D</p></td><td><p>805,00</p></td></tr><tr><td><p>85</p></td><td><p>SQN 112, BL I e J</p></td><td><p>466,00</p></td></tr><tr><td><p>86</p></td><td><p>SQN 112, BL K</p></td><td><p>471,00</p></td></tr><tr><td><p>87</p></td><td><p>SQN 115, BL C</p></td><td><p>510,00</p></td></tr><tr><td><p>88</p></td><td><p>SQN 116, BL E</p></td><td><p>361,00</p></td></tr><tr><td><p>89</p></td><td><p>SQN 202 BL A AP 604</p></td><td><p>712,00</p></td></tr><tr><td><p>90</p></td><td><p>SQN 202, BL G</p></td><td><p>616,00</p></td></tr><tr><td><p>91</p></td><td><p>SQN 206, BL C e G</p></td><td><p>543,00</p></td></tr><tr><td><p>92</p></td><td><p>SQN 209, BL D e G</p></td><td><p>537,00</p></td></tr><tr><td><p>93</p></td><td><p>SQN 216, BL E, AP 309</p></td><td><p>443,00</p></td></tr><tr><td><p>94</p></td><td><p>SQN 216, BL E, AP 501 e 601</p></td><td><p>446,00</p></td></tr><tr><td><p>95</p></td><td><p>SQN 216, BL E, AP 607, 305 e 406</p></td><td><p>445,00</p></td></tr><tr><td><p>96</p></td><td><p>SQN 304, BL A</p></td><td><p>728,00</p></td></tr><tr><td><p>97</p></td><td><p>SQN 304, BL B, AP 101, 108, 201, 401, 607 e 608</p></td><td><p>549,00</p></td></tr><tr><td><p>98</p></td><td><p>SQN 304, BL B, AP 204 e 603</p></td><td><p>538,00</p></td></tr><tr><td><p>99</p></td><td><p>SQN 304, BL C, AP 105 e 203</p></td><td><p>538,00</p></td></tr><tr><td><p>100</p></td><td><p>SQN 304, BL C, AP 202, 302 e 502</p></td><td><p>549,00</p></td></tr><tr><td><p>101</p></td><td><p>SQN 304, BL D, AP 107, 404, 412 e 606</p></td><td><p>541,00</p></td></tr><tr><td><p>102</p></td><td><p>SQN 304, BL D, AP 415, 502 e 516</p></td><td><p>551,00</p></td></tr><tr><td><p>103</p></td><td><p>SQN 304, BL E, AP 201</p></td><td><p>728,00</p></td></tr><tr><td><p>104</p></td><td><p>SQN 304, BL E, AP 206 e 303</p></td><td><p>721,00</p></td></tr><tr><td><p>105</p></td><td><p>SQN 304, BL F, AP 103, 111, 208, 311, 408 e 505</p></td><td><p>541,00</p></td></tr><tr><td><p>106</p></td><td><p>SQN 304, BL F, AP 116 e 302</p></td><td><p>551,00</p></td></tr><tr><td><p>107</p></td><td><p>SQN 304, BL G, AP 101, 107, 407 e 507</p></td><td><p>549,00</p></td></tr><tr><td><p>108</p></td><td><p>SQN 304, BL G, AP 503 e 505</p></td><td><p>538,00</p></td></tr><tr><td><p>109</p></td><td><p>SQN 304, BL H, AP 104, 204, 405, 506 e 603</p></td><td><p>538,00</p></td></tr><tr><td><p>110</p></td><td><p>SQN 304, BL H, AP 301, 307 e 502</p></td><td><p>549,00</p></td></tr><tr><td><p>111</p></td><td><p>SQN 304, BL. E, AP. 302</p></td><td><p>728,00</p></td></tr><tr><td><p>112</p></td><td><p>SQN 307, BL A, F e G</p></td><td><p>534,00</p></td></tr><tr><td><p>113</p></td><td><p>SQN 307, BL B, AP 101, 201, 301, 401, 501 e 601</p></td><td><p>541,00</p></td></tr><tr><td><p>114</p></td><td><p>SQN 307, BL B, AP 103, 104, 107, 202, 204, 302, 303, 304, 306, 402, 403, 404, 502, 503, 505, 602, 603 e 604</p></td><td><p>534,00</p></td></tr><tr><td><p>115</p></td><td><p>SQN 307, BL C, AP 308 E BL D, 108 e 201</p></td><td><p>541,00</p></td></tr><tr><td><p>116</p></td><td><p>SQN 307, BL D, AP 202, 204, 404, 502, 505, 602 e 605</p></td><td><p>534,00</p></td></tr><tr><td><p>117</p></td><td><p>SQN 307, BL E, AP 101 e 308</p></td><td><p>541,00</p></td></tr><tr><td><p>118</p></td><td><p>SQN 307, BL E, AP 102, 106, 303, 306, 307 e 606</p></td><td><p>534,00</p></td></tr><tr><td><p>119</p></td><td><p>SQN 307, BL G, AP 103, 106, 203, 205, 302, 307, 403, 404, 407, 502, 503, 603, 606 e 607</p></td><td><p>534,00</p></td></tr><tr><td><p>120</p></td><td><p>SQN 307, BL G, AP 208</p></td><td><p>541,00</p></td></tr><tr><td><p>121</p></td><td><p>SQN 307, BL G, AP 608</p></td><td><p>541,00</p></td></tr><tr><td><p>122</p></td><td><p>SQN 307, BL H, AP 101, 212 e 501</p></td><td><p>506,00</p></td></tr><tr><td><p>123</p></td><td><p>SQN 307, BL H, AP 107, 111, 305, 310, 403, 405 e 611</p></td><td><p>501,00</p></td></tr><tr><td><p>124</p></td><td><p>SQN 307, BL I, AP 106, 303, 305, 306, 405 e 603</p></td><td><p>501,00</p></td></tr><tr><td><p>125</p></td><td><p>SQN 307, BL I, AP 401</p></td><td><p>506,00</p></td></tr><tr><td><p>126</p></td><td><p>SQN 308, BL A, AP 103, 503, 603 e 604</p></td><td><p>542,00</p></td></tr><tr><td><p>127</p></td><td><p>SQN 308, BL A, AP 308, 408, 501 e 608</p></td><td><p>548,00</p></td></tr><tr><td><p>128</p></td><td><p>SQN 308, BL B, AP 104, 304, 306, 502 e 607</p></td><td><p>542,00</p></td></tr><tr><td><p>129</p></td><td><p>SQN 308, BL B, AP 308</p></td><td><p>548,00</p></td></tr><tr><td><p>130</p></td><td><p>SQN 308, BL C, AP 101</p></td><td><p>548,00</p></td></tr><tr><td><p>131</p></td><td><p>SQN 308, BL C, AP 105, 406, 502 e 506</p></td><td><p>542,00</p></td></tr><tr><td><p>132</p></td><td><p>SQN 308, BL F, AP 102, 406, 503 e 504</p></td><td><p>542,00</p></td></tr><tr><td><p>133</p></td><td><p>SQN 308, BL F, AP 308</p></td><td><p>548,00</p></td></tr><tr><td><p>134</p></td><td><p>SQN 308, BL G, AP 207</p></td><td><p>542,00</p></td></tr><tr><td><p>135</p></td><td><p>SQN 308, BL G, AP 308 e 608</p></td><td><p>548,00</p></td></tr><tr><td><p>136</p></td><td><p>SQN 308, BL H, AP 201</p></td><td><p>548,00</p></td></tr><tr><td><p>137</p></td><td><p>SQN 308, BL H, AP 206, 207, 304 e 403</p></td><td><p>542,00</p></td></tr><tr><td><p>138</p></td><td><p>SQN 308, BL I, AP 507</p></td><td><p>542,00</p></td></tr><tr><td><p>139</p></td><td><p>SQN 308, BL I, AP 601</p></td><td><p>548,00</p></td></tr><tr><td><p>140</p></td><td><p>SQN 308, BL J, AP 101 e 401</p></td><td><p>548,00</p></td></tr><tr><td><p>141</p></td><td><p>SQN 308, BL J, AP 305 e 606</p></td><td><p>542,00</p></td></tr><tr><td><p>142</p></td><td><p>SQN 308, BL K, AP 103, 304, 603, 604 e 607</p></td><td><p>542,00</p></td></tr><tr><td><p>143</p></td><td><p>SQN 308, BL K, AP 308</p></td><td><p>548,00</p></td></tr><tr><td><p>144</p></td><td><p>SQN 308, BL. E, AP. 304</p></td><td><p>542,00</p></td></tr><tr><td><p>145</p></td><td><p>SQN 310, BL. D, AP. 402</p></td><td><p>1008,00</p></td></tr><tr><td><p>146</p></td><td><p>SQN 313, BL B, AP 103 e 107</p></td><td><p>409,00</p></td></tr><tr><td><p>147</p></td><td><p>SQN 313, BL B, AP 106 e 108</p></td><td><p>395,00</p></td></tr><tr><td><p>148</p></td><td><p>SQN 313, BL B, AP 201 e 411</p></td><td><p>419,00</p></td></tr><tr><td><p>149</p></td><td><p>SQN 313, BL E, AP 102, 403 e 502</p></td><td><p>411,00</p></td></tr><tr><td><p>150</p></td><td><p>SQN 313, BL E, AP 610</p></td><td><p>413,00</p></td></tr><tr><td><p>151</p></td><td><p>SQN 314, BL I, AP 304</p></td><td><p>415,00</p></td></tr><tr><td><p>152</p></td><td><p>SQN 402, BL D, AP 207</p></td><td><p>218,00</p></td></tr><tr><td><p>153</p></td><td><p>SQN 402, BL D, AP 208</p></td><td><p>216,00</p></td></tr><tr><td><p>154</p></td><td><p>SQN 402, BL D, AP 209</p></td><td><p>240,00</p></td></tr><tr><td><p>155</p></td><td><p>SQN 402, BL D, AP 214 e 304</p></td><td><p>231,00</p></td></tr><tr><td><p>156</p></td><td><p>SQN 402, BL F AP 105, 212, 216, 311</p></td><td><p>269,00</p></td></tr><tr><td><p>157</p></td><td><p>SQN 402, BL F, AP 203, 304 e 314</p></td><td><p>267,00</p></td></tr><tr><td><p>158</p></td><td><p>SQN 402, BL H, AP 201, 301 e 303</p></td><td><p>329,00</p></td></tr><tr><td><p>159</p></td><td><p>SQN 402, BL H, AP 202</p></td><td><p>354,00</p></td></tr><tr><td><p>160</p></td><td><p>SQN 407, BL N, AP 206</p></td><td><p>341,00</p></td></tr><tr><td><p>161</p></td><td><p>SQN 408, BL B, AP 101, 102, 109 e 201</p></td><td><p>287,00</p></td></tr><tr><td><p>162</p></td><td><p>SQN 408, BL B, AP 206, 301, 304, 305, 306 e 308</p></td><td><p>300,00</p></td></tr><tr><td><p>163</p></td><td><p>SQN 408, BL C, AP 102 e 103</p></td><td><p>287,00</p></td></tr><tr><td><p>164</p></td><td><p>SQN 408, BL C, AP 205, 207 e 308</p></td><td><p>300,00</p></td></tr><tr><td><p>165</p></td><td><p>SQN 409, BL A e F</p></td><td><p>252,00</p></td></tr><tr><td><p>166</p></td><td><p>SQN 409, BL B, E, G e O</p></td><td><p>287,00</p></td></tr><tr><td><p>167</p></td><td><p>SQN 409, BL C, AP 208</p></td><td><p>314,00</p></td></tr><tr><td><p>168</p></td><td><p>SQN 409, BL K, AP 102</p></td><td><p>313,00</p></td></tr><tr><td><p>169</p></td><td><p>SQN 409, BL K, AP 107</p></td><td><p>312,00</p></td></tr><tr><td><p>170</p></td><td><p>SQN 409, BL K, AP 108</p></td><td><p>317,00</p></td></tr><tr><td><p>171</p></td><td><p>SQN 409, BL K, AP 301</p></td><td><p>314,00</p></td></tr><tr><td><p>172</p></td><td><p>SQN 409, BL M, AP 307</p></td><td><p>312,00</p></td></tr><tr><td><p>173</p></td><td><p>SQN 410, BL K</p></td><td><p>269,00</p></td></tr><tr><td><p>174</p></td><td><p>SQN 411, BL B, AP 203</p></td><td><p>307,00</p></td></tr><tr><td><p>175</p></td><td><p>SQN 411, BL B, AP 305</p></td><td><p>207,00</p></td></tr><tr><td><p>176</p></td><td><p>SQN 411, BL F, AP 105</p></td><td><p>213,00</p></td></tr><tr><td><p>177</p></td><td><p>SQN 411, BL G, H, J, K, L, N e O</p></td><td><p>287,00</p></td></tr><tr><td><p>178</p></td><td><p>SQN 411, BL I, AP 206</p></td><td><p>213,00</p></td></tr><tr><td><p>179</p></td><td><p>SQN 411, BL P, AP 305</p></td><td><p>207,00</p></td></tr><tr><td><p>180</p></td><td><p>SQN 412, BL B</p></td><td><p>213,00</p></td></tr><tr><td><p>181</p></td><td><p>SQN 412, BL C, AP 207 e 307</p></td><td><p>307,00</p></td></tr><tr><td><p>182</p></td><td><p>SQN 412, BL C, AP 305</p></td><td><p>207,00</p></td></tr><tr><td><p>183</p></td><td><p>SQN 412, BL D, AP 206, 305</p></td><td><p>207,00</p></td></tr><tr><td><p>184</p></td><td><p>SQN 412, BL D, AP 301</p></td><td><p>307,00</p></td></tr><tr><td><p>185</p></td><td><p>SQN 412, BL E, F, J, L, M e N</p></td><td><p>269,00</p></td></tr><tr><td><p>186</p></td><td><p>SQN 412, BL H e I</p></td><td><p>213,00</p></td></tr><tr><td><p>187</p></td><td><p>SQN 412, BL O, AP 202</p></td><td><p>213,00</p></td></tr><tr><td><p>188</p></td><td><p>SQS 103, BL J, AP 305</p></td><td><p>469,00</p></td></tr><tr><td><p>189</p></td><td><p>SQS 104 BL G AP 402</p></td><td><p>645,00</p></td></tr><tr><td><p>190</p></td><td><p>SQS 104, BL B, D e H</p></td><td><p>682,00</p></td></tr><tr><td><p>191</p></td><td><p>SQS 104, BL E e G</p></td><td><p>645,00</p></td></tr><tr><td><p>192</p></td><td><p>SQS 104, BL I</p></td><td><p>986,00</p></td></tr><tr><td><p>193</p></td><td><p>SQS 104, BL J e K</p></td><td><p>1.041,00</p></td></tr><tr><td><p>194</p></td><td><p>SQS 105, BL C</p></td><td><p>606,00</p></td></tr><tr><td><p>195</p></td><td><p>SQS 109, BL A, AP 512</p></td><td><p>693,00</p></td></tr><tr><td><p>196</p></td><td><p>SQS 109, BL C, AP 107, 210, 414 e 614</p></td><td><p>495,00</p></td></tr><tr><td><p>197</p></td><td><p>SQS 109, BL C, AP 217, 304, 519, 602 e 620</p></td><td><p>580,00</p></td></tr><tr><td><p>198</p></td><td><p>SQS 109, BL D</p></td><td><p>692,00</p></td></tr><tr><td><p>199</p></td><td><p>SQS 109, BL E, AP 114, 407 e 413</p></td><td><p>495,00</p></td></tr><tr><td><p>200</p></td><td><p>SQS 109, BL E, AP 403</p></td><td><p>580,00</p></td></tr><tr><td><p>201</p></td><td><p>SQS 110, BL E, AP 103</p></td><td><p>640,00</p></td></tr><tr><td><p>202</p></td><td><p>SQS 110, BL I, AP 603</p></td><td><p>1.033,00</p></td></tr><tr><td><p>203</p></td><td><p>SQS 111, BL H, AP 103</p></td><td><p>1.233,00</p></td></tr><tr><td><p>204</p></td><td><p>SQS 112, BL I</p></td><td><p>780,00</p></td></tr><tr><td><p>205</p></td><td><p>SQS 113, BL A, AP 104</p></td><td><p>1.039,00</p></td></tr><tr><td><p>206</p></td><td><p>SQS 113, BL H</p></td><td><p>804,00</p></td></tr><tr><td><p>207</p></td><td><p>SQS 114, BL B e H</p></td><td><p>877,00</p></td></tr><tr><td><p>208</p></td><td><p>SQS 114, BL C, AP 402</p></td><td><p>729,00</p></td></tr><tr><td><p>209</p></td><td><p>SQS 114, BL F, AP 607</p></td><td><p>769,00</p></td></tr><tr><td><p>210</p></td><td><p>SQS 115, BL B</p></td><td><p>680,00</p></td></tr><tr><td><p>211</p></td><td><p>SQS 115, BL D, AP 203</p></td><td><p>663,00</p></td></tr><tr><td><p>212</p></td><td><p>SQS 115, BL F, AP 101 e 506</p></td><td><p>699,00</p></td></tr><tr><td><p>213</p></td><td><p>SQS 115, BL F, AP 303, 305, 402, 405, 503, 504 e 505</p></td><td><p>692,00</p></td></tr><tr><td><p>214</p></td><td><p>SQS 115, BL H</p></td><td><p>953,00</p></td></tr><tr><td><p>215</p></td><td><p>SQS 115, BL J e K</p></td><td><p>616,00</p></td></tr><tr><td><p>216</p></td><td><p>SQS 116, BL C, AP 106</p></td><td><p>568,00</p></td></tr><tr><td><p>217</p></td><td><p>SQS 116, BL C, AP 207, 303, 403, 603 e 604</p></td><td><p>494,00</p></td></tr><tr><td><p>218</p></td><td><p>SQS 202, BL H, AP 305 e 502</p></td><td><p>675,00</p></td></tr><tr><td><p>219</p></td><td><p>SQS 202, BL I, AP 101</p></td><td><p>676,00</p></td></tr><tr><td><p>220</p></td><td><p>SQS 202, BL I, AP 205, 303 e 304</p></td><td><p>673,00</p></td></tr><tr><td><p>221</p></td><td><p>SQS 203, BL C</p></td><td><p>898,00</p></td></tr><tr><td><p>222</p></td><td><p>SQS 203, BL H e I</p></td><td><p>699,00</p></td></tr><tr><td><p>223</p></td><td><p>SQS 203, BL I, AP 102</p></td><td><p>1.204,00</p></td></tr><tr><td><p>224</p></td><td><p>SQS 204, BL K</p></td><td><p>582,00</p></td></tr><tr><td><p>225</p></td><td><p>SQS 205, BL G</p></td><td><p>345,00</p></td></tr><tr><td><p>226</p></td><td><p>SQS 205, BL J, AP 601</p></td><td><p>456,00</p></td></tr><tr><td><p>227</p></td><td><p>SQS 205, BL K</p></td><td><p>454,00</p></td></tr><tr><td><p>228</p></td><td><p>SQS 206, BL C, AP 205</p></td><td><p>432,00</p></td></tr><tr><td><p>229</p></td><td><p>SQS 206, BL H, AP 605</p></td><td><p>571,00</p></td></tr><tr><td><p>230</p></td><td><p>SQS 207, BL E e F</p></td><td><p>676,00</p></td></tr><tr><td><p>231</p></td><td><p>SQS 207, BL G e I</p></td><td><p>578,00</p></td></tr><tr><td><p>232</p></td><td><p>SQS 207, BL K</p></td><td><p>1.087,00</p></td></tr><tr><td><p>233</p></td><td><p>SQS 210, BL B e J</p></td><td><p>385,00</p></td></tr><tr><td><p>234</p></td><td><p>SQS 210, BL F, AP 108 e 603</p></td><td><p>531,00</p></td></tr><tr><td><p>235</p></td><td><p>SQS 210, BL G</p></td><td><p>515,00</p></td></tr><tr><td><p>236</p></td><td><p>SQS 210, BL H</p></td><td><p>543,00</p></td></tr><tr><td><p>237</p></td><td><p>SQS 212, BL G, AP 304</p></td><td><p>678,00</p></td></tr><tr><td><p>238</p></td><td><p>SQS 212, BL H</p></td><td><p>678,00</p></td></tr><tr><td><p>239</p></td><td><p>SQS 213, BL A, AP 206</p></td><td><p>803,00</p></td></tr><tr><td><p>240</p></td><td><p>SQS 213, BL B, AP 101, 106, 201, 206, 301, 306, 401, 406, 501, 506 e 606</p></td><td><p>884,00</p></td></tr><tr><td><p>241</p></td><td><p>SQS 213, BL B, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 504, 603 e 604</p></td><td><p>680,00</p></td></tr><tr><td><p>242</p></td><td><p>SQS 213, BL B, AP 105, 202, 205, 302, 305, 402, 405, 502, 505, 602 e 605</p></td><td><p>878,00</p></td></tr><tr><td><p>243</p></td><td><p>SQS 213, BL C, AP 101, 201, 206, 301, 306, 401, 406 e 506</p></td><td><p>884,00</p></td></tr><tr><td><p>244</p></td><td><p>SQS 213, BL C, AP 102, 105, 202, 205, 302, 305, 402, 405, 502, 505, 602 e 605</p></td><td><p>878,00</p></td></tr><tr><td><p>245</p></td><td><p>SQS 213, BL C, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 504, 603 e 604</p></td><td><p>680,00</p></td></tr><tr><td><p>246</p></td><td><p>SQS 213, BL C, AP 106, 501, 601 e 606</p></td><td><p>914,00</p></td></tr><tr><td><p>247</p></td><td><p>SQS 213, BL D, AP 102, 105, 205, 302, 305, 402, 405, 502, 505, 602 e 605</p></td><td><p>878,00</p></td></tr><tr><td><p>248</p></td><td><p>SQS 213, BL D, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 603 e 604</p></td><td><p>680,00</p></td></tr><tr><td><p>249</p></td><td><p>SQS 213, BL D, AP 101, 201, 206, 401, 406, 501, 506 e 601</p></td><td><p>884,00</p></td></tr><tr><td><p>250</p></td><td><p>SQS 213, BL E, AP 101, 106, 201, 206, 301, 306, 401, 406, 501, 506, 601 e 606</p></td><td><p>884,00</p></td></tr><tr><td><p>251</p></td><td><p>SQS 213, BL E, AP 102, 105, 202, 205, 302, 305, 402, 405, 502, 505, 602 e 605</p></td><td><p>878,00</p></td></tr><tr><td><p>252</p></td><td><p>SQS 213, BL E, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 504, 603 e 604</p></td><td><p>680,00</p></td></tr><tr><td><p>253</p></td><td><p>SQS 213, BL H, AP 601</p></td><td><p>1.053,00</p></td></tr><tr><td><p>254</p></td><td><p>SQS 215, BL C, AP 106</p></td><td><p>914,00</p></td></tr><tr><td><p>255</p></td><td><p>SQS 215, BL D, AP 505</p></td><td><p>550,00</p></td></tr><tr><td><p>256</p></td><td><p>SQS 215, BL G</p></td><td><p>538,00</p></td></tr><tr><td><p>257</p></td><td><p>SQS 216, BL A, H</p></td><td><p>846,00</p></td></tr><tr><td><p>258</p></td><td><p>SQS 216, BL B, AP 203</p></td><td><p>1.115,00</p></td></tr><tr><td><p>259</p></td><td><p>SQS 216, BL C e D</p></td><td><p>850,00</p></td></tr><tr><td><p>260</p></td><td><p>SQS 216, BL E</p></td><td><p>819,00</p></td></tr><tr><td><p>261</p></td><td><p>SQS 216, BL G</p></td><td><p>1.073,00</p></td></tr><tr><td><p>262</p></td><td><p>SQS 216, BL I</p></td><td><p>819,00</p></td></tr><tr><td><p>263</p></td><td><p>SQS 216, BL J e K</p></td><td><p>813,00</p></td></tr><tr><td><p>264</p></td><td><p>SQS 302, BL A</p></td><td><p>609,00</p></td></tr><tr><td><p>265</p></td><td><p>SQS 302, BL D e E</p></td><td><p>857,00</p></td></tr><tr><td><p>266</p></td><td><p>SQS 302, BL D, AP 601</p></td><td><p>1.154,00</p></td></tr><tr><td><p>267</p></td><td><p>SQS 303, BL F, AP 602</p></td><td><p>875,00</p></td></tr><tr><td><p>268</p></td><td><p>SQS 304, BL E, AP 105</p></td><td><p>448,00</p></td></tr><tr><td><p>269</p></td><td><p>SQS 304, BL H, AP 507</p></td><td><p>461,00</p></td></tr><tr><td><p>270</p></td><td><p>SQS 305, BL A, AP 202</p></td><td><p>564,00</p></td></tr><tr><td><p>271</p></td><td><p>SQS 305, BL J, AP 304</p></td><td><p>812,00</p></td></tr><tr><td><p>272</p></td><td><p>SQS 305, BL. B, AP. 501</p></td><td><p>564,00</p></td></tr><tr><td><p>273</p></td><td><p>SQS 305, BL. D, AP. 404</p></td><td><p>564,00</p></td></tr><tr><td><p>274</p></td><td><p>SQS 307 BL E AP 105</p></td><td><p>544,00</p></td></tr><tr><td><p>275</p></td><td><p>SQS 307, BL A e B</p></td><td><p>544,00</p></td></tr><tr><td><p>276</p></td><td><p>SQS 307, BL C</p></td><td><p>385,00</p></td></tr><tr><td><p>277</p></td><td><p>SQS 307, BL D, AP 505</p></td><td><p>627,00</p></td></tr><tr><td><p>278</p></td><td><p>SQS 307, BL F, AP 201</p></td><td><p>708,00</p></td></tr><tr><td><p>279</p></td><td><p>SQS 307, BL G, AP 205</p></td><td><p>627,00</p></td></tr><tr><td><p>280</p></td><td><p>SQS 307, BL I e J</p></td><td><p>530,00</p></td></tr><tr><td><p>281</p></td><td><p>SQS 308, BL A, AP 112</p></td><td><p>749,00</p></td></tr><tr><td><p>282</p></td><td><p>SQS 308, BL I, AP 402</p></td><td><p>583,00</p></td></tr><tr><td><p>283</p></td><td><p>SQS 309, BL E, AP 201 e 506</p></td><td><p>902,00</p></td></tr><tr><td><p>284</p></td><td><p>SQS 309, BL E, AP 302</p></td><td><p>894,00</p></td></tr><tr><td><p>285</p></td><td><p>SQS 309, BL F, AP 302, 402 e 506</p></td><td><p>897,00</p></td></tr><tr><td><p>286</p></td><td><p>SQS 309, BL H, AP 402</p></td><td><p>885,00</p></td></tr><tr><td><p>287</p></td><td><p>SQS 309, BL J, AP 203</p></td><td><p>906,00</p></td></tr><tr><td><p>288</p></td><td><p>SQS 310, BL F e J</p></td><td><p>573,00</p></td></tr><tr><td><p>289</p></td><td><p>SQS 311, BL D</p></td><td><p>545,00</p></td></tr><tr><td><p>290</p></td><td><p>SQS 311, BL F</p></td><td><p>1.290,00</p></td></tr><tr><td><p>291</p></td><td><p>SQS 311, BL H</p></td><td><p>796,00</p></td></tr><tr><td><p>292</p></td><td><p>SQS 312, BL B, AP 201</p></td><td><p>698,00</p></td></tr><tr><td><p>293</p></td><td><p>SQS 312, BL B, AP 302</p></td><td><p>690,00</p></td></tr><tr><td><p>294</p></td><td><p>SQS 312, BL D, AP 505</p></td><td><p>690,00</p></td></tr><tr><td><p>295</p></td><td><p>SQS 312, BL D, AP 601</p></td><td><p>698,00</p></td></tr><tr><td><p>296</p></td><td><p>SQS 312, BL J, AP 102</p></td><td><p>810,00</p></td></tr><tr><td><p>297</p></td><td><p>SQS 312, BL J, AP 103 e 403</p></td><td><p>1.463,00</p></td></tr><tr><td><p>298</p></td><td><p>SQS 312, BL J, AP 401 e 501</p></td><td><p>817,00</p></td></tr><tr><td><p>299</p></td><td><p>SQS 312, BL K, AP 503 e 603</p></td><td><p>1.463,00</p></td></tr><tr><td><p>300</p></td><td><p>SQS 312, BL K, AP 604 e 404</p></td><td><p>1.470,00</p></td></tr><tr><td><p>301</p></td><td><p>SQS 313 BL B AP 502</p></td><td><p>2.507,00</p></td></tr><tr><td><p>302</p></td><td><p>SQS 313, BL G, AP 302 e 505</p></td><td><p>753,00</p></td></tr><tr><td><p>303</p></td><td><p>SQS 313, BL G, AP 601</p></td><td><p>758,00</p></td></tr><tr><td><p>304</p></td><td><p>SQS 313, BL H, AP 502</p></td><td><p>1.242,00</p></td></tr><tr><td><p>305</p></td><td><p>SQS 315, BL A</p></td><td><p>1.216,00</p></td></tr><tr><td><p>306</p></td><td><p>SQS 315, BL K</p></td><td><p>783,00</p></td></tr><tr><td><p>307</p></td><td><p>SQS 315, BL. H, AP. 604</p></td><td><p>554,00</p></td></tr><tr><td><p>308</p></td><td><p>SQS 316, BL A</p></td><td><p>1.486,00</p></td></tr><tr><td><p>309</p></td><td><p>SQS 316, BL B, AP 103, 202, 203, 402, 602 e 603</p></td><td><p>1.486,00</p></td></tr><tr><td><p>310</p></td><td><p>SQS 316, BL B, AP 201, 404 e 601</p></td><td><p>1.493,00</p></td></tr><tr><td><p>311</p></td><td><p>SQS 316, BL C</p></td><td><p>1.376,00</p></td></tr><tr><td><p>312</p></td><td><p>SQS 316, BL D, AP 204 e 604</p></td><td><p>1.461,00</p></td></tr><tr><td><p>313</p></td><td><p>SQS 316, BL D, AP 602</p></td><td><p>1.455,00</p></td></tr><tr><td><p>314</p></td><td><p>SQS 316, BL E</p></td><td><p>761,00</p></td></tr><tr><td><p>315</p></td><td><p>SQS 316, BL F</p></td><td><p>1.493,00</p></td></tr><tr><td><p>316</p></td><td><p>SQS 316, BL G e H</p></td><td><p>818,00</p></td></tr><tr><td><p>317</p></td><td><p>SQS 316, BL I AP 101, 106 e 301</p></td><td><p>842,00</p></td></tr><tr><td><p>318</p></td><td><p>SQS 316, BL I AP 104, 205, 403, 504 e 603</p></td><td><p>839,00</p></td></tr><tr><td><p>319</p></td><td><p>SQS 316, BL J, AP 206 e 601</p></td><td><p>842,00</p></td></tr><tr><td><p>320</p></td><td><p>SQS 316, BL J, AP 302 e 503</p></td><td><p>839,00</p></td></tr><tr><td><p>321</p></td><td><p>SQS 316, BL K</p></td><td><p>749,00</p></td></tr><tr><td><p>322</p></td><td><p>SQS 402, BL M, N, O e Q</p></td><td><p>449,00</p></td></tr><tr><td><p>323</p></td><td><p>SQS 403, BL B, AP 205</p></td><td><p>329,00</p></td></tr><tr><td><p>324</p></td><td><p>SQS 403, BL N</p></td><td><p>324,00</p></td></tr><tr><td><p>325</p></td><td><p>SQS 410, BL F, AP 102</p></td><td><p>216,00</p></td></tr><tr><td><p>326</p></td><td><p>SQS 410, BL F, AP 110</p></td><td><p>214,00</p></td></tr><tr><td><p>327</p></td><td><p>SQS 410, BL F, AP 305</p></td><td><p>203,00</p></td></tr><tr><td><p>328</p></td><td><p>SQS 411, BL H, AP 101, 102, 111, 112, 201, 211, 212, 301, 302, 311 e 312</p></td><td><p>201,00</p></td></tr><tr><td><p>329</p></td><td><p>SQS 411, BL H, AP 103, 104, 105, 106, 108, 109, 110, 202, 203, 204, 205, 206, 207, 208, 209, 210, 303, 304, 305, 306, 307, 308, 309 e 310</p></td><td><p>199,00</p></td></tr><tr><td><p>330</p></td><td><p>SQS 411, BL H, AP 107</p></td><td><p>189,00</p></td></tr><tr><td><p>331</p></td><td><p>SQS 411, BL I</p></td><td><p>328,00</p></td></tr><tr><td><p>332</p></td><td><p>SQS 411, BL I, AP 101</p></td><td><p>347,00</p></td></tr><tr><td><p>333</p></td><td><p>SQS 411, BL T, AP 305</p></td><td><p>316,00</p></td></tr><tr><td><p>334</p></td><td><p>SQS 413, BL D</p></td><td><p>231,00</p></td></tr><tr><td><p>335</p></td><td><p>SQS 413, BL I, AP 201</p></td><td><p>309,00</p></td></tr><tr><td><p>336</p></td><td><p>SQS 414, BL L</p></td><td><p>334,00</p></td></tr><tr><td><p>337</p></td><td><p>SQS 415, BL D, AP 101 e 201</p></td><td><p>321,00</p></td></tr><tr><td><p>338</p></td><td><p>SQS 415, BL. E, AP. 302</p></td><td><p>298,00</p></td></tr><tr><td><p>339</p></td><td><p>SRE/S Q. 1, CJ. A, CASA 21</p></td><td><p>257,00</p></td></tr><tr><td><p>340</p></td><td><p>SRE/S QD 1 CJ C CASA 4</p></td><td><p>257,00</p></td></tr><tr><td><p>341</p></td><td><p>SRIA QI 20, BL E</p></td><td><p>144,00</p></td></tr><tr><td><p>342</p></td><td><p>SRIA QI 31, BL 9, AP 113, 513 e 611</p></td><td><p>185,00</p></td></tr><tr><td><p>343</p></td><td><p>SRIA QI 31, LT 9, AP 304</p></td><td><p>194,00</p></td></tr><tr><td><p>344</p></td><td><p>SRIA QI 31, LT 9, AP 508</p></td><td><p>202,00</p></td></tr><tr><td><p>345</p></td><td><p>SRIA QI 31, LT 9, AP 616</p></td><td><p>207,00</p></td></tr><tr><td><p>346</p></td><td><p>SRIA QI 31, LT. 9, AP. 406</p></td><td><p>159,00</p></td></tr><tr><td><p>347</p></td><td><p>ST URB QD 18 CJ E LT 9</p></td><td><p>142,00</p></td></tr><tr><td><p>348</p></td><td><p>ST URB QD 18 CJ O LT 8</p></td><td><p>100,00</p></td></tr></table>
+| **SEQ.** | **ENDEREÇO** | **TAXA OCUPAÇÃO** |
+| --- | --- | --- |
+| 1 | AOS 1, BL B, AP 505 | 294,00 |
+| 2 | AOS 1, BL G, AP 608 e 615 | 278,00 |
+| 3 | QND 32 e 34 QNJ 52 | 157,00 |
+| 4 | SHCE/S 1103, BL B, AP 302 | 174,00 |
+| 5 | SHCE/S 1105, BL F, AP 203 | 181,00 |
+| 6 | SHCE/S 1105, BL G, AP 106 | 187,00 |
+| 7 | SHCE/S 1105, BL. D, AP. 102 | 181,00 |
+| 8 | SHCE/S 1109, BL A e F | 181,00 |
+| 9 | SHCE/S 1109, BL D, AP 306 | 187,00 |
+| 10 | SHCE/S 1109, BL H, AP 302 | 181,00 |
+| 11 | SHCE/S 1111, BL A, AP 404 | 183,00 |
+| 12 | SHCE/S 1201, BL B, C e F | 187,00 |
+| 13 | SHCE/S 1205, BL A, AP 201 | 189,00 |
+| 14 | SHCE/S 1205, BL D, AP 406 | 185,00 |
+| 15 | SHCE/S 1205, BL E, AP 103 | 181,00 |
+| 16 | SHCE/S 1205, BL E, AP 105 e 304 | 182,00 |
+| 17 | SHCE/S 1209, BL B, AP 301 | 193,00 |
+| 18 | SHCE/S 1209, BL C, AP 102 | 182,00 |
+| 19 | SHCE/S 1209, BL F, AP 204 | 190,00 |
+| 20 | SHCE/S 1209, BL G, AP 203 | 190,00 |
+| 21 | SHCE/S 1209, BL J, AP 403 | 190,00 |
+| 22 | SHCE/S 1209, BL J, AP 406 | 193,00 |
+| 23 | SHCE/S 1211, BL A, AP 203 | 188,00 |
+| 24 | SHCE/S 1305, BL B, AP 402 | 176,00 |
+| 25 | SHCE/S 1307, BL B, AP 401 | 193,00 |
+| 26 | SHCE/S 1307, BL D, AP 402 | 181,00 |
+| 27 | SHCE/S 1309, BL A, AP 101 | 190,00 |
+| 28 | SHCE/S 1309, BL A, AP 302 | 182,00 |
+| 29 | SHCE/S 1311, BL A, AP 303 | 188,00 |
+| 30 | SHCE/S 1405, BL B, AP 202 | 181,00 |
+| 31 | SHCE/S 1405, BL C | 181,00 |
+| 32 | SHCE/S 1405, BL D, AP 104 | 182,00 |
+| 33 | SHCE/S 809, BL A, AP 103 | 180,00 |
+| 34 | SHCE/S 909, BL A, AP 201 | 188,00 |
+| 35 | SHCE/S 911, BL A, AP 103 | 176,00 |
+| 36 | SHCE/S 913, BL A, AP 305 | 182,00 |
+| 37 | SHCE/S 913, BL E, AP 304 | 182,00 |
+| 38 | SHCE/S 913, BL E, AP 401 | 187,00 |
+| 39 | SHCE/S 913, BL F, AP 401 | 180,00 |
+| 40 | SHCGN 704, BL. G, AP. 504 | 470,00 |
+| 41 | SHCGN 715, BL P, AP 303 | 280,00 |
+| 42 | SHCGN 716, BL A, AP 307 e 506 | 241,00 |
+| 43 | SHCGN 716, BL A, AP 511 | 242,00 |
+| 44 | SHIGS 712, CJ O, CASA 24 | 389,00 |
+| 45 | SHIGS 713, CJ Z, CASA 51 | 319,00 |
+| 46 | SHIS QI 13, CJ 2, CASA 8 | 1.331,00 |
+| 47 | SHIS QI 15, CJ 10, CASA 18 | 1.543,00 |
+| 48 | SHIS QI 9, CJ 11, CASA 21 | 1.152,00 |
+| 49 | SHIS QI 9, CJ 9, CASA 9 | 1.197,00 |
+| 50 | SHIS QL 09 CJ 11 LT 21 | 1.152,00 |
+| 51 | SHIS QL 10, CJ 9, CASA 16 | 1.290,00 |
+| 52 | SHIS QL 12, CJ 11, CASA 3 | 2.840,00 |
+| 53 | SHIS QL 12, CJ 11, CASA 5 | 3.153,00 |
+| 54 | SHIS QL 12, CJ 13, CASA 5 | 3.223,00 |
+| 55 | SHIS QL 12, CJ 15, CASA 1 | 2.817,00 |
+| 56 | SHIS QL 12, CJ 15, CASA 4 | 3.220,00 |
+| 57 | SHIS QL 13 CJ 2 LT 8 | 1.197,00 |
+| 58 | SHIS QL 14, CJ 10, CASA 6 | 1.434,00 |
+| 59 | SHIS QL 6, CJ 6, CASA 11 | 1.075,00 |
+| 60 | SQN 104, BL A, AP 303 | 459,00 |
+| 61 | SQN 104, BL B, AP 102, 307, 407 e 602 | 459,00 |
+| 62 | SQN 104, BL B, AP 108 | 464,00 |
+| 63 | SQN 104, BL C, D, E e F | 462,00 |
+| 64 | SQN 104, BL E, AP 203 | 462,00 |
+| 65 | SQN 104, BL G, AP 304 | 645,00 |
+| 66 | SQN 104, BL H | 462,00 |
+| 67 | SQN 104, BL I, AP 204, 507 e 607 | 453,00 |
+| 68 | SQN 104, BL K, AP 101, 106 e 107 | 453,00 |
+| 69 | SQN 105, BL A, B, D, E, F e G | 462,00 |
+| 70 | SQN 105, BL G, AP 101 | 468,00 |
+| 71 | SQN 105, BL H e C | 362,00 |
+| 72 | SQN 105, BL I e J | 453,00 |
+| 73 | SQN 106, BL A, B e C | 444,00 |
+| 74 | SQN 106, BL D, E, F, G e H | 677,00 |
+| 75 | SQN 106, BL I, J e K | 755,00 |
+| 76 | SQN 108, BL A, AP 401 e 408 | 547,00 |
+| 77 | SQN 108, BL A, B, C, D, E, F e G | 541,00 |
+| 78 | SQN 108, BL C, AP 501 | 547,00 |
+| 79 | SQN 108, BL H, AP 102, 103, 203, 406 e 502 | 522,00 |
+| 80 | SQN 108, BL H, AP 501 | 547,00 |
+| 81 | SQN 108, BL H, AP 508 | 528,00 |
+| 82 | SQN 108, BL K, AP 201 | 528,00 |
+| 83 | SQN 112, BL A, B, C, E, F, G e H | 543,00 |
+| 84 | SQN 112, BL D | 805,00 |
+| 85 | SQN 112, BL I e J | 466,00 |
+| 86 | SQN 112, BL K | 471,00 |
+| 87 | SQN 115, BL C | 510,00 |
+| 88 | SQN 116, BL E | 361,00 |
+| 89 | SQN 202 BL A AP 604 | 712,00 |
+| 90 | SQN 202, BL G | 616,00 |
+| 91 | SQN 206, BL C e G | 543,00 |
+| 92 | SQN 209, BL D e G | 537,00 |
+| 93 | SQN 216, BL E, AP 309 | 443,00 |
+| 94 | SQN 216, BL E, AP 501 e 601 | 446,00 |
+| 95 | SQN 216, BL E, AP 607, 305 e 406 | 445,00 |
+| 96 | SQN 304, BL A | 728,00 |
+| 97 | SQN 304, BL B, AP 101, 108, 201, 401, 607 e 608 | 549,00 |
+| 98 | SQN 304, BL B, AP 204 e 603 | 538,00 |
+| 99 | SQN 304, BL C, AP 105 e 203 | 538,00 |
+| 100 | SQN 304, BL C, AP 202, 302 e 502 | 549,00 |
+| 101 | SQN 304, BL D, AP 107, 404, 412 e 606 | 541,00 |
+| 102 | SQN 304, BL D, AP 415, 502 e 516 | 551,00 |
+| 103 | SQN 304, BL E, AP 201 | 728,00 |
+| 104 | SQN 304, BL E, AP 206 e 303 | 721,00 |
+| 105 | SQN 304, BL F, AP 103, 111, 208, 311, 408 e 505 | 541,00 |
+| 106 | SQN 304, BL F, AP 116 e 302 | 551,00 |
+| 107 | SQN 304, BL G, AP 101, 107, 407 e 507 | 549,00 |
+| 108 | SQN 304, BL G, AP 503 e 505 | 538,00 |
+| 109 | SQN 304, BL H, AP 104, 204, 405, 506 e 603 | 538,00 |
+| 110 | SQN 304, BL H, AP 301, 307 e 502 | 549,00 |
+| 111 | SQN 304, BL. E, AP. 302 | 728,00 |
+| 112 | SQN 307, BL A, F e G | 534,00 |
+| 113 | SQN 307, BL B, AP 101, 201, 301, 401, 501 e 601 | 541,00 |
+| 114 | SQN 307, BL B, AP 103, 104, 107, 202, 204, 302, 303, 304, 306, 402, 403, 404, 502, 503, 505, 602, 603 e 604 | 534,00 |
+| 115 | SQN 307, BL C, AP 308 E BL D, 108 e 201 | 541,00 |
+| 116 | SQN 307, BL D, AP 202, 204, 404, 502, 505, 602 e 605 | 534,00 |
+| 117 | SQN 307, BL E, AP 101 e 308 | 541,00 |
+| 118 | SQN 307, BL E, AP 102, 106, 303, 306, 307 e 606 | 534,00 |
+| 119 | SQN 307, BL G, AP 103, 106, 203, 205, 302, 307, 403, 404, 407, 502, 503, 603, 606 e 607 | 534,00 |
+| 120 | SQN 307, BL G, AP 208 | 541,00 |
+| 121 | SQN 307, BL G, AP 608 | 541,00 |
+| 122 | SQN 307, BL H, AP 101, 212 e 501 | 506,00 |
+| 123 | SQN 307, BL H, AP 107, 111, 305, 310, 403, 405 e 611 | 501,00 |
+| 124 | SQN 307, BL I, AP 106, 303, 305, 306, 405 e 603 | 501,00 |
+| 125 | SQN 307, BL I, AP 401 | 506,00 |
+| 126 | SQN 308, BL A, AP 103, 503, 603 e 604 | 542,00 |
+| 127 | SQN 308, BL A, AP 308, 408, 501 e 608 | 548,00 |
+| 128 | SQN 308, BL B, AP 104, 304, 306, 502 e 607 | 542,00 |
+| 129 | SQN 308, BL B, AP 308 | 548,00 |
+| 130 | SQN 308, BL C, AP 101 | 548,00 |
+| 131 | SQN 308, BL C, AP 105, 406, 502 e 506 | 542,00 |
+| 132 | SQN 308, BL F, AP 102, 406, 503 e 504 | 542,00 |
+| 133 | SQN 308, BL F, AP 308 | 548,00 |
+| 134 | SQN 308, BL G, AP 207 | 542,00 |
+| 135 | SQN 308, BL G, AP 308 e 608 | 548,00 |
+| 136 | SQN 308, BL H, AP 201 | 548,00 |
+| 137 | SQN 308, BL H, AP 206, 207, 304 e 403 | 542,00 |
+| 138 | SQN 308, BL I, AP 507 | 542,00 |
+| 139 | SQN 308, BL I, AP 601 | 548,00 |
+| 140 | SQN 308, BL J, AP 101 e 401 | 548,00 |
+| 141 | SQN 308, BL J, AP 305 e 606 | 542,00 |
+| 142 | SQN 308, BL K, AP 103, 304, 603, 604 e 607 | 542,00 |
+| 143 | SQN 308, BL K, AP 308 | 548,00 |
+| 144 | SQN 308, BL. E, AP. 304 | 542,00 |
+| 145 | SQN 310, BL. D, AP. 402 | 1008,00 |
+| 146 | SQN 313, BL B, AP 103 e 107 | 409,00 |
+| 147 | SQN 313, BL B, AP 106 e 108 | 395,00 |
+| 148 | SQN 313, BL B, AP 201 e 411 | 419,00 |
+| 149 | SQN 313, BL E, AP 102, 403 e 502 | 411,00 |
+| 150 | SQN 313, BL E, AP 610 | 413,00 |
+| 151 | SQN 314, BL I, AP 304 | 415,00 |
+| 152 | SQN 402, BL D, AP 207 | 218,00 |
+| 153 | SQN 402, BL D, AP 208 | 216,00 |
+| 154 | SQN 402, BL D, AP 209 | 240,00 |
+| 155 | SQN 402, BL D, AP 214 e 304 | 231,00 |
+| 156 | SQN 402, BL F AP 105, 212, 216, 311 | 269,00 |
+| 157 | SQN 402, BL F, AP 203, 304 e 314 | 267,00 |
+| 158 | SQN 402, BL H, AP 201, 301 e 303 | 329,00 |
+| 159 | SQN 402, BL H, AP 202 | 354,00 |
+| 160 | SQN 407, BL N, AP 206 | 341,00 |
+| 161 | SQN 408, BL B, AP 101, 102, 109 e 201 | 287,00 |
+| 162 | SQN 408, BL B, AP 206, 301, 304, 305, 306 e 308 | 300,00 |
+| 163 | SQN 408, BL C, AP 102 e 103 | 287,00 |
+| 164 | SQN 408, BL C, AP 205, 207 e 308 | 300,00 |
+| 165 | SQN 409, BL A e F | 252,00 |
+| 166 | SQN 409, BL B, E, G e O | 287,00 |
+| 167 | SQN 409, BL C, AP 208 | 314,00 |
+| 168 | SQN 409, BL K, AP 102 | 313,00 |
+| 169 | SQN 409, BL K, AP 107 | 312,00 |
+| 170 | SQN 409, BL K, AP 108 | 317,00 |
+| 171 | SQN 409, BL K, AP 301 | 314,00 |
+| 172 | SQN 409, BL M, AP 307 | 312,00 |
+| 173 | SQN 410, BL K | 269,00 |
+| 174 | SQN 411, BL B, AP 203 | 307,00 |
+| 175 | SQN 411, BL B, AP 305 | 207,00 |
+| 176 | SQN 411, BL F, AP 105 | 213,00 |
+| 177 | SQN 411, BL G, H, J, K, L, N e O | 287,00 |
+| 178 | SQN 411, BL I, AP 206 | 213,00 |
+| 179 | SQN 411, BL P, AP 305 | 207,00 |
+| 180 | SQN 412, BL B | 213,00 |
+| 181 | SQN 412, BL C, AP 207 e 307 | 307,00 |
+| 182 | SQN 412, BL C, AP 305 | 207,00 |
+| 183 | SQN 412, BL D, AP 206, 305 | 207,00 |
+| 184 | SQN 412, BL D, AP 301 | 307,00 |
+| 185 | SQN 412, BL E, F, J, L, M e N | 269,00 |
+| 186 | SQN 412, BL H e I | 213,00 |
+| 187 | SQN 412, BL O, AP 202 | 213,00 |
+| 188 | SQS 103, BL J, AP 305 | 469,00 |
+| 189 | SQS 104 BL G AP 402 | 645,00 |
+| 190 | SQS 104, BL B, D e H | 682,00 |
+| 191 | SQS 104, BL E e G | 645,00 |
+| 192 | SQS 104, BL I | 986,00 |
+| 193 | SQS 104, BL J e K | 1.041,00 |
+| 194 | SQS 105, BL C | 606,00 |
+| 195 | SQS 109, BL A, AP 512 | 693,00 |
+| 196 | SQS 109, BL C, AP 107, 210, 414 e 614 | 495,00 |
+| 197 | SQS 109, BL C, AP 217, 304, 519, 602 e 620 | 580,00 |
+| 198 | SQS 109, BL D | 692,00 |
+| 199 | SQS 109, BL E, AP 114, 407 e 413 | 495,00 |
+| 200 | SQS 109, BL E, AP 403 | 580,00 |
+| 201 | SQS 110, BL E, AP 103 | 640,00 |
+| 202 | SQS 110, BL I, AP 603 | 1.033,00 |
+| 203 | SQS 111, BL H, AP 103 | 1.233,00 |
+| 204 | SQS 112, BL I | 780,00 |
+| 205 | SQS 113, BL A, AP 104 | 1.039,00 |
+| 206 | SQS 113, BL H | 804,00 |
+| 207 | SQS 114, BL B e H | 877,00 |
+| 208 | SQS 114, BL C, AP 402 | 729,00 |
+| 209 | SQS 114, BL F, AP 607 | 769,00 |
+| 210 | SQS 115, BL B | 680,00 |
+| 211 | SQS 115, BL D, AP 203 | 663,00 |
+| 212 | SQS 115, BL F, AP 101 e 506 | 699,00 |
+| 213 | SQS 115, BL F, AP 303, 305, 402, 405, 503, 504 e 505 | 692,00 |
+| 214 | SQS 115, BL H | 953,00 |
+| 215 | SQS 115, BL J e K | 616,00 |
+| 216 | SQS 116, BL C, AP 106 | 568,00 |
+| 217 | SQS 116, BL C, AP 207, 303, 403, 603 e 604 | 494,00 |
+| 218 | SQS 202, BL H, AP 305 e 502 | 675,00 |
+| 219 | SQS 202, BL I, AP 101 | 676,00 |
+| 220 | SQS 202, BL I, AP 205, 303 e 304 | 673,00 |
+| 221 | SQS 203, BL C | 898,00 |
+| 222 | SQS 203, BL H e I | 699,00 |
+| 223 | SQS 203, BL I, AP 102 | 1.204,00 |
+| 224 | SQS 204, BL K | 582,00 |
+| 225 | SQS 205, BL G | 345,00 |
+| 226 | SQS 205, BL J, AP 601 | 456,00 |
+| 227 | SQS 205, BL K | 454,00 |
+| 228 | SQS 206, BL C, AP 205 | 432,00 |
+| 229 | SQS 206, BL H, AP 605 | 571,00 |
+| 230 | SQS 207, BL E e F | 676,00 |
+| 231 | SQS 207, BL G e I | 578,00 |
+| 232 | SQS 207, BL K | 1.087,00 |
+| 233 | SQS 210, BL B e J | 385,00 |
+| 234 | SQS 210, BL F, AP 108 e 603 | 531,00 |
+| 235 | SQS 210, BL G | 515,00 |
+| 236 | SQS 210, BL H | 543,00 |
+| 237 | SQS 212, BL G, AP 304 | 678,00 |
+| 238 | SQS 212, BL H | 678,00 |
+| 239 | SQS 213, BL A, AP 206 | 803,00 |
+| 240 | SQS 213, BL B, AP 101, 106, 201, 206, 301, 306, 401, 406, 501, 506 e 606 | 884,00 |
+| 241 | SQS 213, BL B, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 504, 603 e 604 | 680,00 |
+| 242 | SQS 213, BL B, AP 105, 202, 205, 302, 305, 402, 405, 502, 505, 602 e 605 | 878,00 |
+| 243 | SQS 213, BL C, AP 101, 201, 206, 301, 306, 401, 406 e 506 | 884,00 |
+| 244 | SQS 213, BL C, AP 102, 105, 202, 205, 302, 305, 402, 405, 502, 505, 602 e 605 | 878,00 |
+| 245 | SQS 213, BL C, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 504, 603 e 604 | 680,00 |
+| 246 | SQS 213, BL C, AP 106, 501, 601 e 606 | 914,00 |
+| 247 | SQS 213, BL D, AP 102, 105, 205, 302, 305, 402, 405, 502, 505, 602 e 605 | 878,00 |
+| 248 | SQS 213, BL D, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 603 e 604 | 680,00 |
+| 249 | SQS 213, BL D, AP 101, 201, 206, 401, 406, 501, 506 e 601 | 884,00 |
+| 250 | SQS 213, BL E, AP 101, 106, 201, 206, 301, 306, 401, 406, 501, 506, 601 e 606 | 884,00 |
+| 251 | SQS 213, BL E, AP 102, 105, 202, 205, 302, 305, 402, 405, 502, 505, 602 e 605 | 878,00 |
+| 252 | SQS 213, BL E, AP 103, 104, 203, 204, 303, 304, 403, 404, 503, 504, 603 e 604 | 680,00 |
+| 253 | SQS 213, BL H, AP 601 | 1.053,00 |
+| 254 | SQS 215, BL C, AP 106 | 914,00 |
+| 255 | SQS 215, BL D, AP 505 | 550,00 |
+| 256 | SQS 215, BL G | 538,00 |
+| 257 | SQS 216, BL A, H | 846,00 |
+| 258 | SQS 216, BL B, AP 203 | 1.115,00 |
+| 259 | SQS 216, BL C e D | 850,00 |
+| 260 | SQS 216, BL E | 819,00 |
+| 261 | SQS 216, BL G | 1.073,00 |
+| 262 | SQS 216, BL I | 819,00 |
+| 263 | SQS 216, BL J e K | 813,00 |
+| 264 | SQS 302, BL A | 609,00 |
+| 265 | SQS 302, BL D e E | 857,00 |
+| 266 | SQS 302, BL D, AP 601 | 1.154,00 |
+| 267 | SQS 303, BL F, AP 602 | 875,00 |
+| 268 | SQS 304, BL E, AP 105 | 448,00 |
+| 269 | SQS 304, BL H, AP 507 | 461,00 |
+| 270 | SQS 305, BL A, AP 202 | 564,00 |
+| 271 | SQS 305, BL J, AP 304 | 812,00 |
+| 272 | SQS 305, BL. B, AP. 501 | 564,00 |
+| 273 | SQS 305, BL. D, AP. 404 | 564,00 |
+| 274 | SQS 307 BL E AP 105 | 544,00 |
+| 275 | SQS 307, BL A e B | 544,00 |
+| 276 | SQS 307, BL C | 385,00 |
+| 277 | SQS 307, BL D, AP 505 | 627,00 |
+| 278 | SQS 307, BL F, AP 201 | 708,00 |
+| 279 | SQS 307, BL G, AP 205 | 627,00 |
+| 280 | SQS 307, BL I e J | 530,00 |
+| 281 | SQS 308, BL A, AP 112 | 749,00 |
+| 282 | SQS 308, BL I, AP 402 | 583,00 |
+| 283 | SQS 309, BL E, AP 201 e 506 | 902,00 |
+| 284 | SQS 309, BL E, AP 302 | 894,00 |
+| 285 | SQS 309, BL F, AP 302, 402 e 506 | 897,00 |
+| 286 | SQS 309, BL H, AP 402 | 885,00 |
+| 287 | SQS 309, BL J, AP 203 | 906,00 |
+| 288 | SQS 310, BL F e J | 573,00 |
+| 289 | SQS 311, BL D | 545,00 |
+| 290 | SQS 311, BL F | 1.290,00 |
+| 291 | SQS 311, BL H | 796,00 |
+| 292 | SQS 312, BL B, AP 201 | 698,00 |
+| 293 | SQS 312, BL B, AP 302 | 690,00 |
+| 294 | SQS 312, BL D, AP 505 | 690,00 |
+| 295 | SQS 312, BL D, AP 601 | 698,00 |
+| 296 | SQS 312, BL J, AP 102 | 810,00 |
+| 297 | SQS 312, BL J, AP 103 e 403 | 1.463,00 |
+| 298 | SQS 312, BL J, AP 401 e 501 | 817,00 |
+| 299 | SQS 312, BL K, AP 503 e 603 | 1.463,00 |
+| 300 | SQS 312, BL K, AP 604 e 404 | 1.470,00 |
+| 301 | SQS 313 BL B AP 502 | 2.507,00 |
+| 302 | SQS 313, BL G, AP 302 e 505 | 753,00 |
+| 303 | SQS 313, BL G, AP 601 | 758,00 |
+| 304 | SQS 313, BL H, AP 502 | 1.242,00 |
+| 305 | SQS 315, BL A | 1.216,00 |
+| 306 | SQS 315, BL K | 783,00 |
+| 307 | SQS 315, BL. H, AP. 604 | 554,00 |
+| 308 | SQS 316, BL A | 1.486,00 |
+| 309 | SQS 316, BL B, AP 103, 202, 203, 402, 602 e 603 | 1.486,00 |
+| 310 | SQS 316, BL B, AP 201, 404 e 601 | 1.493,00 |
+| 311 | SQS 316, BL C | 1.376,00 |
+| 312 | SQS 316, BL D, AP 204 e 604 | 1.461,00 |
+| 313 | SQS 316, BL D, AP 602 | 1.455,00 |
+| 314 | SQS 316, BL E | 761,00 |
+| 315 | SQS 316, BL F | 1.493,00 |
+| 316 | SQS 316, BL G e H | 818,00 |
+| 317 | SQS 316, BL I AP 101, 106 e 301 | 842,00 |
+| 318 | SQS 316, BL I AP 104, 205, 403, 504 e 603 | 839,00 |
+| 319 | SQS 316, BL J, AP 206 e 601 | 842,00 |
+| 320 | SQS 316, BL J, AP 302 e 503 | 839,00 |
+| 321 | SQS 316, BL K | 749,00 |
+| 322 | SQS 402, BL M, N, O e Q | 449,00 |
+| 323 | SQS 403, BL B, AP 205 | 329,00 |
+| 324 | SQS 403, BL N | 324,00 |
+| 325 | SQS 410, BL F, AP 102 | 216,00 |
+| 326 | SQS 410, BL F, AP 110 | 214,00 |
+| 327 | SQS 410, BL F, AP 305 | 203,00 |
+| 328 | SQS 411, BL H, AP 101, 102, 111, 112, 201, 211, 212, 301, 302, 311 e 312 | 201,00 |
+| 329 | SQS 411, BL H, AP 103, 104, 105, 106, 108, 109, 110, 202, 203, 204, 205, 206, 207, 208, 209, 210, 303, 304, 305, 306, 307, 308, 309 e 310 | 199,00 |
+| 330 | SQS 411, BL H, AP 107 | 189,00 |
+| 331 | SQS 411, BL I | 328,00 |
+| 332 | SQS 411, BL I, AP 101 | 347,00 |
+| 333 | SQS 411, BL T, AP 305 | 316,00 |
+| 334 | SQS 413, BL D | 231,00 |
+| 335 | SQS 413, BL I, AP 201 | 309,00 |
+| 336 | SQS 414, BL L | 334,00 |
+| 337 | SQS 415, BL D, AP 101 e 201 | 321,00 |
+| 338 | SQS 415, BL. E, AP. 302 | 298,00 |
+| 339 | SRE/S Q. 1, CJ. A, CASA 21 | 257,00 |
+| 340 | SRE/S QD 1 CJ C CASA 4 | 257,00 |
+| 341 | SRIA QI 20, BL E | 144,00 |
+| 342 | SRIA QI 31, BL 9, AP 113, 513 e 611 | 185,00 |
+| 343 | SRIA QI 31, LT 9, AP 304 | 194,00 |
+| 344 | SRIA QI 31, LT 9, AP 508 | 202,00 |
+| 345 | SRIA QI 31, LT 9, AP 616 | 207,00 |
+| 346 | SRIA QI 31, LT. 9, AP. 406 | 159,00 |
+| 347 | ST URB QD 18 CJ E LT 9 | 142,00 |
+| 348 | ST URB QD 18 CJ O LT 8 | 100,00 |

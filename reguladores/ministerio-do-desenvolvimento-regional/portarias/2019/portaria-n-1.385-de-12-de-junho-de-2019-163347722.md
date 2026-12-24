@@ -21,7 +21,23 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Juruá</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>07</p></td><td><p>18/04/2019</p></td><td><p>59051.006913/2019-03</p></td></tr><tr><td><p>BA</p></td><td><p>Banzaê</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>207</p></td><td><p>25/03/2019</p></td><td><p>59051.006892/2019-18</p></td></tr><tr><td><p>CE</p></td><td><p>Salitre</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2904001</p></td><td><p>29/04/2019</p></td><td><p>59051.006899/2019-30</p></td></tr><tr><td><p>MA</p></td><td><p>Vargem Grande</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>030</p></td><td><p>10/05/2019</p></td><td><p>59051.006936/2019-18</p></td></tr><tr><td><p>MG</p></td><td><p>Rio do Prado</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>86</p></td><td><p>28/03/2019</p></td><td><p>59051.006894/2019-15</p></td></tr><tr><td><p>PA</p></td><td><p>Capitão Poço</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>021</p></td><td><p>07/05/2019</p></td><td><p>59051.006908/2019-92</p></td></tr><tr><td><p>PA</p></td><td><p>Marapanim</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>055</p></td><td><p>02/05/2019</p></td><td><p>59051.006876/2019-25</p></td></tr><tr><td><p>PA</p></td><td><p>Piçarra</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>1006</p></td><td><p>25/03/2019</p></td><td><p>59051.006758/2019-17</p></td></tr><tr><td><p>PI</p></td><td><p>Coronel José Dias</p></td><td><p>Seca - 1.4.1.2.0</p></td><td><p>04</p></td><td><p>12/04/2019</p></td><td><p>59051.006859/2019-98</p></td></tr><tr><td><p>PI</p></td><td><p>Dirceu Arcoverde</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>014</p></td><td><p>12/04/2019</p></td><td><p>59051.006858/2019-43</p></td></tr><tr><td><p>PI</p></td><td><p>São Raimundo Nonato</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>006</p></td><td><p>17/02/2019</p></td><td><p>59051.006669/2019-71</p></td></tr><tr><td><p>RJ</p></td><td><p>Miracema</p></td><td><p>Doenças</p><p>infecciosas virais - 1.5.1.1.0</p></td><td><p>028A</p></td><td><p>09/05/2019</p></td><td><p>59051.006961/2019-93</p></td></tr><tr><td><p>RS</p></td><td><p>Barra do Rio Azul</p></td><td><p>Enxurradas - 1.2.2.0.0</p></td><td><p>1.151</p></td><td><p>13/05/2019</p></td><td><p>59051.006965/2019-71</p></td></tr><tr><td><p>SE</p></td><td><p>Pinhão</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>030</p></td><td><p>10/05/2019</p></td><td><p>59051.006996/2019-22</p></td></tr><tr><td><p>SP</p></td><td><p>Juquitiba</p></td><td><p>Tempestade Local Convectiva/Chuvas</p><p>Intensas - 1.3.2.1.4</p></td><td><p>12</p></td><td><p>11/04/2019</p></td><td><p>59051.006906/2019-01</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Juruá | Inundações - 1.2.1.0.0 | 07 | 18/04/2019 | 59051.006913/2019-03 |
+| BA | Banzaê | Enxurradas - 1.2.2.0.0 | 207 | 25/03/2019 | 59051.006892/2019-18 |
+| CE | Salitre | Estiagem - 1.4.1.1.0 | 2904001 | 29/04/2019 | 59051.006899/2019-30 |
+| MA | Vargem Grande | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 030 | 10/05/2019 | 59051.006936/2019-18 |
+| MG | Rio do Prado | Estiagem - 1.4.1.1.0 | 86 | 28/03/2019 | 59051.006894/2019-15 |
+| PA | Capitão Poço | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 021 | 07/05/2019 | 59051.006908/2019-92 |
+| PA | Marapanim | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 055 | 02/05/2019 | 59051.006876/2019-25 |
+| PA | Piçarra | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 1006 | 25/03/2019 | 59051.006758/2019-17 |
+| PI | Coronel José Dias | Seca - 1.4.1.2.0 | 04 | 12/04/2019 | 59051.006859/2019-98 |
+| PI | Dirceu Arcoverde | Estiagem - 1.4.1.1.0 | 014 | 12/04/2019 | 59051.006858/2019-43 |
+| PI | São Raimundo Nonato | Estiagem - 1.4.1.1.0 | 006 | 17/02/2019 | 59051.006669/2019-71 |
+| RJ | Miracema | Doenças<br>infecciosas virais - 1.5.1.1.0 | 028A | 09/05/2019 | 59051.006961/2019-93 |
+| RS | Barra do Rio Azul | Enxurradas - 1.2.2.0.0 | 1.151 | 13/05/2019 | 59051.006965/2019-71 |
+| SE | Pinhão | Estiagem - 1.4.1.1.0 | 030 | 10/05/2019 | 59051.006996/2019-22 |
+| SP | Juquitiba | Tempestade Local Convectiva/Chuvas<br>Intensas - 1.3.2.1.4 | 12 | 11/04/2019 | 59051.006906/2019-01 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

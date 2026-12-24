@@ -63,10 +63,41 @@ II - não possua exigência fiscal contra si, pendente de pagamento, ou cujos va
 
 ## ANEXO I — MERCADORIAS IMPORTADAS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NBM/SH*</p> </td> </tr><tr><td> <p>1     </p> </td> <td> <p>ENXOFRE BENTONITA S-90%</p> </td> <td> <p>2503.00.90</p> </td> </tr><tr><td> <p>2         </p> </td> <td> <p>FOSFATO NAT. REATIVO</p> </td> <td> <p>2510.10.10</p> </td> </tr><tr><td> <p>3         </p> </td> <td> <p>KIESERITA</p> </td> <td> <p>2530.20.00</p> </td> </tr><tr><td> <p>4         </p> </td> <td> <p>ACIDO BORICO</p> </td> <td> <p>2810.00.10</p> </td> </tr><tr><td> <p>5         </p> </td> <td> <p>SULFATO DE MAGNESIO</p> </td> <td> <p>2833.21.00</p> </td> </tr><tr><td> <p>6         </p> </td> <td> <p>SULFATO DE MAGNESIO</p> </td> <td> <p>2833.29.90</p> </td> </tr><tr><td> <p>7         </p> </td> <td> <p>BORAX ANIDRO PO 21%</p> </td> <td> <p>2840.11.00</p> </td> </tr><tr><td> <p>8         </p> </td> <td> <p>OCTABORATO DE SÓDIO</p> </td> <td> <p>2840.20.00</p> </td> </tr><tr><td> <p>9         </p> </td> <td> <p>BORAX PENTAHIDRATADO 15%</p> </td> <td> <p>2840.30.00</p> </td> </tr><tr><td> <p>10     </p> </td> <td> <p>UREIA GRANULADA 46% N</p> </td> <td> <p>3102.10.10</p> </td> </tr><tr><td> <p>11     </p> </td> <td> <p> (UREIA S) 40%N 5%S</p> </td> <td> <p>3102.10.90</p> </td> </tr><tr><td> <p>12     </p> </td> <td> <p>SULFATO DE AMONIO</p> </td> <td> <p>3102.21.00</p> </td> </tr><tr><td> <p>13     </p> </td> <td> <p>NITRATO DE AMONIO 34% N</p> </td> <td> <p>3102.30.00</p> </td> </tr><tr><td> <p>14     </p> </td> <td> <p>CAN 27.00.00</p> </td> <td> <p>3102.40.00</p> </td> </tr><tr><td> <p>15     </p> </td> <td> <p>NITRATO DE CALCIO</p> </td> <td> <p>3102.60.00</p> </td> </tr><tr><td> <p>16     </p> </td> <td> <p>SUPERFOSFATO TRIPLO</p> </td> <td> <p>3103.11.00</p> </td> </tr><tr><td> <p>17     </p> </td> <td> <p>SUPERFOSFATO SIMPLES</p> </td> <td> <p>3103.19.00</p> </td> </tr><tr><td> <p>18     </p> </td> <td> <p>POTASH PLUS K41</p> </td> <td> <p>3104.20.10</p> </td> </tr><tr><td> <p>19     </p> </td> <td> <p>KCL GRANULADO 60%</p> </td> <td> <p>3104.20.90</p> </td> </tr><tr><td> <p>20     </p> </td> <td> <p>POLISULFATO</p> </td> <td> <p>3104.90.90</p> </td> </tr><tr><td> <p>21     </p> </td> <td> <p>TRIO 00.00.22 + 11%-MG + 22%-S</p> </td> <td> <p>3104.90.90</p> </td> </tr><tr><td> <p>22     </p> </td> <td> <p>FERTILIZANTES MINERAIS OU QUÍMICOS, QUE CONTENHAM OS TRÊS ELEMENTOS FERTILIZANTES</p> </td> <td> <p>3105.20.00</p> </td> </tr><tr><td> <p>23     </p> </td> <td> <p>FOSFATO MONOAMONICO</p> </td> <td> <p>3105.40.00</p> </td> </tr><tr><td> <p>24     </p> </td> <td> <p>FERTILIZANTES MINERAIS OU QUÍMICOS, QUE CONTENHAM DOIS ELEMENTOS FERTILIZANTES: NITRATOS E FOSFATOS</p> </td> <td> <p>3105.51.00</p> </td> </tr><tr><td> <p>25     </p> </td> <td> <p>OUTROS FERTILIZANTES MINERAIS OU QUÍMICOS, QUE CONTENHAM DOIS ELEMENTOS FERTILIZANTES</p> </td> <td> <p>3105.59.00</p> </td> </tr><tr><td> <p>26     </p> </td> <td> <p>NITRATO DE POTASSIO</p> </td> <td> <p>3105.90.90</p> </td> </tr><tr><td> <p>27     </p> </td> <td> <p>SOLUÇÃO DE DMPSA</p> </td> <td> <p>3824.99.25</p> </td> </tr><tr><td> <p>28     </p> </td> <td> <p>SOLUÇÃO NBPT</p> </td> <td> <p>3824.99.89</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NBM/SH\* |
+| --- | --- | --- |
+| 1 | ENXOFRE BENTONITA S-90% | 2503.00.90 |
+| 2 | FOSFATO NAT. REATIVO | 2510.10.10 |
+| 3 | KIESERITA | 2530.20.00 |
+| 4 | ACIDO BORICO | 2810.00.10 |
+| 5 | SULFATO DE MAGNESIO | 2833.21.00 |
+| 6 | SULFATO DE MAGNESIO | 2833.29.90 |
+| 7 | BORAX ANIDRO PO 21% | 2840.11.00 |
+| 8 | OCTABORATO DE SÓDIO | 2840.20.00 |
+| 9 | BORAX PENTAHIDRATADO 15% | 2840.30.00 |
+| 10 | UREIA GRANULADA 46% N | 3102.10.10 |
+| 11 | (UREIA S) 40%N 5%S | 3102.10.90 |
+| 12 | SULFATO DE AMONIO | 3102.21.00 |
+| 13 | NITRATO DE AMONIO 34% N | 3102.30.00 |
+| 14 | CAN 27.00.00 | 3102.40.00 |
+| 15 | NITRATO DE CALCIO | 3102.60.00 |
+| 16 | SUPERFOSFATO TRIPLO | 3103.11.00 |
+| 17 | SUPERFOSFATO SIMPLES | 3103.19.00 |
+| 18 | POTASH PLUS K41 | 3104.20.10 |
+| 19 | KCL GRANULADO 60% | 3104.20.90 |
+| 20 | POLISULFATO | 3104.90.90 |
+| 21 | TRIO 00.00.22 + 11%-MG + 22%-S | 3104.90.90 |
+| 22 | FERTILIZANTES MINERAIS OU QUÍMICOS, QUE CONTENHAM OS TRÊS ELEMENTOS FERTILIZANTES | 3105.20.00 |
+| 23 | FOSFATO MONOAMONICO | 3105.40.00 |
+| 24 | FERTILIZANTES MINERAIS OU QUÍMICOS, QUE CONTENHAM DOIS ELEMENTOS FERTILIZANTES: NITRATOS E FOSFATOS | 3105.51.00 |
+| 25 | OUTROS FERTILIZANTES MINERAIS OU QUÍMICOS, QUE CONTENHAM DOIS ELEMENTOS FERTILIZANTES | 3105.59.00 |
+| 26 | NITRATO DE POTASSIO | 3105.90.90 |
+| 27 | SOLUÇÃO DE DMPSA | 3824.99.25 |
+| 28 | SOLUÇÃO NBPT | 3824.99.89 |
 
 \* Nomenclatura Brasileira de Mercadorias/Sistema Harmonizado
 
 ## ANEXO II — ESTABELECIMENTOS IMPORTADORES – FERTILIZANTES TOCANTINS S/A
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>ESTADO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Goiás</p> </td> <td> <p>05.571.228/0009-02</p> </td> <td> <p>107022796</p> </td> <td> <p>FAZ OUVIDOR DOS CLAUDIOS, SN, CATALÃO/ GO</p> </td> </tr></tbody></table>
+| ITEM | ESTADO | CNPJ | INSCRIÇÃO ESTADUAL | ENDEREÇO |
+| --- | --- | --- | --- | --- |
+| 1 | Goiás | 05.571.228/0009-02 | 107022796 | FAZ OUVIDOR DOS CLAUDIOS, SN, CATALÃO/ GO |

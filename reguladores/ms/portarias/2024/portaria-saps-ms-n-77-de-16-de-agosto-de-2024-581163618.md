@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.071528/2014-06</p></td>      <td rowspan="1" colspan="1"><p>XXX.549.681-XX</p></td>      <td rowspan="1" colspan="1"><p>ESTHER CARINA ABELEDO MENA</p></td>      <td rowspan="1" colspan="1"><p>4205623</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>JARAGUÁ DO SUL</p></td>      <td rowspan="1" colspan="1"><p>19/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.071528/2014-06 | XXX.549.681-XX | ESTHER CARINA ABELEDO MENA | 4205623 | SC | JARAGUÁ DO SUL | 19/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.071528/2014-06</p></td>      <td rowspan="1" colspan="1"><p>XXX.549.681-XX</p></td>      <td rowspan="1" colspan="1"><p>ESTHER CARINA ABELEDO MENA</p></td>      <td rowspan="1" colspan="1"><p>4205623</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>ILHOTA</p></td>      <td rowspan="1" colspan="1"><p>30/07/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.071528/2014-06 | XXX.549.681-XX | ESTHER CARINA ABELEDO MENA | 4205623 | SC | ILHOTA | 30/07/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

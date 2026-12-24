@@ -21,7 +21,12 @@ O GERENTE DE CERTIFICAÇÃO E SEGURANÇA OPERACIONAL, no uso da atribuição que
 
 **Art. 1º** Excluir os helipontos de uso privativo abaixo do cadastro de aeródromos da ANAC, fechando-os ao tráfego aéreo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Denominação</p></td>      <td rowspan="1" colspan="1"><p>Código Identificador de Aeródromo - CIAD</p></td>      <td rowspan="1" colspan="1"><p>Município (UF)</p></td>      <td rowspan="1" colspan="1"><p>Ponto de referência do aeródromo (coordenadas geográficas)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Condor</p></td>      <td rowspan="1" colspan="1"><p>PR0106</p></td>      <td rowspan="1" colspan="1"><p>Curitiba (PR)</p></td>      <td rowspan="1" colspan="1"><p>25º 30' 56" S / 049º 17' 49" W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Destro Macro</p></td>      <td rowspan="1" colspan="1"><p>PR0104</p></td>      <td rowspan="1" colspan="1"><p>Curitiba (PR)</p></td>      <td rowspan="1" colspan="1"><p>25º 33' 30" S / 049º 18' 13" W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Supermax</p></td>      <td rowspan="1" colspan="1"><p>PR0149</p></td>      <td rowspan="1" colspan="1"><p>Curitiba (PR)</p></td>      <td rowspan="1" colspan="1"><p>25º 25' 57" S / 049º 19' 34" W</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Heliponto</p></td>      <td rowspan="1" colspan="1"><p>Ouro Verde</p></td>      <td rowspan="1" colspan="1"><p>PR0143</p></td>      <td rowspan="1" colspan="1"><p>Curitiba (PR)</p></td>      <td rowspan="1" colspan="1"><p>25º 30' 29" S / 049º 19' 56" W</p><p></p></td>     </tr>    </tbody>   </table>
+| Tipo | Denominação | Código Identificador de Aeródromo - CIAD | Município (UF) | Ponto de referência do aeródromo (coordenadas geográficas) |
+| --- | --- | --- | --- | --- |
+| Heliponto | Condor | PR0106 | Curitiba (PR) | 25º 30' 56" S / 049º 17' 49" W |
+| Heliponto | Destro Macro | PR0104 | Curitiba (PR) | 25º 33' 30" S / 049º 18' 13" W |
+| Heliponto | Supermax | PR0149 | Curitiba (PR) | 25º 25' 57" S / 049º 19' 34" W |
+| Heliponto | Ouro Verde | PR0143 | Curitiba (PR) | 25º 30' 29" S / 049º 19' 56" W |
 
 **Art. 2º** Ficam revogadas:
 

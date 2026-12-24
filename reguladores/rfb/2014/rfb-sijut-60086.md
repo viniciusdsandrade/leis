@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60086/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60086/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60086"
-sha256_texto: "e76c516981ebbff7d7691746b4b57f29b96834da441744ef6526b1e52aea4f73"
+sha256_texto: "608003458ba77f1b760268181ad176edfa59a521ae03b9be0852ee221db4f975"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Cosit nº 11, de 15 de abril de 2014
@@ -31,7 +31,13 @@ DECLARA:
 
 Março/2014
 
-<table>  	<tr>  		<td>  			<p>Código</p>  		</td>  		<td>  			<p>Moeda</p>  		</td>  		<td>  			<p>Cotação  			Compra R$</p>  		</td>  		<td>  			<p>Cotação  			Venda R$</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>220</p>  		</td>  		<td>  			<p>Dólar  			dos Estados Unidos</p>  		</td>  		<td>  			<p>2,2624</p>  		</td>  		<td>  			<p>2,2630</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>978</p>  		</td>  		<td>  			<p>Euro</p>  		</td>  		<td>  			<p>3,1162</p>  		</td>  		<td>  			<p>3,1175</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>425</p>  		</td>  		<td>  			<p>Franco  			Suíço</p>  		</td>  		<td>  			<p>2,5587</p>  		</td>  		<td>  			<p>2,5605</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>470</p>  		</td>  		<td>  			<p>Iene  			Japonês</p>  		</td>  		<td>  			<p>0,02197</p>  		</td>  		<td>  			<p>0,02197</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>540</p>  		</td>  		<td>  			<p>Libra  			Esterlina</p>  		</td>  		<td>  			<p>3,7714</p>  		</td>  		<td>  			<p>3,7733</p>  		</td>  	</tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,2624 | 2,2630 |
+| 978 | Euro | 3,1162 | 3,1175 |
+| 425 | Franco Suíço | 2,5587 | 2,5605 |
+| 470 | Iene Japonês | 0,02197 | 0,02197 |
+| 540 | Libra Esterlina | 3,7714 | 3,7733 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação na internet.
 

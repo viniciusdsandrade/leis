@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.091417/2023-07</p></td>      <td rowspan="1" colspan="1"><p>XXX.901.534-XX</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ RICARDO DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>1405599</p></td>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>BOA VISTA</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.091417/2023-07 | XXX.901.534-XX | ANDRÉ RICARDO DE FREITAS | 1405599 | RR | BOA VISTA | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.091417/2023-07</p></td>      <td rowspan="1" colspan="1"><p>XXX.901.534-XX</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ RICARDO DE FREITAS</p></td>      <td rowspan="1" colspan="1"><p>2606033</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>VENTUROSA</p></td>      <td rowspan="1" colspan="1"><p>01/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.091417/2023-07 | XXX.901.534-XX | ANDRÉ RICARDO DE FREITAS | 2606033 | PE | VENTUROSA | 01/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

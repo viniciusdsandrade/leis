@@ -771,4 +771,10 @@ Informar a formulação e critérios utilizados para calcular os valores das fun
 
 10\. GLOSSÁRIO E SIMBOLOGIAS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>SIMBOLOGIA</p> 			</td> 			<td> 			<p>DESCRIÇÃO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>a</p> 			</td> 			<td> 			<p>Idade de entrada do segurado no sistema previdenciário.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>e</p> 			</td> 			<td> 			<p>Idade de entrada do segurado no ente federativo.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>x</p> 			</td> 			<td> 			<p>Idade do segurado na data da avaliação atuarial.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>r</p> 			</td> 			<td> 			<p>Idade provável de aposentadoria do segurado projetada segundo as normas aplicáveis.</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outros</p> 			</td> 			<td> 			<p>Descrever outros caracteres apontados.</p> 			</td> 		</tr> 	</tbody> </table>
+| SIMBOLOGIA | DESCRIÇÃO |
+| --- | --- |
+| a | Idade de entrada do segurado no sistema previdenciário. |
+| e | Idade de entrada do segurado no ente federativo. |
+| x | Idade do segurado na data da avaliação atuarial. |
+| r | Idade provável de aposentadoria do segurado projetada segundo as normas aplicáveis. |
+| Outros | Descrever outros caracteres apontados. |

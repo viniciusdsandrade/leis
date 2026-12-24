@@ -31,6 +31,8 @@ PROTOCOLO ICMS 86, DE 5 DE DEZEMBRO DE 2014
 
 **Cláusula segunda** Fica acrescentado o item 58 ao Anexo Único do Protocolo ICMS 191, de 11 de dezembro de 2009, com a seguinte redação:
 
-<table><tbody><tr><td> <p><br> “ITEM</p> </td> <td> <p><br>  CÓDIGO NCM/SH</p> </td> <td> <p><br>  DESCRIÇÃO</p> </td> </tr><tr><td> <p><br> 58</p> </td> <td> <p><br>  3307.90.00</p> </td> <td> <p><br>  Soluções para lentes de contato ou para olhos artificiais”</p> </td> </tr></tbody></table>
+| “ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 58 | 3307.90.00 | Soluções para lentes de contato ou para olhos artificiais” |
 
 **Cláusula terceira** Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.

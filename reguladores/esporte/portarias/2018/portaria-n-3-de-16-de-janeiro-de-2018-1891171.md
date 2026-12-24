@@ -21,30 +21,1538 @@ A Secretária Nacional de Esporte, Educação, Lazer e Inclusão Social - Substi
 
 Tabela 1: PROPOSTAS VALIDADAS (entes públicos: estaduais, municipais e distrital e instituições públicas: estaduais, municipais e distritais).
 
-<table><tr></tr><tr><td><p>Qtd.</p></td><td><p>Número da Proposta</p></td><td><p>Nome do Proponente</p></td><td><p>UF </p></td></tr><tr><td><p>1</p></td><td><p>096359/2017</p></td><td><p>MUNICIPIO DE PORTO ACRE</p></td><td><p>AC</p></td></tr><tr><td><p>2</p></td><td><p>096314/2017</p></td><td><p>MUNICIPIO DE ACRELANDIA</p></td><td><p>AC</p></td></tr><tr><td><p>3</p></td><td><p>095869/2017</p></td><td><p>MUNICIPIO DE DELMIRO GOUVEIA</p></td><td><p>AL</p></td></tr><tr><td><p>4</p></td><td><p>095606/2017</p></td><td><p>MUNICIPIO DE CORURIPE</p></td><td><p>AL</p></td></tr><tr><td><p>5</p></td><td><p>095255/2017</p></td><td><p>MUNICIPIO DE RIO LARGO</p></td><td><p>AL</p></td></tr><tr><td><p>6</p></td><td><p>094730/2017</p></td><td><p>MUNICIPIO DE JACARE DOS HOMENS</p></td><td><p>AL</p></td></tr><tr><td><p>7</p></td><td><p>094722/2017</p></td><td><p>MUNICIPIO DE SENADOR RUI PALMEIRA</p></td><td><p>AL</p></td></tr><tr><td><p>8</p></td><td><p>094713/2017</p></td><td><p>MUNICIPIO DE OLHO D?AGUA DAS FLORES</p></td><td><p>AL</p></td></tr><tr><td><p>9</p></td><td><p>094708/2017</p></td><td><p>MUNICIPIO DE DOIS RIACHOS</p></td><td><p>AL</p></td></tr><tr><td><p>10</p></td><td><p>094690/2017</p></td><td><p>MUNICIPIO DE POCO DAS TRINCHEIRAS</p></td><td><p>AL</p></td></tr><tr><td><p>11</p></td><td><p>094681/2017</p></td><td><p>PREFEITURA MUNICIPAL DE MARAVILHA</p></td><td><p>AL</p></td></tr><tr><td><p>12</p></td><td><p>094671/2017</p></td><td><p>MUNICIPIO DE IGACI</p></td><td><p>AL</p></td></tr><tr><td><p>13</p></td><td><p>093782/2017</p></td><td><p>MUNICIPIO DE PALMEIRA DOS INDIOS</p></td><td><p>AL</p></td></tr><tr><td><p>14</p></td><td><p>095838/2017</p></td><td><p>SECRETARIA MUNICIPAL DE JUVENTUDE, ESPORTE E LAZER</p></td><td><p>AM</p></td></tr><tr><td><p>15</p></td><td><p>095463/2017</p></td><td><p>MUNICIPIO DE BARREIRINHA</p></td><td><p>AM</p></td></tr><tr><td><p>16</p></td><td><p>095364/2017</p></td><td><p>MUNICIPIO DE BORBA</p></td><td><p>AM</p></td></tr><tr><td><p>17</p></td><td><p>095072/2017</p></td><td><p>MUNICIPIO DE MANICORE</p></td><td><p>AM</p></td></tr><tr><td><p>18</p></td><td><p>094434/2017</p></td><td><p>MUNICIPIO DE PARINTINS</p></td><td><p>AM</p></td></tr><tr><td><p>19</p></td><td><p>094444/2017</p></td><td><p>MUNICIPIO DE BOA VISTA DE RAMOS</p></td><td><p>AM</p></td></tr><tr><td><p>20</p></td><td><p>094434/2017</p></td><td><p>MUNICIPIO DE PARINTINS</p></td><td><p>AM</p></td></tr><tr><td><p>21</p></td><td><p>096579/2017</p></td><td><p>MUNICIPIO DE ITAPICURU</p></td><td><p>BA</p></td></tr><tr><td><p>22</p></td><td><p>096528/2017</p></td><td><p>MUNICIPIO DE JANDAIRA</p></td><td><p>BA</p></td></tr><tr><td><p>23</p></td><td><p>096525/2017</p></td><td><p>MUNICIPIO DE JUSSIAPE</p></td><td><p>BA</p></td></tr><tr><td><p>24</p></td><td><p>096501/2017</p></td><td><p>MUNICIPIO DE LAPAO</p></td><td><p>BA</p></td></tr><tr><td><p>25</p></td><td><p>096445/2017</p></td><td><p>MUNICIPIO DE URUCUCA</p></td><td><p>BA</p></td></tr><tr><td><p>26</p></td><td><p>096428/2017</p></td><td><p>MUNICIPIO DE NOVA FATIMA</p></td><td><p>BA</p></td></tr><tr><td><p>27</p></td><td><p>096370/2017</p></td><td><p>MUNICIPIO DE MUCUGE</p></td><td><p>BA</p></td></tr><tr><td><p>28</p></td><td><p>096300/2017</p></td><td><p>PREFEITURA MUNICIPAL DE MIRANTE</p></td><td><p>BA</p></td></tr><tr><td><p>29</p></td><td><p>096270/2017</p></td><td><p>MUNICIPIO DE BELO CAMPO</p></td><td><p>BA</p></td></tr><tr><td><p>30</p></td><td><p>096265/2017</p></td><td><p>MUNICIPIO DE LAGEDO DO TABOCAL</p></td><td><p>BA</p></td></tr><tr><td><p>31</p></td><td><p>096260/2017</p></td><td><p>CATU PREFEITURA</p></td><td><p>BA</p></td></tr><tr><td><p>32</p></td><td><p>096171/2017</p></td><td><p>MUNICPIO DE PEDRAO</p></td><td><p>BA</p></td></tr><tr><td><p>33</p></td><td><p>096156/2017</p></td><td><p>MUNICIPIO DE POJUCA</p></td><td><p>BA</p></td></tr><tr><td><p>34</p></td><td><p>096101/2017</p></td><td><p>MUNICIPIO DE CORONEL JOAO SA</p></td><td><p>BA</p></td></tr><tr><td><p>35</p></td><td><p>095904/2017</p></td><td><p>MORTUGABA PREFEITURA</p></td><td><p>BA</p></td></tr><tr><td><p>36</p></td><td><p>095900/2017</p></td><td><p>MUNICIPIO DE CANDEIAS</p></td><td><p>BA</p></td></tr><tr><td><p>37</p></td><td><p>095891/2017</p></td><td><p>MUNICIPIO DE GAVIAO</p></td><td><p>BA</p></td></tr><tr><td><p>38</p></td><td><p>095885/2017</p></td><td><p>MUNICIPIO DE SANTO AMARO</p></td><td><p>BA</p></td></tr><tr><td><p>39</p></td><td><p>095879/2017</p></td><td><p>MUNICIPIO DE RIBEIRA DO POMBAL</p></td><td><p>BA</p></td></tr><tr><td><p>40</p></td><td><p>095781/2017</p></td><td><p>MUNICIPIO DE BARRO PRETO</p></td><td><p>BA</p></td></tr><tr><td><p>41</p></td><td><p>095766/2017</p></td><td><p>MUNICIPIO DE IBIPEBA</p></td><td><p>BA</p></td></tr><tr><td><p>42</p></td><td><p>095726/2017</p></td><td><p>MADRE DE DEUS PREFEITURA MUNICIPAL</p></td><td><p>BA</p></td></tr><tr><td><p>43</p></td><td><p>095623/2017</p></td><td><p>MUNICIPIO DE WENCESLAU GUIMARAES</p></td><td><p>BA</p></td></tr><tr><td><p>44</p></td><td><p>095616/2017</p></td><td><p>LAGOA REAL PREFEITURA MUNICIPAL</p></td><td><p>BA</p></td></tr><tr><td><p>45</p></td><td><p>095502/2017</p></td><td><p>SAO JOSE DA VITORIA PREFEITURA</p></td><td><p>BA</p></td></tr><tr><td><p>46</p></td><td><p>095482/2017</p></td><td><p>MUNICIPIO DE ILHEUS</p></td><td><p>BA</p></td></tr><tr><td><p>47</p></td><td><p>095388/2017</p></td><td><p>MUNICIPIO DE ITABERABA</p></td><td><p>BA</p></td></tr><tr><td><p>48</p></td><td><p>095310/2017</p></td><td><p>MUNICIPIO DE LUIS EDUARDO MAGALHAES</p></td><td><p>BA</p></td></tr><tr><td><p>49</p></td><td><p>095220/2017</p></td><td><p>MUNICIPIO DE ARAMARI</p></td><td><p>BA</p></td></tr><tr><td><p>50</p></td><td><p>095129/2017</p></td><td><p>MUNICIPIO DE NAZARE</p></td><td><p>BA</p></td></tr><tr><td><p>51</p></td><td><p>094970/2017</p></td><td><p>AUTARQUIA UNIVERSIDADE DO SUDOESTE</p></td><td><p>BA</p></td></tr><tr><td><p>52</p></td><td><p>094967/2017</p></td><td><p>MUNICIPIO DE CASA NOVA</p></td><td><p>BA</p></td></tr><tr><td><p>53</p></td><td><p>094942/2017</p></td><td><p>MUNICIPIO DE PE DE SERRA</p></td><td><p>BA</p></td></tr><tr><td><p>54</p></td><td><p>094926/2017</p></td><td><p>MUNICIPIO DE MARCIONILIO SOUZA</p></td><td><p>BA</p></td></tr><tr><td><p>55</p></td><td><p>094800/2017</p></td><td><p>MUNICIPIO DE IGRAPIUNA</p></td><td><p>BA</p></td></tr><tr><td><p>56</p></td><td><p>094697/2017</p></td><td><p>MUNICIPIO DE JUAZEIRO</p></td><td><p>BA</p></td></tr><tr><td><p>57</p></td><td><p>094635/2017</p></td><td><p>MUNICIPIO DE ITAQUARA</p></td><td><p>BA</p></td></tr><tr><td><p>58</p></td><td><p>094518/2017</p></td><td><p>MUNICIPIO DE PRADO</p></td><td><p>BA</p></td></tr><tr><td><p>59</p></td><td><p>094057/2017</p></td><td><p>MUNICIPIO DE PRESIDENTE DUTRA</p></td><td><p>BA</p></td></tr><tr><td><p>60</p></td><td><p>093880/2017</p></td><td><p>MUNICIPIO DE JAGUAQUARA</p></td><td><p>BA</p></td></tr><tr><td><p>61</p></td><td><p>093764/2017</p></td><td><p>SANTA RITA DE CASSIA PREFEITURA</p></td><td><p>BA</p></td></tr><tr><td><p>62</p></td><td><p>093736/2017</p></td><td><p>MUNICIPIO DE MANSIDAO</p></td><td><p>BA</p></td></tr><tr><td><p>63</p></td><td><p>093734/2017</p></td><td><p>MUNICIPIO DE FORMOSA DO RIO PRETO</p></td><td><p>BA</p></td></tr><tr><td><p>64</p></td><td><p>093107/2017</p></td><td><p>MUNICIPIO DE BURITIRAMA</p></td><td><p>BA</p></td></tr><tr><td><p>65</p></td><td><p>092089/2017</p></td><td><p>MUNICIPIO DE ANDARAI</p></td><td><p>BA</p></td></tr><tr><td><p>66</p></td><td><p>091258/2017</p></td><td><p>JEQUIE PREFEITURA</p></td><td><p>BA</p></td></tr><tr><td><p>67</p></td><td><p>096023/2017</p></td><td><p>MUNICIPIO DE CAMPO FORMOSO</p></td><td><p>BA</p></td></tr><tr><td><p>68</p></td><td><p>096596/2017</p></td><td><p>MUNICIPIO DE RUSSAS</p></td><td><p>CE</p></td></tr><tr><td><p>69</p></td><td><p>096594/2017</p></td><td><p>MUNICIPIO DE SAO BENEDITO</p></td><td><p>CE</p></td></tr><tr><td><p>70</p></td><td><p>096590/2017</p></td><td><p>MUNICIPIO DE ACARAU</p></td><td><p>CE</p></td></tr><tr><td><p>71</p></td><td><p>096589/2017</p></td><td><p>MUNICIPIO DE GRACA</p></td><td><p>CE</p></td></tr><tr><td><p>72</p></td><td><p>096587/2017</p></td><td><p>MUNICIPIO DE CRATO</p></td><td><p>CE</p></td></tr><tr><td><p>73</p></td><td><p>096580/2017</p></td><td><p>MUNICIPIO DE PARAMOTI</p></td><td><p>CE</p></td></tr><tr><td><p>74</p></td><td><p>094207/2017</p></td><td><p>MUNICIPIO DE ANTONINA DO NORTE</p></td><td><p>CE</p></td></tr><tr><td><p>75</p></td><td><p>094199/2017</p></td><td><p>MUNICIPIO DE FORTALEZA</p></td><td><p>CE</p></td></tr><tr><td><p>76</p></td><td><p>093959/2017</p></td><td><p>PREFEITURA MUNICIPAL DE QUIXERAMOBIM</p></td><td><p>CE</p></td></tr><tr><td><p>77</p></td><td><p>093923/2017</p></td><td><p>MUNICIPIO DE MADALENA</p></td><td><p>CE</p></td></tr><tr><td><p>78</p></td><td><p>093878/2017</p></td><td><p>MUNICIPIO DE MORAUJO</p></td><td><p>CE</p></td></tr><tr><td><p>79</p></td><td><p>093843/2017</p></td><td><p>MUNICIPIO DE VARJOTA</p></td><td><p>CE</p></td></tr><tr><td><p>80</p></td><td><p>093595/2017</p></td><td><p>MUNICIPIO DE PARACURU</p></td><td><p>CE</p></td></tr><tr><td><p>81</p></td><td><p>093452/2017</p></td><td><p>MUNICIPIO DE PEREIRO</p></td><td><p>CE</p></td></tr><tr><td><p>82</p></td><td><p>093429/2017</p></td><td><p>MUNICIPIO DE TEJUCUOCA</p></td><td><p>CE</p></td></tr><tr><td><p>83</p></td><td><p>093280/2017</p></td><td><p>MUNICIPIO DE CAUCAIA</p></td><td><p>CE</p></td></tr><tr><td><p>84</p></td><td><p>093197/2017</p></td><td><p>MUNICIPIO DE PORTEIRAS</p></td><td><p>CE</p></td></tr><tr><td><p>85</p></td><td><p>093162/2017</p></td><td><p>MUNICIPIO DE JIJOCA DE JERICOACOARA</p></td><td><p>CE</p></td></tr><tr><td><p>86</p></td><td><p>093123/2017</p></td><td><p>MUNICIPIO DE IBICUITINGA</p></td><td><p>CE</p></td></tr><tr><td><p>87</p></td><td><p>093099/2017</p></td><td><p>MUNICIPIO DE GENERAL SAMPAIO</p></td><td><p>CE</p></td></tr><tr><td><p>88</p></td><td><p>093010/2017</p></td><td><p>MUNICIPIO DE NOVA OLINDA</p></td><td><p>CE</p></td></tr><tr><td><p>89</p></td><td><p>092892/2017</p></td><td><p>MUNICIPIO DE UMIRIM</p></td><td><p>CE</p></td></tr><tr><td><p>90</p></td><td><p>092872/2017</p></td><td><p>MUNICIPIO DE NOVO ORIENTE</p></td><td><p>CE</p></td></tr><tr><td><p>91</p></td><td><p>092650/2017</p></td><td><p>MUNICIPIO DE CAMPOS SALES</p></td><td><p>CE</p></td></tr><tr><td><p>92</p></td><td><p>092627/2017</p></td><td><p>MUNICIPIO DE ARARIPE</p></td><td><p>CE</p></td></tr><tr><td><p>93</p></td><td><p>091365/2017</p></td><td><p>MUNICIPIO DE SANTA QUITERIA</p></td><td><p>CE</p></td></tr><tr><td><p>94</p></td><td><p>091295/2017</p></td><td><p>ESTADO DO CEARA</p></td><td><p>CE</p></td></tr><tr><td><p>95</p></td><td><p>091186/2017</p></td><td><p>MUNICIPIO DE ITATIRA</p></td><td><p>CE</p></td></tr><tr><td><p>96</p></td><td><p>091176/2017</p></td><td><p>MUNICIPIO DE POTENGI</p></td><td><p>CE</p></td></tr><tr><td><p>97</p></td><td><p>090951/2017</p></td><td><p>MUNICIPIO DE TABULEIRO DO NORTE</p></td><td><p>CE</p></td></tr><tr><td><p>98</p></td><td><p>096570/2017</p></td><td><p>MUNICIPIO DE BARBALHA</p></td><td><p>CE</p></td></tr><tr><td><p>99</p></td><td><p>096555/2017</p></td><td><p>MUNICIPIO DE EUSEBIO</p></td><td><p>CE</p></td></tr><tr><td><p>100</p></td><td><p>096552/2017</p></td><td><p>RERIUTABA PREFEITURA</p></td><td><p>CE</p></td></tr><tr><td><p>101</p></td><td><p>096537/2017</p></td><td><p>MUNICIPIO DE MORRINHOS</p></td><td><p>CE</p></td></tr><tr><td><p>102</p></td><td><p>096534/2017</p></td><td><p>MUNICIPIO DE CASCAVEL</p></td><td><p>CE</p></td></tr><tr><td><p>103</p></td><td><p>096533/2017</p></td><td><p>MUNICIPIO DE GUARAMIRANGA</p></td><td><p>CE</p></td></tr><tr><td><p>104</p></td><td><p>096513/2017</p></td><td><p>MUNICIPIO DE ITAREMA</p></td><td><p>CE</p></td></tr><tr><td><p>105</p></td><td><p>096510/2017</p></td><td><p>MUNICIPIO DE MUCAMBO</p></td><td><p>CE</p></td></tr><tr><td><p>106</p></td><td><p>096504/2017</p></td><td><p>MUNICIPIO DE MILHA</p></td><td><p>CE</p></td></tr><tr><td><p>107</p></td><td><p>096500/2017</p></td><td><p>BARROQUINHA PREFEITURA MUNICIPAL</p></td><td><p>CE</p></td></tr><tr><td><p>108</p></td><td><p>096478/2017</p></td><td><p>MUNICIPIO DE CARNAUBAL</p></td><td><p>CE</p></td></tr><tr><td><p>109</p></td><td><p>096468/2017</p></td><td><p>MUNICIPIO DE GUAIUBA</p></td><td><p>CE</p></td></tr><tr><td><p>110</p></td><td><p>096467/2017</p></td><td><p>MUNICIPIO DE CAPISTRANO</p></td><td><p>CE</p></td></tr><tr><td><p>111</p></td><td><p>096438/2017</p></td><td><p>MUNICIPIO DE GRANJA</p></td><td><p>CE</p></td></tr><tr><td><p>112</p></td><td><p>096419/2017</p></td><td><p>MUNICIPIO DE TURURU</p></td><td><p>CE</p></td></tr><tr><td><p>113</p></td><td><p>096408/2017</p></td><td><p>MUNICIPIO DE COREAU</p></td><td><p>CE</p></td></tr><tr><td><p>114</p></td><td><p>096395/2017</p></td><td><p>MUNICIPIO DE TIANGUA</p></td><td><p>CE</p></td></tr><tr><td><p>115</p></td><td><p>096331/2017</p></td><td><p>IBIAPINA PREFEITURA</p></td><td><p>CE</p></td></tr><tr><td><p>116</p></td><td><p>096292/2017</p></td><td><p>MUNICIPIO DE SAO GONCALO DO AMARANTE</p></td><td><p>CE</p></td></tr><tr><td><p>117</p></td><td><p>096279/2017</p></td><td><p>MUNICIPIO DE CRATEUS</p></td><td><p>CE</p></td></tr><tr><td><p>118</p></td><td><p>096258/2017</p></td><td><p>MUNICIPIO DE CARIRE</p></td><td><p>CE</p></td></tr><tr><td><p>119</p></td><td><p>096181/2017</p></td><td><p>MUNICIPIO DE CARIRIACU</p></td><td><p>CE</p></td></tr><tr><td><p>120</p></td><td><p>096178/2017</p></td><td><p>MUNICIPIO DE CROATA</p></td><td><p>CE</p></td></tr><tr><td><p>121</p></td><td><p>096136/2017</p></td><td><p>MUNICIPIO DE PENTECOSTE</p></td><td><p>CE</p></td></tr><tr><td><p>122</p></td><td><p>096098/2017</p></td><td><p>MUNICIPIO DE MERUOCA</p></td><td><p>CE</p></td></tr><tr><td><p>123</p></td><td><p>096084/2017</p></td><td><p>MUNICIPIO DE ITAPIPOCA</p></td><td><p>CE</p></td></tr><tr><td><p>124</p></td><td><p>096072/2017</p></td><td><p>MUNICIPIO DE JAGUARIBARA</p></td><td><p>CE</p></td></tr><tr><td><p>125</p></td><td><p>096049/2017</p></td><td><p>MUNICIPIO DE ARATUBA</p></td><td><p>CE</p></td></tr><tr><td><p>126</p></td><td><p>096044/2017</p></td><td><p>MUNICIPIO DE PARAMBU</p></td><td><p>CE</p></td></tr><tr><td><p>127</p></td><td><p>096013/2017</p></td><td><p>MUNICIPIO DE MAURITI</p></td><td><p>CE</p></td></tr><tr><td><p>128</p></td><td><p>095949/2017</p></td><td><p>MUNICIPIO DE CATARINA</p></td><td><p>CE</p></td></tr><tr><td><p>129</p></td><td><p>095898/2017</p></td><td><p>MUNICIPIO DE PIQUET CARNEIRO</p></td><td><p>CE</p></td></tr><tr><td><p>130</p></td><td><p>095870/2017</p></td><td><p>MUNICIPIO DE ICO</p></td><td><p>CE</p></td></tr><tr><td><p>131</p></td><td><p>095848/2017</p></td><td><p>MUNICIPIO DE JAGUARIBE</p></td><td><p>CE</p></td></tr><tr><td><p>132</p></td><td><p>095824/2017</p></td><td><p>MUNICIPIO DE JIJOCA DE JERICOACOARA</p></td><td><p>CE</p></td></tr><tr><td><p>133</p></td><td><p>095818/2017</p></td><td><p>MUNICIPIO DE IPUEIRAS</p></td><td><p>CE</p></td></tr><tr><td><p>134</p></td><td><p>095816/2017</p></td><td><p>MUNICIPIO DE IRACEMA</p></td><td><p>CE</p></td></tr><tr><td><p>135</p></td><td><p>095813/2017</p></td><td><p>MUNICIPIO DE SAO J. DO JAGUARIBE - PREFEITURA MUNICIPAL</p></td><td><p>CE</p></td></tr><tr><td><p>136</p></td><td><p>095806/2017</p></td><td><p>MUNICIPIO DE PACUJA</p></td><td><p>CE</p></td></tr><tr><td><p>137</p></td><td><p>095799/2017</p></td><td><p>MUNICIPIO DE IRAUCUBA</p></td><td><p>CE</p></td></tr><tr><td><p>138</p></td><td><p>095758/2017</p></td><td><p>MUNICIPIO DE MIRAIMA</p></td><td><p>CE</p></td></tr><tr><td><p>139</p></td><td><p>095757/2017</p></td><td><p>MUNICIPIO DE VICOSA DO CEARA/PREFEITURA MUNICIPAL</p></td><td><p>CE</p></td></tr><tr><td><p>140</p></td><td><p>095725/2017</p></td><td><p>MUNICIPIO DE MILAGRES</p></td><td><p>CE</p></td></tr><tr><td><p>141</p></td><td><p>095708/2017</p></td><td><p>MUNICIPIO DE OCARA</p></td><td><p>CE</p></td></tr><tr><td><p>142</p></td><td><p>095684/2017</p></td><td><p>PREFEITURA MUNICIPAL DE CHORO</p></td><td><p>CE</p></td></tr><tr><td><p>143</p></td><td><p>095637/2017</p></td><td><p>MUNICIPIO DE QUITERIANOPOLIS/PREFEITURA MUNICIPAL</p></td><td><p>CE</p></td></tr><tr><td><p>144</p></td><td><p>095624/2017</p></td><td><p>PARAIPABA PREFEITURA</p></td><td><p>CE</p></td></tr><tr><td><p>145</p></td><td><p>095572/2017</p></td><td><p>MUNICIPIO DE SALITRE</p></td><td><p>CE</p></td></tr><tr><td><p>146</p></td><td><p>095503/2017</p></td><td><p>MUNICIPIO DE OROS</p></td><td><p>CE</p></td></tr><tr><td><p>147</p></td><td><p>095390/2017</p></td><td><p>MUNICIPIO DE GUARACIABA DO NORTE</p></td><td><p>CE</p></td></tr><tr><td><p>148</p></td><td><p>095383/2017</p></td><td><p>MUNICIPIO DE PEDRA BRANCA</p></td><td><p>CE</p></td></tr><tr><td><p>149</p></td><td><p>095382/2017</p></td><td><p>MUNICIPIO DE SANTANA DO CARIRI</p></td><td><p>CE</p></td></tr><tr><td><p>150</p></td><td><p>095339/2017</p></td><td><p>MUNICIPIO DE BARREIRA</p></td><td><p>CE</p></td></tr><tr><td><p>151</p></td><td><p>095292/2017</p></td><td><p>MUNICIPIO DE PACATUBA - PREFEITURA MUNICIPAL</p></td><td><p>CE</p></td></tr><tr><td><p>152</p></td><td><p>095286/2017</p></td><td><p>MUNICIPIO DE ITAPAJE</p></td><td><p>CE</p></td></tr><tr><td><p>153</p></td><td><p>095253/2017</p></td><td><p>MULUNGU PREFEITURA</p></td><td><p>CE</p></td></tr><tr><td><p>154</p></td><td><p>095224/2017</p></td><td><p>MUNICIPIO DE ARACOIABA</p></td><td><p>CE</p></td></tr><tr><td><p>155</p></td><td><p>095213/2017</p></td><td><p>PREFEITURA MUNICIPAL DE CATUNDA</p></td><td><p>CE</p></td></tr><tr><td><p>156</p></td><td><p>095197/2017</p></td><td><p>MUNICIPIO DE NOVA RUSSAS</p></td><td><p>CE</p></td></tr><tr><td><p>157</p></td><td><p>095137/2017</p></td><td><p>MUNICIPIO DE CARIDADE</p></td><td><p>CE</p></td></tr><tr><td><p>158</p></td><td><p>095016/2017</p></td><td><p>MUNICIPIO DE PIRES FERREIRA</p></td><td><p>CE</p></td></tr><tr><td><p>159</p></td><td><p>094985/2017</p></td><td><p>MUNICIPIO DE PINDORETAMA</p></td><td><p>CE</p></td></tr><tr><td><p>160</p></td><td><p>094984/2017</p></td><td><p>MUNICIPIO DE SAO LUIS DO CURU</p></td><td><p>CE</p></td></tr><tr><td><p>161</p></td><td><p>094948/2017</p></td><td><p>MUNICIPIO DE MASSAPE</p></td><td><p>CE</p></td></tr><tr><td><p>162</p></td><td><p>094936/2017</p></td><td><p>MUNICIPIO DE SOBRAL</p></td><td><p>CE</p></td></tr><tr><td><p>163</p></td><td><p>094915/2017</p></td><td><p>MUNICIPIO DE DEPUTADO IRAPUAN PINHEIRO</p></td><td><p>CE</p></td></tr><tr><td><p>164</p></td><td><p>094902/2017</p></td><td><p>MUNICIPIO DE CHAVAL</p></td><td><p>CE</p></td></tr><tr><td><p>165</p></td><td><p>094870/2017</p></td><td><p>CAMOCIM PREFEITURA</p></td><td><p>CE</p></td></tr><tr><td><p>166</p></td><td><p>094856/2017</p></td><td><p>MUNICIPIO DE VARZEA ALEGRE</p></td><td><p>CE</p></td></tr><tr><td><p>167</p></td><td><p>094740/2017</p></td><td><p>MUNICIPIO DE LIMOEIRO DO NORTE</p></td><td><p>CE</p></td></tr><tr><td><p>168</p></td><td><p>094714/2017</p></td><td><p>MUNICIPIO DE JARDIM</p></td><td><p>CE</p></td></tr><tr><td><p>169</p></td><td><p>094700/2017</p></td><td><p>MUNICIPIO DE URUOCA</p></td><td><p>CE</p></td></tr><tr><td><p>170</p></td><td><p>094695/2017</p></td><td><p>MUNICIPIO DE ALTO SANTO</p></td><td><p>CE</p></td></tr><tr><td><p>171</p></td><td><p>094659/2017</p></td><td><p>MUNICIPIO DE BANABUIU</p></td><td><p>CE</p></td></tr><tr><td><p>172</p></td><td><p>094655/2017</p></td><td><p>MUNICIPIO DE ICAPUI</p></td><td><p>CE</p></td></tr><tr><td><p>173</p></td><td><p>094517/2017</p></td><td><p>MUNICIPIO DE CHOROZINHO</p></td><td><p>CE</p></td></tr><tr><td><p>174</p></td><td><p>094482/2017</p></td><td><p>MUNICIPIO DE HORIZONTE</p></td><td><p>CE</p></td></tr><tr><td><p>175</p></td><td><p>094480/2017</p></td><td><p>MUNICIPIO DE ASSARE</p></td><td><p>CE</p></td></tr><tr><td><p>176</p></td><td><p>094388/2017</p></td><td><p>SENADOR POMPEU PREFEITURA</p></td><td><p>CE</p></td></tr><tr><td><p>177</p></td><td><p>094304/2017</p></td><td><p>MUNICIPIO DE AIUABA</p></td><td><p>CE</p></td></tr><tr><td><p>178</p></td><td><p>094221/2017</p></td><td><p>MUNICIPIO DE HIDROLANDIA</p></td><td><p>CE</p></td></tr><tr><td><p>179</p></td><td><p>095203/2017</p></td><td><p>MUNICIPIO DE INDEPENDÊNCIA</p></td><td><p>CE</p></td></tr><tr><td><p>180</p></td><td><p>094622/2017</p></td><td><p>MUNICIPIO DE QUIXADÁ</p></td><td><p>CE</p></td></tr><tr><td><p>181</p></td><td><p>096032/2017</p></td><td><p>MUNICIPIO DE VENDA NOVA DO IMIGRANTE</p></td><td><p>ES</p></td></tr><tr><td><p>182</p></td><td><p>095501/2017</p></td><td><p>MUNICIPIO DE CARIACICA</p></td><td><p>ES</p></td></tr><tr><td><p>183</p></td><td><p>095116/2017</p></td><td><p>MUNICIPIO DE GUACUI</p></td><td><p>ES</p></td></tr><tr><td><p>184</p></td><td><p>095070/2017</p></td><td><p>MUNICIPIO DE MARECHAL FLORIANO</p></td><td><p>ES</p></td></tr><tr><td><p>185</p></td><td><p>095067/2017</p></td><td><p>MUNICIPIO DE CACHOEIRO DE ITAPEMIRIM</p></td><td><p>ES</p></td></tr><tr><td><p>186</p></td><td><p>094974/2017</p></td><td><p>MUNICIPIO DA SERRA</p></td><td><p>ES</p></td></tr><tr><td><p>187</p></td><td><p>094953/2017</p></td><td><p>MUNICIPIO DE IBATIBA</p></td><td><p>ES</p></td></tr><tr><td><p>188</p></td><td><p>093525/2017</p></td><td><p>MUNICIPIO DE VILA VELHA</p></td><td><p>ES</p></td></tr><tr><td><p>189</p></td><td><p>096381/2017</p></td><td><p>MUNICIPIO DE TEREZOPOLIS DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>190</p></td><td><p>096373/2017</p></td><td><p>MUNICIPIO DE SILVANIA</p></td><td><p>GO</p></td></tr><tr><td><p>191</p></td><td><p>096364/2017</p></td><td><p>PREFEITURA MUNICIPAL DE SERRANOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>192</p></td><td><p>096352/2017</p></td><td><p>MUNICIPIO DE SAO LUIZ DO NORTE</p></td><td><p>GO</p></td></tr><tr><td><p>193</p></td><td><p>096259/2017</p></td><td><p>MUNICIPIO DE MAURILANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>194</p></td><td><p>096255/2017</p></td><td><p>MUNICIPIO DE FORMOSA</p></td><td><p>GO</p></td></tr><tr><td><p>195</p></td><td><p>096191/2017</p></td><td><p>MUNICIPIO DE MUNDO NOVO</p></td><td><p>GO</p></td></tr><tr><td><p>196</p></td><td><p>096177/2017</p></td><td><p>MUNICIPIO DE MORRO AGUDO DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>197</p></td><td><p>096150/2017</p></td><td><p>MUNICIPIO DE MONTES CLAROS DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>198</p></td><td><p>096134/2017</p></td><td><p>MUNICIPIO DE CABECEIRAS</p></td><td><p>GO</p></td></tr><tr><td><p>199</p></td><td><p>096128/2017</p></td><td><p>MUNICIPIO DE MONTE ALEGRE DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>200</p></td><td><p>096116/2017</p></td><td><p>MUNICIPIO DE LEOPOLDO DE BULHOES</p></td><td><p>GO</p></td></tr><tr><td><p>201</p></td><td><p>096108/2017</p></td><td><p>MUNICIPIO DE ITARUMA</p></td><td><p>GO</p></td></tr><tr><td><p>202</p></td><td><p>096078/2017</p></td><td><p>MUNICIPIO DE IPORA</p></td><td><p>GO</p></td></tr><tr><td><p>203</p></td><td><p>096053/2017</p></td><td><p>MUNICIPIO DE GUAPO</p></td><td><p>GO</p></td></tr><tr><td><p>204</p></td><td><p>096043/2017</p></td><td><p>MUNICIPIO DE GOIANIRA</p></td><td><p>GO</p></td></tr><tr><td><p>205</p></td><td><p>096029/2017</p></td><td><p>MUNICIPIO DE GOIANAPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>206</p></td><td><p>096002/2017</p></td><td><p>MUNICIPIO DE FAINA</p></td><td><p>GO</p></td></tr><tr><td><p>207</p></td><td><p>095976/2017</p></td><td><p>MUNICIPIO DE CROMINIA</p></td><td><p>GO</p></td></tr><tr><td><p>208</p></td><td><p>095954/2017</p></td><td><p>MUNICIPIO DO CORREGO DO OURO</p></td><td><p>GO</p></td></tr><tr><td><p>209</p></td><td><p>095932/2017</p></td><td><p>MUNICIPIO DE CHAPADAO DO CEU</p></td><td><p>GO</p></td></tr><tr><td><p>210</p></td><td><p>095925/2017</p></td><td><p>MUNICIPIO DE CEZARINA</p></td><td><p>GO</p></td></tr><tr><td><p>211</p></td><td><p>095918/2017</p></td><td><p>MUNICIPIO DE CAMPOS VERDES</p></td><td><p>GO</p></td></tr></table>
+| Qtd. | Número da Proposta | Nome do Proponente | UF |
+| --- | --- | --- | --- |
+| 1 | 096359/2017 | MUNICIPIO DE PORTO ACRE | AC |
+| 2 | 096314/2017 | MUNICIPIO DE ACRELANDIA | AC |
+| 3 | 095869/2017 | MUNICIPIO DE DELMIRO GOUVEIA | AL |
+| 4 | 095606/2017 | MUNICIPIO DE CORURIPE | AL |
+| 5 | 095255/2017 | MUNICIPIO DE RIO LARGO | AL |
+| 6 | 094730/2017 | MUNICIPIO DE JACARE DOS HOMENS | AL |
+| 7 | 094722/2017 | MUNICIPIO DE SENADOR RUI PALMEIRA | AL |
+| 8 | 094713/2017 | MUNICIPIO DE OLHO D?AGUA DAS FLORES | AL |
+| 9 | 094708/2017 | MUNICIPIO DE DOIS RIACHOS | AL |
+| 10 | 094690/2017 | MUNICIPIO DE POCO DAS TRINCHEIRAS | AL |
+| 11 | 094681/2017 | PREFEITURA MUNICIPAL DE MARAVILHA | AL |
+| 12 | 094671/2017 | MUNICIPIO DE IGACI | AL |
+| 13 | 093782/2017 | MUNICIPIO DE PALMEIRA DOS INDIOS | AL |
+| 14 | 095838/2017 | SECRETARIA MUNICIPAL DE JUVENTUDE, ESPORTE E LAZER | AM |
+| 15 | 095463/2017 | MUNICIPIO DE BARREIRINHA | AM |
+| 16 | 095364/2017 | MUNICIPIO DE BORBA | AM |
+| 17 | 095072/2017 | MUNICIPIO DE MANICORE | AM |
+| 18 | 094434/2017 | MUNICIPIO DE PARINTINS | AM |
+| 19 | 094444/2017 | MUNICIPIO DE BOA VISTA DE RAMOS | AM |
+| 20 | 094434/2017 | MUNICIPIO DE PARINTINS | AM |
+| 21 | 096579/2017 | MUNICIPIO DE ITAPICURU | BA |
+| 22 | 096528/2017 | MUNICIPIO DE JANDAIRA | BA |
+| 23 | 096525/2017 | MUNICIPIO DE JUSSIAPE | BA |
+| 24 | 096501/2017 | MUNICIPIO DE LAPAO | BA |
+| 25 | 096445/2017 | MUNICIPIO DE URUCUCA | BA |
+| 26 | 096428/2017 | MUNICIPIO DE NOVA FATIMA | BA |
+| 27 | 096370/2017 | MUNICIPIO DE MUCUGE | BA |
+| 28 | 096300/2017 | PREFEITURA MUNICIPAL DE MIRANTE | BA |
+| 29 | 096270/2017 | MUNICIPIO DE BELO CAMPO | BA |
+| 30 | 096265/2017 | MUNICIPIO DE LAGEDO DO TABOCAL | BA |
+| 31 | 096260/2017 | CATU PREFEITURA | BA |
+| 32 | 096171/2017 | MUNICPIO DE PEDRAO | BA |
+| 33 | 096156/2017 | MUNICIPIO DE POJUCA | BA |
+| 34 | 096101/2017 | MUNICIPIO DE CORONEL JOAO SA | BA |
+| 35 | 095904/2017 | MORTUGABA PREFEITURA | BA |
+| 36 | 095900/2017 | MUNICIPIO DE CANDEIAS | BA |
+| 37 | 095891/2017 | MUNICIPIO DE GAVIAO | BA |
+| 38 | 095885/2017 | MUNICIPIO DE SANTO AMARO | BA |
+| 39 | 095879/2017 | MUNICIPIO DE RIBEIRA DO POMBAL | BA |
+| 40 | 095781/2017 | MUNICIPIO DE BARRO PRETO | BA |
+| 41 | 095766/2017 | MUNICIPIO DE IBIPEBA | BA |
+| 42 | 095726/2017 | MADRE DE DEUS PREFEITURA MUNICIPAL | BA |
+| 43 | 095623/2017 | MUNICIPIO DE WENCESLAU GUIMARAES | BA |
+| 44 | 095616/2017 | LAGOA REAL PREFEITURA MUNICIPAL | BA |
+| 45 | 095502/2017 | SAO JOSE DA VITORIA PREFEITURA | BA |
+| 46 | 095482/2017 | MUNICIPIO DE ILHEUS | BA |
+| 47 | 095388/2017 | MUNICIPIO DE ITABERABA | BA |
+| 48 | 095310/2017 | MUNICIPIO DE LUIS EDUARDO MAGALHAES | BA |
+| 49 | 095220/2017 | MUNICIPIO DE ARAMARI | BA |
+| 50 | 095129/2017 | MUNICIPIO DE NAZARE | BA |
+| 51 | 094970/2017 | AUTARQUIA UNIVERSIDADE DO SUDOESTE | BA |
+| 52 | 094967/2017 | MUNICIPIO DE CASA NOVA | BA |
+| 53 | 094942/2017 | MUNICIPIO DE PE DE SERRA | BA |
+| 54 | 094926/2017 | MUNICIPIO DE MARCIONILIO SOUZA | BA |
+| 55 | 094800/2017 | MUNICIPIO DE IGRAPIUNA | BA |
+| 56 | 094697/2017 | MUNICIPIO DE JUAZEIRO | BA |
+| 57 | 094635/2017 | MUNICIPIO DE ITAQUARA | BA |
+| 58 | 094518/2017 | MUNICIPIO DE PRADO | BA |
+| 59 | 094057/2017 | MUNICIPIO DE PRESIDENTE DUTRA | BA |
+| 60 | 093880/2017 | MUNICIPIO DE JAGUAQUARA | BA |
+| 61 | 093764/2017 | SANTA RITA DE CASSIA PREFEITURA | BA |
+| 62 | 093736/2017 | MUNICIPIO DE MANSIDAO | BA |
+| 63 | 093734/2017 | MUNICIPIO DE FORMOSA DO RIO PRETO | BA |
+| 64 | 093107/2017 | MUNICIPIO DE BURITIRAMA | BA |
+| 65 | 092089/2017 | MUNICIPIO DE ANDARAI | BA |
+| 66 | 091258/2017 | JEQUIE PREFEITURA | BA |
+| 67 | 096023/2017 | MUNICIPIO DE CAMPO FORMOSO | BA |
+| 68 | 096596/2017 | MUNICIPIO DE RUSSAS | CE |
+| 69 | 096594/2017 | MUNICIPIO DE SAO BENEDITO | CE |
+| 70 | 096590/2017 | MUNICIPIO DE ACARAU | CE |
+| 71 | 096589/2017 | MUNICIPIO DE GRACA | CE |
+| 72 | 096587/2017 | MUNICIPIO DE CRATO | CE |
+| 73 | 096580/2017 | MUNICIPIO DE PARAMOTI | CE |
+| 74 | 094207/2017 | MUNICIPIO DE ANTONINA DO NORTE | CE |
+| 75 | 094199/2017 | MUNICIPIO DE FORTALEZA | CE |
+| 76 | 093959/2017 | PREFEITURA MUNICIPAL DE QUIXERAMOBIM | CE |
+| 77 | 093923/2017 | MUNICIPIO DE MADALENA | CE |
+| 78 | 093878/2017 | MUNICIPIO DE MORAUJO | CE |
+| 79 | 093843/2017 | MUNICIPIO DE VARJOTA | CE |
+| 80 | 093595/2017 | MUNICIPIO DE PARACURU | CE |
+| 81 | 093452/2017 | MUNICIPIO DE PEREIRO | CE |
+| 82 | 093429/2017 | MUNICIPIO DE TEJUCUOCA | CE |
+| 83 | 093280/2017 | MUNICIPIO DE CAUCAIA | CE |
+| 84 | 093197/2017 | MUNICIPIO DE PORTEIRAS | CE |
+| 85 | 093162/2017 | MUNICIPIO DE JIJOCA DE JERICOACOARA | CE |
+| 86 | 093123/2017 | MUNICIPIO DE IBICUITINGA | CE |
+| 87 | 093099/2017 | MUNICIPIO DE GENERAL SAMPAIO | CE |
+| 88 | 093010/2017 | MUNICIPIO DE NOVA OLINDA | CE |
+| 89 | 092892/2017 | MUNICIPIO DE UMIRIM | CE |
+| 90 | 092872/2017 | MUNICIPIO DE NOVO ORIENTE | CE |
+| 91 | 092650/2017 | MUNICIPIO DE CAMPOS SALES | CE |
+| 92 | 092627/2017 | MUNICIPIO DE ARARIPE | CE |
+| 93 | 091365/2017 | MUNICIPIO DE SANTA QUITERIA | CE |
+| 94 | 091295/2017 | ESTADO DO CEARA | CE |
+| 95 | 091186/2017 | MUNICIPIO DE ITATIRA | CE |
+| 96 | 091176/2017 | MUNICIPIO DE POTENGI | CE |
+| 97 | 090951/2017 | MUNICIPIO DE TABULEIRO DO NORTE | CE |
+| 98 | 096570/2017 | MUNICIPIO DE BARBALHA | CE |
+| 99 | 096555/2017 | MUNICIPIO DE EUSEBIO | CE |
+| 100 | 096552/2017 | RERIUTABA PREFEITURA | CE |
+| 101 | 096537/2017 | MUNICIPIO DE MORRINHOS | CE |
+| 102 | 096534/2017 | MUNICIPIO DE CASCAVEL | CE |
+| 103 | 096533/2017 | MUNICIPIO DE GUARAMIRANGA | CE |
+| 104 | 096513/2017 | MUNICIPIO DE ITAREMA | CE |
+| 105 | 096510/2017 | MUNICIPIO DE MUCAMBO | CE |
+| 106 | 096504/2017 | MUNICIPIO DE MILHA | CE |
+| 107 | 096500/2017 | BARROQUINHA PREFEITURA MUNICIPAL | CE |
+| 108 | 096478/2017 | MUNICIPIO DE CARNAUBAL | CE |
+| 109 | 096468/2017 | MUNICIPIO DE GUAIUBA | CE |
+| 110 | 096467/2017 | MUNICIPIO DE CAPISTRANO | CE |
+| 111 | 096438/2017 | MUNICIPIO DE GRANJA | CE |
+| 112 | 096419/2017 | MUNICIPIO DE TURURU | CE |
+| 113 | 096408/2017 | MUNICIPIO DE COREAU | CE |
+| 114 | 096395/2017 | MUNICIPIO DE TIANGUA | CE |
+| 115 | 096331/2017 | IBIAPINA PREFEITURA | CE |
+| 116 | 096292/2017 | MUNICIPIO DE SAO GONCALO DO AMARANTE | CE |
+| 117 | 096279/2017 | MUNICIPIO DE CRATEUS | CE |
+| 118 | 096258/2017 | MUNICIPIO DE CARIRE | CE |
+| 119 | 096181/2017 | MUNICIPIO DE CARIRIACU | CE |
+| 120 | 096178/2017 | MUNICIPIO DE CROATA | CE |
+| 121 | 096136/2017 | MUNICIPIO DE PENTECOSTE | CE |
+| 122 | 096098/2017 | MUNICIPIO DE MERUOCA | CE |
+| 123 | 096084/2017 | MUNICIPIO DE ITAPIPOCA | CE |
+| 124 | 096072/2017 | MUNICIPIO DE JAGUARIBARA | CE |
+| 125 | 096049/2017 | MUNICIPIO DE ARATUBA | CE |
+| 126 | 096044/2017 | MUNICIPIO DE PARAMBU | CE |
+| 127 | 096013/2017 | MUNICIPIO DE MAURITI | CE |
+| 128 | 095949/2017 | MUNICIPIO DE CATARINA | CE |
+| 129 | 095898/2017 | MUNICIPIO DE PIQUET CARNEIRO | CE |
+| 130 | 095870/2017 | MUNICIPIO DE ICO | CE |
+| 131 | 095848/2017 | MUNICIPIO DE JAGUARIBE | CE |
+| 132 | 095824/2017 | MUNICIPIO DE JIJOCA DE JERICOACOARA | CE |
+| 133 | 095818/2017 | MUNICIPIO DE IPUEIRAS | CE |
+| 134 | 095816/2017 | MUNICIPIO DE IRACEMA | CE |
+| 135 | 095813/2017 | MUNICIPIO DE SAO J. DO JAGUARIBE - PREFEITURA MUNICIPAL | CE |
+| 136 | 095806/2017 | MUNICIPIO DE PACUJA | CE |
+| 137 | 095799/2017 | MUNICIPIO DE IRAUCUBA | CE |
+| 138 | 095758/2017 | MUNICIPIO DE MIRAIMA | CE |
+| 139 | 095757/2017 | MUNICIPIO DE VICOSA DO CEARA/PREFEITURA MUNICIPAL | CE |
+| 140 | 095725/2017 | MUNICIPIO DE MILAGRES | CE |
+| 141 | 095708/2017 | MUNICIPIO DE OCARA | CE |
+| 142 | 095684/2017 | PREFEITURA MUNICIPAL DE CHORO | CE |
+| 143 | 095637/2017 | MUNICIPIO DE QUITERIANOPOLIS/PREFEITURA MUNICIPAL | CE |
+| 144 | 095624/2017 | PARAIPABA PREFEITURA | CE |
+| 145 | 095572/2017 | MUNICIPIO DE SALITRE | CE |
+| 146 | 095503/2017 | MUNICIPIO DE OROS | CE |
+| 147 | 095390/2017 | MUNICIPIO DE GUARACIABA DO NORTE | CE |
+| 148 | 095383/2017 | MUNICIPIO DE PEDRA BRANCA | CE |
+| 149 | 095382/2017 | MUNICIPIO DE SANTANA DO CARIRI | CE |
+| 150 | 095339/2017 | MUNICIPIO DE BARREIRA | CE |
+| 151 | 095292/2017 | MUNICIPIO DE PACATUBA - PREFEITURA MUNICIPAL | CE |
+| 152 | 095286/2017 | MUNICIPIO DE ITAPAJE | CE |
+| 153 | 095253/2017 | MULUNGU PREFEITURA | CE |
+| 154 | 095224/2017 | MUNICIPIO DE ARACOIABA | CE |
+| 155 | 095213/2017 | PREFEITURA MUNICIPAL DE CATUNDA | CE |
+| 156 | 095197/2017 | MUNICIPIO DE NOVA RUSSAS | CE |
+| 157 | 095137/2017 | MUNICIPIO DE CARIDADE | CE |
+| 158 | 095016/2017 | MUNICIPIO DE PIRES FERREIRA | CE |
+| 159 | 094985/2017 | MUNICIPIO DE PINDORETAMA | CE |
+| 160 | 094984/2017 | MUNICIPIO DE SAO LUIS DO CURU | CE |
+| 161 | 094948/2017 | MUNICIPIO DE MASSAPE | CE |
+| 162 | 094936/2017 | MUNICIPIO DE SOBRAL | CE |
+| 163 | 094915/2017 | MUNICIPIO DE DEPUTADO IRAPUAN PINHEIRO | CE |
+| 164 | 094902/2017 | MUNICIPIO DE CHAVAL | CE |
+| 165 | 094870/2017 | CAMOCIM PREFEITURA | CE |
+| 166 | 094856/2017 | MUNICIPIO DE VARZEA ALEGRE | CE |
+| 167 | 094740/2017 | MUNICIPIO DE LIMOEIRO DO NORTE | CE |
+| 168 | 094714/2017 | MUNICIPIO DE JARDIM | CE |
+| 169 | 094700/2017 | MUNICIPIO DE URUOCA | CE |
+| 170 | 094695/2017 | MUNICIPIO DE ALTO SANTO | CE |
+| 171 | 094659/2017 | MUNICIPIO DE BANABUIU | CE |
+| 172 | 094655/2017 | MUNICIPIO DE ICAPUI | CE |
+| 173 | 094517/2017 | MUNICIPIO DE CHOROZINHO | CE |
+| 174 | 094482/2017 | MUNICIPIO DE HORIZONTE | CE |
+| 175 | 094480/2017 | MUNICIPIO DE ASSARE | CE |
+| 176 | 094388/2017 | SENADOR POMPEU PREFEITURA | CE |
+| 177 | 094304/2017 | MUNICIPIO DE AIUABA | CE |
+| 178 | 094221/2017 | MUNICIPIO DE HIDROLANDIA | CE |
+| 179 | 095203/2017 | MUNICIPIO DE INDEPENDÊNCIA | CE |
+| 180 | 094622/2017 | MUNICIPIO DE QUIXADÁ | CE |
+| 181 | 096032/2017 | MUNICIPIO DE VENDA NOVA DO IMIGRANTE | ES |
+| 182 | 095501/2017 | MUNICIPIO DE CARIACICA | ES |
+| 183 | 095116/2017 | MUNICIPIO DE GUACUI | ES |
+| 184 | 095070/2017 | MUNICIPIO DE MARECHAL FLORIANO | ES |
+| 185 | 095067/2017 | MUNICIPIO DE CACHOEIRO DE ITAPEMIRIM | ES |
+| 186 | 094974/2017 | MUNICIPIO DA SERRA | ES |
+| 187 | 094953/2017 | MUNICIPIO DE IBATIBA | ES |
+| 188 | 093525/2017 | MUNICIPIO DE VILA VELHA | ES |
+| 189 | 096381/2017 | MUNICIPIO DE TEREZOPOLIS DE GOIAS | GO |
+| 190 | 096373/2017 | MUNICIPIO DE SILVANIA | GO |
+| 191 | 096364/2017 | PREFEITURA MUNICIPAL DE SERRANOPOLIS | GO |
+| 192 | 096352/2017 | MUNICIPIO DE SAO LUIZ DO NORTE | GO |
+| 193 | 096259/2017 | MUNICIPIO DE MAURILANDIA | GO |
+| 194 | 096255/2017 | MUNICIPIO DE FORMOSA | GO |
+| 195 | 096191/2017 | MUNICIPIO DE MUNDO NOVO | GO |
+| 196 | 096177/2017 | MUNICIPIO DE MORRO AGUDO DE GOIAS | GO |
+| 197 | 096150/2017 | MUNICIPIO DE MONTES CLAROS DE GOIAS | GO |
+| 198 | 096134/2017 | MUNICIPIO DE CABECEIRAS | GO |
+| 199 | 096128/2017 | MUNICIPIO DE MONTE ALEGRE DE GOIAS | GO |
+| 200 | 096116/2017 | MUNICIPIO DE LEOPOLDO DE BULHOES | GO |
+| 201 | 096108/2017 | MUNICIPIO DE ITARUMA | GO |
+| 202 | 096078/2017 | MUNICIPIO DE IPORA | GO |
+| 203 | 096053/2017 | MUNICIPIO DE GUAPO | GO |
+| 204 | 096043/2017 | MUNICIPIO DE GOIANIRA | GO |
+| 205 | 096029/2017 | MUNICIPIO DE GOIANAPOLIS | GO |
+| 206 | 096002/2017 | MUNICIPIO DE FAINA | GO |
+| 207 | 095976/2017 | MUNICIPIO DE CROMINIA | GO |
+| 208 | 095954/2017 | MUNICIPIO DO CORREGO DO OURO | GO |
+| 209 | 095932/2017 | MUNICIPIO DE CHAPADAO DO CEU | GO |
+| 210 | 095925/2017 | MUNICIPIO DE CEZARINA | GO |
+| 211 | 095918/2017 | MUNICIPIO DE CAMPOS VERDES | GO |
 
-<table><tr><td><p>212</p></td><td><p>095913/2017</p></td><td><p>MUNICIPIO DE CAMPOS BELOS</p></td><td><p>GO</p></td></tr><tr><td><p>213</p></td><td><p>095912/2017</p></td><td><p>MUNICIPIO DE JESUPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>214</p></td><td><p>095908/2017</p></td><td><p>MUNICIPIO DE CAMPINORTE</p></td><td><p>GO</p></td></tr><tr><td><p>215</p></td><td><p>095902/2017</p></td><td><p>MUNICIPIO DE CAMPINACU</p></td><td><p>GO</p></td></tr><tr><td><p>216</p></td><td><p>095895/2017</p></td><td><p>MUNICIPIO DE CAMPESTRE DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>217</p></td><td><p>095877/2017</p></td><td><p>MUNICIPIO DE BURITINOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>218</p></td><td><p>095815/2017</p></td><td><p>MUNICIPIO DE NAZARIO</p></td><td><p>GO</p></td></tr><tr><td><p>219</p></td><td><p>095779/2017</p></td><td><p>MUNICIPIO DE BURITI ALEGRE</p></td><td><p>GO</p></td></tr><tr><td><p>220</p></td><td><p>095755/2017</p></td><td><p>MUNICIPIO DE ARENOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>221</p></td><td><p>095745/2017</p></td><td><p>MUNICIPIO DE APARECIDA DO RIO DOCE</p></td><td><p>GO</p></td></tr><tr><td><p>222</p></td><td><p>095741/2017</p></td><td><p>MUNICIPIO DE ARAGOIANIA</p></td><td><p>GO</p></td></tr><tr><td><p>223</p></td><td><p>095690/2017</p></td><td><p>MUNICIPIO DE SANTA BARBARA DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>224</p></td><td><p>095674/2017</p></td><td><p>MUNICIPIO DE BELA VISTA DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>225</p></td><td><p>095650/2017</p></td><td><p>MUNICIPIO DE ARAGARCAS</p></td><td><p>GO</p></td></tr><tr><td><p>226</p></td><td><p>095598/2017</p></td><td><p>MUNICIPIO DE OURO VERDE DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>227</p></td><td><p>095555/2017</p></td><td><p>PREFEITURA MUNICIPAL DE MONTIVIDIU</p></td><td><p>GO</p></td></tr><tr><td><p>228</p></td><td><p>095554/2017</p></td><td><p>MUNICIPIO DE MOSSAMEDES</p></td><td><p>GO</p></td></tr><tr><td><p>229</p></td><td><p>095534/2017</p></td><td><p>MUNICIPIO DE MAIRIPOTABA</p></td><td><p>GO</p></td></tr><tr><td><p>230</p></td><td><p>095318/2017</p></td><td><p>MUNICIPIO DE ITAUCU</p></td><td><p>GO</p></td></tr><tr><td><p>231</p></td><td><p>095298/2017</p></td><td><p>MUNICIPIO DE ITAPIRAPUA</p></td><td><p>GO</p></td></tr><tr><td><p>232</p></td><td><p>095276/2017</p></td><td><p>INDIARA PREFEITURA MUNICIPAL</p></td><td><p>GO</p></td></tr><tr><td><p>233</p></td><td><p>095179/2017</p></td><td><p>MUNICIPIO DE INACIOLANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>234</p></td><td><p>095151/2017</p></td><td><p>MUNICIPIO DE GOUVELANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>235</p></td><td><p>095143/2017</p></td><td><p>MUNICIPIO DE SIMOLANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>236</p></td><td><p>095136/2017</p></td><td><p>MUNICIPIO DE CRISTIANOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>237</p></td><td><p>095120/2017</p></td><td><p>MUNICIPIO DE LUZIANIA</p></td><td><p>GO</p></td></tr><tr><td><p>238</p></td><td><p>095104/2017</p></td><td><p>MUNICIPIO DE CACHOEIRA DOURADA</p></td><td><p>GO</p></td></tr><tr><td><p>239</p></td><td><p>095028/2017</p></td><td><p>MUNICIPIO DE AVELINOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>240</p></td><td><p>094831/2017</p></td><td><p>MUNICIPIO DE MARZAGAO</p></td><td><p>GO</p></td></tr><tr><td><p>241</p></td><td><p>094205/2017</p></td><td><p>MUNICIPIO DE GOIANIA</p></td><td><p>GO</p></td></tr><tr><td><p>242</p></td><td><p>092989/2017</p></td><td><p>MUNICIPIO DE JATAI</p></td><td><p>GO</p></td></tr><tr><td><p>243</p></td><td><p>092576/2017</p></td><td><p>MUNICIPIO DE CALDAZINHA</p></td><td><p>GO</p></td></tr><tr><td><p>244</p></td><td><p>091030/2017</p></td><td><p>MUNICIPIO DE NOVO GAMA</p></td><td><p>GO</p></td></tr><tr><td><p>245</p></td><td><p>096530/2017</p></td><td><p>MUNICIPIO DE BURITI BRAVO</p></td><td><p>MA</p></td></tr><tr><td><p>246</p></td><td><p>096173/2017</p></td><td><p>MUNICIPIO DE CARUTAPERA</p></td><td><p>MA</p></td></tr><tr><td><p>247</p></td><td><p>095933/2017</p></td><td><p>MUNICIPIO DE IGARAPE DO MEIO</p></td><td><p>MA</p></td></tr><tr><td><p>248</p></td><td><p>095802/2017</p></td><td><p>MUNICIPIO DE VARGEM GRANDE</p></td><td><p>MA</p></td></tr><tr><td><p>249</p></td><td><p>095632/2017</p></td><td><p>MUNICIPIO DE CODO</p></td><td><p>MA</p></td></tr><tr><td><p>250</p></td><td><p>094947/2017</p></td><td><p>MUNICIPIO DE GRAJAU</p></td><td><p>MA</p></td></tr><tr><td><p>251</p></td><td><p>093991/2017</p></td><td><p>MUNICIPIO DE ACAILANDIA</p></td><td><p>MA</p></td></tr><tr><td><p>252</p></td><td><p>093102/2017</p></td><td><p>MUNICIPIO DE SAO MATEUS DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>253</p></td><td><p>095090/2017</p></td><td><p>MUNICIPIO DE ARCEBURGO</p></td><td><p>MG</p></td></tr><tr><td><p>254</p></td><td><p>094955/2017</p></td><td><p>MUNICIPIO DE IBIRITE</p></td><td><p>MG</p></td></tr><tr><td><p>255</p></td><td><p>094932/2017</p></td><td><p>MUNICIPIO DE JABOTICATUBAS</p></td><td><p>MG</p></td></tr><tr><td><p>256</p></td><td><p>094917/2017</p></td><td><p>MUNICIPIO DE FORTUNA DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>257</p></td><td><p>094897/2017</p></td><td><p>MUNICIPIO DE TAIOBEIRAS</p></td><td><p>MG</p></td></tr><tr><td><p>258</p></td><td><p>094847/2017</p></td><td><p>MUNICIPIO DE PEDRA DO ANTA</p></td><td><p>MG</p></td></tr><tr><td><p>259</p></td><td><p>094839/2017</p></td><td><p>MUNICIPIO DE SANTA CRUZ DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>260</p></td><td><p>094834/2017</p></td><td><p>MUNICIPIO DE POMPEU</p></td><td><p>MG</p></td></tr><tr><td><p>261</p></td><td><p>094819/2017</p></td><td><p>MUNICIPIO DE CORACAO DE JESUS</p></td><td><p>MG</p></td></tr><tr><td><p>262</p></td><td><p>094779/2017</p></td><td><p>MUNICIPIO DE CRISTALIA</p></td><td><p>MG</p></td></tr><tr><td><p>263</p></td><td><p>094614/2017</p></td><td><p>MUNICIPIO DE CAETE</p></td><td><p>MG</p></td></tr><tr><td><p>264</p></td><td><p>094601/2017</p></td><td><p>MUNICIPIO DE ITAPECERICA</p></td><td><p>MG</p></td></tr><tr><td><p>265</p></td><td><p>094595/2017</p></td><td><p>MUNICIPIO DE CATAGUASES</p></td><td><p>MG</p></td></tr><tr><td><p>266</p></td><td><p>094527/2017</p></td><td><p>MUNICIPIO DE NEPOMUCENO</p></td><td><p>MG</p></td></tr><tr><td><p>267</p></td><td><p>094494/2017</p></td><td><p>MUNICIPIO DE RIBEIRAO DAS NEVES</p></td><td><p>MG</p></td></tr><tr><td><p>268</p></td><td><p>094488/2017</p></td><td><p>MUNICIPIO DE VARGEM GRANDE DO RIO PARDO</p></td><td><p>MG</p></td></tr><tr><td><p>269</p></td><td><p>094460/2017</p></td><td><p>MUNICIPIO DE CONCEICAO DAS ALAGOAS</p></td><td><p>MG</p></td></tr><tr><td><p>270</p></td><td><p>094409/2017</p></td><td><p>MUNICIPIO DE FELICIO DOS SANTOS </p></td><td><p>MG</p></td></tr><tr><td><p>271</p></td><td><p>094358/2017</p></td><td><p>MUNICIPIO DE BONFINOPOLIS DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>272</p></td><td><p>094295/2017</p></td><td><p>MUNICIPIO DE SENHORA DOS REMEDIOS</p></td><td><p>MG</p></td></tr><tr><td><p>273</p></td><td><p>094180/2017</p></td><td><p>MUNICIPIO DE FORMIGA</p></td><td><p>MG</p></td></tr><tr><td><p>274</p></td><td><p>094151/2017</p></td><td><p>MUNICIPIO DE CHAPADA GAUCHA </p></td><td><p>MG</p></td></tr><tr><td><p>275</p></td><td><p>094111/2017</p></td><td><p>MUNICIPIO DE CONSELHEIRO LAFAIETE</p></td><td><p>MG</p></td></tr><tr><td><p>276</p></td><td><p>094096/2017</p></td><td><p>MUNICIPIO DE PIRAPORA- </p></td><td><p>MG</p></td></tr><tr><td><p>277</p></td><td><p>094090/2017</p></td><td><p>CLAUDIO PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>278</p></td><td><p>094083/2017</p></td><td><p>MUNICIPIO DE BOA ESPERANCA</p></td><td><p>MG</p></td></tr><tr><td><p>279</p></td><td><p>094063/2017</p></td><td><p>MUNICIPIO DE SERRA DO SALITRE</p></td><td><p>MG</p></td></tr><tr><td><p>280</p></td><td><p>093988/2017</p></td><td><p>MUNICIPIO DE JANAUBA</p></td><td><p>MG</p></td></tr><tr><td><p>281</p></td><td><p>093862/2017</p></td><td><p>MUNICIPIO DE TAQUARACU DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>282</p></td><td><p>093834/2017</p></td><td><p>MUNICIPIO DE ESMERALDAS</p></td><td><p>MG</p></td></tr><tr><td><p>283</p></td><td><p>093807/2017</p></td><td><p>MUNICIPIO DE CARANDAI</p></td><td><p>MG</p></td></tr><tr><td><p>284</p></td><td><p>093786/2017</p></td><td><p>MUNICIPIO DE LIMEIRA DO OESTE</p></td><td><p>MG</p></td></tr><tr><td><p>285</p></td><td><p>093693/2017</p></td><td><p>MUNICIPIO DE JOSE GONCALVES DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>286</p></td><td><p>093351/2017</p></td><td><p>MUNICIPIO DE CORONEL PACHECO</p></td><td><p>MG</p></td></tr><tr><td><p>287</p></td><td><p>093250/2017</p></td><td><p>MUNICIPIO DE DORES DE GUANHAES</p></td><td><p>MG</p></td></tr><tr><td><p>288</p></td><td><p>093159/2017</p></td><td><p>MUNICIPIO DE IPATINGA</p></td><td><p>MG</p></td></tr><tr><td><p>289</p></td><td><p>093143/2017</p></td><td><p>MUNICIPIO DE ITAMARATI DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>290</p></td><td><p>093098/2017</p></td><td><p>MUNICIPIO DE BARAO DE COCAIS</p></td><td><p>MG</p></td></tr><tr><td><p>291</p></td><td><p>093084/2017</p></td><td><p>MUNICIPIO DE SAO JOAO NEPOMUCENO</p></td><td><p>MG</p></td></tr><tr><td><p>292</p></td><td><p>093027/2017</p></td><td><p>MUNICIPIO DE JAGUARACU</p></td><td><p>MG</p></td></tr><tr><td><p>293</p></td><td><p>092743/2017</p></td><td><p>UNIVERSIDADE DO ESTADO DE MINAS GERAIS</p></td><td><p>MG</p></td></tr><tr><td><p>294</p></td><td><p>092722/2017</p></td><td><p>MUNICIPIO DE BETIM</p></td><td><p>MG</p></td></tr><tr><td><p>295</p></td><td><p>092719/2017</p></td><td><p>MUNICIPIO DE SANTA EFIGENIA DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>296</p></td><td><p>092664/2017</p></td><td><p>MUNICIPIO DE ALEM PARAIBA</p></td><td><p>MG</p></td></tr><tr><td><p>297</p></td><td><p>092588/2017</p></td><td><p>MUNICIPIO DE GOIANA</p></td><td><p>MG</p></td></tr><tr><td><p>298</p></td><td><p>092582/2017</p></td><td><p>MUNICIPIO DE VERDELANDIA</p></td><td><p>MG</p></td></tr><tr><td><p>299</p></td><td><p>091889/2017</p></td><td><p>MUNICIPIO DE SABARA</p></td><td><p>MG</p></td></tr><tr><td><p>300</p></td><td><p>091472/2017</p></td><td><p>MUNICIPIO DE MATIPO</p></td><td><p>MG</p></td></tr><tr><td><p>301</p></td><td><p>091424/2017</p></td><td><p>MUNICIPIO DE GOIANA</p></td><td><p>MG</p></td></tr><tr><td><p>302</p></td><td><p>090952/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DA PONTE</p></td><td><p>MG</p></td></tr><tr><td><p>303</p></td><td><p>090898/2017</p></td><td><p>MUNICIPIO DE JEQUITIBA</p></td><td><p>MG</p></td></tr><tr><td><p>304</p></td><td><p>090891/2017</p></td><td><p>ALVINOPOLIS PREFEITURA MUNICIPAL</p></td><td><p>MG</p></td></tr><tr><td><p>305</p></td><td><p>090845/2017</p></td><td><p>MUNICIPIO DE RIO VERMELHO</p></td><td><p>MG</p></td></tr><tr><td><p>306</p></td><td><p>090303/2017</p></td><td><p>MUNICIPIO DE ITAGUARA</p></td><td><p>MG</p></td></tr><tr><td><p>307</p></td><td><p>096575/2017</p></td><td><p>MUNICIPIO DE MESQUITA</p></td><td><p>MG</p></td></tr><tr><td><p>308</p></td><td><p>096548/2017</p></td><td><p>SAO JOAO DAS MISSOES PREFEITURA MUNICIPAL</p></td><td><p>MG</p></td></tr><tr><td><p>309</p></td><td><p>096446/2017</p></td><td><p>MUNICIPIO DE INDAIABIRA</p></td><td><p>MG</p></td></tr><tr><td><p>310</p></td><td><p>096410/2017</p></td><td><p>MUNICIPIO DE BONITO DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>311</p></td><td><p>096316/2017</p></td><td><p>MUNICIPIO DE TEOFILO OTONI</p></td><td><p>MG</p></td></tr><tr><td><p>312</p></td><td><p>096155/2017</p></td><td><p>MUNICIPIO DE PRATA</p></td><td><p>MG</p></td></tr><tr><td><p>313</p></td><td><p>096122/2017</p></td><td><p>PREFEITURA MUNICIPAL DE JOAO MONLEVADE</p></td><td><p>MG</p></td></tr><tr><td><p>314</p></td><td><p>096110/2017</p></td><td><p>MUNICIPIO DE BOCAIUVA</p></td><td><p>MG</p></td></tr><tr><td><p>315</p></td><td><p>096081/2017</p></td><td><p>MUNICIPIO DE BRASOPOLIS</p></td><td><p>MG</p></td></tr><tr><td><p>316</p></td><td><p>096019/2017</p></td><td><p>MUNICIPIO DE CABECEIRA GRANDE</p></td><td><p>MG</p></td></tr><tr><td><p>317</p></td><td><p>095980/2017</p></td><td><p>MUNICIPIO DE POUSO ALEGRE</p></td><td><p>MG</p></td></tr><tr><td><p>318</p></td><td><p>095973/2017</p></td><td><p>MONTE ALEGRE PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>319</p></td><td><p>095966/2017</p></td><td><p>MUNICIPIO DE PARACATU</p></td><td><p>MG</p></td></tr><tr><td><p>320</p></td><td><p>095952/2017</p></td><td><p>PREFEITURA MUNICIPAL DE PONTO DOS VOLANTES</p></td><td><p>MG</p></td></tr><tr><td><p>321</p></td><td><p>095935/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO RETIRO</p></td><td><p>MG</p></td></tr><tr><td><p>322</p></td><td><p>095907/2017</p></td><td><p>MUNICIPIO DE TUPACIGUARA</p></td><td><p>MG</p></td></tr><tr><td><p>323</p></td><td><p>095785/2017</p></td><td><p>MUNICIPIO DE CONGONHAS DO NORTE</p></td><td><p>MG</p></td></tr><tr><td><p>324</p></td><td><p>095772/2017</p></td><td><p>MUNICIPIO DE RESSAQUINHA</p></td><td><p>MG</p></td></tr><tr><td><p>325</p></td><td><p>095750/2017</p></td><td><p>MUNICIPIO DE ITAPEVA</p></td><td><p>MG</p></td></tr><tr><td><p>326</p></td><td><p>095689/2017</p></td><td><p>MUNICIPIO DE JEQUERI</p></td><td><p>MG</p></td></tr><tr><td><p>327</p></td><td><p>095677/2017</p></td><td><p>MUNICIPIO DE SAO MIGUEL DO ANTA</p></td><td><p>MG</p></td></tr><tr><td><p>328</p></td><td><p>095672/2017</p></td><td><p>MUNICIPIO DE PRADOS</p></td><td><p>MG</p></td></tr><tr><td><p>329</p></td><td><p>095663/2017</p></td><td><p>PREFEITURA MUNICIPAL DE GUIMARANIA</p></td><td><p>MG</p></td></tr><tr><td><p>330</p></td><td><p>095658/2017</p></td><td><p>PREFEITURA MUNICIPAL DE PIRANGA</p></td><td><p>MG</p></td></tr><tr><td><p>331</p></td><td><p>095635/2017</p></td><td><p>MUNICIPIO DE RAPOSOS</p></td><td><p>MG</p></td></tr><tr><td><p>332</p></td><td><p>095631/2017</p></td><td><p>MUNICIPIO DE CAMPO BELO</p></td><td><p>MG</p></td></tr><tr><td><p>333</p></td><td><p>095629/2017</p></td><td><p>MUNICIPIO DE CENTRALINA</p></td><td><p>MG</p></td></tr><tr><td><p>334</p></td><td><p>095617/2017</p></td><td><p>MUNICIPIO DE SALINAS</p></td><td><p>MG</p></td></tr><tr><td><p>335</p></td><td><p>095610/2017</p></td><td><p>MUNICIPIO DE ARAPORA</p></td><td><p>MG</p></td></tr><tr><td><p>336</p></td><td><p>095578/2017</p></td><td><p>MUNICIPIO DE SAO JOAQUIM DE BICAS</p></td><td><p>MG</p></td></tr><tr><td><p>337</p></td><td><p>095550/2017</p></td><td><p>COIMBRA PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>338</p></td><td><p>095539/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DO MANTENINHA</p></td><td><p>MG</p></td></tr><tr><td><p>339</p></td><td><p>095524/2017</p></td><td><p>MUNICIPIO DE URUCUIA</p></td><td><p>MG</p></td></tr><tr><td><p>340</p></td><td><p>095489/2017</p></td><td><p>MUNICIPIO DE CAIANA</p></td><td><p>MG</p></td></tr><tr><td><p>341</p></td><td><p>095486/2017</p></td><td><p>MUNICIPIO DE ANTONIO PRADO DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>342</p></td><td><p>095471/2017</p></td><td><p>MUNICIPIO DE PEDRA AZUL</p></td><td><p>MG</p></td></tr><tr><td><p>343</p></td><td><p>095452/2017</p></td><td><p>MUNICIPIO DE GUIDOVAL</p></td><td><p>MG</p></td></tr><tr><td><p>344</p></td><td><p>095411/2017</p></td><td><p>MUNICIPIO DE DIVISA ALEGRE</p></td><td><p>MG</p></td></tr><tr><td><p>345</p></td><td><p>095344/2017</p></td><td><p>CAJURI PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>346</p></td><td><p>095328/2017</p></td><td><p>MUNICIPIO DE DIAMANTINA</p></td><td><p>MG</p></td></tr><tr><td><p>347</p></td><td><p>095291/2017</p></td><td><p>MUNICIPIO DE ITAJUBA</p></td><td><p>MG</p></td></tr><tr><td><p>348</p></td><td><p>095280/2017</p></td><td><p>MUNICIPIO DE PRATAPOLIS</p></td><td><p>MG</p></td></tr><tr><td><p>349</p></td><td><p>095219/2017</p></td><td><p>MUNICIPIO DE TIMOTEO</p></td><td><p>MG</p></td></tr><tr><td><p>350</p></td><td><p>095142/2017</p></td><td><p>MUNICIPIO DE PIMENTA</p></td><td><p>MG</p></td></tr><tr><td><p>351</p></td><td><p>095668/2017</p></td><td><p>MUNICIPIO DE IGARAPÉ</p></td><td><p>MG</p></td></tr><tr><td><p>352</p></td><td><p>094522/2017</p></td><td><p>MUNICIPIO DE PAINS</p></td><td><p>MG</p></td></tr><tr><td><p>353</p></td><td><p>096442/2017</p></td><td><p>MUNICIPIO DE TRES LAGOAS</p></td><td><p>MS</p></td></tr><tr><td><p>354</p></td><td><p>096376/2017</p></td><td><p>MUNICIPIO DE PORTO MURTINHO</p></td><td><p>MS</p></td></tr><tr><td><p>355</p></td><td><p>095670/2017</p></td><td><p>MUNICIPIO DE MARACAJU</p></td><td><p>MS</p></td></tr><tr><td><p>356</p></td><td><p>095248/2017</p></td><td><p>MUNICIPIO DE ANTONIO JOAO</p></td><td><p>MS</p></td></tr><tr><td><p>357</p></td><td><p>095026/2017</p></td><td><p>MUNICIPIO DE PARANAIBA</p></td><td><p>MS</p></td></tr><tr><td><p>358</p></td><td><p>094989/2017</p></td><td><p>MUNICIPIO DE CHAPADAO DO SUL</p></td><td><p>MS</p></td></tr><tr><td><p>359</p></td><td><p>094933/2017</p></td><td><p>MUNICIPIO DE NAVIRAI</p></td><td><p>MS</p></td></tr><tr><td><p>360</p></td><td><p>094664/2017</p></td><td><p>MUNICIPIO DE BONITO</p></td><td><p>MS</p></td></tr><tr><td><p>361</p></td><td><p>094430/2017</p></td><td><p>MUNICIPIO DE JARDIM</p></td><td><p>MS</p></td></tr><tr><td><p>362</p></td><td><p>094121/2017</p></td><td><p>FUNDACAO MUNICIPAL DE ESPORTE - FUNESP</p></td><td><p>MS</p></td></tr><tr><td><p>363</p></td><td><p>094013/2017</p></td><td><p>MUNICIPIO DE DOURADOS</p></td><td><p>MS</p></td></tr><tr><td><p>364</p></td><td><p>091256/2017</p></td><td><p>MUNICIPIO DE ARAL MOREIRA</p></td><td><p>MS</p></td></tr><tr><td><p>365</p></td><td><p>096560/2017</p></td><td><p>MUNICIPIO DE AGUA BOA</p></td><td><p>MT</p></td></tr><tr><td><p>366</p></td><td><p>096206/2017</p></td><td><p>MUNICIPIO DE NOVO SAO JOAQUIM</p></td><td><p>MT</p></td></tr><tr><td><p>367</p></td><td><p>095182/2017</p></td><td><p>MUNICIPIO DE JUINA</p></td><td><p>MT</p></td></tr><tr><td><p>368</p></td><td><p>092765/2017</p></td><td><p>PREFEITURA MUNICIPAL DE NOVA SANTA HELENA</p></td><td><p>MT</p></td></tr><tr><td><p>369</p></td><td><p>091040/2017</p></td><td><p>PREFEITURA MUNICIPAL DE COCALINHO</p></td><td><p>MT</p></td></tr><tr><td><p>370</p></td><td><p>096475/2017</p></td><td><p>MUNICIPIO DE NOVO PROGRESSO</p></td><td><p>PA</p></td></tr><tr><td><p>371</p></td><td><p>096393/2017</p></td><td><p>MUNICIPIO DE MAE DO RIO</p></td><td><p>PA</p></td></tr><tr><td><p>372</p></td><td><p>096387/2017</p></td><td><p>MUNICIPIO DE NOVA ESPERANCA DO PIRIA</p></td><td><p>PA</p></td></tr><tr><td><p>373</p></td><td><p>096208/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO TAUA</p></td><td><p>PA</p></td></tr><tr><td><p>374</p></td><td><p>096142/2017</p></td><td><p>MUNICIPIO DE SANTANA DO ARAGUAIA</p></td><td><p>PA</p></td></tr><tr><td><p>375</p></td><td><p>095910/2017</p></td><td><p>MUNICIPIO DE BUJARU</p></td><td><p>PA</p></td></tr><tr><td><p>376</p></td><td><p>095849/2017</p></td><td><p>MUNICIPIO DE CURIONOPOLIS</p></td><td><p>PA</p></td></tr><tr><td><p>377</p></td><td><p>095641/2017</p></td><td><p>MUNICIPIO DE BRAGANCA</p></td><td><p>PA</p></td></tr><tr><td><p>378</p></td><td><p>095498/2017</p></td><td><p>MUNICIPIO DE GOIANESIA DO PARA</p></td><td><p>PA</p></td></tr><tr><td><p>379</p></td><td><p>095069/2017</p></td><td><p>MUNICIPIO DE BELTERRA</p></td><td><p>PA</p></td></tr><tr><td><p>380</p></td><td><p>094421/2017</p></td><td><p>MUNICIPIO DE MUANA</p></td><td><p>PA</p></td></tr><tr><td><p>381</p></td><td><p>093998/2017</p></td><td><p>MUNICIPIO DE SAO MIGUEL DO GUAMA</p></td><td><p>PA</p></td></tr><tr><td><p>382</p></td><td><p>093966/2017</p></td><td><p>MUNICIPIO DE SALINOPOLIS</p></td><td><p>PA</p></td></tr><tr><td><p>383</p></td><td><p>093883/2017</p></td><td><p>MUNICIPIO DE CACHOEIRA DO ARARI</p></td><td><p>PA</p></td></tr><tr><td><p>384</p></td><td><p>093699/2017</p></td><td><p>MUNICIPIO DE DOM ELISEU</p></td><td><p>PA</p></td></tr><tr><td><p>385</p></td><td><p>093379/2017</p></td><td><p>MUNICIPIO DE PLACAS</p></td><td><p>PA</p></td></tr><tr><td><p>386</p></td><td><p>093368/2017</p></td><td><p>MUNICIPIO DE SANTAREM</p></td><td><p>PA</p></td></tr><tr><td><p>387</p></td><td><p>093366/2017</p></td><td><p>MUNICIPIO DE PEIXE-BOI</p></td><td><p>PA</p></td></tr><tr><td><p>388</p></td><td><p>093363/2017</p></td><td><p>MUNICIPIO DE OUREM</p></td><td><p>PA</p></td></tr><tr><td><p>389</p></td><td><p>093360/2017</p></td><td><p>MUNICIPIO DE MOCAJUBA</p></td><td><p>PA</p></td></tr><tr><td><p>390</p></td><td><p>093356/2017</p></td><td><p>MUNICIPIO DE CURRALINHO</p></td><td><p>PA</p></td></tr><tr><td><p>391</p></td><td><p>093334/2017</p></td><td><p>MUNICIPIO DE AVEIRO</p></td><td><p>PA</p></td></tr><tr><td><p>392</p></td><td><p>093320/2017</p></td><td><p>MUNICIPIO DE ALMEIRIM</p></td><td><p>PA</p></td></tr><tr><td><p>393</p></td><td><p>093146/2017</p></td><td><p>MUNICIPIO DE SANTA MARIA DO PARA</p></td><td><p>PA</p></td></tr><tr><td><p>394</p></td><td><p>092741/2017</p></td><td><p>MUNICIPIO DE XINGUARA</p></td><td><p>PA</p></td></tr><tr><td><p>395</p></td><td><p>091862/2017</p></td><td><p>MUNICIPIO DE CONCEICAO DO ARAGUAIA</p></td><td><p>PA</p></td></tr><tr><td><p>396</p></td><td><p>090488/2017</p></td><td><p>MUNICIPIO DE REDENCAO</p></td><td><p>PA</p></td></tr><tr><td><p>397</p></td><td><p>094316/2017</p></td><td><p>MUNICIPIO DE MEDICILÂNDIA</p></td><td><p>PA</p></td></tr><tr><td><p>398</p></td><td><p>093468/2017</p></td><td><p>MUNICIPIO DE SANTO ANDRE</p></td><td><p>PB</p></td></tr><tr><td><p>399</p></td><td><p>093103/2017</p></td><td><p>MUNICIPIO DE QUEIMADAS</p></td><td><p>PB</p></td></tr><tr><td><p>400</p></td><td><p>091669/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DOS CORDEIROS</p></td><td><p>PB</p></td></tr><tr><td><p>401</p></td><td><p>096558/2017</p></td><td><p>MUNICIPIO DE TAPEROA</p></td><td><p>PB</p></td></tr><tr><td><p>402</p></td><td><p>096415/2017</p></td><td><p>MUNICIPIO DE JOAO PESSOA</p></td><td><p>PB</p></td></tr><tr><td><p>403</p></td><td><p>096404/2017</p></td><td><p>MUNICIPIO DE ZABELE</p></td><td><p>PB</p></td></tr><tr><td><p>404</p></td><td><p>096392/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DO TIGRE</p></td><td><p>PB</p></td></tr><tr><td><p>405</p></td><td><p>096303/2017</p></td><td><p>MUNICIPIO DE SANTA INES</p></td><td><p>PB</p></td></tr><tr><td><p>406</p></td><td><p>096264/2017</p></td><td><p>MUNICIPIO DO LASTRO</p></td><td><p>PB</p></td></tr><tr><td><p>407</p></td><td><p>096254/2017</p></td><td><p>POCINHOS PREFEITURA</p></td><td><p>PB</p></td></tr><tr><td><p>408</p></td><td><p>096242/2017</p></td><td><p>MUNICIPIO DE TEIXEIRA</p></td><td><p>PB</p></td></tr><tr><td><p>409</p></td><td><p>096225/2017</p></td><td><p>MUNICIPIO DE SAO MAMEDE</p></td><td><p>PB</p></td></tr><tr><td><p>410</p></td><td><p>096214/2017</p></td><td><p>MUNICIPIO DE SALGADO DE SAO FELIX</p></td><td><p>PB</p></td></tr><tr><td><p>411</p></td><td><p>096203/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO BONFIM</p></td><td><p>PB</p></td></tr><tr><td><p>412</p></td><td><p>096202/2017</p></td><td><p>MUNICIPIO DE PILOES</p></td><td><p>PB</p></td></tr><tr><td><p>413</p></td><td><p>096175/2017</p></td><td><p>MUNICIPIO DE MONTE HOREBE</p></td><td><p>PB</p></td></tr><tr><td><p>414</p></td><td><p>096149/2017</p></td><td><p>MUNICIPIO DE PICUI</p></td><td><p>PB</p></td></tr><tr><td><p>415</p></td><td><p>096099/2017</p></td><td><p>AMPARO PREFEITURA</p></td><td><p>PB</p></td></tr><tr><td><p>416</p></td><td><p>095829/2017</p></td><td><p>MUNICIPIO DE JERICO</p></td><td><p>PB</p></td></tr><tr><td><p>417</p></td><td><p>095796/2017</p></td><td><p>MUNICIPIO DE OLHO D?AGUA</p></td><td><p>PB</p></td></tr><tr><td><p>418</p></td><td><p>095790/2017</p></td><td><p>MUNICIPIO DE DAMIAO</p></td><td><p>PB</p></td></tr><tr><td><p>419</p></td><td><p>095777/2017</p></td><td><p>MUNICIPIO DE CUITE</p></td><td><p>PB</p></td></tr><tr><td><p>420</p></td><td><p>095724/2017</p></td><td><p>MUNICIPIO DE MANAIRA</p></td><td><p>PB</p></td></tr><tr><td><p>421</p></td><td><p>095693/2017</p></td><td><p>MUNICIPIO DE MALTA</p></td><td><p>PB</p></td></tr></table>
+| 212 | 095913/2017 | MUNICIPIO DE CAMPOS BELOS | GO |
+| --- | --- | --- | --- |
+| 213 | 095912/2017 | MUNICIPIO DE JESUPOLIS | GO |
+| 214 | 095908/2017 | MUNICIPIO DE CAMPINORTE | GO |
+| 215 | 095902/2017 | MUNICIPIO DE CAMPINACU | GO |
+| 216 | 095895/2017 | MUNICIPIO DE CAMPESTRE DE GOIAS | GO |
+| 217 | 095877/2017 | MUNICIPIO DE BURITINOPOLIS | GO |
+| 218 | 095815/2017 | MUNICIPIO DE NAZARIO | GO |
+| 219 | 095779/2017 | MUNICIPIO DE BURITI ALEGRE | GO |
+| 220 | 095755/2017 | MUNICIPIO DE ARENOPOLIS | GO |
+| 221 | 095745/2017 | MUNICIPIO DE APARECIDA DO RIO DOCE | GO |
+| 222 | 095741/2017 | MUNICIPIO DE ARAGOIANIA | GO |
+| 223 | 095690/2017 | MUNICIPIO DE SANTA BARBARA DE GOIAS | GO |
+| 224 | 095674/2017 | MUNICIPIO DE BELA VISTA DE GOIAS | GO |
+| 225 | 095650/2017 | MUNICIPIO DE ARAGARCAS | GO |
+| 226 | 095598/2017 | MUNICIPIO DE OURO VERDE DE GOIAS | GO |
+| 227 | 095555/2017 | PREFEITURA MUNICIPAL DE MONTIVIDIU | GO |
+| 228 | 095554/2017 | MUNICIPIO DE MOSSAMEDES | GO |
+| 229 | 095534/2017 | MUNICIPIO DE MAIRIPOTABA | GO |
+| 230 | 095318/2017 | MUNICIPIO DE ITAUCU | GO |
+| 231 | 095298/2017 | MUNICIPIO DE ITAPIRAPUA | GO |
+| 232 | 095276/2017 | INDIARA PREFEITURA MUNICIPAL | GO |
+| 233 | 095179/2017 | MUNICIPIO DE INACIOLANDIA | GO |
+| 234 | 095151/2017 | MUNICIPIO DE GOUVELANDIA | GO |
+| 235 | 095143/2017 | MUNICIPIO DE SIMOLANDIA | GO |
+| 236 | 095136/2017 | MUNICIPIO DE CRISTIANOPOLIS | GO |
+| 237 | 095120/2017 | MUNICIPIO DE LUZIANIA | GO |
+| 238 | 095104/2017 | MUNICIPIO DE CACHOEIRA DOURADA | GO |
+| 239 | 095028/2017 | MUNICIPIO DE AVELINOPOLIS | GO |
+| 240 | 094831/2017 | MUNICIPIO DE MARZAGAO | GO |
+| 241 | 094205/2017 | MUNICIPIO DE GOIANIA | GO |
+| 242 | 092989/2017 | MUNICIPIO DE JATAI | GO |
+| 243 | 092576/2017 | MUNICIPIO DE CALDAZINHA | GO |
+| 244 | 091030/2017 | MUNICIPIO DE NOVO GAMA | GO |
+| 245 | 096530/2017 | MUNICIPIO DE BURITI BRAVO | MA |
+| 246 | 096173/2017 | MUNICIPIO DE CARUTAPERA | MA |
+| 247 | 095933/2017 | MUNICIPIO DE IGARAPE DO MEIO | MA |
+| 248 | 095802/2017 | MUNICIPIO DE VARGEM GRANDE | MA |
+| 249 | 095632/2017 | MUNICIPIO DE CODO | MA |
+| 250 | 094947/2017 | MUNICIPIO DE GRAJAU | MA |
+| 251 | 093991/2017 | MUNICIPIO DE ACAILANDIA | MA |
+| 252 | 093102/2017 | MUNICIPIO DE SAO MATEUS DO MARANHAO | MA |
+| 253 | 095090/2017 | MUNICIPIO DE ARCEBURGO | MG |
+| 254 | 094955/2017 | MUNICIPIO DE IBIRITE | MG |
+| 255 | 094932/2017 | MUNICIPIO DE JABOTICATUBAS | MG |
+| 256 | 094917/2017 | MUNICIPIO DE FORTUNA DE MINAS | MG |
+| 257 | 094897/2017 | MUNICIPIO DE TAIOBEIRAS | MG |
+| 258 | 094847/2017 | MUNICIPIO DE PEDRA DO ANTA | MG |
+| 259 | 094839/2017 | MUNICIPIO DE SANTA CRUZ DE MINAS | MG |
+| 260 | 094834/2017 | MUNICIPIO DE POMPEU | MG |
+| 261 | 094819/2017 | MUNICIPIO DE CORACAO DE JESUS | MG |
+| 262 | 094779/2017 | MUNICIPIO DE CRISTALIA | MG |
+| 263 | 094614/2017 | MUNICIPIO DE CAETE | MG |
+| 264 | 094601/2017 | MUNICIPIO DE ITAPECERICA | MG |
+| 265 | 094595/2017 | MUNICIPIO DE CATAGUASES | MG |
+| 266 | 094527/2017 | MUNICIPIO DE NEPOMUCENO | MG |
+| 267 | 094494/2017 | MUNICIPIO DE RIBEIRAO DAS NEVES | MG |
+| 268 | 094488/2017 | MUNICIPIO DE VARGEM GRANDE DO RIO PARDO | MG |
+| 269 | 094460/2017 | MUNICIPIO DE CONCEICAO DAS ALAGOAS | MG |
+| 270 | 094409/2017 | MUNICIPIO DE FELICIO DOS SANTOS | MG |
+| 271 | 094358/2017 | MUNICIPIO DE BONFINOPOLIS DE MINAS | MG |
+| 272 | 094295/2017 | MUNICIPIO DE SENHORA DOS REMEDIOS | MG |
+| 273 | 094180/2017 | MUNICIPIO DE FORMIGA | MG |
+| 274 | 094151/2017 | MUNICIPIO DE CHAPADA GAUCHA | MG |
+| 275 | 094111/2017 | MUNICIPIO DE CONSELHEIRO LAFAIETE | MG |
+| 276 | 094096/2017 | MUNICIPIO DE PIRAPORA- | MG |
+| 277 | 094090/2017 | CLAUDIO PREFEITURA | MG |
+| 278 | 094083/2017 | MUNICIPIO DE BOA ESPERANCA | MG |
+| 279 | 094063/2017 | MUNICIPIO DE SERRA DO SALITRE | MG |
+| 280 | 093988/2017 | MUNICIPIO DE JANAUBA | MG |
+| 281 | 093862/2017 | MUNICIPIO DE TAQUARACU DE MINAS | MG |
+| 282 | 093834/2017 | MUNICIPIO DE ESMERALDAS | MG |
+| 283 | 093807/2017 | MUNICIPIO DE CARANDAI | MG |
+| 284 | 093786/2017 | MUNICIPIO DE LIMEIRA DO OESTE | MG |
+| 285 | 093693/2017 | MUNICIPIO DE JOSE GONCALVES DE MINAS | MG |
+| 286 | 093351/2017 | MUNICIPIO DE CORONEL PACHECO | MG |
+| 287 | 093250/2017 | MUNICIPIO DE DORES DE GUANHAES | MG |
+| 288 | 093159/2017 | MUNICIPIO DE IPATINGA | MG |
+| 289 | 093143/2017 | MUNICIPIO DE ITAMARATI DE MINAS | MG |
+| 290 | 093098/2017 | MUNICIPIO DE BARAO DE COCAIS | MG |
+| 291 | 093084/2017 | MUNICIPIO DE SAO JOAO NEPOMUCENO | MG |
+| 292 | 093027/2017 | MUNICIPIO DE JAGUARACU | MG |
+| 293 | 092743/2017 | UNIVERSIDADE DO ESTADO DE MINAS GERAIS | MG |
+| 294 | 092722/2017 | MUNICIPIO DE BETIM | MG |
+| 295 | 092719/2017 | MUNICIPIO DE SANTA EFIGENIA DE MINAS | MG |
+| 296 | 092664/2017 | MUNICIPIO DE ALEM PARAIBA | MG |
+| 297 | 092588/2017 | MUNICIPIO DE GOIANA | MG |
+| 298 | 092582/2017 | MUNICIPIO DE VERDELANDIA | MG |
+| 299 | 091889/2017 | MUNICIPIO DE SABARA | MG |
+| 300 | 091472/2017 | MUNICIPIO DE MATIPO | MG |
+| 301 | 091424/2017 | MUNICIPIO DE GOIANA | MG |
+| 302 | 090952/2017 | MUNICIPIO DE SAO JOAO DA PONTE | MG |
+| 303 | 090898/2017 | MUNICIPIO DE JEQUITIBA | MG |
+| 304 | 090891/2017 | ALVINOPOLIS PREFEITURA MUNICIPAL | MG |
+| 305 | 090845/2017 | MUNICIPIO DE RIO VERMELHO | MG |
+| 306 | 090303/2017 | MUNICIPIO DE ITAGUARA | MG |
+| 307 | 096575/2017 | MUNICIPIO DE MESQUITA | MG |
+| 308 | 096548/2017 | SAO JOAO DAS MISSOES PREFEITURA MUNICIPAL | MG |
+| 309 | 096446/2017 | MUNICIPIO DE INDAIABIRA | MG |
+| 310 | 096410/2017 | MUNICIPIO DE BONITO DE MINAS | MG |
+| 311 | 096316/2017 | MUNICIPIO DE TEOFILO OTONI | MG |
+| 312 | 096155/2017 | MUNICIPIO DE PRATA | MG |
+| 313 | 096122/2017 | PREFEITURA MUNICIPAL DE JOAO MONLEVADE | MG |
+| 314 | 096110/2017 | MUNICIPIO DE BOCAIUVA | MG |
+| 315 | 096081/2017 | MUNICIPIO DE BRASOPOLIS | MG |
+| 316 | 096019/2017 | MUNICIPIO DE CABECEIRA GRANDE | MG |
+| 317 | 095980/2017 | MUNICIPIO DE POUSO ALEGRE | MG |
+| 318 | 095973/2017 | MONTE ALEGRE PREFEITURA | MG |
+| 319 | 095966/2017 | MUNICIPIO DE PARACATU | MG |
+| 320 | 095952/2017 | PREFEITURA MUNICIPAL DE PONTO DOS VOLANTES | MG |
+| 321 | 095935/2017 | MUNICIPIO DE SANTO ANTONIO DO RETIRO | MG |
+| 322 | 095907/2017 | MUNICIPIO DE TUPACIGUARA | MG |
+| 323 | 095785/2017 | MUNICIPIO DE CONGONHAS DO NORTE | MG |
+| 324 | 095772/2017 | MUNICIPIO DE RESSAQUINHA | MG |
+| 325 | 095750/2017 | MUNICIPIO DE ITAPEVA | MG |
+| 326 | 095689/2017 | MUNICIPIO DE JEQUERI | MG |
+| 327 | 095677/2017 | MUNICIPIO DE SAO MIGUEL DO ANTA | MG |
+| 328 | 095672/2017 | MUNICIPIO DE PRADOS | MG |
+| 329 | 095663/2017 | PREFEITURA MUNICIPAL DE GUIMARANIA | MG |
+| 330 | 095658/2017 | PREFEITURA MUNICIPAL DE PIRANGA | MG |
+| 331 | 095635/2017 | MUNICIPIO DE RAPOSOS | MG |
+| 332 | 095631/2017 | MUNICIPIO DE CAMPO BELO | MG |
+| 333 | 095629/2017 | MUNICIPIO DE CENTRALINA | MG |
+| 334 | 095617/2017 | MUNICIPIO DE SALINAS | MG |
+| 335 | 095610/2017 | MUNICIPIO DE ARAPORA | MG |
+| 336 | 095578/2017 | MUNICIPIO DE SAO JOAQUIM DE BICAS | MG |
+| 337 | 095550/2017 | COIMBRA PREFEITURA | MG |
+| 338 | 095539/2017 | MUNICIPIO DE SAO JOAO DO MANTENINHA | MG |
+| 339 | 095524/2017 | MUNICIPIO DE URUCUIA | MG |
+| 340 | 095489/2017 | MUNICIPIO DE CAIANA | MG |
+| 341 | 095486/2017 | MUNICIPIO DE ANTONIO PRADO DE MINAS | MG |
+| 342 | 095471/2017 | MUNICIPIO DE PEDRA AZUL | MG |
+| 343 | 095452/2017 | MUNICIPIO DE GUIDOVAL | MG |
+| 344 | 095411/2017 | MUNICIPIO DE DIVISA ALEGRE | MG |
+| 345 | 095344/2017 | CAJURI PREFEITURA | MG |
+| 346 | 095328/2017 | MUNICIPIO DE DIAMANTINA | MG |
+| 347 | 095291/2017 | MUNICIPIO DE ITAJUBA | MG |
+| 348 | 095280/2017 | MUNICIPIO DE PRATAPOLIS | MG |
+| 349 | 095219/2017 | MUNICIPIO DE TIMOTEO | MG |
+| 350 | 095142/2017 | MUNICIPIO DE PIMENTA | MG |
+| 351 | 095668/2017 | MUNICIPIO DE IGARAPÉ | MG |
+| 352 | 094522/2017 | MUNICIPIO DE PAINS | MG |
+| 353 | 096442/2017 | MUNICIPIO DE TRES LAGOAS | MS |
+| 354 | 096376/2017 | MUNICIPIO DE PORTO MURTINHO | MS |
+| 355 | 095670/2017 | MUNICIPIO DE MARACAJU | MS |
+| 356 | 095248/2017 | MUNICIPIO DE ANTONIO JOAO | MS |
+| 357 | 095026/2017 | MUNICIPIO DE PARANAIBA | MS |
+| 358 | 094989/2017 | MUNICIPIO DE CHAPADAO DO SUL | MS |
+| 359 | 094933/2017 | MUNICIPIO DE NAVIRAI | MS |
+| 360 | 094664/2017 | MUNICIPIO DE BONITO | MS |
+| 361 | 094430/2017 | MUNICIPIO DE JARDIM | MS |
+| 362 | 094121/2017 | FUNDACAO MUNICIPAL DE ESPORTE - FUNESP | MS |
+| 363 | 094013/2017 | MUNICIPIO DE DOURADOS | MS |
+| 364 | 091256/2017 | MUNICIPIO DE ARAL MOREIRA | MS |
+| 365 | 096560/2017 | MUNICIPIO DE AGUA BOA | MT |
+| 366 | 096206/2017 | MUNICIPIO DE NOVO SAO JOAQUIM | MT |
+| 367 | 095182/2017 | MUNICIPIO DE JUINA | MT |
+| 368 | 092765/2017 | PREFEITURA MUNICIPAL DE NOVA SANTA HELENA | MT |
+| 369 | 091040/2017 | PREFEITURA MUNICIPAL DE COCALINHO | MT |
+| 370 | 096475/2017 | MUNICIPIO DE NOVO PROGRESSO | PA |
+| 371 | 096393/2017 | MUNICIPIO DE MAE DO RIO | PA |
+| 372 | 096387/2017 | MUNICIPIO DE NOVA ESPERANCA DO PIRIA | PA |
+| 373 | 096208/2017 | MUNICIPIO DE SANTO ANTONIO DO TAUA | PA |
+| 374 | 096142/2017 | MUNICIPIO DE SANTANA DO ARAGUAIA | PA |
+| 375 | 095910/2017 | MUNICIPIO DE BUJARU | PA |
+| 376 | 095849/2017 | MUNICIPIO DE CURIONOPOLIS | PA |
+| 377 | 095641/2017 | MUNICIPIO DE BRAGANCA | PA |
+| 378 | 095498/2017 | MUNICIPIO DE GOIANESIA DO PARA | PA |
+| 379 | 095069/2017 | MUNICIPIO DE BELTERRA | PA |
+| 380 | 094421/2017 | MUNICIPIO DE MUANA | PA |
+| 381 | 093998/2017 | MUNICIPIO DE SAO MIGUEL DO GUAMA | PA |
+| 382 | 093966/2017 | MUNICIPIO DE SALINOPOLIS | PA |
+| 383 | 093883/2017 | MUNICIPIO DE CACHOEIRA DO ARARI | PA |
+| 384 | 093699/2017 | MUNICIPIO DE DOM ELISEU | PA |
+| 385 | 093379/2017 | MUNICIPIO DE PLACAS | PA |
+| 386 | 093368/2017 | MUNICIPIO DE SANTAREM | PA |
+| 387 | 093366/2017 | MUNICIPIO DE PEIXE-BOI | PA |
+| 388 | 093363/2017 | MUNICIPIO DE OUREM | PA |
+| 389 | 093360/2017 | MUNICIPIO DE MOCAJUBA | PA |
+| 390 | 093356/2017 | MUNICIPIO DE CURRALINHO | PA |
+| 391 | 093334/2017 | MUNICIPIO DE AVEIRO | PA |
+| 392 | 093320/2017 | MUNICIPIO DE ALMEIRIM | PA |
+| 393 | 093146/2017 | MUNICIPIO DE SANTA MARIA DO PARA | PA |
+| 394 | 092741/2017 | MUNICIPIO DE XINGUARA | PA |
+| 395 | 091862/2017 | MUNICIPIO DE CONCEICAO DO ARAGUAIA | PA |
+| 396 | 090488/2017 | MUNICIPIO DE REDENCAO | PA |
+| 397 | 094316/2017 | MUNICIPIO DE MEDICILÂNDIA | PA |
+| 398 | 093468/2017 | MUNICIPIO DE SANTO ANDRE | PB |
+| 399 | 093103/2017 | MUNICIPIO DE QUEIMADAS | PB |
+| 400 | 091669/2017 | MUNICIPIO DE SAO JOSE DOS CORDEIROS | PB |
+| 401 | 096558/2017 | MUNICIPIO DE TAPEROA | PB |
+| 402 | 096415/2017 | MUNICIPIO DE JOAO PESSOA | PB |
+| 403 | 096404/2017 | MUNICIPIO DE ZABELE | PB |
+| 404 | 096392/2017 | MUNICIPIO DE SAO JOAO DO TIGRE | PB |
+| 405 | 096303/2017 | MUNICIPIO DE SANTA INES | PB |
+| 406 | 096264/2017 | MUNICIPIO DO LASTRO | PB |
+| 407 | 096254/2017 | POCINHOS PREFEITURA | PB |
+| 408 | 096242/2017 | MUNICIPIO DE TEIXEIRA | PB |
+| 409 | 096225/2017 | MUNICIPIO DE SAO MAMEDE | PB |
+| 410 | 096214/2017 | MUNICIPIO DE SALGADO DE SAO FELIX | PB |
+| 411 | 096203/2017 | MUNICIPIO DE SAO JOSE DO BONFIM | PB |
+| 412 | 096202/2017 | MUNICIPIO DE PILOES | PB |
+| 413 | 096175/2017 | MUNICIPIO DE MONTE HOREBE | PB |
+| 414 | 096149/2017 | MUNICIPIO DE PICUI | PB |
+| 415 | 096099/2017 | AMPARO PREFEITURA | PB |
+| 416 | 095829/2017 | MUNICIPIO DE JERICO | PB |
+| 417 | 095796/2017 | MUNICIPIO DE OLHO D?AGUA | PB |
+| 418 | 095790/2017 | MUNICIPIO DE DAMIAO | PB |
+| 419 | 095777/2017 | MUNICIPIO DE CUITE | PB |
+| 420 | 095724/2017 | MUNICIPIO DE MANAIRA | PB |
+| 421 | 095693/2017 | MUNICIPIO DE MALTA | PB |
 
-<table><tr><td><p>422</p></td><td><p>095622/2017</p></td><td><p>MUNICIPIO DE MAE D?AGUA</p></td><td><p>PB</p></td></tr><tr><td><p>423</p></td><td><p>095422/2017</p></td><td><p>MUNICIPIO DE SUME</p></td><td><p>PB</p></td></tr><tr><td><p>424</p></td><td><p>095394/2017</p></td><td><p>MUNICIPIO DE BREJO DA CRUZ</p></td><td><p>PB</p></td></tr><tr><td><p>425</p></td><td><p>095380/2017</p></td><td><p>MUNICIPIO DE IBIARA</p></td><td><p>PB</p></td></tr><tr><td><p>426</p></td><td><p>095371/2017</p></td><td><p>MUNICIPIO DE ZABELE</p></td><td><p>PB</p></td></tr><tr><td><p>427</p></td><td><p>095368/2017</p></td><td><p>MUNICIPIO DE EMAS</p></td><td><p>PB</p></td></tr><tr><td><p>428</p></td><td><p>095313/2017</p></td><td><p>MUNICIPIO DE CABEDELO</p></td><td><p>PB</p></td></tr><tr><td><p>429</p></td><td><p>095304/2017</p></td><td><p>MUNICIPIO DE FREI MARTINHO</p></td><td><p>PB</p></td></tr><tr><td><p>430</p></td><td><p>095267/2017</p></td><td><p>MUNICIPIO DE CATINGUEIRA</p></td><td><p>PB</p></td></tr><tr><td><p>431</p></td><td><p>095264/2017</p></td><td><p>PREFEITURA MUNICIPAL DE ITAPORANGA - PARAIBA</p></td><td><p>PB</p></td></tr><tr><td><p>432</p></td><td><p>095233/2017</p></td><td><p>MUNICIPIO DE CACIMBAS</p></td><td><p>PB</p></td></tr><tr><td><p>433</p></td><td><p>095226/2017</p></td><td><p>MUNICIPIO DE SALGADINHO</p></td><td><p>PB</p></td></tr><tr><td><p>434</p></td><td><p>095157/2017</p></td><td><p>MUNICIPIO DE LAGOA DE DENTRO</p></td><td><p>PB</p></td></tr><tr><td><p>435</p></td><td><p>095008/2017</p></td><td><p>MUNICIPIO DE BOA VENTURA</p></td><td><p>PB</p></td></tr><tr><td><p>436</p></td><td><p>095006/2017</p></td><td><p>MUNICIPIO DE POMBAL</p></td><td><p>PB</p></td></tr><tr><td><p>437</p></td><td><p>094944/2017</p></td><td><p>MUNICIPIO DE AREIA DE BARAUNAS</p></td><td><p>PB</p></td></tr><tr><td><p>438</p></td><td><p>094784/2017</p></td><td><p>CABACEIRAS PREFEITURA</p></td><td><p>PB</p></td></tr><tr><td><p>439</p></td><td><p>094618/2017</p></td><td><p>MUNICIPIO DE SOSSEGO</p></td><td><p>PB</p></td></tr><tr><td><p>440</p></td><td><p>094418/2017</p></td><td><p>MUNICIPIO DE ARARA</p></td><td><p>PB</p></td></tr><tr><td><p>441</p></td><td><p>094334/2017</p></td><td><p>MUNICIPIO DE MATO GROSSO</p></td><td><p>PB</p></td></tr><tr><td><p>442</p></td><td><p>094116/2017</p></td><td><p>BERNARDINO BATISTA - PREFEITURA MUNICIPAL</p></td><td><p>PB</p></td></tr><tr><td><p>443</p></td><td><p>093921/2017</p></td><td><p>MUNICIPIO DE PRATA</p></td><td><p>PB</p></td></tr><tr><td><p>444</p></td><td><p>096584/2017</p></td><td><p>MUNICIPIO DE JOAQUIM NABUCO</p></td><td><p>PE</p></td></tr><tr><td><p>445</p></td><td><p>096464/2017</p></td><td><p>MUNICIPIO DE AFRANIO</p></td><td><p>PE</p></td></tr><tr><td><p>446</p></td><td><p>096379/2017</p></td><td><p>MUNICIPIO DE TACARATU</p></td><td><p>PE</p></td></tr><tr><td><p>447</p></td><td><p>096266/2017</p></td><td><p>MUNICIPIO DE ARCOVERDE</p></td><td><p>PE</p></td></tr><tr><td><p>448</p></td><td><p>096193/2017</p></td><td><p>MUNICIPIO DE PETROLINA</p></td><td><p>PE</p></td></tr><tr><td><p>449</p></td><td><p>096172/2017</p></td><td><p>MUNICIPIO DE DORMENTES</p></td><td><p>PE</p></td></tr><tr><td><p>450</p></td><td><p>095882/2017</p></td><td><p>MUNICIPIO DE CEDRO</p></td><td><p>PE</p></td></tr><tr><td><p>451</p></td><td><p>095834/2017</p></td><td><p>SECRETARIA DE TURISMO, ESPORTES E LAZER</p></td><td><p>PE</p></td></tr><tr><td><p>452</p></td><td><p>095767/2017</p></td><td><p>MUNICIPIO DE VICENCIA</p></td><td><p>PE</p></td></tr><tr><td><p>453</p></td><td><p>095675/2017</p></td><td><p>MUNICIPIO DE VERDEJANTE</p></td><td><p>PE</p></td></tr><tr><td><p>454</p></td><td><p>095434/2017</p></td><td><p>MUNICIPIO DE CHA GRANDE</p></td><td><p>PE</p></td></tr><tr><td><p>455</p></td><td><p>095288/2017</p></td><td><p>MUNICIPIO DE JABOATAO DOS GUARARAPES</p></td><td><p>PE</p></td></tr><tr><td><p>456</p></td><td><p>095161/2017</p></td><td><p>BEZERROS PREFEITURA</p></td><td><p>PE</p></td></tr><tr><td><p>457</p></td><td><p>095047/2017</p></td><td><p>MUNICIPIO DE OURICURI</p></td><td><p>PE</p></td></tr><tr><td><p>458</p></td><td><p>094825/2017</p></td><td><p>MUNICIPIO DE BELO JARDIM</p></td><td><p>PE</p></td></tr><tr><td><p>459</p></td><td><p>094765/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO EGITO</p></td><td><p>PE</p></td></tr><tr><td><p>460</p></td><td><p>094637/2017</p></td><td><p>MUNICIPIO DE ARARIPINA</p></td><td><p>PE</p></td></tr><tr><td><p>461</p></td><td><p>094489/2017</p></td><td><p>MUNICIPIO DE SANTA CRUZ DO CAPIBARIBE</p></td><td><p>PE</p></td></tr><tr><td><p>462</p></td><td><p>094448/2017</p></td><td><p>MUNICIPIO DO CABO DE SANTO AGOSTINHO</p></td><td><p>PE</p></td></tr><tr><td><p>463</p></td><td><p>094441/2017</p></td><td><p>MUNICIPIO DE CANHOTINHO</p></td><td><p>PE</p></td></tr><tr><td><p>464</p></td><td><p>094412/2017</p></td><td><p>MUNICIPIO DE CARUARU</p></td><td><p>PE</p></td></tr><tr><td><p>465</p></td><td><p>094407/2017</p></td><td><p>MUNICIPIO DE GARANHUNS</p></td><td><p>PE</p></td></tr><tr><td><p>466</p></td><td><p>094371/2017</p></td><td><p>MUNICIPIO DE JUREMA</p></td><td><p>PE</p></td></tr><tr><td><p>467</p></td><td><p>094369/2017</p></td><td><p>MUNICIPIO DE PAULISTA</p></td><td><p>PE</p></td></tr><tr><td><p>468</p></td><td><p>094182/2017</p></td><td><p>MUNICIPIO DE LAGOA GRANDE</p></td><td><p>PE</p></td></tr><tr><td><p>469</p></td><td><p>094107/2017</p></td><td><p>MUNICIPIO DE SANTA MARIA DA BOA VISTA</p></td><td><p>PE</p></td></tr><tr><td><p>470</p></td><td><p>093850/2017</p></td><td><p>MUNICIPIO DE JATOBA</p></td><td><p>PE</p></td></tr><tr><td><p>471</p></td><td><p>093628/2017</p></td><td><p>MUNICIPIO DE CORTES</p></td><td><p>PE</p></td></tr><tr><td><p>472</p></td><td><p>093612/2017</p></td><td><p>MUNICIPIO DE GAMELEIRA</p></td><td><p>PE</p></td></tr><tr><td><p>473</p></td><td><p>093347/2017</p></td><td><p>MUNICIPIO DE OROBO</p></td><td><p>PE</p></td></tr><tr><td><p>474</p></td><td><p>093305/2017</p></td><td><p>MUNICIPIO DE SALGUEIRO</p></td><td><p>PE</p></td></tr><tr><td><p>475</p></td><td><p>093173/2017</p></td><td><p>MUNICIPIO DE CONDADO</p></td><td><p>PE</p></td></tr><tr><td><p>476</p></td><td><p>092977/2017</p></td><td><p>MUNICIPIO DE TAQUARITINGA DO NORTE</p></td><td><p>PE</p></td></tr><tr><td><p>477</p></td><td><p>092895/2017</p></td><td><p>MUNICIPIO DE CUPIRA</p></td><td><p>PE</p></td></tr><tr><td><p>478</p></td><td><p>092734/2017</p></td><td><p>MUNICIPIO DO RECIFE</p></td><td><p>PE</p></td></tr><tr><td><p>479</p></td><td><p>094364/2017</p></td><td><p>MUNICIPIO DE LAJEDO</p></td><td><p>PE</p></td></tr><tr><td><p>480</p></td><td><p>094790/2017</p></td><td><p>MUNICIPIO DE TRIUNFO</p></td><td><p>PE</p></td></tr><tr><td><p>481</p></td><td><p>096462/2017</p></td><td><p>MUNICIPIO DE MIGUEL ALVES</p></td><td><p>PI</p></td></tr><tr><td><p>482</p></td><td><p>096319/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DO ARRAIAL</p></td><td><p>PI</p></td></tr><tr><td><p>483</p></td><td><p>096047/2017</p></td><td><p>MUNICIPIO DE IPIRANGA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>484</p></td><td><p>095644/2017</p></td><td><p>MUNICIPIO DE DOM INOCENCIO</p></td><td><p>PI</p></td></tr><tr><td><p>485</p></td><td><p>095639/2017</p></td><td><p>MUNICIPIO DE CORONEL JOSE DIAS</p></td><td><p>PI</p></td></tr><tr><td><p>486</p></td><td><p>095626/2017</p></td><td><p>MUNICIPIO DE CAMPO LARGO DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>487</p></td><td><p>095621/2017</p></td><td><p>MUNICIPIO DE BETANIA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>488</p></td><td><p>095249/2017</p></td><td><p>MUNICIPIO DE MURICI DOS PORTELAS</p></td><td><p>PI</p></td></tr><tr><td><p>489</p></td><td><p>095215/2017</p></td><td><p>MUNICIPIO DE LUZILANDIA</p></td><td><p>PI</p></td></tr><tr><td><p>490</p></td><td><p>095014/2017</p></td><td><p>MUNICIPIO DE MORRO CABECA NO TEMPO</p></td><td><p>PI</p></td></tr><tr><td><p>491</p></td><td><p>093164/2017</p></td><td><p>DOM EXPEDITO LOPES PREFEITURA</p></td><td><p>PI</p></td></tr><tr><td><p>492</p></td><td><p>093160/2017</p></td><td><p>MUNICIPIO DE COLONIA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>493</p></td><td><p>093155/2017</p></td><td><p>MUNICIPIO DE CASTELO DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>494</p></td><td><p>093110/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO DIVINO</p></td><td><p>PI</p></td></tr><tr><td><p>495</p></td><td><p>093108/2017</p></td><td><p>MUNICIPIO DE PIO IX</p></td><td><p>PI</p></td></tr><tr><td><p>496</p></td><td><p>092772/2017</p></td><td><p>MUNICIPIO DE CAMPINAS DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>497</p></td><td><p>092769/2017</p></td><td><p>MUNICIPIO DE ACAUA</p></td><td><p>PI</p></td></tr><tr><td><p>498</p></td><td><p>096276/2017</p></td><td><p>MUNICIPIO DE LIDIANOPOLIS</p></td><td><p>PR</p></td></tr><tr><td><p>499</p></td><td><p>096063/2017</p></td><td><p>MUNICIPIO DE CORNELIO PROCOPIO</p></td><td><p>PR</p></td></tr><tr><td><p>500</p></td><td><p>096042/2017</p></td><td><p>MUNICIPIO DE LOANDA</p></td><td><p>PR</p></td></tr><tr><td><p>501</p></td><td><p>096030/2017</p></td><td><p>MUNICIPIO DE MATINHOS</p></td><td><p>PR</p></td></tr><tr><td><p>502</p></td><td><p>096008/2017</p></td><td><p>MUNICIPIO DE CALIFORNIA</p></td><td><p>PR</p></td></tr><tr><td><p>503</p></td><td><p>095962/2017</p></td><td><p>MUNICIPIO DE IGUATU</p></td><td><p>PR</p></td></tr><tr><td><p>504</p></td><td><p>095951/2017</p></td><td><p>MUNICIPIO DE JAPURA</p></td><td><p>PR</p></td></tr><tr><td><p>505</p></td><td><p>095942/2017</p></td><td><p>MUNICIPIO DE SANTA LUCIA</p></td><td><p>PR</p></td></tr><tr><td><p>506</p></td><td><p>095791/2017</p></td><td><p>MUNICIPIO DE JANDAIA DO SUL</p></td><td><p>PR</p></td></tr><tr><td><p>507</p></td><td><p>095775/2017</p></td><td><p>MUNICIPIO DE MAUA DA SERRA</p></td><td><p>PR</p></td></tr><tr><td><p>508</p></td><td><p>095723/2017</p></td><td><p>MUNICIPIO DE QUARTO CENTENARIO</p></td><td><p>PR</p></td></tr><tr><td><p>509</p></td><td><p>095720/2017</p></td><td><p>MUNICIPIO DE SERTANOPOLIS</p></td><td><p>PR</p></td></tr><tr><td><p>510</p></td><td><p>095700/2017</p></td><td><p>MUNICIPIO DE BRASILANDIA DO SUL</p></td><td><p>PR</p></td></tr><tr><td><p>511</p></td><td><p>095634/2017</p></td><td><p>MUNICIPIO DE MAMBORE</p></td><td><p>PR</p></td></tr><tr><td><p>512</p></td><td><p>095613/2017</p></td><td><p>MUNICIPIO DE GODOY MOREIRA</p></td><td><p>PR</p></td></tr><tr><td><p>513</p></td><td><p>095601/2017</p></td><td><p>MUNICIPIO DE MARILANDIA DO SUL</p></td><td><p>PR</p></td></tr><tr><td><p>514</p></td><td><p>095577/2017</p></td><td><p>MUNICIPIO DE INAJA</p></td><td><p>PR</p></td></tr><tr><td><p>515</p></td><td><p>095559/2017</p></td><td><p>MUNICIPIO DE FAROL</p></td><td><p>PR</p></td></tr><tr><td><p>516</p></td><td><p>095479/2017</p></td><td><p>MUNICIPIO DE SAO TOME</p></td><td><p>PR</p></td></tr><tr><td><p>517</p></td><td><p>095326/2017</p></td><td><p>MUNICIPIO DE JARDIM ALEGRE</p></td><td><p>PR</p></td></tr><tr><td><p>518</p></td><td><p>095206/2017</p></td><td><p>MUNICIPIO DE BOM SUCESSO</p></td><td><p>PR</p></td></tr><tr><td><p>519</p></td><td><p>095190/2017</p></td><td><p>MUNICIPIO DE TIBAGI</p></td><td><p>PR</p></td></tr><tr><td><p>520</p></td><td><p>095163/2017</p></td><td><p>MUNICIPIO DE MOREIRA SALES</p></td><td><p>PR</p></td></tr><tr><td><p>521</p></td><td><p>094943/2017</p></td><td><p>MUNICIPIO DE ANAHY</p></td><td><p>PR</p></td></tr><tr><td><p>522</p></td><td><p>094922/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DO IVAI</p></td><td><p>PR</p></td></tr><tr><td><p>523</p></td><td><p>094920/2017</p></td><td><p>MUNICIPIO DE APUCARANA</p></td><td><p>PR</p></td></tr><tr><td><p>524</p></td><td><p>094907/2017</p></td><td><p>MUNICIPIO DE MANDIRITUBA</p></td><td><p>PR</p></td></tr><tr><td><p>525</p></td><td><p>094905/2017</p></td><td><p>MUNICIPIO DE RIBEIRAO CLARO</p></td><td><p>PR</p></td></tr><tr><td><p>526</p></td><td><p>094845/2017</p></td><td><p>MUNICIPIO DE ASSIS CHATEAUBRIAND</p></td><td><p>PR</p></td></tr><tr><td><p>527</p></td><td><p>094842/2017</p></td><td><p>MUNICIPIO DE SAO JORGE D?OESTE</p></td><td><p>PR</p></td></tr><tr><td><p>528</p></td><td><p>094826/2017</p></td><td><p>MUNICIPIO DE DIAMANTE D?OESTE</p></td><td><p>PR</p></td></tr><tr><td><p>529</p></td><td><p>094640/2017</p></td><td><p>MUNICIPIO DE CAFELANDIA</p></td><td><p>PR</p></td></tr><tr><td><p>530</p></td><td><p>094602/2017</p></td><td><p>MUNICIPIO DE ALTO PIQUIRI</p></td><td><p>PR</p></td></tr><tr><td><p>531</p></td><td><p>094587/2017</p></td><td><p>SAO MANOEL DO PARANA PREFEITURA</p></td><td><p>PR</p></td></tr><tr><td><p>532</p></td><td><p>094519/2017</p></td><td><p>MUNICIPIO DE FLORESTOPOLIS</p></td><td><p>PR</p></td></tr><tr><td><p>533</p></td><td><p>094510/2017</p></td><td><p>MUNICIPIO DE CASCAVEL</p></td><td><p>PR</p></td></tr><tr><td><p>534</p></td><td><p>094470/2017</p></td><td><p>MUNICIPIO DE DOURADINA</p></td><td><p>PR</p></td></tr><tr><td><p>535</p></td><td><p>094390/2017</p></td><td><p>MUNICIPIO DE GENERAL CARNEIRO</p></td><td><p>PR</p></td></tr><tr><td><p>536</p></td><td><p>094322/2017</p></td><td><p>MUNICIPIO DE PORECATU</p></td><td><p>PR</p></td></tr><tr><td><p>537</p></td><td><p>094218/2017</p></td><td><p>MUNICIPIO DE CAFEZAL DO SUL</p></td><td><p>PR</p></td></tr><tr><td><p>538</p></td><td><p>094142/2017</p></td><td><p>MUNICIPIO DE CAMBARA</p></td><td><p>PR</p></td></tr><tr><td><p>539</p></td><td><p>094089/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DA PLATINA</p></td><td><p>PR</p></td></tr><tr><td><p>540</p></td><td><p>093879/2017</p></td><td><p>MUNICIPIO DE RIO AZUL</p></td><td><p>PR</p></td></tr><tr><td><p>541</p></td><td><p>093810/2017</p></td><td><p>MUNICIPIO DE ANDIRA</p></td><td><p>PR</p></td></tr><tr><td><p>542</p></td><td><p>093805/2017</p></td><td><p>MUNICIPIO DE ITAIPULANDIA</p></td><td><p>PR</p></td></tr><tr><td><p>543</p></td><td><p>093273/2017</p></td><td><p>MUNICIPIO DE MANDAGUARI</p></td><td><p>PR</p></td></tr><tr><td><p>544</p></td><td><p>093232/2017</p></td><td><p>MUNICIPIO DE BANDEIRANTES</p></td><td><p>PR</p></td></tr><tr><td><p>545</p></td><td><p>093129/2017</p></td><td><p>MUNICIPIO DE QUEDAS DO IGUACU PREFEITURA MUNICIPAL</p></td><td><p>PR</p></td></tr><tr><td><p>546</p></td><td><p>093124/2017</p></td><td><p>FUNDACAO DE ESPORTES DE CAMPO MOURAO</p></td><td><p>PR</p></td></tr><tr><td><p>547</p></td><td><p>093092/2017</p></td><td><p>MUNICIPIO DE CRUZEIRO DO IGUACU</p></td><td><p>PR</p></td></tr><tr><td><p>548</p></td><td><p>093082/2017</p></td><td><p>MUNICIPIO DE CAMBE</p></td><td><p>PR</p></td></tr><tr><td><p>549</p></td><td><p>092709/2017</p></td><td><p>MUNICIPIO DE CURITIBA</p></td><td><p>PR</p></td></tr><tr><td><p>550</p></td><td><p>091804/2017</p></td><td><p>MUNICIPIO DE PLANALTO</p></td><td><p>PR</p></td></tr><tr><td><p>551</p></td><td><p>090624/2017</p></td><td><p>MUNICIPIO DE RIBEIRAO DO PINHAL</p></td><td><p>PR</p></td></tr><tr><td><p>552</p></td><td><p>090490/2017</p></td><td><p>MUNICIPIO DE PATO BRANCO</p></td><td><p>PR</p></td></tr><tr><td><p>553</p></td><td><p>096506/2017</p></td><td><p>MUNICIPIO DE MESQUITA</p></td><td><p>RJ</p></td></tr><tr><td><p>554</p></td><td><p>096321/2017</p></td><td><p>MUNICIPIO DE TERESOPOLIS</p></td><td><p>RJ</p></td></tr><tr><td><p>555</p></td><td><p>096210/2017</p></td><td><p>MUNICIPIO DE PETROPOLIS</p></td><td><p>RJ</p></td></tr><tr><td><p>556</p></td><td><p>096197/2017</p></td><td><p>MUNICIPIO DE RIO DAS OSTRAS</p></td><td><p>RJ</p></td></tr><tr><td><p>557</p></td><td><p>096154/2017</p></td><td><p>MUNICIPIO DE SAO PEDRO DA ALDEIA</p></td><td><p>RJ</p></td></tr><tr><td><p>558</p></td><td><p>096024/2017</p></td><td><p>MUNICIPIO DE ITABORAI</p></td><td><p>RJ</p></td></tr><tr><td><p>559</p></td><td><p>095981/2017</p></td><td><p>MUNICIPIO DE MACUCO</p></td><td><p>RJ</p></td></tr><tr><td><p>560</p></td><td><p>095920/2017</p></td><td><p>MUNICIPIO DE MARICA</p></td><td><p>RJ</p></td></tr><tr><td><p>561</p></td><td><p>095780/2017</p></td><td><p>MUNICIPIO DE BELFORD ROXO</p></td><td><p>RJ</p></td></tr><tr><td><p>562</p></td><td><p>095660/2017</p></td><td><p>MUNICIPIO DE SAO FIDELIS</p></td><td><p>RJ</p></td></tr><tr><td><p>563</p></td><td><p>095636/2017</p></td><td><p>MUNICIPIO DE RIO DE JANEIRO</p></td><td><p>RJ</p></td></tr><tr><td><p>564</p></td><td><p>095497/2017</p></td><td><p>MUNICIPIO DE ITATIAIA</p></td><td><p>RJ</p></td></tr><tr><td><p>565</p></td><td><p>095216/2017</p></td><td><p>MUNICIPIO DE QUATIS</p></td><td><p>RJ</p></td></tr><tr><td><p>566</p></td><td><p>095121/2017</p></td><td><p>MUNICIPIO DE RIO CLARO</p></td><td><p>RJ</p></td></tr><tr><td><p>567</p></td><td><p>095078/2017</p></td><td><p>MUNICIPIO DE QUISSAMA</p></td><td><p>RJ</p></td></tr><tr><td><p>568</p></td><td><p>095001/2017</p></td><td><p>MUNICIPIO DE PORTO REAL</p></td><td><p>RJ</p></td></tr><tr><td><p>569</p></td><td><p>094912/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DE PADUA</p></td><td><p>RJ</p></td></tr><tr><td><p>570</p></td><td><p>094844/2017</p></td><td><p>MUNICIPIO DE AREAL</p></td><td><p>RJ</p></td></tr><tr><td><p>571</p></td><td><p>094377/2017</p></td><td><p>MUNICIPIO DE SAPUCAIA</p></td><td><p>RJ</p></td></tr><tr><td><p>572</p></td><td><p>094291/2017</p></td><td><p>MUNICIPIO DE NOVA IGUACU</p></td><td><p>RJ</p></td></tr><tr><td><p>573</p></td><td><p>093777/2017</p></td><td><p>MUNICIPIO DE CAMBUCI</p></td><td><p>RJ</p></td></tr><tr><td><p>574</p></td><td><p>093381/2017</p></td><td><p>MUNICIPIO DE BARRA DO PIRAI</p></td><td><p>RJ</p></td></tr><tr><td><p>575</p></td><td><p>093177/2017</p></td><td><p>MUNICIPIO DE DUAS BARRAS</p></td><td><p>RJ</p></td></tr><tr><td><p>576</p></td><td><p>093106/2017</p></td><td><p>MUNICIPIO DE SILVA JARDIM</p></td><td><p>RJ</p></td></tr><tr><td><p>577</p></td><td><p>092881/2017</p></td><td><p>MUNICIPIO DE VOLTA REDONDA</p></td><td><p>RJ</p></td></tr><tr><td><p>578</p></td><td><p>092761/2017</p></td><td><p>MUNICIPIO DE JAPERI</p></td><td><p>RJ</p></td></tr><tr><td><p>579</p></td><td><p>091840/2017</p></td><td><p>MUNICIPIO DE PORCIUNCULA</p></td><td><p>RJ</p></td></tr><tr><td><p>580</p></td><td><p>091675/2017</p></td><td><p>SECRETARIA DE ESTADO DE ESPORTE, LAZER E JUVENTUDE</p></td><td><p>RJ</p></td></tr><tr><td><p>581</p></td><td><p>090938/2017</p></td><td><p>MUNICIPIO DE MIGUEL PEREIRA</p></td><td><p>RJ</p></td></tr><tr><td><p>582</p></td><td><p>090527/2017</p></td><td><p>MUNICIPIO DE CASIMIRO DE ABREU</p></td><td><p>RJ</p></td></tr><tr><td><p>583</p></td><td><p>090372/2017</p></td><td><p>MUNICIPIO DE PARACAMBI</p></td><td><p>RJ</p></td></tr><tr><td><p>584</p></td><td><p>092567/2017</p></td><td><p>MUNICIPIO DE MAJOR SALES</p></td><td><p>RN</p></td></tr><tr><td><p>585</p></td><td><p>091080/2017</p></td><td><p>MUNICIPIO DE BREJINHO</p></td><td><p>RN</p></td></tr><tr><td><p>586</p></td><td><p>090664/2017</p></td><td><p>MUNICIPIO DE PARAZINHO</p></td><td><p>RN</p></td></tr><tr><td><p>587</p></td><td><p>090635/2017</p></td><td><p>MUNICIPIO DE TIBAU DO SUL</p></td><td><p>RN</p></td></tr><tr><td><p>588</p></td><td><p>090366/2017</p></td><td><p>MUNICIPIO DE PASSA E FICA</p></td><td><p>RN</p></td></tr><tr><td><p>589</p></td><td><p>090364/2017</p></td><td><p>MUNICIPIO DE BOA SAUDE</p></td><td><p>RN</p></td></tr><tr><td><p>590</p></td><td><p>093285/2017</p></td><td><p>MUNICIPIO DE PAU DOS FERROS</p></td><td><p>RN</p></td></tr><tr><td><p>591</p></td><td><p>093279/2017</p></td><td><p>MUNICIPIO DE CORONEL EZEQUIEL</p></td><td><p>RN</p></td></tr><tr><td><p>592</p></td><td><p>093226/2017</p></td><td><p>MUNICIPIO DE ASSU</p></td><td><p>RN</p></td></tr><tr><td><p>593</p></td><td><p>093097/2017</p></td><td><p>MUNICIPIO DE MONTE ALEGRE</p></td><td><p>RN</p></td></tr><tr><td><p>594</p></td><td><p>093061/2017</p></td><td><p>MUNICIPIO DE SERRA DE SAO BENTO</p></td><td><p>RN</p></td></tr><tr><td><p>595</p></td><td><p>093059/2017</p></td><td><p>SITIO NOVO PREFEITURA</p></td><td><p>RN</p></td></tr><tr><td><p>596</p></td><td><p>093058/2017</p></td><td><p>MUNICIPIO DE PEDRO VELHO</p></td><td><p>RN</p></td></tr><tr><td><p>597</p></td><td><p>093052/2017</p></td><td><p>MUNICIPIO DE ALMINO AFONSO</p></td><td><p>RN</p></td></tr><tr><td><p>598</p></td><td><p>095139/2017</p></td><td><p>MUNICIPIO DE ITAJÁ</p></td><td><p>RN</p></td></tr><tr><td><p>599</p></td><td><p>094729/2017</p></td><td><p>MUNICIPIO DE JOSÉ DA PENHA</p></td><td><p>RN</p></td></tr><tr><td><p>600</p></td><td><p>095389/2017</p></td><td><p>MUNICIPIO DE GOIANINHA</p></td><td><p>RN</p></td></tr><tr><td><p>601</p></td><td><p>094623/2017</p></td><td><p>MUNICIPIO DE TRIUNFO POTIGUAR</p></td><td><p>RN</p></td></tr><tr><td><p>602</p></td><td><p>093290/2017</p></td><td><p>MUNICIPIO DE PORTO DO MANGUE</p></td><td><p>RN</p></td></tr><tr><td><p>603</p></td><td><p>093298/2017</p></td><td><p>MUNICIPIO DE SÃO MIGUEL</p></td><td><p>RN</p></td></tr><tr><td><p>604</p></td><td><p>093304/2017</p></td><td><p>MUNICIPIO DE UPANEMA</p></td><td><p>RN</p></td></tr><tr><td><p>605</p></td><td><p>093293/2017</p></td><td><p>MUNICIPIO DE RIACHO DA CRUZ</p></td><td><p>RN</p></td></tr><tr><td><p>606</p></td><td><p>093495/2017</p></td><td><p>MUNICIPIO DE VIÇOSA</p></td><td><p>RN</p></td></tr><tr><td><p>607</p></td><td><p>095523/2017</p></td><td><p>MUNICIPIO DE APODI</p></td><td><p>RN</p></td></tr><tr><td><p>608</p></td><td><p>096188/2017</p></td><td><p>MUNICIPIO DE ITAPUA DO OESTE</p></td><td><p>RO</p></td></tr><tr><td><p>609</p></td><td><p>096441/2017</p></td><td><p>MUNICIPIO DE BARRACAO</p></td><td><p>RS</p></td></tr><tr><td><p>610</p></td><td><p>096094/2017</p></td><td><p>MUNICIPIO DE LINDOLFO COLLOR</p></td><td><p>RS</p></td></tr><tr><td><p>611</p></td><td><p>096046/2017</p></td><td><p>MUNICIPIO DE ROCA SALES</p></td><td><p>RS</p></td></tr><tr><td><p>612</p></td><td><p>095990/2017</p></td><td><p>MUNICIPIO DE CORONEL BICACO</p></td><td><p>RS</p></td></tr><tr><td><p>613</p></td><td><p>095958/2017</p></td><td><p>MUNICIPIO DE PINHEIRO MACHADO</p></td><td><p>RS</p></td></tr><tr><td><p>614</p></td><td><p>095893/2017</p></td><td><p>MUNICIPIO DE CAMPO BOM</p></td><td><p>RS</p></td></tr><tr><td><p>615</p></td><td><p>095832/2017</p></td><td><p>MUNICIPIO DE SAO GABRIEL</p></td><td><p>RS</p></td></tr><tr><td><p>616</p></td><td><p>095811/2017</p></td><td><p>MUNICIPIO DE LIBERATO SALZANO</p></td><td><p>RS</p></td></tr><tr><td><p>617</p></td><td><p>095809/2017</p></td><td><p>MUNICIPIO DE DOIS IRMAOS DAS MISSOES</p></td><td><p>RS</p></td></tr><tr><td><p>618</p></td><td><p>095746/2017</p></td><td><p>MUNICIPIO DE SALVADOR DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>619</p></td><td><p>095729/2017</p></td><td><p>MUNICIPIO DE CRISTAL DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>620</p></td><td><p>095633/2017</p></td><td><p>MUNICIPIO DE MOSTARDAS</p></td><td><p>RS</p></td></tr><tr><td><p>621</p></td><td><p>095614/2017</p></td><td><p>MUNICIPIO DE VALE DO SOL</p></td><td><p>RS</p></td></tr><tr><td><p>622</p></td><td><p>095589/2017</p></td><td><p>MUNICIPIO DE VISTA ALEGRE</p></td><td><p>RS</p></td></tr><tr><td><p>623</p></td><td><p>095574/2017</p></td><td><p>MUNICIPIO DE ENCRUZILHADA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>624</p></td><td><p>095544/2017</p></td><td><p>MUNICIPIO DE ESPERANCA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>625</p></td><td><p>095437/2017</p></td><td><p>MUNICIPIO DE SAO LEOPOLDO</p></td><td><p>RS</p></td></tr><tr><td><p>626</p></td><td><p>095343/2017</p></td><td><p>MUNICIPIO DE TERRA DE AREIA</p></td><td><p>RS</p></td></tr><tr><td><p>627</p></td><td><p>095333/2017</p></td><td><p>MUNICIPIO DE PINHEIRINHO DO VALE</p></td><td><p>RS</p></td></tr><tr><td><p>628</p></td><td><p>095317/2017</p></td><td><p>PREFEITURA MUNICIPAL DE GUABIJU</p></td><td><p>RS</p></td></tr></table>
+| 422 | 095622/2017 | MUNICIPIO DE MAE D?AGUA | PB |
+| --- | --- | --- | --- |
+| 423 | 095422/2017 | MUNICIPIO DE SUME | PB |
+| 424 | 095394/2017 | MUNICIPIO DE BREJO DA CRUZ | PB |
+| 425 | 095380/2017 | MUNICIPIO DE IBIARA | PB |
+| 426 | 095371/2017 | MUNICIPIO DE ZABELE | PB |
+| 427 | 095368/2017 | MUNICIPIO DE EMAS | PB |
+| 428 | 095313/2017 | MUNICIPIO DE CABEDELO | PB |
+| 429 | 095304/2017 | MUNICIPIO DE FREI MARTINHO | PB |
+| 430 | 095267/2017 | MUNICIPIO DE CATINGUEIRA | PB |
+| 431 | 095264/2017 | PREFEITURA MUNICIPAL DE ITAPORANGA - PARAIBA | PB |
+| 432 | 095233/2017 | MUNICIPIO DE CACIMBAS | PB |
+| 433 | 095226/2017 | MUNICIPIO DE SALGADINHO | PB |
+| 434 | 095157/2017 | MUNICIPIO DE LAGOA DE DENTRO | PB |
+| 435 | 095008/2017 | MUNICIPIO DE BOA VENTURA | PB |
+| 436 | 095006/2017 | MUNICIPIO DE POMBAL | PB |
+| 437 | 094944/2017 | MUNICIPIO DE AREIA DE BARAUNAS | PB |
+| 438 | 094784/2017 | CABACEIRAS PREFEITURA | PB |
+| 439 | 094618/2017 | MUNICIPIO DE SOSSEGO | PB |
+| 440 | 094418/2017 | MUNICIPIO DE ARARA | PB |
+| 441 | 094334/2017 | MUNICIPIO DE MATO GROSSO | PB |
+| 442 | 094116/2017 | BERNARDINO BATISTA - PREFEITURA MUNICIPAL | PB |
+| 443 | 093921/2017 | MUNICIPIO DE PRATA | PB |
+| 444 | 096584/2017 | MUNICIPIO DE JOAQUIM NABUCO | PE |
+| 445 | 096464/2017 | MUNICIPIO DE AFRANIO | PE |
+| 446 | 096379/2017 | MUNICIPIO DE TACARATU | PE |
+| 447 | 096266/2017 | MUNICIPIO DE ARCOVERDE | PE |
+| 448 | 096193/2017 | MUNICIPIO DE PETROLINA | PE |
+| 449 | 096172/2017 | MUNICIPIO DE DORMENTES | PE |
+| 450 | 095882/2017 | MUNICIPIO DE CEDRO | PE |
+| 451 | 095834/2017 | SECRETARIA DE TURISMO, ESPORTES E LAZER | PE |
+| 452 | 095767/2017 | MUNICIPIO DE VICENCIA | PE |
+| 453 | 095675/2017 | MUNICIPIO DE VERDEJANTE | PE |
+| 454 | 095434/2017 | MUNICIPIO DE CHA GRANDE | PE |
+| 455 | 095288/2017 | MUNICIPIO DE JABOATAO DOS GUARARAPES | PE |
+| 456 | 095161/2017 | BEZERROS PREFEITURA | PE |
+| 457 | 095047/2017 | MUNICIPIO DE OURICURI | PE |
+| 458 | 094825/2017 | MUNICIPIO DE BELO JARDIM | PE |
+| 459 | 094765/2017 | MUNICIPIO DE SAO JOSE DO EGITO | PE |
+| 460 | 094637/2017 | MUNICIPIO DE ARARIPINA | PE |
+| 461 | 094489/2017 | MUNICIPIO DE SANTA CRUZ DO CAPIBARIBE | PE |
+| 462 | 094448/2017 | MUNICIPIO DO CABO DE SANTO AGOSTINHO | PE |
+| 463 | 094441/2017 | MUNICIPIO DE CANHOTINHO | PE |
+| 464 | 094412/2017 | MUNICIPIO DE CARUARU | PE |
+| 465 | 094407/2017 | MUNICIPIO DE GARANHUNS | PE |
+| 466 | 094371/2017 | MUNICIPIO DE JUREMA | PE |
+| 467 | 094369/2017 | MUNICIPIO DE PAULISTA | PE |
+| 468 | 094182/2017 | MUNICIPIO DE LAGOA GRANDE | PE |
+| 469 | 094107/2017 | MUNICIPIO DE SANTA MARIA DA BOA VISTA | PE |
+| 470 | 093850/2017 | MUNICIPIO DE JATOBA | PE |
+| 471 | 093628/2017 | MUNICIPIO DE CORTES | PE |
+| 472 | 093612/2017 | MUNICIPIO DE GAMELEIRA | PE |
+| 473 | 093347/2017 | MUNICIPIO DE OROBO | PE |
+| 474 | 093305/2017 | MUNICIPIO DE SALGUEIRO | PE |
+| 475 | 093173/2017 | MUNICIPIO DE CONDADO | PE |
+| 476 | 092977/2017 | MUNICIPIO DE TAQUARITINGA DO NORTE | PE |
+| 477 | 092895/2017 | MUNICIPIO DE CUPIRA | PE |
+| 478 | 092734/2017 | MUNICIPIO DO RECIFE | PE |
+| 479 | 094364/2017 | MUNICIPIO DE LAJEDO | PE |
+| 480 | 094790/2017 | MUNICIPIO DE TRIUNFO | PE |
+| 481 | 096462/2017 | MUNICIPIO DE MIGUEL ALVES | PI |
+| 482 | 096319/2017 | MUNICIPIO DE SAO JOAO DO ARRAIAL | PI |
+| 483 | 096047/2017 | MUNICIPIO DE IPIRANGA DO PIAUI | PI |
+| 484 | 095644/2017 | MUNICIPIO DE DOM INOCENCIO | PI |
+| 485 | 095639/2017 | MUNICIPIO DE CORONEL JOSE DIAS | PI |
+| 486 | 095626/2017 | MUNICIPIO DE CAMPO LARGO DO PIAUI | PI |
+| 487 | 095621/2017 | MUNICIPIO DE BETANIA DO PIAUI | PI |
+| 488 | 095249/2017 | MUNICIPIO DE MURICI DOS PORTELAS | PI |
+| 489 | 095215/2017 | MUNICIPIO DE LUZILANDIA | PI |
+| 490 | 095014/2017 | MUNICIPIO DE MORRO CABECA NO TEMPO | PI |
+| 491 | 093164/2017 | DOM EXPEDITO LOPES PREFEITURA | PI |
+| 492 | 093160/2017 | MUNICIPIO DE COLONIA DO PIAUI | PI |
+| 493 | 093155/2017 | MUNICIPIO DE CASTELO DO PIAUI | PI |
+| 494 | 093110/2017 | MUNICIPIO DE SAO JOSE DO DIVINO | PI |
+| 495 | 093108/2017 | MUNICIPIO DE PIO IX | PI |
+| 496 | 092772/2017 | MUNICIPIO DE CAMPINAS DO PIAUI | PI |
+| 497 | 092769/2017 | MUNICIPIO DE ACAUA | PI |
+| 498 | 096276/2017 | MUNICIPIO DE LIDIANOPOLIS | PR |
+| 499 | 096063/2017 | MUNICIPIO DE CORNELIO PROCOPIO | PR |
+| 500 | 096042/2017 | MUNICIPIO DE LOANDA | PR |
+| 501 | 096030/2017 | MUNICIPIO DE MATINHOS | PR |
+| 502 | 096008/2017 | MUNICIPIO DE CALIFORNIA | PR |
+| 503 | 095962/2017 | MUNICIPIO DE IGUATU | PR |
+| 504 | 095951/2017 | MUNICIPIO DE JAPURA | PR |
+| 505 | 095942/2017 | MUNICIPIO DE SANTA LUCIA | PR |
+| 506 | 095791/2017 | MUNICIPIO DE JANDAIA DO SUL | PR |
+| 507 | 095775/2017 | MUNICIPIO DE MAUA DA SERRA | PR |
+| 508 | 095723/2017 | MUNICIPIO DE QUARTO CENTENARIO | PR |
+| 509 | 095720/2017 | MUNICIPIO DE SERTANOPOLIS | PR |
+| 510 | 095700/2017 | MUNICIPIO DE BRASILANDIA DO SUL | PR |
+| 511 | 095634/2017 | MUNICIPIO DE MAMBORE | PR |
+| 512 | 095613/2017 | MUNICIPIO DE GODOY MOREIRA | PR |
+| 513 | 095601/2017 | MUNICIPIO DE MARILANDIA DO SUL | PR |
+| 514 | 095577/2017 | MUNICIPIO DE INAJA | PR |
+| 515 | 095559/2017 | MUNICIPIO DE FAROL | PR |
+| 516 | 095479/2017 | MUNICIPIO DE SAO TOME | PR |
+| 517 | 095326/2017 | MUNICIPIO DE JARDIM ALEGRE | PR |
+| 518 | 095206/2017 | MUNICIPIO DE BOM SUCESSO | PR |
+| 519 | 095190/2017 | MUNICIPIO DE TIBAGI | PR |
+| 520 | 095163/2017 | MUNICIPIO DE MOREIRA SALES | PR |
+| 521 | 094943/2017 | MUNICIPIO DE ANAHY | PR |
+| 522 | 094922/2017 | MUNICIPIO DE SAO JOAO DO IVAI | PR |
+| 523 | 094920/2017 | MUNICIPIO DE APUCARANA | PR |
+| 524 | 094907/2017 | MUNICIPIO DE MANDIRITUBA | PR |
+| 525 | 094905/2017 | MUNICIPIO DE RIBEIRAO CLARO | PR |
+| 526 | 094845/2017 | MUNICIPIO DE ASSIS CHATEAUBRIAND | PR |
+| 527 | 094842/2017 | MUNICIPIO DE SAO JORGE D?OESTE | PR |
+| 528 | 094826/2017 | MUNICIPIO DE DIAMANTE D?OESTE | PR |
+| 529 | 094640/2017 | MUNICIPIO DE CAFELANDIA | PR |
+| 530 | 094602/2017 | MUNICIPIO DE ALTO PIQUIRI | PR |
+| 531 | 094587/2017 | SAO MANOEL DO PARANA PREFEITURA | PR |
+| 532 | 094519/2017 | MUNICIPIO DE FLORESTOPOLIS | PR |
+| 533 | 094510/2017 | MUNICIPIO DE CASCAVEL | PR |
+| 534 | 094470/2017 | MUNICIPIO DE DOURADINA | PR |
+| 535 | 094390/2017 | MUNICIPIO DE GENERAL CARNEIRO | PR |
+| 536 | 094322/2017 | MUNICIPIO DE PORECATU | PR |
+| 537 | 094218/2017 | MUNICIPIO DE CAFEZAL DO SUL | PR |
+| 538 | 094142/2017 | MUNICIPIO DE CAMBARA | PR |
+| 539 | 094089/2017 | MUNICIPIO DE SANTO ANTONIO DA PLATINA | PR |
+| 540 | 093879/2017 | MUNICIPIO DE RIO AZUL | PR |
+| 541 | 093810/2017 | MUNICIPIO DE ANDIRA | PR |
+| 542 | 093805/2017 | MUNICIPIO DE ITAIPULANDIA | PR |
+| 543 | 093273/2017 | MUNICIPIO DE MANDAGUARI | PR |
+| 544 | 093232/2017 | MUNICIPIO DE BANDEIRANTES | PR |
+| 545 | 093129/2017 | MUNICIPIO DE QUEDAS DO IGUACU PREFEITURA MUNICIPAL | PR |
+| 546 | 093124/2017 | FUNDACAO DE ESPORTES DE CAMPO MOURAO | PR |
+| 547 | 093092/2017 | MUNICIPIO DE CRUZEIRO DO IGUACU | PR |
+| 548 | 093082/2017 | MUNICIPIO DE CAMBE | PR |
+| 549 | 092709/2017 | MUNICIPIO DE CURITIBA | PR |
+| 550 | 091804/2017 | MUNICIPIO DE PLANALTO | PR |
+| 551 | 090624/2017 | MUNICIPIO DE RIBEIRAO DO PINHAL | PR |
+| 552 | 090490/2017 | MUNICIPIO DE PATO BRANCO | PR |
+| 553 | 096506/2017 | MUNICIPIO DE MESQUITA | RJ |
+| 554 | 096321/2017 | MUNICIPIO DE TERESOPOLIS | RJ |
+| 555 | 096210/2017 | MUNICIPIO DE PETROPOLIS | RJ |
+| 556 | 096197/2017 | MUNICIPIO DE RIO DAS OSTRAS | RJ |
+| 557 | 096154/2017 | MUNICIPIO DE SAO PEDRO DA ALDEIA | RJ |
+| 558 | 096024/2017 | MUNICIPIO DE ITABORAI | RJ |
+| 559 | 095981/2017 | MUNICIPIO DE MACUCO | RJ |
+| 560 | 095920/2017 | MUNICIPIO DE MARICA | RJ |
+| 561 | 095780/2017 | MUNICIPIO DE BELFORD ROXO | RJ |
+| 562 | 095660/2017 | MUNICIPIO DE SAO FIDELIS | RJ |
+| 563 | 095636/2017 | MUNICIPIO DE RIO DE JANEIRO | RJ |
+| 564 | 095497/2017 | MUNICIPIO DE ITATIAIA | RJ |
+| 565 | 095216/2017 | MUNICIPIO DE QUATIS | RJ |
+| 566 | 095121/2017 | MUNICIPIO DE RIO CLARO | RJ |
+| 567 | 095078/2017 | MUNICIPIO DE QUISSAMA | RJ |
+| 568 | 095001/2017 | MUNICIPIO DE PORTO REAL | RJ |
+| 569 | 094912/2017 | MUNICIPIO DE SANTO ANTONIO DE PADUA | RJ |
+| 570 | 094844/2017 | MUNICIPIO DE AREAL | RJ |
+| 571 | 094377/2017 | MUNICIPIO DE SAPUCAIA | RJ |
+| 572 | 094291/2017 | MUNICIPIO DE NOVA IGUACU | RJ |
+| 573 | 093777/2017 | MUNICIPIO DE CAMBUCI | RJ |
+| 574 | 093381/2017 | MUNICIPIO DE BARRA DO PIRAI | RJ |
+| 575 | 093177/2017 | MUNICIPIO DE DUAS BARRAS | RJ |
+| 576 | 093106/2017 | MUNICIPIO DE SILVA JARDIM | RJ |
+| 577 | 092881/2017 | MUNICIPIO DE VOLTA REDONDA | RJ |
+| 578 | 092761/2017 | MUNICIPIO DE JAPERI | RJ |
+| 579 | 091840/2017 | MUNICIPIO DE PORCIUNCULA | RJ |
+| 580 | 091675/2017 | SECRETARIA DE ESTADO DE ESPORTE, LAZER E JUVENTUDE | RJ |
+| 581 | 090938/2017 | MUNICIPIO DE MIGUEL PEREIRA | RJ |
+| 582 | 090527/2017 | MUNICIPIO DE CASIMIRO DE ABREU | RJ |
+| 583 | 090372/2017 | MUNICIPIO DE PARACAMBI | RJ |
+| 584 | 092567/2017 | MUNICIPIO DE MAJOR SALES | RN |
+| 585 | 091080/2017 | MUNICIPIO DE BREJINHO | RN |
+| 586 | 090664/2017 | MUNICIPIO DE PARAZINHO | RN |
+| 587 | 090635/2017 | MUNICIPIO DE TIBAU DO SUL | RN |
+| 588 | 090366/2017 | MUNICIPIO DE PASSA E FICA | RN |
+| 589 | 090364/2017 | MUNICIPIO DE BOA SAUDE | RN |
+| 590 | 093285/2017 | MUNICIPIO DE PAU DOS FERROS | RN |
+| 591 | 093279/2017 | MUNICIPIO DE CORONEL EZEQUIEL | RN |
+| 592 | 093226/2017 | MUNICIPIO DE ASSU | RN |
+| 593 | 093097/2017 | MUNICIPIO DE MONTE ALEGRE | RN |
+| 594 | 093061/2017 | MUNICIPIO DE SERRA DE SAO BENTO | RN |
+| 595 | 093059/2017 | SITIO NOVO PREFEITURA | RN |
+| 596 | 093058/2017 | MUNICIPIO DE PEDRO VELHO | RN |
+| 597 | 093052/2017 | MUNICIPIO DE ALMINO AFONSO | RN |
+| 598 | 095139/2017 | MUNICIPIO DE ITAJÁ | RN |
+| 599 | 094729/2017 | MUNICIPIO DE JOSÉ DA PENHA | RN |
+| 600 | 095389/2017 | MUNICIPIO DE GOIANINHA | RN |
+| 601 | 094623/2017 | MUNICIPIO DE TRIUNFO POTIGUAR | RN |
+| 602 | 093290/2017 | MUNICIPIO DE PORTO DO MANGUE | RN |
+| 603 | 093298/2017 | MUNICIPIO DE SÃO MIGUEL | RN |
+| 604 | 093304/2017 | MUNICIPIO DE UPANEMA | RN |
+| 605 | 093293/2017 | MUNICIPIO DE RIACHO DA CRUZ | RN |
+| 606 | 093495/2017 | MUNICIPIO DE VIÇOSA | RN |
+| 607 | 095523/2017 | MUNICIPIO DE APODI | RN |
+| 608 | 096188/2017 | MUNICIPIO DE ITAPUA DO OESTE | RO |
+| 609 | 096441/2017 | MUNICIPIO DE BARRACAO | RS |
+| 610 | 096094/2017 | MUNICIPIO DE LINDOLFO COLLOR | RS |
+| 611 | 096046/2017 | MUNICIPIO DE ROCA SALES | RS |
+| 612 | 095990/2017 | MUNICIPIO DE CORONEL BICACO | RS |
+| 613 | 095958/2017 | MUNICIPIO DE PINHEIRO MACHADO | RS |
+| 614 | 095893/2017 | MUNICIPIO DE CAMPO BOM | RS |
+| 615 | 095832/2017 | MUNICIPIO DE SAO GABRIEL | RS |
+| 616 | 095811/2017 | MUNICIPIO DE LIBERATO SALZANO | RS |
+| 617 | 095809/2017 | MUNICIPIO DE DOIS IRMAOS DAS MISSOES | RS |
+| 618 | 095746/2017 | MUNICIPIO DE SALVADOR DO SUL | RS |
+| 619 | 095729/2017 | MUNICIPIO DE CRISTAL DO SUL | RS |
+| 620 | 095633/2017 | MUNICIPIO DE MOSTARDAS | RS |
+| 621 | 095614/2017 | MUNICIPIO DE VALE DO SOL | RS |
+| 622 | 095589/2017 | MUNICIPIO DE VISTA ALEGRE | RS |
+| 623 | 095574/2017 | MUNICIPIO DE ENCRUZILHADA DO SUL | RS |
+| 624 | 095544/2017 | MUNICIPIO DE ESPERANCA DO SUL | RS |
+| 625 | 095437/2017 | MUNICIPIO DE SAO LEOPOLDO | RS |
+| 626 | 095343/2017 | MUNICIPIO DE TERRA DE AREIA | RS |
+| 627 | 095333/2017 | MUNICIPIO DE PINHEIRINHO DO VALE | RS |
+| 628 | 095317/2017 | PREFEITURA MUNICIPAL DE GUABIJU | RS |
 
-<table><tr><td><p>629</p></td><td><p>095279/2017</p></td><td><p>MUNICIPIO DE SANTA VITORIA DO PALMAR</p></td><td><p>RS</p></td></tr><tr><td><p>630</p></td><td><p>095240/2017</p></td><td><p>MUNICIPIO DE AMARAL FERRADOR</p></td><td><p>RS</p></td></tr><tr><td><p>631</p></td><td><p>095239/2017</p></td><td><p>TRES CACHOEIRAS PREFEITURA MUNICIPAL</p></td><td><p>RS</p></td></tr><tr><td><p>632</p></td><td><p>095158/2017</p></td><td><p>MUNICIPIO DE DERRUBADAS</p></td><td><p>RS</p></td></tr><tr><td><p>633</p></td><td><p>095149/2017</p></td><td><p>MUNICIPIO DE CASCA</p></td><td><p>RS</p></td></tr><tr><td><p>634</p></td><td><p>095146/2017</p></td><td><p>MUNICIPIO DE TUPANCI DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>635</p></td><td><p>095118/2017</p></td><td><p>MUNICIPIO DE SANTO AUGUSTO</p></td><td><p>RS</p></td></tr><tr><td><p>636</p></td><td><p>095099/2017</p></td><td><p>MUNICIPIO DE CHAPADA</p></td><td><p>RS</p></td></tr><tr><td><p>637</p></td><td><p>095075/2017</p></td><td><p>MUNICIPIO DE MAQUINE</p></td><td><p>RS</p></td></tr><tr><td><p>638</p></td><td><p>095056/2017</p></td><td><p>MUNICIPIO DE ESTRELA</p></td><td><p>RS</p></td></tr><tr><td><p>639</p></td><td><p>095012/2017</p></td><td><p>MUNICIPIO DE ARAMBARE</p></td><td><p>RS</p></td></tr><tr><td><p>640</p></td><td><p>094972/2017</p></td><td><p>MUNICIPIO DE ITATI</p></td><td><p>RS</p></td></tr><tr><td><p>641</p></td><td><p>094963/2017</p></td><td><p>MUNICIPIO DE BAGE</p></td><td><p>RS</p></td></tr><tr><td><p>642</p></td><td><p>094962/2017</p></td><td><p>MUNICIPIO DE TAQUARUCU DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>643</p></td><td><p>094913/2017</p></td><td><p>MUNICIPIO DE PASSA SETE</p></td><td><p>RS</p></td></tr><tr><td><p>644</p></td><td><p>094883/2017</p></td><td><p>MUNICIPIO DE ANTA GORDA</p></td><td><p>RS</p></td></tr><tr><td><p>645</p></td><td><p>094835/2017</p></td><td><p>MUNICIPIO DE INHACORA</p></td><td><p>RS</p></td></tr><tr><td><p>646</p></td><td><p>094648/2017</p></td><td><p>MUNICIPIO DE URUGUAIANA</p></td><td><p>RS</p></td></tr><tr><td><p>647</p></td><td><p>094583/2017</p></td><td><p>MUNICIPIO DE MACHADINHO</p></td><td><p>RS</p></td></tr><tr><td><p>648</p></td><td><p>094567/2017</p></td><td><p>MUNICIPIO DE CANOAS</p></td><td><p>RS</p></td></tr><tr><td><p>649</p></td><td><p>094509/2017</p></td><td><p>MUNICIPIO DE BOM PRINCIPIO</p></td><td><p>RS</p></td></tr><tr><td><p>650</p></td><td><p>094467/2017</p></td><td><p>MUNICIPIO DE VALE REAL</p></td><td><p>RS</p></td></tr><tr><td><p>651</p></td><td><p>094397/2017</p></td><td><p>MUNICIPIO DE SAO BORJA</p></td><td><p>RS</p></td></tr><tr><td><p>652</p></td><td><p>094379/2017</p></td><td><p>MUNICIPIO DE HUMAITA</p></td><td><p>RS</p></td></tr><tr><td><p>653</p></td><td><p>094368/2017</p></td><td><p>MUNICIPIO DE TRES DE MAIO</p></td><td><p>RS</p></td></tr><tr><td><p>654</p></td><td><p>094361/2017</p></td><td><p>MUNICIPIO DE ENCANTADO</p></td><td><p>RS</p></td></tr><tr><td><p>655</p></td><td><p>094345/2017</p></td><td><p>MUNICIPIO DE CANDIOTA</p></td><td><p>RS</p></td></tr><tr><td><p>656</p></td><td><p>094298/2017</p></td><td><p>MUNICIPIO DE PRESIDENTE LUCENA</p></td><td><p>RS</p></td></tr><tr><td><p>657</p></td><td><p>094163/2017</p></td><td><p>MUNICIPIO DO RIO GRANDE</p></td><td><p>RS</p></td></tr><tr><td><p>658</p></td><td><p>094005/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DA PATRULHA</p></td><td><p>RS</p></td></tr><tr><td><p>659</p></td><td><p>093896/2017</p></td><td><p>MUNICIPIO DE ITAQUI</p></td><td><p>RS</p></td></tr><tr><td><p>660</p></td><td><p>093856/2017</p></td><td><p>MUNICIPIO DE BENTO GONCALVES</p></td><td><p>RS</p></td></tr><tr><td><p>661</p></td><td><p>093842/2017</p></td><td><p>MUNICIPIO DE NOVA BRESCIA</p></td><td><p>RS</p></td></tr><tr><td><p>662</p></td><td><p>093841/2017</p></td><td><p>MUNICIPIO DE SANTA CLARA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>663</p></td><td><p>093787/2017</p></td><td><p>MUNICIPIO DE NOVO TIRADENTES</p></td><td><p>RS</p></td></tr><tr><td><p>664</p></td><td><p>093343/2017</p></td><td><p>MUNICIPIO DE BOM PROGRESSO</p></td><td><p>RS</p></td></tr><tr><td><p>665</p></td><td><p>093119/2017</p></td><td><p>MUNICIPIO DE CHARQUEADAS</p></td><td><p>RS</p></td></tr><tr><td><p>666</p></td><td><p>092633/2017</p></td><td><p>MUNICIPIO DE NOVO CABRAIS</p></td><td><p>RS</p></td></tr><tr><td><p>667</p></td><td><p>092029/2017</p></td><td><p>MUNICIPIO DE PELOTAS</p></td><td><p>RS</p></td></tr><tr><td><p>668</p></td><td><p>091562/2017</p></td><td><p>MUNICIPIO DE GENERAL CAMARA</p></td><td><p>RS</p></td></tr><tr><td><p>669</p></td><td><p>091355/2017</p></td><td><p>MUNICIPIO DE RELVADO</p></td><td><p>RS</p></td></tr><tr><td><p>670</p></td><td><p>091174/2017</p></td><td><p>MUNICIPIO DE PASSO DO SOBRADO</p></td><td><p>RS</p></td></tr><tr><td><p>671</p></td><td><p>091003/2017</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DE PAULA</p></td><td><p>RS</p></td></tr><tr><td><p>672</p></td><td><p>090689/2017</p></td><td><p>MUNICIPIO DE SELBACH</p></td><td><p>RS</p></td></tr><tr><td><p>673</p></td><td><p>091301/2017</p></td><td><p>MUNICIPIO DE CAPELA DE SANTANA</p></td><td><p>RS</p></td></tr><tr><td><p>674</p></td><td><p>096045/2017</p></td><td><p>MUNICIPIO DE IRACEMINHA</p></td><td><p>SC</p></td></tr><tr><td><p>675</p></td><td><p>095927/2017</p></td><td><p>FUNDACAO MUNICIPAL DE ESPORTES DE BALNEARIO CAMBORIU</p></td><td><p>SC</p></td></tr><tr><td><p>676</p></td><td><p>095842/2017</p></td><td><p>MUNICIPIO DE NOVA TRENTO</p></td><td><p>SC</p></td></tr><tr><td><p>677</p></td><td><p>095801/2017</p></td><td><p>MUNICIPIO DE RIO DAS ANTAS</p></td><td><p>SC</p></td></tr><tr><td><p>678</p></td><td><p>095584/2017</p></td><td><p>SAO JOAO BATISTA PREFEITURA</p></td><td><p>SC</p></td></tr><tr><td><p>679</p></td><td><p>095561/2017</p></td><td><p>MUNICIPIO DE CRICIUMA</p></td><td><p>SC</p></td></tr><tr><td><p>680</p></td><td><p>095529/2017</p></td><td><p>MUNICIPIO DE SIDEROPOLIS</p></td><td><p>SC</p></td></tr><tr><td><p>681</p></td><td><p>095521/2017</p></td><td><p>PREFEITURA MUNICIPAL DE ROMELANDIA</p></td><td><p>SC</p></td></tr><tr><td><p>682</p></td><td><p>095311/2017</p></td><td><p>MUNICIPIO DE CALMON</p></td><td><p>SC</p></td></tr><tr><td><p>683</p></td><td><p>095241/2017</p></td><td><p>MUNICIPIO DE BOCAINA DO SUL</p></td><td><p>SC</p></td></tr><tr><td><p>684</p></td><td><p>095162/2017</p></td><td><p>MUNICIPIO DE LEBON REGIS</p></td><td><p>SC</p></td></tr><tr><td><p>685</p></td><td><p>095131/2017</p></td><td><p>MUNICIPIO DE RIO DO SUL</p></td><td><p>SC</p></td></tr><tr><td><p>686</p></td><td><p>095095/2017</p></td><td><p>FUNDACAO DO BEM-ESTAR DA FAMILIA BLUMENAUENSE</p></td><td><p>SC</p></td></tr><tr><td><p>687</p></td><td><p>095085/2017</p></td><td><p>MUNICIPIO DE ITAPOA</p></td><td><p>SC</p></td></tr><tr><td><p>688</p></td><td><p>094752/2017</p></td><td><p>MUNICIPIO DE IBIAM</p></td><td><p>SC</p></td></tr><tr><td><p>689</p></td><td><p>094624/2017</p></td><td><p>MUNICIPIO DE COCAL DO SUL</p></td><td><p>SC</p></td></tr><tr><td><p>690</p></td><td><p>094399/2017</p></td><td><p>MUNICIPIO DE MIRIM DOCE</p></td><td><p>SC</p></td></tr><tr><td><p>691</p></td><td><p>094256/2017</p></td><td><p>MUNICIPIO DE IBICARE</p></td><td><p>SC</p></td></tr><tr><td><p>692</p></td><td><p>093967/2017</p></td><td><p>MUNICIPIO DE INDAIAL</p></td><td><p>SC</p></td></tr><tr><td><p>693</p></td><td><p>093901/2017</p></td><td><p>MUNICIPIO DE XAXIM</p></td><td><p>SC</p></td></tr><tr><td><p>694</p></td><td><p>093865/2017</p></td><td><p>JOACABA PREFEITURA</p></td><td><p>SC</p></td></tr><tr><td><p>695</p></td><td><p>091869/2017</p></td><td><p>MUNICIPIO DE PRESIDENTE NEREU</p></td><td><p>SC</p></td></tr><tr><td><p>696</p></td><td><p>091758/2017</p></td><td><p>MUNICIPIO DE MONTE CARLO</p></td><td><p>SC</p></td></tr><tr><td><p>697</p></td><td><p>090394/2017</p></td><td><p>MUNICIPIO DE MARACAJA</p></td><td><p>SC</p></td></tr><tr><td><p>698</p></td><td><p>096436/2017</p></td><td><p>MUNICIPIO DE JOINVILLE</p></td><td><p>SC</p></td></tr><tr><td><p>699</p></td><td><p>096290/2017</p></td><td><p>MUNICIPIO DE FLORIANOPOLIS</p></td><td><p>SC</p></td></tr><tr><td><p>700</p></td><td><p>096160/2017</p></td><td><p>MUNICIPIO DE SAO CRISTOVAO</p></td><td><p>SE</p></td></tr><tr><td><p>701</p></td><td><p>093867/2017</p></td><td><p>MUNICIPIO DE NOSSA SENHORA DO SOCORRO</p></td><td><p>SE</p></td></tr><tr><td><p>702</p></td><td><p>094969/2017</p></td><td><p>MUNICIPIO DE MOGI-GUACU</p></td><td><p>SP</p></td></tr><tr><td><p>703</p></td><td><p>094939/2017</p></td><td><p>MUNICIPIO DE PARDINHO</p></td><td><p>SP</p></td></tr><tr><td><p>704</p></td><td><p>094872/2017</p></td><td><p>MUNICIPIO DE PIRAJUI</p></td><td><p>SP</p></td></tr><tr><td><p>705</p></td><td><p>094851/2017</p></td><td><p>MUNICIPIO DE SEVERINIA</p></td><td><p>SP</p></td></tr><tr><td><p>706</p></td><td><p>094791/2017</p></td><td><p>MUNICIPIO DE JAGUARIUNA</p></td><td><p>SP</p></td></tr><tr><td><p>707</p></td><td><p>094762/2017</p></td><td><p>MUNICIPIO DE CAJURU</p></td><td><p>SP</p></td></tr><tr><td><p>708</p></td><td><p>094704/2017</p></td><td><p>MUNICIPIO DE VOTORANTIM</p></td><td><p>SP</p></td></tr><tr><td><p>709</p></td><td><p>094682/2017</p></td><td><p>MUNICIPIO DE MOCOCA</p></td><td><p>SP</p></td></tr><tr><td><p>710</p></td><td><p>094678/2017</p></td><td><p>MUNICIPIO DE PAULINIA</p></td><td><p>SP</p></td></tr><tr><td><p>711</p></td><td><p>094638/2017</p></td><td><p>MUNICIPIO DE IPIGUA</p></td><td><p>SP</p></td></tr><tr><td><p>712</p></td><td><p>094571/2017</p></td><td><p>MUNICIPIO DE ARACATUBA</p></td><td><p>SP</p></td></tr><tr><td><p>713</p></td><td><p>094465/2017</p></td><td><p>MUNICIPIO DE MIRA ESTRELA</p></td><td><p>SP</p></td></tr><tr><td><p>714</p></td><td><p>094464/2017</p></td><td><p>PREFEITURA MUNICIPAL DE SAO JOSE DA BELA VISTA</p></td><td><p>SP</p></td></tr><tr><td><p>715</p></td><td><p>094375/2017</p></td><td><p>MUNICIPIO DE ALVARES MACHADO</p></td><td><p>SP</p></td></tr><tr><td><p>716</p></td><td><p>094349/2017</p></td><td><p>MUNICIPIO DE FRANCISCO MORATO</p></td><td><p>SP</p></td></tr><tr><td><p>717</p></td><td><p>094277/2017</p></td><td><p>MUNICIPIO DE UBARANA</p></td><td><p>SP</p></td></tr><tr><td><p>718</p></td><td><p>094085/2017</p></td><td><p>MUNICIPIO DE QUINTANA</p></td><td><p>SP</p></td></tr><tr><td><p>719</p></td><td><p>093933/2017</p></td><td><p>ICEM PREFEITURA</p></td><td><p>SP</p></td></tr><tr><td><p>720</p></td><td><p>093780/2017</p></td><td><p>MUNICIPIO DE MOGI DAS CRUZES</p></td><td><p>SP</p></td></tr><tr><td><p>721</p></td><td><p>093653/2017</p></td><td><p>MUNICIPIO DE RIBEIRAO DOS INDIOS</p></td><td><p>SP</p></td></tr><tr><td><p>722</p></td><td><p>093589/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO RIO PRETO</p></td><td><p>SP</p></td></tr><tr><td><p>723</p></td><td><p>093530/2017</p></td><td><p>MUNICIPIO DE ANHUMAS</p></td><td><p>SP</p></td></tr><tr><td><p>724</p></td><td><p>093527/2017</p></td><td><p>MUNICIPIO DE MENDONCA</p></td><td><p>SP</p></td></tr><tr><td><p>725</p></td><td><p>093502/2017</p></td><td><p>MUNICIPIO DE SANTO ANDRE</p></td><td><p>SP</p></td></tr><tr><td><p>726</p></td><td><p>092879/2017</p></td><td><p>MUNICIPIO DE SERTAOZINHO</p></td><td><p>SP</p></td></tr><tr><td><p>727</p></td><td><p>092708/2017</p></td><td><p>MUNICIPIO DE PARAGUACU PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p>728</p></td><td><p>092697/2017</p></td><td><p>MUNICIPIO DE MONTE ALTO</p></td><td><p>SP</p></td></tr><tr><td><p>729</p></td><td><p>092621/2017</p></td><td><p>MUNICIPIO DE SAO BERNARDO DO CAMPO</p></td><td><p>SP</p></td></tr><tr><td><p>730</p></td><td><p>091950/2017</p></td><td><p>IBIRA PREFEITURA</p></td><td><p>SP</p></td></tr><tr><td><p>731</p></td><td><p>091949/2017</p></td><td><p>MUNICIPIO DE AGUAS DE SANTA BARBARA</p></td><td><p>SP</p></td></tr><tr><td><p>732</p></td><td><p>091734/2017</p></td><td><p>MUNICIPIO DE CAMPOS NOVOS PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p>733</p></td><td><p>091731/2017</p></td><td><p>MUNICIPIO DE VERA CRUZ</p></td><td><p>SP</p></td></tr><tr><td><p>734</p></td><td><p>091727/2017</p></td><td><p>MUNICIPIO DE UBIRAJARA</p></td><td><p>SP</p></td></tr><tr><td><p>735</p></td><td><p>091723/2017</p></td><td><p>MUNICIPIO DE SALMOURAO</p></td><td><p>SP</p></td></tr><tr><td><p>736</p></td><td><p>091719/2017</p></td><td><p>MUNICIPIO DE PONGAI</p></td><td><p>SP</p></td></tr><tr><td><p>737</p></td><td><p>091716/2017</p></td><td><p>MUNICIPIO DE ORIENTE</p></td><td><p>SP</p></td></tr><tr><td><p>738</p></td><td><p>091714/2017</p></td><td><p>MUNICIPIO DE OCAUCU</p></td><td><p>SP</p></td></tr><tr><td><p>739</p></td><td><p>091711/2017</p></td><td><p>MUNICIPIO DE LUTECIA</p></td><td><p>SP</p></td></tr><tr><td><p>740</p></td><td><p>091708/2017</p></td><td><p>MUNICIPIO DE LUIZIANIA</p></td><td><p>SP</p></td></tr><tr><td><p>741</p></td><td><p>091706/2017</p></td><td><p>MUNICIPIO DE LUCIANOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p>742</p></td><td><p>091703/2017</p></td><td><p>MUNICIPIO DE JULIO MESQUITA</p></td><td><p>SP</p></td></tr><tr><td><p>743</p></td><td><p>091701/2017</p></td><td><p>GUARANTA PREFEITURA</p></td><td><p>SP</p></td></tr><tr><td><p>744</p></td><td><p>091698/2017</p></td><td><p>MUNICIPIO DE HERCULANDIA</p></td><td><p>SP</p></td></tr><tr><td><p>745</p></td><td><p>091492/2017</p></td><td><p>MUNICIPIO DE MIRASSOLANDIA</p></td><td><p>SP</p></td></tr><tr><td><p>746</p></td><td><p>091488/2017</p></td><td><p>MUNICIPIO DE GUAIMBE</p></td><td><p>SP</p></td></tr><tr><td><p>747</p></td><td><p>091439/2017</p></td><td><p>MUNICIPIO DE GETULINA</p></td><td><p>SP</p></td></tr><tr><td><p>748</p></td><td><p>091436/2017</p></td><td><p>MUNICIPIO DE BRODOWSKI</p></td><td><p>SP</p></td></tr><tr><td><p>749</p></td><td><p>091430/2017</p></td><td><p>MUNICIPIO DE GALIA</p></td><td><p>SP</p></td></tr><tr><td><p>750</p></td><td><p>091425/2017</p></td><td><p>MUNICIPIO DE FERNAO</p></td><td><p>SP</p></td></tr><tr><td><p>751</p></td><td><p>091411/2017</p></td><td><p>MUNICIPIO DE ECHAPORA</p></td><td><p>SP</p></td></tr><tr><td><p>752</p></td><td><p>091389/2017</p></td><td><p>MUNICIPIO DE BORBOREMA</p></td><td><p>SP</p></td></tr><tr><td><p>753</p></td><td><p>091388/2017</p></td><td><p>MUNICIPIO DE OSCAR BRESSANE</p></td><td><p>SP</p></td></tr><tr><td><p>754</p></td><td><p>091386/2017</p></td><td><p>MUNICIPIO DE ALVINLANDIA</p></td><td><p>SP</p></td></tr><tr><td><p>755</p></td><td><p>091268/2017</p></td><td><p>MUNICIPIO DE OSVALDO CRUZ</p></td><td><p>SP</p></td></tr><tr><td><p>756</p></td><td><p>091257/2017</p></td><td><p>MUNICIPIO DE LINS</p></td><td><p>SP</p></td></tr><tr><td><p>757</p></td><td><p>091228/2017</p></td><td><p>MUNICIPIO DE ALVARO DE CARVALHO</p></td><td><p>SP</p></td></tr><tr><td><p>758</p></td><td><p>090582/2017</p></td><td><p>MUNICIPIO DE LUPERCIO</p></td><td><p>SP</p></td></tr><tr><td><p>759</p></td><td><p>090448/2017</p></td><td><p>MUNICIPIO DE SAO SEBASTIAO</p></td><td><p>SP</p></td></tr><tr><td><p>760</p></td><td><p>096597/2017</p></td><td><p>MUNICIPIO DE AGUAS DE SANTA BARBARA</p></td><td><p>SP</p></td></tr><tr><td><p>761</p></td><td><p>096568/2017</p></td><td><p>MUNICIPIO DE LUIS ANTONIO</p></td><td><p>SP</p></td></tr><tr><td><p>762</p></td><td><p>096563/2017</p></td><td><p>MUNICIPIO DE POTIM</p></td><td><p>SP</p></td></tr><tr><td><p>763</p></td><td><p>096476/2017</p></td><td><p>MUNICIPIO DE AVANHANDAVA</p></td><td><p>SP</p></td></tr><tr><td><p>764</p></td><td><p>096463/2017</p></td><td><p>MUNICIPIO DE RIOLANDIA</p></td><td><p>SP</p></td></tr><tr><td><p>765</p></td><td><p>096455/2017</p></td><td><p>MUNICIPIO DE BILAC</p></td><td><p>SP</p></td></tr><tr><td><p>766</p></td><td><p>096372/2017</p></td><td><p>MUNICIPIO DE ANHEMBI</p></td><td><p>SP</p></td></tr><tr><td><p>767</p></td><td><p>096289/2017</p></td><td><p>MUNICIPIO DE ELDORADO</p></td><td><p>SP</p></td></tr><tr><td><p>768</p></td><td><p>096253/2017</p></td><td><p>MUNICIPIO DE AREIOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p>769</p></td><td><p>096163/2017</p></td><td><p>MUNICIPIO DE PANORAMA</p></td><td><p>SP</p></td></tr><tr><td><p>770</p></td><td><p>096079/2017</p></td><td><p>MUNICIPIO DE COLOMBIA</p></td><td><p>SP</p></td></tr><tr><td><p>771</p></td><td><p>096050/2017</p></td><td><p>MUNICIPIO DE IACANGA</p></td><td><p>SP</p></td></tr><tr><td><p>772</p></td><td><p>096007/2017</p></td><td><p>MUNICIPIO DE VINHEDO</p></td><td><p>SP</p></td></tr><tr><td><p>773</p></td><td><p>095999/2017</p></td><td><p>MUNICIPIO DE IGUAPE</p></td><td><p>SP</p></td></tr><tr><td><p>774</p></td><td><p>095993/2017</p></td><td><p>MUNICIPIO DE NOVO HORIZONTE</p></td><td><p>SP</p></td></tr><tr><td><p>775</p></td><td><p>095992/2017</p></td><td><p>MUNICIPIO DE FRANCO DA ROCHA</p></td><td><p>SP</p></td></tr><tr><td><p>776</p></td><td><p>095987/2017</p></td><td><p>MUNICIPIO DE HORTOLANDIA</p></td><td><p>SP</p></td></tr><tr><td><p>777</p></td><td><p>095986/2017</p></td><td><p>MUNICIPIO DE PRESIDENTE PRUDENTE</p></td><td><p>SP</p></td></tr><tr><td><p>778</p></td><td><p>095971/2017</p></td><td><p>MUNICIPIO DE CASSIA DOS COQUEIROS</p></td><td><p>SP</p></td></tr><tr><td><p>779</p></td><td><p>095965/2017</p></td><td><p>MUNICIPIO DE TUIUTI</p></td><td><p>SP</p></td></tr><tr><td><p>780</p></td><td><p>095928/2017</p></td><td><p>MUNICIPIO DE BIRIGUI</p></td><td><p>SP</p></td></tr><tr><td><p>781</p></td><td><p>095889/2017</p></td><td><p>MUNICIPIO DE PEDRO DE TOLEDO</p></td><td><p>SP</p></td></tr><tr><td><p>782</p></td><td><p>095856/2017</p></td><td><p>MUNICIPIO DE NOVA GRANADA</p></td><td><p>SP</p></td></tr><tr><td><p>783</p></td><td><p>095792/2017</p></td><td><p>MUNICIPIO DE TAUBATE</p></td><td><p>SP</p></td></tr><tr><td><p>784</p></td><td><p>095776/2017</p></td><td><p>MUNICIPIO DE CRUZALIA</p></td><td><p>SP</p></td></tr><tr><td><p>785</p></td><td><p>095687/2017</p></td><td><p>MUNICIPIO DE LEME</p></td><td><p>SP</p></td></tr><tr><td><p>786</p></td><td><p>095673/2017</p></td><td><p>MUNICIPIO DE RIBEIRA</p></td><td><p>SP</p></td></tr><tr><td><p>787</p></td><td><p>095671/2017</p></td><td><p>MUNICIPIO DE BOITUVA</p></td><td><p>SP</p></td></tr><tr><td><p>788</p></td><td><p>095664/2017</p></td><td><p>MUNICIPIO DE ARARAQUARA</p></td><td><p>SP</p></td></tr><tr><td><p>789</p></td><td><p>095647/2017</p></td><td><p>MUNICIPIO DE GUAICARA</p></td><td><p>SP</p></td></tr><tr><td><p>790</p></td><td><p>095609/2017</p></td><td><p>MUNICIPIO DE ITAQUAQUECETUBA</p></td><td><p>SP</p></td></tr><tr><td><p>791</p></td><td><p>095596/2017</p></td><td><p>MUNICIPIO DE ROSANA</p></td><td><p>SP</p></td></tr><tr><td><p>792</p></td><td><p>095587/2017</p></td><td><p>MUNICIPIO DE DOURADO</p></td><td><p>SP</p></td></tr><tr><td><p>793</p></td><td><p>095573/2017</p></td><td><p>MUNICIPIO DE PIRAJU</p></td><td><p>SP</p></td></tr><tr><td><p>794</p></td><td><p>095522/2017</p></td><td><p>MUNICIPIO DE CATIGUA</p></td><td><p>SP</p></td></tr><tr><td><p>795</p></td><td><p>095519/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DAS DUAS PONTES</p></td><td><p>SP</p></td></tr><tr><td><p>796</p></td><td><p>095517/2017</p></td><td><p>MUNICIPIO DE UCHOA</p></td><td><p>SP</p></td></tr><tr><td><p>797</p></td><td><p>095478/2017</p></td><td><p>MUNICIPIO DE BANANAL</p></td><td><p>SP</p></td></tr><tr><td><p>798</p></td><td><p>095460/2017</p></td><td><p>MUNICIPIO DE OURINHOS</p></td><td><p>SP</p></td></tr><tr><td><p>799</p></td><td><p>095454/2017</p></td><td><p>MUNICIPIO DE CANITAR</p></td><td><p>SP</p></td></tr><tr><td><p>800</p></td><td><p>095453/2017</p></td><td><p>MUNICIPIO DE ARANDU</p></td><td><p>SP</p></td></tr><tr><td><p>801</p></td><td><p>095450/2017</p></td><td><p>MUNICIPIO DE MONTE CASTELO</p></td><td><p>SP</p></td></tr><tr><td><p>802</p></td><td><p>095446/2017</p></td><td><p>MUNICIPIO DE NOVA GUATAPORANGA</p></td><td><p>SP</p></td></tr><tr><td><p>803</p></td><td><p>095316/2017</p></td><td><p>MUNICIPIO DE SERRA AZUL</p></td><td><p>SP</p></td></tr><tr><td><p>804</p></td><td><p>095308/2017</p></td><td><p>CENTRO UNIVERSITARIO DE ADAMANTINA - UNIFAI</p></td><td><p>SP</p></td></tr><tr><td><p>805</p></td><td><p>095285/2017</p></td><td><p>PREFEITURA MUNICIPAL DE PARANAPUA</p></td><td><p>SP</p></td></tr><tr><td><p>806</p></td><td><p>095212/2017</p></td><td><p>MUNICIPIO DE SALTO GRANDE</p></td><td><p>SP</p></td></tr><tr><td><p>807</p></td><td><p>095152/2017</p></td><td><p>PREFEITURA MUNICIPAL DE ITUVERAVA</p></td><td><p>SP</p></td></tr><tr><td><p>808</p></td><td><p>095132/2017</p></td><td><p>MUNICIPIO DE ITABERA</p></td><td><p>SP</p></td></tr><tr><td><p>809</p></td><td><p>095127/2017</p></td><td><p>MUNICIPIO DE DIRCE REIS</p></td><td><p>SP</p></td></tr><tr><td><p>810</p></td><td><p>095106/2017</p></td><td><p>MUNICIPIO DE COLINA</p></td><td><p>SP</p></td></tr><tr><td><p>811</p></td><td><p>095096/2017</p></td><td><p>MUNICIPIO DE MACEDONIA</p></td><td><p>SP</p></td></tr><tr><td><p>812</p></td><td><p>095091/2017</p></td><td><p>MUNICIPIO DE MORUNGABA</p></td><td><p>SP</p></td></tr><tr><td><p>813</p></td><td><p>095053/2017</p></td><td><p>MUNICIPIO DE FERNANDO PRESTES</p></td><td><p>SP</p></td></tr><tr><td><p>814</p></td><td><p>095050/2017</p></td><td><p>MUNICIPIO DE RIO CLARO</p></td><td><p>SP</p></td></tr><tr><td><p>815</p></td><td><p>095017/2017</p></td><td><p>MUNICIPIO DE SANTA CRUZ DA ESPERANCA</p></td><td><p>SP</p></td></tr><tr><td><p>816</p></td><td><p>094998/2017</p></td><td><p>MUNICIPIO DE MARILIA</p></td><td><p>SP</p></td></tr><tr><td><p>817</p></td><td><p>094992/2017</p></td><td><p>MUNICIPIO DE TARUMA</p></td><td><p>SP</p></td></tr><tr><td><p>818</p></td><td><p>094981/2017</p></td><td><p>MUNICIPIO DE MONGAGUA</p></td><td><p>SP</p></td></tr><tr><td><p>819</p></td><td><p>094483/2017</p></td><td><p>MUNICIPIO DE GUARIBA</p></td><td><p>SP</p></td></tr><tr><td><p>820</p></td><td><p>096540/2017</p></td><td><p>MUNICIPIO DE ARAGOMINAS</p></td><td><p>TO</p></td></tr><tr><td><p>821</p></td><td><p>096368/2017</p></td><td><p>MUNICIPIO DE BARRA DO OURO</p></td><td><p>TO</p></td></tr><tr><td><p>822</p></td><td><p>094535/2017</p></td><td><p>SECRETARIA DA EDUCACAO, JUVENTUDE E ESPORTES</p></td><td><p>TO</p></td></tr><tr><td><p>823</p></td><td><p>093564/2017</p></td><td><p>MUNICIPIO DE CARIRI DO TOCANTINS</p></td><td><p>TO</p></td></tr><tr><td><p>824</p></td><td><p>093063/2017</p></td><td><p>LAGOA DA CONFUSAO PREFEITURA MUNICIPAL</p></td><td><p>TO</p></td></tr></table>
+| 629 | 095279/2017 | MUNICIPIO DE SANTA VITORIA DO PALMAR | RS |
+| --- | --- | --- | --- |
+| 630 | 095240/2017 | MUNICIPIO DE AMARAL FERRADOR | RS |
+| 631 | 095239/2017 | TRES CACHOEIRAS PREFEITURA MUNICIPAL | RS |
+| 632 | 095158/2017 | MUNICIPIO DE DERRUBADAS | RS |
+| 633 | 095149/2017 | MUNICIPIO DE CASCA | RS |
+| 634 | 095146/2017 | MUNICIPIO DE TUPANCI DO SUL | RS |
+| 635 | 095118/2017 | MUNICIPIO DE SANTO AUGUSTO | RS |
+| 636 | 095099/2017 | MUNICIPIO DE CHAPADA | RS |
+| 637 | 095075/2017 | MUNICIPIO DE MAQUINE | RS |
+| 638 | 095056/2017 | MUNICIPIO DE ESTRELA | RS |
+| 639 | 095012/2017 | MUNICIPIO DE ARAMBARE | RS |
+| 640 | 094972/2017 | MUNICIPIO DE ITATI | RS |
+| 641 | 094963/2017 | MUNICIPIO DE BAGE | RS |
+| 642 | 094962/2017 | MUNICIPIO DE TAQUARUCU DO SUL | RS |
+| 643 | 094913/2017 | MUNICIPIO DE PASSA SETE | RS |
+| 644 | 094883/2017 | MUNICIPIO DE ANTA GORDA | RS |
+| 645 | 094835/2017 | MUNICIPIO DE INHACORA | RS |
+| 646 | 094648/2017 | MUNICIPIO DE URUGUAIANA | RS |
+| 647 | 094583/2017 | MUNICIPIO DE MACHADINHO | RS |
+| 648 | 094567/2017 | MUNICIPIO DE CANOAS | RS |
+| 649 | 094509/2017 | MUNICIPIO DE BOM PRINCIPIO | RS |
+| 650 | 094467/2017 | MUNICIPIO DE VALE REAL | RS |
+| 651 | 094397/2017 | MUNICIPIO DE SAO BORJA | RS |
+| 652 | 094379/2017 | MUNICIPIO DE HUMAITA | RS |
+| 653 | 094368/2017 | MUNICIPIO DE TRES DE MAIO | RS |
+| 654 | 094361/2017 | MUNICIPIO DE ENCANTADO | RS |
+| 655 | 094345/2017 | MUNICIPIO DE CANDIOTA | RS |
+| 656 | 094298/2017 | MUNICIPIO DE PRESIDENTE LUCENA | RS |
+| 657 | 094163/2017 | MUNICIPIO DO RIO GRANDE | RS |
+| 658 | 094005/2017 | MUNICIPIO DE SANTO ANTONIO DA PATRULHA | RS |
+| 659 | 093896/2017 | MUNICIPIO DE ITAQUI | RS |
+| 660 | 093856/2017 | MUNICIPIO DE BENTO GONCALVES | RS |
+| 661 | 093842/2017 | MUNICIPIO DE NOVA BRESCIA | RS |
+| 662 | 093841/2017 | MUNICIPIO DE SANTA CLARA DO SUL | RS |
+| 663 | 093787/2017 | MUNICIPIO DE NOVO TIRADENTES | RS |
+| 664 | 093343/2017 | MUNICIPIO DE BOM PROGRESSO | RS |
+| 665 | 093119/2017 | MUNICIPIO DE CHARQUEADAS | RS |
+| 666 | 092633/2017 | MUNICIPIO DE NOVO CABRAIS | RS |
+| 667 | 092029/2017 | MUNICIPIO DE PELOTAS | RS |
+| 668 | 091562/2017 | MUNICIPIO DE GENERAL CAMARA | RS |
+| 669 | 091355/2017 | MUNICIPIO DE RELVADO | RS |
+| 670 | 091174/2017 | MUNICIPIO DE PASSO DO SOBRADO | RS |
+| 671 | 091003/2017 | MUNICIPIO DE SAO FRANCISCO DE PAULA | RS |
+| 672 | 090689/2017 | MUNICIPIO DE SELBACH | RS |
+| 673 | 091301/2017 | MUNICIPIO DE CAPELA DE SANTANA | RS |
+| 674 | 096045/2017 | MUNICIPIO DE IRACEMINHA | SC |
+| 675 | 095927/2017 | FUNDACAO MUNICIPAL DE ESPORTES DE BALNEARIO CAMBORIU | SC |
+| 676 | 095842/2017 | MUNICIPIO DE NOVA TRENTO | SC |
+| 677 | 095801/2017 | MUNICIPIO DE RIO DAS ANTAS | SC |
+| 678 | 095584/2017 | SAO JOAO BATISTA PREFEITURA | SC |
+| 679 | 095561/2017 | MUNICIPIO DE CRICIUMA | SC |
+| 680 | 095529/2017 | MUNICIPIO DE SIDEROPOLIS | SC |
+| 681 | 095521/2017 | PREFEITURA MUNICIPAL DE ROMELANDIA | SC |
+| 682 | 095311/2017 | MUNICIPIO DE CALMON | SC |
+| 683 | 095241/2017 | MUNICIPIO DE BOCAINA DO SUL | SC |
+| 684 | 095162/2017 | MUNICIPIO DE LEBON REGIS | SC |
+| 685 | 095131/2017 | MUNICIPIO DE RIO DO SUL | SC |
+| 686 | 095095/2017 | FUNDACAO DO BEM-ESTAR DA FAMILIA BLUMENAUENSE | SC |
+| 687 | 095085/2017 | MUNICIPIO DE ITAPOA | SC |
+| 688 | 094752/2017 | MUNICIPIO DE IBIAM | SC |
+| 689 | 094624/2017 | MUNICIPIO DE COCAL DO SUL | SC |
+| 690 | 094399/2017 | MUNICIPIO DE MIRIM DOCE | SC |
+| 691 | 094256/2017 | MUNICIPIO DE IBICARE | SC |
+| 692 | 093967/2017 | MUNICIPIO DE INDAIAL | SC |
+| 693 | 093901/2017 | MUNICIPIO DE XAXIM | SC |
+| 694 | 093865/2017 | JOACABA PREFEITURA | SC |
+| 695 | 091869/2017 | MUNICIPIO DE PRESIDENTE NEREU | SC |
+| 696 | 091758/2017 | MUNICIPIO DE MONTE CARLO | SC |
+| 697 | 090394/2017 | MUNICIPIO DE MARACAJA | SC |
+| 698 | 096436/2017 | MUNICIPIO DE JOINVILLE | SC |
+| 699 | 096290/2017 | MUNICIPIO DE FLORIANOPOLIS | SC |
+| 700 | 096160/2017 | MUNICIPIO DE SAO CRISTOVAO | SE |
+| 701 | 093867/2017 | MUNICIPIO DE NOSSA SENHORA DO SOCORRO | SE |
+| 702 | 094969/2017 | MUNICIPIO DE MOGI-GUACU | SP |
+| 703 | 094939/2017 | MUNICIPIO DE PARDINHO | SP |
+| 704 | 094872/2017 | MUNICIPIO DE PIRAJUI | SP |
+| 705 | 094851/2017 | MUNICIPIO DE SEVERINIA | SP |
+| 706 | 094791/2017 | MUNICIPIO DE JAGUARIUNA | SP |
+| 707 | 094762/2017 | MUNICIPIO DE CAJURU | SP |
+| 708 | 094704/2017 | MUNICIPIO DE VOTORANTIM | SP |
+| 709 | 094682/2017 | MUNICIPIO DE MOCOCA | SP |
+| 710 | 094678/2017 | MUNICIPIO DE PAULINIA | SP |
+| 711 | 094638/2017 | MUNICIPIO DE IPIGUA | SP |
+| 712 | 094571/2017 | MUNICIPIO DE ARACATUBA | SP |
+| 713 | 094465/2017 | MUNICIPIO DE MIRA ESTRELA | SP |
+| 714 | 094464/2017 | PREFEITURA MUNICIPAL DE SAO JOSE DA BELA VISTA | SP |
+| 715 | 094375/2017 | MUNICIPIO DE ALVARES MACHADO | SP |
+| 716 | 094349/2017 | MUNICIPIO DE FRANCISCO MORATO | SP |
+| 717 | 094277/2017 | MUNICIPIO DE UBARANA | SP |
+| 718 | 094085/2017 | MUNICIPIO DE QUINTANA | SP |
+| 719 | 093933/2017 | ICEM PREFEITURA | SP |
+| 720 | 093780/2017 | MUNICIPIO DE MOGI DAS CRUZES | SP |
+| 721 | 093653/2017 | MUNICIPIO DE RIBEIRAO DOS INDIOS | SP |
+| 722 | 093589/2017 | MUNICIPIO DE SAO JOSE DO RIO PRETO | SP |
+| 723 | 093530/2017 | MUNICIPIO DE ANHUMAS | SP |
+| 724 | 093527/2017 | MUNICIPIO DE MENDONCA | SP |
+| 725 | 093502/2017 | MUNICIPIO DE SANTO ANDRE | SP |
+| 726 | 092879/2017 | MUNICIPIO DE SERTAOZINHO | SP |
+| 727 | 092708/2017 | MUNICIPIO DE PARAGUACU PAULISTA | SP |
+| 728 | 092697/2017 | MUNICIPIO DE MONTE ALTO | SP |
+| 729 | 092621/2017 | MUNICIPIO DE SAO BERNARDO DO CAMPO | SP |
+| 730 | 091950/2017 | IBIRA PREFEITURA | SP |
+| 731 | 091949/2017 | MUNICIPIO DE AGUAS DE SANTA BARBARA | SP |
+| 732 | 091734/2017 | MUNICIPIO DE CAMPOS NOVOS PAULISTA | SP |
+| 733 | 091731/2017 | MUNICIPIO DE VERA CRUZ | SP |
+| 734 | 091727/2017 | MUNICIPIO DE UBIRAJARA | SP |
+| 735 | 091723/2017 | MUNICIPIO DE SALMOURAO | SP |
+| 736 | 091719/2017 | MUNICIPIO DE PONGAI | SP |
+| 737 | 091716/2017 | MUNICIPIO DE ORIENTE | SP |
+| 738 | 091714/2017 | MUNICIPIO DE OCAUCU | SP |
+| 739 | 091711/2017 | MUNICIPIO DE LUTECIA | SP |
+| 740 | 091708/2017 | MUNICIPIO DE LUIZIANIA | SP |
+| 741 | 091706/2017 | MUNICIPIO DE LUCIANOPOLIS | SP |
+| 742 | 091703/2017 | MUNICIPIO DE JULIO MESQUITA | SP |
+| 743 | 091701/2017 | GUARANTA PREFEITURA | SP |
+| 744 | 091698/2017 | MUNICIPIO DE HERCULANDIA | SP |
+| 745 | 091492/2017 | MUNICIPIO DE MIRASSOLANDIA | SP |
+| 746 | 091488/2017 | MUNICIPIO DE GUAIMBE | SP |
+| 747 | 091439/2017 | MUNICIPIO DE GETULINA | SP |
+| 748 | 091436/2017 | MUNICIPIO DE BRODOWSKI | SP |
+| 749 | 091430/2017 | MUNICIPIO DE GALIA | SP |
+| 750 | 091425/2017 | MUNICIPIO DE FERNAO | SP |
+| 751 | 091411/2017 | MUNICIPIO DE ECHAPORA | SP |
+| 752 | 091389/2017 | MUNICIPIO DE BORBOREMA | SP |
+| 753 | 091388/2017 | MUNICIPIO DE OSCAR BRESSANE | SP |
+| 754 | 091386/2017 | MUNICIPIO DE ALVINLANDIA | SP |
+| 755 | 091268/2017 | MUNICIPIO DE OSVALDO CRUZ | SP |
+| 756 | 091257/2017 | MUNICIPIO DE LINS | SP |
+| 757 | 091228/2017 | MUNICIPIO DE ALVARO DE CARVALHO | SP |
+| 758 | 090582/2017 | MUNICIPIO DE LUPERCIO | SP |
+| 759 | 090448/2017 | MUNICIPIO DE SAO SEBASTIAO | SP |
+| 760 | 096597/2017 | MUNICIPIO DE AGUAS DE SANTA BARBARA | SP |
+| 761 | 096568/2017 | MUNICIPIO DE LUIS ANTONIO | SP |
+| 762 | 096563/2017 | MUNICIPIO DE POTIM | SP |
+| 763 | 096476/2017 | MUNICIPIO DE AVANHANDAVA | SP |
+| 764 | 096463/2017 | MUNICIPIO DE RIOLANDIA | SP |
+| 765 | 096455/2017 | MUNICIPIO DE BILAC | SP |
+| 766 | 096372/2017 | MUNICIPIO DE ANHEMBI | SP |
+| 767 | 096289/2017 | MUNICIPIO DE ELDORADO | SP |
+| 768 | 096253/2017 | MUNICIPIO DE AREIOPOLIS | SP |
+| 769 | 096163/2017 | MUNICIPIO DE PANORAMA | SP |
+| 770 | 096079/2017 | MUNICIPIO DE COLOMBIA | SP |
+| 771 | 096050/2017 | MUNICIPIO DE IACANGA | SP |
+| 772 | 096007/2017 | MUNICIPIO DE VINHEDO | SP |
+| 773 | 095999/2017 | MUNICIPIO DE IGUAPE | SP |
+| 774 | 095993/2017 | MUNICIPIO DE NOVO HORIZONTE | SP |
+| 775 | 095992/2017 | MUNICIPIO DE FRANCO DA ROCHA | SP |
+| 776 | 095987/2017 | MUNICIPIO DE HORTOLANDIA | SP |
+| 777 | 095986/2017 | MUNICIPIO DE PRESIDENTE PRUDENTE | SP |
+| 778 | 095971/2017 | MUNICIPIO DE CASSIA DOS COQUEIROS | SP |
+| 779 | 095965/2017 | MUNICIPIO DE TUIUTI | SP |
+| 780 | 095928/2017 | MUNICIPIO DE BIRIGUI | SP |
+| 781 | 095889/2017 | MUNICIPIO DE PEDRO DE TOLEDO | SP |
+| 782 | 095856/2017 | MUNICIPIO DE NOVA GRANADA | SP |
+| 783 | 095792/2017 | MUNICIPIO DE TAUBATE | SP |
+| 784 | 095776/2017 | MUNICIPIO DE CRUZALIA | SP |
+| 785 | 095687/2017 | MUNICIPIO DE LEME | SP |
+| 786 | 095673/2017 | MUNICIPIO DE RIBEIRA | SP |
+| 787 | 095671/2017 | MUNICIPIO DE BOITUVA | SP |
+| 788 | 095664/2017 | MUNICIPIO DE ARARAQUARA | SP |
+| 789 | 095647/2017 | MUNICIPIO DE GUAICARA | SP |
+| 790 | 095609/2017 | MUNICIPIO DE ITAQUAQUECETUBA | SP |
+| 791 | 095596/2017 | MUNICIPIO DE ROSANA | SP |
+| 792 | 095587/2017 | MUNICIPIO DE DOURADO | SP |
+| 793 | 095573/2017 | MUNICIPIO DE PIRAJU | SP |
+| 794 | 095522/2017 | MUNICIPIO DE CATIGUA | SP |
+| 795 | 095519/2017 | MUNICIPIO DE SAO JOAO DAS DUAS PONTES | SP |
+| 796 | 095517/2017 | MUNICIPIO DE UCHOA | SP |
+| 797 | 095478/2017 | MUNICIPIO DE BANANAL | SP |
+| 798 | 095460/2017 | MUNICIPIO DE OURINHOS | SP |
+| 799 | 095454/2017 | MUNICIPIO DE CANITAR | SP |
+| 800 | 095453/2017 | MUNICIPIO DE ARANDU | SP |
+| 801 | 095450/2017 | MUNICIPIO DE MONTE CASTELO | SP |
+| 802 | 095446/2017 | MUNICIPIO DE NOVA GUATAPORANGA | SP |
+| 803 | 095316/2017 | MUNICIPIO DE SERRA AZUL | SP |
+| 804 | 095308/2017 | CENTRO UNIVERSITARIO DE ADAMANTINA - UNIFAI | SP |
+| 805 | 095285/2017 | PREFEITURA MUNICIPAL DE PARANAPUA | SP |
+| 806 | 095212/2017 | MUNICIPIO DE SALTO GRANDE | SP |
+| 807 | 095152/2017 | PREFEITURA MUNICIPAL DE ITUVERAVA | SP |
+| 808 | 095132/2017 | MUNICIPIO DE ITABERA | SP |
+| 809 | 095127/2017 | MUNICIPIO DE DIRCE REIS | SP |
+| 810 | 095106/2017 | MUNICIPIO DE COLINA | SP |
+| 811 | 095096/2017 | MUNICIPIO DE MACEDONIA | SP |
+| 812 | 095091/2017 | MUNICIPIO DE MORUNGABA | SP |
+| 813 | 095053/2017 | MUNICIPIO DE FERNANDO PRESTES | SP |
+| 814 | 095050/2017 | MUNICIPIO DE RIO CLARO | SP |
+| 815 | 095017/2017 | MUNICIPIO DE SANTA CRUZ DA ESPERANCA | SP |
+| 816 | 094998/2017 | MUNICIPIO DE MARILIA | SP |
+| 817 | 094992/2017 | MUNICIPIO DE TARUMA | SP |
+| 818 | 094981/2017 | MUNICIPIO DE MONGAGUA | SP |
+| 819 | 094483/2017 | MUNICIPIO DE GUARIBA | SP |
+| 820 | 096540/2017 | MUNICIPIO DE ARAGOMINAS | TO |
+| 821 | 096368/2017 | MUNICIPIO DE BARRA DO OURO | TO |
+| 822 | 094535/2017 | SECRETARIA DA EDUCACAO, JUVENTUDE E ESPORTES | TO |
+| 823 | 093564/2017 | MUNICIPIO DE CARIRI DO TOCANTINS | TO |
+| 824 | 093063/2017 | LAGOA DA CONFUSAO PREFEITURA MUNICIPAL | TO |
 
 Tabela 2: PROPOSTAS INVALIDADAS (entes públicos: estaduais, municipais e distrital e instituições públicas: estaduais, municipais e distritais).
 
-<table><tr></tr><tr><td><p>Qtd.</p></td><td><p>Número da Proposta</p></td><td><p>Nome do Proponente</p></td><td><p>UF </p></td></tr><tr><td><p>1</p></td><td><p>096458/2017</p></td><td><p>MUNICIPIO DE XAPURI</p></td><td><p>AC</p></td></tr><tr><td><p>2</p></td><td><p>096355/2017</p></td><td><p>MUNICIPIO DE EPITACIOLANDIA</p></td><td><p>AC</p></td></tr><tr><td><p>3</p></td><td><p>095372/2017</p></td><td><p>MUNICIPIO DE MARAGOGI</p></td><td><p>AL</p></td></tr><tr><td><p>4</p></td><td><p>096398/2017</p></td><td><p>MUNICIPIO DE CAMPO ALEGRE</p></td><td><p>AL</p></td></tr><tr><td><p>5</p></td><td><p>096306/2017</p></td><td><p>MUNICIPIO DE MURICI</p></td><td><p>AL</p></td></tr><tr><td><p>6</p></td><td><p>096179/2017</p></td><td><p>MUNICIPIO DE ARAPIRACA</p></td><td><p>AL</p></td></tr><tr><td><p>7</p></td><td><p>094735/2017</p></td><td><p>MUNICIPIO DE MAJOR IZIDORO </p></td><td><p>AL</p></td></tr></table>
+| Qtd. | Número da Proposta | Nome do Proponente | UF |
+| --- | --- | --- | --- |
+| 1 | 096458/2017 | MUNICIPIO DE XAPURI | AC |
+| 2 | 096355/2017 | MUNICIPIO DE EPITACIOLANDIA | AC |
+| 3 | 095372/2017 | MUNICIPIO DE MARAGOGI | AL |
+| 4 | 096398/2017 | MUNICIPIO DE CAMPO ALEGRE | AL |
+| 5 | 096306/2017 | MUNICIPIO DE MURICI | AL |
+| 6 | 096179/2017 | MUNICIPIO DE ARAPIRACA | AL |
+| 7 | 094735/2017 | MUNICIPIO DE MAJOR IZIDORO | AL |
 
-<table><tr><td><p>8</p></td><td><p>096366/2017</p></td><td><p>PREFEITURA MUNICIPAL DE ITACOATIARA</p></td><td><p>AM</p></td></tr><tr><td><p>9</p></td><td><p>094796/2017</p></td><td><p>MUNICIPIO DE NOVO AIRAO</p></td><td><p>AM</p></td></tr><tr><td><p>10</p></td><td><p>092683/2017</p></td><td><p>MUNICIPIO DE APUI</p></td><td><p>AM</p></td></tr><tr><td><p>11</p></td><td><p>091447/2017</p></td><td><p>MUNICIPIO DE RIO PRETO DA EVA</p></td><td><p>AM</p></td></tr><tr><td><p>12</p></td><td><p>096527/2017</p></td><td><p>MUNICIPIO DE LICINIO DE ALMEIDA</p></td><td><p>BA</p></td></tr><tr><td><p>13</p></td><td><p>096502/2017</p></td><td><p>MUNICIPIO DE ALAGOINHAS</p></td><td><p>BA</p></td></tr><tr><td><p>14</p></td><td><p>096348/2017</p></td><td><p>MUNICIPIO DE VITORIA DA CONQUISTA</p></td><td><p>BA</p></td></tr><tr><td><p>15</p></td><td><p>096229/2017</p></td><td><p>MUNICIPIO DE NOVA SOURE </p></td><td><p>BA</p></td></tr><tr><td><p>16</p></td><td><p>096139/2017</p></td><td><p>MUNICIPIO DE IRAMAIA </p></td><td><p>BA</p></td></tr><tr><td><p>17</p></td><td><p>096052/2017</p></td><td><p>MUNICIPIO DE OLIVEIRA DOS BREJINHOS</p></td><td><p>BA</p></td></tr><tr><td><p>18</p></td><td><p>095109/2017</p></td><td><p>MUNICIPIO DE FLORESTA AZUL</p></td><td><p>BA</p></td></tr><tr><td><p>19</p></td><td><p>095101/2017</p></td><td><p>MUNICIPIO DE ENTRE RIOS</p></td><td><p>BA</p></td></tr><tr><td><p>20</p></td><td><p>095087/2017</p></td><td><p>MUNICIPIO DE CATURAMA</p></td><td><p>BA</p></td></tr><tr><td><p>21</p></td><td><p>094880/2017</p></td><td><p>MUNICIPIO DE ITIRUCU</p></td><td><p>BA</p></td></tr><tr><td><p>22</p></td><td><p>094670/2017</p></td><td><p>MUNICIPIO DE SAO SEBASTIAO DO PASSE</p></td><td><p>BA</p></td></tr><tr><td><p>23</p></td><td><p>094660/2017</p></td><td><p>MUNICIPIO DE NOVO HORIZONTE</p></td><td><p>BA</p></td></tr><tr><td><p>24</p></td><td><p>094658/2017</p></td><td><p>MUNICIPIO DE SAO GONCALO DOS CAMPOS</p></td><td><p>BA</p></td></tr><tr><td><p>25</p></td><td><p>094653/2017</p></td><td><p>MUNICIPIO DE BOQUIRA</p></td><td><p>BA</p></td></tr><tr><td><p>26</p></td><td><p>094058/2017</p></td><td><p>MUNICIPIO DE SAO FELIPE</p></td><td><p>BA</p></td></tr><tr><td><p>27</p></td><td><p>093951/2017</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DO CONDE</p></td><td><p>BA</p></td></tr><tr><td><p>28</p></td><td><p>091352/2017</p></td><td><p>MUNICIPIO DE IPIRA</p></td><td><p>BA</p></td></tr><tr><td><p>29</p></td><td><p>096595/2017</p></td><td><p>MUNICIPIO DE GAVIAO</p></td><td><p>BA</p></td></tr><tr><td><p>30</p></td><td><p>096586/2017</p></td><td><p>MUNICIPIO DE VALENTE</p></td><td><p>BA</p></td></tr><tr><td><p>31</p></td><td><p>096577/2017</p></td><td><p>MUNICIPIO DE CABACEIRAS DO PARAGUACU</p></td><td><p>BA</p></td></tr><tr><td><p>32</p></td><td><p>096573/2017</p></td><td><p>MUNICIPIO DE TEOFILANDIA</p></td><td><p>BA</p></td></tr><tr><td><p>33</p></td><td><p>096565/2017</p></td><td><p>MUNICIPIO DE BIRITINGA</p></td><td><p>BA</p></td></tr><tr><td><p>34</p></td><td><p>096559/2017</p></td><td><p>MUNICIPIO DE ITANHEM</p></td><td><p>BA</p></td></tr><tr><td><p>35</p></td><td><p>096553/2017</p></td><td><p>MUNICIPIO DE SEBASTIAO LARANJEIRAS </p></td><td><p>BA</p></td></tr><tr><td><p>36</p></td><td><p>096551/2017</p></td><td><p>MUNICIPIO DE ANGUERA</p></td><td><p>BA</p></td></tr><tr><td><p>37</p></td><td><p>096547/2017</p></td><td><p>MUNICIPIO DE RIO REAL</p></td><td><p>BA</p></td></tr><tr><td><p>38</p></td><td><p>096541/2017</p></td><td><p>MUNICIPIO DE RETIROLANDIA</p></td><td><p>BA</p></td></tr><tr><td><p>39</p></td><td><p>096523/2017</p></td><td><p>MUNICIPIO DE MARAGOGIPE</p></td><td><p>BA</p></td></tr><tr><td><p>40</p></td><td><p>096516/2017</p></td><td><p>MUNICIPIO DE MIRANGABA</p></td><td><p>BA</p></td></tr><tr><td><p>41</p></td><td><p>096503/2017</p></td><td><p>MUNICIPIO DE IBIRAPITANGA</p></td><td><p>BA</p></td></tr><tr><td><p>42</p></td><td><p>096493/2017</p></td><td><p>MUNICIPIO DE MUNDO NOVO</p></td><td><p>BA</p></td></tr><tr><td><p>43</p></td><td><p>096473/2017</p></td><td><p>MUNICIPIO DE CRUZ DAS ALMAS</p></td><td><p>BA</p></td></tr><tr><td><p>44</p></td><td><p>096470/2017</p></td><td><p>MUNICIPIO DE IPECAETA</p></td><td><p>BA</p></td></tr><tr><td><p>45</p></td><td><p>096416/2017</p></td><td><p>MUNICIPIO DE JUCURUCU</p></td><td><p>BA</p></td></tr><tr><td><p>46</p></td><td><p>096386/2017</p></td><td><p>MUNICIPIO DE NOVA VICOSA</p></td><td><p>BA</p></td></tr><tr><td><p>47</p></td><td><p>096384/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO JACUIPE</p></td><td><p>BA</p></td></tr><tr><td><p>48</p></td><td><p>096361/2017</p></td><td><p>MUNICIPIO DE SERRA PRETA</p></td><td><p>BA</p></td></tr><tr><td><p>49</p></td><td><p>096344/2017</p></td><td><p>MUNICIPIO DE CAETANOS</p></td><td><p>BA</p></td></tr><tr><td><p>50</p></td><td><p>096342/2017</p></td><td><p>MUNICIPIO DE ITAGIMIRIM</p></td><td><p>BA</p></td></tr><tr><td><p>51</p></td><td><p>096296/2017</p></td><td><p>MUNICIPIO DE IGAPORA</p></td><td><p>BA</p></td></tr><tr><td><p>52</p></td><td><p>096263/2017</p></td><td><p>MUNICIPIO DE ITABELA</p></td><td><p>BA</p></td></tr><tr><td><p>53</p></td><td><p>096213/2017</p></td><td><p>MUNICIPIO DE ITAGIBA </p></td><td><p>BA</p></td></tr><tr><td><p>54</p></td><td><p>096195/2017</p></td><td><p>MUNICIPIO DE ITAMARAJU</p></td><td><p>BA</p></td></tr><tr><td><p>55</p></td><td><p>096104/2017</p></td><td><p>MUNICIPIO DE ITORORO</p></td><td><p>BA</p></td></tr><tr><td><p>56</p></td><td><p>096082/2017</p></td><td><p>MUNICIPIO DE BELMONTE</p></td><td><p>BA</p></td></tr><tr><td><p>57</p></td><td><p>096033/2017</p></td><td><p>MUNICIPIO DE DOM BASILIO</p></td><td><p>BA</p></td></tr><tr><td><p>58</p></td><td><p>095967/2017</p></td><td><p>MUNICIPIO DE TANQUINHO</p></td><td><p>BA</p></td></tr><tr><td><p>59</p></td><td><p>095867/2017</p></td><td><p>MUNICIPIO DE APORA</p></td><td><p>BA</p></td></tr><tr><td><p>60</p></td><td><p>095810/2017</p></td><td><p>MUNICIPIO DE SERRA DOURADA</p></td><td><p>BA</p></td></tr><tr><td><p>61</p></td><td><p>095649/2017</p></td><td><p>MUNICIPIO DE SAUBARA</p></td><td><p>BA</p></td></tr><tr><td><p>62</p></td><td><p>095506/2017</p></td><td><p>MUNICIPIO DE ITUBERA</p></td><td><p>BA</p></td></tr><tr><td><p>63</p></td><td><p>095467/2017</p></td><td><p>MUNICIPIO DE VERA CRUZ</p></td><td><p>BA</p></td></tr><tr><td><p>64</p></td><td><p>095451/2017</p></td><td><p>MUNICIPIO DE SENHOR DO BONFIM</p></td><td><p>BA</p></td></tr><tr><td><p>65</p></td><td><p>095265/2017</p></td><td><p>MUNICIPIO DE MILAGRES</p></td><td><p>BA</p></td></tr><tr><td><p>66</p></td><td><p>095245/2017</p></td><td><p>MUNICIPIO DE JITAUNA</p></td><td><p>BA</p></td></tr><tr><td><p>67</p></td><td><p>095231/2017</p></td><td><p>IBIRAPUA PREFEITURA</p></td><td><p>BA</p></td></tr><tr><td><p>68</p></td><td><p>095217/2017</p></td><td><p>MUNICIPIO DE CAIRU</p></td><td><p>BA</p></td></tr><tr><td><p>69</p></td><td><p>095202/2017</p></td><td><p>MUNICIPIO DE MASCOTE</p></td><td><p>BA</p></td></tr><tr><td><p>70</p></td><td><p>095184/2017</p></td><td><p>MUNICIPIO DE LAFAIETE COUTINHO</p></td><td><p>BA</p></td></tr><tr><td><p>71</p></td><td><p>095173/2017</p></td><td><p>MUNICIPIO DE CAPIM GROSSO</p></td><td><p>BA</p></td></tr><tr><td><p>72</p></td><td><p>095010/2017</p></td><td><p>MUNICIPIO DE BUERAREMA</p></td><td><p>BA</p></td></tr><tr><td><p>73</p></td><td><p>095003/2017</p></td><td><p>MUNICIPIO DE SATIRO DIAS</p></td><td><p>BA</p></td></tr><tr><td><p>74</p></td><td><p>094971/2017</p></td><td><p>MUNICIPIO DE CASTRO ALVES</p></td><td><p>BA</p></td></tr><tr><td><p>75</p></td><td><p>094940/2017</p></td><td><p>MUNICIPIO DE LAJEDAO</p></td><td><p>BA</p></td></tr><tr><td><p>76</p></td><td><p>094805/2017</p></td><td><p>MUNICIPIO DE SAO DOMINGOS</p></td><td><p>BA</p></td></tr><tr><td><p>77</p></td><td><p>094429/2017</p></td><td><p>MUNICIPIO DE SANTANA</p></td><td><p>BA</p></td></tr><tr><td><p>78</p></td><td><p>092742/2017</p></td><td><p>MUNICIPIO DE INHAMBUPE</p></td><td><p>BA</p></td></tr><tr><td><p>79</p></td><td><p>091911/2017</p></td><td><p>MUNICIPIO DE NOVA ITARANA</p></td><td><p>BA</p></td></tr><tr><td><p>80</p></td><td><p>090427/2017</p></td><td><p>MUNICIPIO DE MAETINGA</p></td><td><p>BA</p></td></tr><tr><td><p>81</p></td><td><p>090414/2017</p></td><td><p>MUNICIPIO DE GUAJERU</p></td><td><p>BA</p></td></tr><tr><td><p>82</p></td><td><p>090401/2017</p></td><td><p>MUNICIPIO DE CONDEUBA</p></td><td><p>BA</p></td></tr><tr><td><p>83</p></td><td><p>090398/2017</p></td><td><p>MUNICIPIO DE PIRIPA</p></td><td><p>BA</p></td></tr><tr><td><p>84</p></td><td><p>096578/2017</p></td><td><p>MUNICIPIO DE MARCO</p></td><td><p>CE</p></td></tr><tr><td><p>85</p></td><td><p>096189/2017</p></td><td><p>MUNICIPIO DE ARACATI</p></td><td><p>CE</p></td></tr><tr><td><p>86</p></td><td><p>096186/2017</p></td><td><p>MUNICIPIO DE ACARAPE</p></td><td><p>CE</p></td></tr><tr><td><p>87</p></td><td><p>095874/2017</p></td><td><p>MUNICIPIO DE IPAPORANGA</p></td><td><p>CE</p></td></tr><tr><td><p>88</p></td><td><p>095284/2017</p></td><td><p>MUNICIPIO DE PALHANO</p></td><td><p>CE</p></td></tr><tr><td><p>89</p></td><td><p>095201/2017</p></td><td><p>MUNICIPIO DE MARACANAU </p></td><td><p>CE</p></td></tr><tr><td><p>90</p></td><td><p>095122/2017</p></td><td><p>MUNICIPIO DE IBARETAMA </p></td><td><p>CE</p></td></tr><tr><td><p>91</p></td><td><p>096602/2017</p></td><td><p>MUNICIPIO DE URUBURETAMA</p></td><td><p>CE</p></td></tr><tr><td><p>92</p></td><td><p>096549/2017</p></td><td><p>MUNICIPIO DE MARTINOPOLE</p></td><td><p>CE</p></td></tr><tr><td><p>93</p></td><td><p>096469/2017</p></td><td><p>MUNICIPIO DE QUIXERE</p></td><td><p>CE</p></td></tr><tr><td><p>94</p></td><td><p>096396/2017</p></td><td><p>MUNICIPIO DE BOA VIAGEM</p></td><td><p>CE</p></td></tr><tr><td><p>95</p></td><td><p>091483/2017</p></td><td><p>MUNICIPIO DE ITAICABA </p></td><td><p>CE</p></td></tr><tr><td><p>96</p></td><td><p>091062/2017</p></td><td><p>MUNICIPIO DE TARRAFAS</p></td><td><p>CE</p></td></tr><tr><td><p>97</p></td><td><p>096451/2017</p></td><td><p>MUNICIPIO DE JUAZEIRO DO NORTE</p></td><td><p>CE</p></td></tr><tr><td><p>98</p></td><td><p>096219/2017</p></td><td><p>MUNICIPIO DE CARIUS</p></td><td><p>CE</p></td></tr><tr><td><p>99</p></td><td><p>095201/2017</p></td><td><p>MUNICÍPIO DE MARACANAÚ</p></td><td><p>CE</p></td></tr><tr><td><p>100</p></td><td><p>095402/2017</p></td><td><p>MUNICIPIO DE SAO MATEUS</p></td><td><p>ES</p></td></tr><tr><td><p>101</p></td><td><p>095263/2017</p></td><td><p>MUNICIPIO DE PANCAS</p></td><td><p>ES</p></td></tr><tr><td><p>102</p></td><td><p>095229/2017</p></td><td><p>MUNICIPIO DE IUNA</p></td><td><p>ES</p></td></tr><tr><td><p>103</p></td><td><p>096240/2017</p></td><td><p>MUNICIPIO DE SAO GABRIEL DA PALHA</p></td><td><p>ES</p></td></tr><tr><td><p>104</p></td><td><p>095833/2017</p></td><td><p>MUNICIPIO DE BREJETUBA</p></td><td><p>ES</p></td></tr><tr><td><p>105</p></td><td><p>095794/2017</p></td><td><p>MUNICIPIO DE RIO NOVO DO SUL</p></td><td><p>ES</p></td></tr><tr><td><p>106</p></td><td><p>095565/2017</p></td><td><p>MUNICIPIO DE ATILIO VIVACQUA</p></td><td><p>ES</p></td></tr><tr><td><p>107</p></td><td><p>095548/2017</p></td><td><p>MUNICIPIO DE AFONSO CLAUDIO</p></td><td><p>ES</p></td></tr><tr><td><p>108</p></td><td><p>095287/2017</p></td><td><p>MUNICIPIO DE LINHARES</p></td><td><p>ES</p></td></tr><tr><td><p>109</p></td><td><p>094357/2017</p></td><td><p>MUNICIPIO DE ITARANA</p></td><td><p>ES</p></td></tr><tr><td><p>110</p></td><td><p>094201/2017</p></td><td><p>MUNICIPIO DE CIDADE OCIDENTAL</p></td><td><p>GO</p></td></tr><tr><td><p>111</p></td><td><p>094015/2017</p></td><td><p>MUNICIPIO DE RUBIATABA</p></td><td><p>GO</p></td></tr><tr><td><p>112</p></td><td><p>092579/2017</p></td><td><p>MUNICIPIO DE DOVERLANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>113</p></td><td><p>096226/2017</p></td><td><p>MUNICIPIO DE VIANOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>114</p></td><td><p>096174/2017</p></td><td><p>MUNICIPIO DE PIRENOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>115</p></td><td><p>096138/2017</p></td><td><p>MUNICIPIO DE INHUMAS</p></td><td><p>GO</p></td></tr><tr><td><p>116</p></td><td><p>096092/2017</p></td><td><p>MUNICIPIO DE GAMELEIRA DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>117</p></td><td><p>095259/2017</p></td><td><p>MUNICIPIO DE PALMEIRAS DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>118</p></td><td><p>096543/2017</p></td><td><p>MUNICIPIO DE GOIANDIRA</p></td><td><p>GO</p></td></tr><tr><td><p>119</p></td><td><p>096538/2017</p></td><td><p>MUNICIPIO DE EDEALINA</p></td><td><p>GO</p></td></tr><tr><td><p>120</p></td><td><p>096529/2017</p></td><td><p>MUNICIPIO DE BARRO ALTO</p></td><td><p>GO</p></td></tr><tr><td><p>121</p></td><td><p>096520/2017</p></td><td><p>MUNICIPIO DE ARAGUAPAZ</p></td><td><p>GO</p></td></tr><tr><td><p>122</p></td><td><p>096514/2017</p></td><td><p>MUNICIPIO DE CAMPO ALEGRE DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>123</p></td><td><p>096499/2017</p></td><td><p>MUNICIPIO DE HIDROLANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>124</p></td><td><p>096477/2017</p></td><td><p>MUNICIPIO DE CRISTALINA</p></td><td><p>GO</p></td></tr><tr><td><p>125</p></td><td><p>096418/2017</p></td><td><p>MUNICIPIO DE PONTALINA</p></td><td><p>GO</p></td></tr><tr><td><p>126</p></td><td><p>096402/2017</p></td><td><p>MUNICIPIO DE SANTA FE DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>127</p></td><td><p>096358/2017</p></td><td><p>MUNICIPIO DE SAO MIGUEL DO PASSA QUATRO</p></td><td><p>GO</p></td></tr><tr><td><p>128</p></td><td><p>096337/2017</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>129</p></td><td><p>096332/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DA BARRA</p></td><td><p>GO</p></td></tr><tr><td><p>130</p></td><td><p>096318/2017</p></td><td><p>MUNICIPIO DE SANTA ROSA DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>131</p></td><td><p>096305/2017</p></td><td><p>MUNICIPIO DE SANTA RITA DO ARAGUAIA</p></td><td><p>GO</p></td></tr><tr><td><p>132</p></td><td><p>096293/2017</p></td><td><p>MUNICIPIO DE PORANGATU</p></td><td><p>GO</p></td></tr><tr><td><p>133</p></td><td><p>096261/2017</p></td><td><p>MUNICIPIO DE PILAR DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>134</p></td><td><p>096233/2017</p></td><td><p>MUNICIPIO DE PIRACANJUBA</p></td><td><p>GO</p></td></tr><tr><td><p>135</p></td><td><p>096215/2017</p></td><td><p>MUNICIPIO DE PARAUNA</p></td><td><p>GO</p></td></tr><tr><td><p>136</p></td><td><p>096205/2017</p></td><td><p>MUNICIPIO DE NOVA CRIXAS</p></td><td><p>GO</p></td></tr><tr><td><p>137</p></td><td><p>096089/2017</p></td><td><p>MUNICIPIO DE TURVELANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>138</p></td><td><p>096061/2017</p></td><td><p>MUNICIPIO DE VARJAO</p></td><td><p>GO</p></td></tr><tr><td><p>139</p></td><td><p>095972/2017</p></td><td><p>PREFEITURA MINICIPAL DE CATURAI</p></td><td><p>GO</p></td></tr><tr><td><p>140</p></td><td><p>095901/2017</p></td><td><p>MUNICIPIO DE RIALMA</p></td><td><p>GO</p></td></tr><tr><td><p>141</p></td><td><p>095896/2017</p></td><td><p>MUNICIPIO DE DIVINOPOLIS DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>142</p></td><td><p>095886/2017</p></td><td><p>MUNICIPIO DE JANDAIA</p></td><td><p>GO</p></td></tr><tr><td><p>143</p></td><td><p>095872/2017</p></td><td><p>MUNICIPIO DE SANCLERLANDIA</p></td><td><p>GO</p></td></tr><tr><td><p>144</p></td><td><p>095855/2017</p></td><td><p>MUNICIPIO DE FLORES DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>145</p></td><td><p>095783/2017</p></td><td><p>MUNICIPIO DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>146</p></td><td><p>095771/2017</p></td><td><p>MUNICIPIO DE BONOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>147</p></td><td><p>095727/2017</p></td><td><p>MUNICIPIO DE URUACU</p></td><td><p>GO</p></td></tr><tr><td><p>148</p></td><td><p>095710/2017</p></td><td><p>MUNICIPIO DE AMARALINA</p></td><td><p>GO</p></td></tr><tr><td><p>149</p></td><td><p>095643/2017</p></td><td><p>MUNICIPIO DE CUMARI</p></td><td><p>GO</p></td></tr><tr><td><p>150</p></td><td><p>095595/2017</p></td><td><p>MUNICIPIO DE BRAZABRANTES</p></td><td><p>GO</p></td></tr><tr><td><p>151</p></td><td><p>095563/2017</p></td><td><p>PREFEITURA MUNICIPAL DE HEITORAI</p></td><td><p>GO</p></td></tr><tr><td><p>152</p></td><td><p>095413/2017</p></td><td><p>MUNICIPIO DE SANTA RITA DO NOVO DESTINO</p></td><td><p>GO</p></td></tr><tr><td><p>153</p></td><td><p>094393/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>154</p></td><td><p>094268/2017</p></td><td><p>MUNICIPIO DE SANTA ISABEL</p></td><td><p>GO</p></td></tr><tr><td><p>155</p></td><td><p>093754/2017</p></td><td><p>MUNICIPIO DE TAQUARAL DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>156</p></td><td><p>093519/2017</p></td><td><p>PREFEITURA MUNICIPAL DE JAUPACI</p></td><td><p>GO</p></td></tr><tr><td><p>157</p></td><td><p>095939/2017</p></td><td><p>MUNICIPIO DE COLINAS DO SUL</p></td><td><p>GO</p></td></tr><tr><td><p>158</p></td><td><p>096345/2017</p></td><td><p>MUNICIPIO DE SAO RAIMUNDO DO DOCA BEZERRA</p></td><td><p>MA</p></td></tr><tr><td><p>159</p></td><td><p>096271/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DO PARAISO</p></td><td><p>MA</p></td></tr><tr><td><p>160</p></td><td><p>096028/2017</p></td><td><p>MUNICIPIO DE CEDRAL</p></td><td><p>MA</p></td></tr><tr><td><p>161</p></td><td><p>095876/2017</p></td><td><p>MUNICIPIO DE PERI MIRIM</p></td><td><p>MA</p></td></tr><tr><td><p>162</p></td><td><p>095857/2017</p></td><td><p>MUNICIPIO DE VILA NOVA DOS MARTIRIOS</p></td><td><p>MA</p></td></tr><tr><td><p>163</p></td><td><p>095851/2017</p></td><td><p>MUNICIPIO DE AMARANTE DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>164</p></td><td><p>095847/2017</p></td><td><p>MUNICIPIO DE MONTES ALTOS</p></td><td><p>MA</p></td></tr><tr><td><p>165</p></td><td><p>095845/2017</p></td><td><p>MUNICIPIO DE FORMOSA DA SERRA NEGRA</p></td><td><p>MA</p></td></tr><tr><td><p>166</p></td><td><p>095843/2017</p></td><td><p>MUNICIPIO DE SITIO NOVO</p></td><td><p>MA</p></td></tr><tr><td><p>167</p></td><td><p>095836/2017</p></td><td><p>MUNICIPIO DE SAO PEDRO DA AGUA BRANCA</p></td><td><p>MA</p></td></tr><tr><td><p>168</p></td><td><p>095826/2017</p></td><td><p>PREFEITURA MUNICIPAL DE LAJEADO NOVO</p></td><td><p>MA</p></td></tr><tr><td><p>169</p></td><td><p>095812/2017</p></td><td><p>MUNICIPIO DE CIDELANDIA</p></td><td><p>MA</p></td></tr><tr><td><p>170</p></td><td><p>095789/2017</p></td><td><p>MUNICIPIO DE CAMPESTRE DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>171</p></td><td><p>095769/2017</p></td><td><p>PREFEITURA MUNICIPAL DE TUTOIA</p></td><td><p>MA</p></td></tr><tr><td><p>172</p></td><td><p>095732/2017</p></td><td><p>MUNICIPIO DE BURITIRANA</p></td><td><p>MA</p></td></tr><tr><td><p>173</p></td><td><p>095719/2017</p></td><td><p>MUNICIPIO DE JOAO LISBOA</p></td><td><p>MA</p></td></tr><tr><td><p>174</p></td><td><p>095679/2017</p></td><td><p>MUNICIPIO DE MIRINZAL - PREFEITURA MUNICIPAL</p></td><td><p>MA</p></td></tr><tr><td><p>175</p></td><td><p>095618/2017</p></td><td><p>MUNICIPIO DE RIBAMAR FIQUENE</p></td><td><p>MA</p></td></tr><tr><td><p>176</p></td><td><p>095186/2017</p></td><td><p>MUNICIPIO DE PAULINO NEVES</p></td><td><p>MA</p></td></tr><tr><td><p>177</p></td><td><p>095138/2017</p></td><td><p>MUNICIPIO DE BURITI</p></td><td><p>MA</p></td></tr><tr><td><p>178</p></td><td><p>094857/2017</p></td><td><p>MUNICIPIO DE TRIZIDELA DO VALE</p></td><td><p>MA</p></td></tr><tr><td><p>179</p></td><td><p>096609/2017</p></td><td><p>MUNICIPIO DE ANAPURUS</p></td><td><p>MA</p></td></tr><tr><td><p>180</p></td><td><p>096601/2017</p></td><td><p>PREFEITURA MUNICIPAL DE MONCAO</p></td><td><p>MA</p></td></tr><tr><td><p>181</p></td><td><p>096582/2017</p></td><td><p>MUNICIPIO DE JUNCO DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>182</p></td><td><p>096571/2017</p></td><td><p>MUNICIPIO DE GOVERNADOR NUNES FREIRE</p></td><td><p>MA</p></td></tr><tr><td><p>183</p></td><td><p>096488/2017</p></td><td><p>MUNICIPIO DE BARAO DE GRAJAU</p></td><td><p>MA</p></td></tr><tr><td><p>184</p></td><td><p>096460/2017</p></td><td><p>MUNICIPIO DE VITORIA DO MEARIM</p></td><td><p>MA</p></td></tr><tr><td><p>185</p></td><td><p>096407/2017</p></td><td><p>MUNICIPIO DE CAPINZAL DO NORTE</p></td><td><p>MA</p></td></tr><tr><td><p>186</p></td><td><p>096390/2017</p></td><td><p>MUNICIPIO DE CURURUPU</p></td><td><p>MA</p></td></tr><tr><td><p>187</p></td><td><p>096388/2017</p></td><td><p>MUNICIPIO DE BOM JESUS DAS SELVAS</p></td><td><p>MA</p></td></tr><tr><td><p>188</p></td><td><p>096380/2017</p></td><td><p>MUNICIPIO DE SANTA FILOMENA DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>189</p></td><td><p>096356/2017</p></td><td><p>MUNICIPIO DE PEDREIRAS</p></td><td><p>MA</p></td></tr><tr><td><p>190</p></td><td><p>096312/2017</p></td><td><p>MUNICIPIO DE ITINGA DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>191</p></td><td><p>096169/2017</p></td><td><p>MUNICIPIO DE SENADOR LA ROCQUE</p></td><td><p>MA</p></td></tr><tr><td><p>192</p></td><td><p>096070/2017</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>193</p></td><td><p>095807/2017</p></td><td><p>MUNICIPIO DE SAO BENTO</p></td><td><p>MA</p></td></tr><tr><td><p>194</p></td><td><p>095638/2017</p></td><td><p>MUNICIPIO DE PRESIDENTE MEDICI</p></td><td><p>MA</p></td></tr><tr><td><p>195</p></td><td><p>095462/2017</p></td><td><p>MUNICIPIO DE SANTANA DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p>196</p></td><td><p>095400/2017</p></td><td><p>MUNICIPIO DE SANTA HELENA</p></td><td><p>MA</p></td></tr><tr><td><p>197</p></td><td><p>094669/2017</p></td><td><p>MUNICIPIO DE NOVA IORQUE</p></td><td><p>MA</p></td></tr><tr><td><p>198</p></td><td><p>094120/2017</p></td><td><p>MUNICIPIO DE SAO BENEDITO DO RIO PRETO</p></td><td><p>MA</p></td></tr><tr><td><p>199</p></td><td><p>093741/2017</p></td><td><p>MUNICIPIO DE HUMBERTO DE CAMPOS</p></td><td><p>MA</p></td></tr><tr><td><p>200</p></td><td><p>092943/2017</p></td><td><p>MUNICIPIO DE CANTANHEDE</p></td><td><p>MA</p></td></tr><tr><td><p>201</p></td><td><p>092593/2017</p></td><td><p>MUNICIPIO DE SAO PEDRO DOS CRENTES</p></td><td><p>MA</p></td></tr></table>
+| 8 | 096366/2017 | PREFEITURA MUNICIPAL DE ITACOATIARA | AM |
+| --- | --- | --- | --- |
+| 9 | 094796/2017 | MUNICIPIO DE NOVO AIRAO | AM |
+| 10 | 092683/2017 | MUNICIPIO DE APUI | AM |
+| 11 | 091447/2017 | MUNICIPIO DE RIO PRETO DA EVA | AM |
+| 12 | 096527/2017 | MUNICIPIO DE LICINIO DE ALMEIDA | BA |
+| 13 | 096502/2017 | MUNICIPIO DE ALAGOINHAS | BA |
+| 14 | 096348/2017 | MUNICIPIO DE VITORIA DA CONQUISTA | BA |
+| 15 | 096229/2017 | MUNICIPIO DE NOVA SOURE | BA |
+| 16 | 096139/2017 | MUNICIPIO DE IRAMAIA | BA |
+| 17 | 096052/2017 | MUNICIPIO DE OLIVEIRA DOS BREJINHOS | BA |
+| 18 | 095109/2017 | MUNICIPIO DE FLORESTA AZUL | BA |
+| 19 | 095101/2017 | MUNICIPIO DE ENTRE RIOS | BA |
+| 20 | 095087/2017 | MUNICIPIO DE CATURAMA | BA |
+| 21 | 094880/2017 | MUNICIPIO DE ITIRUCU | BA |
+| 22 | 094670/2017 | MUNICIPIO DE SAO SEBASTIAO DO PASSE | BA |
+| 23 | 094660/2017 | MUNICIPIO DE NOVO HORIZONTE | BA |
+| 24 | 094658/2017 | MUNICIPIO DE SAO GONCALO DOS CAMPOS | BA |
+| 25 | 094653/2017 | MUNICIPIO DE BOQUIRA | BA |
+| 26 | 094058/2017 | MUNICIPIO DE SAO FELIPE | BA |
+| 27 | 093951/2017 | MUNICIPIO DE SAO FRANCISCO DO CONDE | BA |
+| 28 | 091352/2017 | MUNICIPIO DE IPIRA | BA |
+| 29 | 096595/2017 | MUNICIPIO DE GAVIAO | BA |
+| 30 | 096586/2017 | MUNICIPIO DE VALENTE | BA |
+| 31 | 096577/2017 | MUNICIPIO DE CABACEIRAS DO PARAGUACU | BA |
+| 32 | 096573/2017 | MUNICIPIO DE TEOFILANDIA | BA |
+| 33 | 096565/2017 | MUNICIPIO DE BIRITINGA | BA |
+| 34 | 096559/2017 | MUNICIPIO DE ITANHEM | BA |
+| 35 | 096553/2017 | MUNICIPIO DE SEBASTIAO LARANJEIRAS | BA |
+| 36 | 096551/2017 | MUNICIPIO DE ANGUERA | BA |
+| 37 | 096547/2017 | MUNICIPIO DE RIO REAL | BA |
+| 38 | 096541/2017 | MUNICIPIO DE RETIROLANDIA | BA |
+| 39 | 096523/2017 | MUNICIPIO DE MARAGOGIPE | BA |
+| 40 | 096516/2017 | MUNICIPIO DE MIRANGABA | BA |
+| 41 | 096503/2017 | MUNICIPIO DE IBIRAPITANGA | BA |
+| 42 | 096493/2017 | MUNICIPIO DE MUNDO NOVO | BA |
+| 43 | 096473/2017 | MUNICIPIO DE CRUZ DAS ALMAS | BA |
+| 44 | 096470/2017 | MUNICIPIO DE IPECAETA | BA |
+| 45 | 096416/2017 | MUNICIPIO DE JUCURUCU | BA |
+| 46 | 096386/2017 | MUNICIPIO DE NOVA VICOSA | BA |
+| 47 | 096384/2017 | MUNICIPIO DE SAO JOSE DO JACUIPE | BA |
+| 48 | 096361/2017 | MUNICIPIO DE SERRA PRETA | BA |
+| 49 | 096344/2017 | MUNICIPIO DE CAETANOS | BA |
+| 50 | 096342/2017 | MUNICIPIO DE ITAGIMIRIM | BA |
+| 51 | 096296/2017 | MUNICIPIO DE IGAPORA | BA |
+| 52 | 096263/2017 | MUNICIPIO DE ITABELA | BA |
+| 53 | 096213/2017 | MUNICIPIO DE ITAGIBA | BA |
+| 54 | 096195/2017 | MUNICIPIO DE ITAMARAJU | BA |
+| 55 | 096104/2017 | MUNICIPIO DE ITORORO | BA |
+| 56 | 096082/2017 | MUNICIPIO DE BELMONTE | BA |
+| 57 | 096033/2017 | MUNICIPIO DE DOM BASILIO | BA |
+| 58 | 095967/2017 | MUNICIPIO DE TANQUINHO | BA |
+| 59 | 095867/2017 | MUNICIPIO DE APORA | BA |
+| 60 | 095810/2017 | MUNICIPIO DE SERRA DOURADA | BA |
+| 61 | 095649/2017 | MUNICIPIO DE SAUBARA | BA |
+| 62 | 095506/2017 | MUNICIPIO DE ITUBERA | BA |
+| 63 | 095467/2017 | MUNICIPIO DE VERA CRUZ | BA |
+| 64 | 095451/2017 | MUNICIPIO DE SENHOR DO BONFIM | BA |
+| 65 | 095265/2017 | MUNICIPIO DE MILAGRES | BA |
+| 66 | 095245/2017 | MUNICIPIO DE JITAUNA | BA |
+| 67 | 095231/2017 | IBIRAPUA PREFEITURA | BA |
+| 68 | 095217/2017 | MUNICIPIO DE CAIRU | BA |
+| 69 | 095202/2017 | MUNICIPIO DE MASCOTE | BA |
+| 70 | 095184/2017 | MUNICIPIO DE LAFAIETE COUTINHO | BA |
+| 71 | 095173/2017 | MUNICIPIO DE CAPIM GROSSO | BA |
+| 72 | 095010/2017 | MUNICIPIO DE BUERAREMA | BA |
+| 73 | 095003/2017 | MUNICIPIO DE SATIRO DIAS | BA |
+| 74 | 094971/2017 | MUNICIPIO DE CASTRO ALVES | BA |
+| 75 | 094940/2017 | MUNICIPIO DE LAJEDAO | BA |
+| 76 | 094805/2017 | MUNICIPIO DE SAO DOMINGOS | BA |
+| 77 | 094429/2017 | MUNICIPIO DE SANTANA | BA |
+| 78 | 092742/2017 | MUNICIPIO DE INHAMBUPE | BA |
+| 79 | 091911/2017 | MUNICIPIO DE NOVA ITARANA | BA |
+| 80 | 090427/2017 | MUNICIPIO DE MAETINGA | BA |
+| 81 | 090414/2017 | MUNICIPIO DE GUAJERU | BA |
+| 82 | 090401/2017 | MUNICIPIO DE CONDEUBA | BA |
+| 83 | 090398/2017 | MUNICIPIO DE PIRIPA | BA |
+| 84 | 096578/2017 | MUNICIPIO DE MARCO | CE |
+| 85 | 096189/2017 | MUNICIPIO DE ARACATI | CE |
+| 86 | 096186/2017 | MUNICIPIO DE ACARAPE | CE |
+| 87 | 095874/2017 | MUNICIPIO DE IPAPORANGA | CE |
+| 88 | 095284/2017 | MUNICIPIO DE PALHANO | CE |
+| 89 | 095201/2017 | MUNICIPIO DE MARACANAU | CE |
+| 90 | 095122/2017 | MUNICIPIO DE IBARETAMA | CE |
+| 91 | 096602/2017 | MUNICIPIO DE URUBURETAMA | CE |
+| 92 | 096549/2017 | MUNICIPIO DE MARTINOPOLE | CE |
+| 93 | 096469/2017 | MUNICIPIO DE QUIXERE | CE |
+| 94 | 096396/2017 | MUNICIPIO DE BOA VIAGEM | CE |
+| 95 | 091483/2017 | MUNICIPIO DE ITAICABA | CE |
+| 96 | 091062/2017 | MUNICIPIO DE TARRAFAS | CE |
+| 97 | 096451/2017 | MUNICIPIO DE JUAZEIRO DO NORTE | CE |
+| 98 | 096219/2017 | MUNICIPIO DE CARIUS | CE |
+| 99 | 095201/2017 | MUNICÍPIO DE MARACANAÚ | CE |
+| 100 | 095402/2017 | MUNICIPIO DE SAO MATEUS | ES |
+| 101 | 095263/2017 | MUNICIPIO DE PANCAS | ES |
+| 102 | 095229/2017 | MUNICIPIO DE IUNA | ES |
+| 103 | 096240/2017 | MUNICIPIO DE SAO GABRIEL DA PALHA | ES |
+| 104 | 095833/2017 | MUNICIPIO DE BREJETUBA | ES |
+| 105 | 095794/2017 | MUNICIPIO DE RIO NOVO DO SUL | ES |
+| 106 | 095565/2017 | MUNICIPIO DE ATILIO VIVACQUA | ES |
+| 107 | 095548/2017 | MUNICIPIO DE AFONSO CLAUDIO | ES |
+| 108 | 095287/2017 | MUNICIPIO DE LINHARES | ES |
+| 109 | 094357/2017 | MUNICIPIO DE ITARANA | ES |
+| 110 | 094201/2017 | MUNICIPIO DE CIDADE OCIDENTAL | GO |
+| 111 | 094015/2017 | MUNICIPIO DE RUBIATABA | GO |
+| 112 | 092579/2017 | MUNICIPIO DE DOVERLANDIA | GO |
+| 113 | 096226/2017 | MUNICIPIO DE VIANOPOLIS | GO |
+| 114 | 096174/2017 | MUNICIPIO DE PIRENOPOLIS | GO |
+| 115 | 096138/2017 | MUNICIPIO DE INHUMAS | GO |
+| 116 | 096092/2017 | MUNICIPIO DE GAMELEIRA DE GOIAS | GO |
+| 117 | 095259/2017 | MUNICIPIO DE PALMEIRAS DE GOIAS | GO |
+| 118 | 096543/2017 | MUNICIPIO DE GOIANDIRA | GO |
+| 119 | 096538/2017 | MUNICIPIO DE EDEALINA | GO |
+| 120 | 096529/2017 | MUNICIPIO DE BARRO ALTO | GO |
+| 121 | 096520/2017 | MUNICIPIO DE ARAGUAPAZ | GO |
+| 122 | 096514/2017 | MUNICIPIO DE CAMPO ALEGRE DE GOIAS | GO |
+| 123 | 096499/2017 | MUNICIPIO DE HIDROLANDIA | GO |
+| 124 | 096477/2017 | MUNICIPIO DE CRISTALINA | GO |
+| 125 | 096418/2017 | MUNICIPIO DE PONTALINA | GO |
+| 126 | 096402/2017 | MUNICIPIO DE SANTA FE DE GOIAS | GO |
+| 127 | 096358/2017 | MUNICIPIO DE SAO MIGUEL DO PASSA QUATRO | GO |
+| 128 | 096337/2017 | MUNICIPIO DE SAO FRANCISCO DE GOIAS | GO |
+| 129 | 096332/2017 | MUNICIPIO DE SANTO ANTONIO DA BARRA | GO |
+| 130 | 096318/2017 | MUNICIPIO DE SANTA ROSA DE GOIAS | GO |
+| 131 | 096305/2017 | MUNICIPIO DE SANTA RITA DO ARAGUAIA | GO |
+| 132 | 096293/2017 | MUNICIPIO DE PORANGATU | GO |
+| 133 | 096261/2017 | MUNICIPIO DE PILAR DE GOIAS | GO |
+| 134 | 096233/2017 | MUNICIPIO DE PIRACANJUBA | GO |
+| 135 | 096215/2017 | MUNICIPIO DE PARAUNA | GO |
+| 136 | 096205/2017 | MUNICIPIO DE NOVA CRIXAS | GO |
+| 137 | 096089/2017 | MUNICIPIO DE TURVELANDIA | GO |
+| 138 | 096061/2017 | MUNICIPIO DE VARJAO | GO |
+| 139 | 095972/2017 | PREFEITURA MINICIPAL DE CATURAI | GO |
+| 140 | 095901/2017 | MUNICIPIO DE RIALMA | GO |
+| 141 | 095896/2017 | MUNICIPIO DE DIVINOPOLIS DE GOIAS | GO |
+| 142 | 095886/2017 | MUNICIPIO DE JANDAIA | GO |
+| 143 | 095872/2017 | MUNICIPIO DE SANCLERLANDIA | GO |
+| 144 | 095855/2017 | MUNICIPIO DE FLORES DE GOIAS | GO |
+| 145 | 095783/2017 | MUNICIPIO DE GOIAS | GO |
+| 146 | 095771/2017 | MUNICIPIO DE BONOPOLIS | GO |
+| 147 | 095727/2017 | MUNICIPIO DE URUACU | GO |
+| 148 | 095710/2017 | MUNICIPIO DE AMARALINA | GO |
+| 149 | 095643/2017 | MUNICIPIO DE CUMARI | GO |
+| 150 | 095595/2017 | MUNICIPIO DE BRAZABRANTES | GO |
+| 151 | 095563/2017 | PREFEITURA MUNICIPAL DE HEITORAI | GO |
+| 152 | 095413/2017 | MUNICIPIO DE SANTA RITA DO NOVO DESTINO | GO |
+| 153 | 094393/2017 | MUNICIPIO DE SANTO ANTONIO DE GOIAS | GO |
+| 154 | 094268/2017 | MUNICIPIO DE SANTA ISABEL | GO |
+| 155 | 093754/2017 | MUNICIPIO DE TAQUARAL DE GOIAS | GO |
+| 156 | 093519/2017 | PREFEITURA MUNICIPAL DE JAUPACI | GO |
+| 157 | 095939/2017 | MUNICIPIO DE COLINAS DO SUL | GO |
+| 158 | 096345/2017 | MUNICIPIO DE SAO RAIMUNDO DO DOCA BEZERRA | MA |
+| 159 | 096271/2017 | MUNICIPIO DE SAO JOAO DO PARAISO | MA |
+| 160 | 096028/2017 | MUNICIPIO DE CEDRAL | MA |
+| 161 | 095876/2017 | MUNICIPIO DE PERI MIRIM | MA |
+| 162 | 095857/2017 | MUNICIPIO DE VILA NOVA DOS MARTIRIOS | MA |
+| 163 | 095851/2017 | MUNICIPIO DE AMARANTE DO MARANHAO | MA |
+| 164 | 095847/2017 | MUNICIPIO DE MONTES ALTOS | MA |
+| 165 | 095845/2017 | MUNICIPIO DE FORMOSA DA SERRA NEGRA | MA |
+| 166 | 095843/2017 | MUNICIPIO DE SITIO NOVO | MA |
+| 167 | 095836/2017 | MUNICIPIO DE SAO PEDRO DA AGUA BRANCA | MA |
+| 168 | 095826/2017 | PREFEITURA MUNICIPAL DE LAJEADO NOVO | MA |
+| 169 | 095812/2017 | MUNICIPIO DE CIDELANDIA | MA |
+| 170 | 095789/2017 | MUNICIPIO DE CAMPESTRE DO MARANHAO | MA |
+| 171 | 095769/2017 | PREFEITURA MUNICIPAL DE TUTOIA | MA |
+| 172 | 095732/2017 | MUNICIPIO DE BURITIRANA | MA |
+| 173 | 095719/2017 | MUNICIPIO DE JOAO LISBOA | MA |
+| 174 | 095679/2017 | MUNICIPIO DE MIRINZAL - PREFEITURA MUNICIPAL | MA |
+| 175 | 095618/2017 | MUNICIPIO DE RIBAMAR FIQUENE | MA |
+| 176 | 095186/2017 | MUNICIPIO DE PAULINO NEVES | MA |
+| 177 | 095138/2017 | MUNICIPIO DE BURITI | MA |
+| 178 | 094857/2017 | MUNICIPIO DE TRIZIDELA DO VALE | MA |
+| 179 | 096609/2017 | MUNICIPIO DE ANAPURUS | MA |
+| 180 | 096601/2017 | PREFEITURA MUNICIPAL DE MONCAO | MA |
+| 181 | 096582/2017 | MUNICIPIO DE JUNCO DO MARANHAO | MA |
+| 182 | 096571/2017 | MUNICIPIO DE GOVERNADOR NUNES FREIRE | MA |
+| 183 | 096488/2017 | MUNICIPIO DE BARAO DE GRAJAU | MA |
+| 184 | 096460/2017 | MUNICIPIO DE VITORIA DO MEARIM | MA |
+| 185 | 096407/2017 | MUNICIPIO DE CAPINZAL DO NORTE | MA |
+| 186 | 096390/2017 | MUNICIPIO DE CURURUPU | MA |
+| 187 | 096388/2017 | MUNICIPIO DE BOM JESUS DAS SELVAS | MA |
+| 188 | 096380/2017 | MUNICIPIO DE SANTA FILOMENA DO MARANHAO | MA |
+| 189 | 096356/2017 | MUNICIPIO DE PEDREIRAS | MA |
+| 190 | 096312/2017 | MUNICIPIO DE ITINGA DO MARANHAO | MA |
+| 191 | 096169/2017 | MUNICIPIO DE SENADOR LA ROCQUE | MA |
+| 192 | 096070/2017 | MUNICIPIO DE SAO FRANCISCO DO MARANHAO | MA |
+| 193 | 095807/2017 | MUNICIPIO DE SAO BENTO | MA |
+| 194 | 095638/2017 | MUNICIPIO DE PRESIDENTE MEDICI | MA |
+| 195 | 095462/2017 | MUNICIPIO DE SANTANA DO MARANHAO | MA |
+| 196 | 095400/2017 | MUNICIPIO DE SANTA HELENA | MA |
+| 197 | 094669/2017 | MUNICIPIO DE NOVA IORQUE | MA |
+| 198 | 094120/2017 | MUNICIPIO DE SAO BENEDITO DO RIO PRETO | MA |
+| 199 | 093741/2017 | MUNICIPIO DE HUMBERTO DE CAMPOS | MA |
+| 200 | 092943/2017 | MUNICIPIO DE CANTANHEDE | MA |
+| 201 | 092593/2017 | MUNICIPIO DE SAO PEDRO DOS CRENTES | MA |
 
-<table><tr><td><p>202</p></td><td><p>096312/2017</p></td><td><p>Itinga do Maranhão</p></td><td><p>MA</p></td></tr><tr><td><p>203</p></td><td><p>096367/2017</p></td><td><p>MUNICIPIO DE INDAIABIRA</p></td><td><p>MG</p></td></tr><tr><td><p>204</p></td><td><p>096304/2017</p></td><td><p>MUNICIPIO DE ITACARAMBI</p></td><td><p>MG</p></td></tr><tr><td><p>205</p></td><td><p>096146/2017</p></td><td><p>MUNICIPIO DE PLANURA</p></td><td><p>MG</p></td></tr><tr><td><p>206</p></td><td><p>096127/2017</p></td><td><p>MUNICIPIO DE MONTES CLAROS</p></td><td><p>MG</p></td></tr><tr><td><p>207</p></td><td><p>096037/2017</p></td><td><p>MUNICIPIO DE SAO JOAO BATISTA DO GLORIA</p></td><td><p>MG</p></td></tr><tr><td><p>208</p></td><td><p>095974/2017</p></td><td><p>MUNICIPIO DE LAGOA FORMOSA</p></td><td><p>MG</p></td></tr><tr><td><p>209</p></td><td><p>095929/2017</p></td><td><p>MUNICIPIO DE CORONEL FABRICIANO</p></td><td><p>MG</p></td></tr><tr><td><p>210</p></td><td><p>095543/2017</p></td><td><p>MUNICIPIO DE CUPARAQUE</p></td><td><p>MG</p></td></tr><tr><td><p>211</p></td><td><p>095043/2017</p></td><td><p>MUNICIPIO DE SETUBINHA</p></td><td><p>MG</p></td></tr><tr><td><p>212</p></td><td><p>091477/2017</p></td><td><p>MUNICIPIO DE JOANESIA</p></td><td><p>MG</p></td></tr><tr><td><p>213</p></td><td><p>096561/2017</p></td><td><p>MUNICIPIO DE CAMPO FLORIDO</p></td><td><p>MG</p></td></tr><tr><td><p>214</p></td><td><p>096518/2017</p></td><td><p>MUNICIPIO DE GUARACIABA</p></td><td><p>MG</p></td></tr><tr><td><p>215</p></td><td><p>096511/2017</p></td><td><p>MUNICIPIO DE SAO PEDRO DOS FERROS</p></td><td><p>MG</p></td></tr><tr><td><p>216</p></td><td><p>096509/2017</p></td><td><p>MUNICIPIO DE ORATORIOS</p></td><td><p>MG</p></td></tr><tr><td><p>217</p></td><td><p>096505/2017</p></td><td><p>MUNICIPIO DE OURO BRANCO</p></td><td><p>MG</p></td></tr><tr><td><p>218</p></td><td><p>096486/2017</p></td><td><p>MUNICIPIO DE NOVO ORIENTE DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p>219</p></td><td><p>096335/2017</p></td><td><p>MUNICIPIO DE DOM SILVERIO</p></td><td><p>MG</p></td></tr><tr><td><p>220</p></td><td><p>096278/2017</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE SAO PEDRO DOS FERROS</p></td><td><p>MG</p></td></tr><tr><td><p>221</p></td><td><p>096243/2017</p></td><td><p>MUNICIPIO DE VAZANTE</p></td><td><p>MG</p></td></tr><tr><td><p>222</p></td><td><p>096238/2017</p></td><td><p>MUNICIPIO DE CARAI</p></td><td><p>MG</p></td></tr><tr><td><p>223</p></td><td><p>096228/2017</p></td><td><p>MUNICIPIO DE PIRAJUBA</p></td><td><p>MG</p></td></tr><tr><td><p>224</p></td><td><p>096196/2017</p></td><td><p>MUNICIPIO DE PASSOS</p></td><td><p>MG</p></td></tr><tr><td><p>225</p></td><td><p>096114/2017</p></td><td><p>MUNICIPIO DE NOVA PONTE</p></td><td><p>MG</p></td></tr><tr><td><p>226</p></td><td><p>096020/2017</p></td><td><p>MUNICIPIO DE CATAS ALTAS</p></td><td><p>MG</p></td></tr><tr><td><p>227</p></td><td><p>096014/2017</p></td><td><p>MUNICIPIO DE PASSA TEMPO</p></td><td><p>MG</p></td></tr><tr><td><p>228</p></td><td><p>096000/2017</p></td><td><p>MUNICIPIO DE CONCEICAO DA APARECIDA</p></td><td><p>MG</p></td></tr><tr><td><p>229</p></td><td><p>095991/2017</p></td><td><p>MUNICIPIO DE SANTA CRUZ DO ESCALVADO</p></td><td><p>MG</p></td></tr><tr><td><p>230</p></td><td><p>095969/2017</p></td><td><p>MUNICIPIO DE CAXAMBU</p></td><td><p>MG</p></td></tr><tr><td><p>231</p></td><td><p>095963/2017</p></td><td><p>MUNICIPIO DE BURITIS</p></td><td><p>MG</p></td></tr><tr><td><p>232</p></td><td><p>095926/2017</p></td><td><p>MUNICIPIO DE SANTA BARBARA DO MONTE VERDE</p></td><td><p>MG</p></td></tr><tr><td><p>233</p></td><td><p>095717/2017</p></td><td><p>MUNICIPIO DE CRUZEIRO DA FORTALEZA</p></td><td><p>MG</p></td></tr><tr><td><p>234</p></td><td><p>095681/2017</p></td><td><p>MUNICIPIO DE ARINOS</p></td><td><p>MG</p></td></tr><tr><td><p>235</p></td><td><p>095678/2017</p></td><td><p>CAPITAO ENEAS PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>236</p></td><td><p>095640/2017</p></td><td><p>MUNICIPIO DE TOMBOS</p></td><td><p>MG</p></td></tr><tr><td><p>237</p></td><td><p>095615/2017</p></td><td><p>MUNICIPIO DE PEDRA DOURADA</p></td><td><p>MG</p></td></tr><tr><td><p>238</p></td><td><p>095576/2017</p></td><td><p>PREFEITURA MUNICIPAL DE EUGENOPPOLIS</p></td><td><p>MG</p></td></tr><tr><td><p>239</p></td><td><p>095549/2017</p></td><td><p>MUNICIPIO DE FUNILANDIA</p></td><td><p>MG</p></td></tr><tr><td><p>240</p></td><td><p>095547/2017</p></td><td><p>MUNICIPIO DE BAEPENDI</p></td><td><p>MG</p></td></tr><tr><td><p>241</p></td><td><p>095355/2017</p></td><td><p>MUNICIPIO DE DIOGO DE VASCONCELOS</p></td><td><p>MG</p></td></tr><tr><td><p>242</p></td><td><p>095337/2017</p></td><td><p>MUNICIPIO DE SENHORA DE OLIVEIRA</p></td><td><p>MG</p></td></tr><tr><td><p>243</p></td><td><p>095275/2017</p></td><td><p>MUNICIPIO DE ARAPONGA</p></td><td><p>MG</p></td></tr><tr><td><p>244</p></td><td><p>095207/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DO GRAMA</p></td><td><p>MG</p></td></tr><tr><td><p>245</p></td><td><p>095128/2017</p></td><td><p>MUNICIPIO DE ACAIACA</p></td><td><p>MG</p></td></tr><tr><td><p>246</p></td><td><p>095124/2017</p></td><td><p>MUNICIPIO DE LASSANCE</p></td><td><p>MG</p></td></tr><tr><td><p>247</p></td><td><p>095110/2017</p></td><td><p>MUNICIPIO DE MANGA</p></td><td><p>MG</p></td></tr><tr><td><p>248</p></td><td><p>095083/2017</p></td><td><p>MUNICIPIO DE ABRE CAMPO</p></td><td><p>MG</p></td></tr><tr><td><p>249</p></td><td><p>094976/2017</p></td><td><p>MUNICIPIO DE CAMBUI</p></td><td><p>MG</p></td></tr><tr><td><p>250</p></td><td><p>094841/2017</p></td><td><p>MUNICIPIO DE CARMO DO RIO CLARO</p></td><td><p>MG</p></td></tr><tr><td><p>251</p></td><td><p>094594/2017</p></td><td><p>MUNICIPIO DE ITABIRITO</p></td><td><p>MG</p></td></tr><tr><td><p>252</p></td><td><p>094580/2017</p></td><td><p>MUNICIPIO DE RESPLENDOR</p></td><td><p>MG</p></td></tr><tr><td><p>253</p></td><td><p>094383/2017</p></td><td><p>UBAI PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>254</p></td><td><p>094372/2017</p></td><td><p>MUNICIPIO DE TOCANTINS</p></td><td><p>MG</p></td></tr><tr><td><p>255</p></td><td><p>094016/2017</p></td><td><p>SOLEDADE DE MINAS PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>256</p></td><td><p>093917/2017</p></td><td><p>MUNICIPIO DE ITUETA</p></td><td><p>MG</p></td></tr><tr><td><p>257</p></td><td><p>093414/2017</p></td><td><p>MUNICIPIO DE PADRE CARVALHO</p></td><td><p>MG</p></td></tr><tr><td><p>258</p></td><td><p>093316/2017</p></td><td><p>MIRAVANIA PREFEITURA MUNICIPAL</p></td><td><p>MG</p></td></tr><tr><td><p>259</p></td><td><p>093118/2017</p></td><td><p>MUNICIPIO DE SANTOS DUMONT</p></td><td><p>MG</p></td></tr><tr><td><p>260</p></td><td><p>092993/2017</p></td><td><p>MUNICIPIO DE RUBELITA</p></td><td><p>MG</p></td></tr><tr><td><p>261</p></td><td><p>092161/2017</p></td><td><p>CAJURI PREFEITURA</p></td><td><p>MG</p></td></tr><tr><td><p>262</p></td><td><p>091776/2017</p></td><td><p>MUNICIPIO DE PIUMHI</p></td><td><p>MG</p></td></tr><tr><td><p>263</p></td><td><p>091501/2017</p></td><td><p>MUNICIPIO DE ALEM PARAIBA</p></td><td><p>MG</p></td></tr><tr><td><p>264</p></td><td><p>091064/2017</p></td><td><p>MUNICIPIO DE PIRACEMA</p></td><td><p>MG</p></td></tr><tr><td><p>265</p></td><td><p>093584/2017</p></td><td><p>Queimados</p></td><td><p>MG</p></td></tr><tr><td><p>266</p></td><td><p>096320/2017</p></td><td><p>MUNICIPIO DE ITAPORA</p></td><td><p>MS</p></td></tr><tr><td><p>267</p></td><td><p>092997/2017</p></td><td><p>MUNICIPIO DE DOURADINA</p></td><td><p>MS</p></td></tr><tr><td><p>268</p></td><td><p>091410/2017</p></td><td><p>MUNICIPIO DE SETE QUEDAS</p></td><td><p>MS</p></td></tr><tr><td><p>269</p></td><td><p>096474/2017</p></td><td><p>MUNICIPIO DE RIBAS DO RIO PARDO</p></td><td><p>MS</p></td></tr><tr><td><p>270</p></td><td><p>096207/2017</p></td><td><p>MUNICIPIO DE ANASTACIO</p></td><td><p>MS</p></td></tr><tr><td><p>271</p></td><td><p>095665/2017</p></td><td><p>MUNICIPIO DE FATIMA DO SUL</p></td><td><p>MS</p></td></tr><tr><td><p>272</p></td><td><p>095457/2017</p></td><td><p>MUNICIPIO DE APARECIDA DO TABOADO</p></td><td><p>MS</p></td></tr><tr><td><p>273</p></td><td><p>094772/2017</p></td><td><p>MUNICIPIO DE AQUIDAUANA</p></td><td><p>MS</p></td></tr><tr><td><p>274</p></td><td><p>094109/2017</p></td><td><p>MUNICIPIO DE NIOAQUE</p></td><td><p>MS</p></td></tr><tr><td><p>275</p></td><td><p>093237/2017</p></td><td><p>MUNICIPIO DE CORONEL SAPUCAIA</p></td><td><p>MS</p></td></tr><tr><td><p>276</p></td><td><p>092759/2017</p></td><td><p>MUNICIPIO DE ROCHEDO</p></td><td><p>MS</p></td></tr><tr><td><p>277</p></td><td><p>092756/2017</p></td><td><p>MUNICIPIO DE CAMAPUA</p></td><td><p>MS</p></td></tr><tr><td><p>278</p></td><td><p>092755/2017</p></td><td><p>MUNICIPIO DE RIO NEGRO</p></td><td><p>MS</p></td></tr><tr><td><p>279</p></td><td><p>092751/2017</p></td><td><p>MUNICIPIO DE BELA VISTA</p></td><td><p>MS</p></td></tr><tr><td><p>280</p></td><td><p>091541/2017</p></td><td><p>MUNICIPIO DE COSTA RICA</p></td><td><p>MS</p></td></tr><tr><td><p>281</p></td><td><p>091294/2017</p></td><td><p>MUNICIPIO DE BATAYPORA</p></td><td><p>MS</p></td></tr><tr><td><p>282</p></td><td><p>095938/2017</p></td><td><p>MUNICIPIO DE CLAUDIA</p></td><td><p>MT</p></td></tr><tr><td><p>283</p></td><td><p>096287/2017</p></td><td><p>MUNICIPIO DE BRASNORTE</p></td><td><p>MT</p></td></tr><tr><td><p>284</p></td><td><p>096182/2017</p></td><td><p>MUNICIPIO DE PRIMAVERA DO LESTE</p></td><td><p>MT</p></td></tr><tr><td><p>285</p></td><td><p>094350/2017</p></td><td><p>MUNICIPIO DE RIBEIRAOZINHO</p></td><td><p>MT</p></td></tr><tr><td><p>286</p></td><td><p>093953/2017</p></td><td><p>MUNICIPIO DE BELEM</p></td><td><p>PA</p></td></tr><tr><td><p>287</p></td><td><p>096383/2017</p></td><td><p>MUNICIPIO DE SOURE</p></td><td><p>PA</p></td></tr><tr><td><p>288</p></td><td><p>095340/2017</p></td><td><p>MUNICIPIO DE IGARAPE-MIRI</p></td><td><p>PA</p></td></tr><tr><td><p>289</p></td><td><p>096607/2017</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DO PARA</p></td><td><p>PA</p></td></tr><tr><td><p>290</p></td><td><p>096544/2017</p></td><td><p>MUNICIPIO DE AUGUSTO CORREA</p></td><td><p>PA</p></td></tr><tr><td><p>291</p></td><td><p>096487/2017</p></td><td><p>MUNICIPIO DE OURILANDIA DO NORTE</p></td><td><p>PA</p></td></tr><tr><td><p>292</p></td><td><p>096397/2017</p></td><td><p>MUNICIPIO DE CAPITAO POCO</p></td><td><p>PA</p></td></tr><tr><td><p>293</p></td><td><p>096218/2017</p></td><td><p>MUNICIPIO DE ELDORADO DOS CARAJAS</p></td><td><p>PA</p></td></tr><tr><td><p>294</p></td><td><p>096161/2017</p></td><td><p>MUNICIPIO DE JACAREACANGA</p></td><td><p>PA</p></td></tr><tr><td><p>295</p></td><td><p>095808/2017</p></td><td><p>MUNICIPIO DE NOVA TIMBOTEUA</p></td><td><p>PA</p></td></tr><tr><td><p>296</p></td><td><p>095751/2017</p></td><td><p>MUNICIPIO DE JURUTI</p></td><td><p>PA</p></td></tr><tr><td><p>297</p></td><td><p>095688/2017</p></td><td><p>MUNICIPIO DE NOVO REPARTIMENTO</p></td><td><p>PA</p></td></tr><tr><td><p>298</p></td><td><p>094778/2017</p></td><td><p>MUNICIPIO DE ITAITUBA</p></td><td><p>PA</p></td></tr><tr><td><p>299</p></td><td><p>094736/2017</p></td><td><p>MUNICIPIO DE MARAPANIM</p></td><td><p>PA</p></td></tr><tr><td><p>300</p></td><td><p>094686/2017</p></td><td><p>MUNICIPIO DE CAPANEMA</p></td><td><p>PA</p></td></tr><tr><td><p>301</p></td><td><p>094316/2017</p></td><td><p>MUNICIPIO DE MEDICILANDIA</p></td><td><p>PA</p></td></tr><tr><td><p>302</p></td><td><p>093996/2017</p></td><td><p>MUNICIPIO DE URUARA</p></td><td><p>PA</p></td></tr><tr><td><p>303</p></td><td><p>093956/2017</p></td><td><p>MUNICIPIO DE PRIMAVERA</p></td><td><p>PA</p></td></tr><tr><td><p>304</p></td><td><p>093352/2017</p></td><td><p>MUNICIPIO DE CHAVES</p></td><td><p>PA</p></td></tr><tr><td><p>305</p></td><td><p>093128/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DE PIRABAS</p></td><td><p>PA</p></td></tr><tr><td><p>306</p></td><td><p>093127/2017</p></td><td><p>MUNICIPIO DE QUATIPURU</p></td><td><p>PA</p></td></tr><tr><td><p>307</p></td><td><p>093074/2017</p></td><td><p>MUNICIPIO DE VISEU</p></td><td><p>PA</p></td></tr><tr><td><p>308</p></td><td><p>093039/2017</p></td><td><p>MUNICIPIO DE DOM ELISEU</p></td><td><p>PA</p></td></tr><tr><td><p>309</p></td><td><p>093038/2017</p></td><td><p>MUNICIPIO DE FARO</p></td><td><p>PA</p></td></tr><tr><td><p>310</p></td><td><p>093037/2017</p></td><td><p>MUNICIPIO DE SANTA LUZIA DO PARA</p></td><td><p>PA</p></td></tr><tr><td><p>311</p></td><td><p>093036/2017</p></td><td><p>MUNICIPIO DEMAGALHAES BARATA </p></td><td><p>PA</p></td></tr><tr><td><p>312</p></td><td><p>092575/2017</p></td><td><p>MUNICIPIO DE CACHOEIRA DO PIRIA</p></td><td><p>PA</p></td></tr><tr><td><p>313</p></td><td><p>093127/2017</p></td><td><p>MUNICIPIO DEQUATIPURO</p></td><td><p>PA</p></td></tr><tr><td><p>314</p></td><td><p>096360/2017</p></td><td><p>MUNICIPIO DE CAJAZEIRAS</p></td><td><p>PB</p></td></tr><tr><td><p>315</p></td><td><p>096354/2017</p></td><td><p>MUNICIPIO DE CUITE DE MAMANGUAPE</p></td><td><p>PB</p></td></tr><tr><td><p>316</p></td><td><p>096282/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO BREJO DO CRUZ</p></td><td><p>PB</p></td></tr><tr><td><p>317</p></td><td><p>096252/2017</p></td><td><p>MUNICIPIO DE VISTA SERRANA</p></td><td><p>PB</p></td></tr><tr><td><p>318</p></td><td><p>096241/2017</p></td><td><p>MUNICIPIO DE SERRARIA</p></td><td><p>PB</p></td></tr><tr><td><p>319</p></td><td><p>096231/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DO RIO DO PEIXE</p></td><td><p>PB</p></td></tr><tr><td><p>320</p></td><td><p>096227/2017</p></td><td><p>MUNICIPIO DE SERRA GRANDE</p></td><td><p>PB</p></td></tr><tr><td><p>321</p></td><td><p>096185/2017</p></td><td><p>MUNICIPIO DE NATUBA</p></td><td><p>PB</p></td></tr><tr><td><p>322</p></td><td><p>096164/2017</p></td><td><p>MUNICIPIO DE SANTANA DOS GARROTES</p></td><td><p>PB</p></td></tr><tr><td><p>323</p></td><td><p>096115/2017</p></td><td><p>MUNICIPIO DE QUIXABA</p></td><td><p>PB</p></td></tr><tr><td><p>324</p></td><td><p>096093/2017</p></td><td><p>POCO DE JOSE DE MOURA - PREFEITURA MUNICIPAL</p></td><td><p>PB</p></td></tr><tr><td><p>325</p></td><td><p>096056/2017</p></td><td><p>MUNICIPIO DE PEDRA BRANCA</p></td><td><p>PB</p></td></tr><tr><td><p>326</p></td><td><p>095881/2017</p></td><td><p>MUNICIPIO DE MAMANGUAPE</p></td><td><p>PB</p></td></tr><tr><td><p>327</p></td><td><p>095820/2017</p></td><td><p>MUNICIPIO DE FAGUNDES</p></td><td><p>PB</p></td></tr><tr><td><p>328</p></td><td><p>095803/2017</p></td><td><p>MUNICIPIO DE NOVA OLINDA</p></td><td><p>PB</p></td></tr><tr><td><p>329</p></td><td><p>095759/2017</p></td><td><p>MUNICIPIO DE MATUREIA</p></td><td><p>PB</p></td></tr><tr><td><p>330</p></td><td><p>095580/2017</p></td><td><p>MUNICIPIO DE JURU</p></td><td><p>PB</p></td></tr><tr><td><p>331</p></td><td><p>095560/2017</p></td><td><p>MUNICIPIO DE IMACULADA</p></td><td><p>PB</p></td></tr><tr><td><p>332</p></td><td><p>095384/2017</p></td><td><p>MUNICIPIO DE ALCANTIL</p></td><td><p>PB</p></td></tr><tr><td><p>333</p></td><td><p>095374/2017</p></td><td><p>MUNICIPIO DE ALAGOINHA</p></td><td><p>PB</p></td></tr><tr><td><p>334</p></td><td><p>095342/2017</p></td><td><p>MUNICIPIO DE DIAMANTE</p></td><td><p>PB</p></td></tr><tr><td><p>335</p></td><td><p>095290/2017</p></td><td><p>CONGO PREFEITURA</p></td><td><p>PB</p></td></tr><tr><td><p>336</p></td><td><p>095281/2017</p></td><td><p>MUNICIPIO DE CATOLE DO ROCHA</p></td><td><p>PB</p></td></tr><tr><td><p>337</p></td><td><p>095214/2017</p></td><td><p>MUNICIPIO DE CACIMBA DE AREIA</p></td><td><p>PB</p></td></tr><tr><td><p>338</p></td><td><p>095181/2017</p></td><td><p>MUNICIPIO DE BOM SUCESSO</p></td><td><p>PB</p></td></tr><tr><td><p>339</p></td><td><p>094995/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO SABUGI</p></td><td><p>PB</p></td></tr><tr><td><p>340</p></td><td><p>094968/2017</p></td><td><p>MUNICIPIO DE AGUIAR</p></td><td><p>PB</p></td></tr><tr><td><p>341</p></td><td><p>093561/2017</p></td><td><p>MUNICIPIO DE CUITEGI</p></td><td><p>PB</p></td></tr><tr><td><p>342</p></td><td><p>092526/2017</p></td><td><p>PIRPIRITUBA PREFEITURA</p></td><td><p>PB</p></td></tr><tr><td><p>343</p></td><td><p>096349/2017</p></td><td><p>MUNICIPIO DE BELEM</p></td><td><p>PB</p></td></tr><tr><td><p>344</p></td><td><p>096334/2017</p></td><td><p>MUNICIPIO DE PATOS</p></td><td><p>PB</p></td></tr><tr><td><p>345</p></td><td><p>096248/2017</p></td><td><p>MUNICIPIO DE TRIUNFO</p></td><td><p>PB</p></td></tr><tr><td><p>346</p></td><td><p>096077/2017</p></td><td><p>MUNICIPIO DE PIANCO</p></td><td><p>PB</p></td></tr><tr><td><p>347</p></td><td><p>095594/2017</p></td><td><p>MUNICIPIO DE LAGOA</p></td><td><p>PB</p></td></tr><tr><td><p>348</p></td><td><p>095417/2017</p></td><td><p>MUNICIPIO DE AGUA BRANCA</p></td><td><p>PB</p></td></tr><tr><td><p>349</p></td><td><p>095378/2017</p></td><td><p>MUNICIPIO DE CARAUBAS</p></td><td><p>PB</p></td></tr><tr><td><p>350</p></td><td><p>094417/2017</p></td><td><p>MUNICIPIO DE CABROBO</p></td><td><p>PE</p></td></tr><tr><td><p>351</p></td><td><p>094262/2017</p></td><td><p>MUNICIPIO DE EXU</p></td><td><p>PE</p></td></tr><tr><td><p>352</p></td><td><p>093942/2017</p></td><td><p>MUNICIPIO DE MACHADOS</p></td><td><p>PE</p></td></tr><tr><td><p>353</p></td><td><p>093078/2017</p></td><td><p>MUNICIPIO DE OLINDA</p></td><td><p>PE</p></td></tr><tr><td><p>354</p></td><td><p>096605/2017</p></td><td><p>MUNICIPIO DE BREJAO </p></td><td><p>PE</p></td></tr><tr><td><p>355</p></td><td><p>096583/2017</p></td><td><p>MUNICIPIO DE ITAIBA</p></td><td><p>PE</p></td></tr><tr><td><p>356</p></td><td><p>096572/2017</p></td><td><p>MUNICIPIO DE JUCATI</p></td><td><p>PE</p></td></tr><tr><td><p>357</p></td><td><p>096554/2017</p></td><td><p>MUNICIPIO DE TACAIMBO</p></td><td><p>PE</p></td></tr><tr><td><p>358</p></td><td><p>096496/2017</p></td><td><p>MUNICIPIO DE PESQUEIRA</p></td><td><p>PE</p></td></tr><tr><td><p>359</p></td><td><p>096485/2017</p></td><td><p>MUNICIPIO DE ALAGOINHA </p></td><td><p>PE</p></td></tr><tr><td><p>360</p></td><td><p>096401/2017</p></td><td><p>MUNICIPIO DE SANTA CRUZ</p></td><td><p>PE</p></td></tr><tr><td><p>361</p></td><td><p>096362/2017</p></td><td><p>MUNICIPIO DE GRANITO</p></td><td><p>PE</p></td></tr><tr><td><p>362</p></td><td><p>096310/2017</p></td><td><p>MUNICIPIO DE IBIRAJUBA</p></td><td><p>PE</p></td></tr><tr><td><p>363</p></td><td><p>096299/2017</p></td><td><p>MUNICIPIO DE FERREIROS</p></td><td><p>PE</p></td></tr><tr><td><p>364</p></td><td><p>096269/2017</p></td><td><p>MUNICIPIO DE GLORIA DO GOITA</p></td><td><p>PE</p></td></tr><tr><td><p>365</p></td><td><p>096237/2017</p></td><td><p>MUNICIPIO DE BARREIROS</p></td><td><p>PE</p></td></tr><tr><td><p>366</p></td><td><p>096151/2017</p></td><td><p>MUNICIPIO DE NAZARE DA MATA</p></td><td><p>PE</p></td></tr><tr><td><p>367</p></td><td><p>095734/2017</p></td><td><p>MUNICIPIO DE SANTA CRUZ DA BAIXA VERDE</p></td><td><p>PE</p></td></tr><tr><td><p>368</p></td><td><p>095530/2017</p></td><td><p>MUNICIPIO DE ITAPISSUMA</p></td><td><p>PE</p></td></tr><tr><td><p>369</p></td><td><p>095341/2017</p></td><td><p>MUNICIPIO DE BREJINHO</p></td><td><p>PE</p></td></tr><tr><td><p>370</p></td><td><p>095272/2017</p></td><td><p>MUNICIPIO DE SAO BENTO DO UNA </p></td><td><p>PE</p></td></tr><tr><td><p>371</p></td><td><p>094960/2017</p></td><td><p>MUNICIPIO DE PALMARES</p></td><td><p>PE</p></td></tr><tr><td><p>372</p></td><td><p>094790/2017</p></td><td><p>MUNICIPIO DE TRIUNFO</p></td><td><p>PE</p></td></tr><tr><td><p>373</p></td><td><p>094553/2017</p></td><td><p>MUNICIPIO DE CAMARAGIBE</p></td><td><p>PE</p></td></tr><tr><td><p>374</p></td><td><p>093524/2017</p></td><td><p>MUNICIPIO DE SALGADINHO</p></td><td><p>PE</p></td></tr><tr><td><p>375</p></td><td><p>092663/2017</p></td><td><p>MUNICIPIO DE VENTUROSA</p></td><td><p>PE</p></td></tr><tr><td><p>376</p></td><td><p>096232/2017</p></td><td><p>MUNICIPIO DE BURITI DOS LOPES</p></td><td><p>PI</p></td></tr><tr><td><p>377</p></td><td><p>096147/2017</p></td><td><p>MUNICIPIO DE JUAZEIRO DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>378</p></td><td><p>095620/2017</p></td><td><p>MUNICIPIO DE BARRA DO ALCANTARA</p></td><td><p>PI</p></td></tr><tr><td><p>379</p></td><td><p>095268/2017</p></td><td><p>MUNICIPIO DE VARZEA BRANCA</p></td><td><p>PI</p></td></tr><tr><td><p>380</p></td><td><p>095187/2017</p></td><td><p>MUNICIPIO DE NOSSA SENHORA DOS REMEDIOS</p></td><td><p>PI</p></td></tr><tr><td><p>381</p></td><td><p>095126/2017</p></td><td><p>MUNICIPIO DE PORTO</p></td><td><p>PI</p></td></tr><tr><td><p>382</p></td><td><p>095065/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DA FRONTEIRA</p></td><td><p>PI</p></td></tr><tr><td><p>383</p></td><td><p>093270/2017</p></td><td><p>MUNICIPIO DE ALTO LONGA</p></td><td><p>PI</p></td></tr><tr><td><p>384</p></td><td><p>096412/2017</p></td><td><p>MUNICIPIO DE PAJEU DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>385</p></td><td><p>096166/2017</p></td><td><p>MUNICIPIO DE FARTURA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>386</p></td><td><p>096073/2017</p></td><td><p>MUNICIPIO DE GUARIBAS</p></td><td><p>PI</p></td></tr><tr><td><p>387</p></td><td><p>095830/2017</p></td><td><p>MUNICIPIO DE PATOS DO PIAUI</p></td><td><p>PI</p></td></tr></table>
+| 202 | 096312/2017 | Itinga do Maranhão | MA |
+| --- | --- | --- | --- |
+| 203 | 096367/2017 | MUNICIPIO DE INDAIABIRA | MG |
+| 204 | 096304/2017 | MUNICIPIO DE ITACARAMBI | MG |
+| 205 | 096146/2017 | MUNICIPIO DE PLANURA | MG |
+| 206 | 096127/2017 | MUNICIPIO DE MONTES CLAROS | MG |
+| 207 | 096037/2017 | MUNICIPIO DE SAO JOAO BATISTA DO GLORIA | MG |
+| 208 | 095974/2017 | MUNICIPIO DE LAGOA FORMOSA | MG |
+| 209 | 095929/2017 | MUNICIPIO DE CORONEL FABRICIANO | MG |
+| 210 | 095543/2017 | MUNICIPIO DE CUPARAQUE | MG |
+| 211 | 095043/2017 | MUNICIPIO DE SETUBINHA | MG |
+| 212 | 091477/2017 | MUNICIPIO DE JOANESIA | MG |
+| 213 | 096561/2017 | MUNICIPIO DE CAMPO FLORIDO | MG |
+| 214 | 096518/2017 | MUNICIPIO DE GUARACIABA | MG |
+| 215 | 096511/2017 | MUNICIPIO DE SAO PEDRO DOS FERROS | MG |
+| 216 | 096509/2017 | MUNICIPIO DE ORATORIOS | MG |
+| 217 | 096505/2017 | MUNICIPIO DE OURO BRANCO | MG |
+| 218 | 096486/2017 | MUNICIPIO DE NOVO ORIENTE DE MINAS | MG |
+| 219 | 096335/2017 | MUNICIPIO DE DOM SILVERIO | MG |
+| 220 | 096278/2017 | FUNDO MUNICIPAL DE SAUDE DE SAO PEDRO DOS FERROS | MG |
+| 221 | 096243/2017 | MUNICIPIO DE VAZANTE | MG |
+| 222 | 096238/2017 | MUNICIPIO DE CARAI | MG |
+| 223 | 096228/2017 | MUNICIPIO DE PIRAJUBA | MG |
+| 224 | 096196/2017 | MUNICIPIO DE PASSOS | MG |
+| 225 | 096114/2017 | MUNICIPIO DE NOVA PONTE | MG |
+| 226 | 096020/2017 | MUNICIPIO DE CATAS ALTAS | MG |
+| 227 | 096014/2017 | MUNICIPIO DE PASSA TEMPO | MG |
+| 228 | 096000/2017 | MUNICIPIO DE CONCEICAO DA APARECIDA | MG |
+| 229 | 095991/2017 | MUNICIPIO DE SANTA CRUZ DO ESCALVADO | MG |
+| 230 | 095969/2017 | MUNICIPIO DE CAXAMBU | MG |
+| 231 | 095963/2017 | MUNICIPIO DE BURITIS | MG |
+| 232 | 095926/2017 | MUNICIPIO DE SANTA BARBARA DO MONTE VERDE | MG |
+| 233 | 095717/2017 | MUNICIPIO DE CRUZEIRO DA FORTALEZA | MG |
+| 234 | 095681/2017 | MUNICIPIO DE ARINOS | MG |
+| 235 | 095678/2017 | CAPITAO ENEAS PREFEITURA | MG |
+| 236 | 095640/2017 | MUNICIPIO DE TOMBOS | MG |
+| 237 | 095615/2017 | MUNICIPIO DE PEDRA DOURADA | MG |
+| 238 | 095576/2017 | PREFEITURA MUNICIPAL DE EUGENOPPOLIS | MG |
+| 239 | 095549/2017 | MUNICIPIO DE FUNILANDIA | MG |
+| 240 | 095547/2017 | MUNICIPIO DE BAEPENDI | MG |
+| 241 | 095355/2017 | MUNICIPIO DE DIOGO DE VASCONCELOS | MG |
+| 242 | 095337/2017 | MUNICIPIO DE SENHORA DE OLIVEIRA | MG |
+| 243 | 095275/2017 | MUNICIPIO DE ARAPONGA | MG |
+| 244 | 095207/2017 | MUNICIPIO DE SANTO ANTONIO DO GRAMA | MG |
+| 245 | 095128/2017 | MUNICIPIO DE ACAIACA | MG |
+| 246 | 095124/2017 | MUNICIPIO DE LASSANCE | MG |
+| 247 | 095110/2017 | MUNICIPIO DE MANGA | MG |
+| 248 | 095083/2017 | MUNICIPIO DE ABRE CAMPO | MG |
+| 249 | 094976/2017 | MUNICIPIO DE CAMBUI | MG |
+| 250 | 094841/2017 | MUNICIPIO DE CARMO DO RIO CLARO | MG |
+| 251 | 094594/2017 | MUNICIPIO DE ITABIRITO | MG |
+| 252 | 094580/2017 | MUNICIPIO DE RESPLENDOR | MG |
+| 253 | 094383/2017 | UBAI PREFEITURA | MG |
+| 254 | 094372/2017 | MUNICIPIO DE TOCANTINS | MG |
+| 255 | 094016/2017 | SOLEDADE DE MINAS PREFEITURA | MG |
+| 256 | 093917/2017 | MUNICIPIO DE ITUETA | MG |
+| 257 | 093414/2017 | MUNICIPIO DE PADRE CARVALHO | MG |
+| 258 | 093316/2017 | MIRAVANIA PREFEITURA MUNICIPAL | MG |
+| 259 | 093118/2017 | MUNICIPIO DE SANTOS DUMONT | MG |
+| 260 | 092993/2017 | MUNICIPIO DE RUBELITA | MG |
+| 261 | 092161/2017 | CAJURI PREFEITURA | MG |
+| 262 | 091776/2017 | MUNICIPIO DE PIUMHI | MG |
+| 263 | 091501/2017 | MUNICIPIO DE ALEM PARAIBA | MG |
+| 264 | 091064/2017 | MUNICIPIO DE PIRACEMA | MG |
+| 265 | 093584/2017 | Queimados | MG |
+| 266 | 096320/2017 | MUNICIPIO DE ITAPORA | MS |
+| 267 | 092997/2017 | MUNICIPIO DE DOURADINA | MS |
+| 268 | 091410/2017 | MUNICIPIO DE SETE QUEDAS | MS |
+| 269 | 096474/2017 | MUNICIPIO DE RIBAS DO RIO PARDO | MS |
+| 270 | 096207/2017 | MUNICIPIO DE ANASTACIO | MS |
+| 271 | 095665/2017 | MUNICIPIO DE FATIMA DO SUL | MS |
+| 272 | 095457/2017 | MUNICIPIO DE APARECIDA DO TABOADO | MS |
+| 273 | 094772/2017 | MUNICIPIO DE AQUIDAUANA | MS |
+| 274 | 094109/2017 | MUNICIPIO DE NIOAQUE | MS |
+| 275 | 093237/2017 | MUNICIPIO DE CORONEL SAPUCAIA | MS |
+| 276 | 092759/2017 | MUNICIPIO DE ROCHEDO | MS |
+| 277 | 092756/2017 | MUNICIPIO DE CAMAPUA | MS |
+| 278 | 092755/2017 | MUNICIPIO DE RIO NEGRO | MS |
+| 279 | 092751/2017 | MUNICIPIO DE BELA VISTA | MS |
+| 280 | 091541/2017 | MUNICIPIO DE COSTA RICA | MS |
+| 281 | 091294/2017 | MUNICIPIO DE BATAYPORA | MS |
+| 282 | 095938/2017 | MUNICIPIO DE CLAUDIA | MT |
+| 283 | 096287/2017 | MUNICIPIO DE BRASNORTE | MT |
+| 284 | 096182/2017 | MUNICIPIO DE PRIMAVERA DO LESTE | MT |
+| 285 | 094350/2017 | MUNICIPIO DE RIBEIRAOZINHO | MT |
+| 286 | 093953/2017 | MUNICIPIO DE BELEM | PA |
+| 287 | 096383/2017 | MUNICIPIO DE SOURE | PA |
+| 288 | 095340/2017 | MUNICIPIO DE IGARAPE-MIRI | PA |
+| 289 | 096607/2017 | MUNICIPIO DE SAO FRANCISCO DO PARA | PA |
+| 290 | 096544/2017 | MUNICIPIO DE AUGUSTO CORREA | PA |
+| 291 | 096487/2017 | MUNICIPIO DE OURILANDIA DO NORTE | PA |
+| 292 | 096397/2017 | MUNICIPIO DE CAPITAO POCO | PA |
+| 293 | 096218/2017 | MUNICIPIO DE ELDORADO DOS CARAJAS | PA |
+| 294 | 096161/2017 | MUNICIPIO DE JACAREACANGA | PA |
+| 295 | 095808/2017 | MUNICIPIO DE NOVA TIMBOTEUA | PA |
+| 296 | 095751/2017 | MUNICIPIO DE JURUTI | PA |
+| 297 | 095688/2017 | MUNICIPIO DE NOVO REPARTIMENTO | PA |
+| 298 | 094778/2017 | MUNICIPIO DE ITAITUBA | PA |
+| 299 | 094736/2017 | MUNICIPIO DE MARAPANIM | PA |
+| 300 | 094686/2017 | MUNICIPIO DE CAPANEMA | PA |
+| 301 | 094316/2017 | MUNICIPIO DE MEDICILANDIA | PA |
+| 302 | 093996/2017 | MUNICIPIO DE URUARA | PA |
+| 303 | 093956/2017 | MUNICIPIO DE PRIMAVERA | PA |
+| 304 | 093352/2017 | MUNICIPIO DE CHAVES | PA |
+| 305 | 093128/2017 | MUNICIPIO DE SAO JOAO DE PIRABAS | PA |
+| 306 | 093127/2017 | MUNICIPIO DE QUATIPURU | PA |
+| 307 | 093074/2017 | MUNICIPIO DE VISEU | PA |
+| 308 | 093039/2017 | MUNICIPIO DE DOM ELISEU | PA |
+| 309 | 093038/2017 | MUNICIPIO DE FARO | PA |
+| 310 | 093037/2017 | MUNICIPIO DE SANTA LUZIA DO PARA | PA |
+| 311 | 093036/2017 | MUNICIPIO DEMAGALHAES BARATA | PA |
+| 312 | 092575/2017 | MUNICIPIO DE CACHOEIRA DO PIRIA | PA |
+| 313 | 093127/2017 | MUNICIPIO DEQUATIPURO | PA |
+| 314 | 096360/2017 | MUNICIPIO DE CAJAZEIRAS | PB |
+| 315 | 096354/2017 | MUNICIPIO DE CUITE DE MAMANGUAPE | PB |
+| 316 | 096282/2017 | MUNICIPIO DE SAO JOSE DO BREJO DO CRUZ | PB |
+| 317 | 096252/2017 | MUNICIPIO DE VISTA SERRANA | PB |
+| 318 | 096241/2017 | MUNICIPIO DE SERRARIA | PB |
+| 319 | 096231/2017 | MUNICIPIO DE SAO JOAO DO RIO DO PEIXE | PB |
+| 320 | 096227/2017 | MUNICIPIO DE SERRA GRANDE | PB |
+| 321 | 096185/2017 | MUNICIPIO DE NATUBA | PB |
+| 322 | 096164/2017 | MUNICIPIO DE SANTANA DOS GARROTES | PB |
+| 323 | 096115/2017 | MUNICIPIO DE QUIXABA | PB |
+| 324 | 096093/2017 | POCO DE JOSE DE MOURA - PREFEITURA MUNICIPAL | PB |
+| 325 | 096056/2017 | MUNICIPIO DE PEDRA BRANCA | PB |
+| 326 | 095881/2017 | MUNICIPIO DE MAMANGUAPE | PB |
+| 327 | 095820/2017 | MUNICIPIO DE FAGUNDES | PB |
+| 328 | 095803/2017 | MUNICIPIO DE NOVA OLINDA | PB |
+| 329 | 095759/2017 | MUNICIPIO DE MATUREIA | PB |
+| 330 | 095580/2017 | MUNICIPIO DE JURU | PB |
+| 331 | 095560/2017 | MUNICIPIO DE IMACULADA | PB |
+| 332 | 095384/2017 | MUNICIPIO DE ALCANTIL | PB |
+| 333 | 095374/2017 | MUNICIPIO DE ALAGOINHA | PB |
+| 334 | 095342/2017 | MUNICIPIO DE DIAMANTE | PB |
+| 335 | 095290/2017 | CONGO PREFEITURA | PB |
+| 336 | 095281/2017 | MUNICIPIO DE CATOLE DO ROCHA | PB |
+| 337 | 095214/2017 | MUNICIPIO DE CACIMBA DE AREIA | PB |
+| 338 | 095181/2017 | MUNICIPIO DE BOM SUCESSO | PB |
+| 339 | 094995/2017 | MUNICIPIO DE SAO JOSE DO SABUGI | PB |
+| 340 | 094968/2017 | MUNICIPIO DE AGUIAR | PB |
+| 341 | 093561/2017 | MUNICIPIO DE CUITEGI | PB |
+| 342 | 092526/2017 | PIRPIRITUBA PREFEITURA | PB |
+| 343 | 096349/2017 | MUNICIPIO DE BELEM | PB |
+| 344 | 096334/2017 | MUNICIPIO DE PATOS | PB |
+| 345 | 096248/2017 | MUNICIPIO DE TRIUNFO | PB |
+| 346 | 096077/2017 | MUNICIPIO DE PIANCO | PB |
+| 347 | 095594/2017 | MUNICIPIO DE LAGOA | PB |
+| 348 | 095417/2017 | MUNICIPIO DE AGUA BRANCA | PB |
+| 349 | 095378/2017 | MUNICIPIO DE CARAUBAS | PB |
+| 350 | 094417/2017 | MUNICIPIO DE CABROBO | PE |
+| 351 | 094262/2017 | MUNICIPIO DE EXU | PE |
+| 352 | 093942/2017 | MUNICIPIO DE MACHADOS | PE |
+| 353 | 093078/2017 | MUNICIPIO DE OLINDA | PE |
+| 354 | 096605/2017 | MUNICIPIO DE BREJAO | PE |
+| 355 | 096583/2017 | MUNICIPIO DE ITAIBA | PE |
+| 356 | 096572/2017 | MUNICIPIO DE JUCATI | PE |
+| 357 | 096554/2017 | MUNICIPIO DE TACAIMBO | PE |
+| 358 | 096496/2017 | MUNICIPIO DE PESQUEIRA | PE |
+| 359 | 096485/2017 | MUNICIPIO DE ALAGOINHA | PE |
+| 360 | 096401/2017 | MUNICIPIO DE SANTA CRUZ | PE |
+| 361 | 096362/2017 | MUNICIPIO DE GRANITO | PE |
+| 362 | 096310/2017 | MUNICIPIO DE IBIRAJUBA | PE |
+| 363 | 096299/2017 | MUNICIPIO DE FERREIROS | PE |
+| 364 | 096269/2017 | MUNICIPIO DE GLORIA DO GOITA | PE |
+| 365 | 096237/2017 | MUNICIPIO DE BARREIROS | PE |
+| 366 | 096151/2017 | MUNICIPIO DE NAZARE DA MATA | PE |
+| 367 | 095734/2017 | MUNICIPIO DE SANTA CRUZ DA BAIXA VERDE | PE |
+| 368 | 095530/2017 | MUNICIPIO DE ITAPISSUMA | PE |
+| 369 | 095341/2017 | MUNICIPIO DE BREJINHO | PE |
+| 370 | 095272/2017 | MUNICIPIO DE SAO BENTO DO UNA | PE |
+| 371 | 094960/2017 | MUNICIPIO DE PALMARES | PE |
+| 372 | 094790/2017 | MUNICIPIO DE TRIUNFO | PE |
+| 373 | 094553/2017 | MUNICIPIO DE CAMARAGIBE | PE |
+| 374 | 093524/2017 | MUNICIPIO DE SALGADINHO | PE |
+| 375 | 092663/2017 | MUNICIPIO DE VENTUROSA | PE |
+| 376 | 096232/2017 | MUNICIPIO DE BURITI DOS LOPES | PI |
+| 377 | 096147/2017 | MUNICIPIO DE JUAZEIRO DO PIAUI | PI |
+| 378 | 095620/2017 | MUNICIPIO DE BARRA DO ALCANTARA | PI |
+| 379 | 095268/2017 | MUNICIPIO DE VARZEA BRANCA | PI |
+| 380 | 095187/2017 | MUNICIPIO DE NOSSA SENHORA DOS REMEDIOS | PI |
+| 381 | 095126/2017 | MUNICIPIO DE PORTO | PI |
+| 382 | 095065/2017 | MUNICIPIO DE SAO JOAO DA FRONTEIRA | PI |
+| 383 | 093270/2017 | MUNICIPIO DE ALTO LONGA | PI |
+| 384 | 096412/2017 | MUNICIPIO DE PAJEU DO PIAUI | PI |
+| 385 | 096166/2017 | MUNICIPIO DE FARTURA DO PIAUI | PI |
+| 386 | 096073/2017 | MUNICIPIO DE GUARIBAS | PI |
+| 387 | 095830/2017 | MUNICIPIO DE PATOS DO PIAUI | PI |
 
-<table><tr><td><p>388</p></td><td><p>094797/2017</p></td><td><p>MUNICIPIO DE SEBASTIAO BARROS</p></td><td><p>PI</p></td></tr><tr><td><p>389</p></td><td><p>094795/2017</p></td><td><p>MUNICIPIO DE CURRAIS</p></td><td><p>PI</p></td></tr><tr><td><p>390</p></td><td><p>094793/2017</p></td><td><p>MUNICIPIO DE LUIZ CORREIA</p></td><td><p>PI</p></td></tr><tr><td><p>391</p></td><td><p>094777/2017</p></td><td><p>MUNICIPIO DE GILBUES PI </p></td><td><p>PI</p></td></tr><tr><td><p>392</p></td><td><p>094768/2017</p></td><td><p>MUNICIPIO DE NAZARIA</p></td><td><p>PI</p></td></tr><tr><td><p>393</p></td><td><p>094763/2017</p></td><td><p>MUNICIPIO DE CARAUBAS DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>394</p></td><td><p>094757/2017</p></td><td><p>MUNICIPIO DE CRISTINO CASTRO</p></td><td><p>PI</p></td></tr><tr><td><p>395</p></td><td><p>094747/2017</p></td><td><p>MUNICIPIO DE PALMEIRA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p>396</p></td><td><p>094726/2017</p></td><td><p>MUNICIPIO DE COLONIA DO GURGUEIA</p></td><td><p>PI</p></td></tr><tr><td><p>397</p></td><td><p>094706/2017</p></td><td><p>MUNICIPIO DE REDENCAO DO GURGUEIA</p></td><td><p>PI</p></td></tr><tr><td><p>398</p></td><td><p>094473/2017</p></td><td><p>MUNICIPIO DE URUCUI</p></td><td><p>PI</p></td></tr><tr><td><p>399</p></td><td><p>094366/2017</p></td><td><p>MUNICIPIO DE FLORIANO</p></td><td><p>PI</p></td></tr><tr><td><p>400</p></td><td><p>093033/2017</p></td><td><p>MUNICIPIO DE BARRAS</p></td><td><p>PI</p></td></tr><tr><td><p>401</p></td><td><p>094573/2017</p></td><td><p>MUNICIPIO DE AMPERE</p></td><td><p>PR</p></td></tr><tr><td><p>402</p></td><td><p>094499/2017</p></td><td><p>MUNICIPIO DE PRUDENTOPOLIS</p></td><td><p>PR</p></td></tr><tr><td><p>403</p></td><td><p>093891/2017</p></td><td><p>MUNICIPIO DE PALMAS</p></td><td><p>PR</p></td></tr><tr><td><p>404</p></td><td><p>095753/2017</p></td><td><p>MUNICIPIO DE CAMPO MAGRO</p></td><td><p>PR</p></td></tr><tr><td><p>405</p></td><td><p>096535/2017</p></td><td><p>MUNICIPIO DE ITAUNA DO SUL</p></td><td><p>PR</p></td></tr><tr><td><p>406</p></td><td><p>096471/2017</p></td><td><p>MUNICIPIO DE BRAGANEY</p></td><td><p>PR</p></td></tr><tr><td><p>407</p></td><td><p>096341/2017</p></td><td><p>MUNICIPIO DE CENTENARIO DO SUL</p></td><td><p>PR</p></td></tr><tr><td><p>408</p></td><td><p>096338/2017</p></td><td><p>MUNICIPIO DE CATANDUVAS</p></td><td><p>PR</p></td></tr><tr><td><p>409</p></td><td><p>096295/2017</p></td><td><p>MUNICIPIO DE TAMARANA</p></td><td><p>PR</p></td></tr><tr><td><p>410</p></td><td><p>096272/2017</p></td><td><p>MUNICIPIO DE SERTANEJA</p></td><td><p>PR</p></td></tr><tr><td><p>411</p></td><td><p>095702/2017</p></td><td><p>MUNICIPIO DE GOIOERE</p></td><td><p>PR</p></td></tr><tr><td><p>412</p></td><td><p>095697/2017</p></td><td><p>MUNICIPIO DE MARILENA</p></td><td><p>PR</p></td></tr><tr><td><p>413</p></td><td><p>095642/2017</p></td><td><p>MUNICIPIO DE PEABIRU </p></td><td><p>PR</p></td></tr><tr><td><p>414</p></td><td><p>095114/2017</p></td><td><p>MUNICIPIO DE KALORE</p></td><td><p>PR</p></td></tr><tr><td><p>415</p></td><td><p>094949/2017</p></td><td><p>MUNICIPIO DE URAI</p></td><td><p>PR</p></td></tr><tr><td><p>416</p></td><td><p>094520/2017</p></td><td><p>MUNICIPIO DE ABATIA</p></td><td><p>PR</p></td></tr><tr><td><p>417</p></td><td><p>093899/2017</p></td><td><p>MUNICIPIO DE CAFELANDIA</p></td><td><p>PR</p></td></tr><tr><td><p>418</p></td><td><p>092808/2017</p></td><td><p>MUNICIPIO DE SANTA MARIA DO OESTE</p></td><td><p>PR</p></td></tr><tr><td><p>419</p></td><td><p>092800/2017</p></td><td><p>MUNICIPIO DE ITAGUAJE</p></td><td><p>PR</p></td></tr><tr><td><p>420</p></td><td><p>092744/2017</p></td><td><p>MUNICIPIO DE PITANGA</p></td><td><p>PR</p></td></tr><tr><td><p>421</p></td><td><p>092715/2017</p></td><td><p>MUNICIPIO DE SANTA FE</p></td><td><p>PR</p></td></tr><tr><td><p>422</p></td><td><p>091814/2017</p></td><td><p>MUNICIPIO DE SANTA CRUZ DO MONTE CASTELO</p></td><td><p>PR</p></td></tr><tr><td><p>423</p></td><td><p>091315/2017</p></td><td><p>MUNICIPIO DE COLORADO</p></td><td><p>PR</p></td></tr><tr><td><p>424</p></td><td><p>095423/2017</p></td><td><p>MUNICIPIO DE SAQUAREMA</p></td><td><p>RJ</p></td></tr><tr><td><p>425</p></td><td><p>096440/2017</p></td><td><p>MUNICIPIO DE CARDOSO MOREIRA</p></td><td><p>RJ</p></td></tr><tr><td><p>426</p></td><td><p>096330/2017</p></td><td><p>MUNICIPIO DE ENGENHEIRO PAULO DE FRONTIN</p></td><td><p>RJ</p></td></tr><tr><td><p>427</p></td><td><p>096317/2017</p></td><td><p>MUNICIPIO DE SAO GONCALO</p></td><td><p>RJ</p></td></tr><tr><td><p>428</p></td><td><p>096244/2017</p></td><td><p>MUNICIPIO DE PARAIBA DO SUL </p></td><td><p>RJ</p></td></tr><tr><td><p>429</p></td><td><p>096187/2017</p></td><td><p>MUNICIPIO DE CACHOEIRAS DE MACACU</p></td><td><p>RJ</p></td></tr><tr><td><p>430</p></td><td><p>096060/2017</p></td><td><p>MUNICIPIO DE RESENDE</p></td><td><p>RJ</p></td></tr><tr><td><p>431</p></td><td><p>095761/2017</p></td><td><p>MUNICIPIO DE APERIBE</p></td><td><p>RJ</p></td></tr><tr><td><p>432</p></td><td><p>095713/2017</p></td><td><p>MUNICIPIO DE LAJE DO MURIAE</p></td><td><p>RJ</p></td></tr><tr><td><p>433</p></td><td><p>095330/2017</p></td><td><p>MUNICIPIO DE COMENDADOR LEVY GASPARIAN</p></td><td><p>RJ</p></td></tr><tr><td><p>434</p></td><td><p>095293/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DE UBA</p></td><td><p>RJ</p></td></tr><tr><td><p>435</p></td><td><p>095098/2017</p></td><td><p>MUNICIPIO DE CONCEICAO DE MACABU</p></td><td><p>RJ</p></td></tr><tr><td><p>436</p></td><td><p>095084/2017</p></td><td><p>MUNICIPIO DE PATY DO ALFERES</p></td><td><p>RJ</p></td></tr><tr><td><p>437</p></td><td><p>094983/2017</p></td><td><p>MUNICIPIO DE TRAJANO DE MORAES</p></td><td><p>RJ</p></td></tr><tr><td><p>438</p></td><td><p>094888/2017</p></td><td><p>MUNICIPIO DE RIO DAS FLORES</p></td><td><p>RJ</p></td></tr><tr><td><p>439</p></td><td><p>094544/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO VALE DO RIO PRETO</p></td><td><p>RJ</p></td></tr><tr><td><p>440</p></td><td><p>093584/2017</p></td><td><p>MUNICIPIO DE QUEIMADOS</p></td><td><p>RJ</p></td></tr><tr><td><p>441</p></td><td><p>092703/2017</p></td><td><p> MUNICIPIO DE RAFAEL GODEIRO</p></td><td><p>RN</p></td></tr><tr><td><p>442</p></td><td><p>092702/2017</p></td><td><p>MUNICIPIO DE SANTA MARIA</p></td><td><p>RN</p></td></tr><tr><td><p>443</p></td><td><p>092698/2017</p></td><td><p>MUNICIPIO DE TANGARA</p></td><td><p>RN</p></td></tr><tr><td><p>444</p></td><td><p>092682/2017</p></td><td><p>MUNICIPIO DE SENADOR ELOI DE SOUZA</p></td><td><p>RN</p></td></tr><tr><td><p>445</p></td><td><p>092681/2017</p></td><td><p>MUNICIPIO DE SAO TOME</p></td><td><p>RN</p></td></tr><tr><td><p>446</p></td><td><p>092680/2017</p></td><td><p>MUNICIPIO DE SAO JOAO DO SABUGI</p></td><td><p>RN</p></td></tr><tr><td><p>447</p></td><td><p>092679/2017</p></td><td><p>MUNICIPIO DE SAO JOSE DO SERIDO</p></td><td><p>RN</p></td></tr><tr><td><p>448</p></td><td><p>092678/2017</p></td><td><p>MUNICIPIO DE SAO BENTO DO TRAIRI</p></td><td><p>RN</p></td></tr><tr><td><p>449</p></td><td><p>092677/2017</p></td><td><p>MUNICIPIO DE OLHO D´AGUA DO BORGES</p></td><td><p>RN</p></td></tr><tr><td><p>450</p></td><td><p>092673/2017</p></td><td><p>MUNICIPIO DE LAJES PINTADAS</p></td><td><p>RN</p></td></tr><tr><td><p>451</p></td><td><p>092660/2017</p></td><td><p>MUNICIPIO DE IPUEIRA </p></td><td><p>RN</p></td></tr><tr><td><p>452</p></td><td><p>092659/2017</p></td><td><p>MUNICIPIO DE GALINHOS</p></td><td><p>RN</p></td></tr><tr><td><p>453</p></td><td><p>092653/2017</p></td><td><p>MUNICIPIO DE CURRAIS NOVOS</p></td><td><p>RN</p></td></tr><tr><td><p>454</p></td><td><p>092646/2017</p></td><td><p>MUNICIPIO DE CAMPO REDONDO</p></td><td><p>RN</p></td></tr><tr><td><p>455</p></td><td><p>092643/2017</p></td><td><p>MUNICIPIO DE CAICO</p></td><td><p>RN</p></td></tr><tr><td><p>456</p></td><td><p>092635/2017</p></td><td><p>MUNICIPIO DE BARCELONA</p></td><td><p>RN</p></td></tr><tr><td><p>457</p></td><td><p>091826/2017</p></td><td><p>MUNICIPIO DE AREIA BRANCA</p></td><td><p>RN</p></td></tr><tr><td><p>458</p></td><td><p>090240/2017</p></td><td><p>MUNICIPIO DE LAGOA NOVA</p></td><td><p>RN</p></td></tr><tr><td><p>459</p></td><td><p>096546/2017</p></td><td><p>MUNICIPIO DE MAXARANGUAPE</p></td><td><p>RN</p></td></tr><tr><td><p>460</p></td><td><p>096517/2017</p></td><td><p>MUNICIPIO DE PEDRO AVELINO</p></td><td><p>RN</p></td></tr><tr><td><p>461</p></td><td><p>096481/2017</p></td><td><p>MUNICIPIO DE CARNAUBAIS</p></td><td><p>RN</p></td></tr><tr><td><p>462</p></td><td><p>096461/2017</p></td><td><p>MUNICIPIO DE CANGUARETAMA</p></td><td><p>RN</p></td></tr><tr><td><p>463</p></td><td><p>096453/2017</p></td><td><p>MUNICIPIO DE SAO PAULO DO POTENGI</p></td><td><p>RN</p></td></tr><tr><td><p>464</p></td><td><p>096450/2017</p></td><td><p>MUNICIPIO DE ANGICOS</p></td><td><p>RN</p></td></tr><tr><td><p>465</p></td><td><p>096429/2017</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DO OESTE</p></td><td><p>RN</p></td></tr><tr><td><p>466</p></td><td><p>096427/2017</p></td><td><p>MUNICIPIO DE VERA CRUZ</p></td><td><p>RN</p></td></tr><tr><td><p>467</p></td><td><p>096422/2017</p></td><td><p>MUNICIPIO DE RODOLFO FERNANDES</p></td><td><p>RN</p></td></tr><tr><td><p>468</p></td><td><p>096406/2017</p></td><td><p>MUNICIPIO DE LAJES</p></td><td><p>RN</p></td></tr><tr><td><p>469</p></td><td><p>096283/2017</p></td><td><p>MUNICIPIO DE RUY BARBOSA</p></td><td><p>RN</p></td></tr><tr><td><p>470</p></td><td><p>096274/2017</p></td><td><p>MUNICIPIO DE NOVA CRUZ</p></td><td><p>RN</p></td></tr><tr><td><p>471</p></td><td><p>095989/2017</p></td><td><p>MUNICIPIO DE SENADOR GEORGINO AVELINO</p></td><td><p>RN</p></td></tr><tr><td><p>472</p></td><td><p>095768/2017</p></td><td><p>MUNICIPIO DE BAIA FORMOSA </p></td><td><p>RN</p></td></tr><tr><td><p>473</p></td><td><p>095444/2017</p></td><td><p>MUNICIPIO DE SAO FERNANDO</p></td><td><p>RN</p></td></tr><tr><td><p>474</p></td><td><p>095385/2017</p></td><td><p>MUNICIPIO DE JAPI</p></td><td><p>RN</p></td></tr><tr><td><p>475</p></td><td><p>094996/2017</p></td><td><p>MUNICIPIO DE BENTO FERNANDES</p></td><td><p>RN</p></td></tr><tr><td><p>476</p></td><td><p>094982/2017</p></td><td><p>MUNICIPIO DE CERRO-CORA</p></td><td><p>RN</p></td></tr><tr><td><p>477</p></td><td><p>094786/2017</p></td><td><p>MUNICIPIO DE TENENTE ANANIAS</p></td><td><p>RN</p></td></tr><tr><td><p>478</p></td><td><p>094785/2017</p></td><td><p>MUNICIPIO DE JARDIM DO SERIDO</p></td><td><p>RN</p></td></tr><tr><td><p>479</p></td><td><p>094649/2017</p></td><td><p>MUNICIPIO DE FERNANDO PEDROZA</p></td><td><p>RN</p></td></tr><tr><td><p>480</p></td><td><p>094592/2017</p></td><td><p>MUNICIPIO DE MARCELINO VIEIRA</p></td><td><p>RN</p></td></tr><tr><td><p>481</p></td><td><p>094351/2017</p></td><td><p>MUNICIPIO DE CORONEL JOAO PESSOA</p></td><td><p>RN</p></td></tr><tr><td><p>482</p></td><td><p>093633/2017</p></td><td><p>MUNICIPIO DE LUIS GOMES</p></td><td><p>RN</p></td></tr><tr><td><p>483</p></td><td><p>093536/2017</p></td><td><p>MUNICIPIO DE IPANGUACU</p></td><td><p>RN</p></td></tr><tr><td><p>484</p></td><td><p>093306/2017</p></td><td><p>MUNICIPIO DE VENHA-VER</p></td><td><p>RN</p></td></tr><tr><td><p>485</p></td><td><p>092699/2017</p></td><td><p>MUNICIPIO DE TOUROS</p></td><td><p>RN</p></td></tr><tr><td><p>486</p></td><td><p>092670/2017</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE JOAO CAMARA </p></td><td><p>RN</p></td></tr><tr><td><p>487</p></td><td><p>092661/2017</p></td><td><p>MUNICIPIO DE JARDIM DE ANGICOS</p></td><td><p>RN</p></td></tr><tr><td><p>488</p></td><td><p>092615/2017</p></td><td><p>MUNICIPIO DE FELIPE GUERRA</p></td><td><p>RN</p></td></tr><tr><td><p>489</p></td><td><p>091974/2017</p></td><td><p>MUNICIPIO DE SERRA CAIADA</p></td><td><p>RN</p></td></tr><tr><td><p>490</p></td><td><p>091666/2017</p></td><td><p>MUNICIPIO DE ACARI</p></td><td><p>RN</p></td></tr><tr><td><p>491</p></td><td><p>094351/2017</p></td><td><p>MUNICIPIO DE Coronel João Pessoa </p></td><td><p>RN</p></td></tr><tr><td><p>492</p></td><td><p>096274/2017</p></td><td><p>MUNICIPIO DE Nova Cruz </p></td><td><p>RN </p></td></tr><tr><td><p>493</p></td><td><p>095023/2017</p></td><td><p>MUNICIPIO DE VILHENA</p></td><td><p>RO</p></td></tr><tr><td><p>494</p></td><td><p>096417/2017</p></td><td><p>MUNICIPIO DE ESPIGAO D´OESTE</p></td><td><p>RO</p></td></tr><tr><td><p>495</p></td><td><p>096313/2017</p></td><td><p>MUNICIPIO DE CABIXI</p></td><td><p>RO</p></td></tr><tr><td><p>496</p></td><td><p>096145/2017</p></td><td><p>MUNICIPIO DE PORTO VELHO</p></td><td><p>RO</p></td></tr><tr><td><p>497</p></td><td><p>095903/2017</p></td><td><p>MUNICIPIO DE CHUPINGUAIA</p></td><td><p>RO</p></td></tr><tr><td><p>498</p></td><td><p>095773/2017</p></td><td><p>MUNICIPIO DE GOVERNADOR JORGE TEIXEIRA</p></td><td><p>RO</p></td></tr><tr><td><p>499</p></td><td><p>095770/2017</p></td><td><p>MUNICIPIO DE PIMENTA BUENO</p></td><td><p>RO</p></td></tr><tr><td><p>500</p></td><td><p>095738/2017</p></td><td><p>MUNICIPIO DE JI-PARANA</p></td><td><p>RO</p></td></tr><tr><td><p>501</p></td><td><p>095651/2017</p></td><td><p>MUNICIPIO DE CEREJEIRAS</p></td><td><p>RO</p></td></tr><tr><td><p>502</p></td><td><p>095421/2017</p></td><td><p>MUNICIPIO DE SAO MIGUEL DO GUAPORE</p></td><td><p>RO</p></td></tr><tr><td><p>503</p></td><td><p>095397/2017</p></td><td><p>MUNICIPIO DE COSTA MARQUES</p></td><td><p>RO</p></td></tr><tr><td><p>504</p></td><td><p>095042/2017</p></td><td><p>MUNICIPIO DE PRESIDENTE MEDICI</p></td><td><p>RO</p></td></tr><tr><td><p>505</p></td><td><p>094732/2017</p></td><td><p>MUNICIPIO DE SAO FELIPE D´OESTE</p></td><td><p>RO</p></td></tr><tr><td><p>506</p></td><td><p>094474/2017</p></td><td><p>MUNICIPIO DE ARIQUEMES</p></td><td><p>RO</p></td></tr><tr><td><p>507</p></td><td><p>094453/2017</p></td><td><p>MUNICIPIO DE JARU</p></td><td><p>RO</p></td></tr><tr><td><p>508</p></td><td><p>094386/2017</p></td><td><p>MUNICIPIO DE NOVA UNIAO</p></td><td><p>RO</p></td></tr><tr><td><p>509</p></td><td><p>092946/2017</p></td><td><p>MUNICIPIO DE SAO FRANCISCO DO GUAPORE</p></td><td><p>RO</p></td></tr><tr><td><p>510</p></td><td><p>096399/2017</p></td><td><p>ESTADO DE RORAIMA</p></td><td><p>RR</p></td></tr><tr><td><p>511</p></td><td><p>095919/2017</p></td><td><p>MUNICIPIO DE CANTA</p></td><td><p>RR</p></td></tr><tr><td><p>512</p></td><td><p>096447/2017</p></td><td><p>MUNICIPIO DE CARACARAI</p></td><td><p>RR</p></td></tr><tr><td><p>513</p></td><td><p>096492/2017</p></td><td><p>MUNICIPIO DE AUREA</p></td><td><p>RS</p></td></tr><tr><td><p>514</p></td><td><p>096058/2017</p></td><td><p>MUNICIPIO DE CAMARGO</p></td><td><p>RS</p></td></tr><tr><td><p>515</p></td><td><p>096054/2017</p></td><td><p>MUNICIPIO DE PALMITINHO</p></td><td><p>RS</p></td></tr><tr><td><p>516</p></td><td><p>095140/2017</p></td><td><p>MUNICIPIO DE ILOPOLIS</p></td><td><p>RS</p></td></tr><tr><td><p>517</p></td><td><p>094094/2017</p></td><td><p>MUNICIPIO DE IJUI</p></td><td><p>RS</p></td></tr><tr><td><p>518</p></td><td><p>093722/2017</p></td><td><p>MUNICIPIO DE MULITERNO</p></td><td><p>RS</p></td></tr><tr><td><p>519</p></td><td><p>093702/2017</p></td><td><p>MUNICIPIO DE CIRIACO</p></td><td><p>RS</p></td></tr><tr><td><p>520</p></td><td><p>096566/2017</p></td><td><p>MUNICIPIO DE VENANCIO AIRES</p></td><td><p>RS</p></td></tr><tr><td><p>521</p></td><td><p>096100/2017</p></td><td><p>MUNICIPIO DE CACHOEIRA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>522</p></td><td><p>096012/2017</p></td><td><p>MUNICIPIO DE FORTALEZA DOS VALOS</p></td><td><p>RS</p></td></tr><tr><td><p>523</p></td><td><p>095941/2017</p></td><td><p>MUNICIPIO DE BOA VISTA DO INCRA</p></td><td><p>RS</p></td></tr><tr><td><p>524</p></td><td><p>095934/2017</p></td><td><p>MUNICIPIO DE RIO PARDO</p></td><td><p>RS</p></td></tr><tr><td><p>525</p></td><td><p>095715/2017</p></td><td><p>MUNICIPIO DE VERANOPOLIS</p></td><td><p>RS</p></td></tr><tr><td><p>526</p></td><td><p>095588/2017</p></td><td><p>MUNICIPIO DE TAVARES</p></td><td><p>RS</p></td></tr><tr><td><p>527</p></td><td><p>095553/2017</p></td><td><p>MUNICIPIO DE VISTA ALEGRE DO PRATA</p></td><td><p>RS</p></td></tr><tr><td><p>528</p></td><td><p>095546/2017</p></td><td><p>MUNICIPIO DE VILA MARIA</p></td><td><p>RS</p></td></tr><tr><td><p>529</p></td><td><p>095536/2017</p></td><td><p>MUNICIPIO DE VILA LANGARO</p></td><td><p>RS</p></td></tr><tr><td><p>530</p></td><td><p>095533/2017</p></td><td><p>MUNICIPIO DE VANINI</p></td><td><p>RS</p></td></tr><tr><td><p>531</p></td><td><p>095409/2017</p></td><td><p>MUNICIPIO DE SAO DOMINGOS DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>532</p></td><td><p>095375/2017</p></td><td><p>MUNICIPIO DE PROTASIO ALVES</p></td><td><p>RS</p></td></tr><tr><td><p>533</p></td><td><p>095351/2017</p></td><td><p>MUNICIPIO DE NICOLAU VERGUEIRO</p></td><td><p>RS</p></td></tr><tr><td><p>534</p></td><td><p>095283/2017</p></td><td><p>MUNICIPIO DE CASEIROS</p></td><td><p>RS</p></td></tr><tr><td><p>535</p></td><td><p>095243/2017</p></td><td><p>MUNICIPIO DE LINDOLFO COLLOR</p></td><td><p>RS</p></td></tr><tr><td><p>536</p></td><td><p>095242/2017</p></td><td><p>MUNICIPIO DE ESTEIO</p></td><td><p>RS</p></td></tr><tr><td><p>537</p></td><td><p>095232/2017</p></td><td><p>MUNICIPIO DE ANDRE DA ROCHA</p></td><td><p>RS</p></td></tr><tr><td><p>538</p></td><td><p>095036/2017</p></td><td><p>SAO JOSE DO NORTE PREFEITURA</p></td><td><p>RS</p></td></tr><tr><td><p>539</p></td><td><p>094843/2017</p></td><td><p>MUNICIPIO DE IPIRANGA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>540</p></td><td><p>094820/2017</p></td><td><p>MUNICIPIO DE CARAA</p></td><td><p>RS</p></td></tr><tr><td><p>541</p></td><td><p>094643/2017</p></td><td><p>MUNICIPIO DE JOIA</p></td><td><p>RS</p></td></tr><tr><td><p>542</p></td><td><p>094625/2017</p></td><td><p>MUNICIPIO DE INDEPENDENCIA</p></td><td><p>RS</p></td></tr><tr><td><p>543</p></td><td><p>094530/2017</p></td><td><p>MUNICIPIO DE TRES COROAS</p></td><td><p>RS</p></td></tr><tr><td><p>544</p></td><td><p>094500/2017</p></td><td><p>MUNICIPIO DE MARIANO MORO</p></td><td><p>RS</p></td></tr><tr><td><p>545</p></td><td><p>094410/2017</p></td><td><p>MUNICIPIO DE TRIUNFO</p></td><td><p>RS</p></td></tr><tr><td><p>546</p></td><td><p>094313/2017</p></td><td><p>MUNICIPIO DE SEVERIANO DE ALMEIDA</p></td><td><p>RS</p></td></tr><tr><td><p>547</p></td><td><p>094051/2017</p></td><td><p>MUNICIPIO DE CERRO GRANDE</p></td><td><p>RS</p></td></tr><tr><td><p>548</p></td><td><p>094033/2017</p></td><td><p>DOM FELICIANO PREFEITURA</p></td><td><p>RS</p></td></tr><tr><td><p>549</p></td><td><p>093837/2017</p></td><td><p>MUNICIPIO DE FLORIANO PEIXOTO</p></td><td><p>RS</p></td></tr><tr><td><p>550</p></td><td><p>093818/2017</p></td><td><p>MUNICIPIO DE CAPAO DO CIPO</p></td><td><p>RS</p></td></tr><tr><td><p>551</p></td><td><p>093367/2017</p></td><td><p>MUNICIPIO DE GUARANI DAS MISSOES</p></td><td><p>RS</p></td></tr><tr><td><p>552</p></td><td><p>093259/2017</p></td><td><p>MUNICIPIO DE QUATRO IRMAOS</p></td><td><p>RS</p></td></tr><tr><td><p>553</p></td><td><p>093080/2017</p></td><td><p>MUNICIPIO DE NOVA BOA VISTA</p></td><td><p>RS</p></td></tr><tr><td><p>554</p></td><td><p>092226/2017</p></td><td><p>MUNICIPIO DE NOVA ESPERANCA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>555</p></td><td><p>092049/2017</p></td><td><p>MUNICIPIO DE BOSSOROCA</p></td><td><p>RS</p></td></tr><tr><td><p>556</p></td><td><p>091067/2017</p></td><td><p>MUNICIPIO DE NOVA PALMA</p></td><td><p>RS</p></td></tr><tr><td><p>557</p></td><td><p>091059/2017</p></td><td><p>MUNICIPIO DE SANTA BARBARA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p>558</p></td><td><p>090500/2017</p></td><td><p>MUNICIPIO DE PONTAO</p></td><td><p>RS</p></td></tr><tr><td><p>559</p></td><td><p>090461/2017</p></td><td><p>MUNICIPIO DE PONTAO 1</p></td><td><p>RS</p></td></tr><tr><td><p>560</p></td><td><p>090380/2017</p></td><td><p>MUNICIPIO DE FORMIGUEIRO</p></td><td><p>RS</p></td></tr><tr><td><p>561</p></td><td><p>096111/2017</p></td><td><p>MUNICIPIO DE CORONEL FREITAS</p></td><td><p>SC</p></td></tr><tr><td><p>562</p></td><td><p>096567/2017</p></td><td><p>MUNICIPIO DE IPUACU</p></td><td><p>SC</p></td></tr><tr><td><p>563</p></td><td><p>096374/2017</p></td><td><p>MUNICIPIO DE TIMBO</p></td><td><p>SC</p></td></tr><tr><td><p>564</p></td><td><p>096239/2017</p></td><td><p>FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL</p></td><td><p>SC</p></td></tr><tr><td><p>565</p></td><td><p>094916/2017</p></td><td><p>MUNICIPIO DE MELEIRO</p></td><td><p>SC</p></td></tr><tr><td><p>566</p></td><td><p>094666/2017</p></td><td><p>MUNICIPIO DE BOMBINHAS PREFEITURA</p></td><td><p>SC</p></td></tr><tr><td><p>567</p></td><td><p>093230/2017</p></td><td><p>MUNICIPIO DE CONCORDIA</p></td><td><p>SC</p></td></tr><tr><td><p>568</p></td><td><p>094554/2017</p></td><td><p>MUNICIPIO DE PIRASSUNUNGA</p></td><td><p>SP</p></td></tr><tr><td><p>569</p></td><td><p>094536/2017</p></td><td><p>MUNICIPIO DE SANTO ANTONIO DE POSSE</p></td><td><p>SP</p></td></tr><tr><td><p>570</p></td><td><p>094273/2017</p></td><td><p>MUNICIPIO DE TURIUBA</p></td><td><p>SP</p></td></tr><tr><td><p>571</p></td><td><p>094264/2017</p></td><td><p>MUNICIPIO DE LOURDES</p></td><td><p>SP</p></td></tr><tr><td><p>572</p></td><td><p>094208/2017</p></td><td><p>MUNICIPIO DE PLANALTO</p></td><td><p>SP</p></td></tr><tr><td><p>573</p></td><td><p>094196/2017</p></td><td><p>MUNICIPIO DE BALSAMO</p></td><td><p>SP</p></td></tr><tr><td><p>574</p></td><td><p>094173/2017</p></td><td><p>MUNICIPIO DE POLONI </p></td><td><p>SP</p></td></tr><tr><td><p>575</p></td><td><p>094161/2017</p></td><td><p>MUNICIPIO DE MACAUBAL</p></td><td><p>SP</p></td></tr><tr><td><p>576</p></td><td><p>094133/2017</p></td><td><p>MUNICIPIO DE ORINDIUVA</p></td><td><p>SP</p></td></tr><tr><td><p>577</p></td><td><p>094122/2017</p></td><td><p>MUNICIPIO DE GABRIEL MONTEIRO </p></td><td><p>SP</p></td></tr><tr><td><p>578</p></td><td><p>094092/2017</p></td><td><p>MUNICIPIO DE NHANDEARA</p></td><td><p>SP</p></td></tr><tr><td><p>579</p></td><td><p>094079/2017</p></td><td><p>MUNICIPIO DE MONTE APRAZIVEL</p></td><td><p>SP</p></td></tr><tr><td><p>580</p></td><td><p>094052/2017</p></td><td><p>MUNICIPIO DE ALVARES FLORENCE </p></td><td><p>SP</p></td></tr><tr><td><p>581</p></td><td><p>094036/2017</p></td><td><p>MUNICIPIO DE JOSE BONIFACIO</p></td><td><p>SP</p></td></tr><tr><td><p>582</p></td><td><p>093925/2017</p></td><td><p>MUNICIPIO DE MATAO</p></td><td><p>SP</p></td></tr><tr><td><p>583</p></td><td><p>093671/2017</p></td><td><p>MUNICIPIO DE GUARANI D'OESTE</p></td><td><p>SP</p></td></tr><tr><td><p>584</p></td><td><p>093652/2017</p></td><td><p>MUNICIPIO DE ESTRELA DO NORTE</p></td><td><p>SP</p></td></tr><tr><td><p>585</p></td><td><p>093534/2017</p></td><td><p>MUNICIPIO DE MARABA PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p>586</p></td><td><p>093083/2017</p></td><td><p>MUNICIPIO DE ITAI</p></td><td><p>SP</p></td></tr><tr><td><p>587</p></td><td><p>092138/2017</p></td><td><p>MUNICIPIO DE AREALVA</p></td><td><p>SP</p></td></tr><tr><td><p>588</p></td><td><p>091063/2017</p></td><td><p>MUNICIPIO DE CAPELA DO ALTO</p></td><td><p>SP</p></td></tr><tr><td><p>589</p></td><td><p>095922/2017</p></td><td><p>MUNICIPIO DE CASTILHO</p></td><td><p>SP</p></td></tr><tr><td><p>590</p></td><td><p>095567/2017</p></td><td><p>MUNICIPIO DE IGARAPAVA</p></td><td><p>SP</p></td></tr><tr><td><p>591</p></td><td><p>095542/2017</p></td><td><p>MUNICIPIO DE BERTIOGA</p></td><td><p>SP</p></td></tr><tr><td><p>592</p></td><td><p>095535/2017</p></td><td><p>MUNICIPIO DE GENERAL SALGADO</p></td><td><p>SP</p></td></tr></table>
+| 388 | 094797/2017 | MUNICIPIO DE SEBASTIAO BARROS | PI |
+| --- | --- | --- | --- |
+| 389 | 094795/2017 | MUNICIPIO DE CURRAIS | PI |
+| 390 | 094793/2017 | MUNICIPIO DE LUIZ CORREIA | PI |
+| 391 | 094777/2017 | MUNICIPIO DE GILBUES PI | PI |
+| 392 | 094768/2017 | MUNICIPIO DE NAZARIA | PI |
+| 393 | 094763/2017 | MUNICIPIO DE CARAUBAS DO PIAUI | PI |
+| 394 | 094757/2017 | MUNICIPIO DE CRISTINO CASTRO | PI |
+| 395 | 094747/2017 | MUNICIPIO DE PALMEIRA DO PIAUI | PI |
+| 396 | 094726/2017 | MUNICIPIO DE COLONIA DO GURGUEIA | PI |
+| 397 | 094706/2017 | MUNICIPIO DE REDENCAO DO GURGUEIA | PI |
+| 398 | 094473/2017 | MUNICIPIO DE URUCUI | PI |
+| 399 | 094366/2017 | MUNICIPIO DE FLORIANO | PI |
+| 400 | 093033/2017 | MUNICIPIO DE BARRAS | PI |
+| 401 | 094573/2017 | MUNICIPIO DE AMPERE | PR |
+| 402 | 094499/2017 | MUNICIPIO DE PRUDENTOPOLIS | PR |
+| 403 | 093891/2017 | MUNICIPIO DE PALMAS | PR |
+| 404 | 095753/2017 | MUNICIPIO DE CAMPO MAGRO | PR |
+| 405 | 096535/2017 | MUNICIPIO DE ITAUNA DO SUL | PR |
+| 406 | 096471/2017 | MUNICIPIO DE BRAGANEY | PR |
+| 407 | 096341/2017 | MUNICIPIO DE CENTENARIO DO SUL | PR |
+| 408 | 096338/2017 | MUNICIPIO DE CATANDUVAS | PR |
+| 409 | 096295/2017 | MUNICIPIO DE TAMARANA | PR |
+| 410 | 096272/2017 | MUNICIPIO DE SERTANEJA | PR |
+| 411 | 095702/2017 | MUNICIPIO DE GOIOERE | PR |
+| 412 | 095697/2017 | MUNICIPIO DE MARILENA | PR |
+| 413 | 095642/2017 | MUNICIPIO DE PEABIRU | PR |
+| 414 | 095114/2017 | MUNICIPIO DE KALORE | PR |
+| 415 | 094949/2017 | MUNICIPIO DE URAI | PR |
+| 416 | 094520/2017 | MUNICIPIO DE ABATIA | PR |
+| 417 | 093899/2017 | MUNICIPIO DE CAFELANDIA | PR |
+| 418 | 092808/2017 | MUNICIPIO DE SANTA MARIA DO OESTE | PR |
+| 419 | 092800/2017 | MUNICIPIO DE ITAGUAJE | PR |
+| 420 | 092744/2017 | MUNICIPIO DE PITANGA | PR |
+| 421 | 092715/2017 | MUNICIPIO DE SANTA FE | PR |
+| 422 | 091814/2017 | MUNICIPIO DE SANTA CRUZ DO MONTE CASTELO | PR |
+| 423 | 091315/2017 | MUNICIPIO DE COLORADO | PR |
+| 424 | 095423/2017 | MUNICIPIO DE SAQUAREMA | RJ |
+| 425 | 096440/2017 | MUNICIPIO DE CARDOSO MOREIRA | RJ |
+| 426 | 096330/2017 | MUNICIPIO DE ENGENHEIRO PAULO DE FRONTIN | RJ |
+| 427 | 096317/2017 | MUNICIPIO DE SAO GONCALO | RJ |
+| 428 | 096244/2017 | MUNICIPIO DE PARAIBA DO SUL | RJ |
+| 429 | 096187/2017 | MUNICIPIO DE CACHOEIRAS DE MACACU | RJ |
+| 430 | 096060/2017 | MUNICIPIO DE RESENDE | RJ |
+| 431 | 095761/2017 | MUNICIPIO DE APERIBE | RJ |
+| 432 | 095713/2017 | MUNICIPIO DE LAJE DO MURIAE | RJ |
+| 433 | 095330/2017 | MUNICIPIO DE COMENDADOR LEVY GASPARIAN | RJ |
+| 434 | 095293/2017 | MUNICIPIO DE SAO JOSE DE UBA | RJ |
+| 435 | 095098/2017 | MUNICIPIO DE CONCEICAO DE MACABU | RJ |
+| 436 | 095084/2017 | MUNICIPIO DE PATY DO ALFERES | RJ |
+| 437 | 094983/2017 | MUNICIPIO DE TRAJANO DE MORAES | RJ |
+| 438 | 094888/2017 | MUNICIPIO DE RIO DAS FLORES | RJ |
+| 439 | 094544/2017 | MUNICIPIO DE SAO JOSE DO VALE DO RIO PRETO | RJ |
+| 440 | 093584/2017 | MUNICIPIO DE QUEIMADOS | RJ |
+| 441 | 092703/2017 | MUNICIPIO DE RAFAEL GODEIRO | RN |
+| 442 | 092702/2017 | MUNICIPIO DE SANTA MARIA | RN |
+| 443 | 092698/2017 | MUNICIPIO DE TANGARA | RN |
+| 444 | 092682/2017 | MUNICIPIO DE SENADOR ELOI DE SOUZA | RN |
+| 445 | 092681/2017 | MUNICIPIO DE SAO TOME | RN |
+| 446 | 092680/2017 | MUNICIPIO DE SAO JOAO DO SABUGI | RN |
+| 447 | 092679/2017 | MUNICIPIO DE SAO JOSE DO SERIDO | RN |
+| 448 | 092678/2017 | MUNICIPIO DE SAO BENTO DO TRAIRI | RN |
+| 449 | 092677/2017 | MUNICIPIO DE OLHO D´AGUA DO BORGES | RN |
+| 450 | 092673/2017 | MUNICIPIO DE LAJES PINTADAS | RN |
+| 451 | 092660/2017 | MUNICIPIO DE IPUEIRA | RN |
+| 452 | 092659/2017 | MUNICIPIO DE GALINHOS | RN |
+| 453 | 092653/2017 | MUNICIPIO DE CURRAIS NOVOS | RN |
+| 454 | 092646/2017 | MUNICIPIO DE CAMPO REDONDO | RN |
+| 455 | 092643/2017 | MUNICIPIO DE CAICO | RN |
+| 456 | 092635/2017 | MUNICIPIO DE BARCELONA | RN |
+| 457 | 091826/2017 | MUNICIPIO DE AREIA BRANCA | RN |
+| 458 | 090240/2017 | MUNICIPIO DE LAGOA NOVA | RN |
+| 459 | 096546/2017 | MUNICIPIO DE MAXARANGUAPE | RN |
+| 460 | 096517/2017 | MUNICIPIO DE PEDRO AVELINO | RN |
+| 461 | 096481/2017 | MUNICIPIO DE CARNAUBAIS | RN |
+| 462 | 096461/2017 | MUNICIPIO DE CANGUARETAMA | RN |
+| 463 | 096453/2017 | MUNICIPIO DE SAO PAULO DO POTENGI | RN |
+| 464 | 096450/2017 | MUNICIPIO DE ANGICOS | RN |
+| 465 | 096429/2017 | MUNICIPIO DE SAO FRANCISCO DO OESTE | RN |
+| 466 | 096427/2017 | MUNICIPIO DE VERA CRUZ | RN |
+| 467 | 096422/2017 | MUNICIPIO DE RODOLFO FERNANDES | RN |
+| 468 | 096406/2017 | MUNICIPIO DE LAJES | RN |
+| 469 | 096283/2017 | MUNICIPIO DE RUY BARBOSA | RN |
+| 470 | 096274/2017 | MUNICIPIO DE NOVA CRUZ | RN |
+| 471 | 095989/2017 | MUNICIPIO DE SENADOR GEORGINO AVELINO | RN |
+| 472 | 095768/2017 | MUNICIPIO DE BAIA FORMOSA | RN |
+| 473 | 095444/2017 | MUNICIPIO DE SAO FERNANDO | RN |
+| 474 | 095385/2017 | MUNICIPIO DE JAPI | RN |
+| 475 | 094996/2017 | MUNICIPIO DE BENTO FERNANDES | RN |
+| 476 | 094982/2017 | MUNICIPIO DE CERRO-CORA | RN |
+| 477 | 094786/2017 | MUNICIPIO DE TENENTE ANANIAS | RN |
+| 478 | 094785/2017 | MUNICIPIO DE JARDIM DO SERIDO | RN |
+| 479 | 094649/2017 | MUNICIPIO DE FERNANDO PEDROZA | RN |
+| 480 | 094592/2017 | MUNICIPIO DE MARCELINO VIEIRA | RN |
+| 481 | 094351/2017 | MUNICIPIO DE CORONEL JOAO PESSOA | RN |
+| 482 | 093633/2017 | MUNICIPIO DE LUIS GOMES | RN |
+| 483 | 093536/2017 | MUNICIPIO DE IPANGUACU | RN |
+| 484 | 093306/2017 | MUNICIPIO DE VENHA-VER | RN |
+| 485 | 092699/2017 | MUNICIPIO DE TOUROS | RN |
+| 486 | 092670/2017 | FUNDO MUNICIPAL DE SAUDE DE JOAO CAMARA | RN |
+| 487 | 092661/2017 | MUNICIPIO DE JARDIM DE ANGICOS | RN |
+| 488 | 092615/2017 | MUNICIPIO DE FELIPE GUERRA | RN |
+| 489 | 091974/2017 | MUNICIPIO DE SERRA CAIADA | RN |
+| 490 | 091666/2017 | MUNICIPIO DE ACARI | RN |
+| 491 | 094351/2017 | MUNICIPIO DE Coronel João Pessoa | RN |
+| 492 | 096274/2017 | MUNICIPIO DE Nova Cruz | RN |
+| 493 | 095023/2017 | MUNICIPIO DE VILHENA | RO |
+| 494 | 096417/2017 | MUNICIPIO DE ESPIGAO D´OESTE | RO |
+| 495 | 096313/2017 | MUNICIPIO DE CABIXI | RO |
+| 496 | 096145/2017 | MUNICIPIO DE PORTO VELHO | RO |
+| 497 | 095903/2017 | MUNICIPIO DE CHUPINGUAIA | RO |
+| 498 | 095773/2017 | MUNICIPIO DE GOVERNADOR JORGE TEIXEIRA | RO |
+| 499 | 095770/2017 | MUNICIPIO DE PIMENTA BUENO | RO |
+| 500 | 095738/2017 | MUNICIPIO DE JI-PARANA | RO |
+| 501 | 095651/2017 | MUNICIPIO DE CEREJEIRAS | RO |
+| 502 | 095421/2017 | MUNICIPIO DE SAO MIGUEL DO GUAPORE | RO |
+| 503 | 095397/2017 | MUNICIPIO DE COSTA MARQUES | RO |
+| 504 | 095042/2017 | MUNICIPIO DE PRESIDENTE MEDICI | RO |
+| 505 | 094732/2017 | MUNICIPIO DE SAO FELIPE D´OESTE | RO |
+| 506 | 094474/2017 | MUNICIPIO DE ARIQUEMES | RO |
+| 507 | 094453/2017 | MUNICIPIO DE JARU | RO |
+| 508 | 094386/2017 | MUNICIPIO DE NOVA UNIAO | RO |
+| 509 | 092946/2017 | MUNICIPIO DE SAO FRANCISCO DO GUAPORE | RO |
+| 510 | 096399/2017 | ESTADO DE RORAIMA | RR |
+| 511 | 095919/2017 | MUNICIPIO DE CANTA | RR |
+| 512 | 096447/2017 | MUNICIPIO DE CARACARAI | RR |
+| 513 | 096492/2017 | MUNICIPIO DE AUREA | RS |
+| 514 | 096058/2017 | MUNICIPIO DE CAMARGO | RS |
+| 515 | 096054/2017 | MUNICIPIO DE PALMITINHO | RS |
+| 516 | 095140/2017 | MUNICIPIO DE ILOPOLIS | RS |
+| 517 | 094094/2017 | MUNICIPIO DE IJUI | RS |
+| 518 | 093722/2017 | MUNICIPIO DE MULITERNO | RS |
+| 519 | 093702/2017 | MUNICIPIO DE CIRIACO | RS |
+| 520 | 096566/2017 | MUNICIPIO DE VENANCIO AIRES | RS |
+| 521 | 096100/2017 | MUNICIPIO DE CACHOEIRA DO SUL | RS |
+| 522 | 096012/2017 | MUNICIPIO DE FORTALEZA DOS VALOS | RS |
+| 523 | 095941/2017 | MUNICIPIO DE BOA VISTA DO INCRA | RS |
+| 524 | 095934/2017 | MUNICIPIO DE RIO PARDO | RS |
+| 525 | 095715/2017 | MUNICIPIO DE VERANOPOLIS | RS |
+| 526 | 095588/2017 | MUNICIPIO DE TAVARES | RS |
+| 527 | 095553/2017 | MUNICIPIO DE VISTA ALEGRE DO PRATA | RS |
+| 528 | 095546/2017 | MUNICIPIO DE VILA MARIA | RS |
+| 529 | 095536/2017 | MUNICIPIO DE VILA LANGARO | RS |
+| 530 | 095533/2017 | MUNICIPIO DE VANINI | RS |
+| 531 | 095409/2017 | MUNICIPIO DE SAO DOMINGOS DO SUL | RS |
+| 532 | 095375/2017 | MUNICIPIO DE PROTASIO ALVES | RS |
+| 533 | 095351/2017 | MUNICIPIO DE NICOLAU VERGUEIRO | RS |
+| 534 | 095283/2017 | MUNICIPIO DE CASEIROS | RS |
+| 535 | 095243/2017 | MUNICIPIO DE LINDOLFO COLLOR | RS |
+| 536 | 095242/2017 | MUNICIPIO DE ESTEIO | RS |
+| 537 | 095232/2017 | MUNICIPIO DE ANDRE DA ROCHA | RS |
+| 538 | 095036/2017 | SAO JOSE DO NORTE PREFEITURA | RS |
+| 539 | 094843/2017 | MUNICIPIO DE IPIRANGA DO SUL | RS |
+| 540 | 094820/2017 | MUNICIPIO DE CARAA | RS |
+| 541 | 094643/2017 | MUNICIPIO DE JOIA | RS |
+| 542 | 094625/2017 | MUNICIPIO DE INDEPENDENCIA | RS |
+| 543 | 094530/2017 | MUNICIPIO DE TRES COROAS | RS |
+| 544 | 094500/2017 | MUNICIPIO DE MARIANO MORO | RS |
+| 545 | 094410/2017 | MUNICIPIO DE TRIUNFO | RS |
+| 546 | 094313/2017 | MUNICIPIO DE SEVERIANO DE ALMEIDA | RS |
+| 547 | 094051/2017 | MUNICIPIO DE CERRO GRANDE | RS |
+| 548 | 094033/2017 | DOM FELICIANO PREFEITURA | RS |
+| 549 | 093837/2017 | MUNICIPIO DE FLORIANO PEIXOTO | RS |
+| 550 | 093818/2017 | MUNICIPIO DE CAPAO DO CIPO | RS |
+| 551 | 093367/2017 | MUNICIPIO DE GUARANI DAS MISSOES | RS |
+| 552 | 093259/2017 | MUNICIPIO DE QUATRO IRMAOS | RS |
+| 553 | 093080/2017 | MUNICIPIO DE NOVA BOA VISTA | RS |
+| 554 | 092226/2017 | MUNICIPIO DE NOVA ESPERANCA DO SUL | RS |
+| 555 | 092049/2017 | MUNICIPIO DE BOSSOROCA | RS |
+| 556 | 091067/2017 | MUNICIPIO DE NOVA PALMA | RS |
+| 557 | 091059/2017 | MUNICIPIO DE SANTA BARBARA DO SUL | RS |
+| 558 | 090500/2017 | MUNICIPIO DE PONTAO | RS |
+| 559 | 090461/2017 | MUNICIPIO DE PONTAO 1 | RS |
+| 560 | 090380/2017 | MUNICIPIO DE FORMIGUEIRO | RS |
+| 561 | 096111/2017 | MUNICIPIO DE CORONEL FREITAS | SC |
+| 562 | 096567/2017 | MUNICIPIO DE IPUACU | SC |
+| 563 | 096374/2017 | MUNICIPIO DE TIMBO | SC |
+| 564 | 096239/2017 | FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL | SC |
+| 565 | 094916/2017 | MUNICIPIO DE MELEIRO | SC |
+| 566 | 094666/2017 | MUNICIPIO DE BOMBINHAS PREFEITURA | SC |
+| 567 | 093230/2017 | MUNICIPIO DE CONCORDIA | SC |
+| 568 | 094554/2017 | MUNICIPIO DE PIRASSUNUNGA | SP |
+| 569 | 094536/2017 | MUNICIPIO DE SANTO ANTONIO DE POSSE | SP |
+| 570 | 094273/2017 | MUNICIPIO DE TURIUBA | SP |
+| 571 | 094264/2017 | MUNICIPIO DE LOURDES | SP |
+| 572 | 094208/2017 | MUNICIPIO DE PLANALTO | SP |
+| 573 | 094196/2017 | MUNICIPIO DE BALSAMO | SP |
+| 574 | 094173/2017 | MUNICIPIO DE POLONI | SP |
+| 575 | 094161/2017 | MUNICIPIO DE MACAUBAL | SP |
+| 576 | 094133/2017 | MUNICIPIO DE ORINDIUVA | SP |
+| 577 | 094122/2017 | MUNICIPIO DE GABRIEL MONTEIRO | SP |
+| 578 | 094092/2017 | MUNICIPIO DE NHANDEARA | SP |
+| 579 | 094079/2017 | MUNICIPIO DE MONTE APRAZIVEL | SP |
+| 580 | 094052/2017 | MUNICIPIO DE ALVARES FLORENCE | SP |
+| 581 | 094036/2017 | MUNICIPIO DE JOSE BONIFACIO | SP |
+| 582 | 093925/2017 | MUNICIPIO DE MATAO | SP |
+| 583 | 093671/2017 | MUNICIPIO DE GUARANI D'OESTE | SP |
+| 584 | 093652/2017 | MUNICIPIO DE ESTRELA DO NORTE | SP |
+| 585 | 093534/2017 | MUNICIPIO DE MARABA PAULISTA | SP |
+| 586 | 093083/2017 | MUNICIPIO DE ITAI | SP |
+| 587 | 092138/2017 | MUNICIPIO DE AREALVA | SP |
+| 588 | 091063/2017 | MUNICIPIO DE CAPELA DO ALTO | SP |
+| 589 | 095922/2017 | MUNICIPIO DE CASTILHO | SP |
+| 590 | 095567/2017 | MUNICIPIO DE IGARAPAVA | SP |
+| 591 | 095542/2017 | MUNICIPIO DE BERTIOGA | SP |
+| 592 | 095535/2017 | MUNICIPIO DE GENERAL SALGADO | SP |
 
-<table><tr><td><p>593</p></td><td><p>096613/2017</p></td><td><p>MUNICIPIO DE ITATINGA</p></td><td><p>SP</p></td></tr><tr><td><p>594</p></td><td><p>096592/2017</p></td><td><p>MUNICIPIO DE RIO DAS PEDRAS</p></td><td><p>SP</p></td></tr><tr><td><p>595</p></td><td><p>096588/2017</p></td><td><p>MUNICIPIO DE BOFETE</p></td><td><p>SP</p></td></tr><tr><td><p>596</p></td><td><p>096343/2017</p></td><td><p>MUNICIPIO DE PARAISO</p></td><td><p>SP</p></td></tr><tr><td><p>597</p></td><td><p>096286/2017</p></td><td><p>MUNICIPIO DE PANORAMA</p></td><td><p>SP</p></td></tr><tr><td><p>598</p></td><td><p>096251/2017</p></td><td><p>MUNICIPIO DE MAUA</p></td><td><p>SP</p></td></tr><tr><td><p>599</p></td><td><p>096220/2017</p></td><td><p>MUNICIPIO DE SARUTAIA</p></td><td><p>SP</p></td></tr><tr><td><p>600</p></td><td><p>096152/2017</p></td><td><p>MUNICIPIO DE PITANGUEIRAS</p></td><td><p>SP</p></td></tr><tr><td><p>601</p></td><td><p>096087/2017</p></td><td><p>MUNICIPIO DE AGUDOS</p></td><td><p>SP</p></td></tr><tr><td><p>602</p></td><td><p>096085/2017</p></td><td><p>MUNICIPIO DE TATUI</p></td><td><p>SP</p></td></tr><tr><td><p>603</p></td><td><p>096083/2017</p></td><td><p>MUNICIPIO DE AMERICO BRASILIENSE</p></td><td><p>SP</p></td></tr><tr><td><p>604</p></td><td><p>096068/2017</p></td><td><p>MUNICIPIO DE ASPASIA</p></td><td><p>SP</p></td></tr><tr><td><p>605</p></td><td><p>096017/2017</p></td><td><p>MUNICIPIO DE BARRA DO TURVO</p></td><td><p>SP</p></td></tr><tr><td><p>606</p></td><td><p>096004/2017</p></td><td><p>MUNICIPIO DE PEDERNEIRAS</p></td><td><p>SP</p></td></tr><tr><td><p>607</p></td><td><p>095995/2017</p></td><td><p>MUNICIPIO DE CAMPO LIMPO PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p>608</p></td><td><p>095964/2017</p></td><td><p>MUNICIPIO DE ALFREDO MARCONDES</p></td><td><p>SP</p></td></tr><tr><td><p>609</p></td><td><p>095961/2017</p></td><td><p>MUNICIPIO DE SEBASTIANOPOLIS DO SUL</p></td><td><p>SP</p></td></tr><tr><td><p>610</p></td><td><p>095814/2017</p></td><td><p>MUNICIPIO DE SANTA ISABEL</p></td><td><p>SP</p></td></tr><tr><td><p>611</p></td><td><p>095795/2017</p></td><td><p>MUNICIPIO DE APARECIDA</p></td><td><p>SP</p></td></tr><tr><td><p>612</p></td><td><p>095706/2017</p></td><td><p>MUNICIPIO DE NOVA ODESSA</p></td><td><p>SP</p></td></tr><tr><td><p>613</p></td><td><p>095627/2017</p></td><td><p>MUNICIPIO DE ANGATUBA</p></td><td><p>SP</p></td></tr><tr><td><p>614</p></td><td><p>095625/2017</p></td><td><p>MUNICIPIO DE SAO VICENTE</p></td><td><p>SP</p></td></tr><tr><td><p>615</p></td><td><p>095605/2017</p></td><td><p>MUNICIPIO DE ESPIRITO SANTO DO TURVO</p></td><td><p>SP</p></td></tr><tr><td><p>616</p></td><td><p>095579/2017</p></td><td><p>MUNICIPIO DE SANTA LUCIA</p></td><td><p>SP</p></td></tr><tr><td><p>617</p></td><td><p>095568/2017</p></td><td><p>MUNICIPIO DE VINHEDO</p></td><td><p>SP</p></td></tr><tr><td><p>618</p></td><td><p>095562/2017</p></td><td><p>MUNICIPIO DE SAO JOAQUIM DA BARRA</p></td><td><p>SP</p></td></tr><tr><td><p>619</p></td><td><p>095396/2017</p></td><td><p>MUNICIPIO DE INDIANA</p></td><td><p>SP</p></td></tr><tr><td><p>620</p></td><td><p>095366/2017</p></td><td><p>MUNICIPIO DE CAIEIRAS</p></td><td><p>SP</p></td></tr><tr><td><p>621</p></td><td><p>095097/2017</p></td><td><p>MUNICIPIO DE ALUMINIO</p></td><td><p>SP</p></td></tr><tr><td><p>622</p></td><td><p>095080/2017</p></td><td><p>MUNICIPIO DE ITAPEVI</p></td><td><p>SP</p></td></tr><tr><td><p>623</p></td><td><p>095031/2017</p></td><td><p>MUNICIPIO DE EMBAUBA</p></td><td><p>SP</p></td></tr><tr><td><p>624</p></td><td><p>094867/2017</p></td><td><p>MUNICIPIO DA ESTANCIA TURISTICA DE OLIMPIA</p></td><td><p>SP</p></td></tr><tr><td><p>625</p></td><td><p>094865/2017</p></td><td><p>MUNICIPIO DE JABORANDI</p></td><td><p>SP</p></td></tr><tr><td><p>626</p></td><td><p>094610/2017</p></td><td><p>MUNICIPIO DE PAULICEIA</p></td><td><p>SP</p></td></tr><tr><td><p>627</p></td><td><p>094540/2017</p></td><td><p>MUNICIPIO DE INDIAPORA</p></td><td><p>SP</p></td></tr><tr><td><p>628</p></td><td><p>094146/2017</p></td><td><p>MUNICIPIO DE NOVA ALIANCA</p></td><td><p>SP</p></td></tr><tr><td><p>629</p></td><td><p>094103/2017</p></td><td><p>MUNICIPIO DE BADY BASSITT </p></td><td><p>SP</p></td></tr><tr><td><p>630</p></td><td><p>094065/2017</p></td><td><p>MUNICIPIO DE ALTAIR</p></td><td><p>SP</p></td></tr><tr><td><p>631</p></td><td><p>093145/2017</p></td><td><p>MUNICIPIO DE PAULO DE FARIA</p></td><td><p>SP</p></td></tr><tr><td><p>632</p></td><td><p>092731/2017</p></td><td><p>MUNICIPIO DE SANTANA DA PONTE PENSA</p></td><td><p>SP</p></td></tr><tr><td><p>633</p></td><td><p>092723/2017</p></td><td><p>MUNICIPIO DE BOM JESUS DOS PERDOES</p></td><td><p>SP</p></td></tr><tr><td><p>634</p></td><td><p>092716/2017</p></td><td><p>MUNICIPIO DE URANIA</p></td><td><p>SP</p></td></tr><tr><td><p>635</p></td><td><p>091767/2017</p></td><td><p>MUNICIPIO DE SUZANAPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p>636</p></td><td><p>091585/2017</p></td><td><p>MUNICIPIO DE RINOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p>637</p></td><td><p>091468/2017</p></td><td><p>MUNICIPIO DE MANDURI</p></td><td><p>SP</p></td></tr><tr><td><p>638</p></td><td><p>091081/2017</p></td><td><p>PREFEITURA MUNICIPAL DE PINHALZINHO</p></td><td><p>SP</p></td></tr><tr><td><p>639</p></td><td><p>090543/2017</p></td><td><p>MUNICIPIO DE GASTAO VIDIGAL</p></td><td><p>SP</p></td></tr><tr><td><p>640</p></td><td><p>090454/2017</p></td><td><p>MUNICIPIO DE SAO PEDRO DO TURVO</p></td><td><p>SP</p></td></tr><tr><td><p>641</p></td><td><p>090336/2017</p></td><td><p>MUNICIPIO DE IPAUSSU</p></td><td><p>SP</p></td></tr><tr><td><p>642</p></td><td><p>095585/2017</p></td><td><p>MUNICIPIO DE MARTINOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p>643</p></td><td><p>095476/2017</p></td><td><p>MUNICIPIO DE MOTUCA</p></td><td><p>SP</p></td></tr><tr><td><p>644</p></td><td><p>095399/2017</p></td><td><p>MUNICIPIO DE PEDRANOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p>645</p></td><td><p>095221/2017</p></td><td><p>MUNICIPIO DE HOLAMBRA</p></td><td><p>SP</p></td></tr><tr><td><p>646</p></td><td><p>094874/2017</p></td><td><p>MUNICIPIO DE UNIAO PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p>647</p></td><td><p>094815/2017</p></td><td><p>MUNICIPIO DE ITAPORANGA</p></td><td><p>SP</p></td></tr><tr><td><p>648</p></td><td><p>094685/2017</p></td><td><p>MUNICIPIO DE CORDEIROPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p>649</p></td><td><p>094548/2017</p></td><td><p>MUNICIPIO DE TORRE DE PEDRA</p></td><td><p>SP</p></td></tr><tr><td><p>650</p></td><td><p>094478/2017</p></td><td><p>MUNICIPIO DE TACIBA</p></td><td><p>SP</p></td></tr><tr><td><p>651</p></td><td><p>094258/2017</p></td><td><p>MUNICIPIO DE RIOLANDIA</p></td><td><p>SP</p></td></tr><tr><td><p>652</p></td><td><p>093547/2017</p></td><td><p>MUNICIPIO DE BORA</p></td><td><p>SP</p></td></tr><tr><td><p>653</p></td><td><p>093134/2017</p></td><td><p>MUNICIPIO DE SANTA ERNESTINA</p></td><td><p>SP</p></td></tr><tr><td><p>654</p></td><td><p>092638/2017</p></td><td><p>MUNICIPIO DE MIRA ESTRELA</p></td><td><p>SP</p></td></tr><tr><td><p>655</p></td><td><p>092343/2017</p></td><td><p>MUNICIPIO DE SANTA ROSA DE VITERBO</p></td><td><p>SP</p></td></tr><tr><td><p>656</p></td><td><p>091782/2017</p></td><td><p>MUNICIPIO DE PIRAJU</p></td><td><p>SP</p></td></tr><tr><td><p>657</p></td><td><p>096378/2017</p></td><td><p>MUNICIPIO DE GUARAI</p></td><td><p>TO</p></td></tr><tr><td><p>658</p></td><td><p>095868/2017</p></td><td><p>PREFEITURA MUNICIPAL DE PRAIA NORTE</p></td><td><p>TO</p></td></tr><tr><td><p>659</p></td><td><p>096339/2017</p></td><td><p>MUNICIPIO DE COLINAS DO TOCANTINS</p></td><td><p>TO</p></td></tr><tr><td><p>660</p></td><td><p>095764/2017</p></td><td><p>MUNICIPIO DE PORTO NACIONAL</p></td><td><p>TO</p></td></tr><tr><td><p>661</p></td><td><p>095440/2017</p></td><td><p>MUNICIPIO DE BREJINHO DE NAZARE</p></td><td><p>TO</p></td></tr><tr><td><p>662</p></td><td><p>095273/2017</p></td><td><p>MUNICIPIO DE GURUPI</p></td><td><p>TO</p></td></tr></table>
+| 593 | 096613/2017 | MUNICIPIO DE ITATINGA | SP |
+| --- | --- | --- | --- |
+| 594 | 096592/2017 | MUNICIPIO DE RIO DAS PEDRAS | SP |
+| 595 | 096588/2017 | MUNICIPIO DE BOFETE | SP |
+| 596 | 096343/2017 | MUNICIPIO DE PARAISO | SP |
+| 597 | 096286/2017 | MUNICIPIO DE PANORAMA | SP |
+| 598 | 096251/2017 | MUNICIPIO DE MAUA | SP |
+| 599 | 096220/2017 | MUNICIPIO DE SARUTAIA | SP |
+| 600 | 096152/2017 | MUNICIPIO DE PITANGUEIRAS | SP |
+| 601 | 096087/2017 | MUNICIPIO DE AGUDOS | SP |
+| 602 | 096085/2017 | MUNICIPIO DE TATUI | SP |
+| 603 | 096083/2017 | MUNICIPIO DE AMERICO BRASILIENSE | SP |
+| 604 | 096068/2017 | MUNICIPIO DE ASPASIA | SP |
+| 605 | 096017/2017 | MUNICIPIO DE BARRA DO TURVO | SP |
+| 606 | 096004/2017 | MUNICIPIO DE PEDERNEIRAS | SP |
+| 607 | 095995/2017 | MUNICIPIO DE CAMPO LIMPO PAULISTA | SP |
+| 608 | 095964/2017 | MUNICIPIO DE ALFREDO MARCONDES | SP |
+| 609 | 095961/2017 | MUNICIPIO DE SEBASTIANOPOLIS DO SUL | SP |
+| 610 | 095814/2017 | MUNICIPIO DE SANTA ISABEL | SP |
+| 611 | 095795/2017 | MUNICIPIO DE APARECIDA | SP |
+| 612 | 095706/2017 | MUNICIPIO DE NOVA ODESSA | SP |
+| 613 | 095627/2017 | MUNICIPIO DE ANGATUBA | SP |
+| 614 | 095625/2017 | MUNICIPIO DE SAO VICENTE | SP |
+| 615 | 095605/2017 | MUNICIPIO DE ESPIRITO SANTO DO TURVO | SP |
+| 616 | 095579/2017 | MUNICIPIO DE SANTA LUCIA | SP |
+| 617 | 095568/2017 | MUNICIPIO DE VINHEDO | SP |
+| 618 | 095562/2017 | MUNICIPIO DE SAO JOAQUIM DA BARRA | SP |
+| 619 | 095396/2017 | MUNICIPIO DE INDIANA | SP |
+| 620 | 095366/2017 | MUNICIPIO DE CAIEIRAS | SP |
+| 621 | 095097/2017 | MUNICIPIO DE ALUMINIO | SP |
+| 622 | 095080/2017 | MUNICIPIO DE ITAPEVI | SP |
+| 623 | 095031/2017 | MUNICIPIO DE EMBAUBA | SP |
+| 624 | 094867/2017 | MUNICIPIO DA ESTANCIA TURISTICA DE OLIMPIA | SP |
+| 625 | 094865/2017 | MUNICIPIO DE JABORANDI | SP |
+| 626 | 094610/2017 | MUNICIPIO DE PAULICEIA | SP |
+| 627 | 094540/2017 | MUNICIPIO DE INDIAPORA | SP |
+| 628 | 094146/2017 | MUNICIPIO DE NOVA ALIANCA | SP |
+| 629 | 094103/2017 | MUNICIPIO DE BADY BASSITT | SP |
+| 630 | 094065/2017 | MUNICIPIO DE ALTAIR | SP |
+| 631 | 093145/2017 | MUNICIPIO DE PAULO DE FARIA | SP |
+| 632 | 092731/2017 | MUNICIPIO DE SANTANA DA PONTE PENSA | SP |
+| 633 | 092723/2017 | MUNICIPIO DE BOM JESUS DOS PERDOES | SP |
+| 634 | 092716/2017 | MUNICIPIO DE URANIA | SP |
+| 635 | 091767/2017 | MUNICIPIO DE SUZANAPOLIS | SP |
+| 636 | 091585/2017 | MUNICIPIO DE RINOPOLIS | SP |
+| 637 | 091468/2017 | MUNICIPIO DE MANDURI | SP |
+| 638 | 091081/2017 | PREFEITURA MUNICIPAL DE PINHALZINHO | SP |
+| 639 | 090543/2017 | MUNICIPIO DE GASTAO VIDIGAL | SP |
+| 640 | 090454/2017 | MUNICIPIO DE SAO PEDRO DO TURVO | SP |
+| 641 | 090336/2017 | MUNICIPIO DE IPAUSSU | SP |
+| 642 | 095585/2017 | MUNICIPIO DE MARTINOPOLIS | SP |
+| 643 | 095476/2017 | MUNICIPIO DE MOTUCA | SP |
+| 644 | 095399/2017 | MUNICIPIO DE PEDRANOPOLIS | SP |
+| 645 | 095221/2017 | MUNICIPIO DE HOLAMBRA | SP |
+| 646 | 094874/2017 | MUNICIPIO DE UNIAO PAULISTA | SP |
+| 647 | 094815/2017 | MUNICIPIO DE ITAPORANGA | SP |
+| 648 | 094685/2017 | MUNICIPIO DE CORDEIROPOLIS | SP |
+| 649 | 094548/2017 | MUNICIPIO DE TORRE DE PEDRA | SP |
+| 650 | 094478/2017 | MUNICIPIO DE TACIBA | SP |
+| 651 | 094258/2017 | MUNICIPIO DE RIOLANDIA | SP |
+| 652 | 093547/2017 | MUNICIPIO DE BORA | SP |
+| 653 | 093134/2017 | MUNICIPIO DE SANTA ERNESTINA | SP |
+| 654 | 092638/2017 | MUNICIPIO DE MIRA ESTRELA | SP |
+| 655 | 092343/2017 | MUNICIPIO DE SANTA ROSA DE VITERBO | SP |
+| 656 | 091782/2017 | MUNICIPIO DE PIRAJU | SP |
+| 657 | 096378/2017 | MUNICIPIO DE GUARAI | TO |
+| 658 | 095868/2017 | PREFEITURA MUNICIPAL DE PRAIA NORTE | TO |
+| 659 | 096339/2017 | MUNICIPIO DE COLINAS DO TOCANTINS | TO |
+| 660 | 095764/2017 | MUNICIPIO DE PORTO NACIONAL | TO |
+| 661 | 095440/2017 | MUNICIPIO DE BREJINHO DE NAZARE | TO |
+| 662 | 095273/2017 | MUNICIPIO DE GURUPI | TO |
 
 Tabela 3: PROPOSTAS VALIDADAS (instituições públicas federais).
 
-<table><tr></tr><tr><td><p>Proposta</p></td><td><p>Nome do Proponente</p></td><td><p>Sigla</p></td><td><p>UF </p></td></tr><tr><td><p>1/2017</p></td><td><p>Universidade Federal de Viçosa</p></td><td><p>UFV</p></td><td><p>MG</p></td></tr><tr><td><p>2/2017</p></td><td><p>IFRN- Instituto de Ciência e Tecnologia Campus NATAL CENTRAL</p></td><td><p>IFRN</p></td><td><p>RN</p></td></tr><tr><td><p>3/2017</p></td><td><p>Instituto Federal de Educação, Ciência e Tecnologia de São Paulo ?</p><p>CÂMPUS PRESIDENTE EPITÁCIO (IFSP/PEP)</p></td><td><p>IFSP/PEP</p></td><td><p>SP</p></td></tr><tr><td><p>4/2017</p></td><td><p>Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais</p></td><td><p>IFSULDEMINAS</p></td><td><p>MG</p></td></tr><tr><td><p>5/2017</p></td><td><p>Universidade Federal do Mato Grosso do Sul</p></td><td><p>UFMS</p></td><td><p>MS</p></td></tr><tr><td><p>6/2017</p></td><td><p>Escola de Educação Física, Fisioterapia e Terapia Ocupacional da UFMG</p></td><td><p>EEFFTO</p></td><td><p>MG</p></td></tr><tr><td><p>7/2017</p></td><td><p>Universidade Federal de Mato Grosso</p></td><td><p>UFMT</p></td><td><p>MT</p></td></tr><tr><td><p>8/2017</p></td><td><p>Instituto Federal de Educação, Ciência e Tecnologia - Ceará. - Campus Maracanaú</p></td><td><p>IFCE</p></td><td><p>CE</p></td></tr><tr><td><p>9/2017</p></td><td><p>Universidade Federal de Santa Maria</p></td><td><p>UFSM</p></td><td><p>RS</p></td></tr><tr><td><p>10/2017</p></td><td><p>Universidade Federal dos Vales do Jequitinhonha e Mucuri</p></td><td><p>UFVJM</p></td><td><p>MG</p></td></tr><tr><td><p>11/2017</p></td><td><p>Instituto Federal de Ciência e Tecnologia de Minas Gerais (IFMG) ? Campus São João Evangelista</p></td><td><p>IFMG</p></td><td><p>MG</p></td></tr><tr><td><p>12/2017</p></td><td><p>Universidade Federal do Tocantins</p></td><td><p>UFT</p></td><td><p>TO</p></td></tr><tr><td><p>13/2017</p></td><td><p>Universidade Federal Rural de Pernambuco</p></td><td><p>UFRPE</p></td><td><p>PE</p></td></tr><tr><td><p>14/2017</p></td><td><p>Universidade Federal Fluminense</p></td><td><p>UFF</p></td><td><p>RJ</p></td></tr><tr><td><p>15/2017</p></td><td><p>Universidade Federal do Paraná</p></td><td><p>UFPR</p></td><td><p>PR</p></td></tr><tr><td><p>16/2017</p></td><td><p>Instituto Federal de Educação, Ciência e Tecnologia do Estado do Tocantins</p></td><td><p>IFTO</p></td><td><p>TO</p></td></tr></table>
+| Proposta | Nome do Proponente | Sigla | UF |
+| --- | --- | --- | --- |
+| 1/2017 | Universidade Federal de Viçosa | UFV | MG |
+| 2/2017 | IFRN- Instituto de Ciência e Tecnologia Campus NATAL CENTRAL | IFRN | RN |
+| 3/2017 | Instituto Federal de Educação, Ciência e Tecnologia de São Paulo ?<br>CÂMPUS PRESIDENTE EPITÁCIO (IFSP/PEP) | IFSP/PEP | SP |
+| 4/2017 | Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais | IFSULDEMINAS | MG |
+| 5/2017 | Universidade Federal do Mato Grosso do Sul | UFMS | MS |
+| 6/2017 | Escola de Educação Física, Fisioterapia e Terapia Ocupacional da UFMG | EEFFTO | MG |
+| 7/2017 | Universidade Federal de Mato Grosso | UFMT | MT |
+| 8/2017 | Instituto Federal de Educação, Ciência e Tecnologia - Ceará. - Campus Maracanaú | IFCE | CE |
+| 9/2017 | Universidade Federal de Santa Maria | UFSM | RS |
+| 10/2017 | Universidade Federal dos Vales do Jequitinhonha e Mucuri | UFVJM | MG |
+| 11/2017 | Instituto Federal de Ciência e Tecnologia de Minas Gerais (IFMG) ? Campus São João Evangelista | IFMG | MG |
+| 12/2017 | Universidade Federal do Tocantins | UFT | TO |
+| 13/2017 | Universidade Federal Rural de Pernambuco | UFRPE | PE |
+| 14/2017 | Universidade Federal Fluminense | UFF | RJ |
+| 15/2017 | Universidade Federal do Paraná | UFPR | PR |
+| 16/2017 | Instituto Federal de Educação, Ciência e Tecnologia do Estado do Tocantins | IFTO | TO |
 
 Tabela 4: PROPOSTAS INVALIDADAS (instituições públicas federais).
 
-<table><tr></tr><tr><td><p>Proposta</p></td><td><p>Nome do Proponente</p></td><td><p>Sigla</p></td><td><p>UF</p></td></tr><tr><td><p>1/2017</p></td><td><p>Academia de Formação de Craques Divino Olivério</p></td><td><p>-</p></td><td><p>BA</p></td></tr><tr><td><p>2/2017</p></td><td><p>Universidade Federal do Espírito Santo</p></td><td><p>Ufes</p></td><td><p>ES</p></td></tr></table>
+| Proposta | Nome do Proponente | Sigla | UF |
+| --- | --- | --- | --- |
+| 1/2017 | Academia de Formação de Craques Divino Olivério | - | BA |
+| 2/2017 | Universidade Federal do Espírito Santo | Ufes | ES |

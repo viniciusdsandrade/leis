@@ -23,6 +23,13 @@ baixado_em: 2026-10-21
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA</p></td>      <td rowspan="1" colspan="1"><p>INICIATIVA</p></td>      <td rowspan="1" colspan="1"><p>NOME/INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACESSIBILIDADE URBANÍSTICA</p></td>      <td rowspan="1" colspan="1"><p>ACESSO CIDADÃO</p></td>      <td rowspan="1" colspan="1"><p>ASSESSORIA E CONSULTORIA PARA INCLUSÃO SOCIAL - AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACESSIBILIDADE ARQUITETÔNICA</p></td>      <td rowspan="1" colspan="1"><p>PROJETO REDE ACESSÍVEL</p></td>      <td rowspan="1" colspan="1"><p>MÔNICA FLORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACESSIBILIDADE DE TRANSPORTE</p></td>      <td rowspan="1" colspan="1"><p>PROJETO DE REVITALIZAÇÃO LUZDIVINA</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DE AÇÃO SOCIAL LUZ À VIDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACESSIBILIDADE COMUNICACIONAL</p></td>      <td rowspan="1" colspan="1"><p>PCD LEGAL</p></td>      <td rowspan="1" colspan="1"><p>MINISTÉRIO PÚBLICO DO TRABALHO NO ESTADO DO ESPÍRITO SANTO - Procuradoria Regional do Trabalho da 17ª Região</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INOVAÇÃO TECNOLÓGICA EM ACESSIBILIDADE</p></td>      <td rowspan="1" colspan="1"><p>LITERATURA ACESSÍVEL 3.0</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO INCLUIR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ACESSIBILIDADE ATITUDINAL</p></td>      <td rowspan="1" colspan="1"><p>RIZO MOVEMENT ITINERANTE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUTO RIZO MOVEMENT</p></td>     </tr>    </tbody>   </table>
+| CATEGORIA | INICIATIVA | NOME/INSTITUIÇÃO |
+| --- | --- | --- |
+| ACESSIBILIDADE URBANÍSTICA | ACESSO CIDADÃO | ASSESSORIA E CONSULTORIA PARA INCLUSÃO SOCIAL - AC |
+| ACESSIBILIDADE ARQUITETÔNICA | PROJETO REDE ACESSÍVEL | MÔNICA FLORES |
+| ACESSIBILIDADE DE TRANSPORTE | PROJETO DE REVITALIZAÇÃO LUZDIVINA | NÚCLEO DE AÇÃO SOCIAL LUZ À VIDA |
+| ACESSIBILIDADE COMUNICACIONAL | PCD LEGAL | MINISTÉRIO PÚBLICO DO TRABALHO NO ESTADO DO ESPÍRITO SANTO - Procuradoria Regional do Trabalho da 17ª Região |
+| INOVAÇÃO TECNOLÓGICA EM ACESSIBILIDADE | LITERATURA ACESSÍVEL 3.0 | INSTITUTO INCLUIR |
+| ACESSIBILIDADE ATITUDINAL | RIZO MOVEMENT ITINERANTE | INSTITUTO RIZO MOVEMENT |
 
 ADRIANA RAMOS SILVA PINHEIRO

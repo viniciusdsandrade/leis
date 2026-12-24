@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>280350</p></td>      <td rowspan="1" colspan="1"><p>LAGARTO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL NOSSA SENHORA DA CONCEIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>2421518</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>200068</p></td>      <td rowspan="1" colspan="1"><p>15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280350 | LAGARTO | HOSPITAL NOSSA SENHORA DA CONCEIÇÃO | 2421518 | ESTADUAL | 200068 | 15.06- ATENÇÃO ESPECIALIZADA EM DRC NOS ESTÁGIOS 4 E 5 PRÉ-DIALÍTICO |

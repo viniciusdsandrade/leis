@@ -55,7 +55,12 @@ ROGÉRIO MARINHO
 
 ## ANEXO I — ELABORAÇÃO E APRESENTAÇÃO DAS PROPOSTAS ORÇAMENTÁRIAS DO FGTS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>ETAPAS</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>RESPONSÁVEIS</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>PRAZO</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1) Encaminhamento das metas físicas e financeiras, e indicadores sociais para a Secretaria-Executiva do Ministério do Desenvolvimento Regional.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(1)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 30 de junho ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2) Encaminhamento, ao Agente Operador, da solicitação de elaboração da proposta orçamentária.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(2)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 10 de julho ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3) Encaminhamento, ao Gestor da Aplicação, da peça orçamentária acompanhada de avaliação da execução do Orçamento Operacional do exercício em curso, de que trata o § 1º do art. 7º da Resolução n. 702, de 2012.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(3)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 20 de julho ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4) Verificação da peça orçamentária, elaboração e encaminhamento de Voto e minuta de Resolução.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(1) e (2)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 31 de julho ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 	</tbody> </table>
+| ETAPAS | RESPONSÁVEIS | PRAZO |
+| --- | --- | --- |
+| 1) Encaminhamento das metas físicas e financeiras, e indicadores sociais para a Secretaria-Executiva do Ministério do Desenvolvimento Regional. | (1) | Até 30 de junho ou dia útil imediatamente anterior. |
+| 2) Encaminhamento, ao Agente Operador, da solicitação de elaboração da proposta orçamentária. | (2) | Até 10 de julho ou dia útil imediatamente anterior. |
+| 3) Encaminhamento, ao Gestor da Aplicação, da peça orçamentária acompanhada de avaliação da execução do Orçamento Operacional do exercício em curso, de que trata o § 1º do art. 7º da Resolução n. 702, de 2012. | (3) | Até 20 de julho ou dia útil imediatamente anterior. |
+| 4) Verificação da peça orçamentária, elaboração e encaminhamento de Voto e minuta de Resolução. | (1) e (2) | Até 31 de julho ou dia útil imediatamente anterior. |
 
 Legenda:
 
@@ -67,7 +72,12 @@ Legenda:
 
 ## ANEXO II — REFORMULAÇÃO DAS PROPOSTAS ORÇAMENTÁRIAS DO FGTS
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>ETAPAS</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>RESPONSÁVEIS</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>PRAZO</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1) Encaminhamento de proposta de revisão das metas físicas e financeiras, e indicadores sociais para a Secretaria-Executiva do Ministério do Desenvolvimento Regional, se for o caso.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(1)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 20 de maio ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2) Encaminhamento, ao Agente Operador, da solicitação de elaboração de reformulação orçamentária.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(2)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 30 de maio ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3) Encaminhamento, ao Gestor da Aplicação, da peça orçamentária reformulada.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(3)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 10 de junho ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4) Verificação da peça orçamentária reformulada, elaboração e encaminhamento de Voto e minuta de Resolução.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>(1) e (2)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Até 31 de junho ou dia útil imediatamente anterior.</p> 			</td> 		</tr> 	</tbody> </table>
+| ETAPAS | RESPONSÁVEIS | PRAZO |
+| --- | --- | --- |
+| 1) Encaminhamento de proposta de revisão das metas físicas e financeiras, e indicadores sociais para a Secretaria-Executiva do Ministério do Desenvolvimento Regional, se for o caso. | (1) | Até 20 de maio ou dia útil imediatamente anterior. |
+| 2) Encaminhamento, ao Agente Operador, da solicitação de elaboração de reformulação orçamentária. | (2) | Até 30 de maio ou dia útil imediatamente anterior. |
+| 3) Encaminhamento, ao Gestor da Aplicação, da peça orçamentária reformulada. | (3) | Até 10 de junho ou dia útil imediatamente anterior. |
+| 4) Verificação da peça orçamentária reformulada, elaboração e encaminhamento de Voto e minuta de Resolução. | (1) e (2) | Até 31 de junho ou dia útil imediatamente anterior. |
 
 Legenda:
 

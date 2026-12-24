@@ -33,7 +33,9 @@ Considerando a proposta aprovada no SAIPS nº 15077/2018, constante do NUP-SEI n
 
 **Art. 1º** Fica habilitada a Unidade de Pronto Atendimento (UPA 24h Geraldo de Souza, Opção III, nova), conforme demonstrativo abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>CÓD</p></td><td><p>NUP-SEI</p></td><td><p>Valor repassado anualmente</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>RN</p></td><td><p>São José de Mipibu</p></td><td><p>241220</p></td><td><p>9383174</p></td><td><p>Opção III</p></td><td><p>82.41</p></td><td><p>25000.130450/2018-94</p></td><td><p>R$ 1.200.000,00</p></td><td><p>Municipal</p></td><td><p>15077</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | CÓD | NUP-SEI | Valor repassado anualmente | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | São José de Mipibu | 241220 | 9383174 | Opção III | 82.41 | 25000.130450/2018-94 | R$ 1.200.000,00 | Municipal | 15077 |
 
 **Art. 2º** Ficam estabelecidos recursos do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.200.000,00 (um milhão e duzentos mil reais) a serem incorporados ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC ao Estado do Rio Grande do Norte e Município de São José de Mipibu.
 

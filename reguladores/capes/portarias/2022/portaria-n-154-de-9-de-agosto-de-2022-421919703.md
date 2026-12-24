@@ -23,7 +23,15 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR 
 
 **Art. 1º** Alterar o art. 18 da Portaria GAB nº 124 de 29 de Junho de 2022, o qual discriminou o cronograma para submissão dos projetos e recebimento dos benefícios para:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ATIVIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início das inscrições</p></td>      <td rowspan="1" colspan="1"><p>1º de julho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data limite para submissão dos projetos</p></td>      <td rowspan="1" colspan="1"><p>16 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado da Análise Técnica</p></td>      <td rowspan="1" colspan="1"><p>a partir de 28 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado Preliminar</p></td>      <td rowspan="1" colspan="1"><p>a partir de 30 de setembro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para envio de recurso referente ao Resultado Preliminar</p></td>      <td rowspan="1" colspan="1"><p>05 (cinco) dias corridos após o recebimento da comunicação do indeferimento da análise técnica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação do Resultado Final no DOU</p></td>      <td rowspan="1" colspan="1"><p>A partir de 10 de outubro de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início da implementação dos projetos</p></td>      <td rowspan="1" colspan="1"><p>Novembro de 2022</p></td>     </tr>    </tbody>   </table>
+| ATIVIDADES | DATAS |
+| --- | --- |
+| Início das inscrições | 1º de julho de 2022 |
+| Data limite para submissão dos projetos | 16 de setembro de 2022 |
+| Resultado da Análise Técnica | a partir de 28 de setembro de 2022 |
+| Resultado Preliminar | a partir de 30 de setembro de 2022 |
+| Prazo para envio de recurso referente ao Resultado Preliminar | 05 (cinco) dias corridos após o recebimento da comunicação do indeferimento da análise técnica |
+| Divulgação do Resultado Final no DOU | A partir de 10 de outubro de 2022 |
+| Início da implementação dos projetos | Novembro de 2022 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

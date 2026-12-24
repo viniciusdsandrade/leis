@@ -75,7 +75,23 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 Relação dos estados que participam dos programas e projetos de implantação dos requisitos do SGQ no SNVS, incluindo àqueles que possuem as ações de inspeção de Boas Práticas de Fabricação delegadas, em atendimento ao disposto na Resolução Anvisa RDC nº 560, de 30 de agosto de 2021 e na Instrução Normativa IN nº 32, de 12 de abril de 2019:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>130000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>230000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Espírito Santo</p></td>      <td rowspan="1" colspan="1"><p>320000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>260000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>220000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>4.200.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Amazonas | 130000 | 300.000,00 |
+| Ceará | 230000 | 300.000,00 |
+| Espírito Santo | 320000 | 300.000,00 |
+| Goiás | 520000 | 300.000,00 |
+| Maranhão | 210000 | 300.000,00 |
+| Minas Gerais | 310000 | 300.000,00 |
+| Paraná | 410000 | 300.000,00 |
+| Paraíba | 250000 | 300.000,00 |
+| Pernambuco | 260000 | 300.000,00 |
+| Piauí | 220000 | 300.000,00 |
+| Rio de Janeiro | 330000 | 300.000,00 |
+| Rio Grande do Sul | 430000 | 300.000,00 |
+| Santa Catarina | 420000 | 300.000,00 |
+| São Paulo | 350000 | 300.000,00 |
+| Total |  | 4.200.000,00 |
 
 Objetivo: Promover, junto aos estados, a adoção de instrumentos e procedimentos para melhoria da gestão, do planejamento e execução das ações sanitárias no âmbito do SNVS, baseadas nas diretrizes e requisitos do Sistema de Gestão da Qualidade.
 
@@ -91,7 +107,32 @@ Nota 1: Os estados, listados no anexo I a esta Portaria, também, são responsá
 
 Relação dos municípios que participam dos programas e projetos de implantação dos requisitos do SGQ no SNVS, incluindo àqueles que possuem as ações de inspeção de Boas Práticas de Fabricação delegadas, em atendimento ao disposto na Resolução Anvisa RDC nº 560, de 30 de agosto de 2021 e na Instrução Normativa IN nº 32, de 12 de abril de 2019:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manaus</p></td>      <td rowspan="1" colspan="1"><p>130260</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Luís</p></td>      <td rowspan="1" colspan="1"><p>211130</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Teresinha</p></td>      <td rowspan="1" colspan="1"><p>221100</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fortaleza</p></td>      <td rowspan="1" colspan="1"><p>230440</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>João Pessoa</p></td>      <td rowspan="1" colspan="1"><p>250750</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recife</p></td>      <td rowspan="1" colspan="1"><p>261160</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>310620</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contagem</p></td>      <td rowspan="1" colspan="1"><p>311860</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lagoa Santa</p></td>      <td rowspan="1" colspan="1"><p>313760</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nova Lima</p></td>      <td rowspan="1" colspan="1"><p>314480</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pouso Alegre</p></td>      <td rowspan="1" colspan="1"><p>315250</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Rita do Sapucaí</p></td>      <td rowspan="1" colspan="1"><p>315960</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sete Lagoas</p></td>      <td rowspan="1" colspan="1"><p>316720</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Varginha</p></td>      <td rowspan="1" colspan="1"><p>317070</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Vitória</p></td>      <td rowspan="1" colspan="1"><p>320530</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330455</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>355030</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curitiba</p></td>      <td rowspan="1" colspan="1"><p>410690</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maringá</p></td>      <td rowspan="1" colspan="1"><p>411520</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pinhais</p></td>      <td rowspan="1" colspan="1"><p>411915</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anápolis</p></td>      <td rowspan="1" colspan="1"><p>520110</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aparecida de Goiânia</p></td>      <td rowspan="1" colspan="1"><p>520140</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiânia</p></td>      <td rowspan="1" colspan="1"><p>520870</p></td>      <td rowspan="1" colspan="1"><p>300.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>6.900.000,00</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIO | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Manaus | 130260 | 300.000,00 |
+| São Luís | 211130 | 300.000,00 |
+| Teresinha | 221100 | 300.000,00 |
+| Fortaleza | 230440 | 300.000,00 |
+| João Pessoa | 250750 | 300.000,00 |
+| Recife | 261160 | 300.000,00 |
+| Belo Horizonte | 310620 | 300.000,00 |
+| Contagem | 311860 | 300.000,00 |
+| Lagoa Santa | 313760 | 300.000,00 |
+| Nova Lima | 314480 | 300.000,00 |
+| Pouso Alegre | 315250 | 300.000,00 |
+| Santa Rita do Sapucaí | 315960 | 300.000,00 |
+| Sete Lagoas | 316720 | 300.000,00 |
+| Varginha | 317070 | 300.000,00 |
+| Vitória | 320530 | 300.000,00 |
+| Rio de Janeiro | 330455 | 300.000,00 |
+| São Paulo | 355030 | 300.000,00 |
+| Curitiba | 410690 | 300.000,00 |
+| Maringá | 411520 | 300.000,00 |
+| Pinhais | 411915 | 300.000,00 |
+| Anápolis | 520110 | 300.000,00 |
+| Aparecida de Goiânia | 520140 | 300.000,00 |
+| Goiânia | 520870 | 300.000,00 |
+| Total |  | 6.900.000,00 |
 
 Objetivo: Promover, junto aos municípios, a adoção de instrumentos e procedimentos para melhoria da gestão, do planejamento e execução das ações sanitárias no âmbito do SNVS, de modo, a atender os requisitos para implantação dos requisitos do Sistema de Gestão da Qualidade, ou demais inciativas para qualificação da Gestão Estratégica de Vigilância Sanitária no SNVS - Integravisa, bem como, que estejam em processo de verificação para atendimento aos requisitos para delegação das atividades de inspeção de Boas Práticas de Fabricação.
 
@@ -107,7 +148,22 @@ Nota 1: Os municípios, listados no anexo II a esta Portaria, também, são resp
 
 Relação dos estados e Distrito Federal que coordenam no âmbito das regiões de saúde de seus respectivos territórios, para a promoção de inciativas para a qualificação e capacitação dos profissionais que atuam na vigilância sanitária, buscando a melhoria da organização, gestão, planejamento, com a priorização da atuação das ações vigilância sanitária, baseados nos conceitos e requisitos do Sistema de Gestão da Qualidade e no Gerenciamento do Risco:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>270000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>160000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>28.664,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>510000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>500000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>150000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>240000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>110000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>140000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>280000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>28.408,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>369.560,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Acre | 120000 | 28.408,00 |
+| Alagoas | 270000 | 28.408,00 |
+| Amapá | 160000 | 28.408,00 |
+| Bahia | 290000 | 28.408,00 |
+| Distrito Federal | 530000 | 28.664,00 |
+| Mato Grosso | 510000 | 28.408,00 |
+| Mato Grosso do Sul | 500000 | 28.408,00 |
+| Pará | 150000 | 28.408,00 |
+| Rio Grande do Norte | 240000 | 28.408,00 |
+| Rondônia | 110000 | 28.408,00 |
+| Roraima | 140000 | 28.408,00 |
+| Sergipe | 280000 | 28.408,00 |
+| Tocantins | 170000 | 28.408,00 |
+| Total |  | 369.560,00 |
 
 Objetivo: Promover, junto aos estados e DF, nas suas respectivas regiões de saúde, a ampla discussão e a promoção para a adoção de instrumentos e procedimentos para melhoria da gestão, do planejamento e priorização na execução das ações sanitárias no âmbito do SNVS, baseadas nas diretrizes e requisitos do Sistema de Gestão da Qualidade e no Gerenciamento de Risco.
 
@@ -125,7 +181,31 @@ Nota 2: Todos os estados e o Distrito Federal são responsáveis pela coordenaç
 
 Relação dos Laboratórios de Saúde Pública, estaduais e do Distrito Federal, que possuem capacidade técnica e perfil analítico para atendimento às análises previstas para o ciclo 2022-2023 do Programa Nacional de Monitoramento de Microrganismos Resistentes e Resíduos de Antimicrobianos em Alimentos (Programa Monitora Alimentos AMR), relacionados ao Plano de Ação da Vigilância Sanitária em Resistência aos Antimicrobianos (PAN-VISA):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alagoas</p></td>      <td rowspan="1" colspan="1"><p>270000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bahia</p></td>      <td rowspan="1" colspan="1"><p>290000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ceará</p></td>      <td rowspan="1" colspan="1"><p>230000</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>530000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Goiás</p></td>      <td rowspan="1" colspan="1"><p>520000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>210000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>500000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>310000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>150000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraná</p></td>      <td rowspan="1" colspan="1"><p>410000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paraíba</p></td>      <td rowspan="1" colspan="1"><p>250000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>260000</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí</p></td>      <td rowspan="1" colspan="1"><p>220000</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>330000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>430000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>240000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>110000</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>140000</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santa Catarina</p></td>      <td rowspan="1" colspan="1"><p>420000</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sergipe</p></td>      <td rowspan="1" colspan="1"><p>280000</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>350000</p></td>      <td rowspan="1" colspan="1"><p>400.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>170000</p></td>      <td rowspan="1" colspan="1"><p>80.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>4.160.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| Alagoas | 270000 | 200.000,00 |
+| Bahia | 290000 | 200.000,00 |
+| Ceará | 230000 | 80.000,00 |
+| Distrito Federal | 530000 | 200.000,00 |
+| Goiás | 520000 | 200.000,00 |
+| Maranhão | 210000 | 200.000,00 |
+| Mato Grosso do Sul | 500000 | 200.000,00 |
+| Minas Gerais | 310000 | 400.000,00 |
+| Pará | 150000 | 200.000,00 |
+| Paraná | 410000 | 200.000,00 |
+| Paraíba | 250000 | 200.000,00 |
+| Pernambuco | 260000 | 80.000,00 |
+| Piauí | 220000 | 80.000,00 |
+| Rio de Janeiro | 330000 | 200.000,00 |
+| Rio Grande do Sul | 430000 | 400.000,00 |
+| Rio Grande do Norte | 240000 | 200.000,00 |
+| Rondônia | 110000 | 80.000,00 |
+| Roraima | 140000 | 80.000,00 |
+| Santa Catarina | 420000 | 200.000,00 |
+| Sergipe | 280000 | 80.000,00 |
+| São Paulo | 350000 | 400.000,00 |
+| Tocantins | 170000 | 80.000,00 |
+| Total |  | 4.160.000,00 |
 
 Objetivo: Promover ações de monitoramento de alimentos, com foco na resistência aos antimicrobianos, previstas no Plano de Ação de Prevenção e Controle da Vigilância Sanitária em Resistência aos Antimicrobianos.
 
@@ -143,7 +223,10 @@ Nota 2: Os estados e o Distrito Federal se comprometem a colaborar com os munic�
 
 Relação dos Laboratórios municipais, que possuem capacidade técnica e perfil analítico para atendimento às análises previstas para o ciclo 2022-2023 do Programa Nacional de Monitoramento de Microrganismos Resistentes e Resíduos de Antimicrobianos em Alimentos (Programa Monitora Alimentos AMR), relacionados ao Plano de Ação da Vigilância Sanitária em Resistência aos Antimicrobianos (PAN-VISA):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO IBGE</p></td>      <td rowspan="1" colspan="1"><p>VALOR (EM R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo</p></td>      <td rowspan="1" colspan="1"><p>355030</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>    </tbody>   </table>
+| MUNICÍPIO | CÓDIGO DO IBGE | VALOR (EM R$) |
+| --- | --- | --- |
+| São Paulo | 355030 | 200.000,00 |
+| Total |  | 200.000,00 |
 
 Objetivo: Promover ações de monitoramento de alimentos, com foco na resistência aos antimicrobianos, previstas no Plano de Ação de Prevenção e Controle da Vigilância Sanitária em Resistência aos Antimicrobianos.
 

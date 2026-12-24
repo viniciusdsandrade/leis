@@ -27,10 +27,16 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Brasil Data Ltda.</p> </td> <td> <p>03.866.392/0001-64</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3252013, nome: MEGA PDV, versão: 1.0, código MD-5: AC6101A7C88D0E3DC70EBE616F4989EE * MEGAPDV</p> </td> </tr><tr><td> <p>Dogo &amp; Dogo Consultoria em Informática Ltda.</p> </td> <td> <p>65.732.976/0001-02</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL3422013, nome: PecfCaixa, versão: 1.0.0, código MD-5: dfd086b5e3d932b314c17b65c172cfd3 *PecfCaixa.jar</p> </td> </tr><tr><td> <p>MITROS INFORMÁTICA LTDA</p> </td> <td> <p>08.606.654/0001-75</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2732013, nome: Mitros Frente de Loja, versão: 2.2.2.0, código MD-5: 7374C48D28174A4F4093B22F55540449 *CAIXA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Brasil Data Ltda. | 03.866.392/0001-64 | Laudo de Análise Funcional de PAF-ECF número: POL3252013, nome: MEGA PDV, versão: 1.0, código MD-5: AC6101A7C88D0E3DC70EBE616F4989EE \* MEGAPDV |
+| Dogo &amp; Dogo Consultoria em Informática Ltda. | 65.732.976/0001-02 | Laudo de Análise Funcional de PAF-ECF número: POL3422013, nome: PecfCaixa, versão: 1.0.0, código MD-5: dfd086b5e3d932b314c17b65c172cfd3 \*PecfCaixa.jar |
+| MITROS INFORMÁTICA LTDA | 08.606.654/0001-75 | Laudo de Análise Funcional de PAF-ECF número: POL2732013, nome: Mitros Frente de Loja, versão: 2.2.2.0, código MD-5: 7374C48D28174A4F4093B22F55540449 \*CAIXA |
 
 2\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p> </p> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>ARROBBA SISTEMAS LTDA</p> </td> <td> <p>03.755.263/0001-07</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL 0362013, nome: @PDV, versão: 1.0, código MD-5: 41a7e90adf8275a4aa3a7f29094Ca9af</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| ARROBBA SISTEMAS LTDA | 03.755.263/0001-07 | Laudo de Análise Funcional de PAF-ECF número: IFL 0362013, nome: @PDV, versão: 1.0, código MD-5: 41a7e90adf8275a4aa3a7f29094Ca9af |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

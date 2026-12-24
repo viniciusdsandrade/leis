@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66285/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66285/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66285"
-sha256_texto: "65fc7b6e729b8aa58be3e335bf138ccbd2a087abebbc6b8aadbc2494d0e07ccb"
+sha256_texto: "118d54fb493d560fd62c9ff603dbba17996c2ae9d3b7aa745fdbc17553616eae"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/PPA nº 12, de 14 de julho de 2015
@@ -25,7 +25,14 @@ O INSPETOR-CHEFE SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM PONTA PORÃ/MS, no u
 
 **Art. 1º** - Autorizar os procedimentos diferenciados aplicados à admissão temporária na hipótese prevista no inciso I, do caput do art. 2º da Instrução Normativa RFB 1361/13, quando o local da primeira entrada dos bens no País for o município de Ponta Porã/MS, nos termos do art. 48 Instrução Normativa RFB 1361, de 21 de Maio de 2013, enfatizando-se que o órgão solicitante, Federação Paranaense de Motociclismo, CNPJ 76.659.572/0001-49, ficará responsável pelo cumprimento das exigências e formalidades estabelecidas na Instrução Normativa citada.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Piloto</p>  		</td>  		<td>  			<p>Dados  			do Veículo</p>  		</td>  		<td>  			<p>Data  			do Evento</p>  		</td>  		<td>  			<p>Local  			do Evento</p>  		</td>  	</tr>  	<tr>  		<td rowspan="2">  			<p>Agenor  			Blans Rodrigues</p>  		</td>  		<td rowspan="2">  			<p>Moto:  			KX 250F Chassi: JKAKXMZC3FA026100</p>  		</td>  		<td>  			<p>25/07/2015  			e 26/07/2015</p>  		</td>  		<td>  			<p>Curitiba</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15/08/2015  			e 16/08/2015</p>  		</td>  		<td>  			<p>Guarapuava</p>  		</td>  	</tr>  	<tr>  		<td rowspan="3">  			<p>Fabrício  			Mateus Moreia</p>  		</td>  		<td rowspan="3">  			<p>Moto:  			KTM 250 SXF Chassi: VBKMXJ434FMI22254</p>  		</td>  		<td>  			<p>05/09/2015  			e 06/09/2015</p>  		</td>  		<td>  			<p>Ubiratã  			ou Nova Aurora</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10/10/2015  			e 11/10/2015</p>  		</td>  		<td>  			<p>Ubiratã  			ou Nova Aurora</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14/11/2015  			e 15/11/2015</p>  		</td>  		<td>  			<p>Siqueira  			Campo</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Piloto</td><td>Dados do Veículo</td><td>Data do Evento</td><td>Local do Evento</td></tr>
+<tr><td rowspan="2">Agenor Blans Rodrigues</td><td rowspan="2">Moto: KX 250F Chassi: JKAKXMZC3FA026100</td><td>25/07/2015 e 26/07/2015</td><td>Curitiba</td></tr>
+<tr><td>15/08/2015 e 16/08/2015</td><td>Guarapuava</td></tr>
+<tr><td rowspan="3">Fabrício Mateus Moreia</td><td rowspan="3">Moto: KTM 250 SXF Chassi: VBKMXJ434FMI22254</td><td>05/09/2015 e 06/09/2015</td><td>Ubiratã ou Nova Aurora</td></tr>
+<tr><td>10/10/2015 e 11/10/2015</td><td>Ubiratã ou Nova Aurora</td></tr>
+<tr><td>14/11/2015 e 15/11/2015</td><td>Siqueira Campo</td></tr>
+</table>
 
 **Art. 2º** - Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

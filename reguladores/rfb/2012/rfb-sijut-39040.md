@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39040"
-sha256_texto: "c70b3f94d8b3166c59654499539c728cdbfe3fe3ff84e500162d7d3c53991a63"
+sha256_texto: "baf8b34d45d7eea305d22641ae3a0a4f5bb214655f43707edcb958f2729cd6c0"
 baixado_em: "2026-10-21"
 ---
 # Portaria RFB nº 2441, de 30 de novembro de 2012
@@ -29,7 +29,31 @@ O SECRETÁRIO DA RECEITA FEDERAL DO BRASIL no uso da atribuição que lhe confer
 
 Agências da Receita Federal do Brasil
 
-<table>   <tr>    <td>    <p>Região Fiscal </p>    </td>    <td>    <p>Unidades Jurisdicionantes Delegacias da Receita Federal    do Brasil </p>    </td>    <td>    <p>Localidades </p>    </td>    <td>    <p>Classes </p>    </td>   </tr>   <tr>    <td rowspan="22">    <p>2a. </p>    </td>    <td rowspan="6">    <p>Belém (PA) </p>    </td>    <td>    <p>Abaetetuba (PA) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Ananindeua (PA) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Capanema (PA) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Castanhal (PA) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Paragominas (PA) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>São Miguel do Guamá (PA) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Boa Vista (RR) </p>    </td>    <td>    <p>Caracaraí (RR) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Ji-Paraná (RO) </p>    </td>    <td>    <p>Cacoal (RO) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td rowspan="6">    <p>Manaus (AM) </p>    </td>    <td>    <p>Humaitá (AM) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Manacapuru (AM) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Maués    (AM) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Parintins    (AM) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>São Gabriel da Cachoeira (AM) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Tefé    (AM) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td rowspan="2">    <p>Marabá (PA) </p>    </td>    <td>    <p>Redenção (PA) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Tucuruí (PA) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Porto Velho (RO) </p>    </td>    <td>    <p>Ariquemes (RO) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Rio Branco (AC) </p>    </td>    <td>    <p>Sena Madureira (AC) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td rowspan="4">    <p>Santarém (PA) </p>    </td>    <td>    <p>Altamira (PA) </p>    </td>    <td>    <p>C </p>    </td>   </tr>   <tr>    <td>    <p>Itaituba (PA) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Novo Progresso (PA) </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>Oriximiná (PA) </p>    </td>    <td>    <p>D </p>    </td>   </tr>  </table>
+<table>
+<tr><td>Região Fiscal</td><td>Unidades Jurisdicionantes Delegacias da Receita Federal do Brasil</td><td>Localidades</td><td>Classes</td></tr>
+<tr><td rowspan="22">2a.</td><td rowspan="6">Belém (PA)</td><td>Abaetetuba (PA)</td><td>C</td></tr>
+<tr><td>Ananindeua (PA)</td><td>C</td></tr>
+<tr><td>Capanema (PA)</td><td>C</td></tr>
+<tr><td>Castanhal (PA)</td><td>C</td></tr>
+<tr><td>Paragominas (PA)</td><td>D</td></tr>
+<tr><td>São Miguel do Guamá (PA)</td><td>D</td></tr>
+<tr><td>Boa Vista (RR)</td><td>Caracaraí (RR)</td><td>D</td></tr>
+<tr><td>Ji-Paraná (RO)</td><td>Cacoal (RO)</td><td>C</td></tr>
+<tr><td rowspan="6">Manaus (AM)</td><td>Humaitá (AM)</td><td>D</td></tr>
+<tr><td>Manacapuru (AM)</td><td>D</td></tr>
+<tr><td>Maués (AM)</td><td>D</td></tr>
+<tr><td>Parintins (AM)</td><td>D</td></tr>
+<tr><td>São Gabriel da Cachoeira (AM)</td><td>D</td></tr>
+<tr><td>Tefé (AM)</td><td>D</td></tr>
+<tr><td rowspan="2">Marabá (PA)</td><td>Redenção (PA)</td><td>C</td></tr>
+<tr><td>Tucuruí (PA)</td><td>C</td></tr>
+<tr><td>Porto Velho (RO)</td><td>Ariquemes (RO)</td><td>C</td></tr>
+<tr><td>Rio Branco (AC)</td><td>Sena Madureira (AC)</td><td>D</td></tr>
+<tr><td rowspan="4">Santarém (PA)</td><td>Altamira (PA)</td><td>C</td></tr>
+<tr><td>Itaituba (PA)</td><td>D</td></tr>
+<tr><td>Novo Progresso (PA)</td><td>D</td></tr>
+<tr><td>Oriximiná (PA)</td><td>D</td></tr>
+</table>
 
 ## ANEXO IX
 

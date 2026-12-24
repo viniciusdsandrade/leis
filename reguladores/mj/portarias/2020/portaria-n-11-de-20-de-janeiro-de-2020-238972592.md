@@ -19,6 +19,148 @@ PORTARIA Nº 11, DE 20 DE JANEIRO DE 2020
 
 O Coordenador de Política de Classificação Indicativa Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Filme: JUDY (Reino Unido - 2019)</p></td></tr><tr><td><p>Produtor(es): David Livingstone</p></td></tr><tr><td><p>Diretor(es): Rupert Goold</p></td></tr><tr><td><p>Distribuidor(es): SM Distribuidora de Filmes Ltda</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Drama/Biografia</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Violência , Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000019/2020-31</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Filme: O DATE PERFEITO (THE PERFECT DATE, Estados Unidos da América - 2019)</p></td></tr><tr><td><p>Diretor(es): Chris Nelson</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td></tr><tr><td><p>Gênero: Romance</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Contém: Violência , Drogas Lícitas e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.000038/2020-67</p></td></tr><tr><td></td></tr><tr><td><p>Filme: ZERANDO A VIDA (THE DO-VER, Estados Unidos da América - 2016)</p></td></tr><tr><td><p>Diretor(es): Steven Brill</p></td></tr><tr><td><p>Distribuidor(es): NETFLIX</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Gênero: Comédia</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Contém: Drogas , Violência e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.000041/2020-81</p></td></tr><tr><td></td></tr><tr><td><p>Filme: O MELHOR VERÃO DAS NOSSAS VIDAS (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Denis Knauth</p></td></tr><tr><td><p>Diretor(es): Adolpho Knauth</p></td></tr><tr><td><p>Distribuidor(es): GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Aventura/Comédia/Infantil</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.000084/2020-66</p></td></tr><tr><td><p>Requerente: GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: PEDRO COELHO 2 - O FUGITIVO - TRAILER 2G (PETER RABBIT 2 - THE RUNAWAY, Austrália / Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): Will Gluck</p></td></tr><tr><td><p>Diretor(es): Will Gluck</p></td></tr><tr><td><p>Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Gênero: Aventura/Comédia</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.000102/2020-18</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Trailer: BLOODSHOT - TRAILER 2K (BLOODSHOT, Estados Unidos da América - 2020)</p></td></tr><tr><td><p>Produtor(es): Matthew Antoun</p></td></tr><tr><td><p>Diretor(es): Dave Wilson (II)</p></td></tr><tr><td><p>Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 10 (dez) anos</p></td></tr><tr><td><p>Gênero: Ação/Suspense</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Violência</p></td></tr><tr><td><p>Processo: 08017.000103/2020-54</p></td></tr><tr><td><p>Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI</p></td></tr><tr><td></td></tr><tr><td><p>Novela: AMOR DE MÃE (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): Central Globo de Produção</p></td></tr><tr><td><p>Diretor(es): José Luiz Villamarim</p></td></tr><tr><td><p>Distribuidor(es): Globo Comunicação e Participações S/A</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Recomenda-se sua exibição a partir das vinte e uma horas</p></td></tr><tr><td><p>Contém: Drogas , Violência e Conteúdo Sexual</p></td></tr><tr><td><p>Processo: 08017.001450/2019-61</p></td></tr><tr><td><p>Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A</p></td></tr><tr><td></td></tr><tr><td><p>Série: SUCCESSION - 1ª TEMPORADA (SUCCESSION, Estados Unidos da América - 2018)</p></td></tr><tr><td><p>Distribuidor(es): HBO</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos</p></td></tr><tr><td><p>Contém: Drogas , Conteúdo Sexual e Linguagem Imprópria</p></td></tr><tr><td><p>Processo: 08017.001925/2019-19</p></td></tr></table>
+Filme: JUDY (Reino Unido - 2019)
+
+Produtor(es): David Livingstone
+
+Diretor(es): Rupert Goold
+
+Distribuidor(es): SM Distribuidora de Filmes Ltda
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama/Biografia
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.000019/2020-31
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Filme: O DATE PERFEITO (THE PERFECT DATE, Estados Unidos da América - 2019)
+
+Diretor(es): Chris Nelson
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Romance
+
+Classificação Atribuída: não recomendado para menores de 10 (dez) anos
+
+Contém: Violência , Drogas Lícitas e Linguagem Imprópria
+
+Processo: 08017.000038/2020-67
+
+Filme: ZERANDO A VIDA (THE DO-VER, Estados Unidos da América - 2016)
+
+Diretor(es): Steven Brill
+
+Distribuidor(es): NETFLIX
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Comédia
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Drogas , Violência e Conteúdo Sexual
+
+Processo: 08017.000041/2020-81
+
+Filme: O MELHOR VERÃO DAS NOSSAS VIDAS (Brasil - 2019)
+
+Produtor(es): Denis Knauth
+
+Diretor(es): Adolpho Knauth
+
+Distribuidor(es): GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.
+
+Classificação Pretendida: livre
+
+Gênero: Aventura/Comédia/Infantil
+
+Classificação Atribuída: livre
+
+Processo: 08017.000084/2020-66
+
+Requerente: GALERIA DISTRIBUIDORA AUDIOVISUAL LTDA.
+
+Trailer: PEDRO COELHO 2 - O FUGITIVO - TRAILER 2G (PETER RABBIT 2 - THE RUNAWAY, Austrália / Estados Unidos da América - 2020)
+
+Produtor(es): Will Gluck
+
+Diretor(es): Will Gluck
+
+Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.
+
+Classificação Pretendida: livre
+
+Gênero: Aventura/Comédia
+
+Classificação Atribuída: livre
+
+Processo: 08017.000102/2020-18
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Trailer: BLOODSHOT - TRAILER 2K (BLOODSHOT, Estados Unidos da América - 2020)
+
+Produtor(es): Matthew Antoun
+
+Diretor(es): Dave Wilson (II)
+
+Distribuidor(es): COLUMBIA TRISTAR FILMES DO BRASIL LTDA.
+
+Classificação Pretendida: não recomendado para menores de 10 (dez) anos
+
+Gênero: Ação/Suspense
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Violência
+
+Processo: 08017.000103/2020-54
+
+Requerente: SET - SERVIÇOS EMPRESARIAIS EIRELI
+
+Novela: AMOR DE MÃE (Brasil - 2019)
+
+Produtor(es): Central Globo de Produção
+
+Diretor(es): José Luiz Villamarim
+
+Distribuidor(es): Globo Comunicação e Participações S/A
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Recomenda-se sua exibição a partir das vinte e uma horas
+
+Contém: Drogas , Violência e Conteúdo Sexual
+
+Processo: 08017.001450/2019-61
+
+Requerente: GLOBO COMUNICAÇÃO E PARTICIPAÇÕES S/A
+
+Série: SUCCESSION - 1ª TEMPORADA (SUCCESSION, Estados Unidos da América - 2018)
+
+Distribuidor(es): HBO
+
+Classificação Pretendida: não recomendado para menores de 16 (dezesseis) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 16 (dezesseis) anos
+
+Contém: Drogas , Conteúdo Sexual e Linguagem Imprópria
+
+Processo: 08017.001925/2019-19
 
 EDUARDO DE ARAÚJO NEPOMUCENO

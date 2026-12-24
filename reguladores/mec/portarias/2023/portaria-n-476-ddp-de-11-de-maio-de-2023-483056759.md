@@ -29,6 +29,12 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Priscila Juceli Romanoski</p></td>      <td rowspan="1" colspan="1"><p>9,71</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Milena Amorim Zuchetto</p></td>      <td rowspan="1" colspan="1"><p>9,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Liliana Antoniolli</p></td>      <td rowspan="1" colspan="1"><p>8,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Almeida de Oliveira Esteves</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Greici Capellari Fabrizzio</p></td>      <td rowspan="1" colspan="1"><p>7,65</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Priscila Juceli Romanoski | 9,71 |
+| 2º | Milena Amorim Zuchetto | 9,35 |
+| 3º | Liliana Antoniolli | 8,66 |
+| 4º | Gabriela Almeida de Oliveira Esteves | 8,36 |
+| 5º | Greici Capellari Fabrizzio | 7,65 |
 
 CARLA CERDOTE DA SILVA

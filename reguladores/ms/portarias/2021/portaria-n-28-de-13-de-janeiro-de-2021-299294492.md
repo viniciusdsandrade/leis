@@ -37,7 +37,9 @@ CÓRNEA/ESCLERA: 24.07
 
 MATO GROSSO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 10 MT 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 10 MT 01
+
+IV - membro: Maria Carolina Marquezan da Silva, oftalmologista, CRM 6017 - MT.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada no art. 8° da Portaria nº 139/SAS/MS, de 28 de janeiro de 2019, publicada no Diário Oficial da União nº 23, de 1º de fevereiro de 2019, Seção 1, página 61, o membro a seguir:
 
@@ -45,7 +47,9 @@ FÍGADO: 24.09
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 01 MG 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Quelson Coelho Lisboa, gastroenterologista, CRM 45711 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 01 MG 04
+
+VIII - membro: Quelson Coelho Lisboa, gastroenterologista, CRM 45711 - MG.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

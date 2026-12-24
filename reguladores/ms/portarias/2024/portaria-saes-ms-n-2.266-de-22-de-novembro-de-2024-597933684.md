@@ -41,7 +41,15 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 20 MG 11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Mater Dei SA - Hospital Mater Dei Sa Betim</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 16.676.520/0008-25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9696733</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Via expressa, nº 15500, Bairro Duque de Caxias, Betim - MG, CEP 32.673-440.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 12 20 MG 11
+
+I - denominação: Hospital Mater Dei SA - Hospital Mater Dei Sa Betim
+
+II - CNPJ: 16.676.520/0008-25
+
+III - CNES: 9696733
+
+IV - endereço: Via expressa, nº 15500, Bairro Duque de Caxias, Betim - MG, CEP 32.673-440.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido musculoesquelético às equipes de saúde a seguir identificadas:
 
@@ -49,7 +57,25 @@ TRANSPLANTE DE TECIDO MUSCULOESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 MG 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444-MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro : Roberto Zambelli de Almeida Pinto, ortopedista e traumatologista, CRM 39118 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Luiz Claudio de Moura França, ortopedista e traumatologista, CRM 28780 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro : Thiago Daniel Macedo Silva, ortopedista e traumatologista, CRM 55927 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro : Bruno Fares Dias, ortopedista e traumatologista, CRM 49903 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro : Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Joao Wagner Junqueira Pellucci, ortopedista e traumatologista, CRM 8750 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro Gustavo Rocha de Carvalho, ortopedista e traumatologista, CRM 59562 - MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Gustavus Lemos Ribeiro Melo, ortopedista e traumatologista, CRM 42351 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 12 20 MG 17
+
+I - responsável técnico: Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444-MG
+
+II - membro : Roberto Zambelli de Almeida Pinto, ortopedista e traumatologista, CRM 39118 - MG;
+
+III - membro: Luiz Claudio de Moura França, ortopedista e traumatologista, CRM 28780 - MG;
+
+IV - membro : Thiago Daniel Macedo Silva, ortopedista e traumatologista, CRM 55927 - MG;
+
+V - membro : Bruno Fares Dias, ortopedista e traumatologista, CRM 49903 - MG;
+
+VI - membro : Ricardo Horta Miranda, ortopedista e traumatologista, CRM 25444 - MG;
+
+VII - membro: Joao Wagner Junqueira Pellucci, ortopedista e traumatologista, CRM 8750 - MG;
+
+VIII - membro Gustavo Rocha de Carvalho, ortopedista e traumatologista, CRM 59562 - MG
+
+IX - membro: Gustavus Lemos Ribeiro Melo, ortopedista e traumatologista, CRM 42351 - MG.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde, terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

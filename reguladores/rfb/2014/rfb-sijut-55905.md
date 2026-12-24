@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55905/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55905/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55905"
-sha256_texto: "eb33675a908787ef8df4fb734d86c574ba7332ba74423c04884170bc38b5595f"
+sha256_texto: "b2449beb8cb22139b8df1a7d18be5fbc1432c37c70229286420461b336b3126a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 12, de 4 de setembro de 2014
@@ -25,7 +25,13 @@ O CHEFE DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FEDERAL DO BR
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>  			<col>  			<col>  			<col>  			<tr>  				<td>  					<p>Nome</p>  				</td>  				<td>  					<p>CPF</p>  				</td>  				<td>  					<p>Nº  					processo</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>MARIA  					DOS ANJOS DE MACEDO VIEIRA</p>  				</td>  				<td>  					<p>775.061.629-20</p>  				</td>  				<td>  					<p>15165.722346/2014-61</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>DOUGLAS  					TELES BIELLA</p>  				</td>  				<td>  					<p>085.912.999-30</p>  				</td>  				<td>  					<p>15165.722347/2014-13</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>RENAN  					BENDER DELFES DOS SANTOS</p>  				</td>  				<td>  					<p>077.917.519-09</p>  				</td>  				<td>  					<p>15165.722348/2014-50</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>AMANDA  					GRAVIESZ FARIA</p>  				</td>  				<td>  					<p>089.688.929-70</p>  				</td>  				<td>  					<p>15165.722349/2014-02</p>  				</td>  			</tr>  			<tr>  				<td>  					<p>VANESSA  					APARECIDA COSTA</p>  				</td>  				<td>  					<p>040.363.709-01</p>  				</td>  				<td>  					<p>15165.722350/2014-29</p>  				</td>  			</tr>  		</table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| MARIA DOS ANJOS DE MACEDO VIEIRA | 775.061.629-20 | 15165.722346/2014-61 |
+| DOUGLAS TELES BIELLA | 085.912.999-30 | 15165.722347/2014-13 |
+| RENAN BENDER DELFES DOS SANTOS | 077.917.519-09 | 15165.722348/2014-50 |
+| AMANDA GRAVIESZ FARIA | 089.688.929-70 | 15165.722349/2014-02 |
+| VANESSA APARECIDA COSTA | 040.363.709-01 | 15165.722350/2014-29 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

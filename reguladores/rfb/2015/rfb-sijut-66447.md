@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66447/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66447/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66447"
-sha256_texto: "ae7b308c7bf1a6812e1c5e7524dda8288cd8c08891e3a4aaeb68fcd86acaec47"
+sha256_texto: "1ba9cb0f775492f13c16dde18b2a284763dfb4a2f1dd90c5745c57488826272d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 43, de 17 de julho de 2015
@@ -25,15 +25,22 @@ O CHEFE DA SEÇÃO DE ADMINISTRAÇÃO ADUANEIRA DA DELEGACIA DA RECEITA FEDERAL 
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Cleber  			dos Santos Souza</p>  		</td>  		<td>  			<p>075.911.466-88</p>  		</td>  		<td>  			<p>13895.720172/2015-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Lucas  			do Prado Souza</p>  		</td>  		<td>  			<p>434.924.038-16</p>  		</td>  		<td>  			<p>13895.720217/2015-49</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| Cleber dos Santos Souza | 075.911.466-88 | 13895.720172/2015-11 |
+| Lucas do Prado Souza | 434.924.038-16 | 13895.720217/2015-49 |
 
 **Art. 2º** Cancelar no Registro de Ajudantes de Despachante Aduaneiro, em razão de inclusão no Registro de Despachantes Aduaneiros, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Janete  			Maria Abrantes Barbosa da Silva</p>  		</td>  		<td>  			<p>684.339.488-49</p>  		</td>  		<td>  			<p>10814.005152/2002-58</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| Janete Maria Abrantes Barbosa da Silva | 684.339.488-49 | 10814.005152/2002-58 |
 
 **Art. 3º** Incluir no Registro de Despachantes Aduaneiros a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Janete  			Maria Abrantes Barbosa da Silva</p>  		</td>  		<td>  			<p>684.339.488-49</p>  		</td>  		<td>  			<p>10314.723829/2015-99</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO Nº |
+| --- | --- | --- |
+| Janete Maria Abrantes Barbosa da Silva | 684.339.488-49 | 10314.723829/2015-99 |
 
 **Art.4º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -27,7 +27,9 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 66: Departamento de Energia Elétrica - Processo nº 23071.917274/2024-87 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>IAGO ZANUTI BIUNDINI</p></td>      <td rowspan="1" colspan="1"><p>6,86</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | IAGO ZANUTI BIUNDINI | 6,86 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

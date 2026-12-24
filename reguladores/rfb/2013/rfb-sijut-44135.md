@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44135/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44135/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44135"
-sha256_texto: "f30e093b119c68a60476342eec8146a4951d1843e29c302ca858d6d404f161e4"
+sha256_texto: "bae025e4fe15d87efc2bb838a68c5432667355de73a59e6d59dafa306717f94e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 21, de 24 de julho de 2013
@@ -25,7 +25,13 @@ O CHEFE SUBSTITUTO DO SERVIÇO DE DESPACHO ADUANEIRO DA INSPETORIA DA RECEITA FE
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>Nome    </p>    </td>    <td>    <p>CPF    </p>    </td>    <td>    <p>Nº    processo </p>    </td>   </tr>   <tr>    <td>    <p>CHRISTIAN    SANDKE </p>    </td>    <td>    <p>002.297.477-60    </p>    </td>    <td>    <p>15165.722268/2013-13    </p>    </td>   </tr>   <tr>    <td>    <p>ERICA    DE LUCA SOARES </p>    </td>    <td>    <p>092.854.429-00    </p>    </td>    <td>    <p>15165.722269/2013-68    </p>    </td>   </tr>   <tr>    <td>    <p>DAIANY    CAROLINE OLIVEIRA </p>    </td>    <td>    <p>096.688.849-90    </p>    </td>    <td>    <p>15165.722270/2013-92    </p>    </td>   </tr>   <tr>    <td>    <p>FRANCIELE    PAULA MOREIRA DORNELAS </p>    </td>    <td>    <p>048.824.069-77    </p>    </td>    <td>    <p>15165.722271/2013-37    </p>    </td>   </tr>   <tr>    <td>    <p>LUCIANE    SOLANGE ROIWAS </p>    </td>    <td>    <p>034.580.549-60    </p>    </td>    <td>    <p>15165.722272/2013-81    </p>    </td>   </tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| CHRISTIAN SANDKE | 002.297.477-60 | 15165.722268/2013-13 |
+| ERICA DE LUCA SOARES | 092.854.429-00 | 15165.722269/2013-68 |
+| DAIANY CAROLINE OLIVEIRA | 096.688.849-90 | 15165.722270/2013-92 |
+| FRANCIELE PAULA MOREIRA DORNELAS | 048.824.069-77 | 15165.722271/2013-37 |
+| LUCIANE SOLANGE ROIWAS | 034.580.549-60 | 15165.722272/2013-81 |
 
 **Art. 2º** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

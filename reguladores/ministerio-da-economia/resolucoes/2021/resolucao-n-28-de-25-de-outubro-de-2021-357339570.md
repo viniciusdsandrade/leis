@@ -23,13 +23,21 @@ O PRESIDENTE DA COFIEX, no uso de suas atribuições conferidas pelo Parágrafo 
 
 Autorizar, com as ressalvas estipuladas, a preparação do Projeto, nos seguintes termos:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>1. Nome:</strong>Projeto Integrado de Segurança Hídrica, Sustentabilidade Ambiental e Desenvolvimento Socioprodutivo da Bacia dos rios</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Piauí e Canindé Estado do Piauí - Piauí Sustentável e Inclusivo (PSI)</p></td>     </tr>    </tbody>   </table>
+**1. Nome:**Projeto Integrado de Segurança Hídrica, Sustentabilidade Ambiental e Desenvolvimento Socioprodutivo da Bacia dos rios
+
+Piauí e Canindé Estado do Piauí - Piauí Sustentável e Inclusivo (PSI)
 
 2\. Mutuário: Estado do Piauí
 
 3\. Garantidor: República Federativa do Brasil
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>4. Entidade Financiadora:</strong>Banco Interamericano de Desenvolvimento - BID e Fundo Internacional para o Desenvolvimento da</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agricultura - FIDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>5. Valor do Empréstimo:</strong>até USD 100.000.000,00 - Banco Interamericano de Desenvolvimento - BID</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>até USD 18.000.000,00 - Fundo Internacional para o Desenvolvimento da Agricultura - FIDA</p></td>     </tr>    </tbody>   </table>
+**4. Entidade Financiadora:**Banco Interamericano de Desenvolvimento - BID e Fundo Internacional para o Desenvolvimento da
+
+Agricultura - FIDA
+
+**5. Valor do Empréstimo:**até USD 100.000.000,00 - Banco Interamericano de Desenvolvimento - BID
+
+até USD 18.000.000,00 - Fundo Internacional para o Desenvolvimento da Agricultura - FIDA
 
 6\. Valor da Contrapartida: no mínimo 20 % do total do Projeto a ser contratado com cada Entidade Financiadora
 

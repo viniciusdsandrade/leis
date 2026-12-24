@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62136/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62136/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62136"
-sha256_texto: "9321c11cf38eeb969d6a6c0b656ee7f17fce1e0d6ac43aecfe2ab27a1e47e953"
+sha256_texto: "c0f9ca4b7270cc3609c9bcabe2735729b26808475adaf3c2932bf891ab67361f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 6, de 16 de março de 2015
@@ -27,7 +27,19 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.208.376/0001-06</p>  		</td>  		<td>  			<p>KAYANA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>M</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			TIO ZÉ PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			TIO ZÉ OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>H</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL OURO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL OURO</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL PRATA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL PRATA</p>  		</td>  		<td>  			<p>Até  			180ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.401.377/0001-18</p>  		</td>  		<td>  			<p>CACHAÇA  			PALMITAL PRATA</p>  		</td>  		<td>  			<p>De  			376ml até 670ml</p>  		</td>  		<td>  			<p>2208.40.00-3</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 08.208.376/0001-06 | KAYANA | De 376ml até 670ml | 2208.40.00-3 | M |
+| 18.401.377/0001-18 | CACHAÇA TIO ZÉ PRATA | De 376ml até 670ml | 2208.40.00-3 | H |
+| 18.401.377/0001-18 | CACHAÇA TIO ZÉ OURO | De 376ml até 670ml | 2208.40.00-3 | H |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL OURO | Até 180ml | 2208.40.00-3 | G |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL OURO | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL OURO | Até 180ml | 2208.40.00-3 | G |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL OURO | De 376ml até 670ml | 2208.40.00-3 | N |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL PRATA | Até 180ml | 2208.40.00-3 | G |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL PRATA | De 671ml até 1000ml | 2208.40.00-3 | Q |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL PRATA | Até 180ml | 2208.40.00-3 | G |
+| 18.401.377/0001-18 | CACHAÇA PALMITAL PRATA | De 376ml até 670ml | 2208.40.00-3 | N |
 
 Art. 2º- Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

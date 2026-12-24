@@ -35,7 +35,9 @@ EULER JOSÉ DOS SANTOS
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade da Federação: DISTRITO FEDERAL</p><p>Processo nº 50000.027511/2021-80</p></td>     </tr>    </tbody>   </table>
+Unidade da Federação: DISTRITO FEDERAL
+
+Processo nº 50000.027511/2021-80
 
 1ª ALTERAÇÃO DO PROGRAMA DE TRABALHO PARA 2022
 
@@ -43,16 +45,43 @@ Relação de Empreendimentos
 
 A - Programa de Elaboração de Projetos
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-011(EPIG)</p></td>      <td rowspan="1" colspan="1"><p>DF-085 (EPTG) e o Eixo Monumental</p></td>      <td rowspan="1" colspan="1"><p>154.652,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa A</p></td>      <td rowspan="1" colspan="1"><p>154.652,18</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia</td><td>Trecho</td><td>Custo (R$)</td></tr>
+<tr><td>DF-011(EPIG)</td><td>DF-085 (EPTG) e o Eixo Monumental</td><td>154.652,18</td></tr>
+<tr><td colspan="2">Total do Programa A</td><td>154.652,18</td></tr>
+</table>
 
 B - Programa de Recuperação de Obras de Arte Especiais - Pontes
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VC-311</p></td>      <td rowspan="1" colspan="1"><p>DF-180 a Ceilândia (Sol Nascente)</p></td>      <td rowspan="1" colspan="1"><p>3.324.874,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-180</p></td>      <td rowspan="1" colspan="1"><p>DF-180 (Rio Melchior)</p></td>      <td rowspan="1" colspan="1"><p>612.086,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-003(EPIA)</p></td>      <td rowspan="1" colspan="1"><p>DF-075 (EPDB) e DF-075 (EPNB)</p></td>      <td rowspan="1" colspan="1"><p>3.446.513,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-079</p></td>      <td rowspan="1" colspan="1"><p>DF-079 (Córrego Vereda da Cruz )</p></td>      <td rowspan="1" colspan="1"><p>1.028.337,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa B</p></td>      <td rowspan="1" colspan="1"><p>8.411.811,73</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia</td><td>Trecho</td><td>Custo (R$)</td></tr>
+<tr><td>VC-311</td><td>DF-180 a Ceilândia (Sol Nascente)</td><td>3.324.874,40</td></tr>
+<tr><td>DF-180</td><td>DF-180 (Rio Melchior)</td><td>612.086,07</td></tr>
+<tr><td>DF-003(EPIA)</td><td>DF-075 (EPDB) e DF-075 (EPNB)</td><td>3.446.513,65</td></tr>
+<tr><td>DF-079</td><td>DF-079 (Córrego Vereda da Cruz )</td><td>1.028.337,61</td></tr>
+<tr><td colspan="2">Total do Programa B</td><td>8.411.811,73</td></tr>
+</table>
 
 C - Programa de Construção de Passarela
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodovia</p></td>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Custo (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF-003(EPIA)</p></td>      <td rowspan="1" colspan="1"><p>DF-009 e DF-010</p></td>      <td rowspan="1" colspan="1"><p>3.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR-020</p></td>      <td rowspan="1" colspan="1"><p>Km 21,3 da rodovia BR-020</p></td>      <td rowspan="1" colspan="1"><p>921.063,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total do Programa C</p></td>      <td rowspan="1" colspan="1"><p>3.921.063,09</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Rodovia</td><td>Trecho</td><td>Custo (R$)</td></tr>
+<tr><td>DF-003(EPIA)</td><td>DF-009 e DF-010</td><td>3.000.000,00</td></tr>
+<tr><td>BR-020</td><td>Km 21,3 da rodovia BR-020</td><td>921.063,09</td></tr>
+<tr><td colspan="2">Total do Programa C</td><td>3.921.063,09</td></tr>
+</table>
 
 Cronograma Financeiro
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Discriminação</p></td>      <td rowspan="1" colspan="4"><p>Trimestre</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Programa de Elaboração de Projetos</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>77.326,09</p></td>      <td rowspan="1" colspan="1"><p>77.326.09</p></td>      <td rowspan="1" colspan="1"><p>154.652,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - Programa de Recuperação de Obras de Artes Especiais - Pontes</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>4.205.905,87</p></td>      <td rowspan="1" colspan="1"><p>4.205.905,86</p></td>      <td rowspan="1" colspan="1"><p>8.411.811,73</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Programa de Construção de Passarela</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>1 .960.531.54</p></td>      <td rowspan="1" colspan="1"><p>1 .960.531.55</p></td>      <td rowspan="1" colspan="1"><p>3.921.063,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total da Unidade da Federação</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>6.243.763,50</p></td>      <td rowspan="1" colspan="1"><p>6.243.763,50</p></td>      <td rowspan="1" colspan="1"><p>12.487.527,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Discriminação</td><td colspan="4">Trimestre</td><td>Total (R$)</td></tr>
+<tr><td></td><td>1º</td><td>2º</td><td>3º</td><td>4º</td><td></td></tr>
+<tr><td>A - Programa de Elaboração de Projetos</td><td>-</td><td>-</td><td>77.326,09</td><td>77.326.09</td><td>154.652,18</td></tr>
+<tr><td>B - Programa de Recuperação de Obras de Artes Especiais - Pontes</td><td>-</td><td>-</td><td>4.205.905,87</td><td>4.205.905,86</td><td>8.411.811,73</td></tr>
+<tr><td>C - Programa de Construção de Passarela</td><td>-</td><td>-</td><td>1 .960.531.54</td><td>1 .960.531.55</td><td>3.921.063,09</td></tr>
+<tr><td>Total da Unidade da Federação</td><td>-</td><td>-</td><td>6.243.763,50</td><td>6.243.763,50</td><td>12.487.527,00</td></tr>
+</table>

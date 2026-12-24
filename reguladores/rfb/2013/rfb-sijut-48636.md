@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48636/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48636/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48636"
-sha256_texto: "0601ee06fe438bb3f2dc759bea6c2d1c49b7ab538a9496128e49b8e737c2d281"
+sha256_texto: "399b253e48b9904924b47ec356074bd74596503345687e0026ae4229aa6fb4b7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/FOR nº 23, de 13 de dezembro de 2013
@@ -25,7 +25,9 @@ O Inspetor Chefe Substituto da Alfândega da Receita Federal do Brasil do Porto 
 
 **Art. 1º** Incluída no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>RENATA LAURINDA CARNEIRO </p>    </td>    <td>    <p>045.229.703-66 </p>    </td>    <td>    <p>11131.721619/2013-13 </p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RENATA LAURINDA CARNEIRO | 045.229.703-66 | 11131.721619/2013-13 |
 
 **Art. 4º** A Ajudante de Despachante Aduaneiro retromencionada deverá, também, incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - CAD-ADUANA, para sua efetivação junto ao Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com o ADE-COANA nº 16, de 8/06/2012, publicado no DOU de 11/06/2012.
 

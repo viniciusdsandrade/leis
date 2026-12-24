@@ -37,4 +37,27 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>ANEXO - I</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Município</p></td></tr><tr><td><p>BA</p></td><td><p>292405</p></td><td><p>7510063</p></td><td><p>Pé de Serra</p></td></tr><tr><td><p>ANEXO - II</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Município</p></td></tr><tr><td><p>CE</p></td><td><p>231410</p></td><td><p>7238231</p></td><td><p>Viçosa do Ceará</p></td></tr><tr><td><p>ANEXO - III</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Município</p></td></tr><tr><td><p>MG</p></td><td><p>310820</p></td><td><p>7389159</p></td><td><p>Bonfinópolis de Minas</p></td></tr><tr><td><p>ANEXO - IV</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Município</p></td></tr><tr><td><p>PE</p></td><td><p>261080</p></td><td><p>6872190</p></td><td><p>Pedra</p></td></tr><tr><td><p>ANEXO - V</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Município</p></td></tr><tr><td><p>RS</p></td><td><p>430471</p></td><td><p>7867018</p></td><td><p>Caraá</p></td></tr><tr><td><p>RS</p></td><td><p>431360</p></td><td><p>7863977</p></td><td><p>Paim Filho</p></td></tr><tr><td><p>ANEXO - VI</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Município</p></td></tr><tr><td><p>SE</p></td><td><p>280740</p></td><td><p>7537158</p></td><td><p>Tobias Barreto</p></td></tr><tr><td><p>ANEXO - VII</p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Município</p></td></tr><tr><td><p>SP</p></td><td><p>352740</p></td><td><p>7525664</p></td><td><p>Lucélia</p></td></tr><tr><td><p>SP</p></td><td><p>355190</p></td><td><p>7873298</p></td><td><p>Severínia</p></td></tr></table>
+| ANEXO - I |  |  |  |
+| --- | --- | --- | --- |
+| UF | IBGE | CNES | Município |
+| BA | 292405 | 7510063 | Pé de Serra |
+| ANEXO - II |  |  |  |
+| UF | IBGE | CNES | Município |
+| CE | 231410 | 7238231 | Viçosa do Ceará |
+| ANEXO - III |  |  |  |
+| UF | IBGE | CNES | Município |
+| MG | 310820 | 7389159 | Bonfinópolis de Minas |
+| ANEXO - IV |  |  |  |
+| UF | IBGE | CNES | Município |
+| PE | 261080 | 6872190 | Pedra |
+| ANEXO - V |  |  |  |
+| UF | IBGE | CNES | Município |
+| RS | 430471 | 7867018 | Caraá |
+| RS | 431360 | 7863977 | Paim Filho |
+| ANEXO - VI |  |  |  |
+| UF | IBGE | CNES | Município |
+| SE | 280740 | 7537158 | Tobias Barreto |
+| ANEXO - VII |  |  |  |
+| UF | IBGE | CNES | Município |
+| SP | 352740 | 7525664 | Lucélia |
+| SP | 355190 | 7873298 | Severínia |

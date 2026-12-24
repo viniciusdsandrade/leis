@@ -29,7 +29,11 @@ Considerando as documentações apresentadas pelo Município de Teixeira de Frei
 
 **Art. 1º** Ficam habilitados leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo e da Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa do estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>293135</p></td><td><p>BA</p></td><td><p>TEIXEIRA DE FREITAS</p></td><td><p>UMMI UNIDADE MUNICIPAL MATERNO INFANTIL</p></td><td><p>5005027</p></td><td><p>MUNICIPAL</p></td><td><p>51.354</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>10</p></td><td><p>525.600,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>51.355</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>4</p></td><td><p>197.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>722.700,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 293135 | BA | TEIXEIRA DE FREITAS | UMMI UNIDADE MUNICIPAL MATERNO INFANTIL | 5005027 | MUNICIPAL | 51.354 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 10 | 525.600,00 |
+|  |  |  |  |  |  | 51.355 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 4 | 197.100,00 |
+| TOTAL |  | 722.700,00 |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** Fica determinado que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

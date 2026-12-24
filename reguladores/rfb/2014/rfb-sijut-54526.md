@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54526/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54526/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54526"
-sha256_texto: "a5d0c0adaf564a5f5b94eff118662b0b32e86f045e6ce92192f8e64a2df5e214"
+sha256_texto: "94ccfb3920b42523d823fb8b25c41c557aa477e7064340762f0acb6000160199"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CAB nº 1, de 25 de julho de 2014
@@ -29,7 +29,14 @@ Art 2º O referido credenciamento, a título precário, vigorará por mais 02 (d
 
 Art 3º Os profissionais selecionados e qualificados, no Processo Administrativo 10421.720.288/2012-87, continuarão prestando a assistência técnica de quantificação de mercadorias importadas ou a exportar, conforme a Instrução Normativa supracitada.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>PAF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Hélio Renato Strobel</p>  		</td>  		<td>  			<p>10421.720.280/2012-11</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Jorge Campelo Cabral</p>  		</td>  		<td>  			<p>10421.720.268/2012-14</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			José Roberto da Silva</p>  		</td>  		<td>  			<p>10421.720.266/2012-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Reginaldo Dias de Barros</p>  		</td>  		<td>  			<p>10421.720.274/2012-63</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Wilmar Barros de Carvalho</p>  		</td>  		<td>  			<p>10421.720.259/2012-15</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Wladiney Barros Carvalho</p>  		</td>  		<td>  			<p>10421.720.277/2012-05</p>  		</td>  	</tr>  </table>
+| Nome | PAF |
+| --- | --- |
+| - Hélio Renato Strobel | 10421.720.280/2012-11 |
+| - Jorge Campelo Cabral | 10421.720.268/2012-14 |
+| - José Roberto da Silva | 10421.720.266/2012-17 |
+| - Reginaldo Dias de Barros | 10421.720.274/2012-63 |
+| - Wilmar Barros de Carvalho | 10421.720.259/2012-15 |
+| - Wladiney Barros Carvalho | 10421.720.277/2012-05 |
 
 PAULO SÉRGIO DA COSTA
 

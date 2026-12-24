@@ -31,7 +31,11 @@ I – o item 4 do campo referente ao Estado do Rio Grande do Norte:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>RIO GRANDE DO NORTE</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO<br> DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>RN</p> </td> <td> <p>EAC </p> </td> <td> <p>IMPORTAÇÃO E SAÍDAS</p> </td> <td> <p>12.103.781/0008-03</p> </td> <td> <p>20.540.961- 0</p> </td> <td> <p>BCI COMERCIALIZADORA LTDA.</p> </td> <td> <p> 1º.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO<br>DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>4</td><td>RN</td><td>EAC</td><td>IMPORTAÇÃO E SAÍDAS</td><td>12.103.781/0008-03</td><td>20.540.961- 0</td><td>BCI COMERCIALIZADORA LTDA.</td><td>1º.06.2023</td></tr>
+</table>
 
 ”;
 
@@ -39,7 +43,11 @@ II - o item 199 do campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>SÃO PAULO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO<br> DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>199</p> </td> <td> <p>SP</p> </td> <td> <p>EAC </p> </td> <td> <p>IMPORTAÇÃO/<br> TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA </p> </td> <td> <p>53.009.825/0001-33</p> </td> <td> <p>642.012.865.116</p> </td> <td> <p>USINA ALTA MOGIANA S/A – AÇÚCAR E ÁLCOOL </p> </td> <td> <p>06.07.2023 </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SÃO PAULO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO<br>DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>199</td><td>SP</td><td>EAC</td><td>IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA</td><td>53.009.825/0001-33</td><td>642.012.865.116</td><td>USINA ALTA MOGIANA S/A – AÇÚCAR E ÁLCOOL</td><td>06.07.2023</td></tr>
+</table>
 
 ”.
 
@@ -47,7 +55,14 @@ II - o item 199 do campo referente ao Estado de São Paulo:
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>MARANHÃO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO<br> TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO<br> DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>MA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO/<br> OPERAÇÃO INTERNA</p> </td> <td> <p>45.335.934/0007-08</p> </td> <td> <p>12.797576-4</p> </td> <td> <p>ECE S.A.</p> </td> <td> <p>1º.12.2023</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>MA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>04.169.215/0017-59</p> </td> <td> <p>12.588486-9</p> </td> <td> <p>PETRÓLEO SABBÁ S.A</p> </td> <td> <p>16.06.2023</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>MA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>04.169.215/0023-05</p> </td> <td> <p>12.002923-5</p> </td> <td> <p>PETRÓLEO SABBÁ S.A</p> </td> <td> <p>16.06.2023</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>MA</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO</p> </td> <td> <p>04.169.215/0035-30</p> </td> <td> <p>12.097698-6</p> </td> <td> <p>PETRÓLEO SABBÁ S.A</p> </td> <td> <p>16.06.2023</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MARANHÃO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO<br>TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO<br>DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>5</td><td>MA</td><td>EAC</td><td>IMPORTAÇÃO/<br>OPERAÇÃO INTERNA</td><td>45.335.934/0007-08</td><td>12.797576-4</td><td>ECE S.A.</td><td>1º.12.2023</td></tr>
+<tr><td>6</td><td>MA</td><td>EAC</td><td>IMPORTAÇÃO</td><td>04.169.215/0017-59</td><td>12.588486-9</td><td>PETRÓLEO SABBÁ S.A</td><td>16.06.2023</td></tr>
+<tr><td>7</td><td>MA</td><td>EAC</td><td>IMPORTAÇÃO</td><td>04.169.215/0023-05</td><td>12.002923-5</td><td>PETRÓLEO SABBÁ S.A</td><td>16.06.2023</td></tr>
+<tr><td>8</td><td>MA</td><td>EAC</td><td>IMPORTAÇÃO</td><td>04.169.215/0035-30</td><td>12.097698-6</td><td>PETRÓLEO SABBÁ S.A</td><td>16.06.2023</td></tr>
+</table>
 
 ”.
 

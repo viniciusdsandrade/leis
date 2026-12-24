@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.107758/2016-74</p></td><td><p>FRANCISCA DE FATIMA ARAUJO</p></td><td><p>4100935</p></td><td><p>PR</p></td><td><p>CURITIBA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.107758/2016-74 | FRANCISCA DE FATIMA ARAUJO | 4100935 | PR | CURITIBA |

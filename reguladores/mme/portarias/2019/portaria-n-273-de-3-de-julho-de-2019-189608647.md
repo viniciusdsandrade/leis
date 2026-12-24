@@ -39,4 +39,19 @@ BENTO ALBUQUERQUE
 
 Detalhamento dos Aditamentos aos Contratos de Comercialização de Energia Elétrica e Potência nos Sistemas Isolados - CCESI para Aumento da Vigência e Prazos de Suprimento
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>Distribuidora</p></td><td><p>Localidade</p></td><td><p>Previsão de Interligação</p></td><td><p>Novo Término da Vigência após Aditamento</p></td></tr><tr><td><p>Acre</p></td><td><p>Companhia de Eletricidade do Acre - Eletroacre</p></td><td><p>Manoel Urbano</p></td><td><p>dez/2020</p></td><td><p>31 de março de 2021</p></td></tr><tr><td></td><td></td><td><p>Assis Brasil</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td><p>Rondônia</p></td><td><p>Centrais Elétricas de Rondônia S.A. - Ceron</p></td><td><p>União Bandeirantes</p></td><td><p>dez/2020</p></td><td><p>31 de maio de 2021</p></td></tr><tr><td></td><td></td><td><p>Alvorada D'Oeste</p></td><td><p>dez/2019</p></td><td></td></tr><tr><td></td><td></td><td><p>Costa Marques</p></td><td><p>jul/2020</p></td><td></td></tr><tr><td></td><td></td><td><p>São Francisco</p></td><td><p>jul/2020</p></td><td></td></tr><tr><td></td><td></td><td><p>Campo Novo</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td></td><td></td><td><p>Vale do Anaraí</p></td><td><p>fev/2021</p></td><td></td></tr><tr><td></td><td></td><td><p>Vila Extrema</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td></td><td></td><td><p>Vista Alegre</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td></td><td></td><td><p>Nova Califórnia</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td></td><td></td><td><p>Buritis</p></td><td><p>dez/2020</p></td><td></td></tr><tr><td></td><td></td><td><p>Cujubim</p></td><td><p>fev/2021</p></td><td></td></tr><tr><td></td><td></td><td><p>Machadinho D'Oeste</p></td><td><p>fev/2021</p></td><td></td></tr></table>
+| Estado | Distribuidora | Localidade | Previsão de Interligação | Novo Término da Vigência após Aditamento |
+| --- | --- | --- | --- | --- |
+| Acre | Companhia de Eletricidade do Acre - Eletroacre | Manoel Urbano | dez/2020 | 31 de março de 2021 |
+|  |  | Assis Brasil | dez/2020 |  |
+| Rondônia | Centrais Elétricas de Rondônia S.A. - Ceron | União Bandeirantes | dez/2020 | 31 de maio de 2021 |
+|  |  | Alvorada D'Oeste | dez/2019 |  |
+|  |  | Costa Marques | jul/2020 |  |
+|  |  | São Francisco | jul/2020 |  |
+|  |  | Campo Novo | dez/2020 |  |
+|  |  | Vale do Anaraí | fev/2021 |  |
+|  |  | Vila Extrema | dez/2020 |  |
+|  |  | Vista Alegre | dez/2020 |  |
+|  |  | Nova Califórnia | dez/2020 |  |
+|  |  | Buritis | dez/2020 |  |
+|  |  | Cujubim | fev/2021 |  |
+|  |  | Machadinho D'Oeste | fev/2021 |  |

@@ -39,7 +39,11 @@ TRANSPLANTE DE RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 07 PR 15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro: Gabriel Augusto de Lima Mortean, cirurgia geral, CRM 41022 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Lucas Vicente Andrade, cirurgia básica, CRM 46435 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 07 PR 15
+
+XVI - membro: Gabriel Augusto de Lima Mortean, cirurgia geral, CRM 41022 - PR;
+
+XVII - membro: Lucas Vicente Andrade, cirurgia básica, CRM 46435 - PR.
 
 **Art. 2º** Ficam incluídos, na equipe de transplante habilitada pela Portaria SAES/MS nº 184, de 16 de fevereiro de 2023, art. 5º, publicada no Diário Oficial da União nº 36, de 22 de fevereiro de 2023, Seção 1, página 154, os membros a seguir:
 
@@ -47,7 +51,21 @@ TRANSPLANTE DE RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 00 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIII - membro: Luis Fernando Aranha Camargo, infectologista, CRM 57567-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIV - membro: Erika Lamkowski Naka, nefrologista, CRM 106038-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Maria Eduarda Vilanova da Costa Pereira, CRM 186215-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVI - membro<strong>:</strong>Maria Estela Vidoretti, nefrologista, CRM 198722-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Maurício Costa Manso de Almeida, urologista, CRM 104026-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVIII - membro: Rogério Chinen, nefrologista, CRM 87400-SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XIX - membro: Álvaro Pacheco Filho, nefrologista, CRM 43518-SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 00 SP 05
+
+XIII - membro: Luis Fernando Aranha Camargo, infectologista, CRM 57567-SP;
+
+XIV - membro: Erika Lamkowski Naka, nefrologista, CRM 106038-SP;
+
+XV - membro: Maria Eduarda Vilanova da Costa Pereira, CRM 186215-SP;
+
+XVI - membro**:**Maria Estela Vidoretti, nefrologista, CRM 198722-SP;
+
+XVII - membro: Maurício Costa Manso de Almeida, urologista, CRM 104026-SP;
+
+XVIII - membro: Rogério Chinen, nefrologista, CRM 87400-SP;
+
+XIX - membro: Álvaro Pacheco Filho, nefrologista, CRM 43518-SP.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

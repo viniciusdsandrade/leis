@@ -29,7 +29,9 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E 
 
 **Art. 3º** As sugestões de que trata o Art. 2° desta Portaria, tecnicamente fundamentadas, deverão ser apresentadas no formato de planilha editável, conforme exemplo abaixo, e deverão ser enviadas para o e-mail: manjuba.sap@agricultura.gov.br.
 
-<table><tr></tr><tr><td><p></p><p>I dentificação do artigo, inciso, parágrafo e alínea</p></td><td><p></p><p>Texto atual da minuta</p></td><td><p></p><p>Redação proposta</p></td><td><p></p><p>Justificativa técnica e legal</p></td><td><p></p><p>Dados do contribuinte</p></td></tr><tr><td><p>XXXXX</p></td><td><p>XXXXX</p></td><td><p>XXXXX</p></td><td><p>XXXXX</p></td><td><p>XXXXX</p></td></tr></table>
+| I dentificação do artigo, inciso, parágrafo e alínea | Texto atual da minuta | Redação proposta | Justificativa técnica e legal | Dados do contribuinte |
+| --- | --- | --- | --- | --- |
+| XXXXX | XXXXX | XXXXX | XXXXX | XXXXX |
 
 **§ 1°** Os critérios para aceitação das sugestões de alteração, inclusão ou exclusão nos textos levarão em conta a obediência aos demais ditames legais e acordos internacionais dos quais o Brasil é signatário.
 

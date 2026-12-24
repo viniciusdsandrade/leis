@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58919/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58919/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58919"
-sha256_texto: "e7aeef436f1dd4c3a45ddb20a598e9e4b9de6e34152988bcfa2072701c9ccdb5"
+sha256_texto: "76552aad7cd346176a8da929cd454c1f1e58a3a67dbfd24aedd8a37eef7786da"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/RPO nº 128, de 1º de dezembro de 2014
@@ -27,7 +27,11 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO/SP, tendo em 
 
 Parágrafo Único – As exclusões de que trata este artigo produzirá efeitos a partir do mês seguinte à ciência deste ato, de acordo com §2º, art.5º da Lei 9964/2000.
 
-<table>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DE EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>71.793.665/0001-48</p>  		</td>  		<td>  			<p>ROBERTO  			YOSHIHARU OTA &amp; CIA LTDA ME</p>  		</td>  		<td>  			<p>12915.000420/2014-76</p>  		</td>  		<td>  			<p>Parág.  			Único   </p>  		</td>  	</tr>  	<tr>  		<td>  			<p> </p>  		</td>  		<td>  			<p>AGEPE  			COMERCIAL AUTO PEÇAS LTDA ME</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>IDEM</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.726.132/0001-73</p>  		</td>  		<td>  			<p> </p>  		</td>  		<td>  			<p>12915.000421/2014-11</p>  		</td>  		<td>  			<p>IDEM</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DATA DE EFEITO |
+| --- | --- | --- | --- |
+| 71.793.665/0001-48 | ROBERTO YOSHIHARU OTA &amp; CIA LTDA ME | 12915.000420/2014-76 | Parág. Único |
+|  | AGEPE COMERCIAL AUTO PEÇAS LTDA ME |  | IDEM |
+| 50.726.132/0001-73 |  | 12915.000421/2014-11 | IDEM |
 
 **Art. 2º** – É facultado ao sujeito passivo, no prazo de 15 (quinze) dias, contados da data da publicação desta portaria, apresentar recurso administrativo dirigido ao Senhor Procurador Seccional da Fazenda Nacional em Ribeirão Preto/SP, na Av. Doutor Francisco Junqueira, 2625, Jardim Macedo, Ribeirão Preto.
 

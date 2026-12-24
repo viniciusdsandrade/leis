@@ -21,7 +21,15 @@ O Reitor do Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de
 
 **Art. 1º** ALTERAR a estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Hierarquia</p></td>      <td rowspan="1" colspan="2"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>De</p></td>      <td rowspan="1" colspan="1"><p>Para</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ouvidoria</p></td>      <td rowspan="1" colspan="1"><p>OUV/IFSUDMG</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Corregedoria</p></td>      <td rowspan="1" colspan="1"><p>CORREG/IFSUDMG</p></td>      <td rowspan="1" colspan="1"><p>CD-04</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Ações Inclusivas</p></td>      <td rowspan="1" colspan="1"><p>CAI/DIRAD/PROEN/IFSUDMG</p></td>      <td rowspan="1" colspan="1"><p>FG-01 e FG-02</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Ações Afirmativas</p></td>      <td rowspan="1" colspan="1"><p>CAAF/DIRAD/PROEN/IFSUDMG</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Descrição</td><td>Hierarquia</td><td colspan="2">CÓDIGO</td></tr>
+<tr><td></td><td></td><td>De</td><td>Para</td></tr>
+<tr><td>Ouvidoria</td><td>OUV/IFSUDMG</td><td>FG-02</td><td>CD-04</td></tr>
+<tr><td>Corregedoria</td><td>CORREG/IFSUDMG</td><td>CD-04</td><td>FG-02</td></tr>
+<tr><td>Coordenação de Ações Inclusivas</td><td>CAI/DIRAD/PROEN/IFSUDMG</td><td>FG-01 e FG-02</td><td>FG-01</td></tr>
+<tr><td>Coordenação de Ações Afirmativas</td><td>CAAF/DIRAD/PROEN/IFSUDMG</td><td>S/F</td><td>FG-02</td></tr>
+</table>
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

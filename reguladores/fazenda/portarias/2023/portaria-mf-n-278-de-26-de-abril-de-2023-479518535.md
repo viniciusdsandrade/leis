@@ -31,7 +31,12 @@ FERNANDO HADDAD
 
 Acréscimo ao Anexo VII do Decreto Nº 11.415, de 16 de Fevereiro de 2023 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XI, NAS FONTES TESOURO ESPECIFICADAS (1)(2)(3)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="10"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="10">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>1.500.000</td><td>1.500.000</td><td>1.500.000</td><td>1.500.000</td><td>1.500.000</td><td>1.500.000</td><td>1.500.000</td><td>1.500.000</td><td>-</td></tr>
+</table>
 
 1\. Relativos às dotações constantes da Lei Orçamentária de 2023 e aos restos a pagar.
 

@@ -125,8 +125,25 @@ PAULO GUEDES
 
 ## ANEXO I — FATOR DE REAJUSTE DOS BENEFÍCIOS CONCEDIDOS DE ACORDO COM AS RESPECTIVAS DATAS DE INÍCIO, APLICÁVEL A PARTIR DE JANEIRO DE 2019
 
-<table><tr></tr><tr><td><p>DATA DE INÍCIO DO BENEFÍCIO</p></td><td><p>REAJUSTE (%)</p></td></tr><tr><td><p>Até janeiro de 2018</p></td><td><p>3,43</p></td></tr><tr><td><p>em fevereiro de 2018</p></td><td><p>3,20</p></td></tr><tr><td><p>em março de 2018</p></td><td><p>3,01</p></td></tr><tr><td><p>em abril de 2018</p></td><td><p>2,94</p></td></tr><tr><td><p>em maio de 2018</p></td><td><p>2,72</p></td></tr><tr><td><p>em junho de 2018</p></td><td><p>2,28</p></td></tr><tr><td><p>em julho de 2018</p></td><td><p>0,84</p></td></tr><tr><td><p>em agosto de 2018</p></td><td><p>0,59</p></td></tr><tr><td><p>em setembro de 2018</p></td><td><p>0,59</p></td></tr><tr><td><p>em outubro de 2018</p></td><td><p>0,29</p></td></tr><tr><td><p>em novembro de 2018</p></td><td><p>0,00</p></td></tr><tr><td><p>em dezembro de 2018</p></td><td><p>0,14</p></td></tr></table>
+| DATA DE INÍCIO DO BENEFÍCIO | REAJUSTE (%) |
+| --- | --- |
+| Até janeiro de 2018 | 3,43 |
+| em fevereiro de 2018 | 3,20 |
+| em março de 2018 | 3,01 |
+| em abril de 2018 | 2,94 |
+| em maio de 2018 | 2,72 |
+| em junho de 2018 | 2,28 |
+| em julho de 2018 | 0,84 |
+| em agosto de 2018 | 0,59 |
+| em setembro de 2018 | 0,59 |
+| em outubro de 2018 | 0,29 |
+| em novembro de 2018 | 0,00 |
+| em dezembro de 2018 | 0,14 |
 
 ## ANEXO II — TABELA DE CONTRIBUIÇÃO DOS SEGURADOS EMPREGADO, EMPREGADO DOMÉSTICO E TRABALHADOR AVULSO, PARA PAGAMENTO DE REMUNERAÇÃO A PARTIR DE 1º DE JANEIRO DE 2019
 
-<table><tr></tr><tr><td><p>SALÁRIO-DE-CONTRIBUIÇÃO (R$)</p></td><td><p>ALÍQUOTA PARA FINS DE RECOLHIMENTO AO INSS</p></td></tr><tr><td><p>até 1.751,81</p></td><td><p>8%</p></td></tr><tr><td><p>de 1.751,82 até 2.919,72</p></td><td><p>9%</p></td></tr><tr><td><p>de 2.919,73 até 5.839,45</p></td><td><p>11 %</p></td></tr></table>
+| SALÁRIO-DE-CONTRIBUIÇÃO (R$) | ALÍQUOTA PARA FINS DE RECOLHIMENTO AO INSS |
+| --- | --- |
+| até 1.751,81 | 8% |
+| de 1.751,82 até 2.919,72 | 9% |
+| de 2.919,73 até 5.839,45 | 11 % |

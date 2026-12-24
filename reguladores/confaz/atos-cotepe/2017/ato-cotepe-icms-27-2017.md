@@ -27,7 +27,9 @@ O **Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Razão Social</p> </td> <td> <p>CNPJ – Matriz</p> </td> <td> <p>Sede</p> </td> <td> <p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>VIPWAY TELECOMUNICAÇÕES LTDA</p> </td> <td> <p>06.128.103/0001-18</p> </td> <td> <p>Santos - SP</p> </td> <td> <p>AM, AP, GO, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF   </p> </td> </tr></tbody></table>
+| Item | Razão Social | CNPJ – Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 104 | VIPWAY TELECOMUNICAÇÕES LTDA | 06.128.103/0001-18 | Santos - SP | AM, AP, GO, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF |
 
 ”.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57800/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57800/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57800"
-sha256_texto: "55cd0f5d6d1559fd407c08b9d5367460d378492b9706b1001beb2e17fa9d86e9"
+sha256_texto: "7ad1fddc7b6634aebae239500ac1e5b22e3f36a38a24b98204ca2a9689a0be84"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 21, de 13 de outubro de 2014
@@ -27,7 +27,9 @@ DECLARA:
 
 **Art. 1º** Incluir no Registro de Ajudantes de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>343.342.248-65</p>  		</td>  		<td>  			<p>MULLER  			VINICIUS BUENO</p>  		</td>  		<td>  			<p>10314.727129/2014-92</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 343.342.248-65 | MULLER VINICIUS BUENO | 10314.727129/2014-92 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

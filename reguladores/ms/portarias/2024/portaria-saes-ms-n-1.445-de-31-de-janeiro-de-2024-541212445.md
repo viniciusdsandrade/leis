@@ -39,7 +39,13 @@ TRANSPLANTE DE CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 99 SP 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Jose Cicero Stocco Guilhen, cirurgião cardiovascular, CRM 117426 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XI - membro: Janayna Thaina Rabelato, cirurgião geral e cardiovascular, CRM 168172 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XII - membro: Almiro Carlos Ferro Junior, cirurgião cardiovascular, CRM 141284 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 99 SP 18
+
+X - membro: Jose Cicero Stocco Guilhen, cirurgião cardiovascular, CRM 117426 - SP;
+
+XI - membro: Janayna Thaina Rabelato, cirurgião geral e cardiovascular, CRM 168172 - SP;
+
+XII - membro: Almiro Carlos Ferro Junior, cirurgião cardiovascular, CRM 141284 - SP.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pelo art. 10, da Portaria SAES/MS nº 18, de 23 de janeiro de 2023, publicada no Diário Oficial da União nº 19, de 26 de janeiro de 2023, seção 1, página 35, o membro a seguir:
 
@@ -47,7 +53,9 @@ TRANSPLANTE DE PULMÃO: 24.10
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 04 12 SP 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Luis Fernando Aranha Camargo, infectologista, CRM 57567 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 04 12 SP 40
+
+XV - membro: Luis Fernando Aranha Camargo, infectologista, CRM 57567 - SP.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pelo art. 2º, da Portaria SAES/MS nº 104, de 2 de fevereiro de 2021, publicada no Diário Oficial da União nº 25, de 5 de fevereiro de 2021, seção 1, página 192, o membro a seguir:
 
@@ -55,7 +63,9 @@ TRANSPLANTE INTESTINO DELGADO E MULTIVISCERAL
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 14 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Luis Fernando Aranha Camargo, infectologista, CRM 57567 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 14 SP 05
+
+XV - membro: Luis Fernando Aranha Camargo, infectologista, CRM 57567 - SP.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

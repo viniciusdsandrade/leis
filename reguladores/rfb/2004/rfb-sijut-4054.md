@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4054/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4054/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4054"
-sha256_texto: "081d549b2380552fcce2500a223d47c9d1999fef5dadc374bf1f3e656b65fe6b"
+sha256_texto: "bcd916f96b550420eea2390c00f46c2ca6854da4e005a2d5baba49dd797b25e9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 22, de 31 de maio de 2004
@@ -35,4 +35,6 @@ TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA I L&M UL KS SP 22/03/2004
 
-<table>   <tbody><tr>    <td>    <p>CLASSE FISCAL</p>    </td>    <td>    <p>MARCA COMERCIAL</p>     </td>    <td>    <p>VERSÃO</p>    </td>    <td>    <p>VIGÊNCIA</p>    </td>    </tr>    <tr>    <td>    <p>I</p>    </td>    <td>    <p>L&amp;M</p>    </td>     <td>    <p>UL KS SP</p>    </td>    <td>    <p>22/03/2004</p>    </td>    </tr>  </tbody></table>
+| CLASSE FISCAL | MARCA COMERCIAL | VERSÃO | VIGÊNCIA |
+| --- | --- | --- | --- |
+| I | L&amp;M | UL KS SP | 22/03/2004 |

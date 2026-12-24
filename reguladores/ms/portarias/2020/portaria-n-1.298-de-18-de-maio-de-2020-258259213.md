@@ -51,4 +51,7 @@ EDUARDO PAZUELLO
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Unidade</p></td><td><p>Gestão</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade</p></td><td><p>Valor total a ser repassado mensalmente</p></td></tr><tr><td><p>SC</p></td><td><p>Chapecó</p></td><td><p>Centro de Atendimento Socioeducativo (CASE)</p></td><td><p>Municipal</p></td><td><p>80</p></td><td><p>R$ 8.556,00</p></td><td><p>R$ 16.042,50</p></td></tr><tr><td></td><td></td><td><p>Centro de Internação Feminino (CIF)</p></td><td><p>Municipal</p></td><td><p>20</p></td><td><p>R$ 7.486,50</p></td><td></td></tr></table>
+| UF | Município | Unidade | Gestão | Total de Adolescentes | Valor mensal por Unidade | Valor total a ser repassado mensalmente |
+| --- | --- | --- | --- | --- | --- | --- |
+| SC | Chapecó | Centro de Atendimento Socioeducativo (CASE) | Municipal | 80 | R$ 8.556,00 | R$ 16.042,50 |
+|  |  | Centro de Internação Feminino (CIF) | Municipal | 20 | R$ 7.486,50 |  |

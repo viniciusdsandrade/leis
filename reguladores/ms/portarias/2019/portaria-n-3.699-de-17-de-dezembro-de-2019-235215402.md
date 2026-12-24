@@ -31,7 +31,11 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 **Art. 1º** Fica reabilitado o Instituto do Câncer do Estado de São Paulo como Centro de Assistência de Alta Complexidade em Oncologia (CACON) e habilitado o Hospital Geral de Vila Penteado Dr. José Pangella São Paulo como Hospital Geral com Cirurgia Oncológica, conforme descritos a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>350000</p></td><td><p>SP</p></td><td><p>SÃO PAULO</p></td><td><p>INSTITUTO DO CÂNCER DO ESTADO DE SÃO PAULO</p></td><td><p>6123740</p></td><td><p>ESTADUAL</p></td><td><p>17.12 (CACON)</p></td><td><p>-</p></td></tr><tr><td></td><td></td><td></td><td><p>HOSPITAL GERAL DE VILA PENTEADO DR JOSE PANGELLA SÃO PAULO</p></td><td><p>2091755</p></td><td></td><td><p>17.14 HOSPITAL GERAL COM CIRURGIA ONCOLÓGICA</p></td><td><p>2.836.047,50</p></td></tr><tr><td><p>TOTAL</p></td><td><p>2.836.047,50</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 350000 | SP | SÃO PAULO | INSTITUTO DO CÂNCER DO ESTADO DE SÃO PAULO | 6123740 | ESTADUAL | 17.12 (CACON) | - |
+|  |  |  | HOSPITAL GERAL DE VILA PENTEADO DR JOSE PANGELLA SÃO PAULO | 2091755 |  | 17.14 HOSPITAL GERAL COM CIRURGIA ONCOLÓGICA | 2.836.047,50 |
+| TOTAL | 2.836.047,50 |  |  |  |  |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 2.836.047,50 (dois milhões, oitocentos e trinta e seis mil quarenta e sete reais e cinquenta centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado de São Paulo.
 

@@ -27,7 +27,9 @@ Considerando a Nota Técnica nº 5/2020, constante no NUP 25000.033711/2020-43, 
 
 **Art. 1º** Fica habilitada, no código 12.02- Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 16 leitos, em regime de Hospital Dia, a unidade de saúde a seguir identificada:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>SP</p></td><td><p>Piracicaba</p></td><td><p>9425802</p></td><td><p>46.374.500/0272-03</p></td><td><p>Hospital Regional de Piracicaba</p><p></p></td><td><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| SP | Piracicaba | 9425802 | 46.374.500/0272-03 | Hospital Regional de Piracicaba | Estadual |
 
 **Art. 2º** A habilitação concedida por esta Portaria, não acarretará alteração no teto financeiro do Estado de São Paulo.
 

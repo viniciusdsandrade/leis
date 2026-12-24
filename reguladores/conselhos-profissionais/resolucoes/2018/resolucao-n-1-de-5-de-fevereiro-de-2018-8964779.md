@@ -49,7 +49,12 @@ I - DIÁRIA: é a indenização para cobertura de despesas com pernoite, locomo�
 
 II - JETON: é o valor pago pelo comparecimento dos conselheiros efetivos e suplentes em sessões plenárias, reuniões das câmaras de julgamento de sindicâncias, reuniões de diretoria, reuniões e atividades individuais dos membros da Comissão de Tomada de Contas, CODAME, Comissão de Ensino e Qualificação Profissional, Comissão de Assuntos Políticos, limitado a um jeton por período (matutino, vespertino ou noturno) e nas quantidades abaixo, não podendo ultrapassar o total de 10 (dez) jetons/mês:
 
-<table><tr></tr><tr><td><p>Itens</p></td><td><p>MOTIVAÇÃO</p></td><td><p>Qtd/DIA</p></td></tr><tr><td><p>I</p></td><td><p>Sessão Plenária</p></td><td><p>1</p></td></tr><tr><td><p>II</p></td><td><p>Reunião de Câmara de Julgamento de Sindicância</p></td><td><p>1</p></td></tr><tr><td><p>III</p></td><td><p>Reunião de Diretoria</p></td><td><p>1</p></td></tr><tr><td><p>IV</p></td><td><p>Comissões</p></td><td><p>1</p></td></tr></table>
+| Itens | MOTIVAÇÃO | Qtd/DIA |
+| --- | --- | --- |
+| I | Sessão Plenária | 1 |
+| II | Reunião de Câmara de Julgamento de Sindicância | 1 |
+| III | Reunião de Diretoria | 1 |
+| IV | Comissões | 1 |
 
 **§ 1º** É condição para o pagamento de jeton referente aos itens "I" a "III" a apresentação de lista de presença. Quanto ao item "IV" deverá ser apresentado o relatório de atividades.
 
@@ -65,7 +70,11 @@ III - AUXÍLIO DE REPRESENTAÇÃO: é a indenização para cobertura de despesas
 
 **Art. 2º** Os conselheiros regionais efetivos e suplentes, funcionários e demais convidados, quando em viagem nacional, nos moldes do inciso I do art. 1º, desta resolução, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table><tr></tr><tr><td><p>Itens</p></td><td><p>DIÁRIA NACIONAL</p></td><td><p>VALOR</p></td></tr><tr><td><p>I</p></td><td><p>Para conselheiros regionais efetivos e suplentes do CREMERN</p></td><td><p>R$ 670,00</p></td></tr><tr><td><p>II</p></td><td><p>Delegados das Delegacias Regionais, Consultores, Assessores, Convidados e Servidores de nível superior do CREMERN</p></td><td><p>R$ 530,00</p></td></tr><tr><td><p>III</p></td><td><p>Servidores de nível médio e elementar do CREMERN</p></td><td><p>R$ 335,00</p></td></tr></table>
+| Itens | DIÁRIA NACIONAL | VALOR |
+| --- | --- | --- |
+| I | Para conselheiros regionais efetivos e suplentes do CREMERN | R$ 670,00 |
+| II | Delegados das Delegacias Regionais, Consultores, Assessores, Convidados e Servidores de nível superior do CREMERN | R$ 530,00 |
+| III | Servidores de nível médio e elementar do CREMERN | R$ 335,00 |
 
 **§ 1º** Os conselheiros, Delegados das Delegacias Regionais, Consultores, Assessores, convidados e Servidores do CREMERN, incluídos os de nível médio e elementar não farão jus à diária quando o deslocamento do Município de origem ocorrer para os Municípios que fizerem parte da Região Metropolitana, aglomeração urbana ou microrregião, conforme disciplinado na Lei Complementar n. 559/2015, quais sejam, Parnamirim, Macaíba, São Gonçalo do Amarante, Extremoz, Ceará Mirim, São José de Mipibu, Nísia Floresta, Monte Alegre, Vera Cruz, Maxaranguape, Ielmo Marinho, Arês e Goianinha e não ocorrer pernoite.
 

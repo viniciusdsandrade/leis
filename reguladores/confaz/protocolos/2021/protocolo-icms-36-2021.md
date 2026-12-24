@@ -29,7 +29,13 @@ PROTOCOLO
 
 “
 
-<table><tbody><tr><td> <p>NOME DA EMPRESA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0004-46</p> </td> <td> <p>11958915</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0003-65</p> </td> <td> <p>11958907</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0006-08</p> </td> <td> <p>11958931</p> </td> </tr><tr><td> <p>CNODC BRASIL PETRÓLEO E GÁS LTDA.</p> </td> <td> <p>19.233.194/0005-27</p> </td> <td> <p>11958923</p> </td> </tr><tr><td> <p>KAROON PETRÓLEO E GÁS LTDA</p> </td> <td> <p>09.347.916/0004-30</p> </td> <td> <p>633.894.939.116</p> </td> </tr></tbody></table>
+| NOME DA EMPRESA | CNPJ | INSCRIÇÃO ESTADUAL |
+| --- | --- | --- |
+| CNODC BRASIL PETRÓLEO E GÁS LTDA. | 19.233.194/0004-46 | 11958915 |
+| CNODC BRASIL PETRÓLEO E GÁS LTDA. | 19.233.194/0003-65 | 11958907 |
+| CNODC BRASIL PETRÓLEO E GÁS LTDA. | 19.233.194/0006-08 | 11958931 |
+| CNODC BRASIL PETRÓLEO E GÁS LTDA. | 19.233.194/0005-27 | 11958923 |
+| KAROON PETRÓLEO E GÁS LTDA | 09.347.916/0004-30 | 633.894.939.116 |
 
 ”.
 

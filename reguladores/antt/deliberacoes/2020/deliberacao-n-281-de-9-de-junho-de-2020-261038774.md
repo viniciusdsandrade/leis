@@ -21,7 +21,24 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 1º** Alterar os quantitativos dos Cargos Comissionados desta Agência, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Quantidade</p></td></tr><tr><td><p>CD I</p></td><td><p>1</p></td></tr><tr><td><p>CD II</p></td><td><p>4</p></td></tr><tr><td><p>CGE I</p></td><td><p>9</p></td></tr><tr><td><p>CGE II</p></td><td><p>33</p></td></tr><tr><td><p>CGE III</p></td><td><p>6</p></td></tr><tr><td><p>CGE IV</p></td><td><p>24</p></td></tr><tr><td><p>CA I</p></td><td><p>0</p></td></tr><tr><td><p>CA II</p></td><td><p>1</p></td></tr><tr><td><p>CA III</p></td><td><p>17</p></td></tr><tr><td><p>CAS I</p></td><td><p>8</p></td></tr><tr><td><p>CAS II</p></td><td><p>9</p></td></tr><tr><td><p>CCT I</p></td><td><p>36</p></td></tr><tr><td><p>CCT II</p></td><td><p>24</p></td></tr><tr><td><p>CCT III</p></td><td><p>26</p></td></tr><tr><td><p>CCT IV</p></td><td><p>46</p></td></tr><tr><td><p>CCT V</p></td><td><p>132</p></td></tr></table>
+| Cargo | Quantidade |
+| --- | --- |
+| CD I | 1 |
+| CD II | 4 |
+| CGE I | 9 |
+| CGE II | 33 |
+| CGE III | 6 |
+| CGE IV | 24 |
+| CA I | 0 |
+| CA II | 1 |
+| CA III | 17 |
+| CAS I | 8 |
+| CAS II | 9 |
+| CCT I | 36 |
+| CCT II | 24 |
+| CCT III | 26 |
+| CCT IV | 46 |
+| CCT V | 132 |
 
 **Art. 2º** Revogar a Deliberação nº 272, de 19 de maio de 2020.
 

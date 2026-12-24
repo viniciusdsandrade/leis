@@ -31,7 +31,9 @@ Considerando a Portaria nº 17, de 7 de Janeiro de 2015, que habilita o Municíp
 
 INCENTIVOS FINANCEIROS PARA A ATENÇÃO À SAÚDE DE ADOLESCENTES EM CONFLITO COM A LEI, EM REGIME DE INTERNAÇÃO, INTERNAÇÃO PROVISÓRIA E SEMILIBERDADE.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>UNIDADE</p></td><td><p>GESTÃO</p></td><td><p>Total de Adolescentes</p></td><td><p>Valor mensal por Unidade (R$)</p></td><td><p>Valor total a ser repassado mensalmente (R$)</p></td></tr><tr><td><p>PE</p></td><td><p>Jaboatão dos Guararapes</p></td><td><p>CASE Vista Alegre</p></td><td><p>Municipal</p></td><td><p>57</p></td><td><p>R$ 8.556,00</p></td><td><p>R$ 8.556,00</p></td></tr></table>
+| UF | MUNICÍPIO | UNIDADE | GESTÃO | Total de Adolescentes | Valor mensal por Unidade (R$) | Valor total a ser repassado mensalmente (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| PE | Jaboatão dos Guararapes | CASE Vista Alegre | Municipal | 57 | R$ 8.556,00 | R$ 8.556,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -33,12 +33,20 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>119856</p></td><td><p>Maria do Caritó Temporada São Paulo</p></td><td><p>MS Produções Culturais LTDA. - ME</p></td><td><p>Temporada de 4 meses, 68 apresentações, em São Paulo do espetáculo Maria do Caritó.</p></td><td><p>948.000,00</p></td></tr><tr><td><p>1010830</p></td><td><p>A História da Casa Brasileira</p></td><td><p>FBF Cultural Ltda</p></td><td><p>Exposição de arte que tratará da reconstrução de uma residência típica da classe média brasileira.</p></td><td><p>1.161.740,00</p></td></tr><tr><td><p>119384</p></td><td><p>Cristo Redentor 80 anos.</p></td><td><p>Bel Noronha Produções Artísticas LTDA.</p></td><td><p>Exposição no Forte de Copacabana, na cidade do Rio de Janeiro, além de intervenções artísticas urbanas.</p></td><td><p>1.050.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 119856 | Maria do Caritó Temporada São Paulo | MS Produções Culturais LTDA. - ME | Temporada de 4 meses, 68 apresentações, em São Paulo do espetáculo Maria do Caritó. | 948.000,00 |
+| 1010830 | A História da Casa Brasileira | FBF Cultural Ltda | Exposição de arte que tratará da reconstrução de uma residência típica da classe média brasileira. | 1.161.740,00 |
+| 119384 | Cristo Redentor 80 anos. | Bel Noronha Produções Artísticas LTDA. | Exposição no Forte de Copacabana, na cidade do Rio de Janeiro, além de intervenções artísticas urbanas. | 1.050.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>115048</p></td><td><p>Igrejas Barrocas De Olinda</p></td><td><p>Jose Rildo de Assis Moura</p></td><td><p>Edição e publicação de livro de arte de 10 das principais igrejas barrocas de Olinda.</p></td><td><p>78.555,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 115048 | Igrejas Barrocas De Olinda | Jose Rildo de Assis Moura | Edição e publicação de livro de arte de 10 das principais igrejas barrocas de Olinda. | 78.555,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>125640</p></td><td><p>CD José Namen - IDENTIDADE</p></td><td><p>José Namen Sanches Boabaid</p></td><td><p>CD com composições e arranjos do pianista José Namen, identificando em 12 faixas instrumentais.</p></td><td><p>44.700,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 125640 | CD José Namen - IDENTIDADE | José Namen Sanches Boabaid | CD com composições e arranjos do pianista José Namen, identificando em 12 faixas instrumentais. | 44.700,00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4265/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4265/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4265"
-sha256_texto: "133d7a41701c0672196150ef2f9df6030a6ace2d37fe30bdfc0184d3eab87afd"
+sha256_texto: "c043f66bf921339da43330190886875b097f26e2921f36adfc99e95015b992b6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 28, de 8 de maio de 2003
@@ -31,4 +31,20 @@ ANEXO ÚNICO
 
 Nome do veículo: DUCATO COMBINATO Versão: Combinato Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo motorista Tipo de Ignição: por compressão Cilindradas: 2.800cm³ Marca: Fiat Fabricante: Iveco Fiat Brasil Ltda - Brasil Ano/modelo: 2003
 
-<table>   <tbody><tr>    <td>    <p>Nome do veículo: DUCATO    COMBINATO</p>     <p>Versão: Combinato</p>    <p>Capacidade de transporte:    10 (dez) pessoas sentadas, incluindo</p>    <p>motorista</p>    <p>Tipo de Ignição: por    compressão</p>    <p>Cilindradas: 2.800cm³</p>    <p>Marca: Fiat</p>     <p>Fabricante: Iveco Fiat    Brasil Ltda - Brasil</p>    <p>Ano/modelo: 2003</p>    </td>    </tr>  </tbody></table>
+Nome do veículo: DUCATO COMBINATO
+
+Versão: Combinato
+
+Capacidade de transporte: 10 (dez) pessoas sentadas, incluindo
+
+motorista
+
+Tipo de Ignição: por compressão
+
+Cilindradas: 2.800cm³
+
+Marca: Fiat
+
+Fabricante: Iveco Fiat Brasil Ltda - Brasil
+
+Ano/modelo: 2003

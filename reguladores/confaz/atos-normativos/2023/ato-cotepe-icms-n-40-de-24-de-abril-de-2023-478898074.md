@@ -27,7 +27,14 @@ Art. Os itens 21, 22 e 23 ficam acrescidos ao campo referente ao Estado do Rio d
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.461.767/0009-09</p></td>      <td rowspan="1" colspan="1"><p>11.699.626</p></td>      <td rowspan="1" colspan="1"><p>TOTALENERGIES EP BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.461.767/0005-77</p></td>      <td rowspan="1" colspan="1"><p>87.430.740</p></td>      <td rowspan="1" colspan="1"><p>TOTALENERGIES EP BRASIL LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>02.461.767/0014-68</p></td>      <td rowspan="1" colspan="1"><p>12.403.593</p></td>      <td rowspan="1" colspan="1"><p>TOTALENERGIES EP BRASIL LTDA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>21</td><td>RJ</td><td>02.461.767/0009-09</td><td>11.699.626</td><td>TOTALENERGIES EP BRASIL LTDA</td></tr>
+<tr><td>22</td><td>RJ</td><td>02.461.767/0005-77</td><td>87.430.740</td><td>TOTALENERGIES EP BRASIL LTDA</td></tr>
+<tr><td>23</td><td>RJ</td><td>02.461.767/0014-68</td><td>12.403.593</td><td>TOTALENERGIES EP BRASIL LTDA</td></tr>
+</table>
 
 ".
 

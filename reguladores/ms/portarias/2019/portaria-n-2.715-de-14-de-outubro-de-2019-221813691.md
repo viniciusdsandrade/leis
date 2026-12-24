@@ -53,14 +53,27 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO I — Municípios com credenciamento de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1303601</p></td><td><p>Santa Isabel do Rio Negro</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1304005</p></td><td><p>Silves</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>-</p></td><td><p>3</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1303601 | Santa Isabel do Rio Negro | 1 |
+| AM | 1304005 | Silves | 1 |
+| PA | 1505304 | Oriximiná | 1 |
+| Total | - | - | 3 |
 
 ## ANEXO II — Embarcações e Unidades de Apoio das ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Quantidade de Unidade de Apoio</p></td><td><p>Quantidade de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>1303601</p></td><td><p>Santa Isabel do Rio Negro</p></td><td><p>0000014087</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1304005</p></td><td><p>Silves</p></td><td><p>0001680838</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>0001632299</p></td><td><p>4</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Quantidade de Unidade de Apoio | Quantidade de Embarcação |
+| --- | --- | --- | --- | --- | --- |
+| AM | 1303601 | Santa Isabel do Rio Negro | 0000014087 | 4 | 4 |
+| AM | 1304005 | Silves | 0001680838 | 2 | 2 |
+| PA | 1505304 | Oriximiná | 0001632299 | 4 | 1 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>INE da ESFR</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1303601</p></td><td><p>Santa Isabel do Rio Negro</p></td><td><p>0000014087</p></td><td><p>-</p></td><td><p>-</p></td><td><p>5</p></td><td><p>1</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1304005</p></td><td><p>Silves</p></td><td><p>0001680838</p></td><td><p>6*</p></td><td><p>-</p></td><td><p>4</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>0001632299</p></td><td><p>-</p></td><td><p>1</p></td><td><p>4</p></td><td><p>-</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | INE da ESFR | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1303601 | Santa Isabel do Rio Negro | 0000014087 | - | - | 5 | 1 | - |
+| AM | 1304005 | Silves | 0001680838 | 6\* | - | 4 | - | 1 |
+| PA | 1505304 | Oriximiná | 0001632299 | - | 1 | 4 | - | 1 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

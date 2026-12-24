@@ -25,13 +25,37 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no exercício de suas atribui
 
 SUPLEMENTAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>365.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e encargos</p></td>      <td rowspan="1" colspan="1"><p>165.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.003</p></td>      <td rowspan="1" colspan="1"><p>Gratificação por exercício de cargos</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>Gratificação de natal - 13º salário</p></td>      <td rowspan="1" colspan="1"><p>50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>Férias</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.013</p></td>      <td rowspan="1" colspan="1"><p>Estágios</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências de capital</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílios</p></td>      <td rowspan="1" colspan="1"><p>200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>565.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>365.000,00</td></tr>
+<tr><td>6.3.1.1</td><td>Pessoal e encargos</td><td>165.000,00</td></tr>
+<tr><td>6.3.1.1.01.01.003</td><td>Gratificação por exercício de cargos</td><td>100.000,00</td></tr>
+<tr><td>6.3.1.1.01.01.004</td><td>Gratificação de natal - 13º salário</td><td>50.000,00</td></tr>
+<tr><td>6.3.1.1.01.01.005</td><td>Férias</td><td>15.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>200.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.013</td><td>Estágios</td><td>200.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>200.000,00</td></tr>
+<tr><td>6.3.2.4</td><td>Transferências de capital</td><td>200.000,00</td></tr>
+<tr><td>6.3.2.4.01.01.001</td><td>Auxílios</td><td>200.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>565.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos provenientes da anulação das seguintes dotações:
 
 ANULAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e materiais permanentes</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos de processamento de dados</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>565.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>565.000,00</td></tr>
+<tr><td>6.3.2</td><td>Despesas de capital</td><td>565.000,00</td></tr>
+<tr><td>6.3.2.1</td><td>Investimentos</td><td>565.000,00</td></tr>
+<tr><td>6.3.2.1.03</td><td>Equipamentos e materiais permanentes</td><td>565.000,00</td></tr>
+<tr><td>6.3.2.1.03.01.006</td><td>Equipamentos de processamento de dados</td><td>565.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>565.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 12 de dezembro de 2022.
 

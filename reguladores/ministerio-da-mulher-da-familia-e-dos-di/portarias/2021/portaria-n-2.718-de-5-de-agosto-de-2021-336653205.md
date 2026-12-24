@@ -41,7 +41,11 @@ CLÁUSULA PRIMEIRA - DO OBJETO
 
 O presente Termo tem por objeto a doação pelo Ministério da Mulher, da Família e dos Direitos Humanos ao Donatário, [NOME DA INSTITUIÇÃO DONATÁRIA], dos bens abaixo especificados de forma resumida, cujas características e valores constam do Anexo a este Termo, denominado Resumo Operacional, para utilização exclusiva na execução do [Pró-DH ou Programa Viver]:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>(nome do bem/equipamento)(quantidade)(valor total R$)</p><p>(nome do bem/equipamento)(quantidade)(valor total R$)</p><p>Valor Total da Doação: R$</p></td>     </tr>    </tbody>   </table>
+(nome do bem/equipamento)(quantidade)(valor total R$)
+
+(nome do bem/equipamento)(quantidade)(valor total R$)
+
+Valor Total da Doação: R$
 
 **Parágrafo único.** O anexo é parte integrante e indissociável deste Termo.
 
@@ -177,12 +181,26 @@ RESUMO OPERACIONAL
 
 Quadro 1: Informações da DONATÁRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estado</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Órgão/Entidade responsável</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do responsável pelo recebimento dos bens</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Telefone</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correio eletrônico de referência</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Município
+
+Estado
+
+Nome do Órgão/Entidade responsável
+
+Nome do responsável pelo recebimento dos bens
+
+Telefone
+
+Correio eletrônico de referência
 
 Quadro 2:Descrição do(s) bem(ns)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
-
 Quadro 3: Informações do(s) bem(ns) doado(s)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item (nome do bem/equipamento)</p></td>      <td rowspan="1" colspan="1"><p>Quantidade Total</p></td>      <td rowspan="1" colspan="1"><p>Valor Unitário R$</p></td>      <td rowspan="1" colspan="1"><p>Valor Total R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Total dos Itens R$</p></td>      <td rowspan="1" colspan="3"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Item (nome do bem/equipamento)</td><td>Quantidade Total</td><td>Valor Unitário R$</td><td>Valor Total R$</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Valor Total dos Itens R$</td><td colspan="3"></td></tr>
+</table>

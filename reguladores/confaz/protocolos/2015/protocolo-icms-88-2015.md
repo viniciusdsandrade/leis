@@ -103,4 +103,8 @@ c)Relatório mensal dos estoques por empresa depositante.
 
 **Estabelecimentos depositantes**
 
-<table><tbody><tr><td> <p><strong>RAZÃO SOCIAL</strong></p> </td> <td> <p><strong>ENDEREÇO</strong></p> </td> <td> <p><strong>I.E</strong></p> </td> <td> <p><strong>C.N.P.J.</strong></p> </td> </tr><tr><td> <p>BRENCO COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL</p> </td> <td> <p>Rodovia GO 341, Km 67, à direita 13 KM, Mineiros – GO, CEP 75830-000</p> </td> <td> <p>10.432.191-1</p> </td> <td> <p>08.070.566/0012-54</p> </td> </tr><tr><td> <p>BRENCO COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL</p> </td> <td> <p>Rodovia BR 364, Km 256, s/nº, Zona Rural, Perolândia - GO, CEP 75823-000</p> </td> <td> <p>10.504.403-2</p> </td> <td> <p>08.070.566/0011-73</p> </td> </tr><tr><td> <p>BRENCO COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL</p> </td> <td> <p>Rodovia MT 100, S/N, SETOR INDUSTRIAL, TERMINAL FERROVIÁRIO, ALTO TAQUARI - MT, CEP 78.785-000.</p> </td> <td> <p>13.422.075-7</p> </td> <td> <p>08.070.566/0040-08</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| **RAZÃO SOCIAL** | **ENDEREÇO** | **I.E** | **C.N.P.J.** |
+| --- | --- | --- | --- |
+| BRENCO COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL | Rodovia GO 341, Km 67, à direita 13 KM, Mineiros – GO, CEP 75830-000 | 10.432.191-1 | 08.070.566/0012-54 |
+| BRENCO COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL | Rodovia BR 364, Km 256, s/nº, Zona Rural, Perolândia - GO, CEP 75823-000 | 10.504.403-2 | 08.070.566/0011-73 |
+| BRENCO COMPANHIA BRASILEIRA DE ENERGIA RENOVÁVEL | Rodovia MT 100, S/N, SETOR INDUSTRIAL, TERMINAL FERROVIÁRIO, ALTO TAQUARI - MT, CEP 78.785-000. | 13.422.075-7 | 08.070.566/0040-08 |

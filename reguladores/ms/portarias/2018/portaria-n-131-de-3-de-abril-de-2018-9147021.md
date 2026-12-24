@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.080427/2015-07</p></td><td><p>CINTIA DE JESUS CORDEIRO</p></td><td><p>1400143</p></td><td><p>RR</p></td><td><p>BOA VISTA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.080427/2015-07 | CINTIA DE JESUS CORDEIRO | 1400143 | RR | BOA VISTA |

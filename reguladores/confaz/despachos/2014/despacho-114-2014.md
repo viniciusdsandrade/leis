@@ -27,23 +27,41 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Consinco S/A    </p>   </td>   <td>    <p>     39.010.418/0001-15    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1192014, nome: AcruxPDV, versão: 14.4.0.0, código MD-5: 8269C156261D5158AC6BB248F8E32647  *AcruxPDV    </p>   </td>  </tr><tr><td>    <p>     Worldflex Computação Ltda    </p>   </td>   <td>    <p>     01.848.406/0001-91    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL2622013, nome: WF-Loja, versão: 3.20, código MD-5: E317E41A006443D71A3A13F92B91F61E  *WfLoja    </p>   </td>  </tr><tr><td>    <p>     CONFEDERAÇÃO DAS UNIOES BRASILEIRAS DA IASD    </p>   </td>   <td>    <p>     33.871.088/0001-76    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL3362013R1, nome: ADVENTIST COMMERCIAL SYSTEM - PAF, versão: 2.2.0.0,  código MD-5: 2d2198db02774d643665a7e27d370aac *WinACSPAF    </p>   </td>  </tr><tr><td>    <p>     Consinco S/A    </p>   </td>   <td>    <p>     39.010.418/0001-15    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1182014, nome: AcruxPDV, versão: 14.3.0.0, código MD-5:  67A03B1C57D9DDD9031CFF99B75748AF *AcruxPDV    </p>   </td>  </tr><tr><td>    <p>     INTELIDATA INFORMATICA LTDA EPP    </p>   </td>   <td>    <p>     01.212.344/0001-27    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1452014, nome: UNIPAF, versão: 5.1.1, código MD-5:    </p>    <p>     DA96A3EFC6ECE6D42DF5AA63B9B4E07A *UNIPAF    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Consinco S/A | 39.010.418/0001-15 | Laudo de Análise Funcional de PAF-ECF número: POL1192014, nome: AcruxPDV, versão: 14.4.0.0, código MD-5: 8269C156261D5158AC6BB248F8E32647 \*AcruxPDV |
+| Worldflex Computação Ltda | 01.848.406/0001-91 | Laudo de Análise Funcional de PAF-ECF número: POL2622013, nome: WF-Loja, versão: 3.20, código MD-5: E317E41A006443D71A3A13F92B91F61E \*WfLoja |
+| CONFEDERAÇÃO DAS UNIOES BRASILEIRAS DA IASD | 33.871.088/0001-76 | Laudo de Análise Funcional de PAF-ECF número: POL3362013R1, nome: ADVENTIST COMMERCIAL SYSTEM - PAF, versão: 2.2.0.0, código MD-5: 2d2198db02774d643665a7e27d370aac \*WinACSPAF |
+| Consinco S/A | 39.010.418/0001-15 | Laudo de Análise Funcional de PAF-ECF número: POL1182014, nome: AcruxPDV, versão: 14.3.0.0, código MD-5: 67A03B1C57D9DDD9031CFF99B75748AF \*AcruxPDV |
+| INTELIDATA INFORMATICA LTDA EPP | 01.212.344/0001-27 | Laudo de Análise Funcional de PAF-ECF número: POL1452014, nome: UNIPAF, versão: 5.1.1, código MD-5:<br>DA96A3EFC6ECE6D42DF5AA63B9B4E07A \*UNIPAF |
 
 2\. Instituto de Pesquisas Tecnológicas – IPT
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Tampo Informática E Comércio Ltda    </p>   </td>   <td>    <p>     59.294.991/0001-05    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  IPT0632014, nome: GLV-Gerenciador de Lojas de Varejo, versão: 1.72, código:  MD-5: b716fabfe1c2ccaefb39c951483cb31b    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tampo Informática E Comércio Ltda | 59.294.991/0001-05 | Laudo de Análise Funcional de PAF-ECF número: IPT0632014, nome: GLV-Gerenciador de Lojas de Varejo, versão: 1.72, código: MD-5: b716fabfe1c2ccaefb39c951483cb31b |
 
 3.Sociedade Goiana de Cultura – UCG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Marcos Augusto Informática Ltda    </p>   </td>   <td>    <p>     04.539.073/0001-07    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número: UCG0012014,  nome: Tech Posto V6.1.19, versão: 6.1.19, código MD-5:    </p>    <p>     775A7CB39AF4E58673F015CDB36D0FB4    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Marcos Augusto Informática Ltda | 04.539.073/0001-07 | Laudo de Análise Funcional de PAF-ECF número: UCG0012014, nome: Tech Posto V6.1.19, versão: 6.1.19, código MD-5:<br>775A7CB39AF4E58673F015CDB36D0FB4 |
 
 4\. Universidade do Sul de Santa Catarina –UNS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td colspan="2">    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     JMV Comercio Varejista de Equipamentos de  Informática Ltda    </p>   </td>   <td>    <p>     09.069.381/0001-30    </p>   </td>   <td colspan="2">    <p>     Laudo de Análise Funcional de PAF-ECF número:  UNS0252014, nome: SGAP, versão: 2.1, código MD5:    </p>    <p>     e19edfebdcae286a3327a2bc0b54df7d                                    PDVSGAP    </p>   </td>  </tr><tr><td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>  </tr></table>
+<table>
+<tr><td>EMPRESA DESENVOLVEDORA</td><td colspan="2">CNPJ</td><td>ESPECIFICAÇÕES DO LAUDO</td></tr>
+<tr><td>JMV Comercio Varejista de Equipamentos de Informática Ltda</td><td>09.069.381/0001-30</td><td colspan="2">Laudo de Análise Funcional de PAF-ECF número: UNS0252014, nome: SGAP, versão: 2.1, código MD5:<br>e19edfebdcae286a3327a2bc0b54df7d PDVSGAP</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 5\. Universidade Federal do Tocantins – UFT
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td colspan="2">    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     IRMÃOS SAKAI LTDA    </p>   </td>   <td>    <p>     00.124.827/0001-07    </p>   </td>   <td colspan="2">    <p>     Laudo de Análise Funcional de PAF-ECF número:  UFT0012014, nome: Byte.Pdv.TeF, versão: 2.6, código MD5:    </p>    <p>     43b46185435645d79ac3f935d234de76                        </p>   </td>  </tr><tr><td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>  </tr></table>
+<table>
+<tr><td>EMPRESA DESENVOLVEDORA</td><td colspan="2">CNPJ</td><td>ESPECIFICAÇÕES DO LAUDO</td></tr>
+<tr><td>IRMÃOS SAKAI LTDA</td><td>00.124.827/0001-07</td><td colspan="2">Laudo de Análise Funcional de PAF-ECF número: UFT0012014, nome: Byte.Pdv.TeF, versão: 2.6, código MD5:<br>43b46185435645d79ac3f935d234de76</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUESTEIXEIRA
 

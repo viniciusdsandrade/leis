@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4169/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4169/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4169"
-sha256_texto: "d5353cdb002db201d801faf10fc2897607fe2247ad911f3d266227bc4577db57"
+sha256_texto: "cfd8d06dd64909b71769a4913766f34731c1570c448951e37ad48e93d6067b8c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 25, de 18 de julho de 2007
@@ -27,7 +27,10 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso das atribuições que
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Lucky Strike Red KS 16/4/2007 III-R Rígida Lucky Strike Silver KS 16/4/2007
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal</p>          <div>          </div>        </td>        <td>          <p>Embalagem</p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial</p>          <div>          </div>        </td>        <td>          <p>Versão</p>          <div>          </div>        </td>        <td>          <p>Vigência</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R</p>          <div>          </div>        </td>        <td>          <p>Rígida                    </p>          <div>          </div>        </td>        <td>          <p>Lucky           Strike                    </p>          <div>          </div>        </td>        <td>          <p>Red           KS</p>          <div>          </div>        </td>        <td>          <p>16/4/2007</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>III-R</p>          <div>          </div>        </td>        <td>          <p>Rígida</p>          <div>          </div>        </td>        <td>          <p>Lucky           Strike                    </p>          <div>          </div>        </td>        <td>          <p>Silver           KS                    </p>          <div>          </div>        </td>        <td>          <p>16/4/2007</p></td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Lucky Strike | Red KS | 16/4/2007 |
+| III-R | Rígida | Lucky Strike | Silver KS | 16/4/2007 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

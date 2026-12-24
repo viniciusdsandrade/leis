@@ -27,7 +27,10 @@ A **Comissão Técnica Permanente do ICMS - COTEPE/ICMS**, no uso das atribuiç�
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NOME</p> </td> <td> <p>OBJETIVO</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>GT74 – COMPARTILHAMENTO DE INFORMAÇÕES</p> </td> <td> <p>Debater, promover estudos, propor normas, ações e instrumentos, em conjunto com a Secretaria Especial da Receita Federal do Brasil – RFB – e com o Encontro Nacional de Coordenadores e Administradores Tributários Estaduais – ENCAT, de forma a aperfeiçoar o compartilhamento de informações cadastrais, fiscais e econômico-fiscais entre as administrações tributárias da União, dos Estados e do Distrito Federal.</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>GT75 – Imposto sobre Bens e Serviços - IBS</p> </td> <td> <p>Debater, promover estudos e propor anteprojetos de leis complementares necessárias à implementação do futuro Imposto sobre Bens e Serviços – IBS, objeto da Proposta de Ementa à Constituição nº 45/2019.</p> </td> </tr></tbody></table>
+| ITEM | NOME | OBJETIVO |
+| --- | --- | --- |
+| 38 | GT74 – COMPARTILHAMENTO DE INFORMAÇÕES | Debater, promover estudos, propor normas, ações e instrumentos, em conjunto com a Secretaria Especial da Receita Federal do Brasil – RFB – e com o Encontro Nacional de Coordenadores e Administradores Tributários Estaduais – ENCAT, de forma a aperfeiçoar o compartilhamento de informações cadastrais, fiscais e econômico-fiscais entre as administrações tributárias da União, dos Estados e do Distrito Federal. |
+| 39 | GT75 – Imposto sobre Bens e Serviços - IBS | Debater, promover estudos e propor anteprojetos de leis complementares necessárias à implementação do futuro Imposto sobre Bens e Serviços – IBS, objeto da Proposta de Ementa à Constituição nº 45/2019. |
 
 ”.
 

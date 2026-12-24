@@ -21,11 +21,33 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 **Art. 1º** Os valores da Receita Líquida Real - RLR dos entes que não assinaram o aditivo contratual referente ao art. 1º da Lei Complementar nº 156, de 28 de dezembro de 2016, e dos Municípios a serem utilizados como base de cálculo dos pagamentos a serem efetuados no mês de abril de 2020.
 
-<table><tr><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>14.429.210.858,28</p></td><td><p>1.202.434.238,19</p></td></tr><tr><td><p>BAHIA</p></td><td><p>31.449.726.800,52</p></td><td><p>2.620.810.566,71</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>18.479.685.622,80</p></td><td><p>1.539.973.801,90</p></td></tr><tr><td><p>MARANHÃO</p></td><td><p>14.086.908.760,80</p></td><td><p>1.173.909.063,40</p></td></tr><tr><td><p>RORAIMA</p></td><td><p>3.410.311.147,20</p></td><td><p>284.192.595,60</p></td></tr></table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| AMAZONAS | 14.429.210.858,28 | 1.202.434.238,19 |
+| BAHIA | 31.449.726.800,52 | 2.620.810.566,71 |
+| DISTRITO FEDERAL | 18.479.685.622,80 | 1.539.973.801,90 |
+| MARANHÃO | 14.086.908.760,80 | 1.173.909.063,40 |
+| RORAIMA | 3.410.311.147,20 | 284.192.595,60 |
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>Apucarana/PR</p></td><td><p>213.714.739,20</p></td><td><p>17.809.561,60</p></td></tr><tr><td><p>Bauru/SP</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Blumenau/SC</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Campina Grande/PB</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Caxias/MA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Coelho Neto/MA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Cristalina/GO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Diadema/SP</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Guarapuava/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Juazeiro/BA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Maringá/PR</p></td><td><p>1.262.568.168,96</p></td><td><p>105.214.014,08</p></td></tr><tr><td><p>Mirador/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Serra/ES</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Valinhos/SP</p></td><td><p>446.434.016,76</p></td><td><p>37.202.834,73</p></td></tr></table>
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| Apucarana/PR | 213.714.739,20 | 17.809.561,60 |
+| Bauru/SP | Faltam Dados | Faltam Dados |
+| Blumenau/SC | Faltam Dados | Faltam Dados |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Caxias/MA | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | Faltam Dados | Faltam Dados |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | 1.262.568.168,96 | 105.214.014,08 |
+| Mirador/PR | Faltam Dados | Faltam Dados |
+| Serra/ES | Faltam Dados | Faltam Dados |
+| Valinhos/SP | 446.434.016,76 | 37.202.834,73 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 738, de 23 de outubro de 2018, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -33,11 +55,54 @@ R$ 1,00
 
 **Art. 2º** As retificações dos valores da RLR da unidade da Federação abaixo, tendo em vista alterações nas apurações, são as seguintes:
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Apucarana/PR</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>set/19</p></td><td><p>582 de 30/08/19</p></td><td><p>200.651.246,88</p></td><td><p>16.720.937,24</p></td><td><p>200.652.878,64</p></td><td><p>16.721.073,22</p></td></tr><tr><td><p>out/19</p></td><td><p>660 de 27/09/19</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>201.927.755,64</p></td><td><p>16.827.312,97</p></td></tr><tr><td><p>nov/19</p></td><td><p>740 de 31/10/19</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>202.254.442,80</p></td><td><p>16.854.536,90</p></td></tr><tr><td><p>dez/19</p></td><td><p>795 de 29/11/19</p></td><td><p>202.372.927,32</p></td><td><p>16.864.410,61</p></td><td><p>202.729.949,28</p></td><td><p>16.894.162,44</p></td></tr><tr><td><p>jan/20</p></td><td><p>849 de 19/12/19</p></td><td><p>203.457.958,32</p></td><td><p>16.954.829,86</p></td><td><p>203.814.980,40</p></td><td><p>16.984.581,70</p></td></tr><tr><td><p>fev/20</p></td><td><p>45 de 31/01/20</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>202.965.646,32</p></td><td><p>16.913.803,86</p></td></tr><tr><td><p>mar/20</p></td><td><p>106 de 28/02/20</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>214.015.635,60</p></td><td><p>17.834.636,30</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Blumenau/SC</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>abr/19</p></td><td><p>276 de 30/04/19</p></td><td><p>712.876.834,20</p></td><td><p>59.406.402,85</p></td><td><p>713.476.834,20</p></td><td><p>59.456.402,85</p></td></tr><tr><td><p>mai/19</p></td><td><p>276 de 30/04/19</p></td><td><p>726.069.381,96</p></td><td><p>60.505.781,83</p></td><td><p>726.669.381,96</p></td><td><p>60.555.781,83</p></td></tr><tr><td><p>jun/19</p></td><td><p>351 de 30/05/19</p></td><td><p>731.640.448,44</p></td><td><p>60.970.037,37</p></td><td><p>732.201.854,40</p></td><td><p>61.016.821,20</p></td></tr><tr><td><p>ago/19</p></td><td><p>511 de 30/07/19</p></td><td><p>742.889.989,80</p></td><td><p>61.907.499,15</p></td><td><p>743.579.240,16</p></td><td><p>61.964.936,68</p></td></tr><tr><td><p>set/19</p></td><td><p>582 de 30/08/19</p></td><td><p>748.295.407,44</p></td><td><p>62.357.950,62</p></td><td><p>748.814.674,92</p></td><td><p>62.401.222,91</p></td></tr><tr><td><p>out/19</p></td><td><p>660 de 27/09/19</p></td><td><p>756.007.613,28</p></td><td><p>63.000.634,44</p></td><td><p>755.540.418,36</p></td><td><p>62.961.701,53</p></td></tr><tr><td><p>dez/19</p></td><td><p>106 de 28/02/20</p></td><td><p>774.687.299,40</p></td><td><p>64.557.274,95</p></td><td><p>774.650.066,40</p></td><td><p>64.554.172,20</p></td></tr><tr><td><p>jan/20</p></td><td><p>106 de 28/02/20</p></td><td><p>790.788.303,84</p></td><td><p>65.899.025,32</p></td><td><p>790.682.178,00</p></td><td><p>65.890.181,50</p></td></tr><tr><td><p>mar/20</p></td><td><p>106 de 28/02/20</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>857.451.414,84</p></td><td><p>71.454.284,57</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Maringá/PR</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>jan/20</p></td><td><p>45 de 31/01/20</p></td><td><p>1.181.112.852,24</p></td><td><p>98.426.071,02</p></td><td><p>1.186.262.617,44</p></td><td><p>98.855.218,12</p></td></tr><tr><td><p>fev/20</p></td><td><p>45 de 31/01/20</p></td><td><p>1.181.960.391,24</p></td><td><p>98.496.699,27</p></td><td><p>1.187.721.914,64</p></td><td><p>98.976.826,22</p></td></tr><tr><td><p>mar/20</p></td><td><p>106 de 28/02/20</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>1.251.956.685,84</p></td><td><p>104.329.723,82</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Valinhos/SP</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>set/19</p></td><td><p>45 de 31/01/20</p></td><td><p>415.107.329,40</p></td><td><p>34.592.277,45</p></td><td><p>415.448.094,60</p></td><td><p>34.620.674,55</p></td></tr><tr><td><p>dez/19</p></td><td><p>849 de 19/12/19</p></td><td><p>423.808.426,32</p></td><td><p>35.317.368,86</p></td><td><p>425.102.534,16</p></td><td><p>35.425.211,18</p></td></tr><tr><td><p>jan/20</p></td><td><p>849 de 19/12/19</p></td><td><p>428.237.247,48</p></td><td><p>35.686.437,29</p></td><td><p>428.982.357,48</p></td><td><p>35.748.529,79</p></td></tr><tr><td><p>fev/20</p></td><td><p>45 de 31/01/20</p></td><td><p>432.264.630,96</p></td><td><p>36.022.052,58</p></td><td><p>431.678.982,60</p></td><td><p>35.973.248,55</p></td></tr><tr><td><p>mar/20</p></td><td><p>106 de 28/02/20</p></td><td><p>437.239.140,00</p></td><td><p>36.436.595,00</p></td><td><p>441.156.379,80</p></td><td><p>36.763.031,65</p></td></tr></table>
+|  |  |  |  |  | R$ 1,00 |
+| --- | --- | --- | --- | --- | --- |
+| Apucarana/PR |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| set/19 | 582 de 30/08/19 | 200.651.246,88 | 16.720.937,24 | 200.652.878,64 | 16.721.073,22 |
+| out/19 | 660 de 27/09/19 | Faltam Dados | Faltam Dados | 201.927.755,64 | 16.827.312,97 |
+| nov/19 | 740 de 31/10/19 | Faltam Dados | Faltam Dados | 202.254.442,80 | 16.854.536,90 |
+| dez/19 | 795 de 29/11/19 | 202.372.927,32 | 16.864.410,61 | 202.729.949,28 | 16.894.162,44 |
+| jan/20 | 849 de 19/12/19 | 203.457.958,32 | 16.954.829,86 | 203.814.980,40 | 16.984.581,70 |
+| fev/20 | 45 de 31/01/20 | Faltam Dados | Faltam Dados | 202.965.646,32 | 16.913.803,86 |
+| mar/20 | 106 de 28/02/20 | Faltam Dados | Faltam Dados | 214.015.635,60 | 17.834.636,30 |
+|  |  |  |  |  | R$ 1,00 |
+| Blumenau/SC |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| abr/19 | 276 de 30/04/19 | 712.876.834,20 | 59.406.402,85 | 713.476.834,20 | 59.456.402,85 |
+| mai/19 | 276 de 30/04/19 | 726.069.381,96 | 60.505.781,83 | 726.669.381,96 | 60.555.781,83 |
+| jun/19 | 351 de 30/05/19 | 731.640.448,44 | 60.970.037,37 | 732.201.854,40 | 61.016.821,20 |
+| ago/19 | 511 de 30/07/19 | 742.889.989,80 | 61.907.499,15 | 743.579.240,16 | 61.964.936,68 |
+| set/19 | 582 de 30/08/19 | 748.295.407,44 | 62.357.950,62 | 748.814.674,92 | 62.401.222,91 |
+| out/19 | 660 de 27/09/19 | 756.007.613,28 | 63.000.634,44 | 755.540.418,36 | 62.961.701,53 |
+| dez/19 | 106 de 28/02/20 | 774.687.299,40 | 64.557.274,95 | 774.650.066,40 | 64.554.172,20 |
+| jan/20 | 106 de 28/02/20 | 790.788.303,84 | 65.899.025,32 | 790.682.178,00 | 65.890.181,50 |
+| mar/20 | 106 de 28/02/20 | Faltam Dados | Faltam Dados | 857.451.414,84 | 71.454.284,57 |
+|  |  |  |  |  | R$ 1,00 |
+| Maringá/PR |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| jan/20 | 45 de 31/01/20 | 1.181.112.852,24 | 98.426.071,02 | 1.186.262.617,44 | 98.855.218,12 |
+| fev/20 | 45 de 31/01/20 | 1.181.960.391,24 | 98.496.699,27 | 1.187.721.914,64 | 98.976.826,22 |
+| mar/20 | 106 de 28/02/20 | Faltam Dados | Faltam Dados | 1.251.956.685,84 | 104.329.723,82 |
+|  |  |  |  |  | R$ 1,00 |
+| Valinhos/SP |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| set/19 | 45 de 31/01/20 | 415.107.329,40 | 34.592.277,45 | 415.448.094,60 | 34.620.674,55 |
+| dez/19 | 849 de 19/12/19 | 423.808.426,32 | 35.317.368,86 | 425.102.534,16 | 35.425.211,18 |
+| jan/20 | 849 de 19/12/19 | 428.237.247,48 | 35.686.437,29 | 428.982.357,48 | 35.748.529,79 |
+| fev/20 | 45 de 31/01/20 | 432.264.630,96 | 36.022.052,58 | 431.678.982,60 | 35.973.248,55 |
+| mar/20 | 106 de 28/02/20 | 437.239.140,00 | 36.436.595,00 | 441.156.379,80 | 36.763.031,65 |
 
 **Art. 3º** O valor da RLR calculado em decorrência de medida liminar obtida pelo Estado a ser utilizado como base de cálculo dos pagamentos efetuados no mês de abril de 2020, é:
 
-<table><tr><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL (1/12 AVOS)</p></td></tr><tr><td><p>BAHIA</p></td><td><p>30.587.018.780,88</p></td><td><p>2.548.918.231,74</p></td></tr></table>
+|  |  | R$ 1,00 |
+| --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| BAHIA | 30.587.018.780,88 | 2.548.918.231,74 |
 
 **Art. 4º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

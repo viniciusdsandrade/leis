@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28669/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28669/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28669"
-sha256_texto: "08f3db51a81b6e020a1566814c1673408f1ea41732457f75592795c683f2f8b7"
+sha256_texto: "664a5856cb522ff48b46f477548cb44d85a7de46729d37b392205884ee215e95"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 557, de 27 de novembro de 2009
@@ -45,4 +45,9 @@ ANEXO ÚNICO
 
 O CRONOGRAMA DE REPASSE DOS VALORES DEPOSITADOSNAS INSTITUIÇÕES FINANCEIRAS DATA VALOR MÍNIMO (R$) 30/11/2009 3.800.000.000 (Três bilhões e oitocentos milhões de reais) ATÉ 31/05/2010 Saldo remanescente dos depósitos identificados function RESUM9999(lnk\_num) { return; }
 
-<table>   <tbody><tr>    <td colspan="2">    <p>CRONOGRAMA DE REPASSE DOS    VALORES DEPOSITADOSNAS INSTITUIÇÕES FINANCEIRAS </p>    </td>     </tr>   <tr>    <td>    <p>DATA </p>    </td>    <td>    <p>VALOR MÍNIMO (R$) </p>    </td>     </tr>   <tr>    <td>    <p>30/11/2009</p>    </td>    <td>    <p>3.800.000.000 (Três    bilhões e oitocentos milhões de reais) </p>    </td>     </tr>   <tr>    <td>    <p>ATÉ 31/05/2010 </p>    </td>    <td>    <p>Saldo remanescente dos    depósitos identificados </p>    </td>     </tr>  </tbody></table>
+<table>
+<tr><td colspan="2">CRONOGRAMA DE REPASSE DOS VALORES DEPOSITADOSNAS INSTITUIÇÕES FINANCEIRAS</td></tr>
+<tr><td>DATA</td><td>VALOR MÍNIMO (R$)</td></tr>
+<tr><td>30/11/2009</td><td>3.800.000.000 (Três bilhões e oitocentos milhões de reais)</td></tr>
+<tr><td>ATÉ 31/05/2010</td><td>Saldo remanescente dos depósitos identificados</td></tr>
+</table>

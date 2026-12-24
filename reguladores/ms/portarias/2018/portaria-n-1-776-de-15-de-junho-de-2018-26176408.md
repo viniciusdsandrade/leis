@@ -61,4 +61,7 @@ ADEILSON CAVALCANTE
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>ITABIRITO</p></td><td><p>MUNICIPIO DE ITABIRITO-MG FUNDO MUNICIPAL DE SAUDE</p></td><td><p>19195982000118001</p></td><td><p>299.977,00</p></td><td><p>0000</p></td><td><p>10301201585810001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td><p>299.977,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | ITABIRITO | MUNICIPIO DE ITABIRITO-MG FUNDO MUNICIPAL DE SAUDE | 19195982000118001 | 299.977,00 | 0000 | 10301201585810001 |
+| TOTAL | 1 PROPOSTAS | 299.977,00 |  |  |  |  |

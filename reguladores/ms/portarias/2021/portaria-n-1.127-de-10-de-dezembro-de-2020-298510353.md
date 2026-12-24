@@ -29,15 +29,39 @@ Considerando a avaliação técnica do Departamento de Gestão e Incorporação 
 
 **Art. 1º** Fica incluído na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS o seguinte procedimento:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>04.09.01.059-6 - URETEROLITOTRIPSIA TRANSURETEROSCÓPICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição:</p></td>      <td rowspan="1" colspan="1"><p>CONSISTE NA FRAGMENTAÇÃO E NA REMOÇÃO DE CÁLCULOS DO URETER POR MEIO DE ENDOSCÓPIOS INSERIDOS POR VIA URETRAL, INDEPENDENTE DO NÚMERO DE CÁLCULOS EXISTENTES NESTA ÁREA. INCLUI O USO DE FRAGMENTADORES, URETEROSCÓPIOS, FIOS GUIA, SONDAS EXTRATORAS, BAINHAS URETERAIS (QUANDO NECESSÁRIO), ALÉM DO EMPREGO DE SISTEMA DE VÍDEO COM IMAGENS EM TEMPO REAL.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade de atendimento:</p></td>      <td rowspan="1" colspan="1"><p>02 - Hospitalar</p><p>03 - Hospital Dia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade:</p></td>      <td rowspan="1" colspan="1"><p>Média Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Financiamento:</p></td>      <td rowspan="1" colspan="1"><p>Média e Alta Complexidade (MAC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro:</p></td>      <td rowspan="1" colspan="1"><p>03 - AIH (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pontos</p></td>      <td rowspan="1" colspan="1"><p>250</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo:</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Média de Permanência:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima:</p></td>      <td rowspan="1" colspan="1"><p>0 meses</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima:</p></td>      <td rowspan="1" colspan="1"><p>130 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributos Complementares:</p></td>      <td rowspan="1" colspan="1"><p>001 - Inclui valor da anestesia</p><p>004 - Admite permanência à maior</p><p>049 - Permite Informação de Equipe Cirúrgica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>R$ 604,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço Profissional:</p></td>      <td rowspan="1" colspan="1"><p>R$ 151,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total hospitalar:</p></td>      <td rowspan="1" colspan="1"><p>R$ 756,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID:</p></td>      <td rowspan="1" colspan="1"><p>N201 - Calculose do ureter</p><p>N202 - Calculose do rim com cálculo do ureter</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO:</p></td>      <td rowspan="1" colspan="1"><p>225225 - Médico cirurgião geral</p><p>225230 - Médico cirurgião pediátrico</p><p>225285 - Médico urologista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Leito:</p></td>      <td rowspan="1" colspan="1"><p>01 - Cirúrgico</p><p>07 - Pediátricos</p><p>09 - Leito Dia / Cirúrgicos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Renases:</p></td>      <td rowspan="1" colspan="1"><p>138 - Cirurgia Geral</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 04.09.01.059-6 - URETEROLITOTRIPSIA TRANSURETEROSCÓPICA |
+| --- | --- |
+| Descrição: | CONSISTE NA FRAGMENTAÇÃO E NA REMOÇÃO DE CÁLCULOS DO URETER POR MEIO DE ENDOSCÓPIOS INSERIDOS POR VIA URETRAL, INDEPENDENTE DO NÚMERO DE CÁLCULOS EXISTENTES NESTA ÁREA. INCLUI O USO DE FRAGMENTADORES, URETEROSCÓPIOS, FIOS GUIA, SONDAS EXTRATORAS, BAINHAS URETERAIS (QUANDO NECESSÁRIO), ALÉM DO EMPREGO DE SISTEMA DE VÍDEO COM IMAGENS EM TEMPO REAL. |
+| Modalidade de atendimento: | 02 - Hospitalar<br>03 - Hospital Dia |
+| Complexidade: | Média Complexidade |
+| Financiamento: | Média e Alta Complexidade (MAC) |
+| Instrumento de Registro: | 03 - AIH (Proc. Principal) |
+| Pontos | 250 |
+| Sexo: | Ambos |
+| Média de Permanência: | 1 |
+| Quantidade Máxima: | 1 |
+| Idade Mínima: | 0 meses |
+| Idade Máxima: | 130 anos |
+| Atributos Complementares: | 001 - Inclui valor da anestesia<br>004 - Admite permanência à maior<br>049 - Permite Informação de Equipe Cirúrgica |
+| Serviço Hospitalar: | R$ 604,92 |
+| Serviço Profissional: | R$ 151,23 |
+| Total hospitalar: | R$ 756,15 |
+| CID: | N201 - Calculose do ureter<br>N202 - Calculose do rim com cálculo do ureter |
+| CBO: | 225225 - Médico cirurgião geral<br>225230 - Médico cirurgião pediátrico<br>225285 - Médico urologista |
+| Leito: | 01 - Cirúrgico<br>07 - Pediátricos<br>09 - Leito Dia / Cirúrgicos |
+| Renases: | 138 - Cirurgia Geral |
 
 **Art. 2º** Fica incluída na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS a seguinte compatibilidade:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>Procedimento compatível:</p></td>      <td rowspan="1" colspan="1"><p>Quantidade:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04.09.01.059-6 - URETEROLITOTRIPSIA TRANSURETEROSCÓPICA</p></td>      <td rowspan="1" colspan="1"><p>07.02.06.001-1 - CATETER DUPLO J</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | Procedimento compatível: | Quantidade: |
+| --- | --- | --- |
+| 04.09.01.059-6 - URETEROLITOTRIPSIA TRANSURETEROSCÓPICA | 07.02.06.001-1 - CATETER DUPLO J | 1 |
 
 **Art. 3º** Fica incluída na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS as excludências entre AIH (Proc. Principal) X AIH (Proc. Principal) dos procedimentos abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento Principal:</p></td>      <td rowspan="1" colspan="1"><p>Procedimento Principal:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04.09.01.059-6 - URETEROLITOTRIPSIA TRANSURETEROSCÓPICA</p></td>      <td rowspan="1" colspan="1"><p>04.09.01.039-1 - RETIRADA PERCUTANEA DE CALCULO URETERAL C/ CATETER</p></td>     </tr>    </tbody>   </table>
+| Procedimento Principal: | Procedimento Principal: |
+| --- | --- |
+| 04.09.01.059-6 - URETEROLITOTRIPSIA TRANSURETEROSCÓPICA | 04.09.01.039-1 - RETIRADA PERCUTANEA DE CALCULO URETERAL C/ CATETER |
 
 **Art. 4º** O procedimento e a compatibilidade incluídos por esta Portaria não acarretarão em ônus para o Ministério da Saúde.
 

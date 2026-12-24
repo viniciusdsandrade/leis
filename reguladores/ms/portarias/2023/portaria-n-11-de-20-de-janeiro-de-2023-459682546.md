@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado, como Assistência de Alta Complexidade ao Indivíduo com Obesidade, o estabelecimento de saúde a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DO INCENTIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>330455</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO</p></td>      <td rowspan="1" colspan="1"><p>MS HSE HOSPITAL DOS SERVIDORES DO ESTADO</p></td>      <td rowspan="1" colspan="1"><p>2269988</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>02.03 - ASSISTENCIA DE ALTA COMPLEXIDADE AO INDIVIDUO COM OBESIDADE</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO |
+| --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330455 | RIO DE JANEIRO | MS HSE HOSPITAL DOS SERVIDORES DO ESTADO | 2269988 | MUNICIPAL | 02.03 - ASSISTENCIA DE ALTA COMPLEXIDADE AO INDIVIDUO COM OBESIDADE |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais nos sistemas de informações do SUS a partir da competência seguinte à da sua publicação.
 

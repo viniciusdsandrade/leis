@@ -39,4 +39,18 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>Gestão</p></td><td><p>Estabelecimento</p></td><td><p>Nº da proposta SAIPS</p></td><td><p>Valor (Parcela única)</p></td></tr><tr><td><p>BA</p></td><td><p>Juazeiro</p></td><td><p>291840</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>103735</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>Rio Verde</p></td><td><p>521880</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>96914</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>Rio Verde</p></td><td><p>521880</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>96916</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>GO</p></td><td><p>Rio Verde</p></td><td><p>521880</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>96919</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>MA</p></td><td><p>Amarante do Maranhão</p></td><td><p>210060</p></td><td><p>Municipal</p></td><td><p>SRT I</p></td><td><p>77494</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>330455</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>16802</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Andradina</p></td><td><p>350210</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>11080</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Cotia</p></td><td><p>351300</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>89754</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Marília</p></td><td><p>352900</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>40673</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Santa Gertrudes</p></td><td><p>354670</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>11960</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Taubaté</p></td><td><p>355410</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>68814</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Iguape</p></td><td><p>352030</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>10904</p></td><td><p>R$ 20.000,00</p></td></tr><tr><td><p>SP</p></td><td><p>Taubaté</p></td><td><p>355410</p></td><td><p>Municipal</p></td><td><p>SRT II</p></td><td><p>78709</p></td><td><p>R$ 20.000,00</p></td></tr></table>
+| UF | Município | IBGE | Gestão | Estabelecimento | Nº da proposta SAIPS | Valor (Parcela única) |
+| --- | --- | --- | --- | --- | --- | --- |
+| BA | Juazeiro | 291840 | Municipal | SRT II | 103735 | R$ 20.000,00 |
+| GO | Rio Verde | 521880 | Municipal | SRT II | 96914 | R$ 20.000,00 |
+| GO | Rio Verde | 521880 | Municipal | SRT II | 96916 | R$ 20.000,00 |
+| GO | Rio Verde | 521880 | Municipal | SRT II | 96919 | R$ 20.000,00 |
+| MA | Amarante do Maranhão | 210060 | Municipal | SRT I | 77494 | R$ 20.000,00 |
+| RJ | Rio de Janeiro | 330455 | Municipal | SRT II | 16802 | R$ 20.000,00 |
+| SP | Andradina | 350210 | Municipal | SRT II | 11080 | R$ 20.000,00 |
+| SP | Cotia | 351300 | Municipal | SRT II | 89754 | R$ 20.000,00 |
+| SP | Marília | 352900 | Municipal | SRT II | 40673 | R$ 20.000,00 |
+| SP | Santa Gertrudes | 354670 | Municipal | SRT II | 11960 | R$ 20.000,00 |
+| SP | Taubaté | 355410 | Municipal | SRT II | 68814 | R$ 20.000,00 |
+| SP | Iguape | 352030 | Municipal | SRT II | 10904 | R$ 20.000,00 |
+| SP | Taubaté | 355410 | Municipal | SRT II | 78709 | R$ 20.000,00 |

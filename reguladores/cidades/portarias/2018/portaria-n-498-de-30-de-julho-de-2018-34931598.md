@@ -29,8 +29,28 @@ SILVANI ALVES PEREIRA
 
 ## ANEXO I — CRONOGRAMA DE ATIVIDADES
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA LIMITE</p></td><td><p>RESPONSÁVEL</p></td></tr><tr><td><p>Prazo para levantamento de cláusula suspensiva parcial</p></td><td><p>30.12.2018</p></td><td><p>CAIXA e Governo Estadual/Municipal</p></td></tr></table>
+| ATIVIDADE | DATA LIMITE | RESPONSÁVEL |
+| --- | --- | --- |
+| Prazo para levantamento de cláusula suspensiva parcial | 30.12.2018 | CAIXA e Governo Estadual/Municipal |
 
 ## ANEXO II — RELAÇÃO DE TERMOS DE COMPROMISSO ABRANGIDOS
 
-<table><tr></tr><tr><td><p>Termo de Compromisso</p></td><td><p>UF</p></td><td><p>Proponente</p></td><td><p>Municipio Beneficiado</p></td><td><p>Modalidade</p></td></tr><tr><td><p>042444316</p></td><td><p>GO</p></td><td><p>Município</p></td><td><p>Luziânia,;</p></td><td><p>Saneamento Integrado</p></td></tr><tr><td><p>035099299</p></td><td><p>MG</p></td><td><p>Município</p></td><td><p>Belo Horizonte</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>042441916</p></td><td><p>MG</p></td><td><p>Município</p></td><td><p>Muriaé</p></td><td><p>Esgotamento Sanitário</p></td></tr><tr><td><p>043538449</p></td><td><p>MG</p></td><td><p>Município</p></td><td><p>Belo Horizonte</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>035103077</p></td><td><p>PR</p></td><td><p>Município</p></td><td><p>Curitiba</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>040249699</p></td><td><p>PR</p></td><td><p>Município</p></td><td><p>Curitiba</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>040250166</p></td><td><p>PR</p></td><td><p>Município</p></td><td><p>Pinhais</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>044676695</p></td><td><p>PR</p></td><td><p>Estado</p></td><td><p>Fazenda Rio Grande</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>036793883</p></td><td><p>RJ</p></td><td><p>Estado</p></td><td><p>Nova Friburgo</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>036794242</p></td><td><p>RJ</p></td><td><p>Estado</p></td><td><p>Teresópolis</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>042440660</p></td><td><p>RJ</p></td><td><p>Município</p></td><td><p>Barra Mansa</p></td><td><p>Esgotamento Sanitário</p></td></tr><tr><td><p>042443510</p></td><td><p>RN</p></td><td><p>Município</p></td><td><p>Natal</p></td><td><p>Saneamento Integrado</p></td></tr><tr><td><p>040252657</p></td><td><p>RS</p></td><td><p>Estado</p></td><td><p>Porto Alegre</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>040253234</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>São Leopoldo</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>040253568</p></td><td><p>RS</p></td><td><p>Município</p></td><td><p>Eldorado do Sul</p></td><td><p>Estudos e Projetos</p></td></tr><tr><td><p>042006457</p></td><td><p>SP</p></td><td><p>Estado</p></td><td><p>São Paulo</p></td><td><p>Manejo de Águas Pluviais</p></td></tr><tr><td><p>042006562</p></td><td><p>SP</p></td><td><p>Município</p></td><td><p>São Paulo</p></td><td><p>Manejo de Águas Pluviais</p></td></tr></table>
+| Termo de Compromisso | UF | Proponente | Municipio Beneficiado | Modalidade |
+| --- | --- | --- | --- | --- |
+| 042444316 | GO | Município | Luziânia,; | Saneamento Integrado |
+| 035099299 | MG | Município | Belo Horizonte | Manejo de Águas Pluviais |
+| 042441916 | MG | Município | Muriaé | Esgotamento Sanitário |
+| 043538449 | MG | Município | Belo Horizonte | Manejo de Águas Pluviais |
+| 035103077 | PR | Município | Curitiba | Manejo de Águas Pluviais |
+| 040249699 | PR | Município | Curitiba | Manejo de Águas Pluviais |
+| 040250166 | PR | Município | Pinhais | Manejo de Águas Pluviais |
+| 044676695 | PR | Estado | Fazenda Rio Grande | Manejo de Águas Pluviais |
+| 036793883 | RJ | Estado | Nova Friburgo | Manejo de Águas Pluviais |
+| 036794242 | RJ | Estado | Teresópolis | Manejo de Águas Pluviais |
+| 042440660 | RJ | Município | Barra Mansa | Esgotamento Sanitário |
+| 042443510 | RN | Município | Natal | Saneamento Integrado |
+| 040252657 | RS | Estado | Porto Alegre | Estudos e Projetos |
+| 040253234 | RS | Município | São Leopoldo | Estudos e Projetos |
+| 040253568 | RS | Município | Eldorado do Sul | Estudos e Projetos |
+| 042006457 | SP | Estado | São Paulo | Manejo de Águas Pluviais |
+| 042006562 | SP | Município | São Paulo | Manejo de Águas Pluviais |

@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Campo Grande (MS) e
 
 **Art. 1º** Fica alterada a opção e o valor da habilitação em custeio da Unidade de Pronto Atendimento - UPA 24h (Joel Rodrigues da Rocha Vila Moreninha III), localizada no Município de Campo Grande (MS), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>OPÇÃO ANTERIOR DA HABILITAÇÃO</p></td><td><p>NOVA OPÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR ANUAL DO DECRÉSCIMO DE HABILITAÇÃO R$</p></td><td><p>CÓDIGO DE INCENTIVO ANTERIOR</p></td><td><p>NOVO CÓDIGO DE INCENTIVO</p></td></tr><tr><td><p>500270</p></td><td><p>MS</p></td><td><p>CAMPO GRANDE</p></td><td><p>7924798</p></td><td><p>MUNICIPAL</p></td><td><p>109494</p></td><td><p>Portaria nº 2.459/GM/MS, de 16 de novembro de 2016</p></td><td><p>Opção VIII</p></td><td><p>Opção VI</p></td><td><p>798.000,00</p></td><td><p>82.43 - UPA 24h Nova - Habilitada Opção VIII</p></td><td><p>82.69 - UPA 24h Nova - Habilitada Opção VI</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | PORTARIA DE HABILITAÇÃO | OPÇÃO ANTERIOR DA HABILITAÇÃO | NOVA OPÇÃO DA HABILITAÇÃO | VALOR ANUAL DO DECRÉSCIMO DE HABILITAÇÃO R$ | CÓDIGO DE INCENTIVO ANTERIOR | NOVO CÓDIGO DE INCENTIVO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500270 | MS | CAMPO GRANDE | 7924798 | MUNICIPAL | 109494 | Portaria nº 2.459/GM/MS, de 16 de novembro de 2016 | Opção VIII | Opção VI | 798.000,00 | 82.43 - UPA 24h Nova - Habilitada Opção VIII | 82.69 - UPA 24h Nova - Habilitada Opção VI |
 
 **Art. 2º** Fica deduzido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 798.000,00 (setecentos e noventa e oito mil reais), relativos ao decréscimo em custeio pela alteração da opção, incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Estado do Mato Grosso do Sul e Município de Campo Grande.
 

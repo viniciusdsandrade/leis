@@ -23,23 +23,35 @@ O CHEFE DO DEPARTAMENTO DE REGULAÇÃO DO SISTEMA FINANCEIRO (DENOR), no uso da 
 
 **Art. 1º** Fica incluída no Anexo VII da Instrução Normativa BCB nº 426, de 1º de dezembro de 2023, publicada no Diário Oficial da União de 14 de dezembro de 2023, a seguinte rubrica contábil, observada a ordem da coluna "Código da Conta":
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Conta</p></td>      <td rowspan="1" colspan="1"><p>Nome da Conta</p></td>      <td rowspan="1" colspan="1"><p>Estban</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.5.20.60.00-5</p></td>      <td rowspan="1" colspan="1"><p>(-) Perda Esperada Associada ao Risco de Crédito</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Código da Conta | Nome da Conta | Estban | Função |
+| --- | --- | --- | --- |
+| 1.7.5.20.60.00-5 | (-) Perda Esperada Associada ao Risco de Crédito | - |  |
 
 **Art. 2º** Ficam excluídas do Anexo VII da Instrução Normativa BCB nº 426, de 2023, as seguintes rubricas contábeis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Conta</p></td>      <td rowspan="1" colspan="1"><p>Nome da Conta</p></td>      <td rowspan="1" colspan="1"><p>Estban</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.4.20.50.00-1</p></td>      <td rowspan="1" colspan="1"><p>(-) Provisão Adicional</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.7.5.20.70.00-2</p></td>      <td rowspan="1" colspan="1"><p>(-) Perda Esperada Associada ao Risco de Crédito</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Código da Conta | Nome da Conta | Estban | Função |
+| --- | --- | --- | --- |
+| 1.7.4.20.50.00-1 | (-) Provisão Adicional | - |  |
+| 1.7.5.20.70.00-2 | (-) Perda Esperada Associada ao Risco de Crédito | - |  |
 
 **Art. 3º** Fica alterada no Anexo VIII da Instrução Normativa BCB nº 426, de 2023, a seguinte rubrica contábil:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Conta</p></td>      <td rowspan="1" colspan="1"><p>Nome da Conta</p></td>      <td rowspan="1" colspan="1"><p>Estban</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.8.1.20.00.00-8</p></td>      <td rowspan="1" colspan="1"><p>ADIANTAMENTO DE CONTRATO DE CÂMBIO</p></td>      <td rowspan="1" colspan="1"><p>172</p></td>      <td rowspan="1" colspan="1"><p>Registrar os valores relativos aos adiantamentos em contratos de câmbio.</p></td>     </tr>    </tbody>   </table>
+| Código da Conta | Nome da Conta | Estban | Função |
+| --- | --- | --- | --- |
+| 1.8.1.20.00.00-8 | ADIANTAMENTO DE CONTRATO DE CÂMBIO | 172 | Registrar os valores relativos aos adiantamentos em contratos de câmbio. |
 
 **Art. 4º** Fica alterada no Anexo IX da Instrução Normativa BCB nº 426, de 2023, a seguinte rubrica contábil:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Conta</p></td>      <td rowspan="1" colspan="1"><p>Nome da Conta</p></td>      <td rowspan="1" colspan="1"><p>Estban</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.8.90.40.00-1</p></td>      <td rowspan="1" colspan="1"><p>Obras de Arte</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>Registrar as obras de arte mantidas pela entidade.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.9.00.00.00-9</p></td>      <td rowspan="1" colspan="1"><p>Despesas a Apropriar</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Código da Conta | Nome da Conta | Estban | Função |
+| --- | --- | --- | --- |
+| 1.9.8.90.40.00-1 | Obras de Arte | - | Registrar as obras de arte mantidas pela entidade. |
+| 1.9.9.00.00.00-9 | Despesas a Apropriar | - |  |
 
 **Art. 5º** Fica incluída no Anexo IX da Instrução Normativa BCB nº 426, de 2023, a seguinte rubrica contábil:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código da Conta</p></td>      <td rowspan="1" colspan="1"><p>Nome da Conta</p></td>      <td rowspan="1" colspan="1"><p>Estban</p></td>      <td rowspan="1" colspan="1"><p>Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.9.9.20.00.00-7</p></td>      <td rowspan="1" colspan="1"><p>PERDAS NO RECONHECIMENTO INICIAL A APROPRIAR</p></td>      <td rowspan="1" colspan="1"><p>190</p></td>      <td rowspan="1" colspan="1"><p>Registrar as perdas diferidas decorrentes da diferença, no reconhecimento inicial, entre o valor da contraprestação paga ou recebida na aquisição, originação ou emissão do instrumento financeiro, exceto os classificados na categoria custo amortizado, e seu valor justo, quando este for mensurado no nível 3 de hierarquia do valor justo.</p></td>     </tr>    </tbody>   </table>
+| Código da Conta | Nome da Conta | Estban | Função |
+| --- | --- | --- | --- |
+| 1.9.9.20.00.00-7 | PERDAS NO RECONHECIMENTO INICIAL A APROPRIAR | 190 | Registrar as perdas diferidas decorrentes da diferença, no reconhecimento inicial, entre o valor da contraprestação paga ou recebida na aquisição, originação ou emissão do instrumento financeiro, exceto os classificados na categoria custo amortizado, e seu valor justo, quando este for mensurado no nível 3 de hierarquia do valor justo. |
 
 **Art. 6º** Esta Instrução Normativa entra em vigor em 11 de novembro de 2024.
 

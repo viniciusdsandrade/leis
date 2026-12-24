@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46676/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46676/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46676"
-sha256_texto: "f617c1eeb340278131ab6e8c419e8f03453ab3feb26469c08d67b2848c37533e"
+sha256_texto: "db46982485a746e8fa81c174344453ecdf425ee786adbf53e139caeed4e8c45a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 109, de 3 de outubro de 2013
@@ -41,4 +41,14 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>   <tr>    <td>    <p>RELAÇÃO DOS CPF das    PESSOAS FÍSICAS EXCLUÍDAS</p>    </td>   </tr>   <tr>    <td>    <p> (DRF 07108) LOTE 49</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>218.319.557-68</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS </p>    </td>   </tr>   <tr>    <td>    <p>(DRF 07108) LOTE 36</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>35.863.398/0001-74</p>    </td>   </tr>  </table>
+RELAÇÃO DOS CPF das PESSOAS FÍSICAS EXCLUÍDAS
+
+(DRF 07108) LOTE 49
+
+218.319.557-68
+
+RELAÇÃO DOS CNPJ das PESSOAS JURÍDICAS EXCLUÍDAS
+
+(DRF 07108) LOTE 36
+
+35.863.398/0001-74

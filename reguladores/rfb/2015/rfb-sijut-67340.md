@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67340/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67340/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67340"
-sha256_texto: "3ba2e3dfb0406f1bc9fc86e7eab581f20a331b5cccc6bcfe98824c7ceb2725d8"
+sha256_texto: "7fd28d9148ae06c2f0babeb0ac91f10309fda78ad461b79c9fb0a7a0ffad4e61"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SAO nº 15, de 24 de agosto de 2015
@@ -35,4 +35,7 @@ ANEXO ÚNICO
 
 Enquadramento de produto para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.874.770/0001-87</p>  		</td>  		<td>  			<p> CONSTELAÇÕES  			CRUZEIRO DO SUL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>05.874.770/0001-87</p>  		</td>  		<td>  			<p> WEBER</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.10.10</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.874.770/0001-87 | CONSTELAÇÕES CRUZEIRO DO SUL | De 671ml até 1000ml | 2204.10.10 | Q |
+| 05.874.770/0001-87 | WEBER | De 671ml até 1000ml | 2204.10.10 | P |

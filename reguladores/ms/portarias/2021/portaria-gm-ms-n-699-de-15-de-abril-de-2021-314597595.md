@@ -53,6 +53,23 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>ANEXO I</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Resolução CIB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>Resolução CIB/AC nº 12/2021 de 23/03/2021</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">ANEXO I</td></tr>
+<tr><td>UF</td><td>Resolução CIB</td></tr>
+<tr><td>AC</td><td>Resolução CIB/AC nº 12/2021 de 23/03/2021</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>ANEXO II</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CÓD. IBGE</p></td>      <td rowspan="1" colspan="1"><p>ENTE FEDERATIVO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL (R$)</p></td>      <td rowspan="1" colspan="1"><p>VALOR MENSAL (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120010</p></td>      <td rowspan="1" colspan="1"><p>Brasiléia</p></td>      <td rowspan="1" colspan="1"><p>30.000,00</p></td>      <td rowspan="1" colspan="1"><p>2.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120020</p></td>      <td rowspan="1" colspan="1"><p>Cruzeiro do Sul</p></td>      <td rowspan="1" colspan="1"><p>80.000,16</p></td>      <td rowspan="1" colspan="1"><p>6.666,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120040</p></td>      <td rowspan="1" colspan="1"><p>Rio Branco</p></td>      <td rowspan="1" colspan="1"><p>200.000,94</p></td>      <td rowspan="1" colspan="1"><p>16.666,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120050</p></td>      <td rowspan="1" colspan="1"><p>Sena Madureira</p></td>      <td rowspan="1" colspan="1"><p>59.652,19</p></td>      <td rowspan="1" colspan="1"><p>4.971,01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120060</p></td>      <td rowspan="1" colspan="1"><p>Tarauacá</p></td>      <td rowspan="1" colspan="1"><p>37.912,71</p></td>      <td rowspan="1" colspan="1"><p>3.159,39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>120000</p></td>      <td rowspan="1" colspan="1"><p>SES - Acre</p></td>      <td rowspan="1" colspan="1"><p>304.470,00</p></td>      <td rowspan="1" colspan="1"><p>25.372,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>712.036,00</p></td>      <td rowspan="1" colspan="1"><p>59.336,32</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">ANEXO II</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>UF</td><td>CÓD. IBGE</td><td>ENTE FEDERATIVO</td><td>VALOR ANUAL (R$)</td><td>VALOR MENSAL (R$)</td></tr>
+<tr><td>AC</td><td>120010</td><td>Brasiléia</td><td>30.000,00</td><td>2.500,00</td></tr>
+<tr><td>AC</td><td>120020</td><td>Cruzeiro do Sul</td><td>80.000,16</td><td>6.666,68</td></tr>
+<tr><td>AC</td><td>120040</td><td>Rio Branco</td><td>200.000,94</td><td>16.666,74</td></tr>
+<tr><td>AC</td><td>120050</td><td>Sena Madureira</td><td>59.652,19</td><td>4.971,01</td></tr>
+<tr><td>AC</td><td>120060</td><td>Tarauacá</td><td>37.912,71</td><td>3.159,39</td></tr>
+<tr><td>AC</td><td>120000</td><td>SES - Acre</td><td>304.470,00</td><td>25.372,50</td></tr>
+<tr><td colspan="3">TOTAL</td><td>712.036,00</td><td>59.336,32</td></tr>
+</table>

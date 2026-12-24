@@ -21,11 +21,28 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores das Funções Comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7751</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria de Saúde - SESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7752</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria de Saúde - SESA</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>6167</p></td>      <td rowspan="1" colspan="1"><p>FC-04 de Supervisor do Núcleo Psicossocial Institucional - NUPSI</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.196,26</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>7751</td><td>FC-05 da Secretaria de Saúde - SESA</td><td>R$ 2.508,30</td></tr>
+<tr><td>2</td><td>7752</td><td>FC-05 da Secretaria de Saúde - SESA</td><td>R$ 2.508,30</td></tr>
+<tr><td>3</td><td>6167</td><td>FC-04 de Supervisor do Núcleo Psicossocial Institucional - NUPSI</td><td>R$ 2.179,66</td></tr>
+<tr><td colspan="3">total</td><td>R$ 7.196,26</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das Funções Comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-05 de Supervisor do Núcleo Psicossocial Institucional - NUPSI</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Núcleo Psicossocial Institucional - NUPSI</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Coordenadoria de Planejamento e Promoção da Saúde- COPLAS</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Núcleo de Assistência Multidisciplinar - NUAMU</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p><p></p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Núcleo de Compras, Contratações e Patrimônio - NUCOMP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.088,86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 107,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-05 de Supervisor do Núcleo Psicossocial Institucional - NUPSI</td><td>R$ 2.508,30</td></tr>
+<tr><td>2</td><td>FC-01 do Núcleo Psicossocial Institucional - NUPSI</td><td>R$ 1.145,14</td></tr>
+<tr><td>3</td><td>FC-01 da Coordenadoria de Planejamento e Promoção da Saúde- COPLAS</td><td>R$ 1.145,14</td></tr>
+<tr><td>4</td><td>FC-01 do Núcleo de Assistência Multidisciplinar - NUAMU</td><td>R$ 1.145,14</td></tr>
+<tr><td>5</td><td>FC-01 do Núcleo de Compras, Contratações e Patrimônio - NUCOMP</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="2">total</td><td>R$ 7.088,86</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 107,40</td></tr>
+</table>
 
 **Art. 3º** O saldo proveniente desta Portaria será utilizado em momento oportuno a critério da Presidência do TJDFT.
 

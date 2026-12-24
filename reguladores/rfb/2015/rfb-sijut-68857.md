@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68857/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68857/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68857"
-sha256_texto: "5b19e550063dc5c3a9c078229169b76a80394f72ffe8f38c03c36fdda53f9d6c"
+sha256_texto: "3b5d8b68ba2aa5a079454f117b5f3394f86ed0594cc275354125bd3de8c1cdd2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 181, de 22 de outubro de 2015
@@ -27,7 +27,9 @@ O CHEFE DO SERVIÇO DE PROGRAMAÇÃO, AVALIAÇÃO E CONTROLE DA ATIVIDADE FISCAL
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial   			</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Qtde  			de Caixas</p>  		</td>  		<td>  			<p>Total  			de Un.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WHISKY  			KAKUBIN</p>  		</td>  		<td>  			<p>Caixas  			com 12 garrafas de 700 ml</p>  		</td>  		<td>  			<p>  220  			caixas</p>  		</td>  		<td>  			<p>  2.640</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Qtde de Caixas | Total de Un. |
+| --- | --- | --- | --- |
+| WHISKY KAKUBIN | Caixas com 12 garrafas de 700 ml | 220 caixas | 2.640 |
 
 **Artigo 2º** – O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

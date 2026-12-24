@@ -35,4 +35,8 @@ PAULO GUEDES
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Cargo</p></td><td><p>Quantidade</p></td></tr><tr><td><p>Oficial Técnico de Inteligência</p></td><td><p>60</p></td></tr><tr><td><p>Agente de Inteligência</p></td><td><p>20</p></td></tr><tr><td><p>Total</p></td><td><p>80</p></td></tr></table>
+| Cargo | Quantidade |
+| --- | --- |
+| Oficial Técnico de Inteligência | 60 |
+| Agente de Inteligência | 20 |
+| Total | 80 |

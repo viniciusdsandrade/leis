@@ -49,4 +49,8 @@ RICARDO BARROS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Gestão</p></td><td><p>Leitos de enfermaria clínica de retaguarda</p></td><td><p>Valor anual</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>Novos</p></td><td><p>Qualificados</p></td><td></td></tr><tr><td><p>SC</p></td><td><p>421120</p></td><td><p>Morro da Fumaça</p></td><td><p>2419378</p></td><td><p>Hospital de Caridade São Roque</p></td><td><p>Estadual</p></td><td><p>5</p></td><td><p>5</p></td><td><p>R$ 775.625,00</p></td></tr><tr><td><p></p><p>Total</p></td><td><p>R$ 465.375,00</p></td><td><p>R$ 310.250,00</p></td><td></td></tr></table>
+| UF | IBGE | Município | CNES | Estabelecimento | Gestão | Leitos de enfermaria clínica de retaguarda | Valor anual |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | Novos | Qualificados |  |
+| SC | 421120 | Morro da Fumaça | 2419378 | Hospital de Caridade São Roque | Estadual | 5 | 5 | R$ 775.625,00 |
+| Total | R$ 465.375,00 | R$ 310.250,00 |  |  |  |  |  |  |

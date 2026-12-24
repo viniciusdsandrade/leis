@@ -45,6 +45,37 @@ TABELA V
 
 PERCENTUAIS DE MARGEM DE VALOR AGREGADO APLICÁVEIS EM FUNÇÃO DA UNIDADE FEDERADA DESTINATÁRIA
 
-<table><tr><td colspan="3">            <p>     ÓLEO DIESEL    </p>   </td>  </tr><tr><td>            <p>    </p>    <p>          </p>    <p>     UNIDADE FEDERADA    </p>   </td>   <td colspan="2">            <p>    </p>    <p>     *VALOR AGREGADO PELA REFINARIA    </p>   </td>  </tr><tr><td>        </td>   <td>            <p>     OPERAÇÕES INTERNAS    </p>   </td>   <td>            <p>     OPERAÇÕES INTERESTADUAIS    </p>   </td>  </tr><tr><td>            <p>     AC    </p>   </td>   <td>            <p>     54,65%    </p>   </td>   <td>            <p>     86,32%    </p>   </td>  </tr><tr><td>            <p>     AL    </p>   </td>   <td>            <p>     50,47%    </p>   </td>   <td>            <p>     81,28%    </p>   </td>  </tr><tr><td>            <p>     AM    </p>   </td>   <td>            <p>     45,59%    </p>   </td>   <td>            <p>     75,41%    </p>   </td>  </tr><tr><td>            <p>     AP    </p>   </td>   <td>            <p>     55,00%    </p>   </td>   <td>            <p>     86,74%    </p>   </td>  </tr><tr><td>            <p>     BA    </p>   </td>   <td>            <p>     55,69%    </p>   </td>   <td>            <p>     87,58%    </p>   </td>  </tr><tr><td>            <p>     CE    </p>   </td>   <td>            <p>     53,95%    </p>   </td>   <td>            <p>     85,48%    </p>   </td>  </tr><tr><td>            <p>     DF    </p>   </td>   <td>            <p>     63,59%    </p>   </td>   <td>            <p>     85,90%    </p>   </td>  </tr><tr><td>            <p>     ES    </p>   </td>   <td>            <p>     46,64%    </p>   </td>   <td>            <p>     76,67%    </p>   </td>  </tr><tr><td>            <p>     GO    </p>   </td>   <td>            <p>     69,50%    </p>   </td>   <td>            <p>     92,61%    </p>   </td>  </tr><tr><td>            <p>     MA    </p>   </td>   <td>            <p>     45,94%    </p>   </td>   <td>            <p>     75,83%    </p>   </td>  </tr><tr><td>            <p>     MG    </p>   </td>   <td>            <p>     53,48%    </p>   </td>   <td>            <p>     87,16%    </p>   </td>  </tr><tr><td>            <p>     MS    </p>   </td>   <td>            <p>     62,98%    </p>   </td>   <td>            <p>     91,78%    </p>   </td>  </tr><tr><td>            <p>     MT    </p>   </td>   <td>            <p>     67,54%    </p>   </td>   <td>            <p>     101,85%    </p>   </td>  </tr><tr><td>            <p>     PA    </p>   </td>   <td>            <p>     57,78%    </p>   </td>   <td>            <p>     90,10%    </p>   </td>  </tr><tr><td>            <p>     PB    </p>   </td>   <td>            <p>     46,29%    </p>   </td>   <td>            <p>     76,25%    </p>   </td>  </tr><tr><td>            <p>     PE    </p>   </td>   <td>            <p>     52,91%    </p>   </td>   <td>            <p>     84,22%    </p>   </td>  </tr><tr><td>            <p>     PI    </p>   </td>   <td>            <p>     57,09%    </p>   </td>   <td>            <p>     89,26%    </p>   </td>  </tr><tr><td>            <p>     PR    </p>   </td>   <td>            <p>     50,30%    </p>   </td>   <td>            <p>     70,79%    </p>   </td>  </tr><tr><td>            <p>     RJ    </p>   </td>   <td>            <p>     53,25%    </p>   </td>   <td>            <p>     74,15%    </p>   </td>  </tr><tr><td>            <p>     RN    </p>   </td>   <td>            <p>     43,16%    </p>   </td>   <td>            <p>     72,47%    </p>   </td>  </tr><tr><td>            <p>     RO    </p>   </td>   <td>            <p>     52,91,%    </p>   </td>   <td>            <p>     84,22%    </p>   </td>  </tr><tr><td>            <p>     RR    </p>   </td>   <td>            <p>     64,40%    </p>   </td>   <td>            <p>     98,07%    </p>   </td>  </tr><tr><td>            <p>     RS    </p>   </td>   <td>            <p>     52,14%    </p>   </td>   <td>            <p>     72,89%    </p>   </td>  </tr><tr><td>            <p>     SC    </p>   </td>   <td>            <p>     55,83%    </p>   </td>   <td>            <p>     77,09%    </p>   </td>  </tr><tr><td>            <p>     SE    </p>   </td>   <td>            <p>     51,17%    </p>   </td>   <td>            <p>     82,12%    </p>   </td>  </tr><tr><td>            <p>     SP    </p>   </td>   <td>            <p>     61,00%    </p>   </td>   <td>            <p>     82,96%    </p>   </td>  </tr><tr><td>            <p>     TO    </p>   </td>   <td>            <p>     79,47%    </p>   </td>   <td>            <p>     103,94%    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="3">ÓLEO DIESEL</td></tr>
+<tr><td>UNIDADE FEDERADA</td><td colspan="2">*VALOR AGREGADO PELA REFINARIA</td></tr>
+<tr><td></td><td>OPERAÇÕES INTERNAS</td><td>OPERAÇÕES INTERESTADUAIS</td></tr>
+<tr><td>AC</td><td>54,65%</td><td>86,32%</td></tr>
+<tr><td>AL</td><td>50,47%</td><td>81,28%</td></tr>
+<tr><td>AM</td><td>45,59%</td><td>75,41%</td></tr>
+<tr><td>AP</td><td>55,00%</td><td>86,74%</td></tr>
+<tr><td>BA</td><td>55,69%</td><td>87,58%</td></tr>
+<tr><td>CE</td><td>53,95%</td><td>85,48%</td></tr>
+<tr><td>DF</td><td>63,59%</td><td>85,90%</td></tr>
+<tr><td>ES</td><td>46,64%</td><td>76,67%</td></tr>
+<tr><td>GO</td><td>69,50%</td><td>92,61%</td></tr>
+<tr><td>MA</td><td>45,94%</td><td>75,83%</td></tr>
+<tr><td>MG</td><td>53,48%</td><td>87,16%</td></tr>
+<tr><td>MS</td><td>62,98%</td><td>91,78%</td></tr>
+<tr><td>MT</td><td>67,54%</td><td>101,85%</td></tr>
+<tr><td>PA</td><td>57,78%</td><td>90,10%</td></tr>
+<tr><td>PB</td><td>46,29%</td><td>76,25%</td></tr>
+<tr><td>PE</td><td>52,91%</td><td>84,22%</td></tr>
+<tr><td>PI</td><td>57,09%</td><td>89,26%</td></tr>
+<tr><td>PR</td><td>50,30%</td><td>70,79%</td></tr>
+<tr><td>RJ</td><td>53,25%</td><td>74,15%</td></tr>
+<tr><td>RN</td><td>43,16%</td><td>72,47%</td></tr>
+<tr><td>RO</td><td>52,91,%</td><td>84,22%</td></tr>
+<tr><td>RR</td><td>64,40%</td><td>98,07%</td></tr>
+<tr><td>RS</td><td>52,14%</td><td>72,89%</td></tr>
+<tr><td>SC</td><td>55,83%</td><td>77,09%</td></tr>
+<tr><td>SE</td><td>51,17%</td><td>82,12%</td></tr>
+<tr><td>SP</td><td>61,00%</td><td>82,96%</td></tr>
+<tr><td>TO</td><td>79,47%</td><td>103,94%</td></tr>
+</table>
 
 \* Quando o sujeito passivo por substituição for distribuidora a margem de valor agregado será fixada pela unidade federada de destino.

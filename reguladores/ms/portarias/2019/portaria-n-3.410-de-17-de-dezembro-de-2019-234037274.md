@@ -45,4 +45,9 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td><p>351300</p></td><td><p>SP</p></td><td><p>COTIA</p></td><td><p>5680328</p></td><td><p>MUNICIPAL</p></td><td><p>16474</p></td><td><p>CAPS II</p></td><td><p>06.17 - CAPS II</p></td><td><p>397.035,00</p></td></tr><tr><td><p>353470</p></td><td></td><td><p>OURINHOS</p></td><td><p>9037586</p></td><td></td><td><p>13577</p></td><td><p>CAPS AD</p></td><td><p>06.19 - CAPS AD</p></td><td><p>477.360,00</p></td></tr><tr><td><p>353490</p></td><td></td><td><p>PACAEMBÚ</p></td><td><p>9058133</p></td><td></td><td><p>7235</p></td><td><p>CAPS I</p></td><td><p>06.16 - CAPS I</p></td><td><p>339.660,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.214.055,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 351300 | SP | COTIA | 5680328 | MUNICIPAL | 16474 | CAPS II | 06.17 - CAPS II | 397.035,00 |
+| 353470 |  | OURINHOS | 9037586 |  | 13577 | CAPS AD | 06.19 - CAPS AD | 477.360,00 |
+| 353490 |  | PACAEMBÚ | 9058133 |  | 7235 | CAPS I | 06.16 - CAPS I | 339.660,00 |
+| TOTAL | 1.214.055,00 |  |  |  |  |  |  |  |

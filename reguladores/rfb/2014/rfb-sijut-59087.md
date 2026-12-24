@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59087/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59087/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59087"
-sha256_texto: "4df17e29eb2f873412fcde78482289faf421fe328b729d21e6fed60c99bbdf53"
+sha256_texto: "76e2ccdd46bcf795de22c6a4154e737cb1573edaac5bef32926ad57f9d8e4268"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/MOS nº 59, de 5 de dezembro de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MOSSORÓ/RN, tendo em vista a compet�
 
 **Art. 1°** - Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do artigo 5° da Lei 9.964, de 10 de abril de 2000 - inadimplência por três meses consecutivos ou seis alternados relativamente às parcelas do débito consolidado, considerada inclusive a decorrente do recolhimento inferior aos percentuais mínimos legalmente definidos, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 1° de janeiro de 2015, conforme propostas exaradas nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>08.713.638/0001-81</p>  		</td>  		<td>  			<p>T  			M COMERCIO E INDUSTRIA LTDA</p>  		</td>  		<td>  			<p>13433.720614/2014-77</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 08.713.638/0001-81 | T M COMERCIO E INDUSTRIA LTDA | 13433.720614/2014-77 |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

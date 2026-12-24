@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4977/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4977/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4977"
-sha256_texto: "e30423ded1ce7aecd60905e4aca652d1c425293aff15cb9396bbe0a5e3d01dbb"
+sha256_texto: "f915cd66f14148a60a50b1b9ab90b4cf852d7d338ab81da687255e39bc93bd9a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo RFB nº 56, de 16 de setembro de 2005
@@ -27,7 +27,12 @@ O SECRETÁRIO-ADJUNTO DA RECEITA FEDERAL DO BRASIL, no uso da atribuição que l
 
 CLASSE FISCAL MARCA COMERCIAL VERSÃO VIGÊNCIA I CAMPEÃO AZUL - FILTRO BRANCO 23/05/2005 I US PRATA - AMERICAN BLEND 23/05/2005
 
-<table>    <tbody>      <tr>        <td colspan="4">          <p>TABELA           DE ENQUADRAMENTO DE MARCA DE CIGARRO  </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>CLASSE           FISCAL</p>          <div>          </div>        </td>        <td>          <p>MARCA           COMERCIAL</p>          <div>          </div>        </td>        <td>          <p>VERSÃO</p>          <div>          </div>        </td>        <td>          <p>VIGÊNCIA</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I</p>          <div>          </div>        </td>        <td>          <p>CAMPEÃO</p>          <div>          </div>        </td>        <td>          <p>AZUL           - FILTRO BRANCO</p>          <div>          </div>        </td>        <td>          <p>23/05/2005</p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>I                    </p>          <div>          </div>        </td>        <td>          <p>US                    </p>          <div>          </div>        </td>        <td>          <p>PRATA           - AMERICAN BLEND                    </p>          <div>          </div>        </td>        <td>          <p>23/05/2005</p></td>      </tr>    </tbody>  </table>
+<table>
+<tr><td colspan="4">TABELA DE ENQUADRAMENTO DE MARCA DE CIGARRO</td></tr>
+<tr><td>CLASSE FISCAL</td><td>MARCA COMERCIAL</td><td>VERSÃO</td><td>VIGÊNCIA</td></tr>
+<tr><td>I</td><td>CAMPEÃO</td><td>AZUL - FILTRO BRANCO</td><td>23/05/2005</td></tr>
+<tr><td>I</td><td>US</td><td>PRATA - AMERICAN BLEND</td><td>23/05/2005</td></tr>
+</table>
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

@@ -49,4 +49,37 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS APROVADOS POR MEIO DO EDITAL SCTIE/MS Nº 2/2019 A RECEBEREM RECURSOS DE INVESTIMENTO E CUSTEIO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR DE CUSTEIO</p></td><td><p>VALOR DE INVESTIMENTO</p></td><td><p>TOTAL</p></td></tr><tr><td><p>AL</p></td><td><p>270860</p></td><td><p>São Miguel dos Campos</p></td><td><p>R$ 227.321,41</p></td><td><p>R$ 63.905,74</p></td><td><p>R$ 291.227,15</p></td></tr><tr><td><p>TOTAL AL</p></td><td><p>R$ 227.321,41</p></td><td><p>R$ 63.905,74</p></td><td><p>R$ 291.227,15</p></td></tr><tr><td><p>CE</p></td><td><p>230420</p></td><td><p>Crato</p></td><td><p>R$ 203.321,41</p></td><td><p>R$ 55.905,74</p></td><td><p>R$ 259.227,15</p></td></tr><tr><td><p>CE</p></td><td><p>230760</p></td><td><p>Limoeiro do Norte</p></td><td><p>R$ 432.803,57</p></td><td><p>R$ 74.799,19</p></td><td><p>R$ 507.602,76</p></td></tr><tr><td><p>TOTAL CE</p></td><td><p>R$ 636.124,98</p></td><td><p>R$130.704,93</p></td><td><p>R$ 766.829,91</p></td></tr><tr><td><p>GO</p></td><td><p>520549</p></td><td><p>Cidade Ocidental</p></td><td><p>R$ 392.321,41</p></td><td><p>R$ 68.905,74</p></td><td><p>R$ 461.227,15</p></td></tr><tr><td><p>GO</p></td><td><p>521460</p></td><td><p>Niquelândia</p></td><td><p>R$ 261.321,41</p></td><td><p>R$ 74.905,74</p></td><td><p>R$ 336.227,15</p></td></tr><tr><td><p>TOTAL GO</p></td><td><p>R$ 653.642,82</p></td><td><p>R$ 143.811,48</p></td><td><p>R$797.454,30</p></td></tr><tr><td><p>MA</p></td><td><p>210060</p></td><td><p>Amarante do Maranhão</p></td><td><p>R$ 373.021,41</p></td><td><p>R$ 112.205,74</p></td><td><p>R$ 485.227,15</p></td></tr><tr><td><p>MA</p></td><td><p>210455</p></td><td><p>Governador Edison Lobão</p></td><td><p>R$ 309.521,41</p></td><td><p>R$ 90.805,74</p></td><td><p>R$ 400.327,15</p></td></tr><tr><td><p>TOTAL MA</p></td><td><p>R$ 682.542,82</p></td><td><p>R$ 203.011,48</p></td><td><p>R$ 885.554,30</p></td></tr><tr><td><p>MG</p></td><td><p>313240</p></td><td><p>Itajubá</p></td><td><p>R$ 262.740,44</p></td><td><p>R$ 78.505,76</p></td><td><p>R$ 341.246,20</p></td></tr><tr><td><p>MG</p></td><td><p>316210</p></td><td><p>São Gotardo</p></td><td><p>R$ 340.491,38</p></td><td><p>R$ 76.305,76</p></td><td><p>R$ 416.797,14</p></td></tr><tr><td><p>TOTAL MG</p></td><td><p>R$ 603.231,82</p></td><td><p>R$ 154.811,52</p></td><td><p>R$ 758.043,34</p></td></tr><tr><td><p>PB</p></td><td><p>251620</p></td><td><p>Sousa</p></td><td><p>R$ 263.916,08</p></td><td><p>R$ 71.583,64</p></td><td><p>R$ 335.499,72</p></td></tr><tr><td><p>TOTAL PB</p></td><td><p>R$ 263.916,08</p></td><td><p>R$ 71.583,64</p></td><td><p>R$ 335.499,72</p></td></tr><tr><td><p>RJ</p></td><td><p>330415</p></td><td><p>Quissamã</p></td><td><p>R$ 351.913,38</p></td><td><p>R$ 102.458,75</p></td><td><p>R$ 454.372,13</p></td></tr><tr><td><p>TOTAL RJ</p></td><td><p>R$ 351.913,38</p></td><td><p>R$ 102.458,75</p></td><td><p>R$ 454.372,13</p></td></tr><tr><td><p>RS</p></td><td><p>430462</p></td><td><p>Capão Bonito do Sul</p></td><td><p>R$ 151.321,41</p></td><td><p>R$ 38.780,74</p></td><td><p>R$ 190.102,15</p></td></tr><tr><td><p>RS</p></td><td><p>430790</p></td><td><p>Farroupilha</p></td><td><p>R$ 365.621,41</p></td><td><p>R$ 75.705,74</p></td><td><p>R$ 441.327,15</p></td></tr><tr><td><p>RS</p></td><td><p>431477</p></td><td><p>Pontão</p></td><td><p>R$ 353.321,41</p></td><td><p>R$ 102.405,74</p></td><td><p>R$ 455.727,15</p></td></tr><tr><td><p>RS</p></td><td><p>431870</p></td><td><p>São Leopoldo</p></td><td><p>R$ 417.821,41</p></td><td><p>R$ 103.405,74</p></td><td><p>R$ 521.227,15</p></td></tr><tr><td><p>TOTAL RS</p></td><td><p>R$ 1.288.085,64</p></td><td><p>R$ 320.297,96</p></td><td><p>R$ 1.608.383,60</p></td></tr><tr><td><p>SC</p></td><td><p>420200</p></td><td><p>Balneário Camboriú</p></td><td><p>R$ 368.721,41</p></td><td><p>R$ 79.005,74</p></td><td><p>R$ 447.727,15</p></td></tr><tr><td><p>SC</p></td><td><p>420910</p></td><td><p>Joinville</p></td><td><p>R$ 377.321,41</p></td><td><p>R$ 113.905,74</p></td><td><p>R$ 491.227,15</p></td></tr><tr><td><p>SC</p></td><td><p>421360</p></td><td><p>Porto União</p></td><td><p>R$ 237.650,41</p></td><td><p>R$ 44.505,74</p></td><td><p>R$ 282.156,15</p></td></tr><tr><td><p>TOTAL SC</p></td><td><p>R$ 983.693,23</p></td><td><p>R$ 237.417,22</p></td><td><p>R$ 1.221.110,45</p></td></tr><tr><td><p>SE</p></td><td><p>280550</p></td><td><p>Poço Verde</p></td><td><p>R$ 404.321,41</p></td><td><p>R$ 75.121,54</p></td><td><p>R$ 479.442,95</p></td></tr><tr><td><p>TOTAL SE</p></td><td><p>R$ 404.321,41</p></td><td><p>R$ 75.121,54</p></td><td><p>R$ 479.442,95</p></td></tr><tr><td><p>SP</p></td><td><p>354890</p></td><td><p>São Carlos</p></td><td><p>R$ 405.206,41</p></td><td><p>R$ 56.875,74</p></td><td><p>R$ 462.082,15</p></td></tr><tr><td><p>TOTAL SP</p></td><td><p>R$ 405.206,41</p></td><td><p>R$ 56.875,74</p></td><td><p>R$ 462.082,15</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>R$ 6.500.000,00</p></td><td><p>R$ 1.560.000,00</p></td><td><p>R$ 8.060.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | VALOR DE CUSTEIO | VALOR DE INVESTIMENTO | TOTAL |
+| --- | --- | --- | --- | --- | --- |
+| AL | 270860 | São Miguel dos Campos | R$ 227.321,41 | R$ 63.905,74 | R$ 291.227,15 |
+| TOTAL AL | R$ 227.321,41 | R$ 63.905,74 | R$ 291.227,15 |  |  |
+| CE | 230420 | Crato | R$ 203.321,41 | R$ 55.905,74 | R$ 259.227,15 |
+| CE | 230760 | Limoeiro do Norte | R$ 432.803,57 | R$ 74.799,19 | R$ 507.602,76 |
+| TOTAL CE | R$ 636.124,98 | R$130.704,93 | R$ 766.829,91 |  |  |
+| GO | 520549 | Cidade Ocidental | R$ 392.321,41 | R$ 68.905,74 | R$ 461.227,15 |
+| GO | 521460 | Niquelândia | R$ 261.321,41 | R$ 74.905,74 | R$ 336.227,15 |
+| TOTAL GO | R$ 653.642,82 | R$ 143.811,48 | R$797.454,30 |  |  |
+| MA | 210060 | Amarante do Maranhão | R$ 373.021,41 | R$ 112.205,74 | R$ 485.227,15 |
+| MA | 210455 | Governador Edison Lobão | R$ 309.521,41 | R$ 90.805,74 | R$ 400.327,15 |
+| TOTAL MA | R$ 682.542,82 | R$ 203.011,48 | R$ 885.554,30 |  |  |
+| MG | 313240 | Itajubá | R$ 262.740,44 | R$ 78.505,76 | R$ 341.246,20 |
+| MG | 316210 | São Gotardo | R$ 340.491,38 | R$ 76.305,76 | R$ 416.797,14 |
+| TOTAL MG | R$ 603.231,82 | R$ 154.811,52 | R$ 758.043,34 |  |  |
+| PB | 251620 | Sousa | R$ 263.916,08 | R$ 71.583,64 | R$ 335.499,72 |
+| TOTAL PB | R$ 263.916,08 | R$ 71.583,64 | R$ 335.499,72 |  |  |
+| RJ | 330415 | Quissamã | R$ 351.913,38 | R$ 102.458,75 | R$ 454.372,13 |
+| TOTAL RJ | R$ 351.913,38 | R$ 102.458,75 | R$ 454.372,13 |  |  |
+| RS | 430462 | Capão Bonito do Sul | R$ 151.321,41 | R$ 38.780,74 | R$ 190.102,15 |
+| RS | 430790 | Farroupilha | R$ 365.621,41 | R$ 75.705,74 | R$ 441.327,15 |
+| RS | 431477 | Pontão | R$ 353.321,41 | R$ 102.405,74 | R$ 455.727,15 |
+| RS | 431870 | São Leopoldo | R$ 417.821,41 | R$ 103.405,74 | R$ 521.227,15 |
+| TOTAL RS | R$ 1.288.085,64 | R$ 320.297,96 | R$ 1.608.383,60 |  |  |
+| SC | 420200 | Balneário Camboriú | R$ 368.721,41 | R$ 79.005,74 | R$ 447.727,15 |
+| SC | 420910 | Joinville | R$ 377.321,41 | R$ 113.905,74 | R$ 491.227,15 |
+| SC | 421360 | Porto União | R$ 237.650,41 | R$ 44.505,74 | R$ 282.156,15 |
+| TOTAL SC | R$ 983.693,23 | R$ 237.417,22 | R$ 1.221.110,45 |  |  |
+| SE | 280550 | Poço Verde | R$ 404.321,41 | R$ 75.121,54 | R$ 479.442,95 |
+| TOTAL SE | R$ 404.321,41 | R$ 75.121,54 | R$ 479.442,95 |  |  |
+| SP | 354890 | São Carlos | R$ 405.206,41 | R$ 56.875,74 | R$ 462.082,15 |
+| TOTAL SP | R$ 405.206,41 | R$ 56.875,74 | R$ 462.082,15 |  |  |
+| TOTAL GERAL | R$ 6.500.000,00 | R$ 1.560.000,00 | R$ 8.060.000,00 |  |  |

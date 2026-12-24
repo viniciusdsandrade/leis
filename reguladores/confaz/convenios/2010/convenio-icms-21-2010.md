@@ -29,7 +29,35 @@ C O N V Ê N I O
 
 “ANEXO ÚNICO
 
-<table><tr><td>     <p>      Modelo de ECF     </p>    </td>    <td>     <p>      Fabricante     </p>    </td>   </tr><tr><td>     <p>             ECF-IF MP-6000 TH FI       </p><p></p>               </td>    <td>     <p>             BEMATECH       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF MP-7000 TH FI       </p><p></p>               </td>    <td>     <p>             BEMATECH       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 3202DT       </p><p></p>               </td>    <td>     <p>             DATAREGIS       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 6000EP       </p><p></p>               </td>    <td>     <p>             DATAREGIS       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF PRINTER 2000 II MFD       </p><p></p>               </td>    <td>     <p>             EAGLE       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 6000TH       </p><p></p>               </td>    <td>     <p>             ELGIN       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF TM-T88 FB       </p><p></p>               </td>    <td>     <p>             EPSON       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF TM-H6000 FB       </p><p></p>               </td>    <td>     <p>             EPSON       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 4610- KR4       </p><p></p>               </td>    <td>     <p>             IBM       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 4610- KN4       </p><p></p>               </td>    <td>     <p>             IBM       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF PRT100-FI       </p><p></p>               </td>    <td>     <p>             INTERWAY       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF INFOWAY 1E T1       </p><p></p>               </td>    <td>     <p>             ITAUTEC       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF INFOWAY 1E T2       </p><p></p>               </td>    <td>     <p>             ITAUTEC       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF QWPRINTER 6000 MT2       </p><p></p>               </td>    <td>     <p>             ITAUTEC       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 7167       </p><p></p>               </td>    <td>     <p>             NCR       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 7197       </p><p></p>               </td>    <td>     <p>             NCR       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF PERTOPRINTER 1EF       </p><p></p>               </td>    <td>     <p>             PERTO       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF    SIM-67       </p><p></p>               </td>    <td>     <p>             SONDA       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF    SIM-97       </p><p></p>               </td>    <td>     <p>             SONDA       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF ST1000       </p><p></p>               </td>    <td>     <p>             SWEDA       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF ST2000       </p><p></p>               </td>    <td>     <p>             SWEDA       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF TPF1002       </p><p></p>               </td>    <td>     <p>             TERMOPRINTER       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF TPF2001       </p><p></p>               </td>    <td>     <p>             TERMOPRINTER       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF TPF2002       </p><p></p>               </td>    <td>     <p>             TERMOPRINTER       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF 2EFC LOGGER       </p><p></p>               </td>    <td>     <p>             ZPM       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF ZPM-300       </p><p></p>               </td>    <td>     <p>             ZPM       </p><p></p>               </td>   </tr><tr><td>     <p>             ECF-IF ZPM-400       </p><p></p>               </td>    <td>     <p>             ZPM       </p><p></p>               </td>   </tr></table>
+| Modelo de ECF | Fabricante |
+| --- | --- |
+| ECF-IF MP-6000 TH FI | BEMATECH |
+| ECF-IF MP-7000 TH FI | BEMATECH |
+| ECF-IF 3202DT | DATAREGIS |
+| ECF-IF 6000EP | DATAREGIS |
+| ECF-IF PRINTER 2000 II MFD | EAGLE |
+| ECF-IF 6000TH | ELGIN |
+| ECF-IF TM-T88 FB | EPSON |
+| ECF-IF TM-H6000 FB | EPSON |
+| ECF-IF 4610- KR4 | IBM |
+| ECF-IF 4610- KN4 | IBM |
+| ECF-IF PRT100-FI | INTERWAY |
+| ECF-IF INFOWAY 1E T1 | ITAUTEC |
+| ECF-IF INFOWAY 1E T2 | ITAUTEC |
+| ECF-IF QWPRINTER 6000 MT2 | ITAUTEC |
+| ECF-IF 7167 | NCR |
+| ECF-IF 7197 | NCR |
+| ECF-IF PERTOPRINTER 1EF | PERTO |
+| ECF-IF SIM-67 | SONDA |
+| ECF-IF SIM-97 | SONDA |
+| ECF-IF ST1000 | SWEDA |
+| ECF-IF ST2000 | SWEDA |
+| ECF-IF TPF1002 | TERMOPRINTER |
+| ECF-IF TPF2001 | TERMOPRINTER |
+| ECF-IF TPF2002 | TERMOPRINTER |
+| ECF-IF 2EFC LOGGER | ZPM |
+| ECF-IF ZPM-300 | ZPM |
+| ECF-IF ZPM-400 | ZPM |
 
 “.
 

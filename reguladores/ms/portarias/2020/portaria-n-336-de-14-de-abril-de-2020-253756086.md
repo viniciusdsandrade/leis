@@ -33,4 +33,21 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>06.04.61.003-3 SOMATROPINA 16 UI INJETÁVEL (POR FRASCO AMPOLA)</p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>06- APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>02- Assistência Farmacêutica</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>93</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>0 mês (es)</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor Ambulatorial SA:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SP:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar SH:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Hospitalar Total:</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID-10</p></td><td><p>E23.0, Q96.0, Q96.1, Q96.2, Q96.3, Q96.4, Q96.8</p></td></tr><tr><td><p>Serviço/classificação</p></td><td><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica.</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td></tr></table>
+| Procedimento: | 06.04.61.003-3 SOMATROPINA 16 UI INJETÁVEL (POR FRASCO AMPOLA) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 93 |
+| Sexo | Ambos |
+| Idade Mínima | 0 mês (es) |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 0,00 |
+| Valor Ambulatorial Total: | R$ 0,00 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | E23.0, Q96.0, Q96.1, Q96.2, Q96.3, Q96.4, Q96.8 |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farnacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |

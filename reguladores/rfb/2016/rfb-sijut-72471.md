@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72471/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72471/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72471"
-sha256_texto: "9685a7c356fba99208518b097f8012760595abf184728e0b1448f3008df45594"
+sha256_texto: "e65d200982b24d86097f8283717d20c614629a2fa8ea8ad3412d6520e8e88f4a"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 9, de 21 de março de 2016
@@ -41,4 +41,6 @@ Relação dos CNPJ das pessoas jurídicas excluídas
 
 Novo segmento
 
-<table>  	<col>  	<tr>  		<td>  			<p>00.300.353/0001-07</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.306.026/0001-75</p>  		</td>  	</tr>  </table>
+00.300.353/0001-07
+
+43.306.026/0001-75

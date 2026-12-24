@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56432/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56432/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56432"
-sha256_texto: "a36bc3e8c6e88ab3e4b47fd6060c2f9fb6fdd997828398c1522d998dae9e81a1"
+sha256_texto: "718db335b1695c2f3d5cf5dc42031d93ecb40b602f9c7c1cd70a9d7e9dfd6e7a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 160, de 19 de setembro de 2014
@@ -25,11 +25,15 @@ O INSPETOR-CHEFE ADJUNTO DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIR
 
 **Art. 1º** Excluída a seguinte inscrição do registro de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEONARDO  			BORGES MOURA</p>  		</td>  		<td>  			<p>101.092.737-02</p>  		</td>  		<td>  			<p>10074.721589/2014-87</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEONARDO BORGES MOURA | 101.092.737-02 | 10074.721589/2014-87 |
 
 **Art. 2º** Incluída a seguinte inscrição no registro de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEONARDO  			BORGES MOURA</p>  		</td>  		<td>  			<p>101.092.737-02</p>  		</td>  		<td>  			<p>10074.721589/2014-87</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEONARDO BORGES MOURA | 101.092.737-02 | 10074.721589/2014-87 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

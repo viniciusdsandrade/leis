@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58474/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58474/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58474"
-sha256_texto: "91edf96d078ea7e92ca9c1d94ef5ae81cbbb75586e71d8f7d8d2d2a6e564d0b7"
+sha256_texto: "8b7d9b5610bc01fa32bae1b8911531f0fae86ad787f3012769cc3feddcd8ec07"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 22, de 18 de novembro de 2014
@@ -41,4 +41,4 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>  	<col>  	<tr>  		<td>  			<p>01.805.587/0001-79</p>  		</td>  	</tr>  </table>
+01.805.587/0001-79

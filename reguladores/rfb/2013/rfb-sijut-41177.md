@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41177/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41177/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41177"
-sha256_texto: "0497cb2a3d0279024b62b77bb5826362710fe8772f381e94d79c4ad083c81391"
+sha256_texto: "e59a588e53cd77d11b12c29ff17df9c632f4b1b81386e5855dd3c2236c4dae32"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Coana nº 8, de 8 de abril de 2013
@@ -31,4 +31,34 @@ DARIO DA SILVA BRAYNER FILHO
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Nome do    veículo: NEW ROAD 360</p>    </td>   </tr>   <tr>    <td>    <p>Versão:    Rodoviário</p>    </td>   </tr>   <tr>    <td>    <p>Capacidade    de transporte: 48 (quarenta e oito) pessoas sentadas</p>    </td>   </tr>   <tr>    <td>    <p>Tipo de    ignição: por compressão a diesel</p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas:    9.000 cm3</p>    </td>   </tr>   <tr>    <td>    <p>Marca:    Neobus</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante:    San Marino</p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo:    2012/2013</p>    </td>   </tr>   <tr>    <td>    <p>Nome do    veículo: NEW ROAD 380</p>    </td>   </tr>   <tr>    <td>    <p>Versão:    Rodoviário</p>    </td>   </tr>   <tr>    <td>    <p>Capacidade    de transporte: 52 (cinqüenta e duas) pessoas sentadas</p>    </td>   </tr>   <tr>    <td>    <p>Tipo de    ignição: por compressão a diesel</p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas:    13.000 cm3</p>    </td>   </tr>   <tr>    <td>    <p>Marca:    Neobus</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante:    San Marino</p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo:    2012/2013</p>    </td>   </tr>  </table>
+Nome do veículo: NEW ROAD 360
+
+Versão: Rodoviário
+
+Capacidade de transporte: 48 (quarenta e oito) pessoas sentadas
+
+Tipo de ignição: por compressão a diesel
+
+Cilindradas: 9.000 cm3
+
+Marca: Neobus
+
+Fabricante: San Marino
+
+Ano/modelo: 2012/2013
+
+Nome do veículo: NEW ROAD 380
+
+Versão: Rodoviário
+
+Capacidade de transporte: 52 (cinqüenta e duas) pessoas sentadas
+
+Tipo de ignição: por compressão a diesel
+
+Cilindradas: 13.000 cm3
+
+Marca: Neobus
+
+Fabricante: San Marino
+
+Ano/modelo: 2012/2013

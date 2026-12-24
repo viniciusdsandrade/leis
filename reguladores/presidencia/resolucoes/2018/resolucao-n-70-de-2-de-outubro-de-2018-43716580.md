@@ -29,7 +29,9 @@ Art. 3oA quota para o Ex 035 - Motor bicombustível ou gasolina, 1,5l, 4 válvul
 
 Art. 4oFica excluído da lista de autopeças constante do Anexo I da Resolução no116, de 2014, da Câmara de Comércio Exterior o Ex-Tarifário descrito abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p><p>(SH 2012)</p></td><td><p>DESCRIÇÃO</p></td><td><p>ALÍQUOTA</p></td></tr><tr><td><p>7007.21.00</p></td><td><p>Ex 002 - Conjunto para-brisa completo, composto de lâminas de vidro e camada PVB, protetor contra raios UV, tolerância máxima de +-2mm, com ou sem sensor de chuva integrado, para uso em automóveis.</p></td><td><p>2%</p></td></tr></table>
+| NCM<br>(SH 2012) | DESCRIÇÃO | ALÍQUOTA |
+| --- | --- | --- |
+| 7007.21.00 | Ex 002 - Conjunto para-brisa completo, composto de lâminas de vidro e camada PVB, protetor contra raios UV, tolerância máxima de +-2mm, com ou sem sensor de chuva integrado, para uso em automóveis. | 2% |
 
 Art. 5oEsta Resolução entra em vigor na data de sua publicação.
 

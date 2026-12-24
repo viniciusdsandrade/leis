@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>TI SOLUÇÕES EMPRESARIAIS LTDA - EPP</p> </td> <td> <p>10.990.048/0001-48</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: TEC0042017, nome: TI Corporativo PDV, versão: 3.1, código MD-5: 27005b4402010b556ed3acf29a9f21f7</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| TI SOLUÇÕES EMPRESARIAIS LTDA - EPP | 10.990.048/0001-48 | Laudo de Análise Funcional de PAF-ECF número: TEC0042017, nome: TI Corporativo PDV, versão: 3.1, código MD-5: 27005b4402010b556ed3acf29a9f21f7 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

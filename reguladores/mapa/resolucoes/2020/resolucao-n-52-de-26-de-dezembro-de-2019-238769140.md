@@ -371,11 +371,24 @@ O arrematante do Prêmio de Risco deverá fazer constar no Instrumento de Oferta
 
 1\. Ofertante do Contrato Privado de Opção: N.º do Aviso de Leilão de Prêmio de Risco
 
-<table><tr></tr><tr><td><p>Nome:</p></td></tr><tr><td><p>Endereço:</p></td><td><p>Bairro:</p></td></tr><tr><td><p>Cidade:</p></td><td><p>Estado:</p></td><td><p>CEP:</p></td></tr><tr><td><p>CGC/CPF:</p></td><td><p>Inscrição Estadual:</p></td></tr><tr><td><p>(DDD) Fone:</p></td><td><p>E-mail:</p></td></tr><tr><td><p>Atividade:</p></td></tr><tr><td><p>Banco:</p></td><td><p>Agência:</p></td><td><p>Conta-Corrente:</p></td></tr></table>
+| Nome: |  |  |
+| --- | --- | --- |
+| Endereço: | Bairro: |  |
+| Cidade: | Estado: | CEP: |
+| CGC/CPF: | Inscrição Estadual: |  |
+| (DDD) Fone: | E-mail: |  |
+| Atividade: |  |  |
+| Banco: | Agência: | Conta-Corrente: |
 
 2\. Especificação da Oferta
 
-<table><tr></tr><tr><td><p>Produto:</p></td><td><p>Quantidade:</p></td></tr><tr><td><p>Safra:</p></td><td><p>UF Origem do Produto:</p></td></tr><tr><td><p>Unidade de Medida:</p></td><td><p>Data do Exercício:</p></td></tr><tr><td><p>Data de Pagamento:</p></td><td><p>Data de Entrega do Produto:</p></td></tr><tr><td><p>Quantidade de Contrato Ofertado:</p></td><td><p>Valor de Referência para Contrato:</p></td></tr><tr><td><p>R$ Valor do Prêmio: R$</p></td></tr></table>
+| Produto: | Quantidade: |
+| --- | --- |
+| Safra: | UF Origem do Produto: |
+| Unidade de Medida: | Data do Exercício: |
+| Data de Pagamento: | Data de Entrega do Produto: |
+| Quantidade de Contrato Ofertado: | Valor de Referência para Contrato: |
+| R$ Valor do Prêmio: R$ |  |
 
 3\. Dos participantes: produtores rurais, cooperativas de produtores e/ou associação de produtores.
 

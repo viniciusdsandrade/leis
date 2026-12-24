@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68705/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68705/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68705"
-sha256_texto: "9c887103c85523b24842894b7768bd45cb01ef6e3c784634e242ba81a7d24332"
+sha256_texto: "2cbe01f587cfbf9511a197651b635568193ad5e6c31b1420f45760649066cf1e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/LON nº 2, de 19 de outubro de 2015
@@ -43,4 +43,5 @@ Saldo devedor equivalente a, pelo menos, três parcelas consecutivas do Paes ou 
 
 Relação das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>78.209.327/0001-65  			  			</p>  		</td>  		<td>  			<p> 79.078.531/0001-57</p>  		</td>  		<td>  			<p>82.415.415/0001-90</p>  		</td>  	</tr>  </table>
+| 78.209.327/0001-65 | 79.078.531/0001-57 | 82.415.415/0001-90 |
+| --- | --- | --- |

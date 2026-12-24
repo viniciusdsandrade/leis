@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70073/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70073/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70073"
-sha256_texto: "73eafe452a22789f3836e298f9de0e4d0c18b02d66056356a404136eaca5adda"
+sha256_texto: "ac555af47e1a5bb5adfffff880236b47d8276eaf1becd6843a076e7f9b240a9f"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/SFS nº 6, de 30 de novembro de 2015
@@ -27,7 +27,15 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE SÃO FRA
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>BEATRIZ  				DALE DA SILVEIRA</p>  			</td>  			<td>  				<p>077.478.789-90</p>  			</td>  			<td>  				<p>10920.723892/2015-87</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LINDA  				TELES MAURER DE OLIVEIRA</p>  			</td>  			<td>  				<p>095.140.199-89</p>  			</td>  			<td>  				<p>10920.723894/2015-76</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>ADEMIR  				GONÇALVES</p>  			</td>  			<td>  				<p>735.426.369-91</p>  			</td>  			<td>  				<p>10921.720765/2015-16</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>THAYNARA  				MAIA MOREIRA GONÇALVES</p>  			</td>  			<td>  				<p>105.896.969-20</p>  			</td>  			<td>  				<p>10921.720766/2015-61</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>MARLIZE  				DA SILVA MACHADO</p>  			</td>  			<td>  				<p>089.641.059-58</p>  			</td>  			<td>  				<p>10921.720767/2015-13</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>VICENTE  				NUNES DE ALMEIDA NETO</p>  			</td>  			<td>  				<p>076.215.489-67</p>  			</td>  			<td>  				<p>10921.720768/2015-50</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LUCIANA  				OLIVEIRA MARÇAL FURTADO</p>  			</td>  			<td>  				<p>050.317.939-61</p>  			</td>  			<td>  				<p>10921.720790/2015-08</p>  			</td>  		</tr>  	</table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| BEATRIZ DALE DA SILVEIRA | 077.478.789-90 | 10920.723892/2015-87 |
+| LINDA TELES MAURER DE OLIVEIRA | 095.140.199-89 | 10920.723894/2015-76 |
+| ADEMIR GONÇALVES | 735.426.369-91 | 10921.720765/2015-16 |
+| THAYNARA MAIA MOREIRA GONÇALVES | 105.896.969-20 | 10921.720766/2015-61 |
+| MARLIZE DA SILVA MACHADO | 089.641.059-58 | 10921.720767/2015-13 |
+| VICENTE NUNES DE ALMEIDA NETO | 076.215.489-67 | 10921.720768/2015-50 |
+| LUCIANA OLIVEIRA MARÇAL FURTADO | 050.317.939-61 | 10921.720790/2015-08 |
 
 **Art. 2º** Os Ajudantes de Despachante Aduaneiro acima mencionados, deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 6 de junho de 2012.
 

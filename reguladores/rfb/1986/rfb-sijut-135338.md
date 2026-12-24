@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135338
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135338/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "135338"
-sha256_texto: "51c128d2455eb4d313663e78af6833362db5267c560bebfb953c69fddd5afc12"
+sha256_texto: "b9626b255b6ccfe3e03df35fd340120fd534c95c422cab181ee79ad87c2887e3"
 baixado_em: "2026-10-21"
 ---
 # Parecer Normativo CST nº 26, de 30 de junho de 1986
@@ -28,7 +28,9 @@ Atualiza e consolida, conforme determinado na Portaria nº 769, de 14 de outubro
 
 1.
 
-<table>   <tr>    <td>    <p>CÓDIGO TIPI/TAB:</p>    </td>    <td>    <p>MERCADORIAS:</p>    </td>   </tr>   <tr>    <td>    <p>Conforme Parecer</p>    </td>    <td>    <p>Impressos editados com fins técnicos,    científicos, didáticos e culturais.</p>    </td>   </tr>  </table>
+| CÓDIGO TIPI/TAB: | MERCADORIAS: |
+| --- | --- |
+| Conforme Parecer | Impressos editados com fins técnicos, científicos, didáticos e culturais. |
 
 Trata-se de atualizar e consolidar os Pareceres CST emitidos até 31 de outubro de 1985, relativos à classificação fiscal de impressos editados com fins técnicos, científicos, didáticos e culturais.
 
@@ -70,7 +72,19 @@ Trata-se de atualizar e consolidar os Pareceres CST emitidos até 31 de outubro 
 
 12.
 
-<table>   <tr>    <td>    <p>MERCADORIAS:</p>    </td>    <td>    <p>CÓDIGO TIPI/TAB:</p>    </td>   </tr>   <tr>    <td>    <p>1) Impressos editados com fins    técnicos, científicos e didáticos, com capa de papel, cartolina ou cartão    (papelão), tecido, matéria plástica ou couro sem entalhe ou incrustações,    apresentados sob a forma de:</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>- livros</p>    </td>    <td>    <p>49.01.01.00</p>    </td>   </tr>   <tr>    <td>    <p>- revistas</p>    </td>    <td>    <p>49.01.01.00</p>    </td>   </tr>   <tr>    <td>    <p>- manuais</p>    </td>    <td>    <p>49.01.01.00</p>    </td>   </tr>   <tr>    <td>    <p>- boletins, folhetos e    semelhantes</p>    </td>    <td>    <p>49.01.01.00</p>    </td>   </tr>   <tr>    <td>    <p>2) Impressos editados com fins    culturais, com capa de papel, cartolina ou cartão (papelão), tecido, matéria    plástica ou couro sem entalhe    ou          incrustações, apresentados sob a forma de:</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>- livros</p>    </td>    <td>    <p>49.01.03.00</p>    </td>   </tr>   <tr>    <td>    <p>- revistas</p>    </td>    <td>    <p>49.01.03.00</p>    </td>   </tr>   <tr>    <td>    <p>- manuais</p>    </td>    <td>    <p>49.01.03.00</p>    </td>   </tr>   <tr>    <td>    <p>- boletins, folhetos e    semelhantes</p>    </td>    <td>    <p>49.01.03.00</p>    </td>   </tr>   <tr>    <td>    <p>3) Impressos editados com fins    didáticos sob a forma de discos de papelão superpostos que se movimentam    manualmente, proporcionando aprendizado de gramática, geografia, história,    etc.</p>    </td>    <td></td>   </tr>  </table>
+| MERCADORIAS: | CÓDIGO TIPI/TAB: |
+| --- | --- |
+| 1) Impressos editados com fins técnicos, científicos e didáticos, com capa de papel, cartolina ou cartão (papelão), tecido, matéria plástica ou couro sem entalhe ou incrustações, apresentados sob a forma de: |  |
+| - livros | 49.01.01.00 |
+| - revistas | 49.01.01.00 |
+| - manuais | 49.01.01.00 |
+| - boletins, folhetos e semelhantes | 49.01.01.00 |
+| 2) Impressos editados com fins culturais, com capa de papel, cartolina ou cartão (papelão), tecido, matéria plástica ou couro sem entalhe ou incrustações, apresentados sob a forma de: |  |
+| - livros | 49.01.03.00 |
+| - revistas | 49.01.03.00 |
+| - manuais | 49.01.03.00 |
+| - boletins, folhetos e semelhantes | 49.01.03.00 |
+| 3) Impressos editados com fins didáticos sob a forma de discos de papelão superpostos que se movimentam manualmente, proporcionando aprendizado de gramática, geografia, história, etc. |  |
 
 13\. Para conhecimento das unidades descentralizadas e demais interessados, proponho a expedição de Ato Declaratório contendo a relação numérica dos Pareceres CST consolidados através deste Parecer Normativo.
 

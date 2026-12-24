@@ -65,4 +65,14 @@ Brasília, DF, 26 de março de 2002.
 
 ANEXO ÚNICO
 
-<table><tr><td>                  <p>       EMPRESAS      </p>     </td>    </tr><tr><td>                  <p>       Associação Rede Nacional de Ensino e Pesquisa (RNP)      </p>     </td>    </tr><tr><td>                  <p>       Associação Instituto de Matemática Pura e Aplicada (IMPA)      </p>     </td>    </tr><tr><td>                  <p>       Associação Brasileira de Tecnologia Luz Síncrotron - ABTLus (LNLS)      </p>     </td>    </tr><tr><td>                  <p>       Centro de Gestão e Estudos Estratégicos - CGEE      </p>     </td>    </tr><tr><td>                  <p>       Instituto de Desenvolvimento Sustentável Mamirauá      </p>     </td>    </tr></table>
+EMPRESAS
+
+Associação Rede Nacional de Ensino e Pesquisa (RNP)
+
+Associação Instituto de Matemática Pura e Aplicada (IMPA)
+
+Associação Brasileira de Tecnologia Luz Síncrotron - ABTLus (LNLS)
+
+Centro de Gestão e Estudos Estratégicos - CGEE
+
+Instituto de Desenvolvimento Sustentável Mamirauá

@@ -23,7 +23,13 @@ O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO,
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frank Thomas Burbrink</p></td>      <td rowspan="1" colspan="1"><p>American Museum of Natural History</p></td>      <td rowspan="1" colspan="1"><p>Norte-Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lauren Elizabeth Vonnahme</p></td>      <td rowspan="1" colspan="1"><p>American Museum of Natural History</p></td>      <td rowspan="1" colspan="1"><p>Norte-Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Donald B Shepard III</p></td>      <td rowspan="1" colspan="1"><p>Louisiana Tech University</p></td>      <td rowspan="1" colspan="1"><p>Norte-Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natalie Clay</p></td>      <td rowspan="1" colspan="1"><p>Louisiana Tech University</p></td>      <td rowspan="1" colspan="1"><p>Norte-Americana</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Donald Bailey Miles III</p></td>      <td rowspan="1" colspan="1"><p>Ohio University</p></td>      <td rowspan="1" colspan="1"><p>Norte-Americana</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Frank Thomas Burbrink | American Museum of Natural History | Norte-Americana |
+| Lauren Elizabeth Vonnahme | American Museum of Natural History | Norte-Americana |
+| Donald B Shepard III | Louisiana Tech University | Norte-Americana |
+| Natalie Clay | Louisiana Tech University | Norte-Americana |
+| Donald Bailey Miles III | Ohio University | Norte-Americana |
 
 **Art. 3º** As atividades de coleta com finalidade científica são autorizadas para as localidades dos municípios no estado da Bahia: Campo Formoso, Juazeiro, Umburana, Sobradinho, Casa Nova e o Parque Nacional Boqueirão da Onça.
 

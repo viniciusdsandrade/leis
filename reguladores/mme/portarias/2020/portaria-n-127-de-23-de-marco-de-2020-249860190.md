@@ -155,12 +155,53 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Talvani Hipólito Nolasco Filho</p></td><td><p>CPF: 947.793.335-04</p></td></tr><tr><td><p>Representante legal: Leoze Lobo Maia Junior</p></td><td><p>CPF: 019.815.749-56</p></td></tr><tr><td><p>Responsável técnico: Talvani Hipólito Nolasco Filho</p></td><td><p>CPF: 947.793.335-04</p></td></tr><tr><td><p>Contador: Leonardo José Fonseca</p></td><td><p>CPF: 048.084.889-06</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>233.480.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>65.800.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.120.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>302.400.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>225.308.200,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>63.497.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>3.010.800,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>291.816.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de julho de 2023 a 1º de janeiro de 2025.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Talvani Hipólito Nolasco Filho | CPF: 947.793.335-04 |
+| Representante legal: Leoze Lobo Maia Junior | CPF: 019.815.749-56 |
+| Responsável técnico: Talvani Hipólito Nolasco Filho | CPF: 947.793.335-04 |
+| Contador: Leonardo José Fonseca | CPF: 048.084.889-06 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 233.480.000,00 |
+| Serviços | 65.800.000,00 |
+| Outros | 3.120.000,00 |
+| Total (1) | 302.400.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 225.308.200,00 |
+| Serviços | 63.497.000,00 |
+| Outros | 3.010.800,00 |
+| Total (2) | 291.816.000,00 |
+| Período de execução do projeto: De 1º de julho de 2023 a 1º de janeiro de 2025. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>Statkraft Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>00.622.416/0001-41</p></td><td><p>Participação</p><p>100%</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>Statkraft Energias Renováveis S.A. | CNPJ<br>00.622.416/0001-41 | Participação<br>100% |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Serra da Mangabeira</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>785.650</p></td><td><p>8.643.921</p></td></tr><tr><td><p>2</p></td><td><p>785.600</p></td><td><p>8.644.188</p></td></tr><tr><td><p>3</p></td><td><p>785.568</p></td><td><p>8.644.458</p></td></tr><tr><td><p>4</p></td><td><p>785.500</p></td><td><p>8.644.926</p></td></tr><tr><td><p>5</p></td><td><p>785.462</p></td><td><p>8.645.261</p></td></tr><tr><td><p>6</p></td><td><p>785.444</p></td><td><p>8.645.529</p></td></tr><tr><td><p>7</p></td><td><p>785.442</p></td><td><p>8.645.802</p></td></tr><tr><td><p>8</p></td><td><p>785.446</p></td><td><p>8.646.078</p></td></tr><tr><td><p>9</p></td><td><p>785.410</p></td><td><p>8.646.352</p></td></tr><tr><td><p>10</p></td><td><p>785.337</p></td><td><p>8.646.699</p></td></tr><tr><td><p>11</p></td><td><p>785.304</p></td><td><p>8.646.974</p></td></tr><tr><td><p>12</p></td><td><p>785.275</p></td><td><p>8.647.267</p></td></tr><tr><td><p>13</p></td><td><p>785.239</p></td><td><p>8.647.537</p></td></tr><tr><td><p>14</p></td><td><p>785.195</p></td><td><p>8.647.856</p></td></tr><tr><td><p>15</p></td><td><p>785.178</p></td><td><p>8.648.127</p></td></tr><tr><td><p>16</p></td><td><p>785.151</p></td><td><p>8.648.399</p></td></tr><tr><td><p>17</p></td><td><p>785.112</p></td><td><p>8.648.675</p></td></tr><tr><td><p>18</p></td><td><p>785.829</p></td><td><p>8.642.649</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Serra da Mangabeira |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 785.650 | 8.643.921 |
+| 2 | 785.600 | 8.644.188 |
+| 3 | 785.568 | 8.644.458 |
+| 4 | 785.500 | 8.644.926 |
+| 5 | 785.462 | 8.645.261 |
+| 6 | 785.444 | 8.645.529 |
+| 7 | 785.442 | 8.645.802 |
+| 8 | 785.446 | 8.646.078 |
+| 9 | 785.410 | 8.646.352 |
+| 10 | 785.337 | 8.646.699 |
+| 11 | 785.304 | 8.646.974 |
+| 12 | 785.275 | 8.647.267 |
+| 13 | 785.239 | 8.647.537 |
+| 14 | 785.195 | 8.647.856 |
+| 15 | 785.178 | 8.648.127 |
+| 16 | 785.151 | 8.648.399 |
+| 17 | 785.112 | 8.648.675 |
+| 18 | 785.829 | 8.642.649 |

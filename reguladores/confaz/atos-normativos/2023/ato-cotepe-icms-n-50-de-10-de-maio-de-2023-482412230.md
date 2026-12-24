@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mina
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Unidade Federada: MINAS GERAIS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>NÚCLEO DO CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>17.227.442</p></td>      <td rowspan="1" colspan="1"><p>GERDAU AÇOMINAS S/A.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Unidade Federada: MINAS GERAIS</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>NÚCLEO DO CNPJ</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>8</td><td>MG</td><td>17.227.442</td><td>GERDAU AÇOMINAS S/A.</td></tr>
+</table>
 
 ".
 

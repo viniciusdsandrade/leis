@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5295/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5295/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5295"
-sha256_texto: "cfd2705072bab0093bba21ea007528c1fbe54df02682b53c81ef6620d8f1d65b"
+sha256_texto: "7dcd3cab087c93b747592d8d6180b674bbf07a84a0681eb64961d7ea51b58442"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 78, de 20 de julho de 2009
@@ -27,7 +27,9 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO DA SECRETARIA DA RECEITA FEDERAL DO BRASIL SU
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência Exportação Rígida Congress Lights KS 19/05/2009
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                     </p>          <div>          </div>        </td>        <td>          <p>Embalagem                               </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                     </p>          <div>          </div>        </td>        <td>          <p>Versão                               </p>          <div>          </div>        </td>        <td>          <p>Vigência                               </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>Exportação                               </p>          <div>          </div>        </td>        <td>          <p>Rígida                               </p>          <div>          </div>        </td>        <td>          <p>Congress                                                   </p>          <div>          </div>        </td>        <td>          <p>Lights           KS                                         </p>          <div>          </div>        </td>        <td>          <p>19/05/2009                               </p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| Exportação | Rígida | Congress | Lights KS | 19/05/2009 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

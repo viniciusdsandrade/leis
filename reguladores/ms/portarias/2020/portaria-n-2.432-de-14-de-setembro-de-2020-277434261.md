@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>Nº DE EMAD 1</p></td><td rowspan="1" colspan="1"><p>Nº DE EMAP</p></td><td rowspan="1" colspan="1"><p>VALOR ANUAL A SER DEDUZIDO EMAD 1</p></td><td rowspan="1" colspan="1"><p>VALOR ANUAL A SER DEDUZIDO EMAP</p></td><td rowspan="1" colspan="1"><p>VALOR ANUAL A SER DEDUZIDO TOTAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>SE</p></td><td rowspan="1" colspan="1"><p>280030</p></td><td rowspan="1" colspan="1"><p>ARACAJU</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>R$ 1.200.000,00</p></td><td rowspan="1" colspan="1"><p></p><p>R$ 72.000,00</p><p></p></td><td rowspan="1" colspan="1"><p>R$ 1.272.000,00</p><p></p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | Nº DE EMAD 1 | Nº DE EMAP | VALOR ANUAL A SER DEDUZIDO EMAD 1 | VALOR ANUAL A SER DEDUZIDO EMAP | VALOR ANUAL A SER DEDUZIDO TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SE | 280030 | ARACAJU | MUNICIPAL | 2 | 1 | R$ 1.200.000,00 | R$ 72.000,00 | R$ 1.272.000,00 |

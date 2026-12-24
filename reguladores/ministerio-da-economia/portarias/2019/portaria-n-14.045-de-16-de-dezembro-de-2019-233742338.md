@@ -31,7 +31,13 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>30000</p></td><td><p>Ministério da Justiça e Segurança Pública</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>406.315</p></td><td><p>406.315</p></td></tr><tr><td><p>36000</p></td><td><p>Ministério da Saúde</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>600.000</p></td><td><p>600.000</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.006.315</p></td><td><p>1.006.315</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 30000 | Ministério da Justiça e Segurança Pública | 0 | 0 | 0 | 406.315 | 406.315 |
+| 36000 | Ministério da Saúde | 0 | 0 | 0 | 600.000 | 600.000 |
+| TOTAL |  | 0 | 0 | 0 | 1.006.315 | 1.006.315 |
 
 ## ANEXO II — ACRÉSCIMO DO LIMITE DE MOVIMENTAÇÃO E EMPENHO
 
@@ -39,4 +45,9 @@ R$ 1,00
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>25000</p></td><td><p>Ministério da Economia</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.006.315</p></td><td><p>1.006.315</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>1.006.315</p></td><td><p>1.006.315</p></td></tr></table>
+| Órgão | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 25000 | Ministério da Economia | 0 | 0 | 0 | 1.006.315 | 1.006.315 |
+| TOTAL |  | 0 | 0 | 0 | 1.006.315 | 1.006.315 |

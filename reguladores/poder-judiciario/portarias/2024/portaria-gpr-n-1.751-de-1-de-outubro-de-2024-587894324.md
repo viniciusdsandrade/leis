@@ -21,15 +21,32 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores dos cargos em comissão abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização CJ)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7949</p></td>      <td rowspan="1" colspan="1"><p>CJ-03 do Gabinete da Presidência - GPR</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.450,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5956</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Assessoria de Gestão de Desenvolvimento Organizacional da SEG - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.731,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>s/n</p></td>      <td rowspan="1" colspan="1"><p>saldo decorrente do aproveitamento de valores, conforme Portaria GPR 995, de 18/04/2024, publicada no DOU de 23/04/2024, Seção 1, fl. 86</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.168,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.350,91</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código CJ</td><td>origem (nível, descrição e localização CJ)</td><td>valor</td></tr>
+<tr><td>1</td><td>7949</td><td>CJ-03 do Gabinete da Presidência - GPR</td><td>R$ 9.450,62</td></tr>
+<tr><td>2</td><td>5956</td><td>CJ-01 da Assessoria de Gestão de Desenvolvimento Organizacional da SEG - AGD</td><td>R$ 6.731,35</td></tr>
+<tr><td>3</td><td>s/n</td><td>saldo decorrente do aproveitamento de valores, conforme Portaria GPR 995, de 18/04/2024, publicada no DOU de 23/04/2024, Seção 1, fl. 86</td><td>R$ 1.168,94</td></tr>
+<tr><td colspan="3">total</td><td>R$ 17.350,91</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação dos cargos em comissão abaixo relacionados, destinando-os conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização CJ)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>CJ-02 da Assessoria de Gestão de Desenvolvimento Organizacional da SEG - AGD</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.313,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>CJ-02 de Assessor da Assessoria Técnica da Secretaria de Gestão de Pessoas - ATSEGP</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.313,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.626,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 724,17</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização CJ)</td><td>valor</td></tr>
+<tr><td>1</td><td>CJ-02 da Assessoria de Gestão de Desenvolvimento Organizacional da SEG - AGD</td><td>R$ 8.313,37</td></tr>
+<tr><td>2</td><td>CJ-02 de Assessor da Assessoria Técnica da Secretaria de Gestão de Pessoas - ATSEGP</td><td>R$ 8.313,37</td></tr>
+<tr><td colspan="2">total</td><td>R$ 16.626,74</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 724,17</td></tr>
+</table>
 
 **Art. 3º** Remanejar o cargo em comissão e a função comissionada abaixo relacionados, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ/FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização CJ/FC)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização CJ/FC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>8032</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 de Assessor da Assessoria Técnica da Secretaria de Gestão de Pessoas - ATSEGP</p></td>      <td rowspan="1" colspan="1"><p>CJ-01 da Secretaria de Contratações e Gestão de Materiais - SEMA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7945</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Secretaria de Contratações e Gestão de Materiais - SEMA</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Secretaria de Gestão de Pessoas - SEGP</p></td>     </tr>    </tbody>   </table>
+| item | código CJ/FC | origem (nível, descrição e localização CJ/FC) | destino (nível, descrição e localização CJ/FC) |
+| --- | --- | --- | --- |
+| 1 | 8032 | CJ-01 de Assessor da Assessoria Técnica da Secretaria de Gestão de Pessoas - ATSEGP | CJ-01 da Secretaria de Contratações e Gestão de Materiais - SEMA |
+| 2 | 7945 | FC-04 da Secretaria de Contratações e Gestão de Materiais - SEMA | FC-04 da Secretaria de Gestão de Pessoas - SEGP |
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

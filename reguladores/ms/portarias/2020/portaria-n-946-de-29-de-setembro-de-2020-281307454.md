@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 20 MG 09</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Bom Samaritano / Beneficência Social Bom Samaritano</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 22.709.109/0002-16</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2118661</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: Rua Ranulfo Alvares, nº1620, Bairro: Vila Isa, Governador Valadares/MG, CEP: 35.044-220.</p></td></tr></table>
+Nº do SNT: 2 11 20 MG 09
+
+I - denominação: Hospital Bom Samaritano / Beneficência Social Bom Samaritano
+
+II - CNPJ: 22.709.109/0002-16
+
+III - CNES: 2118661
+
+IV - endereço: Rua Ranulfo Alvares, nº1620, Bairro: Vila Isa, Governador Valadares/MG, CEP: 35.044-220.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -49,9 +57,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 MG 15</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Poliana Dias Pires Murta, oftalmologista, CRM 36265 - MG;</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - membro: Mauricio Campos Dutra, oftalmologista, CRM 30967 - MG.</p></td></tr></table>
+Nº do SNT: 1 11 20 MG 15
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 20 MG 11</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Deborah Fortuna Feres, oftalmologista, CRM 49815- MG .</p></td></tr></table>
+I - responsável técnico: Poliana Dias Pires Murta, oftalmologista, CRM 36265 - MG;
+
+II - membro: Mauricio Campos Dutra, oftalmologista, CRM 30967 - MG.
+
+Nº do SNT: 1 11 20 MG 11
+
+I - responsável técnico: Deborah Fortuna Feres, oftalmologista, CRM 49815- MG .
 
 **Art. 3º** Fica concedida autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -59,7 +73,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 20 SP 30</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Jader Joel Machado Junqueira, ortopedista e traumatologista, CRM 134940 - SP.</p></td></tr></table>
+Nº do SNT: 1 12 20 SP 30
+
+I - responsável técnico: Jader Joel Machado Junqueira, ortopedista e traumatologista, CRM 134940 - SP.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - ao estabelecimento e equipes de saúde especializadas - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

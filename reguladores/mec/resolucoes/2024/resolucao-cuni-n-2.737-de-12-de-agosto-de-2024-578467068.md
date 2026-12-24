@@ -21,7 +21,25 @@ O Conselho Universitário da Universidade Federal de Ouro Preto, em sua Reunião
 
 **Art. 1º** Homologar o resultado final do Concurso Público para o provimento de cargos da carreira Técnico-Administrativa em Educação, objeto do EDITAL PROGEP Nº 87, de 21 de dezembro de 2023, conforme disposto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Cargo: 105 - Técnico de Laboratório/ Planejamento Visual / Fotografia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CAMPUS: OURO PRETO/MARIANA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: AMPLA CONCORRÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102568</p></td>      <td rowspan="1" colspan="1"><p>CESAR RAYDAN DIAB</p></td>      <td rowspan="1" colspan="1"><p>94,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102389</p></td>      <td rowspan="1" colspan="1"><p>FLAVIO BARBARA REIS</p></td>      <td rowspan="1" colspan="1"><p>88,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102924</p></td>      <td rowspan="1" colspan="1"><p>MELISSA GILBERTO MARQUES</p></td>      <td rowspan="1" colspan="1"><p>88,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101554</p></td>      <td rowspan="1" colspan="1"><p>MILLER HENRIQUE CORREA DE BRITO</p></td>      <td rowspan="1" colspan="1"><p>78,00</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100337</p></td>      <td rowspan="1" colspan="1"><p>MIGUEL DE ARAUJO LOPES</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102095</p></td>      <td rowspan="1" colspan="1"><p>JOSE RICARDO CARVALHO DE MACEDO</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: NEGROS (PRETOS E PARDOS)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100337</p></td>      <td rowspan="1" colspan="1"><p>MIGUEL DE ARAUJO LOPES</p></td>      <td rowspan="1" colspan="1"><p>72,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>MODALIDADE: PcD (Pessoa com Deficiência)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Não houve candidatos aprovados.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Cargo: 105 - Técnico de Laboratório/ Planejamento Visual / Fotografia</td></tr>
+<tr><td colspan="4">CAMPUS: OURO PRETO/MARIANA</td></tr>
+<tr><td colspan="4">MODALIDADE: AMPLA CONCORRÊNCIA</td></tr>
+<tr><td>INSCRIÇÃO</td><td>NOME</td><td>PONTUAÇÃO</td><td>CLASSIFICAÇÃO</td></tr>
+<tr><td>102568</td><td>CESAR RAYDAN DIAB</td><td>94,00</td><td>1º</td></tr>
+<tr><td>102389</td><td>FLAVIO BARBARA REIS</td><td>88,00</td><td>2º</td></tr>
+<tr><td>102924</td><td>MELISSA GILBERTO MARQUES</td><td>88,00</td><td>3º</td></tr>
+<tr><td>101554</td><td>MILLER HENRIQUE CORREA DE BRITO</td><td>78,00</td><td>4º</td></tr>
+<tr><td>100337</td><td>MIGUEL DE ARAUJO LOPES</td><td>72,00</td><td>5º</td></tr>
+<tr><td>102095</td><td>JOSE RICARDO CARVALHO DE MACEDO</td><td>64,00</td><td>6º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: NEGROS (PRETOS E PARDOS)</td></tr>
+<tr><td>100337</td><td>MIGUEL DE ARAUJO LOPES</td><td>72,00</td><td>1º</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">MODALIDADE: PcD (Pessoa com Deficiência)</td></tr>
+<tr><td colspan="4">Não houve candidatos aprovados.</td></tr>
+</table>
 
 **Art. 2º** O prazo de validade do Concurso Público de Provas e Títulos, tratado nesta Resolução, será de dois anos, prorrogável por igual período, contado a partir da data de publicação da homologação do concurso no Diário Oficial da União, conforme o disposto no item 1.5 do Edital PROGEP 87/2023.
 

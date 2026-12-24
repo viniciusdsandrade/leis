@@ -77,4 +77,20 @@ RICARDO SALLES
 
 MINISTÉRIO DO MEIO AMBIENTE
 
-<table><tr></tr><tr><td><p>DECLARAÇÃO DE RECEITA LÍQUIDA</p></td></tr><tr><td><p></p></td></tr><tr><td><p>Conforme os §§1º e 2º, do art. 45, do Decreto nº 8.772, de 11 de maio de 2016.</p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p>Nome da Instituição:</p></td><td><p></p></td></tr><tr><td><p>CNPJ nº (Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro)</p></td><td><p></p></td></tr><tr><td><p>Nome do Representante Legal; ou do responsável, com poderes específicos, pelas informações tributárias/fiscais da instituição:</p></td><td><p></p></td></tr><tr><td><p>Ano Fiscal:</p></td><td><p></p></td></tr><tr><td><p>Número da Notificação no SisGen:</p></td><td><p></p></td></tr><tr><td><p></p></td><td><p>Em R$</p></td></tr><tr><td><p>Receita bruta</p></td><td><p></p></td></tr><tr><td><p>Devoluções e vendas canceladas:</p><p>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro. Caso não exista informação a ser prestada, informar o termo N/A, Não se Aplica.)</p></td><td><p></p></td></tr><tr><td><p>Descontos concedidos:</p><p>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro. Caso não exista informação a ser prestada, informar o termo N/A, Não se Aplica.)</p></td><td><p></p></td></tr><tr><td><p>Tributos incidentes sobre a receita bruta:</p><p>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro.)</p></td><td><p></p></td></tr><tr><td><p>Valores decorrentes do ajuste a valor presente:</p><p>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro. Caso não exista informação a ser prestada, informar o termo N/A, Não se Aplica.)</p></td><td><p></p></td></tr><tr><td><p>Receita líquida</p></td><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>Local e data</p></td><td><p></p></td></tr><tr><td><p></p></td></tr><tr><td><p>Assinatura do Representante Legal; ou do responsável, com poderes específicos, pelas informações tributárias/fiscais da instituição</p></td><td><p></p></td></tr></table>
+| DECLARAÇÃO DE RECEITA LÍQUIDA |  |
+| --- | --- |
+| Conforme os §§1º e 2º, do art. 45, do Decreto nº 8.772, de 11 de maio de 2016. |  |
+| Nome da Instituição: |  |
+| CNPJ nº (Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro) |  |
+| Nome do Representante Legal; ou do responsável, com poderes específicos, pelas informações tributárias/fiscais da instituição: |  |
+| Ano Fiscal: |  |
+| Número da Notificação no SisGen: |  |
+|  | Em R$ |
+| Receita bruta |  |
+| Devoluções e vendas canceladas:<br>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro. Caso não exista informação a ser prestada, informar o termo N/A, Não se Aplica.) |  |
+| Descontos concedidos:<br>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro. Caso não exista informação a ser prestada, informar o termo N/A, Não se Aplica.) |  |
+| Tributos incidentes sobre a receita bruta:<br>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro.) |  |
+| Valores decorrentes do ajuste a valor presente:<br>(Quando for o caso, o dado informado deve ser o equivalente no país de origem do fabricante estrangeiro. Caso não exista informação a ser prestada, informar o termo N/A, Não se Aplica.) |  |
+| Receita líquida |  |
+| Local e data |  |
+| Assinatura do Representante Legal; ou do responsável, com poderes específicos, pelas informações tributárias/fiscais da instituição |  |

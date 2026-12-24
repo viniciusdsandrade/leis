@@ -29,6 +29,18 @@ BRUNO PESSANHA NEGRIS
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2019</p></td></tr><tr><td><p>Contribuintes a que se refere o §2º da Cláusula Oitava</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td></td><td><p>JAN</p></td><td><p>FEV</p></td><td><p>MAR</p></td><td><p>ABR</p></td><td><p>MAI</p></td><td><p>JUN</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td><td><p>3</p></td><td><p>4</p></td><td><p>3 e 4</p></td><td><p>3 e 4</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td><td><p>4</p></td><td><p>5</p></td><td><p>6</p></td><td><p>5</p></td><td><p>6</p></td><td><p>5</p></td></tr><tr><td><p>Refinarias</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr></table>
+| CALENDÁRIO 2019 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Contribuintes a que se refere o §2º da Cláusula Oitava | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JAN | FEV | MAR | ABR | MAI | JUN |
+| Distribuidores que adquiriram combustível de contribuinte substituído | 3 | 4 | 3 e 4 | 3 e 4 | 3 | 4 |
+| Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período. | 4 | 5 | 6 | 5 | 6 | 5 |
+| Refinarias | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |
 
-<table><tr></tr><tr><td><p>CALENDÁRIO 2019</p></td></tr><tr><td><p>Contribuintes a que se refere o §2º da Cláusula Oitava</p></td><td><p>MÊS DE TRANSMISSÃO</p></td></tr><tr><td><p></p></td><td><p>JUL</p></td><td><p>AGO</p></td><td><p>SET</p></td><td><p>OUT</p></td><td><p>NOV</p></td><td><p>DEZ</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível de contribuinte substituído</p></td><td><p>3 e 4</p></td><td><p>2 e 5</p></td><td><p>3 e 4</p></td><td><p>2 e 3</p></td><td><p>4</p></td><td><p>3 e 4</p></td></tr><tr><td><p>Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período.</p></td><td><p>5</p></td><td><p>6</p></td><td><p>5</p></td><td><p>4</p></td><td><p>5</p></td><td><p>5</p></td></tr><tr><td><p>Refinarias</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td><td><p>Até dia 13</p></td></tr></table>
+| CALENDÁRIO 2019 |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Contribuintes a que se refere o §2º da Cláusula Oitava | MÊS DE TRANSMISSÃO |  |  |  |  |  |
+|  | JUL | AGO | SET | OUT | NOV | DEZ |
+| Distribuidores que adquiriram combustível de contribuinte substituído | 3 e 4 | 2 e 5 | 3 e 4 | 2 e 3 | 4 | 3 e 4 |
+| Distribuidores que adquiriram combustível exclusivamente do substituto tributário ou tiveram operações, exclusivamente com GLGN no período. | 5 | 6 | 5 | 4 | 5 | 5 |
+| Refinarias | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 | Até dia 13 |

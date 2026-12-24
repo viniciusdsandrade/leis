@@ -27,11 +27,17 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado, o número de leitos da Unidade de Cuidado Intermediário Neonatal Convencional - UCINCo, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 45.575</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 3157245</p></td><td><p>Hospital Universitário/Universidade Federal de Santa Catarina - Florianópolis/SC</p></td><td></td></tr><tr><td><p>Leito: 28.02 UCINCo</p></td><td></td><td><p>04</p></td></tr></table>
+| Proposta SAIPS: 45.575 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 3157245 | Hospital Universitário/Universidade Federal de Santa Catarina - Florianópolis/SC |  |
+| Leito: 28.02 UCINCo |  | 04 |
 
 **Art. 2º** Fica desabilitado, o número de leitos de Cuidados Intermediários, do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS: 45.575</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES: 3157245</p></td><td><p>Hospital Universitário/Universidade Federal de Santa Catarina - Florianópolis/SC</p></td><td></td></tr><tr><td><p>Leito: 28.01</p></td><td></td><td><p>06</p></td></tr></table>
+| Proposta SAIPS: 45.575 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES: 3157245 | Hospital Universitário/Universidade Federal de Santa Catarina - Florianópolis/SC |  |
+| Leito: 28.01 |  | 06 |
 
 **Art. 3º** Os efeitos financeiros de que trata o art. 1º estão contemplados na Portaria nº 3.070/GM/MS de 27 de dezembro de 2012, que aprova a Etapa I do Plano de Ação da Rede Cegonha do Estado do Santa Catariana, e aloca recursos financeiros para sua implementação.
 

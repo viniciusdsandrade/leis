@@ -23,11 +23,16 @@ O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, 
 
 **Art. 1º.** Fica acrescido o item 144 ao Anexo Único do Ato COTEPE/ICMS 13/13, de 13 de março de 2013, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>144</p></td><td><p>GGNET Telecomunicações LTDA</p></td><td><p>04.873.690.0001-44</p></td><td><p>Caçador - SC</p></td><td><p>SC</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UFs onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 144 | GGNET Telecomunicações LTDA | 04.873.690.0001-44 | Caçador - SC | SC |
 
 **Art. 2º.** Ficam revogados os itens 50 e 104 do Anexo Único do Ato COTEPE ICMS 13/13:
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Razão Social</p></td><td><p>CNPJ - Matriz</p></td><td><p>Sede</p></td><td><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td></tr><tr><td><p>50</p></td><td><p>HOJE SISTEMAS DE INFORMÁTICA LTDA.</p></td><td><p>08.868.001/0001-64</p></td><td><p>São Paulo - SP</p></td><td><p>AM, AP, MS, MT, PB, RJ, RO, RR e SP</p></td></tr><tr><td><p>104</p></td><td><p>VIPWAY TELECOMUNICAÇÃOES LTDA</p></td><td><p>06.128.103/0001-18</p></td><td><p>Santos - SP</p></td><td><p>AM, AP, BA, GO, MG, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF</p></td></tr></table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 50 | HOJE SISTEMAS DE INFORMÁTICA LTDA. | 08.868.001/0001-64 | São Paulo - SP | AM, AP, MS, MT, PB, RJ, RO, RR e SP |
+| 104 | VIPWAY TELECOMUNICAÇÃOES LTDA | 06.128.103/0001-18 | Santos - SP | AM, AP, BA, GO, MG, MS, MT, PB, RJ, RO, RR, SC, SP e PI, DF |
 
 **Art. 3º.** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

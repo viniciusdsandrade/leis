@@ -23,11 +23,42 @@ O PRESIDENTE DO CONSELHO FEDERAL DE CONTABILIDADE, no uso de suas atribuições 
 
 **Art. 1º** Fica aprovado crédito adicional suplementar no orçamento do CFC para o exercício financeiro de 2024, no valor de R$515.000,00 (quinhentos e quinze mil reais) para as seguintes rubricas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>R$505.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01</p></td>      <td rowspan="1" colspan="1"><p>Material de consumo</p></td>      <td rowspan="1" colspan="1"><p>R$35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01</p></td>      <td rowspan="1" colspan="1"><p>Material de consumo</p></td>      <td rowspan="1" colspan="1"><p>R$35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.01.01.008</p></td>      <td rowspan="1" colspan="1"><p>Materiais de informática</p></td>      <td rowspan="1" colspan="1"><p>R$35.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>R$470.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03</p></td>      <td rowspan="1" colspan="1"><p>Diárias</p></td>      <td rowspan="1" colspan="1"><p>R$200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.03.003</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores - diárias</p></td>      <td rowspan="1" colspan="1"><p>R$200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04</p></td>      <td rowspan="1" colspan="1"><p>Passagens</p></td>      <td rowspan="1" colspan="1"><p>R$200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.04.003</p></td>      <td rowspan="1" colspan="1"><p>Colaboradores - passagens</p></td>      <td rowspan="1" colspan="1"><p>R$200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06</p></td>      <td rowspan="1" colspan="1"><p>Despesa com locomoção</p></td>      <td rowspan="1" colspan="1"><p>R$70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.06.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílio deslocamento</p></td>      <td rowspan="1" colspan="1"><p>R$70.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>R$10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01</p></td>      <td rowspan="1" colspan="1"><p>Financeiras</p></td>      <td rowspan="1" colspan="1"><p>R$10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços bancários</p></td>      <td rowspan="1" colspan="1"><p>R$10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.02.001</p></td>      <td rowspan="1" colspan="1"><p>Taxa sobre serviços bancários</p></td>      <td rowspan="1" colspan="1"><p>R$10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das suplementações</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>R$515.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>R$515.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>R$505.000,00</td></tr>
+<tr><td>6.3.1.3.01</td><td>Material de consumo</td><td>R$35.000,00</td></tr>
+<tr><td>6.3.1.3.01.01</td><td>Material de consumo</td><td>R$35.000,00</td></tr>
+<tr><td>6.3.1.3.01.01.008</td><td>Materiais de informática</td><td>R$35.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>R$470.000,00</td></tr>
+<tr><td>6.3.1.3.02.03</td><td>Diárias</td><td>R$200.000,00</td></tr>
+<tr><td>6.3.1.3.02.03.003</td><td>Colaboradores - diárias</td><td>R$200.000,00</td></tr>
+<tr><td>6.3.1.3.02.04</td><td>Passagens</td><td>R$200.000,00</td></tr>
+<tr><td>6.3.1.3.02.04.003</td><td>Colaboradores - passagens</td><td>R$200.000,00</td></tr>
+<tr><td>6.3.1.3.02.06</td><td>Despesa com locomoção</td><td>R$70.000,00</td></tr>
+<tr><td>6.3.1.3.02.06.001</td><td>Auxílio deslocamento</td><td>R$70.000,00</td></tr>
+<tr><td>6.3.1.4</td><td>Financeiras</td><td>R$10.000,00</td></tr>
+<tr><td>6.3.1.4.01</td><td>Financeiras</td><td>R$10.000,00</td></tr>
+<tr><td>6.3.1.4.01.02</td><td>Serviços bancários</td><td>R$10.000,00</td></tr>
+<tr><td>6.3.1.4.01.02.001</td><td>Taxa sobre serviços bancários</td><td>R$10.000,00</td></tr>
+<tr><td colspan="2">Total das suplementações</td><td>R$515.000,00</td></tr>
+</table>
 
 **Art. 2º** O valor a ser utilizado será coberto com recursos oriundos da Anulação Parcial de Dotações Orçamentária:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Conta</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3</p></td>      <td rowspan="1" colspan="1"><p>Execução da despesa</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de bens e serviços</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01</p></td>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>Serviços de tecnologia da informação</p></td>      <td rowspan="1" colspan="1"><p>R$515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Total das anulações</p></td>      <td rowspan="1" colspan="1"><p>R$ 515.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Conta</td><td>Descrição</td><td>Valor</td></tr>
+<tr><td>6.3</td><td>Execução da despesa</td><td>R$515.000,00</td></tr>
+<tr><td>6.3.1</td><td>Despesas correntes</td><td>R$515.000,00</td></tr>
+<tr><td>6.3.1.3</td><td>Uso de bens e serviços</td><td>R$515.000,00</td></tr>
+<tr><td>6.3.1.3.02</td><td>Serviços</td><td>R$515.000,00</td></tr>
+<tr><td>6.3.1.3.02.01</td><td>Serviços</td><td>R$515.000,00</td></tr>
+<tr><td>6.3.1.3.02.01.005</td><td>Serviços de tecnologia da informação</td><td>R$515.000,00</td></tr>
+<tr><td colspan="2">Total das anulações</td><td>R$ 515.000,00</td></tr>
+</table>
 
 **Art. 3º** Esta Portaria entra em vigor em 30 de agosto de 2024.
 

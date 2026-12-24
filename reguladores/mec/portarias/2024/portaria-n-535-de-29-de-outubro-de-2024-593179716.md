@@ -27,4 +27,10 @@ ROMULO MATOS DE MORAES
 
 ## ANEXO I — ÁREA DE ESTUDO: HISTÓRIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Prova de Títulos</p></td>      <td rowspan="1" colspan="1"><p>Prova de Desempenho Didático</p></td>      <td rowspan="1" colspan="1"><p>Total de Pontos</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JÉSSICA RIBEIRO SPADÊTO</p></td>      <td rowspan="1" colspan="1"><p>47,00</p></td>      <td rowspan="1" colspan="1"><p>90,67</p></td>      <td rowspan="1" colspan="1"><p>73,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA ALVES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>52,00</p></td>      <td rowspan="1" colspan="1"><p>76,00</p></td>      <td rowspan="1" colspan="1"><p>66,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IRLAN DE SOUSA COTRIM</p></td>      <td rowspan="1" colspan="1"><p>44,50</p></td>      <td rowspan="1" colspan="1"><p>77,00</p></td>      <td rowspan="1" colspan="1"><p>64,00</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GUILHERME GIESTA FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>32,00</p></td>      <td rowspan="1" colspan="1"><p>70,00</p></td>      <td rowspan="1" colspan="1"><p>54,80</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ROBERTA APARECIDA AVANCI</p></td>      <td rowspan="1" colspan="1"><p>32,00</p></td>      <td rowspan="1" colspan="1"><p>64,33</p></td>      <td rowspan="1" colspan="1"><p>51,40</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nome | Prova de Títulos | Prova de Desempenho Didático | Total de Pontos | Classificação |
+| --- | --- | --- | --- | --- |
+| JÉSSICA RIBEIRO SPADÊTO | 47,00 | 90,67 | 73,20 | 1º |
+| RENATA ALVES DA SILVA | 52,00 | 76,00 | 66,40 | 2º |
+| IRLAN DE SOUSA COTRIM | 44,50 | 77,00 | 64,00 | 3º |
+| GUILHERME GIESTA FIGUEIREDO | 32,00 | 70,00 | 54,80 | 4º |
+| ROBERTA APARECIDA AVANCI | 32,00 | 64,33 | 51,40 | 5º |

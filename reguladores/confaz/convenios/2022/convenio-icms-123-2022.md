@@ -87,4 +87,21 @@ PMPF GNV – Corresponde ao PMPF vigente no período
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>RELAÇÃO PROPORCIONAL</p> </td> </tr><tr><td> <p>AL</p> </td> <td> <p>80,54%</p> </td> </tr><tr><td> <p>BA</p> </td> <td> <p>74,03%</p> </td> </tr><tr><td> <p>CE</p> </td> <td> <p>89,42%</p> </td> </tr><tr><td> <p>DF</p> </td> <td> <p>100,53%</p> </td> </tr><tr><td colspan="2"> <p>Redação referente ao ES acrescida pelo Conv ICMS 158/22, efeitos a partir de 30.09.22</p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>84,30%</p> </td> </tr><tr><td> <p>MG</p> </td> <td> <p>87,60%</p> </td> </tr><tr><td> <p>MS</p> </td> <td> <p>82,35%</p> </td> </tr><tr><td> <p>PB</p> </td> <td> <p>83,41%</p> </td> </tr><tr><td colspan="2"> <p>Redação referente ao RJ acrescida pelo Conv ICMS 124/22, efeitos a partir de 16.09.22</p> </td> </tr><tr><td> <p>RJ</p> </td> <td> <p>70,97%</p> </td> </tr><tr><td> <p>RN</p> </td> <td> <p>82,17%</p> </td> </tr><tr><td> <p>RS</p> </td> <td> <p>81,89%</p> </td> </tr><tr><td> <p>SC</p> </td> <td> <p>88,62%</p> </td> </tr><tr><td> <p>SE</p> </td> <td> <p>76,94%</p> </td> </tr></tbody></table>
+<table>
+<tr><td>UF</td><td>RELAÇÃO PROPORCIONAL</td></tr>
+<tr><td>AL</td><td>80,54%</td></tr>
+<tr><td>BA</td><td>74,03%</td></tr>
+<tr><td>CE</td><td>89,42%</td></tr>
+<tr><td>DF</td><td>100,53%</td></tr>
+<tr><td colspan="2">Redação referente ao ES acrescida pelo Conv ICMS 158/22, efeitos a partir de 30.09.22</td></tr>
+<tr><td>ES</td><td>84,30%</td></tr>
+<tr><td>MG</td><td>87,60%</td></tr>
+<tr><td>MS</td><td>82,35%</td></tr>
+<tr><td>PB</td><td>83,41%</td></tr>
+<tr><td colspan="2">Redação referente ao RJ acrescida pelo Conv ICMS 124/22, efeitos a partir de 16.09.22</td></tr>
+<tr><td>RJ</td><td>70,97%</td></tr>
+<tr><td>RN</td><td>82,17%</td></tr>
+<tr><td>RS</td><td>81,89%</td></tr>
+<tr><td>SC</td><td>88,62%</td></tr>
+<tr><td>SE</td><td>76,94%</td></tr>
+</table>

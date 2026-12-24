@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56344/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56344/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56344"
-sha256_texto: "bedfc10d057f6d2345c4959a46060d0df43b8f3ce14e863892cca9a2ff4449de"
+sha256_texto: "00273471c937a3ef6a70f14a0329e4d5608d88bddfa5d91acad66b79332e7bb0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CVL nº 12, de 17 de setembro de 2014
@@ -37,4 +37,7 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  							<col>  							<col>  							<col>  							<col>  							<col>  							<tr>  								<td>  									<p>CNPJ</p>  								</td>  								<td>  									<p>MARCA  									COMERCIAL</p>  								</td>  								<td>  									<p>CAPACIDADE  									(mililitros)</p>  								</td>  								<td>  									<p>CÓDIGO  									TIPI</p>  								</td>  								<td>  									<p>ENQUADRAMENTO  									(letra)</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>72.453.129/0001-66</p>  								</td>  								<td>  									<p>TRAGO  									BOM</p>  								</td>  								<td>  									<p>De  									376ml até 670ml</p>  								</td>  								<td>  									<p>2206.00.90  									Ex 01</p>  								</td>  								<td>  									<p>E</p>  								</td>  							</tr>  							<tr>  								<td>  									<p>72.453.129/0001-66</p>  								</td>  								<td>  									<p>TRAGO  									BOM GENGIBRE</p>  								</td>  								<td>  									<p>De  									376ml até 670ml</p>  								</td>  								<td>  									<p>2206.00.90  									Ex 01</p>  								</td>  								<td>  									<p>E</p>  								</td>  							</tr>  						</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 72.453.129/0001-66 | TRAGO BOM | De 376ml até 670ml | 2206.00.90 Ex 01 | E |
+| 72.453.129/0001-66 | TRAGO BOM GENGIBRE | De 376ml até 670ml | 2206.00.90 Ex 01 | E |

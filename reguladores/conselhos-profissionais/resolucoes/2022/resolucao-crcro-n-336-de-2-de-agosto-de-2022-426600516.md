@@ -29,7 +29,13 @@ CONSIDERANDO a necessidade da incrementação no grupo de despesa "Financeiras",
 
 **Art.1º.** Aprovar a abertura de crédito adicional especial ao orçamento do CRCRO para o exercício financeiro de 2022, no valor de R$ 91.052,00 (noventa e um mil, cinquenta e dois reais), criando:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Conta</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Grupo</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Valor R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.4.</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>Financeiras</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>23.000,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Juros sobre empréstimos</p></td>      <td rowspan="1" colspan="1"><p>23.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.3</p></td>      <td rowspan="1" colspan="1"><p><strong>Amortização de empréstimos</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>68.052,00</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.3.01.01.002</p></td>      <td rowspan="1" colspan="1"><p>Aquisição, reforma e construção de sede</p></td>      <td rowspan="1" colspan="1"><p>68.052,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Total</strong></p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>91.052,00</strong></p></td>     </tr>    </tbody>   </table>
+| **Conta** | **Grupo** | **Valor R$** |
+| --- | --- | --- |
+| **6.3.1.4.** | **Financeiras** | **23.000,00** |
+| 6.3.1.4.01.01.001 | Juros sobre empréstimos | 23.000,00 |
+| 6.3.2.3 | **Amortização de empréstimos** | **68.052,00** |
+| 6.3.2.3.01.01.002 | Aquisição, reforma e construção de sede | 68.052,00 |
+| **Total** |  | **91.052,00** |
 
 Parágrafo Único - O valor do crédito adicional especial será coberto com recursos provenientes de superávit financeiro do exercício anterior do CRCRO:
 

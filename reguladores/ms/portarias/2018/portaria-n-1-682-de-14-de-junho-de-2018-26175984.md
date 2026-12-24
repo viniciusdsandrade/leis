@@ -49,12 +49,22 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO I — Municípios com credenciamento de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>PA</p></td><td><p>1500305</p></td><td><p>Afuá</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1300144</p></td><td><p>Apuí</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>2</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| PA | 1500305 | Afuá | 1 |
+| AM | 1300144 | Apuí | 1 |
+| Total | 2 | 2 |  |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>PA</p></td><td><p>1500305</p></td><td><p>Afuá</p></td><td><p>1</p></td><td><p>0001555693</p></td><td><p>3</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1300144</p></td><td><p>Apuí</p></td><td><p>1</p></td><td><p>0000007048</p></td><td><p>4</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA | 1500305 | Afuá | 1 | 0001555693 | 3 | 4 |
+| AM | 1300144 | Apuí | 1 | 0000007048 | 4 | 1 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico (Enfermagem)</p></td><td><p>Auxiliar ou Técnico (Saúde Bucal)</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>PA</p></td><td><p>1500305</p></td><td><p>Afuá</p></td><td><p>1</p></td><td><p>0001555693</p></td><td><p>2</p></td><td><p>7</p></td><td><p>6</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>AM</p></td><td><p>1300144</p></td><td><p>Apuí</p></td><td><p>1</p></td><td><p>0000007048</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico (Enfermagem) | Auxiliar ou Técnico (Saúde Bucal) | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 1500305 | Afuá | 1 | 0001555693 | 2 | 7 | 6 | - | - |
+| AM | 1300144 | Apuí | 1 | 0000007048 | - | - | 1 | 1 | 1 |

@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda do Esp�
 
 “
 
-<table><tbody><tr><td colspan="5"> <p>Unidade Federada: ESPÍRITO SANTO</p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>ES</p> </td> <td> <p>33.458.723/0005-11</p> </td> <td> <p>084.123.92-3</p> </td> <td> <p>GAS BRIDGE COMERCIALIZADORA S.A.</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5">Unidade Federada: ESPÍRITO SANTO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>8</td><td>ES</td><td>33.458.723/0005-11</td><td>084.123.92-3</td><td>GAS BRIDGE COMERCIALIZADORA S.A.</td></tr>
+</table>
 
 ”.
 

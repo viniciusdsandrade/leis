@@ -23,6 +23,8 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 272 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que está habilitada a exercera atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal(ECF) o seguinte estabelecimento:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     SVM DO BRASIL DISTRIBUIDORA DE PRODUTOS DE  INFORMÁTICA LTDA    </p>   </td>   <td>    <p>           07.279.776/0001-31      </p><p></p>            </td>   <td>    <p>           Rua José Jorge Cury, 139  – Mini Distrito Tancredo Neves      </p><p></p>             <p>           São José do Rio Preto – SP      </p><p></p>             <p>           CEP: 15.076-610      </p><p></p>            </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SVM DO BRASIL DISTRIBUIDORA DE PRODUTOS DE INFORMÁTICA LTDA | 07.279.776/0001-31 | Rua José Jorge Cury, 139 – Mini Distrito Tancredo Neves<br>São José do Rio Preto – SP<br>CEP: 15.076-610 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

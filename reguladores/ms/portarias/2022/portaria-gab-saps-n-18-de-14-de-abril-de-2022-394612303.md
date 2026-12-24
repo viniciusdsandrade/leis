@@ -29,4 +29,7 @@ RAPHAEL CÂMARA MEDEIROS PARENTE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.435766/2017-99</p></td>      <td rowspan="1" colspan="1"><p>XXX.215.342-XX</p></td>      <td rowspan="1" colspan="1"><p>FRANCIELI BLOOT</p></td>      <td rowspan="1" colspan="1"><p>1100584</p></td>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>VILHENA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.017703/2021-31</p></td>      <td rowspan="1" colspan="1"><p>XXX.316.281-XX</p></td>      <td rowspan="1" colspan="1"><p>CARLOS BARBARO FERNANDEZ PENARANDA</p></td>      <td rowspan="1" colspan="1"><p>3300965</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>MARICA</p></td>     </tr>    </tbody>   </table>
+| PROCESSO RMS | CPF | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- | --- |
+| 25000.435766/2017-99 | XXX.215.342-XX | FRANCIELI BLOOT | 1100584 | RO | VILHENA |
+| 25000.017703/2021-31 | XXX.316.281-XX | CARLOS BARBARO FERNANDEZ PENARANDA | 3300965 | RJ | MARICA |

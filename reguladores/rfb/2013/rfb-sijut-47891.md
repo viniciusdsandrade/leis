@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47891/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47891/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47891"
-sha256_texto: "3933035768c70b259df26f47c0767c2786d2eaa89fae0dde92d27c1ce262c3a5"
+sha256_texto: "6c992539a3836e2a88c65895083e8624b85278fc38ce35feef6498a9452e3420"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CRU nº 7, de 19 de novembro de 2013
@@ -43,4 +43,8 @@ ENQUADRAMENTO DE PRODUTOS PARA EFEITO DE CÁLCULO E PAGAMENTO DO IPI DUCOS VINÍ
 
 CNPJ nº 03.841.086/0001-73
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>03.841.086/0001-73 </p>    </td>    <td>    <p>SÃO BRAZ - CATUABA </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>H </p>    </td>   </tr>   <tr>    <td>    <p>03.841.086/0001-73 </p>    </td>    <td>    <p>SÃO BRAZ - ERVAS AROMÁTICAS </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>03.841.086/0001-73 </p>    </td>    <td>    <p>SÃO BRAZ - ERVAS AROMÁTICAS </p>    </td>    <td>    <p>Acima 1000ml </p>    </td>    <td>    <p>2206.00.90 </p>    </td>    <td>    <p>D </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.841.086/0001-73 | SÃO BRAZ - CATUABA | De 671ml até 1000ml | 2206.00.90 | H |
+| 03.841.086/0001-73 | SÃO BRAZ - ERVAS AROMÁTICAS | De 671ml até 1000ml | 2206.00.90 | D |
+| 03.841.086/0001-73 | SÃO BRAZ - ERVAS AROMÁTICAS | Acima 1000ml | 2206.00.90 | D |

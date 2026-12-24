@@ -27,7 +27,14 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10, que relaciona as empresas prest
 
 **Art.1º** O Anexo Único do Ato COTEPE ICMS nº 10, de 23 de abril de 2008 , fica acrescido dos itens 115, 116, 117, 118, 119 e 120, com a seguinte redação:
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      115     </p>    </td>    <td>     <p>      VIACOM NEXT GENERATION COMUNICAÇÃO LTDA     </p>    </td>    <td>     <p>      São Luis - MA     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)             </p><p></p>               </td>   </tr><tr><td>     <p>      116     </p>    </td>    <td>     <p>      DIGITAL DESIGN - SERVIÇOS DE INFORMÁTICA LTDA     </p>    </td>    <td>     <p>      Cascavel - PR     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      117     </p>    </td>    <td>     <p>      CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      Natal - RN     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      118     </p>    </td>    <td>     <p>      IBITURUNA TV POR ASSINATURA LTDA     </p>    </td>    <td>     <p>      Governador Valadares - MG     </p>    </td>    <td>     <p>                          Área Numérica    33 do PGO     </p>     <p>      (STFC local)     </p>    </td>   </tr><tr><td>     <p>      119     </p>    </td>    <td>     <p>      IBASIS BRASIL LTDA     </p>    </td>    <td>     <p>      Santo André - SP     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>      120     </p>    </td>    <td>     <p>      AMERICA NET LTDA     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)             </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 115 | VIACOM NEXT GENERATION COMUNICAÇÃO LTDA | São Luis - MA | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
+| 116 | DIGITAL DESIGN - SERVIÇOS DE INFORMÁTICA LTDA | Cascavel - PR | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
+| 117 | CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA | Natal - RN | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
+| 118 | IBITURUNA TV POR ASSINATURA LTDA | Governador Valadares - MG | Área Numérica 33 do PGO<br>(STFC local) |
+| 119 | IBASIS BRASIL LTDA | Santo André - SP | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
+| 120 | AMERICA NET LTDA | São Paulo - SP | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
 
 **Art. 2º** Este Ato entra em vigor na data de sua publicação no Diário Oficial da União.
 
@@ -41,11 +48,15 @@ No Ato COTEPE/ICMS **34** /09, de 10 de setembro de 2009, publicado no DOU de 15
 
 **onde se lê:** “...
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      117     </p>    </td>    <td>     <p>      CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      São Paulo - SP     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local)             </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 117 | CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA | São Paulo - SP | Todo o Território Nacional<br>(STFC local) |
 
 ...”, **leia-se** ” : “...
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      117     </p>    </td>    <td>     <p>      CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      Natal - RN     </p>    </td>    <td>     <p>      Todo o Território Nacional     </p>     <p>      (STFC local, LDN e LDI)     </p>    </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 117 | CABO SERVIÇOS DE TELECOMUNICAÇÕES LTDA | Natal - RN | Todo o Território Nacional<br>(STFC local, LDN e LDI) |
 
 ...”.
 

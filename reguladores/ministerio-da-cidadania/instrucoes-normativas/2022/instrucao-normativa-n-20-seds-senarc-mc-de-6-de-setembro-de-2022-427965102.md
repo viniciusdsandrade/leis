@@ -23,7 +23,13 @@ O SECRETÁRIO NACIONAL DE RENDA DE CIDADANIA, no uso das atribuições que lhe c
 
 **Art. 1º** O Anexo II da Instrução Normativa nº 10/SEDS/SENARC/MC passa a vigorar com as seguintes alterações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de Acompanhamento</p></td>      <td rowspan="1" colspan="3"><p>Período de coleta e registro no Sistema Presença/MEC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Abertura do sistema para impressão dos formulários</p></td>      <td rowspan="1" colspan="1"><p>Abertura do sistema para registro</p></td>      <td rowspan="1" colspan="1"><p>Encerramento (Fechamento do Sistema)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>agosto/setembro</p></td>      <td rowspan="1" colspan="1"><p>16/09/2022</p></td>      <td rowspan="1" colspan="1"><p>30/09/2022</p></td>      <td rowspan="1" colspan="1"><p>25/10/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>outubro/novembro</p></td>      <td rowspan="1" colspan="1"><p>16/11/2022</p></td>      <td rowspan="1" colspan="1"><p>30/11/2022</p></td>      <td rowspan="1" colspan="1"><p>22/12/2022</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Período de Acompanhamento</td><td colspan="3">Período de coleta e registro no Sistema Presença/MEC</td></tr>
+<tr><td></td><td>Abertura do sistema para impressão dos formulários</td><td>Abertura do sistema para registro</td><td>Encerramento (Fechamento do Sistema)</td></tr>
+<tr><td>agosto/setembro</td><td>16/09/2022</td><td>30/09/2022</td><td>25/10/2022</td></tr>
+<tr><td>outubro/novembro</td><td>16/11/2022</td><td>30/11/2022</td><td>22/12/2022</td></tr>
+</table>
 
 **Art. 2º** Esta Instrução Normativa entra em vigor na data de sua publicação.
 

@@ -21,7 +21,26 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>BA</p></td><td><p>Barrocas</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>019</p></td><td><p>09/03/2020</p></td><td><p>59051.008412/2020-97</p></td></tr><tr><td><p>BA</p></td><td><p>Pedro Alexandre</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>013</p></td><td><p>10/03/2020</p></td><td><p>59051.008626/2020-63</p></td></tr><tr><td><p>MA</p></td><td><p>Alto Alegre do Pindaré</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>042</p></td><td><p>16/04/2020</p></td><td><p>59051.008595/2020-41</p></td></tr><tr><td><p>MA</p></td><td><p>Pedreiras</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>013</p></td><td><p>09/04/2020</p></td><td><p>59051.008573/2020-81</p></td></tr><tr><td><p>MG</p></td><td><p>Lima Duarte</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>54</p></td><td><p>13/04/2020</p></td><td><p>59051.008789/2020-46</p></td></tr><tr><td><p>MT</p></td><td><p>Nova Monte Verde</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>032</p></td><td><p>09/03/2020</p></td><td><p>59051.008742/2020-82</p></td></tr><tr><td><p>PA</p></td><td><p>Bom Jesus do Tocantins</p></td><td><p>Chuvas Intensas - 1.3.2.1.4</p></td><td><p>023</p></td><td><p>20/04/2020</p></td><td><p>59051.008690/2020-44</p></td></tr><tr><td><p>RS</p></td><td><p>Canudos do Vale</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>896</p></td><td><p>13/01/2020</p></td><td><p>59051.008865/2020-13</p></td></tr><tr><td><p>RS</p></td><td><p>Catuípe</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>021</p></td><td><p>26/03/2020</p></td><td><p>59051.008860/2020-91</p></td></tr><tr><td><p>RS</p></td><td><p>Floriano Peixoto</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2747</p></td><td><p>16/03/2020</p></td><td><p>59051.008803/2020-10</p></td></tr><tr><td><p>RS</p></td><td><p>Nonoai</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>016</p></td><td><p>08/04/2020</p></td><td><p>59051.008847/2020-31</p></td></tr><tr><td><p>RS</p></td><td><p>Nova Ramada</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>3.762</p></td><td><p>25/03/2020</p></td><td><p>59051.008804/2020-56</p></td></tr><tr><td><p>RS</p></td><td><p>Santa Clara do Sul</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>2449</p></td><td><p>11/03/2020</p></td><td><p>59051.008869/2020-00</p></td></tr><tr><td><p>RS</p></td><td><p>Viadutos</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>012</p></td><td><p>20/03/2020</p></td><td><p>59051.008868/2020-57</p></td></tr><tr><td><p>RS</p></td><td><p>Vicente Dutra</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>023</p></td><td><p>03/04/2020</p></td><td><p>59051.008872/2020-15</p></td></tr><tr><td><p>SC</p></td><td><p>Palmitos</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>017</p></td><td><p>18/03/2020</p></td><td><p>59051.008689/2020-10</p></td></tr><tr><td><p>SC</p></td><td><p>Seara</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>1857</p></td><td><p>26/03/2020</p></td><td><p>59051.008806/2020-45</p></td></tr><tr><td><p>SC</p></td><td><p>Zortéa</p></td><td><p>Estiagem - 1.4.1.1.0</p></td><td><p>0029</p></td><td><p>16/03/2020</p></td><td><p>59051.008745/2020-16</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Barrocas | Estiagem - 1.4.1.1.0 | 019 | 09/03/2020 | 59051.008412/2020-97 |
+| BA | Pedro Alexandre | Estiagem - 1.4.1.1.0 | 013 | 10/03/2020 | 59051.008626/2020-63 |
+| MA | Alto Alegre do Pindaré | Inundações - 1.2.1.0.0 | 042 | 16/04/2020 | 59051.008595/2020-41 |
+| MA | Pedreiras | Inundações - 1.2.1.0.0 | 013 | 09/04/2020 | 59051.008573/2020-81 |
+| MG | Lima Duarte | Chuvas Intensas - 1.3.2.1.4 | 54 | 13/04/2020 | 59051.008789/2020-46 |
+| MT | Nova Monte Verde | Chuvas Intensas - 1.3.2.1.4 | 032 | 09/03/2020 | 59051.008742/2020-82 |
+| PA | Bom Jesus do Tocantins | Chuvas Intensas - 1.3.2.1.4 | 023 | 20/04/2020 | 59051.008690/2020-44 |
+| RS | Canudos do Vale | Estiagem - 1.4.1.1.0 | 896 | 13/01/2020 | 59051.008865/2020-13 |
+| RS | Catuípe | Estiagem - 1.4.1.1.0 | 021 | 26/03/2020 | 59051.008860/2020-91 |
+| RS | Floriano Peixoto | Estiagem - 1.4.1.1.0 | 2747 | 16/03/2020 | 59051.008803/2020-10 |
+| RS | Nonoai | Estiagem - 1.4.1.1.0 | 016 | 08/04/2020 | 59051.008847/2020-31 |
+| RS | Nova Ramada | Estiagem - 1.4.1.1.0 | 3.762 | 25/03/2020 | 59051.008804/2020-56 |
+| RS | Santa Clara do Sul | Estiagem - 1.4.1.1.0 | 2449 | 11/03/2020 | 59051.008869/2020-00 |
+| RS | Viadutos | Estiagem - 1.4.1.1.0 | 012 | 20/03/2020 | 59051.008868/2020-57 |
+| RS | Vicente Dutra | Estiagem - 1.4.1.1.0 | 023 | 03/04/2020 | 59051.008872/2020-15 |
+| SC | Palmitos | Estiagem - 1.4.1.1.0 | 017 | 18/03/2020 | 59051.008689/2020-10 |
+| SC | Seara | Estiagem - 1.4.1.1.0 | 1857 | 26/03/2020 | 59051.008806/2020-45 |
+| SC | Zortéa | Estiagem - 1.4.1.1.0 | 0029 | 16/03/2020 | 59051.008745/2020-16 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

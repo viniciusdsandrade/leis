@@ -61,7 +61,17 @@ Modelo da tecnologia social de acesso à água nº 13: sistema pluvial multiuso 
 
 Tabela 1: Valor unitário de referência da tecnologia, por modelo e unidade da federação, e com alíquota máxima de ISSQN
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p><p></p></td>      <td rowspan="1" colspan="1"><p>Modelo tradicional</p></td>      <td rowspan="1" colspan="1"><p>Modelo com ampliação do telhado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acre</p></td>      <td rowspan="1" colspan="1"><p>27.332,11</p></td>      <td rowspan="1" colspan="1"><p>29.909,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amapá</p></td>      <td rowspan="1" colspan="1"><p>26.967,38</p></td>      <td rowspan="1" colspan="1"><p>28.784,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Amazonas</p></td>      <td rowspan="1" colspan="1"><p>27.954,30</p></td>      <td rowspan="1" colspan="1"><p>30.549,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maranhão</p></td>      <td rowspan="1" colspan="1"><p>29.133,00</p></td>      <td rowspan="1" colspan="1"><p>32.177,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>28.458,67</p></td>      <td rowspan="1" colspan="1"><p>30.829,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pará</p></td>      <td rowspan="1" colspan="1"><p>27.881,60</p></td>      <td rowspan="1" colspan="1"><p>30.682,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rondônia</p></td>      <td rowspan="1" colspan="1"><p>27.988,17</p></td>      <td rowspan="1" colspan="1"><p>30.062,15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Roraima</p></td>      <td rowspan="1" colspan="1"><p>26.350,35</p></td>      <td rowspan="1" colspan="1"><p>28.315,90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tocantins</p></td>      <td rowspan="1" colspan="1"><p>28.327,84</p></td>      <td rowspan="1" colspan="1"><p>31.013,21</p></td>     </tr>    </tbody>   </table>
+| UF | Modelo tradicional | Modelo com ampliação do telhado |
+| --- | --- | --- |
+| Acre | 27.332,11 | 29.909,03 |
+| Amapá | 26.967,38 | 28.784,03 |
+| Amazonas | 27.954,30 | 30.549,46 |
+| Maranhão | 29.133,00 | 32.177,12 |
+| Mato Grosso | 28.458,67 | 30.829,37 |
+| Pará | 27.881,60 | 30.682,70 |
+| Rondônia | 27.988,17 | 30.062,15 |
+| Roraima | 26.350,35 | 28.315,90 |
+| Tocantins | 28.327,84 | 31.013,21 |
 
 5.1. Os valores unitários de referência da tecnologia incluem recursos para adimplemento do Imposto Sobre Serviços de Qualquer Natureza (ISSQN) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados deve considerar a exação efetiva do ISS a qual cada entidade executora está submetida.
 

@@ -31,7 +31,12 @@ A - CAMPUS JUIZ DE FORA
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CELSO SOUZA DE MORAES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>NIARA GONÇALVES DA CRUZ</p></td>      <td rowspan="1" colspan="1"><p>7,56</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>EDWARD BERNARD BASTIAAN DE RIVERA Y RIVERA</p></td>      <td rowspan="1" colspan="1"><p>7,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>ALEX EUGÊNIO ALTRÃO DE MORAIS</p></td>      <td rowspan="1" colspan="1"><p>6,60</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CELSO SOUZA DE MORAES JUNIOR | 8,48 |
+| 2º | NIARA GONÇALVES DA CRUZ | 7,56 |
+| 3º | EDWARD BERNARD BASTIAAN DE RIVERA Y RIVERA | 7,22 |
+| 4º | ALEX EUGÊNIO ALTRÃO DE MORAIS | 6,60 |
 
 2 - FACULDADE DE DIREITO
 
@@ -41,7 +46,9 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MAGNO FEDERICI GOMES</p></td>      <td rowspan="1" colspan="1"><p>7,75</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MAGNO FEDERICI GOMES | 7,75 |
 
 2.2 - DEPARTAMENTO DE DIREITO PRIVADO
 
@@ -49,7 +56,10 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA REGINA DETONI CAVALCANTI RIGOLON KORKMAZ</p></td>      <td rowspan="1" colspan="1"><p>8,54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARCELLA DA COSTA MOREIRA DE PAIVA</p></td>      <td rowspan="1" colspan="1"><p>6,73</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MARIA REGINA DETONI CAVALCANTI RIGOLON KORKMAZ | 8,54 |
+| 2º | MARCELLA DA COSTA MOREIRA DE PAIVA | 6,73 |
 
 3 - FACULDADE DE EDUCAÇÃO
 
@@ -59,13 +69,20 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JULIANO GUERRA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>9,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CARMEM REGINA GONÇALVES FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>9,57</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | JULIANO GUERRA ROCHA | 9,82 |
+| 2º | CARMEM REGINA GONÇALVES FERREIRA | 9,57 |
 
 3.1.2 - Concurso 31 - Processo nº 23071.940441/2021-97 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>PATRÍCIA ASSIS DA SILVA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>8,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>TAMARA DE CASTRO REGIS</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>HUGO DE CARVALHO SOBRINHO</p></td>      <td rowspan="1" colspan="1"><p>7,71</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | PATRÍCIA ASSIS DA SILVA RIBEIRO | 8,49 |
+| 2º | TAMARA DE CASTRO REGIS | 8,17 |
+| 3º | HUGO DE CARVALHO SOBRINHO | 7,71 |
 
 4 - FACULDADE DE ENGENHARIA
 
@@ -75,7 +92,9 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NATHALIA ROLAND DE SOUZA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>6,97</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | NATHALIA ROLAND DE SOUZA RIBEIRO | 6,97 |
 
 5 - FACULDADE DE LETRAS
 
@@ -85,7 +104,12 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>ANDRÉ RODRIGUES BERTACCHI</p></td>      <td rowspan="1" colspan="1"><p>8,69</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL GUIMARÃES TAVARES DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ALFREDO MANOEL DE REZENDE SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>FABIANA LOPES DA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>7,30</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | ANDRÉ RODRIGUES BERTACCHI | 8,69 |
+| 2º | RAFAEL GUIMARÃES TAVARES DA SILVA | 8,64 |
+| 3º | ALFREDO MANOEL DE REZENDE SILVA | 7,88 |
+| 4º | FABIANA LOPES DA SILVEIRA | 7,30 |
 
 6 - FACULDADE DE ODONTOLOGIA
 
@@ -95,7 +119,9 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LETÍCIA MIQUELITTO GASPARONI</p></td>      <td rowspan="1" colspan="1"><p>8,17</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LETÍCIA MIQUELITTO GASPARONI | 8,17 |
 
 7 - INSTITUTO DE CIÊNCIAS BIOLÓGICAS - ICB
 
@@ -105,7 +131,10 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO BITTENCOURT CAMILO</p></td>      <td rowspan="1" colspan="1"><p>8,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JORGE LUIZ MEDEIROS JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>8,00</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | GUSTAVO BITTENCOURT CAMILO | 8,80 |
+| 2º | JORGE LUIZ MEDEIROS JUNIOR | 8,00 |
 
 7.2 - DEPARTAMENTO DE BIOLOGIA
 
@@ -113,7 +142,10 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JULLIANE DUTRA MEDEIROS</p></td>      <td rowspan="1" colspan="1"><p>7,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>MARCUS VINICIUS XAVIER SENRA</p></td>      <td rowspan="1" colspan="1"><p>7,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | JULLIANE DUTRA MEDEIROS | 7,96 |
+| 2º | MARCUS VINICIUS XAVIER SENRA | 7,69 |
 
 8 - INSTITUTO DE CIÊNCIAS EXATAS - ICE
 
@@ -123,7 +155,12 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JOVENTINO DE OLIVEIRA CAMPOS</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUIS FERNANDO LOZANO GUERRERO</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>ACIR MORENO SOARES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>FILIPE FERNANDES DE PAULA</p></td>      <td rowspan="1" colspan="1"><p>7,35</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | JOVENTINO DE OLIVEIRA CAMPOS | 8,64 |
+| 2º | LUIS FERNANDO LOZANO GUERRERO | 7,59 |
+| 3º | ACIR MORENO SOARES JUNIOR | 7,40 |
+| 4º | FILIPE FERNANDES DE PAULA | 7,35 |
 
 9 - INSTITUTO DE CIÊNCIAS HUMANAS - ICH
 
@@ -133,7 +170,10 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>REINALDO ONOFRE DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>HELENA RIZZATTI FONSECA</p></td>      <td rowspan="1" colspan="1"><p>8,21</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | REINALDO ONOFRE DOS SANTOS | 8,49 |
+| 2º | HELENA RIZZATTI FONSECA | 8,21 |
 
 10 - FACULDADE DE MEDICINA
 
@@ -143,13 +183,20 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>HENRIQUE SALLES BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>7,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>OLÍMPIO MÁRCIO ANDRADE SOARES</p></td>      <td rowspan="1" colspan="1"><p>7,08</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | HENRIQUE SALLES BARBOSA | 7,30 |
+| 2º | OLÍMPIO MÁRCIO ANDRADE SOARES | 7,08 |
 
 10.1.2 - Concurso 70 - Processo nº 23071.939659/2021-65 (01 vaga)
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JOÃO PAULO GONÇALVES DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ADRIANO FERNANDO MENDES JUNIOR</p></td>      <td rowspan="1" colspan="1"><p>7,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>WRGELLES GODINHO BORDONE PIRES</p></td>      <td rowspan="1" colspan="1"><p>6,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | JOÃO PAULO GONÇALVES DOS SANTOS | 7,59 |
+| 2º | ADRIANO FERNANDO MENDES JUNIOR | 7,52 |
+| 3º | WRGELLES GODINHO BORDONE PIRES | 6,69 |
 
 10.2 - DEPARTAMENTO DE CLÍNICA MÉDICA
 
@@ -157,19 +204,25 @@ Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>GUSTAVO GUIMARÃES MOREIRA BALBI</p></td>      <td rowspan="1" colspan="1"><p>8,58</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | GUSTAVO GUIMARÃES MOREIRA BALBI | 8,58 |
 
 10.2.2 - Concurso 47 - Processo nº 23071.940148/2021-54 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>FABIANA OLIVEIRA BASTOS BONATO</p></td>      <td rowspan="1" colspan="1"><p>8,11</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | FABIANA OLIVEIRA BASTOS BONATO | 8,11 |
 
 10.2.3 - Concurso 48 - Processo nº 23071.940073/2021-42 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA CRISTINA CARDOSO DE MENDONÇA</p></td>      <td rowspan="1" colspan="1"><p>7,10</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MARIA CRISTINA CARDOSO DE MENDONÇA | 7,10 |
 
 10.3 - DEPARTAMENTO DE MEDICINA VETERINÁRIA
 
@@ -177,31 +230,45 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LEONARDO DEMIER CARDOSO</p></td>      <td rowspan="1" colspan="1"><p>7,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CRISTIELLE NUNES SOUTO</p></td>      <td rowspan="1" colspan="1"><p>6,84</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LEONARDO DEMIER CARDOSO | 7,64 |
+| 2º | CRISTIELLE NUNES SOUTO | 6,84 |
 
 10.3.2 - Concurso 50 - Processo nº 23071.942686/2021-10 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>KARINA YUKIE HIRATA</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>TALITA MARIANA MORATA RAPOSO FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | KARINA YUKIE HIRATA | 8,10 |
+| 2º | TALITA MARIANA MORATA RAPOSO FERREIRA | 7,87 |
 
 10.3.3 - Concurso 51 - Processo nº 23071.942689/2021-26 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAMPO AMOR VIEIRA DA CUNHA NETO</p></td>      <td rowspan="1" colspan="1"><p>7,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FERNANDA DE CASTRO STIEVANI</p></td>      <td rowspan="1" colspan="1"><p>7,11</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CAMPO AMOR VIEIRA DA CUNHA NETO | 7,33 |
+| 2º | FERNANDA DE CASTRO STIEVANI | 7,11 |
 
 10.3.4 - Concurso 52 - Processo nº 23071.942690/2021-96 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>TALITA PILAR RESENDE</p></td>      <td rowspan="1" colspan="1"><p>7,74</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | TALITA PILAR RESENDE | 7,74 |
 
 10.3.5 - Concurso 53 - Processo nº 23071.942691/2021-69 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CAIO JOSÉ XAVIER ABIMUSSI</p></td>      <td rowspan="1" colspan="1"><p>7,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>JOANA ZAFALON FERREIRA</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CAIO JOSÉ XAVIER ABIMUSSI | 7,65 |
+| 2º | JOANA ZAFALON FERREIRA | 7,40 |
 
 B - CAMPUS GOVERNADOR VALADARES
 
@@ -213,7 +280,9 @@ B - CAMPUS GOVERNADOR VALADARES
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MICHELLE CRISTINA SALES ALMEIDA BARBOSA</p></td>      <td rowspan="1" colspan="1"><p>8,18</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MICHELLE CRISTINA SALES ALMEIDA BARBOSA | 8,18 |
 
 2.1 - DEPARTAMENTO DE EDUCAÇÃO FÍSICA
 
@@ -221,19 +290,28 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RUBIAN DIEGO ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>8,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>IGOR MACIEL DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>7,79</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RUBIAN DIEGO ANDRADE | 8,08 |
+| 2º | IGOR MACIEL DA SILVA | 7,79 |
 
 2.1.2 - Concurso 58 - Processo nº 23071.939347/2021-50 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS SAVASSI FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>9,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS LEONARDO</p></td>      <td rowspan="1" colspan="1"><p>8,68</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LUCAS SAVASSI FIGUEIREDO | 9,12 |
+| 2º | LUCAS LEONARDO | 8,68 |
 
 2.1.3 - Concurso 67 - Processo nº 23071.942216/2021-90 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SIMARA REGINA DE OLIVEIRA RIBEIRO</p></td>      <td rowspan="1" colspan="1"><p>9,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELLA ANDREETA FIGUEIREDO</p></td>      <td rowspan="1" colspan="1"><p>7,81</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | SIMARA REGINA DE OLIVEIRA RIBEIRO | 9,09 |
+| 2º | GABRIELLA ANDREETA FIGUEIREDO | 7,81 |
 
 3.1 - DEPARTAMENTO DE FARMÁCIA
 
@@ -241,7 +319,10 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>SABRINA CERQUEIRA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>8,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>LAURO CÉSAR DA SILVA MADURO</p></td>      <td rowspan="1" colspan="1"><p>7,81</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | SABRINA CERQUEIRA SANTOS | 8,61 |
+| 2º | LAURO CÉSAR DA SILVA MADURO | 7,81 |
 
 4.1 - DEPARTAMENTO DE MEDICINA
 
@@ -249,25 +330,36 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUIZA TOLEDO SOARES</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LUIZA TOLEDO SOARES | 8,30 |
 
 4.1.2 - Concurso 62 - Processo nº 23071.941470/2021-56 (01 vaga)
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>NATHANAEL MACHADO COELHO NETO</p></td>      <td rowspan="1" colspan="1"><p>8,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>BRUNA LUISA MARTINS FERNANDES NOMINATO</p></td>      <td rowspan="1" colspan="1"><p>7,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>MARIELLE MUNIZ MONTEIRO</p></td>      <td rowspan="1" colspan="1"><p>7,46</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | NATHANAEL MACHADO COELHO NETO | 8,93 |
+| 2º | BRUNA LUISA MARTINS FERNANDES NOMINATO | 7,80 |
+| 3º | MARIELLE MUNIZ MONTEIRO | 7,46 |
 
 4.1.3 - Concurso 63 - Processo nº 23071.940833/2021-86 (01 vaga)
 
 Classe A, Professor Auxiliar, Nível 1 - Regime de Trabalho: 20 horas semanais.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RÔMULO GONÇALVES DE OLIVEIRA JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>6,21</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | RÔMULO GONÇALVES DE OLIVEIRA JÚNIOR | 6,21 |
 
 4.1.4 - Concurso 64 - Processo nº 23071.940856/2021-47 (01 vaga)
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>KARINE BEATRIZ COSTA</p></td>      <td rowspan="1" colspan="1"><p>8,70</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>NEWTON DA SILVA PEREIRA JÚNIOR</p></td>      <td rowspan="1" colspan="1"><p>7,55</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | KARINE BEATRIZ COSTA | 8,70 |
+| 2º | NEWTON DA SILVA PEREIRA JÚNIOR | 7,55 |
 
 5.1 - DEPARTAMENTO DE ODONTOLOGIA
 
@@ -277,11 +369,15 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 a) Relação de Candidatos: Ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LARISSA DE OLIVEIRA REIS</p></td>      <td rowspan="1" colspan="1"><p>8,86</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LARISSA DE OLIVEIRA REIS | 8,86 |
 
 b) Relação de Candidatos: Pessoa com deficiência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LARISSA DE OLIVEIRA REIS</p></td>      <td rowspan="1" colspan="1"><p>8,86</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LARISSA DE OLIVEIRA REIS | 8,86 |
 
 5.1.2 - Concurso 66 - Processo nº 23071.942247/2021-29 (01 vaga)
 
@@ -289,11 +385,17 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 a) Relação de Candidatos: Ampla concorrência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA ELIZA DA CONSOLAÇÃO SOARES</p></td>      <td rowspan="1" colspan="1"><p>9,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>CAMILA FARIA CARRADA</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>GABRIELA CALDEIRA ANDRADE AMERICANO</p></td>      <td rowspan="1" colspan="1"><p>7,40</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MARIA ELIZA DA CONSOLAÇÃO SOARES | 9,30 |
+| 2º | CAMILA FARIA CARRADA | 8,50 |
+| 3º | GABRIELA CALDEIRA ANDRADE AMERICANO | 7,40 |
 
 b) Relação de Candidatos: Pessoa com deficiência
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA ELIZA DA CONSOLAÇÃO SOARES</p></td>      <td rowspan="1" colspan="1"><p>9,30</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MARIA ELIZA DA CONSOLAÇÃO SOARES | 9,30 |
 
 2 - INSTITUTO DE CIÊNCIAS SOCIAIS APLICADAS - ICSA
 
@@ -303,7 +405,9 @@ b) Relação de Candidatos: Pessoa com deficiência
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARCOS LUIZ LINS FILHO</p></td>      <td rowspan="1" colspan="1"><p>8,99</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | MARCOS LUIZ LINS FILHO | 8,99 |
 
 2.2 - DEPARTAMENTO DE DIREITO
 
@@ -311,7 +415,9 @@ Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais,
 
 Classe A, Professor Adjunto A, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LUCAS COSTA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>8,29</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | LUCAS COSTA DE OLIVEIRA | 8,29 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

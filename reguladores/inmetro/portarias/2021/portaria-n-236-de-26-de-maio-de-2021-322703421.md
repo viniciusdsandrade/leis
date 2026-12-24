@@ -31,19 +31,36 @@ Considerando o que consta no processo SEI nº 0052600.003308/2021-84, resolve:
 
 Mestrado Profissional em Metrologia e Qualidade
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fabiane Governatori Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio a Julho/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelle Figueiredo de Souza</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio a Julho/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodrigo de Oliveira Garcia Soares</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio a Julho/2021</p></td>     </tr>    </tbody>   </table>
+| Nome | Nível da Bolsa | Período de Renovação da Bolsa |
+| --- | --- | --- |
+| Fabiane Governatori Silva | DCT-7A 100% | Maio a Julho/2021 |
+| Marcelle Figueiredo de Souza | DCT-7A 100% | Maio a Julho/2021 |
+| Rodrigo de Oliveira Garcia Soares | DCT-7A 100% | Maio a Julho/2021 |
 
 Mestrado Acadêmico em Biotecnologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Thaís Suelen Mello Lima</p></td>      <td rowspan="1" colspan="1"><p>DCT-7A 100%</p></td>      <td rowspan="1" colspan="1"><p>Abril a Maio/2021</p></td>     </tr>    </tbody>   </table>
+| Nome | Nível da Bolsa | Período de Renovação da Bolsa |
+| --- | --- | --- |
+| Thaís Suelen Mello Lima | DCT-7A 100% | Abril a Maio/2021 |
 
 Doutorado Acadêmico em Biotecnologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alessandra Sbano da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Karen Cristine Costa Machado</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luths Raquel de Oliveira Geaquinto</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pâmella de Assunção Oliveira</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paula Cristina Dias da Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tamara Silva</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>    </tbody>   </table>
+| Nome | Nível da Bolsa | Período de Renovação da Bolsa |
+| --- | --- | --- |
+| Alessandra Sbano da Silva | DCT-5B 100% | Maio/2021 a Abril/2022 |
+| Karen Cristine Costa Machado | DCT-5B 100% | Maio/2021 a Abril/2022 |
+| Luths Raquel de Oliveira Geaquinto | DCT-5B 100% | Maio/2021 a Abril/2022 |
+| Pâmella de Assunção Oliveira | DCT-5B 100% | Maio/2021 a Abril/2022 |
+| Paula Cristina Dias da Silva | DCT-5B 100% | Maio/2021 a Abril/2022 |
+| Tamara Silva | DCT-5B 100% | Maio/2021 a Abril/2022 |
 
 Doutorado Acadêmico em Metrologia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Período de Renovação da Bolsa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>André Luiz Martins de Souza</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Olívia Woyames Pinto</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ruan Carvalho Mayworm</p></td>      <td rowspan="1" colspan="1"><p>DCT-5B 100%</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021 a Abril/2022</p></td>     </tr>    </tbody>   </table>
+| Nome | Nível da Bolsa | Período de Renovação da Bolsa |
+| --- | --- | --- |
+| André Luiz Martins de Souza | DCT-5B 100% | Maio/2021 a Abril/2022 |
+| Olívia Woyames Pinto | DCT-5B 100% | Maio/2021 a Abril/2022 |
+| Ruan Carvalho Mayworm | DCT-5B 100% | Maio/2021 a Abril/2022 |
 
 **Art. 2º** O período de vigência das bolsas será de até 12 (doze) meses, condicionado à disponibilidade orçamentária e financeira, para cumprimento do cronograma de atividades dos cursos.
 

@@ -27,14 +27,22 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 **1. EscolaPolitécnica de Minas Gerais – POLIMIG**
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA             </p><p></p>               </td>    <td>     <p>      CNPJ             </p><p></p>               </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO             </p><p></p>               </td>   </tr><tr><td>     <p>      CSM Tecnologia da Informação Ltda.     </p>    </td>    <td>     <p>      10.264.103/0001-12     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:  POL0882014, nome: Aquarius Frente de Loja, versão: 1.0.0.2, código     </p>     <p>      MD-5: 08F50B0DCBE76BF4EC03EB238BA4B461  *Aquarius_FrenteLoja     </p>    </td>   </tr><tr><td>     <p>      Audisoft Sistemas Ltda.     </p>    </td>    <td>     <p>      03.406.528/0001-53     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:  POL0872014, nome: STAFF500, versão: 1.0c, código     </p>     <p>      MD-5: ED0CBE162996B729E1AB45951CE8F2CB *CAIXA     </p>    </td>   </tr><tr><td>     <p>      VGM Comercio e Consultoria em Sistemas LTDA     </p>    </td>    <td>     <p>      00.215.264/0001-62     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:  POL0782014, nome: Check Consys, versão: 1.5.0.10, código     </p>     <p>      MD-5: e69e534e0a3e9cc84c68c89e046c72aa *CHECK     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CSM Tecnologia da Informação Ltda. | 10.264.103/0001-12 | Laudo de Análise Funcional de PAF-ECF número: POL0882014, nome: Aquarius Frente de Loja, versão: 1.0.0.2, código<br>MD-5: 08F50B0DCBE76BF4EC03EB238BA4B461 \*Aquarius\_FrenteLoja |
+| Audisoft Sistemas Ltda. | 03.406.528/0001-53 | Laudo de Análise Funcional de PAF-ECF número: POL0872014, nome: STAFF500, versão: 1.0c, código<br>MD-5: ED0CBE162996B729E1AB45951CE8F2CB \*CAIXA |
+| VGM Comercio e Consultoria em Sistemas LTDA | 00.215.264/0001-62 | Laudo de Análise Funcional de PAF-ECF número: POL0782014, nome: Check Consys, versão: 1.5.0.10, código<br>MD-5: e69e534e0a3e9cc84c68c89e046c72aa \*CHECK |
 
 2\. **Universidade do Sul de Santa Catarina - UNS**
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA             </p><p></p>               </td>    <td>     <p>      CNPJ             </p><p></p>               </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO             </p><p></p>               </td>   </tr><tr><td>     <p>             SEO SISTEMAS LTDA       </p><p></p>               </td>    <td>     <p>             05.248.409/0001-45       </p><p></p>               </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:      <strong>       UNS      </strong>      0162014,  nome:SEOCORPPAF, versão:1.3,                          código  MD-5:3fc5c678c70e7aad6a1e6ceb42567ab1                                     SEOCorpPAF     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SEO SISTEMAS LTDA | 05.248.409/0001-45 | Laudo de Análise Funcional de PAF-ECF número: **UNS** 0162014, nome:SEOCORPPAF, versão:1.3, código MD-5:3fc5c678c70e7aad6a1e6ceb42567ab1 SEOCorpPAF |
 
 3\. **PontifíciaUniversidade Católica do Rio Grande do Sul – PUCRS**
 
-<table><tr><td>     <p>      EMPRESA DESENVELVEDORA             </p><p></p>               </td>    <td>     <p>      CNPJ             </p><p></p>               </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO             </p><p></p>               </td>   </tr><tr><td>     <p>      Gd Informática Ltda     </p>    </td>    <td>     <p>      02.301.388/0001-96     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número:      <strong>       PRS007      </strong>      2014,  nome: PAF GD, versão: 3.6,                          código  MD-5:     </p>     <p>      094f2bf8ff14d4150bd386cff020c34c     </p>    </td>   </tr></table>
+| EMPRESA DESENVELVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Gd Informática Ltda | 02.301.388/0001-96 | Laudo de Análise Funcional de PAF-ECF número: **PRS007** 2014, nome: PAF GD, versão: 3.6, código MD-5:<br>094f2bf8ff14d4150bd386cff020c34c |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -27,11 +27,17 @@ O MINISTRO DE ESTADO DO ESPORTE, no uso das atribuições que lhe confere o art.
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>Nome do Atleta</p></td>      <td rowspan="1" colspan="1"><p>Modalidade Olímpica</p></td>      <td rowspan="1" colspan="1"><p>Prova/Classe/Peso</p></td>      <td rowspan="1" colspan="1"><p>Valor mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>***.***.930-34</p></td>      <td rowspan="1" colspan="1"><p>EDSON ISAIAS FREITAS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>Canoagem Velocidade</p></td>      <td rowspan="1" colspan="1"><p>K2 500m</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>***.***.129-71</p></td>      <td rowspan="1" colspan="1"><p>VAGNER JUNIOR SOUTA</p></td>      <td rowspan="1" colspan="1"><p>Canoagem Velocidade</p></td>      <td rowspan="1" colspan="1"><p>K2 500m</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.000,00</p></td>     </tr>    </tbody>   </table>
+| Nº | CPF | Nome do Atleta | Modalidade Olímpica | Prova/Classe/Peso | Valor mensal |
+| --- | --- | --- | --- | --- | --- |
+| 1 | \*\*\*.\*\*\*.930-34 | EDSON ISAIAS FREITAS DA SILVA | Canoagem Velocidade | K2 500m | R$ 8.000,00 |
+| 2 | \*\*\*.\*\*\*.129-71 | VAGNER JUNIOR SOUTA | Canoagem Velocidade | K2 500m | R$ 8.000,00 |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>Nome do Atleta</p></td>      <td rowspan="1" colspan="1"><p>Modalidade Olímpica</p></td>      <td rowspan="1" colspan="1"><p>Prova/Classe/Peso</p></td>      <td rowspan="1" colspan="1"><p>Valor mensal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>***.***.930-34</p></td>      <td rowspan="1" colspan="1"><p>EDSON ISAIAS FREITAS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>Canoagem Velocidade</p></td>      <td rowspan="1" colspan="1"><p>K2 500m</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>***.***.129-71</p></td>      <td rowspan="1" colspan="1"><p>VAGNER JUNIOR SOUTA</p></td>      <td rowspan="1" colspan="1"><p>Canoagem Velocidade</p></td>      <td rowspan="1" colspan="1"><p>K2 500m</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.000,00</p></td>     </tr>    </tbody>   </table>
+| Nº | CPF | Nome do Atleta | Modalidade Olímpica | Prova/Classe/Peso | Valor mensal |
+| --- | --- | --- | --- | --- | --- |
+| 1 | \*\*\*.\*\*\*.930-34 | EDSON ISAIAS FREITAS DA SILVA | Canoagem Velocidade | K2 500m | R$ 5.000,00 |
+| 2 | \*\*\*.\*\*\*.129-71 | VAGNER JUNIOR SOUTA | Canoagem Velocidade | K2 500m | R$ 5.000,00 |
 
 **Art. 3º.** Esta Portaria entra em vigor na data de sua publicação.
 

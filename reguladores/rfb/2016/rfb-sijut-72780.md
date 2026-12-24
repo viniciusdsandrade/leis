@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72780/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72780/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72780"
-sha256_texto: "cf9589f27f7f26cab775b240ebb7f0ee6857f58654ed4c19c4b249f0aee5404a"
+sha256_texto: "d0eff63d30f0e7ff8a11134090c0f8d30a544718add1ba34fa4183f8b3b5e7c0"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 34, de 4 de abril de 2016
@@ -29,7 +29,11 @@ Art. 1~~º~~ O artigo 2~~º~~ do Ato Declaratório Executivo DRF/CXL n~~º~~ 61,
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Graspa</p>  		</td>  		<td>  			<p>Chesini</p>  		</td>  		<td>  			<p>2208.20.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Graspa</p>  		</td>  		<td>  			<p>Chesini</p>  		</td>  		<td>  			<p>2208.20.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>700  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Graspa</p>  		</td>  		<td>  			<p>Chesini</p>  		</td>  		<td>  			<p>2208.20.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>250  			ml</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Classificação Fiscal | Tipo do Recipiente | Capacidade do Recipiente |
+| --- | --- | --- | --- | --- |
+| Graspa | Chesini | 2208.20.00 | não retornável | 750 ml |
+| Graspa | Chesini | 2208.20.00 | não retornável | 700 ml |
+| Graspa | Chesini | 2208.20.00 | não retornável | 250 ml |
 
 “
 

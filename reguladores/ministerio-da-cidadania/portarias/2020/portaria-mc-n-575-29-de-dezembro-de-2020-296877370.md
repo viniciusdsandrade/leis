@@ -29,6 +29,9 @@ ONYX DORNELLES LORENZONI
 
 META GLOBAL - 2º CICLO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Período</p></td>      <td rowspan="1" colspan="1"><p>Autorizado (Lei + Créditos)</p></td>      <td rowspan="1" colspan="1"><p>Empenhado</p></td>      <td rowspan="1" colspan="1"><p>Meta de Execução</p></td>      <td rowspan="1" colspan="1"><p>% Executado</p></td>      <td rowspan="1" colspan="1"><p>Cumprimento da Meta Institucional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2019 - jan a dez</p></td>      <td rowspan="1" colspan="1"><p>R$ 98.016.539.216</p></td>      <td rowspan="1" colspan="1"><p>R$ 97.717.194.117</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2020 - jan a nov</p></td>      <td rowspan="1" colspan="1"><p>R$ 420.585.726.653</p></td>      <td rowspan="1" colspan="1"><p>R$ 406.983.583.503</p></td>      <td rowspan="1" colspan="1"><p>*92%</p></td>      <td rowspan="1" colspan="1"><p>97%</p></td>      <td rowspan="1" colspan="1"><p>100%</p></td>     </tr>    </tbody>   </table>
+| Período | Autorizado (Lei + Créditos) | Empenhado | Meta de Execução | % Executado | Cumprimento da Meta Institucional |
+| --- | --- | --- | --- | --- | --- |
+| 2019 - jan a dez | R$ 98.016.539.216 | R$ 97.717.194.117 | 100% | 100% | 100% |
+| 2020 - jan a nov | R$ 420.585.726.653 | R$ 406.983.583.503 | \*92% | 97% | 100% |
 
 \*Metodologia: o cálculo da meta de 92% para o período de janeiro a novembro de 2020 decorre da proporção de 8% (8%\*11) ao mês, considerando finalizar o exercício com 100% do valor autorizado empenhado.

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57832/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57832/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57832"
-sha256_texto: "2edec58dd0b12120a8be9c1a33b0a04e745ef0aa81f745a46450bd4dc2d9e4bb"
+sha256_texto: "a91efdc4863849a9209b74e8fe350b259f51ee84023f51da9ae5bc7fac04838a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 238, de 31 de outubro de 2014
@@ -25,6 +25,9 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 7440 (sete mil, quatrocentos e quarenta) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa BACARDI - MARTINI INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 59.104.737/0009-54, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04105/004, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Características  			do Produto</p>  		</td>  		<td>  			<p>Quantidade  			de Unidades</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEWAR´S  			SPECIAL RESERVE SCOTCH WHISKY</p>  		</td>  		<td>  			<p>Caixas  			de 6 garrafas de 1000 ml, 40 GL, idade até 12 anos</p>  		</td>  		<td>  			<p>2.400</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WILLIAM  			LAWSON’S</p>  		</td>  		<td>  			<p>Caixas  			de 12 garrafas de 1000 ml, 40 GL, idade até 4 anos</p>  		</td>  		<td>  			<p>5.040</p>  		</td>  	</tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidades |
+| --- | --- | --- |
+| DEWAR´S SPECIAL RESERVE SCOTCH WHISKY | Caixas de 6 garrafas de 1000 ml, 40 GL, idade até 12 anos | 2.400 |
+| WILLIAM LAWSON’S | Caixas de 12 garrafas de 1000 ml, 40 GL, idade até 4 anos | 5.040 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

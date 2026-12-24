@@ -23,7 +23,10 @@ O PRESIDENTE do Conselho Nacional de Desenvolvimento Científico e Tecnológico,
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para a equipe estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Christopher Rae Hemingson</p></td>      <td rowspan="1" colspan="1"><p>Americano</p></td>      <td rowspan="1" colspan="1"><p>The University of Texas at Austin</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jordan Marie Casey</p></td>      <td rowspan="1" colspan="1"><p>Americano</p></td>      <td rowspan="1" colspan="1"><p>The University of Texas at Austin</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Christopher Rae Hemingson | Americano | The University of Texas at Austin |
+| Jordan Marie Casey | Americano | The University of Texas at Austin |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), SISBIO nº 95036-1, a coleta de dados científicos está registrada no Sistema Nacional de Gestão do Patrimônio Genético e do Conhecimento Tradicional Associado (SISGEN) com o Cadastro nº ADD7341 e possui autorização do Comitê de Ética de Uso de Animais CEUA nº 3346220724 para as seguintes localidades: Natal, RN e Fernando de Noronha, PE.
 

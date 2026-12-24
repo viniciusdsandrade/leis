@@ -23,11 +23,16 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE RONDÔNIA 
 
 **Art. 1º** Fica homologada a atualização da estrutura organizacional da Reitoria do Instituto Federal de Educação, Ciência e Tecnologia de Rondônia (IFRO), conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição/Unidade</p></td>      <td rowspan="1" colspan="1"><p>Setor - Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Código/Função Atual</p></td>      <td rowspan="1" colspan="1"><p>Código/Função Atualizado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IFRO/Reitoria</p></td>      <td rowspan="1" colspan="1"><p>Coordenação de Ações Inclusivas (CAIN)</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Procuradoria Federal junto ao IFRO (PFIFRO)</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>      <td rowspan="1" colspan="1"><p>FG-2</p></td>     </tr>    </tbody>   </table>
+| Instituição/Unidade | Setor - Estrutura Organizacional | Código/Função Atual | Código/Função Atualizado |
+| --- | --- | --- | --- |
+| IFRO/Reitoria | Coordenação de Ações Inclusivas (CAIN) | FG-2 | - |
+|  | Procuradoria Federal junto ao IFRO (PFIFRO) | FG-1 | FG-2 |
 
 **Art. 2º** Fica homologada a criação do setor OUVIDORIA na estrutura organizacional da Reitoria do Instituto Federal de Educação, Ciência e Tecnologia de Rondônia (IFRO), conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Instituição/Unidade</p></td>      <td rowspan="1" colspan="1"><p>Setor - Estrutura Organizacional</p></td>      <td rowspan="1" colspan="1"><p>Código/Função</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IFRO/Reitoria</p></td>      <td rowspan="1" colspan="1"><p>Ouvidoria (OUV)</p></td>      <td rowspan="1" colspan="1"><p>FG-1</p></td>     </tr>    </tbody>   </table>
+| Instituição/Unidade | Setor - Estrutura Organizacional | Código/Função |
+| --- | --- | --- |
+| IFRO/Reitoria | Ouvidoria (OUV) | FG-1 |
 
 **Art. 3º** Esta Portaria entra em vigor em 1/2/2024.
 

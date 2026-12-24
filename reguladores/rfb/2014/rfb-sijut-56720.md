@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56720/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56720/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56720"
-sha256_texto: "5f1c72bd6b583cf5b8b386d4efa6bd05e667d73e6ed47e2d2cb83a1fe84e495c"
+sha256_texto: "44616fdea376d142a75ca3c5f9b0e04d4d52473a5587106b4be0f0a28857e44b"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 158, de 30 de setembro de 2014
@@ -27,7 +27,13 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 1.482 (mil quatrocentos e oitenta e dois) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Ferreira Malaguias Ltda, localizado em Rua Padre Ferrer, 53 – 3884-908 – Ovar – Portugal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Seco Fino</p>  		</td>  		<td>  			<p>Regional  			Alentejano Reserva Cliente</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>13%</p>  		</td>  		<td>  			<p>150</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino</p>  		</td>  		<td>  			<p>Regional  			Alentejano – AS de Copo Reserva</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2011</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino</p>  		</td>  		<td>  			<p>Regional  			Tejo – Cad Natur Reserva</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2008</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>480</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino</p>  		</td>  		<td>  			<p>Alentejo  			– V Longa Doc Reserva</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2010</p>  		</td>  		<td>  			<p>14%</p>  		</td>  		<td>  			<p>360</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino</p>  		</td>  		<td>  			<p>Dão  			C. Frade Reserva</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2010</p>  		</td>  		<td>  			<p>13%</p>  		</td>  		<td>  			<p>252</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino | Regional Alentejano Reserva Cliente | 750 ml | 2013 | 13% | 150 |
+| Vinho Tinto Seco Fino | Regional Alentejano – AS de Copo Reserva | 750 ml | 2011 | 14% | 240 |
+| Vinho Tinto Seco Fino | Regional Tejo – Cad Natur Reserva | 750 ml | 2008 | 14% | 480 |
+| Vinho Tinto Seco Fino | Alentejo – V Longa Doc Reserva | 750 ml | 2010 | 14% | 360 |
+| Vinho Tinto Seco Fino | Dão C. Frade Reserva | 750 ml | 2010 | 13% | 252 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

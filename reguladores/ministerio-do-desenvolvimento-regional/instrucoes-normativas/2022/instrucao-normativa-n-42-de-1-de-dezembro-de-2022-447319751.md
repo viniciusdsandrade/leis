@@ -31,7 +31,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.1 Por Regiões Geográficas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>Habitação Popular*</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>Descontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>1.691.711</p></td>      <td rowspan="1" colspan="1"><p>115.400</p></td>      <td rowspan="1" colspan="1"><p>116.783</p></td>      <td rowspan="1" colspan="1"><p>798.064</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>11.008.553</p></td>      <td rowspan="1" colspan="1"><p>402.647</p></td>      <td rowspan="1" colspan="1"><p>299.456</p></td>      <td rowspan="1" colspan="1"><p>2.307.469</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>35.444.225</p></td>      <td rowspan="1" colspan="1"><p>95.000</p></td>      <td rowspan="1" colspan="1"><p>1.782.693</p></td>      <td rowspan="1" colspan="1"><p>3.284.555</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>10.313.394</p></td>      <td rowspan="1" colspan="1"><p>52.310</p></td>      <td rowspan="1" colspan="1"><p>999.084</p></td>      <td rowspan="1" colspan="1"><p>1.202.627</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>6.149.203</p></td>      <td rowspan="1" colspan="1"><p>56.256</p></td>      <td rowspan="1" colspan="1"><p>343.285</p></td>      <td rowspan="1" colspan="1"><p>907.285</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>64.607.086</p></td>      <td rowspan="1" colspan="1"><p>721.613</p></td>      <td rowspan="1" colspan="1"><p>3.541.301</p></td>      <td rowspan="1" colspan="1"><p>8.500.000</p></td>     </tr>    </tbody>   </table>
+| Região Geográfica | Habitação Popular\* | Pró-Moradia | Pró-Cotista | Descontos |
+| --- | --- | --- | --- | --- |
+| Norte | 1.691.711 | 115.400 | 116.783 | 798.064 |
+| Nordeste | 11.008.553 | 402.647 | 299.456 | 2.307.469 |
+| Sudeste | 35.444.225 | 95.000 | 1.782.693 | 3.284.555 |
+| Sul | 10.313.394 | 52.310 | 999.084 | 1.202.627 |
+| Centro-Oeste | 6.149.203 | 56.256 | 343.285 | 907.285 |
+| TOTAL | 64.607.086 | 721.613 | 3.541.301 | 8.500.000 |
 
 \*Exceto programa Pró-Moradia
 
@@ -41,7 +48,11 @@ Distribuição efetuada de acordo com a demanda projetada pelo Agente Operador d
 
 1.2 Por programas da área de Habitação Popular, exceto Pró-Moradia
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa</p></td>      <td rowspan="1" colspan="1"><p>Orçamento</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>44.400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>20.007.086</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>     </tr>    </tbody>   </table>
+| Programa | Orçamento |
+| --- | --- |
+| Apoio à Produção de Habitações | 44.400.000 |
+| Carta de Crédito Individual | 20.007.086 |
+| Carta de Crédito Associativo | 200.000 |
 
 " (NR)
 
@@ -53,7 +64,10 @@ Unidades Habitacionais - UH produzidas/Famílias Atendidas e Postos de Emprego g
 
 (quantidade)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Metas físicas (1)</p></td>      <td rowspan="1" colspan="1"><p>Apoio à Produção de Habitações</p></td>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>Total</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UH produzidas/Famílias Atendidas (2)</p></td>      <td rowspan="1" colspan="1"><p>274.954</p></td>      <td rowspan="1" colspan="1"><p>184.814</p></td>      <td rowspan="1" colspan="1"><p>3.196</p></td>      <td rowspan="1" colspan="1"><p>27.500</p></td>      <td rowspan="1" colspan="1"><p>21.493</p></td>      <td rowspan="1" colspan="1"><p>511.957</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Postos de emprego gerados</p></td>      <td rowspan="1" colspan="1"><p>1.025.640</p></td>      <td rowspan="1" colspan="1"><p>462.164</p></td>      <td rowspan="1" colspan="1"><p>4.620</p></td>      <td rowspan="1" colspan="1"><p>25.410</p></td>      <td rowspan="1" colspan="1"><p>81.804</p></td>      <td rowspan="1" colspan="1"><p>1.599.638</p></td>     </tr>    </tbody>   </table>
+| Metas físicas (1) | Apoio à Produção de Habitações | Carta de Crédito Individual | Carta de Crédito Associativo | Pró-Moradia | Pró-Cotista | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| UH produzidas/Famílias Atendidas (2) | 274.954 | 184.814 | 3.196 | 27.500 | 21.493 | 511.957 |
+| Postos de emprego gerados | 1.025.640 | 462.164 | 4.620 | 25.410 | 81.804 | 1.599.638 |
 
 Notas:
 
@@ -75,7 +89,14 @@ DISTRIBUIÇÃO DE RECURSOS POR REGIÃO
 
 PROGRAMA DE INFRAESTRUTURA DE TRANSPORTE E DA MOBILIDADE URBANA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO GEOGRÁFICA</p></td>      <td rowspan="1" colspan="1"><p>VALOR (R$ 1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORTE</p></td>      <td rowspan="1" colspan="1"><p>232.949</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NORDESTE</p></td>      <td rowspan="1" colspan="1"><p>294.931</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUDESTE</p></td>      <td rowspan="1" colspan="1"><p>654.672</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SUL</p></td>      <td rowspan="1" colspan="1"><p>530.599</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CENTRO-OESTE</p></td>      <td rowspan="1" colspan="1"><p>286.850</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BRASIL</p></td>      <td rowspan="1" colspan="1"><p>2.000.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO GEOGRÁFICA | VALOR (R$ 1.000,00) |
+| --- | --- |
+| NORTE | 232.949 |
+| NORDESTE | 294.931 |
+| SUDESTE | 654.672 |
+| SUL | 530.599 |
+| CENTRO-OESTE | 286.850 |
+| BRASIL | 2.000.000 |
 
 " (NR)
 
@@ -95,7 +116,11 @@ PLANO DE CONTRATAÇÕES E METAS FÍSICAS ÁREA DE INFRAESTRUTURA URBANA
 
 PROGRAMA DE DESENVOLVIMENTO URBANO - PRÓ-CIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa/Área de aplicação</p></td>      <td rowspan="1" colspan="1"><p>Metas físicas**</p></td>      <td rowspan="1" colspan="1"><p>Empregos Gerados</p></td>      <td rowspan="1" colspan="1"><p>Valores (Em R$1.000,00)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cidades - Setor Público</p></td>      <td rowspan="1" colspan="1"><p>1.740.480</p></td>      <td rowspan="1" colspan="1"><p>32.340</p></td>      <td rowspan="1" colspan="1"><p>1.050.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pró-Cidades - Setor Privado</p></td>      <td rowspan="1" colspan="1"><p>745.920</p></td>      <td rowspan="1" colspan="1"><p>13.860</p></td>      <td rowspan="1" colspan="1"><p>450.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL - Pró-Cidades</p></td>      <td rowspan="1" colspan="1"><p>2.486.400</p></td>      <td rowspan="1" colspan="1"><p>46.200</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>     </tr>    </tbody>   </table>
+| Programa/Área de aplicação | Metas físicas\*\* | Empregos Gerados | Valores (Em R$1.000,00) |
+| --- | --- | --- | --- |
+| Pró-Cidades - Setor Público | 1.740.480 | 32.340 | 1.050.000 |
+| Pró-Cidades - Setor Privado | 745.920 | 13.860 | 450.000 |
+| TOTAL - Pró-Cidades | 2.486.400 | 46.200 | 1.500.000 |
 
 \*\*Metas Físicas: Unidade de medida - Habitantes beneficiados
 

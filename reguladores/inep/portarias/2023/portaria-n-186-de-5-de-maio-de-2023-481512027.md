@@ -77,7 +77,17 @@ XI - ...........................................................................
 
 **Art. 9** O concedente, na ocasião do recebimento da proposta, fará a devida análise por meio do Transferegov.br, conforme o cronograma a seguir:". (NR)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>AÇÃO</p></td>      <td rowspan="1" colspan="1"><p>RESPONSÁVEL</p></td>      <td rowspan="1" colspan="1"><p>PRAZOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação do Programa no Transferegov.br</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 60 (sessenta) dias após a publicação da Lei n° 14.535, de 17 de Janeiro de 2023.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Envio da Proposta, Plano de Trabalho, Projeto de execução e Projeto Básico/Termo de Referência, se for o caso</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>De 8 de maio a 11 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª Análise</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 16 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª complementação</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Até 19 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª análise</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 24 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª complementação</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Até 31 de maio de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª análise</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 07 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª complementação</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Até 15 de junho de 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aprovação/Rejeição</p></td>      <td rowspan="1" colspan="1"><p>Concedente</p></td>      <td rowspan="1" colspan="1"><p>Até 22 de junho de 2023</p></td>     </tr>    </tbody>   </table>
+| AÇÃO | RESPONSÁVEL | PRAZOS |
+| --- | --- | --- |
+| Divulgação do Programa no Transferegov.br | Concedente | Até 60 (sessenta) dias após a publicação da Lei n° 14.535, de 17 de Janeiro de 2023. |
+| Envio da Proposta, Plano de Trabalho, Projeto de execução e Projeto Básico/Termo de Referência, se for o caso | Proponente | De 8 de maio a 11 de maio de 2023 |
+| 1ª Análise | Concedente | Até 16 de maio de 2023 |
+| 1ª complementação | Proponente | Até 19 de maio de 2023 |
+| 2ª análise | Concedente | Até 24 de maio de 2023 |
+| 2ª complementação | Proponente | Até 31 de maio de 2023 |
+| 3ª análise | Concedente | Até 07 de junho de 2023 |
+| 3ª complementação | Proponente | Até 15 de junho de 2023 |
+| Aprovação/Rejeição | Concedente | Até 22 de junho de 2023 |
 
 **Art. 2º** O cronograma disposto no art. 9º é exclusivo para atender à solicitação do Ofício nº 10, de 2023, da Secretaria de Educação do Estado de São Paulo, conforme Processo 23036.010630/2022-02.
 

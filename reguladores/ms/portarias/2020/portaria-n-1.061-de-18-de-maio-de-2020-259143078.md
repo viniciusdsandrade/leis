@@ -45,7 +45,68 @@ EDUARDO PAZUELLO
 
 LISTA NACIONAL DE NOTIFICAÇÃO COMPULSÓRIA DE DOENÇAS, AGRAVOS E EVENTOS DE SAÚDE PÚBLICA
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>DOENÇA OU AGRAVO (Ordem alfabética)</p></td><td><p>Periodicidade de notificação</p></td></tr><tr><td></td><td></td><td><p>Imediata (até 24 horas) para*</p></td><td><p></p><p>Semanal</p></td></tr><tr><td></td><td></td><td><p>MS</p></td><td><p>SES</p></td><td><p>SMS</p></td><td></td></tr><tr><td><p>1</p></td><td><p>a. Acidente de trabalho com exposição a material biológico</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td></td><td><p>b. Acidente de trabalho: grave, fatal e em crianças e adolescentes</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>2</p></td><td><p>Acidente por animal peçonhento</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>3</p></td><td><p>Acidente por animal potencialmente transmissor da raiva</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>4</p></td><td><p>Botulismo</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>5</p></td><td><p></p><p>Cólera</p></td><td><p>X</p><p></p></td><td><p>X</p><p></p></td><td><p>X</p><p></p></td><td><p></p><p></p></td></tr><tr><td><p>6</p></td><td><p></p><p>Coqueluche</p></td><td><p></p><p></p></td><td><p>X</p><p></p></td><td><p>X</p><p></p></td><td><p></p><p></p></td></tr><tr><td><p>7</p></td><td><p></p><p>a. Dengue - Casos</p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p>X</p><p></p></td></tr><tr><td></td><td><p></p><p>b. Dengue - Óbitos</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>8</p></td><td><p>Difteria</p></td><td><p></p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>9</p></td><td><p>a. Doença de Chagas Aguda</p><p></p></td><td><p></p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td></td><td><p>b. Doença de Chagas Crônica</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>10</p></td><td><p></p><p>Doença de Creutzfeldt-Jakob (DCJ)</p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p>X</p><p></p></td></tr><tr><td><p>11</p><p></p></td><td><p>a. Doença Invasiva por "Haemophilus Influenza"</p><p></p></td><td><p></p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td></td><td><p>b. Doença Meningocócica e outras meningites</p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>12</p></td><td><p>Doenças com suspeita de disseminação intencional:</p><p>a. Antraz pneumônico</p><p>b. Tularemia</p><p>c. Varíola</p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>13</p></td><td><p></p><p>Doenças febris hemorrágicas emergentes/reemergentes:</p><p>a. Arenavírus</p><p>b. Ebola</p><p>c. Marburg</p><p>d. Lassa</p><p>e. Febre purpúrica brasileira</p></td><td><p>X</p><p></p></td><td><p>X</p><p></p></td><td><p>X</p><p></p></td><td><p></p><p></p></td></tr><tr><td><p>14</p></td><td><p></p><p>a. Doença aguda pelo vírus Zika</p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p></p><p>X</p></td></tr><tr><td></td><td><p>b. Doença aguda pelo vírus Zika em gestante</p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td></td><td><p>c. Óbito com suspeita de doença pelo vírus Zika</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>15</p></td><td><p>Esquistossomose</p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p>X</p><p></p></td></tr><tr><td><p>16</p></td><td><p>Evento de Saúde Pública (ESP) que se constitua ameaça à saúde pública (ver definição no art. 2º desta portaria)</p></td><td><p>X</p><p></p></td><td><p>X</p><p></p></td><td><p>X</p><p></p></td><td><p></p><p></p></td></tr><tr><td><p>17</p></td><td><p>Eventos adversos graves ou óbitos pós vacinação</p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>18</p></td><td><p>Febre Amarela</p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>19</p></td><td><p></p><p>a. Febre de Chikungunya</p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p></p><p></p></td><td><p></p><p>X</p></td></tr><tr><td></td><td><p>b. Febre de Chikungunya em áreas sem transmissão</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td></td><td><p>c. Óbito com suspeita de Febre de Chikungunya</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>20</p></td><td><p>Febre do Nilo Ocidental e outras arboviroses de importância em saúde pública</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>21</p></td><td><p>Febre Maculosa e outras Riquetisioses</p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>22</p></td><td><p>Febre Tifoide</p><p></p></td><td><p></p><p></p></td><td><p></p><p>X</p></td><td><p></p><p>X</p></td><td><p></p><p></p></td></tr><tr><td><p>23</p></td><td><p>Hanseníase</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>24</p></td><td><p>Hantavirose</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>25</p></td><td><p>Hepatites virais</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>26</p></td><td><p>HIV/AIDS - Infecção pelo Vírus da Imunodeficiência Humana ou Síndrome da Imunodeficiência Adquirida</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>27</p></td><td><p>Infecção pelo HIV em gestante, parturiente ou puérpera e Criança exposta ao risco de transmissão vertical do HIV</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>28</p></td><td><p>Infecção pelo Vírus da Imunodeficiência Humana (HIV)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>29</p></td><td><p>Influenza humana produzida por novo subtipo viral</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>30</p></td><td><p>Intoxicação Exógena (por substâncias químicas, incluindo agrotóxicos, gases tóxicos e metais pesados)</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>31</p></td><td><p>Leishmaniose Tegumentar Americana</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>32</p></td><td><p>Leishmaniose Visceral</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>33</p></td><td><p>Leptospirose</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>34</p></td><td><p>a. Malária na região amazônica</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td></td><td><p>b. Malária na região extra-Amazônica</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>35</p></td><td><p>Óbito:</p><p>a. Infantil</p><p>b. Materno</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>36</p></td><td><p>Poliomielite por poliovirus selvagem</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>37</p></td><td><p>Peste</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>38</p></td><td><p>Raiva humana</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>39</p></td><td><p>Síndrome da Rubéola Congênita</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>40</p></td><td><p>Doenças Exantemáticas:</p><p>a. Sarampo</p><p>b. Rubéola</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>41</p></td><td><p>Sífilis:</p><p>a. Adquirida</p><p>b. Congênita</p><p>c. Em gestante</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>42</p></td><td><p>Síndrome da Paralisia Flácida Aguda</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>43</p></td><td><p>Síndrome Respiratória Aguda Grave associada a Coronavírus</p><p>a. SARS-CoV</p><p>b. MERS- CoV</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>44</p></td><td><p>Tétano:</p><p>a. Acidental</p><p>b. Neonatal</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>45</p></td><td><p>Toxoplasmose gestacional e congênita</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>46</p></td><td><p>Tuberculose</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td><p>47</p></td><td><p>Varicela - caso grave internado ou óbito</p></td><td><p></p></td><td><p>X</p></td><td><p>X</p></td><td><p></p></td></tr><tr><td><p>48</p></td><td><p>a. Violência doméstica e/ou outras violências</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>X</p></td></tr><tr><td></td><td><p>b. Violência sexual e tentativa de suicídio</p></td><td><p></p></td><td><p></p></td><td><p>X</p></td><td><p></p></td></tr></table>
+| Nº | DOENÇA OU AGRAVO (Ordem alfabética) | Periodicidade de notificação |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Imediata (até 24 horas) para\* | Semanal |  |  |
+|  |  | MS | SES | SMS |  |
+| 1 | a. Acidente de trabalho com exposição a material biológico |  |  |  | X |
+|  | b. Acidente de trabalho: grave, fatal e em crianças e adolescentes |  |  | X |  |
+| 2 | Acidente por animal peçonhento |  |  | X |  |
+| 3 | Acidente por animal potencialmente transmissor da raiva |  |  | X |  |
+| 4 | Botulismo | X | X | X |  |
+| 5 | Cólera | X | X | X |  |
+| 6 | Coqueluche |  | X | X |  |
+| 7 | a. Dengue - Casos |  |  |  | X |
+|  | b. Dengue - Óbitos | X | X | X |  |
+| 8 | Difteria |  | X | X |  |
+| 9 | a. Doença de Chagas Aguda |  | X | X |  |
+|  | b. Doença de Chagas Crônica |  |  |  | X |
+| 10 | Doença de Creutzfeldt-Jakob (DCJ) |  |  |  | X |
+| 11 | a. Doença Invasiva por "Haemophilus Influenza" |  | X | X |  |
+|  | b. Doença Meningocócica e outras meningites |  | X | X |  |
+| 12 | Doenças com suspeita de disseminação intencional:<br>a. Antraz pneumônico<br>b. Tularemia<br>c. Varíola | X | X | X |  |
+| 13 | Doenças febris hemorrágicas emergentes/reemergentes:<br>a. Arenavírus<br>b. Ebola<br>c. Marburg<br>d. Lassa<br>e. Febre purpúrica brasileira | X | X | X |  |
+| 14 | a. Doença aguda pelo vírus Zika |  |  |  | X |
+|  | b. Doença aguda pelo vírus Zika em gestante |  | X | X |  |
+|  | c. Óbito com suspeita de doença pelo vírus Zika | X | X | X |  |
+| 15 | Esquistossomose |  |  |  | X |
+| 16 | Evento de Saúde Pública (ESP) que se constitua ameaça à saúde pública (ver definição no art. 2º desta portaria) | X | X | X |  |
+| 17 | Eventos adversos graves ou óbitos pós vacinação | X | X | X |  |
+| 18 | Febre Amarela | X | X | X |  |
+| 19 | a. Febre de Chikungunya |  |  |  | X |
+|  | b. Febre de Chikungunya em áreas sem transmissão | X | X | X |  |
+|  | c. Óbito com suspeita de Febre de Chikungunya | X | X | X |  |
+| 20 | Febre do Nilo Ocidental e outras arboviroses de importância em saúde pública | X | X | X |  |
+| 21 | Febre Maculosa e outras Riquetisioses | X | X | X |  |
+| 22 | Febre Tifoide |  | X | X |  |
+| 23 | Hanseníase |  |  |  | X |
+| 24 | Hantavirose | X | X | X |  |
+| 25 | Hepatites virais |  |  |  | X |
+| 26 | HIV/AIDS - Infecção pelo Vírus da Imunodeficiência Humana ou Síndrome da Imunodeficiência Adquirida |  |  |  | X |
+| 27 | Infecção pelo HIV em gestante, parturiente ou puérpera e Criança exposta ao risco de transmissão vertical do HIV |  |  |  | X |
+| 28 | Infecção pelo Vírus da Imunodeficiência Humana (HIV) |  |  |  | X |
+| 29 | Influenza humana produzida por novo subtipo viral | X | X | X |  |
+| 30 | Intoxicação Exógena (por substâncias químicas, incluindo agrotóxicos, gases tóxicos e metais pesados) |  |  |  | X |
+| 31 | Leishmaniose Tegumentar Americana |  |  |  | X |
+| 32 | Leishmaniose Visceral |  |  |  | X |
+| 33 | Leptospirose |  |  | X |  |
+| 34 | a. Malária na região amazônica |  |  |  | X |
+|  | b. Malária na região extra-Amazônica | X | X | X |  |
+| 35 | Óbito:<br>a. Infantil<br>b. Materno |  |  |  | X |
+| 36 | Poliomielite por poliovirus selvagem | X | X | X |  |
+| 37 | Peste | X | X | X |  |
+| 38 | Raiva humana | X | X | X |  |
+| 39 | Síndrome da Rubéola Congênita | X | X | X |  |
+| 40 | Doenças Exantemáticas:<br>a. Sarampo<br>b. Rubéola | X | X | X |  |
+| 41 | Sífilis:<br>a. Adquirida<br>b. Congênita<br>c. Em gestante |  |  |  | X |
+| 42 | Síndrome da Paralisia Flácida Aguda | X | X | X |  |
+| 43 | Síndrome Respiratória Aguda Grave associada a Coronavírus<br>a. SARS-CoV<br>b. MERS- CoV | X | X | X |  |
+| 44 | Tétano:<br>a. Acidental<br>b. Neonatal |  |  | X |  |
+| 45 | Toxoplasmose gestacional e congênita |  |  |  | X |
+| 46 | Tuberculose |  |  |  | X |
+| 47 | Varicela - caso grave internado ou óbito |  | X | X |  |
+| 48 | a. Violência doméstica e/ou outras violências |  |  |  | X |
+|  | b. Violência sexual e tentativa de suicídio |  |  | X |  |
 
 Legenda: MS (Ministério da Saúde), SES (Secretaria Estadual de Saúde) ou SMS (Secretaria Municipal de Saúde)
 

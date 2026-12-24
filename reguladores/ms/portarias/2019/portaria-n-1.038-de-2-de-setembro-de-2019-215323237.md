@@ -35,7 +35,13 @@ NÍVEL C: 24.28
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - denominação: Hospital São José - Associação Hospitalar São José de Jaraguá do Sul</p></td></tr><tr><td><p>II - CNPJ: 12.846.027/0001-89</p></td></tr><tr><td><p>III - CNES: 2306336</p></td></tr><tr><td><p>IV - endereço: Rua Waldemiro Mazurechen, n° 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.</p></td></tr></table>
+I - denominação: Hospital São José - Associação Hospitalar São José de Jaraguá do Sul
+
+II - CNPJ: 12.846.027/0001-89
+
+III - CNES: 2306336
+
+IV - endereço: Rua Waldemiro Mazurechen, n° 80, Bairro: Centro, Jaraguá do Sul/SC, CEP: 89.251-830.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, terá validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

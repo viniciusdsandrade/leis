@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49851/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49851/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49851"
-sha256_texto: "873d144e0e2cd579822782374739b16e482661db27b701d9ba7da3a629b365ec"
+sha256_texto: "3a34e3e54071a6a1ca5cb7fd076742cf1f96edc3fb896a80aa306a9ca1881f1f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 19, de 10 de fevereiro de 2014
@@ -39,4 +39,193 @@ ANEXO ÚNICO
 
 Relação dos Contribuintes excluídos do Parcelamento Especial (PAES)
 
-<table>   <tr>    <td>    <p>NI </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>00.085.512/0001-0 </p>    </td>    <td>    <p>BABY GOODS COMERCIO E    CONFECCAO DE ROUPAS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>00.109.435/0001-79 </p>    </td>    <td>    <p>FMX COMERCIAL LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.163.284/0001-37 </p>    </td>    <td>    <p>BAR E LANCHONETE SONCEL LTDA    - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.210.270/0001-27 </p>    </td>    <td>    <p>MINE MERCADINHO LOBATO DA    TAQUARA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.276.962/0001-78 </p>    </td>    <td>    <p>A F LAMEIRAO AGROPECUARIA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.291.759/0001-70 </p>    </td>    <td>    <p>MORAISTRON MANUT EQUIP DE    RADIO COMUNIC E INFOR LT</p>    </td>   </tr>   <tr>    <td>    <p>00.408.574/0001-01 </p>    </td>    <td>    <p>PRIMORUM INFORMATICA LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>00.700.726/0001-37 </p>    </td>    <td>    <p>JH SISTEMAS DE COMPUTACAO    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.706.435/0001-56 </p>    </td>    <td>    <p>SUELY N MIRANDA MOVEIS - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.766.284/0001-21 </p>    </td>    <td>    <p>POLIFUROS CORTES E    PERFURACOES LTDA </p>    </td>   </tr>   <tr>    <td>    <p>00.805.454/0001-30 </p>    </td>    <td>    <p>M C PONTES    MACEDO-DISTRIBUIDORA DE GAS - ME </p>    </td>   </tr>   <tr>    <td>    <p>00.985.203/0001-84 </p>    </td>    <td>    <p>MADE IN BRASIL MATERIAIS DE    CONSTRUCOES LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>01.003.688/0001-26 </p>    </td>    <td>    <p>FARMACIA PONTAO DE M HERMES    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.156.104/0001-52 </p>    </td>    <td>    <p>JARDIM DO EDEN SERVICOS    FUNERARIOS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.212.317/0001-54 </p>    </td>    <td>    <p>LUIZ CARLOS M SILVA BAR E    LANCHONETE </p>    </td>   </tr>   <tr>    <td>    <p>01.349.093/0001-27 </p>    </td>    <td>    <p>BERTA AUDOLINA DURAN DE    RIVERO PENSAO - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.461.944/0001-29 </p>    </td>    <td>    <p>AUTO ELETRICA E MECANICA    CENTELHA AZUL LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>01.464.001/0001-50 </p>    </td>    <td>    <p>M DE FATIMA S DA SILVA CAPAS    PARA ESTOFADOS -  ME</p>    </td>   </tr>   <tr>    <td>    <p>01.655.123/0001-23 </p>    </td>    <td>    <p>INOX DESIGN EQUIPAMENTOS    PARA COZINHAS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>01.685.310/0001-50 </p>    </td>    <td>    <p>MARMORARIA SOL DA TERRA LTDA    - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.701.987/0001-34 </p>    </td>    <td>    <p>OTICA FENIX LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.743.836/0001-49 </p>    </td>    <td>    <p>VAZ MOVEIS INDUSTRIA E    COMERCIO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.747.726/0001-55 </p>    </td>    <td>    <p>SUB EMPREITEIRA CASA AMARELA    LTDA </p>    </td>   </tr>   <tr>    <td>    <p>01.760.458/0001-01 </p>    </td>    <td>    <p>MAX PRODUTOS PARA LIMPEZA    PROFISSIONAL LTDA </p>    </td>   </tr>   <tr>    <td>    <p>01.804.748/0001-00 </p>    </td>    <td>    <p>JORGE L.A.SACRAMENTO    PRODUCOES E CENOGRAFIA - ME</p>    </td>   </tr>   <tr>    <td>    <p>01.845.609/0001-24 </p>    </td>    <td>    <p>FLAVIO ROBERTO PEREIRA    SILVINO - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.925.179/0001-50 </p>    </td>    <td>    <p>PICCADILLY CIRCUS ESCOLA DE    IDIOMAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.055.674/0001-19 </p>    </td>    <td>    <p>FILEO BOUTIQUE LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.071.720/0001-73 </p>    </td>    <td>    <p>LAURA EULINO GONCALVES    COMERCIO DE TELHAS </p>    </td>   </tr>   <tr>    <td>    <p>02.094.333/0001-52 </p>    </td>    <td>    <p>J.R.M.C. FRANCO COMESTIVEIS    LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>02.096.708/0001-13 </p>    </td>    <td>    <p>ANABI REPRESENTACOES LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>02.096.720/0001-28 </p>    </td>    <td>    <p>VASOLI COMERCIO DE    EQUIPAMENTOS HIDRAULICOS LTDA</p>    </td>   </tr>   <tr>    <td>    <p>02.199.485/0001-10 </p>    </td>    <td>    <p>BUTI-KAO COMERCIO DE RACOES    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.213.290/0001-87 </p>    </td>    <td>    <p>RHEEMBACH SERVICOS E    COMERCIO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.214.167/0001-80 </p>    </td>    <td>    <p>RESTAURANTE FAST WEST LTDA </p>    </td>   </tr>   <tr>    <td>    <p>02.217.751/0001-90 </p>    </td>    <td>    <p>REFIDIM AUTO CENTER LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>02.265.386/0001-99 </p>    </td>    <td>    <p>VIGPORT SERVICOS GERAIS LTDA    - EPP </p>    </td>   </tr>   <tr>    <td>    <p>02.307.227/0001-00 </p>    </td>    <td>    <p>J.B. INTERLAR LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.340.597/0001-49 </p>    </td>    <td>    <p>FARMACIA MANANTEU LTDA </p>    </td>   </tr>   <tr>    <td>    <p>02.395.099/0001-01 </p>    </td>    <td>    <p>VERGETTE COMERCIO E SERVICOS    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.550.452/0001-72 </p>    </td>    <td>    <p>C.R.DEGRAUS EMPREITEIRA DE    OBRAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.623.945/0001-95 </p>    </td>    <td>    <p>LUZ DAS ESTRELAS RESTAURANTE    BUFFET E SALAO DE FES</p>    </td>   </tr>   <tr>    <td>    <p>02.840.578/0001-81 </p>    </td>    <td>    <p>MANDINA DE CURICICA    MAT.CONST. E FERRAGENS LTDA.</p>    </td>   </tr>   <tr>    <td>    <p>03.155.396/0001-34 </p>    </td>    <td>    <p>TELETRICA 2000 COMUNICACOES    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.188.826/0001-14 </p>    </td>    <td>    <p>REASSA MOVEIS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.190.013/0001-69 </p>    </td>    <td>    <p>LICAR VEICULOS LTDA </p>    </td>   </tr>   <tr>    <td>    <p>03.221.042/0001-40 </p>    </td>    <td>    <p>ANDREA ANDRADE FOSECA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.266.177/0001-22 </p>    </td>    <td>    <p>SOLA &amp; SALTO COMERCIO E    SERVICOS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.296.303/0001-91 </p>    </td>    <td>    <p>TIREMAX COMERCIO DE PNEUS E    SERVICOS LTDA - EPP</p>    </td>   </tr>   <tr>    <td>    <p>03.388.712/0001-18 </p>    </td>    <td>    <p>OFICINA DAS MASSAS LTDA - ME    </p>    </td>   </tr>   <tr>    <td>    <p>03.436.287/0001-95 </p>    </td>    <td>    <p>PONTO BELO MADEIRAS LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>03.446.098/0001-01 </p>    </td>    <td>    <p>NAIVE 55 MODAS LTDA - EPP </p>    </td>   </tr>   <tr>    <td>    <p>03.548.550/0001-38 </p>    </td>    <td>    <p>WEA EASY INFORMATICA LTDA </p>    </td>   </tr>   <tr>    <td>    <p>03.582.630/0001-00 </p>    </td>    <td>    <p>FEOACO COMERCIO DE METAIS E    ACOS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.582.895/0001-08 </p>    </td>    <td>    <p>MEGA MIL UTILIDADES LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>03.727.371/0001-68 </p>    </td>    <td>    <p>OSWANG INSTITUTO DE BELEZA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.840.065/0001-33 </p>    </td>    <td>    <p>BARRA EXPRESS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.870.537/0001-09 </p>    </td>    <td>    <p>MARINA DA TAQUARA BOLSA LTDA    - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.882.096/0001-57 </p>    </td>    <td>    <p>CONCEITO E ANALISE LTDA - ME    </p>    </td>   </tr>   <tr>    <td>    <p>03.884.569/0001-55 </p>    </td>    <td>    <p>PETIT POIS BUFFET VARGEM    GRANDE LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.886.077/0001-07 </p>    </td>    <td>    <p>DANI E MUCA DISTRIBUICAO E    COMERCIO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>04.001.424/0001-21 </p>    </td>    <td>    <p>ZILAJE INDUSTRIA E COMERCIO    DE LAJES PRE-FABRICADA</p>    </td>   </tr>   <tr>    <td>    <p>04.049.773/0001-13 </p>    </td>    <td>    <p>SITE BREAD PADARIA E    CONFEITARIA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>04.052.295/0001-09 </p>    </td>    <td>    <p>REVENDEDORA DE GAS SANTA    CRUZ LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>04.186.550/0001-06 </p>    </td>    <td>    <p>GONCALVES BRASIL INDUSTRIA E    COMERCIO LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>04.198.185/0001-41 </p>    </td>    <td>    <p>CARDOSOM ACESSORIOS LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>04.268.944/0001-03 </p>    </td>    <td>    <p>TECA VIDEO LOCADORA LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>04.525.534/0001-92 </p>    </td>    <td>    <p>SAWALA IMOBILIARIA LTDA - ME    </p>    </td>   </tr>   <tr>    <td>    <p>04.603.145/0001-38 </p>    </td>    <td>    <p>DARCY &amp; COELHO    MANUTENCAO CELULAR LTDA </p>    </td>   </tr>   <tr>    <td>    <p>04.831.379/0001-32 </p>    </td>    <td>    <p>BARRA MED - 2002 COMERCIAL    LTDA </p>    </td>   </tr>   <tr>    <td>    <p>04.964.622/0001-90 </p>    </td>    <td>    <p>LEXOCRAC INFORMATICA LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>05.241.497/0001-53 </p>    </td>    <td>    <p>NIVLEK TRANSPORTES LTDA -    EPP </p>    </td>   </tr>   <tr>    <td>    <p>27.112.549/0001-24 </p>    </td>    <td>    <p>JARDIM ESCOLA TIA CORUJA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>27.297.712/0001-70 </p>    </td>    <td>    <p>M &amp; F COMUNICACOES LTDA    - ME </p>    </td>   </tr>   <tr>    <td>    <p>27.633.056/0001-30 </p>    </td>    <td>    <p>C D TAVARES PNEUS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>27.661.248/0001-50 </p>    </td>    <td>    <p>MERCEARIA DO TUNINHO    CHAPARRAL LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>28.078.681/0001-20 </p>    </td>    <td>    <p>CHEZ PALMIRA RESTAURANTE    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>28.314.425/0001-94 </p>    </td>    <td>    <p>ELETRONICA NEW COLOR LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>28.837.326/0001-97 </p>    </td>    <td>    <p>SMASH CONFECCOES LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>28.888.246/0001-60 </p>    </td>    <td>    <p>SAO CRISTOVAO DISCOS E FITAS    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>29.100.815/0001-24 </p>    </td>    <td>    <p>MERCEARIA E QUITANDA    FIGUEIREDO PIMENTEL LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>29.475.027/0001-12 </p>    </td>    <td>    <p>CRUZEIRO BARBEARIA LTDA - ME    </p>    </td>   </tr>   <tr>    <td>    <p>29.497.807/0001-63 </p>    </td>    <td>    <p>OFICINA ELETRICA E    ACESSORIOS LUCIANA LTDA </p>    </td>   </tr>   <tr>    <td>    <p>29.636.016/0001-77 </p>    </td>    <td>    <p>ALCIDES S. LIMA - ALIMENTOS    - ME </p>    </td>   </tr>   <tr>    <td>    <p>29.751.963/0001-09 </p>    </td>    <td>    <p>FUNERARIA DIADEMA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>29.975.786/0001-44 </p>    </td>    <td>    <p>FABRICA DE DOCES KIT LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>29.977.113/0001-23 </p>    </td>    <td>    <p>BAR MERCEARIA MONCA LTDA - ME    </p>    </td>   </tr>   <tr>    <td>    <p>30.462.055/0001-84 </p>    </td>    <td>    <p>DROGARIA HORA CERTA LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>30.491.757/0001-96 </p>    </td>    <td>    <p>MERCEARIA E BAR VIANINHA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>30.505.648/0001-80 </p>    </td>    <td>    <p>ANOARTE INDUSTRIA E COMERCIO    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>30.946.552/0001-58 </p>    </td>    <td>    <p>CADENCE PUBLICACOES LTDA. -    ME </p>    </td>   </tr>   <tr>    <td>    <p>31.055.569/0001-88 </p>    </td>    <td>    <p>PRADO O REI DAS COLCHAS LTDA    - ME </p>    </td>   </tr>   <tr>    <td>    <p>32.038.796/0001-68 </p>    </td>    <td>    <p>MIGUELAO DAS PERSIANAS LTDA    - ME </p>    </td>   </tr>   <tr>    <td>    <p>32.060.097/0001-14 </p>    </td>    <td>    <p>FLAMIL DISTRIBUIDORA DE    BEBIDAS E VASILHAMES LTDA.</p>    </td>   </tr>   <tr>    <td>    <p>32.080.178/0001-86 </p>    </td>    <td>    <p>CORRETORA DANIN ASSESSORIA    TECNICA E CORRETAGEM DE</p>    </td>   </tr>   <tr>    <td>    <p>32.111.619/0001-60 </p>    </td>    <td>    <p>GELO CITERIA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>32.148.215/0001-40 </p>    </td>    <td>    <p>JASON COMERCIO DE ARTIGOS DE    MARCENARIA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>32.231.888/0001-60 </p>    </td>    <td>    <p>KOM GELO INDUSTRIA E    COMERCIO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>33.135.617/0001-73 </p>    </td>    <td>    <p>BOTEQUIM E CHARUTARIA    SINFAES LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>33.216.961/0001-97 </p>    </td>    <td>    <p>VIDRACEIRO SAO JORGE LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>33.309.535/0001-06 </p>    </td>    <td>    <p>PADARIA CONFEITARIA E BAR    VILA TAQUARA LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>33.475.088/0001-57 </p>    </td>    <td>    <p>DAIR PECAS E ACESSORIOS PARA    AUTOMOVEIS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>33.626.854/0001-37 </p>    </td>    <td>    <p>ARMAZEM CONSEL LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>33.676.339/0001-61 </p>    </td>    <td>    <p>VISON CABELEIREIROS LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>33.951.682/0001-77 </p>    </td>    <td>    <p>FARMACIA ELAINE LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>34.027.961/0001-01 </p>    </td>    <td>    <p>BAZAR E PAPELARIA NOSSA    SENHORA CONSOLACAO LTDA -</p>    </td>   </tr>   <tr>    <td>    <p>34.183.731/0001-31 </p>    </td>    <td>    <p>MAURO FOTOGRAFIAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>34.381.301/0001-24 </p>    </td>    <td>    <p>RAPIDO CAFONA CONSERTOS DE    CALCADOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>35.817.436/0001-52 </p>    </td>    <td>    <p>AJE SISTEMAS PARA ESCRITORIO    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>39.135.694/0001-00 </p>    </td>    <td>    <p>DI ANGELIS COMERCIO DE    ROUPAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>40.228.371/0001-40 </p>    </td>    <td>    <p>SACARIA LACERDA'S LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>40.234.056/0001-25 </p>    </td>    <td>    <p>STARLET PROMOCOES E    PRODUCOES ARTISTICAS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>40.237.406/0001-07 </p>    </td>    <td>    <p>MATERIAIS DE CONSTRUCAO    CANAL DO ANIL LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>40.274.409/0001-10 </p>    </td>    <td>    <p>MARMORARIA PEDRA LUA LTDA -    ME </p>    </td>   </tr>   <tr>    <td>    <p>40.291.056/0001-67 </p>    </td>    <td>    <p>MAGAZINE ALIANCA SANTA CRUZ    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>40.430.381/0001-63 </p>    </td>    <td>    <p>ACOUGUE BOIADEIRO LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>42.195.644/0001-22 </p>    </td>    <td>    <p>PADARIA E CONFEITARIA    MEENGABA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>42.250.134/0001-00 </p>    </td>    <td>    <p>DEPOSITO DE FRUTAS PIRAQUARA    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>42.576.264/0001-38 </p>    </td>    <td>    <p>AUTO PECAS RIBEIRO LTDA - ME    </p>    </td>   </tr>   <tr>    <td>    <p>68.577.378/0001-96 </p>    </td>    <td>    <p>RESTAURANTE GRUTA DO MEIER    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>68.613.348/0001-98 </p>    </td>    <td>    <p>ANUNCIACAO DE ALMEIDA BAR    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>68.643.063/0001-08 </p>    </td>    <td>    <p>CANTO DOS SONHOS CRECHE    ESCOLA LTDA </p>    </td>   </tr>   <tr>    <td>    <p>68.661.875/0001-78 </p>    </td>    <td>    <p>TECTRADE REPRESENTAÇÕES    TÉCNICAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>68.669.167/0001-83 </p>    </td>    <td>    <p>MERKER &amp; CHRIGINIO LTDA </p>    </td>   </tr>   <tr>    <td>    <p>68.758.788/0001-33 </p>    </td>    <td>    <p>INSPIRATION ANT AND F ART BY H RAMOS ANTIQUARIO LT</p>    </td>   </tr>   <tr>    <td>    <p>68.809.227/0001-16 </p>    </td>    <td>    <p>ESCOLA CAROLINA BELLUCCI    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>72.064.041/0001-52 </p>    </td>    <td>    <p>BAZAR SAO SEBASTIAO DE BANGU    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>72.120.603/0001-38 </p>    </td>    <td>    <p>KARPA TRANSPORTE E COMERCIO    DE GAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>73.245.409/0001-41 </p>    </td>    <td>    <p>DISTRIBUIDORA DE MIUDEZAS GAROTINHO    LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>73.290.900/0001-94 </p>    </td>    <td>    <p>AWENS C O E SERVIOS DE    INFORMATICA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>73.570.962/0001-50 </p>    </td>    <td>    <p>FARMACIA E PERFUMARIA SEMPRE    VIVA DE PADRE MIGUEL</p>    </td>   </tr>   <tr>    <td>    <p>73.951.147/0001-30 </p>    </td>    <td>    <p>ALLIED BRASIL LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>74.090.440/0001-13 </p>    </td>    <td>    <p>DISTRIBUIDORA E BAR REI D    LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>74.123.043/0001-09 </p>    </td>    <td>    <p>JADE MANUTENCAO E REPAROS    LTDA </p>    </td>   </tr>   <tr>    <td>    <p>86.755.766/0001-00 </p>    </td>    <td>    <p>UMBER LETRAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>86.927.035/0001-96 </p>    </td>    <td>    <p>BRASILIS COURIERS ENCOMENDAS    EXPRESSAS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>004.373.807-93 </p>    </td>    <td>    <p>LUIZ FERNANDO CASTRO    FONTENLA </p>    </td>   </tr>   <tr>    <td>    <p>014.593.387-31 </p>    </td>    <td>    <p>ELIZEU SANT ANNA DE MENDONCA    </p>    </td>   </tr>   <tr>    <td>    <p>016.501.007-01 </p>    </td>    <td>    <p>CLEA HAMMES CAVALCANTE DOS    SANTOS </p>    </td>   </tr>   <tr>    <td>    <p>021.911.937-65 </p>    </td>    <td>    <p>JANAINA DA SILVA ZICHY </p>    </td>   </tr>   <tr>    <td>    <p>022.337.897-68 </p>    </td>    <td>    <p>ORLANDO MARTINS CALDEIRA </p>    </td>   </tr>   <tr>    <td>    <p>024.464.567-15 </p>    </td>    <td>    <p>HELIO DOS SANTOS ZAGAGLIA </p>    </td>   </tr>   <tr>    <td>    <p>024.768.607-78 </p>    </td>    <td>    <p>ALBERTINA BORGES CORREIA </p>    </td>   </tr>   <tr>    <td>    <p>030.886.347-04 </p>    </td>    <td>    <p>EDISON MARCONDES FREITAS DA    MATTA </p>    </td>   </tr>   <tr>    <td>    <p>037.590.227-90 </p>    </td>    <td>    <p>DEISE PINTO SILVA DE JESUS </p>    </td>   </tr>   <tr>    <td>    <p>038.107.637-72 </p>    </td>    <td>    <p>JORGE FERREIRA NOBREGA </p>    </td>   </tr>   <tr>    <td>    <p>038.871.387-91 </p>    </td>    <td>    <p>ANTONINHO DE PAULA </p>    </td>   </tr>   <tr>    <td>    <p>044.868.387-34 </p>    </td>    <td>    <p>CELSO DA SILVA GUEDES </p>    </td>   </tr>   <tr>    <td>    <p>072.973.787-04 </p>    </td>    <td>    <p>MANUEL RODRIGUES FERNANDES </p>    </td>   </tr>   <tr>    <td>    <p>082.128.368-51 </p>    </td>    <td>    <p>JOSE HENRIQUE TRONCON CURY </p>    </td>   </tr>   <tr>    <td>    <p>093.489.487-68 </p>    </td>    <td>    <p>DIRCEU RODRIGUES MOREIRA </p>    </td>   </tr>   <tr>    <td>    <p>105.022.977-00 </p>    </td>    <td>    <p>ALVARO ROBERTO DE AVILA    PIRES </p>    </td>   </tr>   <tr>    <td>    <p>181.890.837-91 </p>    </td>    <td>    <p>JOAO CERQUEIRA </p>    </td>   </tr>   <tr>    <td>    <p>218.032.857-53 </p>    </td>    <td>    <p>JAMIL JORGE SIMAO </p>    </td>   </tr>   <tr>    <td>    <p>218.951.807-59 </p>    </td>    <td>    <p>ODAIR CRUZ </p>    </td>   </tr>   <tr>    <td>    <p>262.151.797-87 </p>    </td>    <td>    <p>MARIA CECILIA COSTA NAVA </p>    </td>   </tr>   <tr>    <td>    <p>277.498.947-72 </p>    </td>    <td>    <p>MARIA CELIA SOARES FERREIRA </p>    </td>   </tr>   <tr>    <td>    <p>310.434.707-78 </p>    </td>    <td>    <p>MARIA DAS GRACAS CAVALCANTI    CARVALHO </p>    </td>   </tr>   <tr>    <td>    <p>312.312.177-15 </p>    </td>    <td>    <p>HELIO NOGUEIRA DA SILVA </p>    </td>   </tr>   <tr>    <td>    <p>328.865.357-53 </p>    </td>    <td>    <p>ROGERIO DO VALE FARIAS </p>    </td>   </tr>   <tr>    <td>    <p>346.369.357-72 </p>    </td>    <td>    <p>ANTONIO SOUSA SOBRINHO </p>    </td>   </tr>   <tr>    <td>    <p>359.071.857-91 </p>    </td>    <td>    <p>HERMENGARDA XAVIER WANDERLEY PIRES </p>    </td>   </tr>   <tr>    <td>    <p>380.239.037-72 </p>    </td>    <td>    <p>REGINA COELI DO NASCIMENTO </p>    </td>   </tr>   <tr>    <td>    <p>386.326.407-04 </p>    </td>    <td>    <p>JULIO CESAR DOS SANTOS DA    SILVA </p>    </td>   </tr>   <tr>    <td>    <p>389.332.507-78 </p>    </td>    <td>    <p>EDUARDO DO AMARAL </p>    </td>   </tr>   <tr>    <td>    <p>431.505.277-91 </p>    </td>    <td>    <p>VALDENIDES AVILA FERRO </p>    </td>   </tr>   <tr>    <td>    <p>434.647.937-53 </p>    </td>    <td>    <p>SERGIO ANTONIO DE BRITO    ANACLETO </p>    </td>   </tr>   <tr>    <td>    <p>459.518.297-04 </p>    </td>    <td>    <p>MARIA IZABEL NUNES BORGES </p>    </td>   </tr>   <tr>    <td>    <p>466.595.957-91 </p>    </td>    <td>    <p>JULIO CEZAR DE SOUZA LAGE </p>    </td>   </tr>   <tr>    <td>    <p>474.016.807-34 </p>    </td>    <td>    <p>RAQUEL RODRIGUES SOBRAL    DANTAS DA SILVA </p>    </td>   </tr>   <tr>    <td>    <p>556.248.047-68 </p>    </td>    <td>    <p>PAULO ROBERTO GOMES DUARTE </p>    </td>   </tr>   <tr>    <td>    <p>600.228.507-59 </p>    </td>    <td>    <p>JOSE GERALDO MUNIZ TAVARES    DA SILVA </p>    </td>   </tr>   <tr>    <td>    <p>614.760.807-04 </p>    </td>    <td>    <p>GENOLPHO AFONSO TAVARES </p>    </td>   </tr>   <tr>    <td>    <p>633.042.877-87 </p>    </td>    <td>    <p>ELAINE ARAGAO RAMALHO    EHRLICH DE MIRANDA </p>    </td>   </tr>   <tr>    <td>    <p>663.659.297-49 </p>    </td>    <td>    <p>MARCOS ULYSSES MEINICKE    FRERES </p>    </td>   </tr>   <tr>    <td>    <p>668.338.687-00 </p>    </td>    <td>    <p>SERGIO MANOEL GOMES MARINHO </p>    </td>   </tr>   <tr>    <td>    <p>706.388.887-00 </p>    </td>    <td>    <p>FRANCISCO MANOEL DA CUNHA </p>    </td>   </tr>   <tr>    <td>    <p>707.778.027-91 </p>    </td>    <td>    <p>REGINA LIOY FERREIRA </p>    </td>   </tr>   <tr>    <td>    <p>711.139.677-49 </p>    </td>    <td>    <p>ANDREA LARA DE BARROS </p>    </td>   </tr>   <tr>    <td>    <p>720.066.507-00 </p>    </td>    <td>    <p>EDVALDA GERCINA DOS SANTOS    SILVA </p>    </td>   </tr>   <tr>    <td>    <p>722.651.837-68 </p>    </td>    <td>    <p>GINA MARA MENEZES TANURE </p>    </td>   </tr>   <tr>    <td>    <p>724.586.667-87 </p>    </td>    <td>    <p>HELIO DE ARAUJO FILHO </p>    </td>   </tr>   <tr>    <td>    <p>770.895.107-00 </p>    </td>    <td>    <p>MARIA DE FATIMA MONTEIRO DA    SILVA </p>    </td>   </tr>   <tr>    <td>    <p>804.920.707-25 </p>    </td>    <td>    <p>JAIME DIAS DE OLIVEIRA </p>    </td>   </tr>   <tr>    <td>    <p>827.910.407-06 </p>    </td>    <td>    <p>IVAN ABADESSO CARDOSO </p>    </td>   </tr>   <tr>    <td>    <p>831.002.887-34 </p>    </td>    <td>    <p>MARIA CRISTINA ALVES FARIAS </p>    </td>   </tr>   <tr>    <td>    <p>959.632.277-04 </p>    </td>    <td>    <p>KATIA CRISTINA FERREIRA    BARBOSA </p>    </td>   </tr>   <tr>    <td>    <p>983.679.197-34 </p>    </td>    <td>    <p>NIUZA DE SOUZA GOULART </p>    </td>   </tr>  </table>
+| NI | NOME |
+| --- | --- |
+| 00.085.512/0001-0 | BABY GOODS COMERCIO E CONFECCAO DE ROUPAS LTDA - ME |
+| 00.109.435/0001-79 | FMX COMERCIAL LTDA - ME |
+| 00.163.284/0001-37 | BAR E LANCHONETE SONCEL LTDA - ME |
+| 00.210.270/0001-27 | MINE MERCADINHO LOBATO DA TAQUARA LTDA - ME |
+| 00.276.962/0001-78 | A F LAMEIRAO AGROPECUARIA LTDA - ME |
+| 00.291.759/0001-70 | MORAISTRON MANUT EQUIP DE RADIO COMUNIC E INFOR LT |
+| 00.408.574/0001-01 | PRIMORUM INFORMATICA LTDA - ME |
+| 00.700.726/0001-37 | JH SISTEMAS DE COMPUTACAO LTDA - ME |
+| 00.706.435/0001-56 | SUELY N MIRANDA MOVEIS - ME |
+| 00.766.284/0001-21 | POLIFUROS CORTES E PERFURACOES LTDA |
+| 00.805.454/0001-30 | M C PONTES MACEDO-DISTRIBUIDORA DE GAS - ME |
+| 00.985.203/0001-84 | MADE IN BRASIL MATERIAIS DE CONSTRUCOES LTDA - ME |
+| 01.003.688/0001-26 | FARMACIA PONTAO DE M HERMES LTDA - ME |
+| 01.156.104/0001-52 | JARDIM DO EDEN SERVICOS FUNERARIOS LTDA - ME |
+| 01.212.317/0001-54 | LUIZ CARLOS M SILVA BAR E LANCHONETE |
+| 01.349.093/0001-27 | BERTA AUDOLINA DURAN DE RIVERO PENSAO - ME |
+| 01.461.944/0001-29 | AUTO ELETRICA E MECANICA CENTELHA AZUL LTDA - ME |
+| 01.464.001/0001-50 | M DE FATIMA S DA SILVA CAPAS PARA ESTOFADOS - ME |
+| 01.655.123/0001-23 | INOX DESIGN EQUIPAMENTOS PARA COZINHAS LTDA - ME |
+| 01.685.310/0001-50 | MARMORARIA SOL DA TERRA LTDA - ME |
+| 01.701.987/0001-34 | OTICA FENIX LTDA - ME |
+| 01.743.836/0001-49 | VAZ MOVEIS INDUSTRIA E COMERCIO LTDA - ME |
+| 01.747.726/0001-55 | SUB EMPREITEIRA CASA AMARELA LTDA |
+| 01.760.458/0001-01 | MAX PRODUTOS PARA LIMPEZA PROFISSIONAL LTDA |
+| 01.804.748/0001-00 | JORGE L.A.SACRAMENTO PRODUCOES E CENOGRAFIA - ME |
+| 01.845.609/0001-24 | FLAVIO ROBERTO PEREIRA SILVINO - ME |
+| 01.925.179/0001-50 | PICCADILLY CIRCUS ESCOLA DE IDIOMAS LTDA - ME |
+| 02.055.674/0001-19 | FILEO BOUTIQUE LTDA - ME |
+| 02.071.720/0001-73 | LAURA EULINO GONCALVES COMERCIO DE TELHAS |
+| 02.094.333/0001-52 | J.R.M.C. FRANCO COMESTIVEIS LTDA - EPP |
+| 02.096.708/0001-13 | ANABI REPRESENTACOES LTDA - ME |
+| 02.096.720/0001-28 | VASOLI COMERCIO DE EQUIPAMENTOS HIDRAULICOS LTDA |
+| 02.199.485/0001-10 | BUTI-KAO COMERCIO DE RACOES LTDA - ME |
+| 02.213.290/0001-87 | RHEEMBACH SERVICOS E COMERCIO LTDA - ME |
+| 02.214.167/0001-80 | RESTAURANTE FAST WEST LTDA |
+| 02.217.751/0001-90 | REFIDIM AUTO CENTER LTDA - ME |
+| 02.265.386/0001-99 | VIGPORT SERVICOS GERAIS LTDA - EPP |
+| 02.307.227/0001-00 | J.B. INTERLAR LTDA - ME |
+| 02.340.597/0001-49 | FARMACIA MANANTEU LTDA |
+| 02.395.099/0001-01 | VERGETTE COMERCIO E SERVICOS LTDA - ME |
+| 02.550.452/0001-72 | C.R.DEGRAUS EMPREITEIRA DE OBRAS LTDA - ME |
+| 02.623.945/0001-95 | LUZ DAS ESTRELAS RESTAURANTE BUFFET E SALAO DE FES |
+| 02.840.578/0001-81 | MANDINA DE CURICICA MAT.CONST. E FERRAGENS LTDA. |
+| 03.155.396/0001-34 | TELETRICA 2000 COMUNICACOES LTDA - ME |
+| 03.188.826/0001-14 | REASSA MOVEIS LTDA - ME |
+| 03.190.013/0001-69 | LICAR VEICULOS LTDA |
+| 03.221.042/0001-40 | ANDREA ANDRADE FOSECA - ME |
+| 03.266.177/0001-22 | SOLA &amp; SALTO COMERCIO E SERVICOS LTDA - ME |
+| 03.296.303/0001-91 | TIREMAX COMERCIO DE PNEUS E SERVICOS LTDA - EPP |
+| 03.388.712/0001-18 | OFICINA DAS MASSAS LTDA - ME |
+| 03.436.287/0001-95 | PONTO BELO MADEIRAS LTDA - ME |
+| 03.446.098/0001-01 | NAIVE 55 MODAS LTDA - EPP |
+| 03.548.550/0001-38 | WEA EASY INFORMATICA LTDA |
+| 03.582.630/0001-00 | FEOACO COMERCIO DE METAIS E ACOS LTDA - ME |
+| 03.582.895/0001-08 | MEGA MIL UTILIDADES LTDA - ME |
+| 03.727.371/0001-68 | OSWANG INSTITUTO DE BELEZA LTDA - ME |
+| 03.840.065/0001-33 | BARRA EXPRESS LTDA - ME |
+| 03.870.537/0001-09 | MARINA DA TAQUARA BOLSA LTDA - ME |
+| 03.882.096/0001-57 | CONCEITO E ANALISE LTDA - ME |
+| 03.884.569/0001-55 | PETIT POIS BUFFET VARGEM GRANDE LTDA - ME |
+| 03.886.077/0001-07 | DANI E MUCA DISTRIBUICAO E COMERCIO LTDA - ME |
+| 04.001.424/0001-21 | ZILAJE INDUSTRIA E COMERCIO DE LAJES PRE-FABRICADA |
+| 04.049.773/0001-13 | SITE BREAD PADARIA E CONFEITARIA LTDA - ME |
+| 04.052.295/0001-09 | REVENDEDORA DE GAS SANTA CRUZ LTDA - ME |
+| 04.186.550/0001-06 | GONCALVES BRASIL INDUSTRIA E COMERCIO LTDA - ME |
+| 04.198.185/0001-41 | CARDOSOM ACESSORIOS LTDA - ME |
+| 04.268.944/0001-03 | TECA VIDEO LOCADORA LTDA - ME |
+| 04.525.534/0001-92 | SAWALA IMOBILIARIA LTDA - ME |
+| 04.603.145/0001-38 | DARCY &amp; COELHO MANUTENCAO CELULAR LTDA |
+| 04.831.379/0001-32 | BARRA MED - 2002 COMERCIAL LTDA |
+| 04.964.622/0001-90 | LEXOCRAC INFORMATICA LTDA - ME |
+| 05.241.497/0001-53 | NIVLEK TRANSPORTES LTDA - EPP |
+| 27.112.549/0001-24 | JARDIM ESCOLA TIA CORUJA LTDA - ME |
+| 27.297.712/0001-70 | M &amp; F COMUNICACOES LTDA - ME |
+| 27.633.056/0001-30 | C D TAVARES PNEUS LTDA - ME |
+| 27.661.248/0001-50 | MERCEARIA DO TUNINHO CHAPARRAL LTDA - ME |
+| 28.078.681/0001-20 | CHEZ PALMIRA RESTAURANTE LTDA - ME |
+| 28.314.425/0001-94 | ELETRONICA NEW COLOR LTDA - ME |
+| 28.837.326/0001-97 | SMASH CONFECCOES LTDA - ME |
+| 28.888.246/0001-60 | SAO CRISTOVAO DISCOS E FITAS LTDA - ME |
+| 29.100.815/0001-24 | MERCEARIA E QUITANDA FIGUEIREDO PIMENTEL LTDA - ME |
+| 29.475.027/0001-12 | CRUZEIRO BARBEARIA LTDA - ME |
+| 29.497.807/0001-63 | OFICINA ELETRICA E ACESSORIOS LUCIANA LTDA |
+| 29.636.016/0001-77 | ALCIDES S. LIMA - ALIMENTOS - ME |
+| 29.751.963/0001-09 | FUNERARIA DIADEMA LTDA - ME |
+| 29.975.786/0001-44 | FABRICA DE DOCES KIT LTDA - ME |
+| 29.977.113/0001-23 | BAR MERCEARIA MONCA LTDA - ME |
+| 30.462.055/0001-84 | DROGARIA HORA CERTA LTDA - ME |
+| 30.491.757/0001-96 | MERCEARIA E BAR VIANINHA LTDA - ME |
+| 30.505.648/0001-80 | ANOARTE INDUSTRIA E COMERCIO LTDA - ME |
+| 30.946.552/0001-58 | CADENCE PUBLICACOES LTDA. - ME |
+| 31.055.569/0001-88 | PRADO O REI DAS COLCHAS LTDA - ME |
+| 32.038.796/0001-68 | MIGUELAO DAS PERSIANAS LTDA - ME |
+| 32.060.097/0001-14 | FLAMIL DISTRIBUIDORA DE BEBIDAS E VASILHAMES LTDA. |
+| 32.080.178/0001-86 | CORRETORA DANIN ASSESSORIA TECNICA E CORRETAGEM DE |
+| 32.111.619/0001-60 | GELO CITERIA LTDA - ME |
+| 32.148.215/0001-40 | JASON COMERCIO DE ARTIGOS DE MARCENARIA LTDA - ME |
+| 32.231.888/0001-60 | KOM GELO INDUSTRIA E COMERCIO LTDA - ME |
+| 33.135.617/0001-73 | BOTEQUIM E CHARUTARIA SINFAES LTDA - ME |
+| 33.216.961/0001-97 | VIDRACEIRO SAO JORGE LTDA - ME |
+| 33.309.535/0001-06 | PADARIA CONFEITARIA E BAR VILA TAQUARA LTDA - ME |
+| 33.475.088/0001-57 | DAIR PECAS E ACESSORIOS PARA AUTOMOVEIS LTDA - ME |
+| 33.626.854/0001-37 | ARMAZEM CONSEL LTDA - ME |
+| 33.676.339/0001-61 | VISON CABELEIREIROS LTDA - ME |
+| 33.951.682/0001-77 | FARMACIA ELAINE LTDA - ME |
+| 34.027.961/0001-01 | BAZAR E PAPELARIA NOSSA SENHORA CONSOLACAO LTDA - |
+| 34.183.731/0001-31 | MAURO FOTOGRAFIAS LTDA - ME |
+| 34.381.301/0001-24 | RAPIDO CAFONA CONSERTOS DE CALCADOS LTDA - ME |
+| 35.817.436/0001-52 | AJE SISTEMAS PARA ESCRITORIO LTDA - ME |
+| 39.135.694/0001-00 | DI ANGELIS COMERCIO DE ROUPAS LTDA - ME |
+| 40.228.371/0001-40 | SACARIA LACERDA'S LTDA - ME |
+| 40.234.056/0001-25 | STARLET PROMOCOES E PRODUCOES ARTISTICAS LTDA - ME |
+| 40.237.406/0001-07 | MATERIAIS DE CONSTRUCAO CANAL DO ANIL LTDA - ME |
+| 40.274.409/0001-10 | MARMORARIA PEDRA LUA LTDA - ME |
+| 40.291.056/0001-67 | MAGAZINE ALIANCA SANTA CRUZ LTDA - ME |
+| 40.430.381/0001-63 | ACOUGUE BOIADEIRO LTDA - ME |
+| 42.195.644/0001-22 | PADARIA E CONFEITARIA MEENGABA LTDA - ME |
+| 42.250.134/0001-00 | DEPOSITO DE FRUTAS PIRAQUARA LTDA - ME |
+| 42.576.264/0001-38 | AUTO PECAS RIBEIRO LTDA - ME |
+| 68.577.378/0001-96 | RESTAURANTE GRUTA DO MEIER LTDA - ME |
+| 68.613.348/0001-98 | ANUNCIACAO DE ALMEIDA BAR LTDA - ME |
+| 68.643.063/0001-08 | CANTO DOS SONHOS CRECHE ESCOLA LTDA |
+| 68.661.875/0001-78 | TECTRADE REPRESENTAÇÕES TÉCNICAS LTDA - ME |
+| 68.669.167/0001-83 | MERKER &amp; CHRIGINIO LTDA |
+| 68.758.788/0001-33 | INSPIRATION ANT AND F ART BY H RAMOS ANTIQUARIO LT |
+| 68.809.227/0001-16 | ESCOLA CAROLINA BELLUCCI LTDA - ME |
+| 72.064.041/0001-52 | BAZAR SAO SEBASTIAO DE BANGU LTDA - ME |
+| 72.120.603/0001-38 | KARPA TRANSPORTE E COMERCIO DE GAS LTDA - ME |
+| 73.245.409/0001-41 | DISTRIBUIDORA DE MIUDEZAS GAROTINHO LTDA - ME |
+| 73.290.900/0001-94 | AWENS C O E SERVIOS DE INFORMATICA LTDA - ME |
+| 73.570.962/0001-50 | FARMACIA E PERFUMARIA SEMPRE VIVA DE PADRE MIGUEL |
+| 73.951.147/0001-30 | ALLIED BRASIL LTDA - ME |
+| 74.090.440/0001-13 | DISTRIBUIDORA E BAR REI D LTDA - ME |
+| 74.123.043/0001-09 | JADE MANUTENCAO E REPAROS LTDA |
+| 86.755.766/0001-00 | UMBER LETRAS LTDA - ME |
+| 86.927.035/0001-96 | BRASILIS COURIERS ENCOMENDAS EXPRESSAS LTDA - ME |
+| 004.373.807-93 | LUIZ FERNANDO CASTRO FONTENLA |
+| 014.593.387-31 | ELIZEU SANT ANNA DE MENDONCA |
+| 016.501.007-01 | CLEA HAMMES CAVALCANTE DOS SANTOS |
+| 021.911.937-65 | JANAINA DA SILVA ZICHY |
+| 022.337.897-68 | ORLANDO MARTINS CALDEIRA |
+| 024.464.567-15 | HELIO DOS SANTOS ZAGAGLIA |
+| 024.768.607-78 | ALBERTINA BORGES CORREIA |
+| 030.886.347-04 | EDISON MARCONDES FREITAS DA MATTA |
+| 037.590.227-90 | DEISE PINTO SILVA DE JESUS |
+| 038.107.637-72 | JORGE FERREIRA NOBREGA |
+| 038.871.387-91 | ANTONINHO DE PAULA |
+| 044.868.387-34 | CELSO DA SILVA GUEDES |
+| 072.973.787-04 | MANUEL RODRIGUES FERNANDES |
+| 082.128.368-51 | JOSE HENRIQUE TRONCON CURY |
+| 093.489.487-68 | DIRCEU RODRIGUES MOREIRA |
+| 105.022.977-00 | ALVARO ROBERTO DE AVILA PIRES |
+| 181.890.837-91 | JOAO CERQUEIRA |
+| 218.032.857-53 | JAMIL JORGE SIMAO |
+| 218.951.807-59 | ODAIR CRUZ |
+| 262.151.797-87 | MARIA CECILIA COSTA NAVA |
+| 277.498.947-72 | MARIA CELIA SOARES FERREIRA |
+| 310.434.707-78 | MARIA DAS GRACAS CAVALCANTI CARVALHO |
+| 312.312.177-15 | HELIO NOGUEIRA DA SILVA |
+| 328.865.357-53 | ROGERIO DO VALE FARIAS |
+| 346.369.357-72 | ANTONIO SOUSA SOBRINHO |
+| 359.071.857-91 | HERMENGARDA XAVIER WANDERLEY PIRES |
+| 380.239.037-72 | REGINA COELI DO NASCIMENTO |
+| 386.326.407-04 | JULIO CESAR DOS SANTOS DA SILVA |
+| 389.332.507-78 | EDUARDO DO AMARAL |
+| 431.505.277-91 | VALDENIDES AVILA FERRO |
+| 434.647.937-53 | SERGIO ANTONIO DE BRITO ANACLETO |
+| 459.518.297-04 | MARIA IZABEL NUNES BORGES |
+| 466.595.957-91 | JULIO CEZAR DE SOUZA LAGE |
+| 474.016.807-34 | RAQUEL RODRIGUES SOBRAL DANTAS DA SILVA |
+| 556.248.047-68 | PAULO ROBERTO GOMES DUARTE |
+| 600.228.507-59 | JOSE GERALDO MUNIZ TAVARES DA SILVA |
+| 614.760.807-04 | GENOLPHO AFONSO TAVARES |
+| 633.042.877-87 | ELAINE ARAGAO RAMALHO EHRLICH DE MIRANDA |
+| 663.659.297-49 | MARCOS ULYSSES MEINICKE FRERES |
+| 668.338.687-00 | SERGIO MANOEL GOMES MARINHO |
+| 706.388.887-00 | FRANCISCO MANOEL DA CUNHA |
+| 707.778.027-91 | REGINA LIOY FERREIRA |
+| 711.139.677-49 | ANDREA LARA DE BARROS |
+| 720.066.507-00 | EDVALDA GERCINA DOS SANTOS SILVA |
+| 722.651.837-68 | GINA MARA MENEZES TANURE |
+| 724.586.667-87 | HELIO DE ARAUJO FILHO |
+| 770.895.107-00 | MARIA DE FATIMA MONTEIRO DA SILVA |
+| 804.920.707-25 | JAIME DIAS DE OLIVEIRA |
+| 827.910.407-06 | IVAN ABADESSO CARDOSO |
+| 831.002.887-34 | MARIA CRISTINA ALVES FARIAS |
+| 959.632.277-04 | KATIA CRISTINA FERREIRA BARBOSA |
+| 983.679.197-34 | NIUZA DE SOUZA GOULART |

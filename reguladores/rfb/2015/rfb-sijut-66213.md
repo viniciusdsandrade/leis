@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66213/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66213/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66213"
-sha256_texto: "7725d205e6e824732ad0c0a4abe142ec46987e1f4436597d5bb3548f10c93a84"
+sha256_texto: "56b3773f5b40094fbd640dbf098db76c57af9b4d80a5ee892f46491c0f9d8785"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 40, de 8 de julho de 2015
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RIBEIRÃO PRETO-SP, no uso da
 
 **Art.1º.** Declarar cancelada de ofício a Certidão Negativa de Débitos Relativos às Contribuições Previdenciárias e às de Terceiros nº 001412015-88888694, expedida em 07 de maio de 2015, abaixo relacionada, em conformidade com os dados constantes do respectivo dossiê administrativo:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CEI  			Nº</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>DOSSIÊ  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>51.229.94694/68</p>  		</td>  		<td>  			<p>FERNANDO  			CICARELLI DE ALMEIDA</p>  		</td>  		<td>  			<p>10010.009927/0715-76</p>  		</td>  	</tr>  </table>
+| CEI Nº | CONTRIBUINTE | DOSSIÊ Nº |
+| --- | --- | --- |
+| 51.229.94694/68 | FERNANDO CICARELLI DE ALMEIDA | 10010.009927/0715-76 |
 
 **Art. 2º.** Este Ato Declaratório entra em vigor na data de sua publicação.
 

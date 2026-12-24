@@ -23,7 +23,27 @@ O REITOR DA UNIVERSIDADE FEDERAL DO RECÔNCAVO DA BAHIA, no uso de suas atribui�
 
 Homologar o resultado final do Concurso Público de Provas e Títulos realizado por esta Universidade para os cargos da carreira do Magistério Superior, para exercício no Centro de Ciências da Saúde, conforme Edital nº 06, de 10/08/2022, publicado no DOU de 12/08/2022, nº. 153, página 185, e no sítio www.ufrb.edu.br/concursos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>CLASSIFICAÇÃO GERAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Ciências dos Alimentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Processo: 23007.00015581/2022-64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Regime: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Nível: Adjunto A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA</p><p>DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mayara Santa Rosa Lima</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Anna Beatriz Santana Luz</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fernanda Demoliner</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Wanessa Karine da Silva Lima</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>4º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mariana Martins Magalhães de Souza</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>5º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Matéria/Área de conhecimento: Práticas do Cuidado em Saúde / Enfermagem na Atenção à Saúde Mental</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23007.00014216/2022-59</p></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Regime: Dedicação Exclusiva</p></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nível: Adjunto A</p></td>      <td rowspan="1" colspan="3"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RESERVA</p><p>DE VAGA</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SITUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Juliana Costa Ribeiro Barbosa</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="1"><p>APROVADO (A)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núbia Samara Caribé de Aragão</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICADO (A) CR</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">CLASSIFICAÇÃO GERAL</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Ciências dos Alimentos</td></tr>
+<tr><td colspan="4">Processo: 23007.00015581/2022-64</td></tr>
+<tr><td colspan="4">Regime: Dedicação Exclusiva</td></tr>
+<tr><td colspan="4">Nível: Adjunto A</td></tr>
+<tr><td>NOME</td><td>RESERVA<br>DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Mayara Santa Rosa Lima</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Anna Beatriz Santana Luz</td><td>AC</td><td>2º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Fernanda Demoliner</td><td>AC</td><td>3º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td>Wanessa Karine da Silva Lima</td><td>AC</td><td>4º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td>Mariana Martins Magalhães de Souza</td><td>AC</td><td>5º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+<tr><td colspan="4">Matéria/Área de conhecimento: Práticas do Cuidado em Saúde / Enfermagem na Atenção à Saúde Mental</td></tr>
+<tr><td>Processo: 23007.00014216/2022-59</td><td colspan="3"></td></tr>
+<tr><td>Regime: Dedicação Exclusiva</td><td colspan="3"></td></tr>
+<tr><td>Nível: Adjunto A</td><td colspan="3"></td></tr>
+<tr><td>NOME</td><td>RESERVA<br>DE VAGA</td><td>CLASSIFICAÇÃO</td><td>SITUAÇÃO</td></tr>
+<tr><td>Juliana Costa Ribeiro Barbosa</td><td>AC</td><td>1º Lugar</td><td>APROVADO (A)</td></tr>
+<tr><td>Núbia Samara Caribé de Aragão</td><td>AC</td><td>2º Lugar</td><td>CLASSIFICADO (A) CR</td></tr>
+</table>
 
 1\. Os candidatos deverão manter atualizados seu endereço eletrônico e residencial, informando qualquer mudança à Coordenadoria de Desenvolvimento de Pessoal, através do e-mail concursos@progep.ufrb.edu.br.
 

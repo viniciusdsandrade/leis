@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42115/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42115/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42115"
-sha256_texto: "320e0f77b718d0044d1c644f5459691ef56097c8e78f9a6f30baf4a2c8f2716e"
+sha256_texto: "261e18f0b70da1b8fb249abee7702ebb054d00efc43df2e8acd350f5d2b506f0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FOR nº 4, de 17 de maio de 2013
@@ -43,4 +43,9 @@ Uma parcela sem recolhimento ou com recolhimento parcial, sem parcelas vincendas
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME </p>    </td>   </tr>   <tr>    <td>    <p>07.790.439/0001-04 </p>    </td>    <td>    <p>MERCANTIL APUIARES LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>10.390.649/0001-10 </p>    </td>    <td>    <p>FRANCISCO JARBAS OLIVEIRA ALMEIDA -</p>    </td>   </tr>   <tr>    <td>    <p>10.393.353/0001-52 </p>    </td>    <td>    <p>CENTRO EDUCACIONAL O BRASILEIRINHO </p>    </td>   </tr>   <tr>    <td>    <p>63.489.215/0001-38 </p>    </td>    <td>    <p>METHAL MATERIAL ELETRICO HIDRAULICO </p>    </td>   </tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 07.790.439/0001-04 | MERCANTIL APUIARES LTDA - ME |
+| 10.390.649/0001-10 | FRANCISCO JARBAS OLIVEIRA ALMEIDA - |
+| 10.393.353/0001-52 | CENTRO EDUCACIONAL O BRASILEIRINHO |
+| 63.489.215/0001-38 | METHAL MATERIAL ELETRICO HIDRAULICO |

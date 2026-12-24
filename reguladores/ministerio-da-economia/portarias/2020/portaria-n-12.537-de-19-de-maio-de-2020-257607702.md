@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Fica cancelada a habilitação provisória, relacionada a seguir:
 
-<table><tr></tr><tr><td><p>EMPRESA</p></td><td><p>CNPJ</p></td><td><p>PORTARIA N°</p></td><td><p>D.O.U</p></td></tr><tr><td><p>MADIS RODBEL SOLUÇÕES DE PONTO E ACESSO LTDA.</p></td><td><p>61.092.565/0022-65</p></td><td><p>2.279</p></td><td><p>28/01/2020</p></td></tr></table>
+| EMPRESA | CNPJ | PORTARIA N° | D.O.U |
+| --- | --- | --- | --- |
+| MADIS RODBEL SOLUÇÕES DE PONTO E ACESSO LTDA. | 61.092.565/0022-65 | 2.279 | 28/01/2020 |
 
 **Art. 2º** Fica revogada:
 

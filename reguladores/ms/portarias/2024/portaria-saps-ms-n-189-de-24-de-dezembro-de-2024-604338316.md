@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE SUBSTITUTO, no uso da atribuiçã
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.089564/2023-17</p></td>      <td rowspan="1" colspan="1"><p>XXX.228.592-XX</p></td>      <td rowspan="1" colspan="1"><p>JAQUELINE FERREIRA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1505806</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>CHAVES</p></td>      <td rowspan="1" colspan="1"><p>04/09/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.089564/2023-17 | XXX.228.592-XX | JAQUELINE FERREIRA DE OLIVEIRA | 1505806 | PA | CHAVES | 04/09/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.089564/2023-17</p></td>      <td rowspan="1" colspan="1"><p>XXX.228.592-XX</p></td>      <td rowspan="1" colspan="1"><p>JAQUELINE FERREIRA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>1205641</p></td>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>MARECHAL THAUMATURGO</p></td>      <td rowspan="1" colspan="1"><p>10/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.089564/2023-17 | XXX.228.592-XX | JAQUELINE FERREIRA DE OLIVEIRA | 1205641 | AC | MARECHAL THAUMATURGO | 10/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -195,27 +195,58 @@ O reconhecimento para Ciclo de Aplicação de 20XX será conferido:
 
 a) Para o 1º colocado de cada uma das Categorias especificadas a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Aplicação do IMGG XXX pontos</p></td>      <td rowspan="1" colspan="1"><p>Colocação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria XX</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>    </tbody>   </table>
+| Categoria | Aplicação do IMGG XXX pontos | Colocação |
+| --- | --- | --- |
+| Categoria XX |  | XXª |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações pertinentes:</p><p>· XX</p></td>     </tr>    </tbody>   </table>
+Observações pertinentes:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>Administração Pública Municipal - Não-Capitais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Grupo</p></td>      <td rowspan="1" colspan="1"><p>Habitantes</p></td>      <td rowspan="1" colspan="1"><p>PIB per capita</p></td>      <td rowspan="1" colspan="1"><p>Colocação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>XXX</p><p></p></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>XXX</p><p></p></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>XXX</p><p></p></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>XXX</p><p></p></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>XXX</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>    </tbody>   </table>
+· XX
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações pertinentes:</p><p>· XX</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">Administração Pública Municipal - Não-Capitais</td></tr>
+<tr><td>Grupo</td><td>Habitantes</td><td>PIB per capita</td><td>Colocação</td></tr>
+<tr><td>1</td><td>XXX</td><td>XXX</td><td>XXª</td></tr>
+<tr><td>2</td><td></td><td>XXX</td><td>XXª</td></tr>
+<tr><td>3</td><td>XXX</td><td>XXX</td><td>XXª</td></tr>
+<tr><td>4</td><td></td><td>XXX</td><td>XXª</td></tr>
+<tr><td>5</td><td>XXX</td><td>XXX</td><td>XXª</td></tr>
+<tr><td>6</td><td></td><td>XXX</td><td>XXª</td></tr>
+<tr><td>7</td><td>XXX</td><td>XXX</td><td>XXª</td></tr>
+<tr><td>8</td><td></td><td>XXX</td><td>XXª</td></tr>
+</table>
+
+Observações pertinentes:
+
+· XX
 
 b) Do XXº ao XXº colocado para a Categoria "validadores externos", conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Colocação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Validadores externos</p></td>      <td rowspan="1" colspan="1"><p>XXª</p></td>     </tr>    </tbody>   </table>
+| Categoria | Colocação |
+| --- | --- |
+| Validadores externos | XXª |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações pertinentes:</p><p>· XX</p></td>     </tr>    </tbody>   </table>
+Observações pertinentes:
+
+· XX
 
 #### CAPÍTULO III — DOS CRITÉRIOS DE RECONHECIMENTO PARA CLASSIFICAÇÃO
 
 a) São critérios para o reconhecimento de entes federativos, órgãos e entidades:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Aplicação do IMGG XXX Pontos</p></td>      <td rowspan="1" colspan="1"><p>Pontuação geral</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pontuação geral obtida na Certificação do Nível de Maturidade de Governança e Gestão</p></td>      <td rowspan="1" colspan="1"><p>XX</p></td>      <td rowspan="1" colspan="1"><p>Maior nota obtida no somatório</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Pontuação obtida em índice de desempenho da gestão das transferências</p></td>      <td rowspan="1" colspan="1"><p>XX</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Aplicação do IMGG XXX Pontos | Pontuação geral | Peso | Classificação |
+| --- | --- | --- | --- |
+|  | Pontuação geral obtida na Certificação do Nível de Maturidade de Governança e Gestão | XX | Maior nota obtida no somatório |
+|  | Pontuação obtida em índice de desempenho da gestão das transferências | XX |  |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações pertinentes:</p><p>· O período de avaliação a ser considerado para fins de cálculo da pontuação do índice será XXX, conforme XXX.</p><p>· Quando o órgão ou entidade não realizar transferências de recursos da União, será considerada a pontuação do índice do respectivo ente federativo ao qual o órgão ou entidade está vinculado.</p><p>· OUTRAS OBSERVAÇÕES PERTINENTES</p></td>     </tr>    </tbody>   </table>
+Observações pertinentes:
+
+· O período de avaliação a ser considerado para fins de cálculo da pontuação do índice será XXX, conforme XXX.
+
+· Quando o órgão ou entidade não realizar transferências de recursos da União, será considerada a pontuação do índice do respectivo ente federativo ao qual o órgão ou entidade está vinculado.
+
+· OUTRAS OBSERVAÇÕES PERTINENTES
 
 b) Critério para o reconhecimento dos validadores externos:
 
@@ -223,9 +254,19 @@ b) Critério para o reconhecimento dos validadores externos:
 
 #### CAPÍTULO IV — DOS CRITÉRIOS DE DESEMPATE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Administração Pública</p></td>      <td rowspan="1" colspan="1"><p>Instrumento</p></td>      <td rowspan="1" colspan="1"><p>Critério</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Entes federativos, órgãos e entidades</p></td>      <td rowspan="1" colspan="1"><p>Aplicação do IMGG XXX Pontos</p></td>      <td rowspan="1" colspan="1"><p>Maior nota obtida na Certificação do Nível de Maturidade de Governança e Gestão para o Critério XX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Maior nota na Certificação do Nível de Maturidade de Governança e Gestão para o Critério XX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Maior quantidade de validações externas realizadas pelos Validadores Externos atuantes com vínculo funcional no órgão ou entidade, no período de XX/XX/20XX a XX/XX/20XX</p></td>     </tr>    </tbody>   </table>
+| Administração Pública | Instrumento | Critério |
+| --- | --- | --- |
+| Entes federativos, órgãos e entidades | Aplicação do IMGG XXX Pontos | Maior nota obtida na Certificação do Nível de Maturidade de Governança e Gestão para o Critério XX |
+|  |  | Maior nota na Certificação do Nível de Maturidade de Governança e Gestão para o Critério XX |
+|  |  | Maior quantidade de validações externas realizadas pelos Validadores Externos atuantes com vínculo funcional no órgão ou entidade, no período de XX/XX/20XX a XX/XX/20XX |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações pertinentes:</p><p>· Caso o empate se mantenha, serão contemplados para o Reconhecimento, todos os empatados com a mesma classificação final.</p><p>· Ocorrendo empate entre os Validadores Externos, será alcançado pelo Reconhecimento o validador com mais tempo de atuação.</p><p>· OUTRAS OBSERVAÇÕES PERTINENTES</p></td>     </tr>    </tbody>   </table>
+Observações pertinentes:
+
+· Caso o empate se mantenha, serão contemplados para o Reconhecimento, todos os empatados com a mesma classificação final.
+
+· Ocorrendo empate entre os Validadores Externos, será alcançado pelo Reconhecimento o validador com mais tempo de atuação.
+
+· OUTRAS OBSERVAÇÕES PERTINENTES
 
 #### CAPÍTULO V — DO TIPO DE RECONHECIMENTO
 
@@ -233,7 +274,11 @@ b) Critério para o reconhecimento dos validadores externos:
 
 a) Modelos: XX
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Observações pertinentes:</p><p>· A aplicação de símbolos e marcas seguirá o padrão estabelecido pelo Ministério da Gestão e da Inovação em Serviços Públicos e pela Presidência da República.</p><p>· OUTRAS OBSERVAÇÕES PERTINENTES</p></td>     </tr>    </tbody>   </table>
+Observações pertinentes:
+
+· A aplicação de símbolos e marcas seguirá o padrão estabelecido pelo Ministério da Gestão e da Inovação em Serviços Públicos e pela Presidência da República.
+
+· OUTRAS OBSERVAÇÕES PERTINENTES
 
 #### CAPÍTULO VI — COMITÊ DE SELEÇÃO
 
@@ -247,7 +292,12 @@ a) Modelos: XX
 
 #### CAPÍTULO VII — CRONOGRAMA E ETAPAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Etapa</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Composição do Comitê de Seleção</p></td>      <td rowspan="1" colspan="1"><p>XX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Seleção dos entes federativos, órgãos e entidades</p></td>      <td rowspan="1" colspan="1"><p>XX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado</p></td>      <td rowspan="1" colspan="1"><p>XX</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento de reconhecimento</p></td>      <td rowspan="1" colspan="1"><p>XX</p></td>     </tr>    </tbody>   </table>
+| Etapa | Data |
+| --- | --- |
+| Composição do Comitê de Seleção | XX |
+| Seleção dos entes federativos, órgãos e entidades | XX |
+| Resultado | XX |
+| Evento de reconhecimento | XX |
 
 #### CAPÍTULO VIII — DIVULGAÇÃO
 

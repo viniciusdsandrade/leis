@@ -164,69 +164,147 @@ Relação das instituições financeiras e das demais instituições autorizadas
   
 I. Administradoras de consórcio
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação, exceto administradoras integrantes de conglomerado financeiro cuja instituição líder tenha sede no estado de São Paulo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>Administradoras integrantes de conglomerado financeiro cuja instituição líder tenha sede no estado de São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Gerência Técnica em Curitiba (GTCUR) | Todas as unidades da Federação, exceto administradoras integrantes de conglomerado financeiro cuja instituição líder tenha sede no estado de São Paulo |
+| Gerência Técnica em São Paulo (GTSPA) | Administradoras integrantes de conglomerado financeiro cuja instituição líder tenha sede no estado de São Paulo |
 
 II. Bancos
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Organização do Sistema Financeiro (Difin)</p> 			</td> 			<td> 			<p>Distrito Federal, exceto bancos cooperativos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Belo Horizonte (GTBHO)</p> 			</td> 			<td> 			<p>Goiás, Minas Gerais, Tocantins e bancos cooperativos sediados no Distrito Federal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Mato Grosso, Mato Grosso do Sul e Paraná</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Rio Grande do Sul e Santa Catarina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Espírito Santo e Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Salvador (GTSAL)</p> 			</td> 			<td> 			<p>Bahia e Sergipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Organização do Sistema Financeiro (Difin) | Distrito Federal, exceto bancos cooperativos |
+| Gerência Técnica em Belo Horizonte (GTBHO) | Goiás, Minas Gerais, Tocantins e bancos cooperativos sediados no Distrito Federal |
+| Gerência Técnica em Curitiba (GTCUR) | Mato Grosso, Mato Grosso do Sul e Paraná |
+| Gerência Técnica em Porto Alegre (GTPAL) | Rio Grande do Sul e Santa Catarina |
+| Gerência Técnica no Recife (GTREC) | Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Espírito Santo e Rio de Janeiro |
+| Gerência Técnica em Salvador (GTSAL) | Bahia e Sergipe |
+| Gerência Técnica em São Paulo (GTSPA) | São Paulo |
 
 III - Sociedades corretoras de câmbio
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Espírito Santo, Mato Grosso, Mato Grosso do Sul, Paraná e Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Distrito Federal, Goiás, Minas Gerais, Rio Grande do Sul, Santa Catarina e Tocantins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia, Roraima e Sergipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Gerência Técnica em Curitiba (GTCUR) | Espírito Santo, Mato Grosso, Mato Grosso do Sul, Paraná e Rio de Janeiro |
+| Gerência Técnica em Porto Alegre (GTPAL) | Distrito Federal, Goiás, Minas Gerais, Rio Grande do Sul, Santa Catarina e Tocantins |
+| Gerência Técnica no Recife (GTREC) | Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia, Roraima e Sergipe |
+| Gerência Técnica em São Paulo (GTSPA) | São Paulo |
 
 IV. Sociedades corretoras de títulos e valores mobiliários
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação, exceto São Paulo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Todas as unidades da Federação, exceto São Paulo |
+| Gerência Técnica em São Paulo (GTSPA) | São Paulo |
 
 V. Sociedades distribuidoras de títulos e valores mobiliários
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação, exceto São Paulo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Todas as unidades da Federação, exceto São Paulo |
+| Gerência Técnica em São Paulo (GTSPA) | São Paulo |
 
 VI. Sociedades de crédito ao microempreendedor e à empresa de pequeno porte
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação, exceto Bahia, Goiás, Minas Gerais, São Paulo, Sergipe e Tocantins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Salvador (GTSAL)</p> 			</td> 			<td> 			<p>Bahia, Goiás, Minas Gerais, São Paulo, Sergipe e Tocantins</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Gerência Técnica no Recife (GTREC) | Todas as unidades da Federação, exceto Bahia, Goiás, Minas Gerais, São Paulo, Sergipe e Tocantins |
+| Gerência Técnica em Salvador (GTSAL) | Bahia, Goiás, Minas Gerais, São Paulo, Sergipe e Tocantins |
 
 VII. Sociedades de crédito, financiamento e investimento
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação, exceto Espírito Santo, Rio de Janeiro e São Paulo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>Espírito Santo, Rio de Janeiro e São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Gerência Técnica em Porto Alegre (GTPAL) | Todas as unidades da Federação, exceto Espírito Santo, Rio de Janeiro e São Paulo |
+| Gerência Técnica em São Paulo (GTSPA) | Espírito Santo, Rio de Janeiro e São Paulo |
 
 VIII. Sociedades de crédito direto e sociedades de empréstimos entre pessoas
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Organização do Sistema Financeiro (Difin)</p> 			</td> 			<td> 			<p>Distrito Federal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Belo Horizonte (GTBHO)</p> 			</td> 			<td> 			<p>Goiás, Minas Gerais, Tocantins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Mato Grosso, Mato Grosso do Sul e Paraná</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Rio Grande do Sul e Santa Catarina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Espírito Santo e Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Salvador (GTSAL)</p> 			</td> 			<td> 			<p>Bahia e Sergipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Organização do Sistema Financeiro (Difin) | Distrito Federal |
+| Gerência Técnica em Belo Horizonte (GTBHO) | Goiás, Minas Gerais, Tocantins |
+| Gerência Técnica em Curitiba (GTCUR) | Mato Grosso, Mato Grosso do Sul e Paraná |
+| Gerência Técnica em Porto Alegre (GTPAL) | Rio Grande do Sul e Santa Catarina |
+| Gerência Técnica no Recife (GTREC) | Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Espírito Santo e Rio de Janeiro |
+| Gerência Técnica em Salvador (GTSAL) | Bahia e Sergipe |
+| Gerência Técnica em São Paulo (GTSPA) | São Paulo |
 
 IX. Confederações de crédito, cooperativas centrais de crédito e cooperativas de crédito singulares não filiadas a centrais
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Belo Horizonte (GTBHO)</p> 			</td> 			<td> 			<p>Minas Gerais e São Paulo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Goiás, Mato Grosso, Mato Grosso do Sul, Paraná e Tocantins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Rio Grande do Sul e Santa Catarina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Espírito Santo e Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Salvador (GTSAL)</p> 			</td> 			<td> 			<p>Bahia, Distrito Federal e Sergipe</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Gerência Técnica em Belo Horizonte (GTBHO) | Minas Gerais e São Paulo |
+| Gerência Técnica em Curitiba (GTCUR) | Goiás, Mato Grosso, Mato Grosso do Sul, Paraná e Tocantins |
+| Gerência Técnica em Porto Alegre (GTPAL) | Rio Grande do Sul e Santa Catarina |
+| Gerência Técnica no Recife (GTREC) | Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Espírito Santo e Rio de Janeiro |
+| Gerência Técnica em Salvador (GTSAL) | Bahia, Distrito Federal e Sergipe |
 
 X. Cooperativas de crédito singulares filiadas a cooperativas centrais de crédito
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede da cooperativa central de crédito à qual a cooperativa singular é filiada ou do Domicílio do grupo organizador do pleito</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Belo Horizonte (GTBHO)</p> 			</td> 			<td> 			<p>Minas Gerais e São Paulo</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Goiás, Mato Grosso, Mato Grosso do Sul, Paraná e Tocantins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Rio Grande do Sul e Santa Catarina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Espírito Santo e Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Salvador (GTSAL)</p> 			</td> 			<td> 			<p>Bahia, Distrito Federal e Sergipe</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede da cooperativa central de crédito à qual a cooperativa singular é filiada ou do Domicílio do grupo organizador do pleito |
+| --- | --- |
+| Gerência Técnica em Belo Horizonte (GTBHO) | Minas Gerais e São Paulo |
+| Gerência Técnica em Curitiba (GTCUR) | Goiás, Mato Grosso, Mato Grosso do Sul, Paraná e Tocantins |
+| Gerência Técnica em Porto Alegre (GTPAL) | Rio Grande do Sul e Santa Catarina |
+| Gerência Técnica no Recife (GTREC) | Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Espírito Santo e Rio de Janeiro |
+| Gerência Técnica em Salvador (GTSAL) | Bahia, Distrito Federal e Sergipe |
 
 XI. Arranjos de pagamento integrantes do SPB
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Arranjos de Pagamento (Dipag)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Arranjos de Pagamento (Dipag) | Todas as unidades da Federação |
 
 XII. Câmaras e Prestadores de Serviços de Compensação e de Liquidação
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Infraestruturas do Mercado Financeiro (Dimef)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Infraestruturas do Mercado Financeiro (Dimef) | Todas as unidades da Federação |
 
 XIII. Entidades Registradoras de Ativos Financeiros
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Infraestruturas do Mercado Financeiro (Dimef)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Infraestruturas do Mercado Financeiro (Dimef) | Todas as unidades da Federação |
 
 XIV. Entidades de Depósitos Centralizados de Ativos Financeiros
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Infraestruturas do Mercado Financeiro (Dimef)</p> 			</td> 			<td> 			<p>Todas as unidades da Federação</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Infraestruturas do Mercado Financeiro (Dimef) | Todas as unidades da Federação |
 
 X. Instituições de Pagamento
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Organização do Sistema Financeiro (Difin)*</p> 			</td> 			<td> 			<p>Distrito Federal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Belo Horizonte (GTBHO)</p> 			</td> 			<td> 			<p>Goiás, Minas Gerais e Tocantins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Mato Grosso, Mato Grosso do Sul e Paraná</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Rio Grande do Sul e Santa Catarina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Acre, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia, Roraima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Espírito Santo e Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Salvador (GTSAL)</p> 			</td> 			<td> 			<p>Alagoas, Bahia e Sergipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Organização do Sistema Financeiro (Difin)\* | Distrito Federal |
+| Gerência Técnica em Belo Horizonte (GTBHO) | Goiás, Minas Gerais e Tocantins |
+| Gerência Técnica em Curitiba (GTCUR) | Mato Grosso, Mato Grosso do Sul e Paraná |
+| Gerência Técnica em Porto Alegre (GTPAL) | Rio Grande do Sul e Santa Catarina |
+| Gerência Técnica no Recife (GTREC) | Acre, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia, Roraima |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Espírito Santo e Rio de Janeiro |
+| Gerência Técnica em Salvador (GTSAL) | Alagoas, Bahia e Sergipe |
+| Gerência Técnica em São Paulo (GTSPA) | São Paulo |
 
 (\*) A Divisão de Organização do Sistema Financeiro (Difin) analisará todos os processos de autorização para funcionamento de Instituições de Pagamento (IPs), autorização para a prestação de serviços de pagamento por instituição autorizada a funcionar pelo Banco Central do Brasil e autorização para prestação de nova modalidade de serviço de pagamento, independentemente da unidade da Federação em que estiver localizada a sede ou domicílio da IP. Demais pleitos relacionados a IPs devem ser direcionados aos respectivos componentes do Deorf apresentados na tabela acima.  
   
 XVI. Demais instituições pleiteantes
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Destino</p> 			</td> 			<td> 			<p>Local da Sede ou do Domicílio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Divisão de Organização do Sistema Financeiro (Difin)</p> 			</td> 			<td> 			<p>Distrito Federal</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Belo Horizonte (GTBHO)</p> 			</td> 			<td> 			<p>Goiás, Minas Gerais, Tocantins</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Curitiba (GTCUR)</p> 			</td> 			<td> 			<p>Mato Grosso, Mato Grosso do Sul e Paraná</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Porto Alegre (GTPAL)</p> 			</td> 			<td> 			<p>Rio Grande do Sul e Santa Catarina</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Recife (GTREC)</p> 			</td> 			<td> 			<p>Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica no Rio de Janeiro (GTRJA)</p> 			</td> 			<td> 			<p>Espírito Santo e Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em Salvador (GTSAL)</p> 			</td> 			<td> 			<p>Bahia e Sergipe</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gerência Técnica em São Paulo (GTSPA)</p> 			</td> 			<td> 			<p>São Paulo</p> 			</td> 		</tr> 	</tbody> </table>
+| Destino | Local da Sede ou do Domicílio |
+| --- | --- |
+| Divisão de Organização do Sistema Financeiro (Difin) | Distrito Federal |
+| Gerência Técnica em Belo Horizonte (GTBHO) | Goiás, Minas Gerais, Tocantins |
+| Gerência Técnica em Curitiba (GTCUR) | Mato Grosso, Mato Grosso do Sul e Paraná |
+| Gerência Técnica em Porto Alegre (GTPAL) | Rio Grande do Sul e Santa Catarina |
+| Gerência Técnica no Recife (GTREC) | Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Rondônia e Roraima |
+| Gerência Técnica no Rio de Janeiro (GTRJA) | Espírito Santo e Rio de Janeiro |
+| Gerência Técnica em Salvador (GTSAL) | Bahia e Sergipe |
+| Gerência Técnica em São Paulo (GTSPA) | São Paulo |
 
 ANEXO III À CARTA CIRCULAR Nº 4.017, DE 20 DE MARÇO DE 2020
 

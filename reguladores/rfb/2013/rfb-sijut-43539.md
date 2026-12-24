@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43539/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43539/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43539"
-sha256_texto: "40673c308352b4106bbc6e4ee739e27e78a7fcd4a19c2b00825750eeccb690a2"
+sha256_texto: "c1ea1b31a613d623f616f2813919e72a94e0deb6d7cff28c6912bc4dc021fb4a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 16, de 14 de junho de 2013
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lhe são c
 
 Nome: CARLOS JOSE DA SILVA
 
-<table>   <tr>    <td>    <p>CPFs CANCELADOS </p>    </td>   </tr>   <tr>    <td>    <p>137.990.406-41</p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+137.990.406-41
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

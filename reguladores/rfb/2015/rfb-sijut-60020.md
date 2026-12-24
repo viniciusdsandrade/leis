@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60020/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60020/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60020"
-sha256_texto: "08619757689e784941a4aa908d40fccd7a575aa19dd1f5eb556e605c84d12d24"
+sha256_texto: "6fb4c40c56c6ad0b77f0e240db4524c6891bf18bb19c85a0b00f703ca218d3d4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 2, de 5 de janeiro de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RECICLACO  			DISTRIBUIDORA DE METAIS LTDA - ME</p>  		</td>  		<td>  			<p>08.300.763/0001-60</p>  		</td>  		<td>  			<p>19515.720409/2014-88</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| RECICLACO DISTRIBUIDORA DE METAIS LTDA - ME | 08.300.763/0001-60 | 19515.720409/2014-88 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 50, de 14 de outubro de 2014, publicado no DOU nº 202, de 20 de outubro de 2014, pág. 107, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

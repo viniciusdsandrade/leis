@@ -59,4 +59,9 @@ JOAO GABBARDO DOS REIS
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>GO</p></td><td><p>AMORINOPOLIS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>11306532000119002</p></td><td><p>19610018</p></td><td><p>120.000,00</p></td><td><p>120.000,00</p></td><td><p>10301201585810052</p></td></tr><tr><td><p>MG</p></td><td><p>JUIZ DE FORA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE JUIZ DE FORA</p></td><td><p>17783226000119014</p></td><td><p>29750019</p></td><td><p>644.523,00</p></td><td><p>644.523,00</p></td><td><p>10301201585810031</p></td></tr><tr><td><p>MG</p></td><td><p>JUIZ DE FORA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE JUIZ DE FORA</p></td><td><p>17783226000119016</p></td><td><p>29750019</p></td><td><p>294.720,00</p></td><td><p>294.720,00</p></td><td><p>10301201585810031</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>1.059.243,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | AMORINOPOLIS | FUNDO MUNICIPAL DE SAUDE | 11306532000119002 | 19610018 | 120.000,00 | 120.000,00 | 10301201585810052 |
+| MG | JUIZ DE FORA | FUNDO MUNICIPAL DE SAUDE DE JUIZ DE FORA | 17783226000119014 | 29750019 | 644.523,00 | 644.523,00 | 10301201585810031 |
+| MG | JUIZ DE FORA | FUNDO MUNICIPAL DE SAUDE DE JUIZ DE FORA | 17783226000119016 | 29750019 | 294.720,00 | 294.720,00 | 10301201585810031 |
+| TOTAL | 3 PROPOSTAS |  | 1.059.243,00 |  |  |  |  |

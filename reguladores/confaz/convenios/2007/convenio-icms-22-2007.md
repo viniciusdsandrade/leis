@@ -45,7 +45,8 @@ b) o código 27 à TABELA DE MODELOS DE DOCUMENTOS FISCAIS do subitem 3.3.1 do i
 
 "
 
-<table><tr><td>                  <p>       27      </p>     </td>     <td>                  <p>       Nota Fiscal de Serviço de Transporte Ferroviário, modelo 27      </p>     </td>    </tr></table>
+| 27 | Nota Fiscal de Serviço de Transporte Ferroviário, modelo 27 |
+| --- | --- |
 
 ";
 

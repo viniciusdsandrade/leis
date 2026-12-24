@@ -47,4 +47,9 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Gestor</p></td><td><p>Estabelecimento</p></td><td><p>CNES</p></td><td><p>Gestão</p></td><td><p>Serviço</p></td><td><p>Unidade</p></td><td><p>Valor Anual</p></td><td><p>Processo</p></td></tr><tr><td><p>220790</p></td><td><p>PI</p></td><td><p>PEDRO II</p></td><td><p>HOSPITAL SANTA CRUZ</p></td><td><p>2323559</p></td><td><p>ESTADUAL</p></td><td><p>IHAC</p></td><td><p>1</p></td><td><p>4.620,77</p></td><td><p>25000.072167/2018-31</p></td></tr><tr><td><p>221100</p></td><td><p>PI</p></td><td><p>TERESINA</p></td><td><p>UNIDADE DE SAUDE SATELITE</p></td><td><p>2679639</p></td><td><p>MUNICIPAL</p></td><td><p>IHAC</p></td><td><p>1</p></td><td><p>33.368,91</p></td><td><p>25000.072167/2018-31</p></td></tr><tr><td><p>220830</p></td><td><p>PI</p></td><td><p>PIRACURUCA</p></td><td><p>MATERNIDADE MUNICIPAL DE PIRACURUCA</p></td><td><p>2315386</p></td><td><p>MUNICIPAL</p></td><td><p>IHAC</p></td><td><p>1</p></td><td><p>14.029,95</p></td><td><p>25000.072167/2018-31</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$ 52.019,63</p></td></tr></table>
+| IBGE | UF | Gestor | Estabelecimento | CNES | Gestão | Serviço | Unidade | Valor Anual | Processo |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 220790 | PI | PEDRO II | HOSPITAL SANTA CRUZ | 2323559 | ESTADUAL | IHAC | 1 | 4.620,77 | 25000.072167/2018-31 |
+| 221100 | PI | TERESINA | UNIDADE DE SAUDE SATELITE | 2679639 | MUNICIPAL | IHAC | 1 | 33.368,91 | 25000.072167/2018-31 |
+| 220830 | PI | PIRACURUCA | MATERNIDADE MUNICIPAL DE PIRACURUCA | 2315386 | MUNICIPAL | IHAC | 1 | 14.029,95 | 25000.072167/2018-31 |
+| TOTAL | R$ 52.019,63 |  |  |  |  |  |  |  |  |

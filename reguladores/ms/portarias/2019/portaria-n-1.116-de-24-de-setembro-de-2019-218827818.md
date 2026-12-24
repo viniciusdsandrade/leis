@@ -27,7 +27,9 @@ Considerando a Nota Técnica nº 49, constante no NUP 25000.195867/2018-01, da C
 
 **Art. 1º** Fica habilitada, no código 12.02 - Procedimentos cirúrgicos, diagnósticos ou terapêuticos, com 4 leitos em regime de Hospital Dia, a unidade de saúde a seguir relacionada:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>ENTIDADE</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>ES</p></td><td><p>Vila Velha</p></td><td><p>2494442</p></td><td><p>28.127.926/0001-61</p></td><td><p>Hospital Evangélico de Vila Velha</p></td><td><p>Estadual</p></td></tr></table>
+| UF | MUNICÍPIO | CNES | CNPJ | ENTIDADE | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| ES | Vila Velha | 2494442 | 28.127.926/0001-61 | Hospital Evangélico de Vila Velha | Estadual |
 
 **Art. 2º** A habilitação concedida por esta Portaria, não acarretará alteração no teto financeiro do Município de Vila Velha/ES.
 

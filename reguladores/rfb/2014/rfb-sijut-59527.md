@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59527/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59527/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59527"
-sha256_texto: "5b51e34df6d13c26d2120946e3361385354be36e36e1cde67ee73b0d1ff61e4d"
+sha256_texto: "2fc0e68ee2cc0304ec69f57cfd22a68fbefc907b16fb32f54c5410ba654b3672"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/POA nº 101, de 17 de dezembro de 2014
@@ -25,7 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE - RS, no uso das atribui
 
 DECLARA anulado de ofício o ato de concessão de inscrição no CNPJ por vício ou fraude com data retroativa a 08/01/2010.
 
-<table>  	<col>  	<tr>  		<td>  			<p>CNPJ nº  			11.447.880/0001-65 - MARCO A DANTAS - ME.</p>  		</td>  	</tr>  </table>
+CNPJ nº 11.447.880/0001-65 - MARCO A DANTAS - ME.
 
 A anulação a que se refere este Ato Declaratório Executivo implicará o cancelamento da inscrição no CNPJ e produzirá efeitos a partir do termo inicial de vigência do ato declarado nulo.
 

@@ -31,7 +31,18 @@ ANEXO I À PORTARIA Nº 3.352/SIA, DE 30 DE OUTUBRO DE 2018.
 
 Processos de Autorização para Construção Inicial e Autorização para Modificação de Características Físicas1de Aeródromos
 
-<table><tr></tr><tr><td></td><td><p>Tipo de processo a ser solicitado</p></td></tr><tr><td><p>Documentação a ser entregue à ANAC</p></td><td><p>Autorização prévia para construção de aeródromo de uso privado2</p></td><td><p>Autorização prévia para modificação de característica física de aeródromo de uso privado1</p></td><td><p>Autorização prévia para construção de aeródromo de uso público</p></td></tr><tr><td><p>1. Formulário Qualificação De Responsáveis3</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>2. Requerimento de Autorização Prévia para Construção Inicial de Aeródromo Público ou Privado3</p></td><td><p>X</p></td><td></td><td><p>X</p></td></tr><tr><td><p>3. Requerimento de Autorização Prévia para Modificação de Característica Física de Aeródromo Privado3</p></td><td></td><td><p>X</p></td><td></td></tr><tr><td><p>4. Parecer do COMAER</p></td><td><p>X</p><p>se estiver em faixa de fronteira4</p></td><td></td><td><p>X</p><p>se estiver em faixa de fronteira4</p></td></tr><tr><td><p>5. Comprovação de titularidade da área onde se pretende construir o aeródromo para encaminhamento ao CDN</p></td><td><p>cX</p><p>se estiver em faixa de fronteira4</p></td><td></td><td><p>X</p><p>se estiver em faixa de fronteira4</p></td></tr><tr><td><p>6. Cópia do comprovante de pagamento da TFAC (O pagamento é obrigatório, mas o envio da cópia do comprovante é opcional, visto que os dados necessários estão previstos no Requerimento)</p></td><td><p>X</p><p>opcional</p></td><td></td><td></td></tr><tr><td><p>7. Cópia da ART de PROJETO5 e respectivo comprovante de pagamento junto ao CREA (Opcional, visto que os dados necessários estão previstos no Requerimento. A anexação de cópia da ART somente é necessária se o site do CREA não permitir a conferência online a partir dos dados informados no Requerimento)</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>Dos Prazos</p></td><td></td><td></td><td></td></tr><tr><td><p>1. Prazo de análise, antecedência mínima para apresentação da documentação</p></td><td><p>60</p><p>Dias6</p></td><td><p>60</p><p>Dias</p></td><td><p>60</p><p>Dias6</p></td></tr></table>
+|  | Tipo de processo a ser solicitado |  |  |
+| --- | --- | --- | --- |
+| Documentação a ser entregue à ANAC | Autorização prévia para construção de aeródromo de uso privado2 | Autorização prévia para modificação de característica física de aeródromo de uso privado1 | Autorização prévia para construção de aeródromo de uso público |
+| 1. Formulário Qualificação De Responsáveis3 | X | X | X |
+| 2. Requerimento de Autorização Prévia para Construção Inicial de Aeródromo Público ou Privado3 | X |  | X |
+| 3. Requerimento de Autorização Prévia para Modificação de Característica Física de Aeródromo Privado3 |  | X |  |
+| 4. Parecer do COMAER | X<br>se estiver em faixa de fronteira4 |  | X<br>se estiver em faixa de fronteira4 |
+| 5. Comprovação de titularidade da área onde se pretende construir o aeródromo para encaminhamento ao CDN | cX<br>se estiver em faixa de fronteira4 |  | X<br>se estiver em faixa de fronteira4 |
+| 6. Cópia do comprovante de pagamento da TFAC (O pagamento é obrigatório, mas o envio da cópia do comprovante é opcional, visto que os dados necessários estão previstos no Requerimento) | X<br>opcional |  |  |
+| 7. Cópia da ART de PROJETO5 e respectivo comprovante de pagamento junto ao CREA (Opcional, visto que os dados necessários estão previstos no Requerimento. A anexação de cópia da ART somente é necessária se o site do CREA não permitir a conferência online a partir dos dados informados no Requerimento) | X | X | X |
+| Dos Prazos |  |  |  |
+| 1. Prazo de análise, antecedência mínima para apresentação da documentação | 60<br>Dias6 | 60<br>Dias | 60<br>Dias6 |
 
 1A previsão de autorização de modificação de características físicas para aeródromos de uso público está englobada em processo denominado "Anuência para execução de obra ou serviço de manutenção em aeródromo público" e a documentação necessária deve ser verificada no Anexo I à Portaria nº 3.352, de 30 de outubro de 2018.
 
@@ -51,7 +62,17 @@ ANEXO II À PORTARIA Nº 3.352/SIA, DE 30 DE OUTUBRO DE 2018.
 
 Processos de Cadastramento de Aeródromo Privado
 
-<table><tr></tr><tr><td></td><td><p>Tipo de processo a ser solicitado</p></td></tr><tr><td><p>Documentação a ser entregue à ANAC</p></td><td><p>Inscrição (Abertura ao Tráfego)</p></td><td><p>Renovação Cadastral</p></td><td><p>Alteração Cadastral</p></td><td><p>Renovação com Alteração Cadastral</p></td><td><p>Exclusão do Cadastro por interesse do proprietário</p></td><td><p>Exclusão do Cadastro por solicitação de terceiro(s)</p></td></tr><tr><td><p>1. Formulário Qualificação De Responsáveis1</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>2. Requerimento de Cadastramento ou Alteração Cadastral de Aeródromo Privado1, 2</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>3. Justificativa para solicitação de exclusão de aeródromo cadastrado</p></td><td></td><td></td><td></td><td></td><td></td><td><p>X</p></td></tr><tr><td><p>4. Parecer do COMAER</p></td><td><p>X</p></td><td></td><td><p>X</p><p>se aplicável3</p></td><td><p>X</p><p>se aplicável3</p></td><td></td><td></td></tr><tr><td><p>5. Cópia do comprovante de pagamento da TFAC (O pagamento é obrigatório, mas o envio da cópia do comprovante é opcional, visto que os dados necessários estão previstos no Requerimento)</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p><p>se aplicável4</p></td><td><p>X</p></td><td></td><td></td></tr><tr><td><p>6. Cópia da ART de EXECUÇÃO5 e respectivo comprovante de pagamento junto ao CREA (Opcional, visto que os dados necessários estão previstos no Requerimento. A anexação de cópia da ART somente é necessária se o site do CREA não permitir a conferência online a partir dos dados informados no Requerimento)</p></td><td><p>X</p></td><td></td><td><p>X</p><p>se aplicável6</p></td><td><p>X</p><p>se aplicável6</p></td><td></td><td></td></tr><tr><td><p>Dos Prazos</p></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>1. Prazo de análise, antecedência mínima para apresentação da documentação</p></td><td><p>60</p><p>dias</p></td><td><p>60</p><p>dias</p></td><td><p>60</p><p>dias</p></td><td><p>60</p><p>dias</p></td><td><p>60</p><p>dias</p></td><td><p>60</p><p>dias</p></td></tr></table>
+|  | Tipo de processo a ser solicitado |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Documentação a ser entregue à ANAC | Inscrição (Abertura ao Tráfego) | Renovação Cadastral | Alteração Cadastral | Renovação com Alteração Cadastral | Exclusão do Cadastro por interesse do proprietário | Exclusão do Cadastro por solicitação de terceiro(s) |
+| 1. Formulário Qualificação De Responsáveis1 | X | X | X | X | X | X |
+| 2. Requerimento de Cadastramento ou Alteração Cadastral de Aeródromo Privado1, 2 | X | X | X | X | X | X |
+| 3. Justificativa para solicitação de exclusão de aeródromo cadastrado |  |  |  |  |  | X |
+| 4. Parecer do COMAER | X |  | X<br>se aplicável3 | X<br>se aplicável3 |  |  |
+| 5. Cópia do comprovante de pagamento da TFAC (O pagamento é obrigatório, mas o envio da cópia do comprovante é opcional, visto que os dados necessários estão previstos no Requerimento) | X | X | X<br>se aplicável4 | X |  |  |
+| 6. Cópia da ART de EXECUÇÃO5 e respectivo comprovante de pagamento junto ao CREA (Opcional, visto que os dados necessários estão previstos no Requerimento. A anexação de cópia da ART somente é necessária se o site do CREA não permitir a conferência online a partir dos dados informados no Requerimento) | X |  | X<br>se aplicável6 | X<br>se aplicável6 |  |  |
+| Dos Prazos |  |  |  |  |  |  |
+| 1. Prazo de análise, antecedência mínima para apresentação da documentação | 60<br>dias | 60<br>dias | 60<br>dias | 60<br>dias | 60<br>dias | 60<br>dias |
 
 ¹ Formulário do tipo Excel, de extensão "xlsm", que deve ser aberto com a habilitação de macros antes de ser preenchido. Ao salvar o formulário para envio, deve ser mantida a opção "pasta de trabalho habilitada para macro".
 
@@ -71,7 +92,21 @@ ANEXO III À PORTARIA Nº 3.352/SIA, DE 30 DE OUTUBRO DE 2018.
 
 Processos de Cadastramento de Aeródromo Público1
 
-<table><tr></tr><tr><td></td><td><p>Tipo de processo a ser solicitado</p></td></tr><tr><td><p>Documentação a ser entregue à ANAC</p></td><td><p>Inscrição (Abertura ao Tráfego)</p></td><td><p>Renovação Cadastral</p></td><td><p>Alteração Cadastral</p></td><td><p>Designação ou alteração nas características de aeroporto como internacional</p></td><td><p>Desinterdição (Atualização Cadastral para Reabertura ao Tráfego)</p></td></tr><tr><td><p>1. Formulário Qualificação De Responsáveis²</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público2, 3</p></td><td><p>X</p></td><td></td><td><p>X</p><p>se aplicável4</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>3. Requerimento de Cadastramento ou Alteração Cadastral de Aeródromo Público²</p></td><td><p>X</p></td><td><p>X</p></td><td><p>X</p></td><td></td><td></td></tr><tr><td><p>4. Requerimento para Desinterdição de Aeródromo Público (e anexos)</p></td><td></td><td></td><td></td><td></td><td><p>X</p></td></tr><tr><td><p>5. Parecer do COMAER</p></td><td><p>X</p></td><td></td><td><p>X</p><p>se aplicável5</p></td><td></td><td></td></tr><tr><td><p>6. Cópia da ART de EXECUÇÃO e respectivo comprovante de pagamento junto ao CREA Opcional, visto que os dados necessários estão previstos no Requerimento</p></td><td><p>X</p></td><td></td><td><p>X</p></td><td></td><td></td></tr><tr><td><p>7. Notificação de Término de Obra em Aeródromo Público 6</p></td><td><p>X</p></td><td></td><td><p>X</p><p>se aplicável6</p></td><td></td><td></td></tr><tr><td><p>8. Requerimento para designação de aeroporto</p></td><td></td><td></td><td></td><td><p>X</p></td><td></td></tr><tr><td><p>9. Decisão administrativa que ateste a capacidade de atendimento às operações de tráfego aéreo Internacional emitido - pela Secretaria da Receita Federal do Brasil - RFB; - pelo Departamento de Polícia Federal - DPF; - pelo Agência Nacional de Vigilância Sanitária - ANVISA;</p></td><td></td><td></td><td></td><td><p>X</p></td><td></td></tr><tr><td><p>- pela Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Dos Prazos</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>1. Prazo de análise, antecedência mínima para apresentação da documentação</p></td><td><p>120</p><p>Dias6</p></td><td><p>60</p><p>Dias</p></td><td><p>120</p><p>Dias6</p></td><td><p>60</p><p>Dias7</p></td><td><p>60</p><p>Dias8</p></td></tr></table>
+|  | Tipo de processo a ser solicitado |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Documentação a ser entregue à ANAC | Inscrição (Abertura ao Tráfego) | Renovação Cadastral | Alteração Cadastral | Designação ou alteração nas características de aeroporto como internacional | Desinterdição (Atualização Cadastral para Reabertura ao Tráfego) |
+| 1. Formulário Qualificação De Responsáveis² | X | X | X | X | X |
+| 2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público2, 3 | X |  | X<br>se aplicável4 | X | X |
+| 3. Requerimento de Cadastramento ou Alteração Cadastral de Aeródromo Público² | X | X | X |  |  |
+| 4. Requerimento para Desinterdição de Aeródromo Público (e anexos) |  |  |  |  | X |
+| 5. Parecer do COMAER | X |  | X<br>se aplicável5 |  |  |
+| 6. Cópia da ART de EXECUÇÃO e respectivo comprovante de pagamento junto ao CREA Opcional, visto que os dados necessários estão previstos no Requerimento | X |  | X |  |  |
+| 7. Notificação de Término de Obra em Aeródromo Público 6 | X |  | X<br>se aplicável6 |  |  |
+| 8. Requerimento para designação de aeroporto |  |  |  | X |  |
+| 9. Decisão administrativa que ateste a capacidade de atendimento às operações de tráfego aéreo Internacional emitido - pela Secretaria da Receita Federal do Brasil - RFB; - pelo Departamento de Polícia Federal - DPF; - pelo Agência Nacional de Vigilância Sanitária - ANVISA; |  |  |  | X |  |
+| - pela Secretaria de Defesa Agropecuária do Ministério da Agricultura, Pecuária e Abastecimento |  |  |  |  |  |
+| Dos Prazos |  |  |  |  |  |
+| 1. Prazo de análise, antecedência mínima para apresentação da documentação | 120<br>Dias6 | 60<br>Dias | 120<br>Dias6 | 60<br>Dias7 | 60<br>Dias8 |
 
 1O processo de exclusão de aeródromo de uso público tem seu início junto à Secretaria Nacional de Aviação Civil (SAC-MT), conforme orientações disponíveis na página do Ministério dos Transportes na internet.
 
@@ -95,7 +130,18 @@ ANEXO VI À PORTARIA Nº 3.352/SIA, DE 30 DE OUTUBRO DE 2018.
 
 Processo de obtenção de anuência para execução de obra ou serviço de manutenção em aeródromo público
 
-<table><tr></tr><tr><td></td><td><p>Tipo de processo a ser solicitado</p></td></tr><tr><td><p>Documentação a ser entregue à ANAC</p></td><td><p>Anuência para execução de obra ou serviço de manutenção em aeródromo público¹</p></td><td><p>Alteração de Período em Obra ou Serviço de Manutenção2</p></td></tr><tr><td><p>1. Formulário Qualificação De Responsáveis3</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público3</p></td><td><p>X</p></td><td><p>X</p></td></tr><tr><td><p>3. Requerimento de Anuência para Obra ou Serviço de Manutenção3</p></td><td><p>X</p></td><td></td></tr><tr><td><p>4. Requerimento de Alteração de Período em Obra ou Serviço de Manutenção3</p></td><td></td><td><p>X</p></td></tr><tr><td><p>5. Conjunto AISO/PESO</p></td><td><p>X</p><p>se aplicável4</p></td><td></td></tr><tr><td><p>6. Parecer do COMAER</p></td><td><p>X</p><p>se aplicável5</p></td><td></td></tr><tr><td><p>7. Cópia da ART ou RRT de Execução e comprovante de pagamento junto ao respectivo conselho de classe6</p></td><td><p>X</p><p>se aplicável7</p></td><td></td></tr><tr><td><p>Dos Prazos</p></td><td></td><td></td></tr><tr><td><p>1. Prazo de análise, antecedência mínima8 para apresentação da documentação</p></td><td><p>109, 2010 ou 9011 dias</p></td><td><p>7 dias</p></td></tr></table>
+|  | Tipo de processo a ser solicitado |  |
+| --- | --- | --- |
+| Documentação a ser entregue à ANAC | Anuência para execução de obra ou serviço de manutenção em aeródromo público¹ | Alteração de Período em Obra ou Serviço de Manutenção2 |
+| 1. Formulário Qualificação De Responsáveis3 | X | X |
+| 2. Requerimento Apresentação De Instrumento De Delegação De Operador De Aeródromo Civil Público3 | X | X |
+| 3. Requerimento de Anuência para Obra ou Serviço de Manutenção3 | X |  |
+| 4. Requerimento de Alteração de Período em Obra ou Serviço de Manutenção3 |  | X |
+| 5. Conjunto AISO/PESO | X<br>se aplicável4 |  |
+| 6. Parecer do COMAER | X<br>se aplicável5 |  |
+| 7. Cópia da ART ou RRT de Execução e comprovante de pagamento junto ao respectivo conselho de classe6 | X<br>se aplicável7 |  |
+| Dos Prazos |  |  |
+| 1. Prazo de análise, antecedência mínima8 para apresentação da documentação | 109, 2010 ou 9011 dias | 7 dias |
 
 1Esse processo abrange: o processo de autorização prévia para modificação de características física de aeródromo público previsto na Resolução nº 158, de 13 de julho de 2010; o processo de aceitação de IOS previsto na seção 153.229 do RBAC nº 153; e a anuência para solicitação de divulgação de informação aeronáutica prevista no parágrafo 153.105(a)(4) do RBAC nº 153.
 

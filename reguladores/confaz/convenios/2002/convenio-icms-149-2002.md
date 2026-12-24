@@ -33,7 +33,8 @@ CONVÊNIO
 
 O item 10 do Anexo Único do Convênio ICMS 01/99 , de 2 de março de 1999, passa a vigorar com a seguinte redação:
 
-<table><tr><td>               <p>      "10     </p>    </td>    <td>               <p>      3701.10.10     </p>    </td>    <td>               <p>      Chapas e Filmes para raios-X, sensibilizados em uma face"     </p>    </td>   </tr></table>
+| "10 | 3701.10.10 | Chapas e Filmes para raios-X, sensibilizados em uma face" |
+| --- | --- | --- |
 
 **Cláusula segunda**
 

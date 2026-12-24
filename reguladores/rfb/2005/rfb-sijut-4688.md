@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4688/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4688/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4688"
-sha256_texto: "0bce517c76327ed6c7ffe247b95b7fac9d091b4d351ef24727b8b6532f5961c7"
+sha256_texto: "a43f9a90d680d67764ddf07f9dfddbad05290b361db3ccb82c49d4db22cc1f2e"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 42, de 6 de dezembro de 2005
@@ -31,6 +31,12 @@ NOVEMBRO/2005
 
 Moeda Cotação Compra R$ Cotação Venda R$ Dólar dos Estados Unidos 2,20620 2,20700 Euro 2,60045 2,60249 Franco Suíço 1,67708 1,67845 Iene Japonês 0,018423 0,018438 Libra Esterlina 3,81628 3,81877
 
-<table>   <tr>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação    Compra R$</p>    </td>    <td>    <p>Cotação    Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>Dólar    dos Estados Unidos</p>    </td>    <td>    <p>2,20620</p>    </td>    <td>    <p>2,20700</p>    </td>   </tr>   <tr>    <td>    <p>Euro</p>    </td>    <td>    <p>2,60045</p>    </td>    <td>    <p>2,60249</p>    </td>   </tr>   <tr>    <td>    <p>Franco    Suíço</p>    </td>    <td>    <p>1,67708</p>    </td>    <td>    <p>1,67845</p>    </td>   </tr>   <tr>    <td>    <p>Iene    Japonês</p>    </td>    <td>    <p>0,018423</p>    </td>    <td>    <p>0,018438</p>    </td>   </tr>   <tr>    <td>    <p>Libra    Esterlina</p>    </td>    <td>    <p>3,81628</p>    </td>    <td>    <p>3,81877</p>    </td>   </tr>  </table>
+| Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,20620 | 2,20700 |
+| Euro | 2,60045 | 2,60249 |
+| Franco Suíço | 1,67708 | 1,67845 |
+| Iene Japonês | 0,018423 | 0,018438 |
+| Libra Esterlina | 3,81628 | 3,81877 |
 
 REGINA MARIA FERNANDES BARROSO

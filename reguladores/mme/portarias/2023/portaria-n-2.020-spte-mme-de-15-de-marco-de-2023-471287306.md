@@ -107,7 +107,13 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 90 (noventa) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Marco do cronograma</p></td>      <td rowspan="1" colspan="1"><p>Período de atraso</p></td>      <td rowspan="1" colspan="2"><p>Multa editalícia/contratual</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>% do investimento</p></td>      <td rowspan="1" colspan="1"><p>Valor (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início das Obras Civis das Estruturas*</p></td>      <td rowspan="1" colspan="1"><p>&gt; 90 dias</p></td>      <td rowspan="1" colspan="1"><p>1,25%</p></td>      <td rowspan="1" colspan="1"><p>1.327.730,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Início da Operação Comercial da Última Unidade Geradora</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2,5% a 5,0%</p></td>      <td rowspan="1" colspan="1"><p>de 2.655.461,25 a 5.310.922,5</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Marco do cronograma</td><td>Período de atraso</td><td colspan="2">Multa editalícia/contratual</td></tr>
+<tr><td></td><td></td><td>% do investimento</td><td>Valor (R$)</td></tr>
+<tr><td>Início das Obras Civis das Estruturas*</td><td>&gt; 90 dias</td><td>1,25%</td><td>1.327.730,63</td></tr>
+<tr><td>Início da Operação Comercial da Última Unidade Geradora</td><td></td><td>2,5% a 5,0%</td><td>de 2.655.461,25 a 5.310.922,5</td></tr>
+</table>
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -193,8 +199,27 @@ THIAGO VASCONCELLOS BARRAL FERREIRA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>56.027.980,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>40.190.470,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (1)</p></td>      <td rowspan="1" colspan="1"><p>106.218.450,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>      <td rowspan="1" colspan="1"><p>50.845.390,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>      <td rowspan="1" colspan="1"><p>36.472.860,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>      <td rowspan="1" colspan="1"><p>9.075.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total (2)</p></td>      <td rowspan="1" colspan="1"><p>96.393.250,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Período de execução do projeto: De 5 de janeiro de 2023 a 5 de novembro de 2025.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>56.027.980,00</td></tr>
+<tr><td>Serviços</td><td>40.190.470,00</td></tr>
+<tr><td>Outros</td><td>10.000,00</td></tr>
+<tr><td>Total (1)</td><td>106.218.450,00</td></tr>
+<tr><td colspan="2">Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</td></tr>
+<tr><td>Bens</td><td>50.845.390,00</td></tr>
+<tr><td>Serviços</td><td>36.472.860,00</td></tr>
+<tr><td>Outros</td><td>9.075.000,00</td></tr>
+<tr><td>Total (2)</td><td>96.393.250,00</td></tr>
+<tr><td colspan="2">Período de execução do projeto: De 5 de janeiro de 2023 a 5 de novembro de 2025.</td></tr>
+</table>
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social ou Nome de Pessoa Física</p><p>Ibema Participações S.A.</p><p>Fábio Napoli Martins</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p><p>84.962.919/0001-56</p><p>***.469.449-**</p></td>      <td rowspan="1" colspan="1"><p>Participação</p><p>99,99</p><p>0,01</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</td></tr>
+<tr><td colspan="3">Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</td></tr>
+<tr><td>Razão Social ou Nome de Pessoa Física<br>Ibema Participações S.A.<br>Fábio Napoli Martins</td><td>CNPJ<br>84.962.919/0001-56<br>***.469.449-**</td><td>Participação<br>99,99<br>0,01</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3285/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3285/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3285"
-sha256_texto: "e3ba5f878770e51c2a4344604b36c5d0026490fe22f276ed483f95cee91c81bd"
+sha256_texto: "c08b9878e228d819432d9c2569c3eafeb5287cb95171b7d84a21c2e185ae631c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 3, de 2 de fevereiro de 2009
@@ -31,6 +31,12 @@ Novembro/2008
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 2,33230 2,3310 978 Euro 2,96062 2,96234 425 Franco Suíço 1,92038 1,92215 470 Iene Japonês 0,024394 0,024407 540 Libra Esterlina 3,58521 3,58714
 
-<table>    <tbody><tr>     <td>     <p>Código</p>        </td>          <td>     <p>Moeda</p>        </td>            <td>     <p>Cotação Compra R$</p>        </td>          <td>     <p>Cotação Venda R$</p>        </td>         </tr>    <tr>       <td>     <p>220</p>        </td>          <td>     <p>Dólar dos     Estados Unidos</p>        </td>          <td>     <p>2,33230</p>          </td>          <td>     <p>2,3310</p>        </td>         </tr>    <tr>     <td>     <p>978</p>          </td>          <td>     <p>Euro</p>        </td>          <td>     <p>2,96062</p>        </td>          <td>       <p>2,96234</p>        </td>         </tr>    <tr>     <td>     <p>425</p>        </td>          <td>       <p>Franco     Suíço</p>        </td>          <td>     <p>1,92038</p>        </td>          <td>     <p>1,92215</p>          </td>         </tr>    <tr>     <td>     <p>470</p>        </td>          <td>     <p>Iene     Japonês</p>          </td>          <td>     <p>0,024394</p>        </td>          <td>     <p>0,024407</p>        </td>         </tr>      <tr>     <td>     <p>540</p>        </td>          <td>     <p>Libra Esterlina</p>        </td>          <td>       <p>3,58521</p>        </td>          <td>     <p>3,58714</p>        </td>         </tr>   </tbody></table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 2,33230 | 2,3310 |
+| 978 | Euro | 2,96062 | 2,96234 |
+| 425 | Franco Suíço | 1,92038 | 1,92215 |
+| 470 | Iene Japonês | 0,024394 | 0,024407 |
+| 540 | Libra Esterlina | 3,58521 | 3,58714 |
 
 LUIZ TADEU MATOSINHO MACHADO

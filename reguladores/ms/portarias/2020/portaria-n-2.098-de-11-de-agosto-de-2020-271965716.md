@@ -53,12 +53,21 @@ EDUARDO PAZUELLO
 
 ## ANEXO I — Município com credenciado de UBSF
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>UBSF</p></td><td rowspan="1" colspan="1"><p>com Consultório Odontológico</p></td></tr><tr><td rowspan="1" colspan="1"><p>AM</p></td><td rowspan="1" colspan="1"><p>1303403</p></td><td rowspan="1" colspan="1"><p>Parintins</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>1</p></td></tr><tr><td rowspan="1" colspan="3"><p>Total</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>1</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td>UBSF</td><td>com Consultório Odontológico</td></tr>
+<tr><td>AM</td><td>1303403</td><td>Parintins</td><td>1</td><td>1</td></tr>
+<tr><td colspan="3">Total</td><td>1</td><td>1</td></tr>
+</table>
 
 ## ANEXO II — Embarcações e Unidades de Apoio das UBSF
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>INE da UBSF/ESF</p></td><td rowspan="1" colspan="1"><p>Quantidade de Unidade de Apoio</p></td><td rowspan="1" colspan="1"><p>Quantidade da Embarcação de pequeno porte</p></td></tr><tr><td rowspan="1" colspan="1"><p>AM</p></td><td rowspan="1" colspan="1"><p>1303403</p></td><td rowspan="1" colspan="1"><p>Parintins</p></td><td rowspan="1" colspan="1"><p>0001689819</p></td><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>4</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESF | Quantidade de Unidade de Apoio | Quantidade da Embarcação de pequeno porte |
+| --- | --- | --- | --- | --- | --- |
+| AM | 1303403 | Parintins | 0001689819 | 4 | 4 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da UBSF
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>INE da UBSF/ESF</p></td><td rowspan="1" colspan="1"><p>Agente Comunitário de Saúde</p></td><td rowspan="1" colspan="1"><p>Microscopista</p></td><td rowspan="1" colspan="1"><p>Auxiliar ou Técnico de Enfermagem</p></td><td rowspan="1" colspan="1"><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td rowspan="1" colspan="1"><p>Profissional de nível superior</p></td></tr><tr><td rowspan="1" colspan="1"><p>AM</p></td><td rowspan="1" colspan="1"><p>1303403</p></td><td rowspan="1" colspan="1"><p>Parintins</p></td><td rowspan="1" colspan="1"><p>0001689819</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>5</p></td><td rowspan="1" colspan="1"><p>11</p></td><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>2</p></td></tr></table>
+| UF | IBGE | Município | INE da UBSF/ESF | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1303403 | Parintins | 0001689819 | 1 | 5 | 11 | 1 | 2 |

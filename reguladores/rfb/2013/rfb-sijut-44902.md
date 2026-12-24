@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44902"
-sha256_texto: "183b23313e8ad2ff3839e6662e875852d91da7678b396fbc0932668a6386f862"
+sha256_texto: "ba0b12e1508d1e7765bb0741a14d2f6bf5c1ed54d93338adcd53e8e77cc91bdd"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SJC nº 52, de 14 de agosto de 2013
@@ -43,4 +43,6 @@ Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento pa
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>04.006.148/0001-94 </p>    </td>    <td>    <p>65.438.442/0001-60 </p>    </td>    <td>    <p>67.976.753/0001-08 </p>    </td>   </tr>   <tr>    <td>    <p>00.912.718/0001-54 </p>    </td>    <td>    <p>00.925.809/0001-24 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 04.006.148/0001-94 | 65.438.442/0001-60 | 67.976.753/0001-08 |
+| --- | --- | --- |
+| 00.912.718/0001-54 | 00.925.809/0001-24 |  |

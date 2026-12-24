@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50475/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50475/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50475"
-sha256_texto: "d238ab97c156f0bddbf4dba649fc7585ea3134e68ff4453ffc7ffb30f811be57"
+sha256_texto: "2b614fa605f1b5a414f71badc017397cc2ed64ea2874876b50825b62a6956661"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/POA nº 66, de 7 de março de 2014
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE com delegação de compe
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal-REFIS, por estar configurada a hipótese de exclusão prevista no inciso II - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 e/ou inciso V- decretação de falência e/ou inciso XI- suspensão de suas atividades relativas a seu objeto social ou não auferimento de receita bruta por nove meses consecutivos, constantes no artigo 5º da Lei 9.964/2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir de 1º de março de 2014, conforme os fatos relatados nos processos administrativos abaixo relacionados, cujas as decisões foram emitidas pelas unidades da Secretaria da Receita Federal do Brasil, mediante delegação de competência concedida pela Resolução CG/REFIS n° 09 de 12 de janeiro de 2001, alterada parcialmente pela Resolução C/REFIS n° 20 de 27 de setembro de 2001.
 
-<table>   <tr>    <td>    <p>NOME </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>FLY BUS TURISMO LTDA </p>    </td>    <td>    <p>90.757.907/0001-92 </p>    </td>    <td>    <p>11080.721405/2014-62 </p>    </td>   </tr>   <tr>    <td>    <p>SEDUSSOM COMERCIAL E TÉCNICA    LTDA-ME </p>    </td>    <td>    <p>73.319.535/0001-01 </p>    </td>    <td>    <p>11080.721610/2014-28 </p>    </td>   </tr>   <tr>    <td>    <p>ATLÂNTIDA HOTÉIS E TURISMO    S/A </p>    </td>    <td>    <p>92.941.467/0001-54 </p>    </td>    <td>    <p>11080.721501/2014-19 </p>    </td>   </tr>   <tr>    <td>    <p>INDATA COMPUTAÇÃO E    COMUNICAÇÃO LTDA-ME </p>    </td>    <td>    <p>90.684.168/0001-56 </p>    </td>    <td>    <p>11080.721505/2014-99 </p>    </td>   </tr>   <tr>    <td>    <p>IMPORTADORA E EXPORTADORA    MERCOSUL LTDA-ME </p>    </td>    <td>    <p>94.944.501/0001-70 </p>    </td>    <td>    <p>11080.721642/2014-23 </p>    </td>   </tr>  </table>
+| NOME | CNPJ | PROCESSO |
+| --- | --- | --- |
+| FLY BUS TURISMO LTDA | 90.757.907/0001-92 | 11080.721405/2014-62 |
+| SEDUSSOM COMERCIAL E TÉCNICA LTDA-ME | 73.319.535/0001-01 | 11080.721610/2014-28 |
+| ATLÂNTIDA HOTÉIS E TURISMO S/A | 92.941.467/0001-54 | 11080.721501/2014-19 |
+| INDATA COMPUTAÇÃO E COMUNICAÇÃO LTDA-ME | 90.684.168/0001-56 | 11080.721505/2014-99 |
+| IMPORTADORA E EXPORTADORA MERCOSUL LTDA-ME | 94.944.501/0001-70 | 11080.721642/2014-23 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

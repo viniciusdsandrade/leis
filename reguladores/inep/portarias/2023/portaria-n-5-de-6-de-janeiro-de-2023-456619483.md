@@ -27,4 +27,7 @@ CARLOS EDUARDO MORENO SAMPAIO
 
 ## ANEXO I — RESULTADOS FINAIS - PARTICIPANTES APROVADOS NA CONDIÇÃO SUBJUDICE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>221120210544929</p></td>      <td rowspan="1" colspan="1"><p>ANTÔNIO GONÇALVES VIEIRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>221120210538665</p></td>      <td rowspan="1" colspan="1"><p>BISMARCK ALEJANDRO CASELLAS LOPEZ</p></td>     </tr>    </tbody>   </table>
+| Nº | CÓDIGO DE INSCRIÇÃO | NOME |
+| --- | --- | --- |
+| 1 | 221120210544929 | ANTÔNIO GONÇALVES VIEIRA |
+| 2 | 221120210538665 | BISMARCK ALEJANDRO CASELLAS LOPEZ |

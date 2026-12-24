@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45862/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45862/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45862"
-sha256_texto: "9375c12aaf47f97fab9146bbe23237cb9c9cd673c69c935796cd4867671564ad"
+sha256_texto: "72a5b8dcbad59ac4b876b816255c9830cecff7e86606488c8ee13daf97a628a5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 2, de 10 de setembro de 2013
@@ -27,7 +27,9 @@ A Auditora-Fiscal da RFB que exerce a função Inspetora-Chefe da INSPETORIA da 
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>   <tr>    <td>    <p>INTERESSADO</p>    </td>    <td>    <p>CNPJ</p>    </td>    <td>    <p>PROCESSO</p>    </td>    <td>    <p>DATA DA INAPTIDÃO</p>    </td>   </tr>   <tr>    <td>    <p>NARGEL TOMBRASIL – IMPORT E EXPORT    LTDA</p>    </td>    <td>    <p>07.386.648/0001-97</p>    </td>    <td>    <p>15165.002323/2010-11</p>    </td>    <td>    <p>10/05/2005</p>    </td>   </tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| NARGEL TOMBRASIL – IMPORT E EXPORT LTDA | 07.386.648/0001-97 | 15165.002323/2010-11 | 10/05/2005 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

@@ -97,7 +97,25 @@ Quadro sinóptico de patologias
 
 A seguir, é demonstrado o quadro sinóptico das doenças graves ou potencialmente incapacitantes amparadas por diplomas legais:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Condição legal</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Lei nº 6.880/80 (Estatuto dos Militares)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Lei nº 11.052/04 (Imposto de Renda)</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Alienação Mental</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cardiopatia Grave</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cegueira</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Espondilite Anquilosante</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Estados avançados do mal de Paget (osteíte deformante)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Não</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Hanseníase</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Doença de Parkinson</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Nefropatia Grave</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Neoplasia Maligna</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Paralisia Irreversível e Incapacitante</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Pênfigo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Não</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Síndrome da Imunodeficiência Adquirida (SIDA/AIDS)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Tuberculose Ativa</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Hepatopatia Grave</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Não</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Contaminação por radiação</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Não</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Esclerose Múltipla</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Fibrose Cística</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Não</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Sim</p> 			</td> 		</tr> 	</tbody> </table>
+| Condição legal | Lei nº 6.880/80 (Estatuto dos Militares) | Lei nº 11.052/04 (Imposto de Renda) |
+| --- | --- | --- |
+| Alienação Mental | Sim | Sim |
+| Cardiopatia Grave | Sim | Sim |
+| Cegueira | Sim | Sim |
+| Espondilite Anquilosante | Sim | Sim |
+| Estados avançados do mal de Paget (osteíte deformante) | Não | Sim |
+| Hanseníase | Sim | Sim |
+| Doença de Parkinson | Sim | Sim |
+| Nefropatia Grave | Sim | Sim |
+| Neoplasia Maligna | Sim | Sim |
+| Paralisia Irreversível e Incapacitante | Sim | Sim |
+| Pênfigo | Sim | Não |
+| Síndrome da Imunodeficiência Adquirida (SIDA/AIDS) | Sim | Sim |
+| Tuberculose Ativa | Sim | Sim |
+| Hepatopatia Grave | Não | Sim |
+| Contaminação por radiação | Não | Sim |
+| Esclerose Múltipla | Sim | Sim |
+| Fibrose Cística | Não | Sim |
 
 #### CAPÍTULO III — DAS DOENÇAS ESPECIFICADAS EM LEI
 
@@ -1159,11 +1177,21 @@ Há os que percebem vultos, os capazes de contar dedos a curta distância e os q
 
 CLASSIFICAÇÃO INTERNACIONAL DE DEFICIÊNCIAS, INABILIDADES E DESVANTAGENS DA OMS.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>DISTÚRBIO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DEFICIÊNCIA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>INABILIDADE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESVANTAGEM</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Mudanças Anatômicas</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Mudanças na função do órgão</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Perda de habilidades individuais</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Consequências Sociais</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Cicatriz corneana, catarata, retinopatia</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Acuidade visual, campo visual, visão de cores</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Habilidade de leitura, mobilidade, vida diária.</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Necessidade extra de esforço, perda da independência, perda do emprego.</p> 			</td> 		</tr> 	</tbody> </table>
+| DISTÚRBIO | DEFICIÊNCIA | INABILIDADE | DESVANTAGEM |
+| --- | --- | --- | --- |
+| Mudanças Anatômicas | Mudanças na função do órgão | Perda de habilidades individuais | Consequências Sociais |
+| Cicatriz corneana, catarata, retinopatia | Acuidade visual, campo visual, visão de cores | Habilidade de leitura, mobilidade, vida diária. | Necessidade extra de esforço, perda da independência, perda do emprego. |
 
 CATEGORIAS GERAIS DE HABILIDADE
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>ACIMA DO NORMAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>HABILIDADE EXCEPCIONAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>NÃO REQUER AUXÍLIO</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>NORMAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESEMPENHO NORMAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>NÃO REQUER AUXÍLIO</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PERDA LEVE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESEMPENHO PRÓXIMO DO NORMAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>AUXÍLIO DE MELHORA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PERDA MODERADA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESEMPENHO PRÓXIMO DO NORMAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>AUXÍLIO DE MELHORA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PERDA SEVERA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESEMPENHO RESTRITO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>AUXÍLIO DE MELHORA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PERDA PROFUNDA</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESEMPENHO RESTRITO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>AUXÍLIO DE MELHORA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>PERDA QUASE TOTAL</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>DESEMPENHO RESTRITO</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>AUXÍLIO DE SUBSTITUIÇÃO</p> 			</td> 		</tr> 	</tbody> </table>
+| ACIMA DO NORMAL | HABILIDADE EXCEPCIONAL | NÃO REQUER AUXÍLIO |
+| --- | --- | --- |
+| NORMAL | DESEMPENHO NORMAL | NÃO REQUER AUXÍLIO |
+| PERDA LEVE | DESEMPENHO PRÓXIMO DO NORMAL | AUXÍLIO DE MELHORA |
+| PERDA MODERADA | DESEMPENHO PRÓXIMO DO NORMAL | AUXÍLIO DE MELHORA |
+| PERDA SEVERA | DESEMPENHO RESTRITO | AUXÍLIO DE MELHORA |
+| PERDA PROFUNDA | DESEMPENHO RESTRITO | AUXÍLIO DE MELHORA |
+| PERDA QUASE TOTAL | DESEMPENHO RESTRITO | AUXÍLIO DE SUBSTITUIÇÃO |
 
 De acordo com a 10ª Classificação Estatística Internacional das Doenças e Problemas relacionados à Saúde (CID-10), considera-se Visão Subnormal quando o valor da acuidade visual corrigida no melhor olho é pior que 0,3 (20/60) e melhor que ou igual a 0,05 (20/400) ou seu Campo Visual menor que vinte graus no melhor olho com a melhor correção. Considera-se cegueira quando o valor de acuidade visual é pior que 0,05 (20/400) no melhor olho ou no Campo Visual, menor que dez graus.
 
@@ -1199,7 +1227,17 @@ O termo "visão subnormal" encontrado na categoria H54 da CID 10 compreende os g
 
 Caso a extensão do campo visual venha a ser levada em consideração, os pacientes cujo campo visual no olho de melhor visão se encontre entre cinco e dez graus em torno do ponto central de fixação devem ser colocados no grau 3 e os pacientes com campo até cinco graus em torno do ponto central de fixação serão colocados na categoria 4, mesmo se a acuidade central não estiver comprometida no olho acometido pela cegueira.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="3" rowspan="1"> 			<p>TABELA</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Grau de comprometimento visual</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>Acuidade visual com a melhor correção visual possível</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p> </p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Visão do melhor olho inferior a</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Visão do pior olho igual ou melhor que</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20/70 ou 0,3</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20/200 ou 0,1</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20/200 ou 0,1</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20/400 ou 0,5</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20/400 ou 0,05</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20/1.200 ou 0,02 ou capacidade de contar dedos a 1 metro</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20/1.200 ou 0,02 ou capacidade de contar dedos a 1 metro</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Percepção de luz</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5</p> 			</td> 			<td colspan="2" rowspan="1"> 			<p>Ausência da percepção da luz</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">TABELA</td></tr>
+<tr><td>Grau de comprometimento visual</td><td colspan="2">Acuidade visual com a melhor correção visual possível</td></tr>
+<tr><td></td><td>Visão do melhor olho inferior a</td><td>Visão do pior olho igual ou melhor que</td></tr>
+<tr><td>1</td><td>20/70 ou 0,3</td><td>20/200 ou 0,1</td></tr>
+<tr><td>2</td><td>20/200 ou 0,1</td><td>20/400 ou 0,5</td></tr>
+<tr><td>3</td><td>20/400 ou 0,05</td><td>20/1.200 ou 0,02 ou capacidade de contar dedos a 1 metro</td></tr>
+<tr><td>4</td><td>20/1.200 ou 0,02 ou capacidade de contar dedos a 1 metro</td><td>Percepção de luz</td></tr>
+<tr><td>5</td><td colspan="2">Ausência da percepção da luz</td></tr>
+</table>
 
 9\. O inspecionado poderá requerer a realização de uma nova Inspeção de Saúde, em caso de agravamento da perda de visão, considerando a possibilidade de ser reformado, mesmo que já esteja na reserva.
 
@@ -1353,7 +1391,14 @@ São consideradas nefropatias graves as patologias de evolução aguda, subaguda
 
 20.1. Para a avaliação da insuficiência renal crônica pelas alterações bioquímicas, deverá ser adotada a classificação abaixo, baseada na gravidade do distúrbio funcional do rim, medido pela filtração glomerular e dosagem de creatinina:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Estágio</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Filtração Glomerular (ml/min)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Creatinina (mg/dl)</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Grau de I.R.C.</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>0</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt;90</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,6 - 1,4</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Grupo de risco para D.R.C</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>1</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt;90</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>0,6 - 1,4</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Função renal normal em</p>  			<p>Presença de lesão renal</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>60 - 89</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>1,5 - 2,0</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>I.R. leve ou funcional</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>3</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>30 - 59</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2,1 - 6,0</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>I.R moderada ou Laboratorial</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>4</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>15 - 29</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>6,1 - 9,0</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>I.R grave ou clínica</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>5</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&lt;15</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt; 9,0</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>I.R. terminal ou pré-dialítica</p> 			</td> 		</tr> 	</tbody> </table>
+| Estágio | Filtração Glomerular (ml/min) | Creatinina (mg/dl) | Grau de I.R.C. |
+| --- | --- | --- | --- |
+| 0 | &gt;90 | 0,6 - 1,4 | Grupo de risco para D.R.C |
+| 1 | &gt;90 | 0,6 - 1,4 | Função renal normal em<br>Presença de lesão renal |
+| 2 | 60 - 89 | 1,5 - 2,0 | I.R. leve ou funcional |
+| 3 | 30 - 59 | 2,1 - 6,0 | I.R moderada ou Laboratorial |
+| 4 | 15 - 29 | 6,1 - 9,0 | I.R grave ou clínica |
+| 5 | &lt;15 | &gt; 9,0 | I.R. terminal ou pré-dialítica |
 
 \*Dr. João Egídio Romão Júnior - SBN - Hospital das Clínicas - FMUSP e Hospital da Beneficência Portuguesa - São Paulo
 
@@ -1565,7 +1610,11 @@ c) Grupo III: indivíduos com número absoluto de linfócitos T auxiliares (CD4)
 
 32.4. O quadro a seguir representa a classificação clínica e laboratorial:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Grupo</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>CD4</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>A</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>B</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>C</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>I</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt;ou= 500</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>A1</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>B1</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>C1</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>II</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>200-499</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>A2</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>B2</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>C2</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>III</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&lt;200</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>A3</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>B3</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>C3</p> 			</td> 		</tr> 	</tbody> </table>
+| Grupo | CD4 | A | B | C |
+| --- | --- | --- | --- | --- |
+| I | &gt;ou= 500 | A1 | B1 | C1 |
+| II | 200-499 | A2 | B2 | C2 |
+| III | &lt;200 | A3 | B3 | C3 |
 
 A3, B3, e C são considerados SIDA/AIDS.
 
@@ -1737,11 +1786,24 @@ d) cintilografia hepática: redução da captação hepática, forma heterogêne
 
 41.2. A gravidade do comprometimento funcional é graduada, com finalidade prognóstica, em tabela universalmente aceita, conhecida como Classificação de Child-Turcotte-Pugh, nela considerados cinco indicadores:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>INDICADORES</p> 			</td> 			<td colspan="3" rowspan="1"> 			<p>PONTOS</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> </td> 			<td colspan="1" rowspan="1"> 			<p>1</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Albumina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt; 3,5 G%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>3,0 a 3,5 g%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&lt; 3,0 g%</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Bilirrubina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&lt; 2,0 mg%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>2,0 a 3,0 mg%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt; 3,0 mg%</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Ascite</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Ausente</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Discreta</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Tensa</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Grau de encefalopatia</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Não</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Leve</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>Grave</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>Atividade de protrombina</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&gt; 75%</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>20 a 74 %</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>&lt; 50 %</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>INDICADORES</td><td colspan="3">PONTOS</td></tr>
+<tr><td></td><td>1</td><td>2</td><td>3</td></tr>
+<tr><td>Albumina</td><td>&gt; 3,5 G%</td><td>3,0 a 3,5 g%</td><td>&lt; 3,0 g%</td></tr>
+<tr><td>Bilirrubina</td><td>&lt; 2,0 mg%</td><td>2,0 a 3,0 mg%</td><td>&gt; 3,0 mg%</td></tr>
+<tr><td>Ascite</td><td>Ausente</td><td>Discreta</td><td>Tensa</td></tr>
+<tr><td>Grau de encefalopatia</td><td>Não</td><td>Leve</td><td>Grave</td></tr>
+<tr><td>Atividade de protrombina</td><td>&gt; 75%</td><td>20 a 74 %</td><td>&lt; 50 %</td></tr>
+</table>
 
 41.2.1. De acordo com o total de pontos obtidos, os prognósticos dividem-se em:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>CLASSE</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>TOTAL DE PONTOS</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>A</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>5 a 6</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>B</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>7 a 9</p> 			</td> 		</tr> 		<tr> 			<td colspan="1" rowspan="1"> 			<p>C</p> 			</td> 			<td colspan="1" rowspan="1"> 			<p>10 a 15</p> 			</td> 		</tr> 	</tbody> </table>
+| CLASSE | TOTAL DE PONTOS |
+| --- | --- |
+| A | 5 a 6 |
+| B | 7 a 9 |
+| C | 10 a 15 |
 
 41.2.1.1. Os indivíduos situados na Classe A têm bom prognóstico de sobrevida, habitualmente acima de cinco anos, enquanto os da Classe C têm mau prognóstico, possivelmente menor que um ano.
 

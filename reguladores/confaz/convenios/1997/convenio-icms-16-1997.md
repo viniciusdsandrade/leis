@@ -33,15 +33,23 @@ Os percentuais constantes nas tabelas I, II e III do Anexo I ao Convênio ICMS 1
 
 TABELA I
 
-<table><tr><td>                  <p>       Unidade Federada      </p>     </td>     <td>                  <p>       Gasolina Automotiva e Álcool Anidro      </p>     </td>     <td>                  <p>       Álcool Hidratado      </p>     </td>    </tr><tr><td>                  <p>       Piauí      </p>     </td>     <td>                  <p>       20,00%      </p>     </td>     <td>                  <p>       25,00%      </p>     </td>    </tr></table>
+| Unidade Federada | Gasolina Automotiva e Álcool Anidro | Álcool Hidratado |
+| --- | --- | --- |
+| Piauí | 20,00% | 25,00% |
 
 TABELA II
 
-<table><tr><td>            <p>     Unidade Federada    </p>   </td>   <td colspan="2">            <p>     Álcool Hidratado    </p>    <p>     Alíquota 7%     Alíquota 12%    </p>   </td>   <td>            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>  </tr><tr><td>            <p>     Piauí    </p>   </td>   <td>            <p>     55,01%    </p>   </td>   <td>            <p>     46,68%    </p>   </td>   <td>            <p>     60,00%    </p>   </td>  </tr></table>
+<table>
+<tr><td>Unidade Federada</td><td colspan="2">Álcool Hidratado<br>Alíquota 7% Alíquota 12%</td><td>Gasolina Automotiva e Álcool Anidro</td></tr>
+<tr><td>Piauí</td><td>55,01%</td><td>46,68%</td><td>60,00%</td></tr>
+</table>
 
 TABELA III
 
-<table><tr><td>            <p>    </p>   </td>   <td>            <p>     Gasolina Automotiva e Álcool Anidro    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     Unidade Federada    </p>   </td>   <td>            <p>     Operações Internas    </p>   </td>   <td>            <p>     Operações Interestaduais    </p>   </td>  </tr><tr><td>            <p>     Piauí    </p>   </td>   <td>            <p>     60,43%    </p>   </td>   <td>            <p>     139,15%    </p>   </td>  </tr></table>
+|  | Gasolina Automotiva e Álcool Anidro |  |
+| --- | --- | --- |
+| Unidade Federada | Operações Internas | Operações Interestaduais |
+| Piauí | 60,43% | 139,15% |
 
 Cláusula segunda
 

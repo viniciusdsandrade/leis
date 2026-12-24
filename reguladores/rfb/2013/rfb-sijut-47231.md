@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47231/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47231/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47231"
-sha256_texto: "008a2808efed68d14f15a0338593556647f40d1cc2ef38cbc88182a286147b5d"
+sha256_texto: "f2c57e3695fa673f2213e89fb41b1c9186dbe2f6e95f759b33f4ab7b34009683"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JPA nº 50, de 24 de outubro de 2013
@@ -41,8 +41,12 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CPF das pessoas físicas excluídas:
 
-<table>   <tr>    <td>    <p>003.141.614-49 </p>    </td>    <td>    <p>152.145.834-00 </p>    </td>   </tr>  </table>
+| 003.141.614-49 | 152.145.834-00 |
+| --- | --- |
 
 Relação dos CNPJ das pessoas jurídicas excluídas:
 
-<table>   <tr>    <td>    <p>02.306.358/0001-72 </p>    </td>    <td>    <p>08.558.553/0001-76 </p>    </td>    <td>    <p>08.720.054/0001-33 </p>    </td>   </tr>   <tr>    <td>    <p>08.946.139/0001-34 </p>    </td>    <td>    <p>09.259.102/0001-09 </p>    </td>    <td>    <p>09.363.664/0001-90 </p>    </td>   </tr>   <tr>    <td>    <p>70.093.620/0001-06 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 02.306.358/0001-72 | 08.558.553/0001-76 | 08.720.054/0001-33 |
+| --- | --- | --- |
+| 08.946.139/0001-34 | 09.259.102/0001-09 | 09.363.664/0001-90 |
+| 70.093.620/0001-06 |  |  |

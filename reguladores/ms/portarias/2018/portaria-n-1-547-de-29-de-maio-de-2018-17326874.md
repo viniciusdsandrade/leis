@@ -53,4 +53,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>RO</p></td><td><p>Ariquemes</p></td><td><p>110002</p></td><td><p>9322825</p></td><td><p>19046</p></td><td><p>Opção VIII</p></td><td><p>9 (nove)</p></td><td><p>82.03</p></td><td><p>25000.054328/2018-12</p></td><td><p>R$ 3.900.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RO | Ariquemes | 110002 | 9322825 | 19046 | Opção VIII | 9 (nove) | 82.03 | 25000.054328/2018-12 | R$ 3.900.000,00 | Municipal |

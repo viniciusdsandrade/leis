@@ -122,4 +122,28 @@ III – “ALQ intra” é o coeficiente correspondente à alíquota interna ou 
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>I</p> </td> <td> <p>APERITIVOS, AMARGOS, BITTER E SIMILARES</p> </td> </tr><tr><td> <p>II</p> </td> <td> <p>BATIDA E SIMILARES</p> </td> </tr><tr><td> <p>III</p> </td> <td> <p>BEBIDA ICE</p> </td> </tr><tr><td> <p>IV</p> </td> <td> <p>CACHAÇA</p> </td> </tr><tr><td> <p>V</p> </td> <td> <p>CATUABA</p> </td> </tr><tr><td> <p>VI</p> </td> <td> <p>CONHAQUE, BRANDY E SIMILARES</p> </td> </tr><tr><td> <p>VII</p> </td> <td> <p>COOLER</p> </td> </tr><tr><td> <p>VIII</p> </td> <td> <p>GIN</p> </td> </tr><tr><td> <p>IX</p> </td> <td> <p>JURUBEBA E SIMILARES</p> </td> </tr><tr><td> <p>X</p> </td> <td> <p>LICORES E SIMILARES</p> </td> </tr><tr><td> <p>XI</p> </td> <td> <p>PISCO</p> </td> </tr><tr><td> <p>XII</p> </td> <td> <p>RUN</p> </td> </tr><tr><td> <p>XIII</p> </td> <td> <p>SAQUE</p> </td> </tr><tr><td> <p>XIV</p> </td> <td> <p>STEINHAEGER</p> </td> </tr><tr><td> <p>XV</p> </td> <td> <p>TEQUILA</p> </td> </tr><tr><td> <p>XVI</p> </td> <td> <p>UÍSQUE</p> </td> </tr><tr><td> <p>XVII</p> </td> <td> <p>VERMUTE E SIMILARES</p> </td> </tr><tr><td> <p>XVIII</p> </td> <td> <p>VODKA</p> </td> </tr><tr><td> <p>XIX</p> </td> <td> <p>DERIVADOS DE VODKA</p> </td> </tr><tr><td> <p>XX</p> </td> <td> <p>ARAK</p> </td> </tr><tr><td> <p>XXI</p> </td> <td> <p>AGUARDENTE VÍNICA / GRAPPA</p> </td> </tr><tr><td> <p>XXII</p> </td> <td> <p>SIDRA E SIMILARES</p> </td> </tr><tr><td> <p>XXIII</p> </td> <td> <p>SANGRIAS E COQUETÉIS</p> </td> </tr><tr><td> <p>XXIV</p> </td> <td> <p>VINHOS</p> </td> </tr></tbody></table>
+| I | APERITIVOS, AMARGOS, BITTER E SIMILARES |
+| --- | --- |
+| II | BATIDA E SIMILARES |
+| III | BEBIDA ICE |
+| IV | CACHAÇA |
+| V | CATUABA |
+| VI | CONHAQUE, BRANDY E SIMILARES |
+| VII | COOLER |
+| VIII | GIN |
+| IX | JURUBEBA E SIMILARES |
+| X | LICORES E SIMILARES |
+| XI | PISCO |
+| XII | RUN |
+| XIII | SAQUE |
+| XIV | STEINHAEGER |
+| XV | TEQUILA |
+| XVI | UÍSQUE |
+| XVII | VERMUTE E SIMILARES |
+| XVIII | VODKA |
+| XIX | DERIVADOS DE VODKA |
+| XX | ARAK |
+| XXI | AGUARDENTE VÍNICA / GRAPPA |
+| XXII | SIDRA E SIMILARES |
+| XXIII | SANGRIAS E COQUETÉIS |
+| XXIV | VINHOS |

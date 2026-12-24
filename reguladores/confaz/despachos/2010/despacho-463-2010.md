@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional – PAF – ECF Nºs.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Drogaria Araújo S.A    </p>   </td>   <td>    <p>     17.256.512/0001-16    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  POL4932010, nome: Cosmos FL, versão: 1.20x, código MD-5:  F751AABC8BB3134473BE398DFF27C8B3 *Ecffl    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Drogaria Araújo S.A | 17.256.512/0001-16 | Laudo de Análise Funcional de PAF-ECF número POL4932010, nome: Cosmos FL, versão: 1.20x, código MD-5: F751AABC8BB3134473BE398DFF27C8B3 \*Ecffl |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

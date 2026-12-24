@@ -21,6 +21,12 @@ A SECRETÁRIA DE COMÉRCIO EXTERIOR, DO MINISTÉRIO DESENVOLVIMENTO, INDÚSTRIA,
 
 1\. Tornar públicos os prazos que servirão de parâmetro para o restante da referida revisão, iniciada pela Circular SECEX nº 30, de 4 de julho de 2024, publicada no Diário Oficial da União - D.O.U. de 5 de julho de 2024:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disposição legal - Decreto nº 8.058, de 2013</p></td>      <td rowspan="1" colspan="1"><p>Prazos</p></td>      <td rowspan="1" colspan="1"><p>Datas previstas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 59</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase probatória da investigação</p></td>      <td rowspan="1" colspan="1"><p>15 de fevereiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 60</p></td>      <td rowspan="1" colspan="1"><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos</p></td>      <td rowspan="1" colspan="1"><p>7 de março de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 61</p></td>      <td rowspan="1" colspan="1"><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final</p></td>      <td rowspan="1" colspan="1"><p>6 de abril de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 62</p></td>      <td rowspan="1" colspan="1"><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo</p></td>      <td rowspan="1" colspan="1"><p>26 de abril de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>art. 63</p></td>      <td rowspan="1" colspan="1"><p>Expedição, pelo DECOM, do parecer de determinação final</p></td>      <td rowspan="1" colspan="1"><p>16 de maio de 2025</p></td>     </tr>    </tbody>   </table>
+| Disposição legal - Decreto nº 8.058, de 2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| art. 59 | Encerramento da fase probatória da investigação | 15 de fevereiro de 2025 |
+| art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos | 7 de março de 2025 |
+| art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final | 6 de abril de 2025 |
+| art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo | 26 de abril de 2025 |
+| art. 63 | Expedição, pelo DECOM, do parecer de determinação final | 16 de maio de 2025 |
 
 TATIANA PRAZERES

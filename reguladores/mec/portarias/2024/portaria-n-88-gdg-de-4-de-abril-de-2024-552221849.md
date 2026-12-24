@@ -27,4 +27,12 @@ GIBSON DALL'ORTO MUNIZ DA SILVA
 
 Curso/Disciplina: Direito - 40 horas (01 vaga)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NOTA FINAL</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22405</p></td>      <td rowspan="1" colspan="1"><p>JOÃO VITOR GOMES PINTO</p></td>      <td rowspan="1" colspan="1"><p>84,8</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22471</p></td>      <td rowspan="1" colspan="1"><p>CHARLES DA SILVA NOCELLI</p></td>      <td rowspan="1" colspan="1"><p>81,4</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22439</p></td>      <td rowspan="1" colspan="1"><p>TATIANA SIMÕES PAVESI</p></td>      <td rowspan="1" colspan="1"><p>78,8</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22462</p></td>      <td rowspan="1" colspan="1"><p>PATRÍCIA BARCELOS NUNES DE MATTOS ROCHA</p></td>      <td rowspan="1" colspan="1"><p>76,6</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22423</p></td>      <td rowspan="1" colspan="1"><p>AUBERIO DA SILVA BRITO</p></td>      <td rowspan="1" colspan="1"><p>69,8</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22459</p></td>      <td rowspan="1" colspan="1"><p>VANIA CRISTINA DA SILVA CARVALHO</p></td>      <td rowspan="1" colspan="1"><p>69,4</p></td>      <td rowspan="1" colspan="1"><p>6º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22418</p></td>      <td rowspan="1" colspan="1"><p>CARLOS ANDRÉ LUÍS ARAÚJO</p></td>      <td rowspan="1" colspan="1"><p>63,4</p></td>      <td rowspan="1" colspan="1"><p>7º</p></td>     </tr>    </tbody>   </table>
+| INSCRIÇÃO | NOME | NOTA FINAL | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 22405 | JOÃO VITOR GOMES PINTO | 84,8 | 1º |
+| 22471 | CHARLES DA SILVA NOCELLI | 81,4 | 2º |
+| 22439 | TATIANA SIMÕES PAVESI | 78,8 | 3º |
+| 22462 | PATRÍCIA BARCELOS NUNES DE MATTOS ROCHA | 76,6 | 4º |
+| 22423 | AUBERIO DA SILVA BRITO | 69,8 | 5º |
+| 22459 | VANIA CRISTINA DA SILVA CARVALHO | 69,4 | 6º |
+| 22418 | CARLOS ANDRÉ LUÍS ARAÚJO | 63,4 | 7º |

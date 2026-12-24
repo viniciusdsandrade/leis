@@ -37,4 +37,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Serviço</p></td><td><p>Código IBGE</p></td><td><p>Gestão</p></td><td><p>CNPJ</p></td><td><p>Valor Anual</p></td></tr><tr><td><p>PI</p></td><td><p>Teresina</p></td><td><p>Unidade de Acolhimento Infanto-Juvenil</p></td><td><p>221100</p></td><td><p>Municipal</p></td><td><p>11.273.170/0001-66</p></td><td><p>R$ 360.000,00</p></td></tr></table>
+| UF | Município | Serviço | Código IBGE | Gestão | CNPJ | Valor Anual |
+| --- | --- | --- | --- | --- | --- | --- |
+| PI | Teresina | Unidade de Acolhimento Infanto-Juvenil | 221100 | Municipal | 11.273.170/0001-66 | R$ 360.000,00 |

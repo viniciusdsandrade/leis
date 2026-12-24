@@ -25,6 +25,11 @@ Habilitação a exercer a atividade de distribuição e revenda deECF.
 
 **Nº 169 - OSecretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 3 de abril de 2009, torna público que estão habilitados a exercera atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal(ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     ACWARE COMERCIO DE EQUIPAMENTOS PARA AUTOMACAO  COMERCIAL LTDA    </p>   </td>   <td>    <p>     10.690.274/0001-03    </p>    <p>           </p><p></p>       </td>   <td>    <p>     Rua Mario Amaral nº 525 - Paraíso    </p>    <p>     São Paulo - SP    </p>    <p>     CEP: 04002-021    </p>   </td>  </tr><tr><td>    <p>     MAKSUL SERVICOS TECNICO E COMERCIAL LTDA    </p>   </td>   <td>    <p>     63.523.005/0001-19    </p>   </td>   <td>    <p>     Rua 24 de Janeiro nº 1463 - Vermelha    </p>    <p>     Teresina - PI    </p>    <p>     CEP: 64018-650    </p>   </td>  </tr><tr><td>    <p>     TECNOCEU INFORMATICA LTDA.    </p>   </td>   <td>    <p>     04.510.773/0001-79    </p>   </td>   <td>    <p>     Rua Antônio Vaz Sobrinho nº 27 - Centro    </p>    <p>     Bom Jesus do Galho - MG    </p>    <p>     CEP: 35.340-000    </p>   </td>  </tr><tr><td>    <p>     ACC INFORMATICA &amp; ASSESSORIA LTDA    </p>   </td>   <td>    <p>     25.323.452/0001-35    </p>   </td>   <td>    <p>     Rua Johen Carneiro nº 256 - Lidice    </p>    <p>     Uberlândia - MG    </p>    <p>     CEP: 38400-070    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| ACWARE COMERCIO DE EQUIPAMENTOS PARA AUTOMACAO COMERCIAL LTDA | 10.690.274/0001-03 | Rua Mario Amaral nº 525 - Paraíso<br>São Paulo - SP<br>CEP: 04002-021 |
+| MAKSUL SERVICOS TECNICO E COMERCIAL LTDA | 63.523.005/0001-19 | Rua 24 de Janeiro nº 1463 - Vermelha<br>Teresina - PI<br>CEP: 64018-650 |
+| TECNOCEU INFORMATICA LTDA. | 04.510.773/0001-79 | Rua Antônio Vaz Sobrinho nº 27 - Centro<br>Bom Jesus do Galho - MG<br>CEP: 35.340-000 |
+| ACC INFORMATICA &amp; ASSESSORIA LTDA | 25.323.452/0001-35 | Rua Johen Carneiro nº 256 - Lidice<br>Uberlândia - MG<br>CEP: 38400-070 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

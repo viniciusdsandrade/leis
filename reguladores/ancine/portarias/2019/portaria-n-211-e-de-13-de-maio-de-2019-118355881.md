@@ -21,7 +21,24 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "International Animation Film Market", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 27-E de 15 de janeiro de 2019, conforme abaixo discriminado, na ordem de pontuação conferida segundo os critérios do regulamento do Programa de Apoio à Participação Brasileira em Eventos Internacionais 2019:
 
-<table><tr></tr><tr><td><p>PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019</p><p>INTERNATIONAL ANIMATION FILM MARKET</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Movioca Produções Artísticas Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>Luciana Gomes da Silva Druzina ME</p></td></tr><tr><td><p>3</p></td><td><p>Glaz Entretenimento S.A.</p></td></tr><tr><td><p>4</p></td><td><p>Sobretudo Produção Audiovisual e Artística Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>Spirit Entretenimento Eireli EPP</p></td></tr><tr><td><p>6</p></td><td><p>Boulevard Filmes Ltda.</p></td></tr><tr><td><p>7</p></td><td><p>Um Filmes Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>Api Produções Artísticas e Audiovisuais Ltda. EPP</p></td></tr><tr><td><p>9</p></td><td><p>Coala Produções Audiovisuais Ltda.</p></td></tr><tr><td><p>10</p></td><td><p>Anágua Filmes Ltda. ME</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Kaplow Studio Serviços e Produções Audiovisuais LTDA - ME</p></td></tr><tr><td><p>2</p></td><td><p>Mara Vanessa de Castro Prieto ME</p></td></tr><tr><td><p>3</p></td><td><p>Estúdio Makako Animação Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>José Almeida Design &amp; Produções Ltda. - ME</p></td></tr></table>
+| PROGRAMA DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS INTERNACIONAIS 2019<br>INTERNATIONAL ANIMATION FILM MARKET |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Movioca Produções Artísticas Ltda. |
+| 2 | Luciana Gomes da Silva Druzina ME |
+| 3 | Glaz Entretenimento S.A. |
+| 4 | Sobretudo Produção Audiovisual e Artística Ltda. |
+| 5 | Spirit Entretenimento Eireli EPP |
+| 6 | Boulevard Filmes Ltda. |
+| 7 | Um Filmes Ltda. |
+| 8 | Api Produções Artísticas e Audiovisuais Ltda. EPP |
+| 9 | Coala Produções Audiovisuais Ltda. |
+| 10 | Anágua Filmes Ltda. ME |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Kaplow Studio Serviços e Produções Audiovisuais LTDA - ME |
+| 2 | Mara Vanessa de Castro Prieto ME |
+| 3 | Estúdio Makako Animação Ltda. |
+| 4 | José Almeida Design &amp; Produções Ltda. - ME |
 
 Art.2°- Esta Portaria entra em vigor na data de sua publicação.
 

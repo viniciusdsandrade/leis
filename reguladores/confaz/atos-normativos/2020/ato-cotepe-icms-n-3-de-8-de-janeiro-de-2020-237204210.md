@@ -29,7 +29,11 @@ I - o campo referente ao Estado de Alagoas, com os itens 1 e 2:
 
 "
 
-<table><tr></tr><tr><td><p>Unidade Federada: ALAGOAS</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>1</p></td><td><p>AL</p></td><td><p>33.000.167/0008-88</p></td><td><p>241.00859-0</p></td><td><p>Petróleo Brasileiro S.A. - Petrobrás</p></td></tr><tr><td><p>2</p></td><td><p>AL</p></td><td><p>33.000.167/1045-86</p></td><td><p>240.61667-7</p></td><td><p>Petróleo Brasileiro S.A. - Petrobrás</p></td></tr></table>
+| Unidade Federada: ALAGOAS |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 1 | AL | 33.000.167/0008-88 | 241.00859-0 | Petróleo Brasileiro S.A. - Petrobrás |
+| 2 | AL | 33.000.167/1045-86 | 240.61667-7 | Petróleo Brasileiro S.A. - Petrobrás |
 
 ";
 
@@ -37,7 +41,13 @@ II - os itens 2 a 5, no campo referente ao Estado do Rio de Janeiro
 
 "
 
-<table><tr></tr><tr><td><p>Unidade Federada: RIO DE JANEIRO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>2</p></td><td><p>RJ</p></td><td><p>04.992.714/0001-84</p></td><td><p>77.360.816</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>3</p></td><td><p>RJ</p></td><td><p>04.992.714/0003-46</p></td><td><p>77.916.024</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>4</p></td><td><p>RJ</p></td><td><p>04.992.714/0004-27</p></td><td><p>77.916.008</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>5</p></td><td><p>RJ</p></td><td><p>04.992.714/0019-03</p></td><td><p>87.003.396</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr></table>
+| Unidade Federada: RIO DE JANEIRO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 2 | RJ | 04.992.714/0001-84 | 77.360.816 | Nova Transportadora do Sudeste S.A. - NTS |
+| 3 | RJ | 04.992.714/0003-46 | 77.916.024 | Nova Transportadora do Sudeste S.A. - NTS |
+| 4 | RJ | 04.992.714/0004-27 | 77.916.008 | Nova Transportadora do Sudeste S.A. - NTS |
+| 5 | RJ | 04.992.714/0019-03 | 87.003.396 | Nova Transportadora do Sudeste S.A. - NTS |
 
 ";
 
@@ -45,7 +55,15 @@ III - os itens 9 a 14, no campo referente ao Estado de São Paulo:
 
 "
 
-<table><tr></tr><tr><td><p>Unidade Federada: SÃO PAULO</p></td></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>9</p></td><td><p>SP</p></td><td><p>04.992.714/0002-65</p></td><td><p>283.116.449.119</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>10</p></td><td><p>SP</p></td><td><p>04.992.714/0020-47</p></td><td><p>254.182.891.113</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>11</p></td><td><p>SP</p></td><td><p>04.992.714/0012-37</p></td><td><p>331.075.539.114</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>12</p></td><td><p>SP</p></td><td><p>04.992.714/0011-56</p></td><td><p>513.451.376.113</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>13</p></td><td><p>SP</p></td><td><p>04.992.714/0016-60</p></td><td><p>645.362.565.118</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr><tr><td><p>14</p></td><td><p>SP</p></td><td><p>04.992.714/0018-22</p></td><td><p>688.201.689.113</p></td><td><p>Nova Transportadora do Sudeste S.A. - NTS</p></td></tr></table>
+| Unidade Federada: SÃO PAULO |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| ITEM | UF | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |
+| 9 | SP | 04.992.714/0002-65 | 283.116.449.119 | Nova Transportadora do Sudeste S.A. - NTS |
+| 10 | SP | 04.992.714/0020-47 | 254.182.891.113 | Nova Transportadora do Sudeste S.A. - NTS |
+| 11 | SP | 04.992.714/0012-37 | 331.075.539.114 | Nova Transportadora do Sudeste S.A. - NTS |
+| 12 | SP | 04.992.714/0011-56 | 513.451.376.113 | Nova Transportadora do Sudeste S.A. - NTS |
+| 13 | SP | 04.992.714/0016-60 | 645.362.565.118 | Nova Transportadora do Sudeste S.A. - NTS |
+| 14 | SP | 04.992.714/0018-22 | 688.201.689.113 | Nova Transportadora do Sudeste S.A. - NTS |
 
 ".
 

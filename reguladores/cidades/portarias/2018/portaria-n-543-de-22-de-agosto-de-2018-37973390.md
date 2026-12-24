@@ -37,4 +37,7 @@ ALEXANDRE BALDY
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 01) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Taquari/RS</p></td><td><p>478.24.0809/2017</p></td><td><p>Obras de Qualificação Viária do Município de Taquari/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 4.999.997,50</p></td></tr><tr><td><p>Prefeitura Municipal de Minas do Leão/RS</p></td><td><p>210.2.2308/2017</p></td><td><p>Obras de Qualificação Viária do Município de Minas do Leão/RS</p></td><td><p>Banco Regional de Desenvolvimento do Extremo Sul - BRDE</p></td><td><p>R$ 2.153.792,33</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Taquari/RS | 478.24.0809/2017 | Obras de Qualificação Viária do Município de Taquari/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 4.999.997,50 |
+| Prefeitura Municipal de Minas do Leão/RS | 210.2.2308/2017 | Obras de Qualificação Viária do Município de Minas do Leão/RS | Banco Regional de Desenvolvimento do Extremo Sul - BRDE | R$ 2.153.792,33 |

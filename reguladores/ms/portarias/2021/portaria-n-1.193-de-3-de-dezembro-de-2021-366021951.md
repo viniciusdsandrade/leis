@@ -39,7 +39,15 @@ BANCO DE TECIDO MÚSCULO ESQUELÉTICO: 24.15
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 52 12 SP 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital das Clínicas FAEPA Ribeirão Preto - HCFMRP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 57.722.118/0001-40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2082187</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Bernardino de Campos, nº 1.000, Bairro: Higienópolis, Ribeirão Preto/SP, CEP: 14.010-180.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 52 12 SP 14
+
+I - Denominação: Hospital das Clínicas FAEPA Ribeirão Preto - HCFMRP
+
+II - CNPJ: 57.722.118/0001-40
+
+III - CNES: 2082187
+
+IV - Endereço: Rua Bernardino de Campos, nº 1.000, Bairro: Higienópolis, Ribeirão Preto/SP, CEP: 14.010-180.
 
 **Art. 2º** Fica concedida renovação de autorização ao Banco de Tecido Ocular Humano do estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +55,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 02 SP 12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Banco de Olhos de Sorocaba</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 50.795.566/0002-06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078813</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Nabeck Shiroma, nº 210, Bairro: Jardim Emília, Sorocaba/SP, CEP: 18.031-060.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 02 SP 12
+
+I - Denominação: Banco de Olhos de Sorocaba
+
+II - CNPJ: 50.795.566/0002-06
+
+III - CNES: 2078813
+
+IV - Endereço: Rua Nabeck Shiroma, nº 210, Bairro: Jardim Emília, Sorocaba/SP, CEP: 18.031-060.
 
 **Art. 3°** As renovações de autorização concedidas por meio desta Portaria terão validade de 4 (quatro) anos.
 

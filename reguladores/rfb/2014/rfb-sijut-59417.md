@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59417/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59417/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59417"
-sha256_texto: "fbb6a17a33f49846e6c595156f9e43a5887e4c741769bc3535ad4a1838047e4c"
+sha256_texto: "d8559cde88b1f951321b49136900ab227602c3b7c115fd5cf9311d9360537884"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 56, de 15 de dezembro de 2014
@@ -35,4 +35,17 @@ NEWTON KLEBER DE ABREU JUNIOR
 
 ANEXO ÚNICO
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.246.312/0001-78</p>  		</td>  		<td>  			<p>BRANDY  			OSBORNE</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (1000ml)</p>  		</td>  		<td>  			<p>2208.20.00</p>  		</td>  		<td>  			<p>R</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>04.352.074/0001-48</p>  		</td>  		<td>  			<p>CASA  			DOS VENTOS OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>O</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.887.059/0001-92</p>  		</td>  		<td>  			<p>APURA  			CARVALHO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (700ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.887.059/0001-92</p>  		</td>  		<td>  			<p>APURA  			IPÊ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (700ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>07.887.059/0001-92</p>  		</td>  		<td>  			<p>APURA  			CASTANHEIRA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (700ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>09.066.202/0001-00</p>  		</td>  		<td>  			<p>LUIZ  			PORTO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750ml)</p>  		</td>  		<td>  			<p>2204.10.90</p>  		</td>  		<td>  			<p>P</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.078.914/0001-91</p>  		</td>  		<td>  			<p>PRIMEIRO  			BEIJO PRATA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (990ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11.078.914/0001-91</p>  		</td>  		<td>  			<p>PRIMEIRO  			BEIJO OURO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (500ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>Q</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.697.430/0001-19</p>  		</td>  		<td>  			<p>LICOR  			DE CACHAÇA GOUVEIA BRASIL</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml (750ml)</p>  		</td>  		<td>  			<p>2208.70.00</p>  		</td>  		<td>  			<p>R</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>14.697.430/0001-19</p>  		</td>  		<td>  			<p>MEI  			CACHAÇA LIMÃO &amp; MEL GOUVEIA BRASIL</p>  		</td>  		<td>  			<p>De  			181ml até 375ml (375ml)</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>18.621.111/0001-80</p>  		</td>  		<td>  			<p>CACHAÇA  			ROCHEDO</p>  		</td>  		<td>  			<p>Até  			180ml (1ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>22.654.198/0001-60</p>  		</td>  		<td>  			<p>J  			LAURINDO OURO</p>  		</td>  		<td>  			<p>De  			376ml até 670ml (670ml)</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>N</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 03.246.312/0001-78 | BRANDY OSBORNE | De 671ml até 1000ml (1000ml) | 2208.20.00 | R |
+| 04.352.074/0001-48 | CASA DOS VENTOS OURO | De 671ml até 1000ml (750ml) | 2208.40.00 | O |
+| 07.887.059/0001-92 | APURA CARVALHO | De 671ml até 1000ml (700ml) | 2208.40.00 | K |
+| 07.887.059/0001-92 | APURA IPÊ | De 671ml até 1000ml (700ml) | 2208.40.00 | K |
+| 07.887.059/0001-92 | APURA CASTANHEIRA | De 671ml até 1000ml (700ml) | 2208.40.00 | K |
+| 09.066.202/0001-00 | LUIZ PORTO | De 671ml até 1000ml (750ml) | 2204.10.90 | P |
+| 11.078.914/0001-91 | PRIMEIRO BEIJO PRATA | De 671ml até 1000ml (990ml) | 2208.40.00 | Q |
+| 11.078.914/0001-91 | PRIMEIRO BEIJO OURO | De 671ml até 1000ml (500ml) | 2208.40.00 | Q |
+| 14.697.430/0001-19 | LICOR DE CACHAÇA GOUVEIA BRASIL | De 671ml até 1000ml (750ml) | 2208.70.00 | R |
+| 14.697.430/0001-19 | MEI CACHAÇA LIMÃO &amp; MEL GOUVEIA BRASIL | De 181ml até 375ml (375ml) | 2208.90.00 | N |
+| 18.621.111/0001-80 | CACHAÇA ROCHEDO | Até 180ml (1ml) | 2208.40.00 | G |
+| 22.654.198/0001-60 | J LAURINDO OURO | De 376ml até 670ml (670ml) | 2208.40.00 | N |

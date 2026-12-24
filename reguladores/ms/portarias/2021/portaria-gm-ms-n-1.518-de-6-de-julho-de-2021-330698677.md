@@ -41,4 +41,14 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 UNIDADES ODONTOLÓGICAS MÓVEIS CREDENCIADAS, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Credenciamento UOM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Palmeirândia</p></td>      <td rowspan="1" colspan="1"><p>210760</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Pedro do Rosário</p></td>      <td rowspan="1" colspan="1"><p>210825</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>Serrano do Maranhão</p></td>      <td rowspan="1" colspan="1"><p>211178</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Bagre</p></td>      <td rowspan="1" colspan="1"><p>150110</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Nova Esperança do Piriá</p></td>      <td rowspan="1" colspan="1"><p>150495</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>Orocó</p></td>      <td rowspan="1" colspan="1"><p>260980</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>6 Municípios</p></td>      <td rowspan="1" colspan="1"><p>6</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Município</td><td>IBGE</td><td>Credenciamento UOM</td></tr>
+<tr><td>MA</td><td>Palmeirândia</td><td>210760</td><td>1</td></tr>
+<tr><td>MA</td><td>Pedro do Rosário</td><td>210825</td><td>1</td></tr>
+<tr><td>MA</td><td>Serrano do Maranhão</td><td>211178</td><td>1</td></tr>
+<tr><td>PA</td><td>Bagre</td><td>150110</td><td>1</td></tr>
+<tr><td>PA</td><td>Nova Esperança do Piriá</td><td>150495</td><td>1</td></tr>
+<tr><td>PE</td><td>Orocó</td><td>260980</td><td>1</td></tr>
+<tr><td>TOTAL</td><td colspan="2">6 Municípios</td><td>6</td></tr>
+</table>

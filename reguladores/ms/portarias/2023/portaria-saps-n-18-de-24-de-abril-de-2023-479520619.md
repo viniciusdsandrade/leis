@@ -31,4 +31,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.009588/2019-14</p></td>      <td rowspan="1" colspan="1"><p>XXX.369.521.XX</p></td>      <td rowspan="1" colspan="1"><p>YEDA KAROLINA ROSA SILVA</p></td>      <td rowspan="1" colspan="1"><p>1700318</p></td>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>PALMAS</p></td>      <td rowspan="1" colspan="1"><p>27/02/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.009588/2019-14 | XXX.369.521.XX | YEDA KAROLINA ROSA SILVA | 1700318 | TO | PALMAS | 27/02/2023 |

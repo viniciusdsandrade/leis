@@ -35,7 +35,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado, como Unidade de Atenção Especializada em DRC com Hemodiálise - código 15.04 e Unidade de Atenção Especializada em DRC com Diálise Peritoneal - código 15.05, o estabelecimento de saúde relacionado a seguir:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>11.941.964/0001-50</p></td><td><p>9215328</p></td><td><p>RENAL CENTER/CPTR CENTRO DE PREVENÇÃO E TRATAMENTO DE DOENÇAS RENAIS/MACEIÓ/AL</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 11.941.964/0001-50 | 9215328 | RENAL CENTER/CPTR CENTRO DE PREVENÇÃO E TRATAMENTO DE DOENÇAS RENAIS/MACEIÓ/AL |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação (FAEC), no montante anual de R$ 4.276.794,42 (quatro milhões, duzentos e setenta e seis mil setecentos e noventa e quatro reais e quarenta e dois centavos), destinado ao Estado de Alagoas e Município de Maceió, para custeio da Nefrologia.
 

@@ -25,11 +25,17 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140060/2023-90</p></td>      <td rowspan="1" colspan="1"><p>XXX.473.122-XX</p></td>      <td rowspan="1" colspan="1"><p>NAYARA RAYANA AMARAL MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>3506253</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO MORATO</p></td>      <td rowspan="1" colspan="1"><p>07/12/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143802/2023-39</p></td>      <td rowspan="1" colspan="1"><p>XXX.871.678-XX</p></td>      <td rowspan="1" colspan="1"><p>MAURICEIA SANTOS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>2605752</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>05/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140060/2023-90 | XXX.473.122-XX | NAYARA RAYANA AMARAL MOREIRA | 3506253 | SP | FRANCISCO MORATO | 07/12/2023 |
+| 25000.143802/2023-39 | XXX.871.678-XX | MAURICEIA SANTOS DA SILVA | 2605752 | PE | RECIFE | 05/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DAS ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.140060/2023-90</p></td>      <td rowspan="1" colspan="1"><p>XXX.473.122-XX</p></td>      <td rowspan="1" colspan="1"><p>NAYARA RAYANA AMARAL MOREIRA</p></td>      <td rowspan="1" colspan="1"><p>2606035</p></td>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>RECIFE</p></td>      <td rowspan="1" colspan="1"><p>14/11/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.143802/2023-39</p></td>      <td rowspan="1" colspan="1"><p>XXX.871.678-XX</p></td>      <td rowspan="1" colspan="1"><p>MAURICEIA SANTOS DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>3507349</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>FRANCISCO MORATO</p></td>      <td rowspan="1" colspan="1"><p>14/11/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DAS ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.140060/2023-90 | XXX.473.122-XX | NAYARA RAYANA AMARAL MOREIRA | 2606035 | PE | RECIFE | 14/11/2024 |
+| 25000.143802/2023-39 | XXX.871.678-XX | MAURICEIA SANTOS DA SILVA | 3507349 | SP | FRANCISCO MORATO | 14/11/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

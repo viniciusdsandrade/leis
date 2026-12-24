@@ -21,7 +21,10 @@ A Gerente de Laboratórios de Saúde Pública, no uso das atribuições que lhe 
 
 **Art. 1º** Habilitar, na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, os laboratórios abaixo relacionados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código na REBLAS  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Nome do Laboratório  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço  </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF  </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ  </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>040</p><p></p></td>      <td rowspan="1" colspan="1"><p>Bioagri Laboratórios Ltda.</p><p></p></td>      <td rowspan="1" colspan="1"><p>1053353/21-9</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rod. SP 127, km 24 + 62M - Guamium</p><p></p></td>      <td rowspan="1" colspan="1"><p>Piracicaba/SP</p><p></p></td>      <td rowspan="1" colspan="1"><p>62.473.004/0001-44</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>210</p><p></p></td>      <td rowspan="1" colspan="1"><p>Celasa Análises Ltda.</p><p></p></td>      <td rowspan="1" colspan="1"><p>0972406/21-2</p><p></p></td>      <td rowspan="1" colspan="1"><p>Avenida Fátima Porto, 3280 - Conêgo Getúlio</p><p></p></td>      <td rowspan="1" colspan="1"><p>Patos de Minas/MG</p><p></p></td>      <td rowspan="1" colspan="1"><p>14.546.072/0001-43</p><p></p></td>     </tr>    </tbody>   </table>
+| Código na REBLAS | Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ |
+| --- | --- | --- | --- | --- | --- |
+| 040 | Bioagri Laboratórios Ltda. | 1053353/21-9 | Rod. SP 127, km 24 + 62M - Guamium | Piracicaba/SP | 62.473.004/0001-44 |
+| 210 | Celasa Análises Ltda. | 0972406/21-2 | Avenida Fátima Porto, 3280 - Conêgo Getúlio | Patos de Minas/MG | 14.546.072/0001-43 |
 
 **Art. 2º** O período de vigência da habilitação será de quatro anos, a contar da data de publicação.
 

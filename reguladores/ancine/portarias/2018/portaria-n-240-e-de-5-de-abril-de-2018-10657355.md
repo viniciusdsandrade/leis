@@ -21,7 +21,39 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas e das suplentes, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Marché du Film/ Festival de Cannes", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table><tr></tr><tr><td><p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA</p><p>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018</p><p>MARCHÉ DU FILM/ FESTIVAL DE CANNES</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p></td></tr><tr><td><p>1</p></td><td><p>Bossa Nova Films Criações e Produções S.A.</p></td></tr><tr><td><p>2</p></td><td><p>Bananeira Filmes Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Truque Produtora de Cinema TV e Vídeo Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Ocean Produção de Filmes Ltda.</p></td></tr><tr><td><p>5</p></td><td><p>Daniela Gouveia Menegotto M.E.</p></td></tr><tr><td><p>6</p></td><td><p>Desvia Produções Artísticas e Audiovisuais LTDA.</p></td></tr><tr><td><p>7</p></td><td><p>Cinematográfica Superfilmes Ltda. - M.E.</p></td></tr><tr><td><p>8</p></td><td><p>Estúdio Giz Produções Ltda. - M.E.</p></td></tr><tr><td><p>9</p></td><td><p>Planetário Filmes Ltda.</p></td></tr><tr><td><p>10</p></td><td><p>Klaxon Cultura Audiovisual Ltda. - M.E.</p></td></tr><tr><td><p>11</p></td><td><p>Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda.</p></td></tr><tr><td><p>12</p></td><td><p>FM Produções Ltda. EPP</p></td></tr><tr><td><p>13</p></td><td><p>Lockheart Filmes Ltda.</p></td></tr><tr><td><p>14</p></td><td><p>Campo Cerrado Produções e Serviços Audiovisuais Ltda.</p></td></tr><tr><td><p>15</p></td><td><p>Manjericão Filmes Ltda. - ME</p></td></tr><tr><td><p>16</p></td><td><p>Boulevard Filmes Ltda.</p></td></tr><tr><td><p>17</p></td><td><p>Karmatique Imagens Ltda.</p></td></tr><tr><td><p>18</p></td><td><p>Migdal Produções Cinematográficas Ltda.</p></td></tr><tr><td><p>19</p></td><td><p>Valkyria Cine EIRELI M.E.</p></td></tr><tr><td><p>20</p></td><td><p>Mendina de Morais Santos Produções Ltda.</p></td></tr><tr><td><p>RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA</p><p>CONCESSÃO DO APOIO FINANCEIRO</p><p></p></td></tr><tr><td><p>1</p></td><td><p>Dezenove Som e Imagens Produções Ltda.</p></td></tr><tr><td><p>2</p></td><td><p>Schurmann Produções Cinematográficas Ltda.</p></td></tr><tr><td><p>3</p></td><td><p>Sertão Produções Artísticas e Cinematográficas Ltda.</p></td></tr><tr><td><p>4</p></td><td><p>Mauro Alejandro Baptista Y Vedia Sarubbo M.E.</p></td></tr><tr><td><p>5</p></td><td><p>Franco Produções, Filmes, Eventos e Promoções Ltda.</p></td></tr><tr><td><p>6</p></td><td><p>Paula Um Mi Kim Produções - ME</p></td></tr><tr><td><p>7</p></td><td><p>Albatroz Cinematográfica Ltda.</p></td></tr><tr><td><p>8</p></td><td><p>Multiverso Filmes Produções Artísticas Ltda.</p></td></tr><tr><td><p>9</p></td><td><p>24 VPS Filmes Ltda. M.E.</p></td></tr></table>
+| AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA<br>EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018<br>MARCHÉ DU FILM/ FESTIVAL DE CANNES |  |
+| --- | --- |
+| RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Bossa Nova Films Criações e Produções S.A. |
+| 2 | Bananeira Filmes Ltda. |
+| 3 | Truque Produtora de Cinema TV e Vídeo Ltda. |
+| 4 | Ocean Produção de Filmes Ltda. |
+| 5 | Daniela Gouveia Menegotto M.E. |
+| 6 | Desvia Produções Artísticas e Audiovisuais LTDA. |
+| 7 | Cinematográfica Superfilmes Ltda. - M.E. |
+| 8 | Estúdio Giz Produções Ltda. - M.E. |
+| 9 | Planetário Filmes Ltda. |
+| 10 | Klaxon Cultura Audiovisual Ltda. - M.E. |
+| 11 | Big Bonsai Brasilis Produções Artísticas Culturais e Cinematográficas Ltda. |
+| 12 | FM Produções Ltda. EPP |
+| 13 | Lockheart Filmes Ltda. |
+| 14 | Campo Cerrado Produções e Serviços Audiovisuais Ltda. |
+| 15 | Manjericão Filmes Ltda. - ME |
+| 16 | Boulevard Filmes Ltda. |
+| 17 | Karmatique Imagens Ltda. |
+| 18 | Migdal Produções Cinematográficas Ltda. |
+| 19 | Valkyria Cine EIRELI M.E. |
+| 20 | Mendina de Morais Santos Produções Ltda. |
+| RELAÇÃO DAS EMPRESAS SUPLENTES APTAS PARA<br>CONCESSÃO DO APOIO FINANCEIRO |  |
+| 1 | Dezenove Som e Imagens Produções Ltda. |
+| 2 | Schurmann Produções Cinematográficas Ltda. |
+| 3 | Sertão Produções Artísticas e Cinematográficas Ltda. |
+| 4 | Mauro Alejandro Baptista Y Vedia Sarubbo M.E. |
+| 5 | Franco Produções, Filmes, Eventos e Promoções Ltda. |
+| 6 | Paula Um Mi Kim Produções - ME |
+| 7 | Albatroz Cinematográfica Ltda. |
+| 8 | Multiverso Filmes Produções Artísticas Ltda. |
+| 9 | 24 VPS Filmes Ltda. M.E. |
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

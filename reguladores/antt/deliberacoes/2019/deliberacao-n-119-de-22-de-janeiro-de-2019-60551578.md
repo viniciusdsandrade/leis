@@ -29,6 +29,20 @@ Diretor-Geral
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Trecho</p> 			</td> 			<td colspan="5"> 			<p>TKU</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2018</p> 			</td> 			<td> 			<p>2019</p> 			</td> 			<td> 			<p>2020</p> 			</td> 			<td> 			<p>2021</p> 			</td> 			<td> 			<p>2022</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Linha Tronco</p> 			</td> 			<td> 			<p>11.350.603.435</p> 			</td> 			<td> 			<p>11.793.340.748</p> 			</td> 			<td> 			<p>12.126.067.849</p> 			</td> 			<td> 			<p>12.197.874.797</p> 			</td> 			<td> 			<p>12.282.809.106</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ramal Fábrica</p> 			</td> 			<td> 			<p>2.421.821.744</p> 			</td> 			<td> 			<p>2.468.920.160</p> 			</td> 			<td> 			<p>2.525.401.842</p> 			</td> 			<td> 			<p>2.536.183.009</p> 			</td> 			<td> 			<p>2.546.903.968</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ramal BH</p> 			</td> 			<td> 			<p>1.320.726.256</p> 			</td> 			<td> 			<p>1.388.473.934</p> 			</td> 			<td> 			<p>1.478.447.331</p> 			</td> 			<td> 			<p>1.495.683.339</p> 			</td> 			<td> 			<p>1.499.466.412</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td rowspan="2">Trecho</td><td colspan="5">TKU</td></tr>
+<tr><td>2018</td><td>2019</td><td>2020</td><td>2021</td><td>2022</td></tr>
+<tr><td>Linha Tronco</td><td>11.350.603.435</td><td>11.793.340.748</td><td>12.126.067.849</td><td>12.197.874.797</td><td>12.282.809.106</td></tr>
+<tr><td>Ramal Fábrica</td><td>2.421.821.744</td><td>2.468.920.160</td><td>2.525.401.842</td><td>2.536.183.009</td><td>2.546.903.968</td></tr>
+<tr><td>Ramal BH</td><td>1.320.726.256</td><td>1.388.473.934</td><td>1.478.447.331</td><td>1.495.683.339</td><td>1.499.466.412</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Trecho</p> 			</td> 			<td> 			<p>Segmentos</p> 			</td> 			<td> 			<p>Extensão (Km)</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Linha Tronco</p> 			</td> 			<td> 			<p>Aracruz (VAZ) - Piraqueaçu (VPA)</p>  			<p>Tubarão (VTU) - Entroncamento Tubarão (V03)</p>  			<p>Pedro Nolasco (VPN) - Desembargador Drumond (VDD)</p> 			</td> 			<td rowspan="2"> 			<p>609,487</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Desembargador Drumond (VDD) - Ent. Km 540 (VBF)</p>  			<p>Ent. Km 540 (VBF) - Conceição (VCE)</p>  			<p>Ent. Km 540 (VBF) - João Paulo (VJP)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ramal Fábrica</p> 			</td> 			<td> 			<p>Desembargador Drumond (VDD) - Ouro Branco (VOB)</p> 			</td> 			<td> 			<p>181,555</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Ramal BH</p> 			</td> 			<td> 			<p>Eng. Costa Lacerda (VCS) - Capitão Eduardo (VCD)</p> 			</td> 			<td> 			<p>83,082</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>Trecho</td><td>Segmentos</td><td>Extensão (Km)</td></tr>
+<tr><td rowspan="2">Linha Tronco</td><td>Aracruz (VAZ) - Piraqueaçu (VPA)<br>Tubarão (VTU) - Entroncamento Tubarão (V03)<br>Pedro Nolasco (VPN) - Desembargador Drumond (VDD)</td><td rowspan="2">609,487</td></tr>
+<tr><td>Desembargador Drumond (VDD) - Ent. Km 540 (VBF)<br>Ent. Km 540 (VBF) - Conceição (VCE)<br>Ent. Km 540 (VBF) - João Paulo (VJP)</td></tr>
+<tr><td>Ramal Fábrica</td><td>Desembargador Drumond (VDD) - Ouro Branco (VOB)</td><td>181,555</td></tr>
+<tr><td>Ramal BH</td><td>Eng. Costa Lacerda (VCS) - Capitão Eduardo (VCD)</td><td>83,082</td></tr>
+</table>

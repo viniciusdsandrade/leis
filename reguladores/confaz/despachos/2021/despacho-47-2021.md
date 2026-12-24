@@ -27,10 +27,14 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Infopzo Informatica Ltda</p> <p>Rua João Pessoa, 1844, Centro</p> <p>Pinhalzinho/SC</p> <p>CEP: 89.870-000</p> </td> <td> <p>14.086.974/0001-44</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3832021</p> <p>Nome: GERENTE FACIL PAF-ECF</p> <p>Versão: 2022.0.0.1</p> <p>Código MD5: 9167E1563962601C8DDAEB9452FF0C5D</p> <p>Data do término da análise: 30/06/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Infopzo Informatica Ltda<br>Rua João Pessoa, 1844, Centro<br>Pinhalzinho/SC<br>CEP: 89.870-000 | 14.086.974/0001-44 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3832021<br>Nome: GERENTE FACIL PAF-ECF<br>Versão: 2022.0.0.1<br>Código MD5: 9167E1563962601C8DDAEB9452FF0C5D<br>Data do término da análise: 30/06/2021 |
 
 b) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Connectus Desenvolvimento de Software Ltda</p> <p>Av. Adv. Horácio Raccanello Filho, 5570, Centro</p> <p>Maringa/PR</p> <p>CEP: 87.020-035</p> </td> <td> <p>09.133.975/0001-62</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0022021</p> <p>Nome: CONNECTUS PDV</p> <p>Versão: 12.0.0.0</p> <p>Código MD5: 28777b51963f8d42bc4d7f68fedd1a0d</p> <p>Data do término da análise: 22/06/2021</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Connectus Desenvolvimento de Software Ltda<br>Av. Adv. Horácio Raccanello Filho, 5570, Centro<br>Maringa/PR<br>CEP: 87.020-035 | 09.133.975/0001-62 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0022021<br>Nome: CONNECTUS PDV<br>Versão: 12.0.0.0<br>Código MD5: 28777b51963f8d42bc4d7f68fedd1a0d<br>Data do término da análise: 22/06/2021 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

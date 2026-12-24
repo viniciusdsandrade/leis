@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61177/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61177/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61177"
-sha256_texto: "23fe5d7c7e6e779591c0d0a6a9b22f9e1df2b5034739ba97c6dd07cde4dbd982"
+sha256_texto: "acf0561763adb99f3432499f987618124258148e3ccb8c94ebdd500aab356326"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 7, de 12 de fevereiro de 2015
@@ -31,4 +31,10 @@ MAURÍCIO SOUZA ARGOLLO Chefe
 
 ## ANEXO
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>CENTRAIS  			EÓLICAS SÃO SALVADOR LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>11.197.380/0001-12</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Projeto  			  			</p>  		</td>  		<td>  			<p>Projeto  			de geração de energia elétrica da Central  			Geradora Eólica - EOL</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de Aprovação</p>  		</td>  		<td>  			<p>Portaria  			Nº 259, de 30 de setembro de 2014, do Ministério de  			Minas e Enérgia, publicada no Diário Oficial da  			União em 01 de outubro de 2014.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			Favorecido</p>  		</td>  		<td>  			<p>Geração  			de Energia Elétrica.   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			Estimado para Execução da Obra</p>  		</td>  		<td>  			<p>12  			meses</p>  		</td>  	</tr>  </table>
+| Pessoa Jurídica Titular | CENTRAIS EÓLICAS SÃO SALVADOR LTDA |
+| --- | --- |
+| CNPJ | 11.197.380/0001-12 |
+| Projeto | Projeto de geração de energia elétrica da Central Geradora Eólica - EOL |
+| Nº da Portaria de Aprovação | Portaria Nº 259, de 30 de setembro de 2014, do Ministério de Minas e Enérgia, publicada no Diário Oficial da União em 01 de outubro de 2014. |
+| Setor Favorecido | Geração de Energia Elétrica. |
+| Prazo Estimado para Execução da Obra | 12 meses |

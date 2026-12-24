@@ -259,7 +259,11 @@ Revisão de homologação do equipamento ECF da marca GENERAL, tipo ECF-MR, mode
 
 3.3.7.4. nesta leitura, os parâmetros para os endereços de programação devem ser:
 
-<table><tr><td>     <p>      Endereço     </p>    </td>    <td>     <p>      Parâmetro     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      07     </p>    </td>    <td>     <p>      0     </p>    </td>    <td>     <p>      impressão na fita das operações de sangria e fundo de caixa.     </p>    </td>   </tr><tr><td>     <p>      08     </p>    </td>    <td>     <p>      0     </p>    </td>    <td>     <p>      habilita registro direto nos departamentos     </p>    </td>   </tr><tr><td>     <p>      Demais     </p>    </td>    <td>     <p>      Livre     </p>    </td>    <td>     <p>      -     </p>    </td>   </tr></table>
+| Endereço | Parâmetro | Função |
+| --- | --- | --- |
+| 07 | 0 | impressão na fita das operações de sangria e fundo de caixa. |
+| 08 | 0 | habilita registro direto nos departamentos |
+| Demais | Livre | - |
 
 3.3.7.5. 3.3.7.5. fica a critério da unidade federada autorizar a programação no endereço 08 para o parâmetro 1, possibilitando o registro direto de valor nos departamentos;
 

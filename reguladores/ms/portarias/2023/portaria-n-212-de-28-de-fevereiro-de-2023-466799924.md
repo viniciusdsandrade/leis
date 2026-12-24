@@ -41,7 +41,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 23 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Nossa Senhora do Pilar LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.498.013/0001-02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3000885</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Desembargador Hugo Simas, nº 322, Bairro: Bom Retiro, Curitiba/PR, CEP: 80.520-250.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 23 PR 02
+
+I - denominação: Hospital Nossa Senhora do Pilar LTDA
+
+II - CNPJ: 76.498.013/0001-02
+
+III - CNES: 3000885
+
+IV - endereço: Rua Desembargador Hugo Simas, nº 322, Bairro: Bom Retiro, Curitiba/PR, CEP: 80.520-250.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,15 @@ RIM: 24.08
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 23 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Maurus Vinícius Stier Serpe, urologista, CRM 9902 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ricardo Benvenutti, nefrologista, CRM 13778 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carolina Maria Pozzi, nefrologista, CRM 19705 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Mathias Burin Grohe, cirurgião geral e urologista, CRM 41272 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 23 PR 02
+
+I - responsável técnico: Maurus Vinícius Stier Serpe, urologista, CRM 9902 - PR;
+
+II - membro: Ricardo Benvenutti, nefrologista, CRM 13778 - PR;
+
+III - membro: Carolina Maria Pozzi, nefrologista, CRM 19705 - PR;
+
+IV - membro: Mathias Burin Grohe, cirurgião geral e urologista, CRM 41272 - PR.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

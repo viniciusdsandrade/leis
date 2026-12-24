@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>PARCELA ÚNICA</p></td></tr><tr><td><p>RS</p></td><td><p>430460</p></td><td><p>CANOAS</p></td><td><p>HOSPITAL UNIVERSITÁRIO _GAMP GRUPO DE APOIO A MEDICINA PREVENTIVA E SAÚDE PÚBLICA</p></td><td><p>3508528</p></td><td><p>MUNICIPAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 729.999,99</p></td></tr><tr><td><p>RS</p></td><td><p>430000</p></td><td><p>PASSO FUNDO</p></td><td><p>HOSPITAL DE CLINICAS DE PASSO FUNDO</p></td><td><p>2246929</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>10</p></td><td><p>10</p></td><td><p>R$ 729.999,99</p></td></tr><tr><td><p>TOTAL</p></td><td><p>20</p></td><td><p>20</p></td><td><p>R$ 1.459.999,98</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | PARCELA ÚNICA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430460 | CANOAS | HOSPITAL UNIVERSITÁRIO \_GAMP GRUPO DE APOIO A MEDICINA PREVENTIVA E SAÚDE PÚBLICA | 3508528 | MUNICIPAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 10 | R$ 729.999,99 |
+| RS | 430000 | PASSO FUNDO | HOSPITAL DE CLINICAS DE PASSO FUNDO | 2246929 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 10 | 10 | R$ 729.999,99 |
+| TOTAL | 20 | 20 | R$ 1.459.999,98 |  |  |  |  |  |  |  |

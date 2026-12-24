@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46782/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46782/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46782"
-sha256_texto: "46efa1e4a36cc4a97cb0966b6686b47bb02496aba944b932262725ddcb299d28"
+sha256_texto: "bd8f190bd8a063862cc3131306c40c6f83d59f83db95506eb053d96a399c19d2"
 baixado_em: "2026-10-20"
 ---
 # Portaria ALF/SPO nº 448, de 1º de outubro de 2013
@@ -33,4 +33,14 @@ JOÃO DE FIGUEIREDO CRUZ
 
 ## ANEXO
 
-<table>   <tr>    <td colspan="4">    <p>NCM</p>    </td>   </tr>   <tr>    <td>    <p>0712.31.00</p>    </td>    <td>    <p>1302.19.99</p>    </td>    <td>    <p>2908.19.13</p>    </td>    <td>    <p>3001.90.39</p>    </td>   </tr>   <tr>    <td>    <p>3004.39.81</p>    </td>    <td>    <p>3906.90.45</p>    </td>    <td>    <p>3926.40.00</p>    </td>    <td>    <p>4106.22.00</p>    </td>   </tr>   <tr>    <td>    <p>5207.25.10</p>    </td>    <td>    <p>6004.10.12</p>    </td>    <td>    <p>6004.10.32</p>    </td>    <td>    <p>6004.10.42</p>    </td>   </tr>   <tr>    <td>    <p>6005.21.00</p>    </td>    <td>    <p>6006.90.00</p>    </td>    <td>    <p>6211.43.00</p>    </td>    <td>    <p>6406.90.20</p>    </td>   </tr>   <tr>    <td>    <p>6406.90.90</p>    </td>    <td>    <p>6505.00.11</p>    </td>    <td>    <p>6505.00.12</p>    </td>    <td>    <p>6505.00.31</p>    </td>   </tr>   <tr>    <td>    <p>6505.00.32</p>    </td>    <td>    <p>8443.99.23</p>    </td>    <td>    <p>8523.41.10</p>    </td>    <td>    <p>8523.41.90</p>    </td>   </tr>   <tr>    <td>    <p>8523.49.10</p>    </td>    <td>    <p>8523.49.20</p>    </td>    <td>    <p>8523.49.90</p>    </td>    <td>    <p>8714.10.00</p>    </td>   </tr>   <tr>    <td>    <p>9021.10.10</p>    </td>    <td>    <p>9021.10.99</p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="4">NCM</td></tr>
+<tr><td>0712.31.00</td><td>1302.19.99</td><td>2908.19.13</td><td>3001.90.39</td></tr>
+<tr><td>3004.39.81</td><td>3906.90.45</td><td>3926.40.00</td><td>4106.22.00</td></tr>
+<tr><td>5207.25.10</td><td>6004.10.12</td><td>6004.10.32</td><td>6004.10.42</td></tr>
+<tr><td>6005.21.00</td><td>6006.90.00</td><td>6211.43.00</td><td>6406.90.20</td></tr>
+<tr><td>6406.90.90</td><td>6505.00.11</td><td>6505.00.12</td><td>6505.00.31</td></tr>
+<tr><td>6505.00.32</td><td>8443.99.23</td><td>8523.41.10</td><td>8523.41.90</td></tr>
+<tr><td>8523.49.10</td><td>8523.49.20</td><td>8523.49.90</td><td>8714.10.00</td></tr>
+<tr><td>9021.10.10</td><td>9021.10.99</td><td></td><td></td></tr>
+</table>

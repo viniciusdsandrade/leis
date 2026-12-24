@@ -35,12 +35,322 @@ Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Relação de Ex Tarifários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7308.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8402.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8407.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 049</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8410.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.29.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 032</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.90.80</p></td>      <td rowspan="1" colspan="1"><p>Ex 026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8412.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 030</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8413.60.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8413.70.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 078</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8413.70.80</p></td>      <td rowspan="1" colspan="1"><p>Ex 136</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8413.70.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 193, Ex 204, Ex 205</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 063, Ex 065</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.59.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 062, Ex 067</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.80.12</p></td>      <td rowspan="1" colspan="1"><p>Ex 035</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8414.90.39</p></td>      <td rowspan="1" colspan="1"><p>Ex 085, Ex 086</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8415.83.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8416.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8416.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8417.10.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 014, Ex 015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8417.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8417.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8417.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 074</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8417.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 079</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8418.69.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8418.69.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 089</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.33.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 006, Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.35.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 017, Ex 018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.39.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 168, Ex 169</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.50.21</p></td>      <td rowspan="1" colspan="1"><p>Ex 097</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.50.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 026, Ex 027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.81.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 006, Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.81.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 146, Ex 152</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.89.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 127</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.89.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 330</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8419.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8420.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 061</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8420.91.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.19.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 093, Ex 094</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.21.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 208, Ex 210, Ex 211, Ex 215, Ex 219</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.29.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 179, Ex 181</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.39.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 178, Ex 180, Ex 181, Ex 182, Ex 184, Ex 188, Ex 190, Ex 191</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.91.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.99.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 026</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8421.99.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 098, Ex 099</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 046</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.30.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 116</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.30.21</p></td>      <td rowspan="1" colspan="1"><p>Ex 098, Ex 104, Ex 105, Ex 106, Ex 107</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.30.29</p></td>      <td rowspan="1" colspan="1"><p>Ex 883, Ex 884, Ex 885, Ex 886, Ex 888, Ex 893, Ex 894, Ex 895</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.40.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 005, Ex 008, Ex 009, Ex 015, Ex 016, Ex 021, Ex 026, Ex 028, Ex 033, Ex 789, Ex 919</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 006, Ex 017, Ex 018, Ex 019, Ex 020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 004, Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423.30.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 012, Ex 013, Ex 018, Ex 019, Ex 020, Ex 021, Ex 022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423.30.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8423.89.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 063, Ex 068</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8424.30.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 111</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8424.41.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 007, Ex 008, Ex 009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8424.49.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 011, Ex 012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8424.89.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 415, Ex 416, Ex 419, Ex 420, Ex 422, Ex 423, Ex 424, Ex 426</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8425.11.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8425.31.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 004, Ex 005, Ex 006, Ex 007, Ex 008, Ex 009, Ex 010, Ex 011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8425.31.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8425.39.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 030, Ex 031, Ex 032</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8426.11.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8426.12.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 007, Ex 009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8426.30.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 003, Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8426.99.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 009, Ex 011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8427.10.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 152</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8427.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 210</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 004, Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 039, Ex 040</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.33.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 088</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.39.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.39.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 274, Ex 278</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.60.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.70.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005, Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8428.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 701, Ex 703, Ex 704, Ex 706, Ex 707, Ex 714, Ex 716, Ex 721, Ex 722, Ex 731</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8430.49.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8430.69.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 001, Ex 002, Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8431.31.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 119, Ex 120, Ex 122, Ex 123</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8431.39.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 030, Ex 032</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8431.41.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 014, Ex 015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8431.43.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 112, Ex 113</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8432.39.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 003, Ex 004, Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8432.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 003, Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8433.59.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 056</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8433.60.29</p></td>      <td rowspan="1" colspan="1"><p>Ex 009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8433.60.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 034</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8434.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 034, Ex 035</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8435.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8436.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 073, Ex 075, Ex 077</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8436.29.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 044</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 295, Ex 296, Ex 297, Ex 298, Ex 300</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438.20.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 083</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438.50.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 391, Ex 395</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438.60.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 044</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8438.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 112, Ex 114</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8439.30.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8439.30.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 007, Ex 008, Ex 009, Ex 010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8439.30.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 049, Ex 052</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8440.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 063</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8441.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 134, Ex 136, Ex 139, Ex 140, Ex 144, Ex 147</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8441.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 048, Ex 054</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8441.30.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 085, Ex 087, Ex 089, Ex 091</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8441.80.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 142</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8442.30.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 022, Ex 023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8442.30.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 038</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.16.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 054, Ex 055</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.19.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 065, Ex 066</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.39.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 381, Ex 384, Ex 398</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.91.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 094, Ex 096</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8445.19.29</p></td>      <td rowspan="1" colspan="1"><p>Ex 015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8445.40.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8448.33.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8448.59.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 001, Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8451.80.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 098, Ex 099</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8451.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8454.20.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8454.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 014, Ex 015, Ex 016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8455.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 043</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8456.11.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 034, Ex 035</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8456.11.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 033</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8456.30.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 058, Ex 059</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8456.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8457.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 496, Ex 498, Ex 500, Ex 501, Ex 502, Ex 503, Ex 515, Ex 518, Ex 519</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8458.11.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 241, Ex 242, Ex 243, Ex 244, Ex 245, Ex 248, Ex 249, Ex 250, Ex 254, Ex 255, Ex 256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8458.91.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 086, Ex 100, Ex 103, Ex 106</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8459.49.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 006, Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8459.59.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8459.69.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 017, Ex 018, Ex 019, Ex 020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8460.22.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8460.23.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 044, Ex 047, Ex 048</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8460.31.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 190, Ex 192</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8460.39.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 039, Ex 040</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8460.40.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8460.90.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 073</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8461.50.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 032</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8461.90.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8461.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 004, Ex 005, Ex 006, Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.19.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.26.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.29.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 288, Ex 289, Ex 306</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.32.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.33.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 001, Ex 003, Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.49.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 058, Ex 059</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.51.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 030, Ex 033</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.59.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 019, Ex 020, Ex 021, Ex 029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.61.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 003, Ex 018, Ex 020, Ex 021, Ex 024, Ex 025, Ex 028, Ex 030</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.62.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 011, Ex 033, Ex 034</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.63.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 001, Ex 008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8462.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005, Ex 009, Ex 021, Ex 025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8463.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8463.20.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8463.20.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 033</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8463.30.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 167, Ex 168, Ex 170, Ex 172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8463.90.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 001, Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8463.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 012, Ex 014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8464.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 047, Ex 048, Ex 049, Ex 050, Ex 051, Ex 052</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8464.90.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 223</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8464.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 143, Ex 144, Ex 146</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 019</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465.92.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465.92.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 034</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465.93.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465.94.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 051, Ex 052, Ex 053</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465.96.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8465.99.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 179, Ex 180, Ex 181</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8466.93.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8466.94.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8467.19.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 006, Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8467.29.93</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 003, Ex 004, Ex 005, Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8467.91.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8467.92.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8468.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8472.90.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8474.20.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 036</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8474.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 172, Ex 173</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8474.31.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8474.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8475.29.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 015, Ex 016</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.10.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 151, Ex 154</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.10.21</p></td>      <td rowspan="1" colspan="1"><p>Ex 068</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.10.91</p></td>      <td rowspan="1" colspan="1"><p>Ex 022, Ex 023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.10.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 097, Ex 098, Ex 100, Ex 102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.20.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 311, Ex 312, Ex 314, Ex 318</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 127, Ex 129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.30.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 091</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.40.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 043, Ex 044, Ex 045, Ex 046, Ex 047, Ex 048, Ex 049, Ex 050, Ex 051, Ex 052</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.59.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 028, Ex 038, Ex 039, Ex 041</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.59.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 160, Ex 161</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 622, Ex 624, Ex 625, Ex 628, Ex 629, Ex 636, Ex 641, Ex 643, Ex 649, Ex 650, Ex 651, Ex 653, Ex 654, Ex 673</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8477.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 465</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 035, Ex 038</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.30.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 048, Ex 050</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.40.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 031, Ex 033, Ex 035, Ex 036, Ex 038, Ex 039, Ex 040</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.60.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 004, Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.81.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 464</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.82.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 274, Ex 275, Ex 276, Ex 277, Ex 278, Ex 280</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.82.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 218, Ex 219, Ex 220, Ex 221, Ex 223</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.89.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 171, Ex 172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.89.12</p></td>      <td rowspan="1" colspan="1"><p>Ex 172</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.89.91</p></td>      <td rowspan="1" colspan="1"><p>Ex 013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.89.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 011, Ex 015, Ex 021, Ex 023, Ex 024, Ex 027, Ex 028, Ex 030, Ex 032, Ex 033, Ex 034, Ex 035, Ex 038, Ex 039, Ex 047, Ex 055, Ex 059, Ex 060, Ex 061, Ex 068, Ex 070, Ex 072, Ex 073, Ex 076, Ex 096, Ex 116, Ex 135, Ex 181, Ex 206, Ex 217, Ex 237, Ex 240, Ex 269, Ex 274, Ex 276, Ex 283, Ex 310, Ex 326, Ex 343, Ex 349, Ex 383, Ex 386, Ex 387, Ex 393, Ex 394, Ex 395, Ex 411, Ex 423, Ex 454, Ex 457, Ex 523, Ex 543, Ex 578, Ex 593, Ex 757, Ex 816, Ex 828, Ex 864, Ex 923, Ex 947, Ex 948, Ex 949, Ex 950, Ex 951, Ex 952, Ex 953, Ex 954, Ex 955, Ex 956, Ex 957, Ex 959, Ex 961, Ex 962, Ex 963, Ex 964, Ex 967, Ex 968, Ex 969, Ex 972, Ex 977, Ex 981, Ex 982, Ex 998</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8479.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 354, Ex 355, Ex 356, Ex 357, Ex 358, Ex 359, Ex 360, Ex 361, Ex 365, Ex 366, Ex 371</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8480.41.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8480.60.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 040</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8480.71.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 239, Ex 251, Ex 252, Ex 253, Ex 254, Ex 255, Ex 256</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8480.79.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8481.40.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 041</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8481.80.93</p></td>      <td rowspan="1" colspan="1"><p>Ex 009, Ex 010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8481.80.95</p></td>      <td rowspan="1" colspan="1"><p>Ex 040, Ex 041</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8481.80.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 140, Ex 142</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8483.60.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 001, Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8483.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 071</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8484.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8485.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8485.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 026, Ex 028</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8486.40.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 007, Ex 008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.34.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8501.61.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 001, Ex 002</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8502.20.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 004, Ex 005, Ex 006, Ex 007, Ex 009, Ex 010, Ex 011, Ex 012, Ex 013, Ex 015, Ex 016, Ex 018, Ex 019, Ex 020, Ex 021, Ex 022, Ex 023, Ex 024, Ex 058, Ex 061, Ex 062, Ex 063, Ex 064, Ex 066, Ex 067</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8503.00.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 059</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.40.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.40.50</p></td>      <td rowspan="1" colspan="1"><p>Ex 004, Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.40.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 290, Ex 292, Ex 331, Ex 336, Ex 351, Ex 366, Ex 367, Ex 368, Ex 387, Ex 395, Ex 397, Ex 403, Ex 407, Ex 419, Ex 420, Ex 421, Ex 422, Ex 423, Ex 427, Ex 446, Ex 471, Ex 473, Ex 496, Ex 518, Ex 568, Ex 582, Ex 591</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.90.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8504.90.40</p></td>      <td rowspan="1" colspan="1"><p>Ex 003, Ex 022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8505.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8514.19.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 018, Ex 019, Ex 020, Ex 022, Ex 023, Ex 024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8514.20.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8514.20.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 013, Ex 014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8514.39.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 005, Ex 009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8515.21.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 195, Ex 197, Ex 198, Ex 200, Ex 202, Ex 203, Ex 204</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8515.31.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 178</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8515.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 154</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8530.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 017</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8530.90.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8543.30.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 033, Ex 037, Ex 041, Ex 047</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8604.00.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 081, Ex 083, Ex 084</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8608.00.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 063, Ex 065</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8709.19.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9015.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 089, Ex 090</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.11.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.19.80</p></td>      <td rowspan="1" colspan="1"><p>Ex 162</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.19.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 104</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 026, Ex 027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.50.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 185</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.90.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 071, Ex 075</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9018.90.50</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9019.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9019.20.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 060</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9019.20.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 003</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9019.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 039</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9022.14.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 056</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9022.90.91</p></td>      <td rowspan="1" colspan="1"><p>Ex 034, Ex 036</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9024.10.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 009</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9024.80.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 064, Ex 067, Ex 068, Ex 069</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9027.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 216, Ex 218, Ex 222</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9027.30.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 063</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9027.50.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 182, Ex 200, Ex 201, Ex 202, Ex 205, Ex 209</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9027.89.12</p></td>      <td rowspan="1" colspan="1"><p>Ex 015</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9027.89.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 309, Ex 310, Ex 312, Ex 323, Ex 326, Ex 327, Ex 329, Ex 330, Ex 332, Ex 336, Ex 337, Ex 339, Ex 340, Ex 342, Ex 343, Ex 344, Ex 346, Ex 347, Ex 348, Ex 350, Ex 353, Ex 355, Ex 358</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9030.32.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 003, Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9030.33.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9030.39.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 065</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.10.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 133, Ex 134</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.20.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 034</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.20.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 218, Ex 219, Ex 220, Ex 229, Ex 230, Ex 231, Ex 232, Ex 235, Ex 236, Ex 237, Ex 238, Ex 239, Ex 240</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.49.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 511, Ex 512, Ex 514, Ex 516, Ex 529, Ex 530, Ex 531, Ex 532, Ex 533, Ex 535, Ex 537, Ex 538, Ex 539, Ex 544, Ex 546, Ex 547, Ex 556</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.80.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 247, Ex 248, Ex 249, Ex 250, Ex 251, Ex 253</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.80.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.80.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 126, Ex 132, Ex 166, Ex 167, Ex 170, Ex 172, Ex 180, Ex 184, Ex 186, Ex 187, Ex 503, Ex 506, Ex 508, Ex 509, Ex 510, Ex 514</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9031.90.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 020, Ex 029</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9406.90.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 013</p></td>     </tr>    </tbody>   </table>
+| NCM | Relação de Ex Tarifários |
+| --- | --- |
+| 7308.20.00 | Ex 001 |
+| 8402.20.00 | Ex 001 |
+| 8407.90.00 | Ex 049 |
+| 8410.90.00 | Ex 025 |
+| 8412.29.00 | Ex 032 |
+| 8412.90.80 | Ex 026 |
+| 8412.90.90 | Ex 030 |
+| 8413.60.19 | Ex 024 |
+| 8413.70.10 | Ex 078 |
+| 8413.70.80 | Ex 136 |
+| 8413.70.90 | Ex 193, Ex 204, Ex 205 |
+| 8414.10.00 | Ex 063, Ex 065 |
+| 8414.59.90 | Ex 062, Ex 067 |
+| 8414.80.12 | Ex 035 |
+| 8414.80.90 | Ex 028 |
+| 8414.90.39 | Ex 085, Ex 086 |
+| 8415.83.00 | Ex 001 |
+| 8416.20.90 | Ex 003 |
+| 8416.90.00 | Ex 002 |
+| 8417.10.20 | Ex 014, Ex 015 |
+| 8417.10.90 | Ex 004 |
+| 8417.20.00 | Ex 029 |
+| 8417.80.90 | Ex 074 |
+| 8417.90.00 | Ex 079 |
+| 8418.69.10 | Ex 004 |
+| 8418.69.99 | Ex 089 |
+| 8419.33.00 | Ex 006, Ex 007 |
+| 8419.35.00 | Ex 017, Ex 018 |
+| 8419.39.00 | Ex 168, Ex 169 |
+| 8419.50.21 | Ex 097 |
+| 8419.50.90 | Ex 026, Ex 027 |
+| 8419.81.10 | Ex 006, Ex 007 |
+| 8419.81.90 | Ex 146, Ex 152 |
+| 8419.89.19 | Ex 127 |
+| 8419.89.99 | Ex 330 |
+| 8419.90.90 | Ex 018 |
+| 8420.10.90 | Ex 061 |
+| 8420.91.00 | Ex 016 |
+| 8421.19.90 | Ex 093, Ex 094 |
+| 8421.21.00 | Ex 208, Ex 210, Ex 211, Ex 215, Ex 219 |
+| 8421.29.90 | Ex 179, Ex 181 |
+| 8421.39.90 | Ex 178, Ex 180, Ex 181, Ex 182, Ex 184, Ex 188, Ex 190, Ex 191 |
+| 8421.91.99 | Ex 001 |
+| 8421.99.10 | Ex 026 |
+| 8421.99.99 | Ex 098, Ex 099 |
+| 8422.20.00 | Ex 046 |
+| 8422.30.10 | Ex 116 |
+| 8422.30.21 | Ex 098, Ex 104, Ex 105, Ex 106, Ex 107 |
+| 8422.30.29 | Ex 883, Ex 884, Ex 885, Ex 886, Ex 888, Ex 893, Ex 894, Ex 895 |
+| 8422.40.90 | Ex 005, Ex 008, Ex 009, Ex 015, Ex 016, Ex 021, Ex 026, Ex 028, Ex 033, Ex 789, Ex 919 |
+| 8422.90.90 | Ex 006, Ex 017, Ex 018, Ex 019, Ex 020 |
+| 8423.20.00 | Ex 004, Ex 005 |
+| 8423.30.19 | Ex 012, Ex 013, Ex 018, Ex 019, Ex 020, Ex 021, Ex 022 |
+| 8423.30.90 | Ex 002 |
+| 8423.89.00 | Ex 063, Ex 068 |
+| 8424.30.90 | Ex 111 |
+| 8424.41.00 | Ex 007, Ex 008, Ex 009 |
+| 8424.49.00 | Ex 011, Ex 012 |
+| 8424.89.90 | Ex 415, Ex 416, Ex 419, Ex 420, Ex 422, Ex 423, Ex 424, Ex 426 |
+| 8425.11.00 | Ex 002 |
+| 8425.31.10 | Ex 004, Ex 005, Ex 006, Ex 007, Ex 008, Ex 009, Ex 010, Ex 011 |
+| 8425.31.90 | Ex 002 |
+| 8425.39.10 | Ex 030, Ex 031, Ex 032 |
+| 8426.11.00 | Ex 003 |
+| 8426.12.00 | Ex 007, Ex 009 |
+| 8426.30.00 | Ex 003, Ex 004 |
+| 8426.99.00 | Ex 009, Ex 011 |
+| 8427.10.19 | Ex 152 |
+| 8427.10.90 | Ex 210 |
+| 8428.10.00 | Ex 004, Ex 007 |
+| 8428.20.90 | Ex 039, Ex 040 |
+| 8428.33.00 | Ex 088 |
+| 8428.39.10 | Ex 011 |
+| 8428.39.90 | Ex 274, Ex 278 |
+| 8428.60.00 | Ex 002, Ex 003 |
+| 8428.70.00 | Ex 005, Ex 006 |
+| 8428.90.90 | Ex 701, Ex 703, Ex 704, Ex 706, Ex 707, Ex 714, Ex 716, Ex 721, Ex 722, Ex 731 |
+| 8430.49.10 | Ex 001 |
+| 8430.69.19 | Ex 001, Ex 002, Ex 003 |
+| 8431.31.10 | Ex 119, Ex 120, Ex 122, Ex 123 |
+| 8431.39.00 | Ex 030, Ex 032 |
+| 8431.41.00 | Ex 014, Ex 015 |
+| 8431.43.90 | Ex 112, Ex 113 |
+| 8432.39.90 | Ex 003, Ex 004, Ex 006 |
+| 8432.90.00 | Ex 002, Ex 003, Ex 004 |
+| 8433.59.90 | Ex 056 |
+| 8433.60.29 | Ex 009 |
+| 8433.60.90 | Ex 034 |
+| 8434.20.90 | Ex 034, Ex 035 |
+| 8435.10.00 | Ex 028 |
+| 8436.10.00 | Ex 073, Ex 075, Ex 077 |
+| 8436.29.00 | Ex 044 |
+| 8438.10.00 | Ex 295, Ex 296, Ex 297, Ex 298, Ex 300 |
+| 8438.20.19 | Ex 104 |
+| 8438.20.90 | Ex 083 |
+| 8438.50.00 | Ex 391, Ex 395 |
+| 8438.60.00 | Ex 044 |
+| 8438.80.90 | Ex 112, Ex 114 |
+| 8439.30.20 | Ex 016 |
+| 8439.30.30 | Ex 007, Ex 008, Ex 009, Ex 010 |
+| 8439.30.90 | Ex 049, Ex 052 |
+| 8440.10.90 | Ex 063 |
+| 8441.10.90 | Ex 134, Ex 136, Ex 139, Ex 140, Ex 144, Ex 147 |
+| 8441.20.00 | Ex 048, Ex 054 |
+| 8441.30.90 | Ex 085, Ex 087, Ex 089, Ex 091 |
+| 8441.80.00 | Ex 142 |
+| 8442.30.10 | Ex 022, Ex 023 |
+| 8442.30.90 | Ex 038 |
+| 8443.16.00 | Ex 054, Ex 055 |
+| 8443.19.10 | Ex 065, Ex 066 |
+| 8443.39.10 | Ex 381, Ex 384, Ex 398 |
+| 8443.91.99 | Ex 094, Ex 096 |
+| 8445.19.29 | Ex 015 |
+| 8445.40.19 | Ex 013 |
+| 8448.33.90 | Ex 001 |
+| 8448.59.90 | Ex 001, Ex 002 |
+| 8451.80.00 | Ex 098, Ex 099 |
+| 8451.90.90 | Ex 004 |
+| 8454.20.10 | Ex 007 |
+| 8454.90.90 | Ex 014, Ex 015, Ex 016 |
+| 8455.90.00 | Ex 043 |
+| 8456.11.11 | Ex 034, Ex 035 |
+| 8456.11.19 | Ex 033 |
+| 8456.30.19 | Ex 058, Ex 059 |
+| 8456.90.00 | Ex 005 |
+| 8457.10.00 | Ex 496, Ex 498, Ex 500, Ex 501, Ex 502, Ex 503, Ex 515, Ex 518, Ex 519 |
+| 8458.11.99 | Ex 241, Ex 242, Ex 243, Ex 244, Ex 245, Ex 248, Ex 249, Ex 250, Ex 254, Ex 255, Ex 256 |
+| 8458.91.00 | Ex 086, Ex 100, Ex 103, Ex 106 |
+| 8459.49.00 | Ex 006, Ex 007 |
+| 8459.59.00 | Ex 005 |
+| 8459.69.00 | Ex 017, Ex 018, Ex 019, Ex 020 |
+| 8460.22.00 | Ex 011 |
+| 8460.23.00 | Ex 044, Ex 047, Ex 048 |
+| 8460.31.00 | Ex 190, Ex 192 |
+| 8460.39.00 | Ex 039, Ex 040 |
+| 8460.40.99 | Ex 002 |
+| 8460.90.19 | Ex 073 |
+| 8461.50.20 | Ex 032 |
+| 8461.90.10 | Ex 001 |
+| 8461.90.90 | Ex 004, Ex 005, Ex 006, Ex 007 |
+| 8462.19.00 | Ex 011 |
+| 8462.26.00 | Ex 005 |
+| 8462.29.00 | Ex 288, Ex 289, Ex 306 |
+| 8462.32.00 | Ex 003 |
+| 8462.33.00 | Ex 001, Ex 003, Ex 004 |
+| 8462.49.00 | Ex 058, Ex 059 |
+| 8462.51.00 | Ex 030, Ex 033 |
+| 8462.59.00 | Ex 019, Ex 020, Ex 021, Ex 029 |
+| 8462.61.00 | Ex 003, Ex 018, Ex 020, Ex 021, Ex 024, Ex 025, Ex 028, Ex 030 |
+| 8462.62.00 | Ex 011, Ex 033, Ex 034 |
+| 8462.63.00 | Ex 001, Ex 008 |
+| 8462.90.00 | Ex 005, Ex 009, Ex 021, Ex 025 |
+| 8463.10.90 | Ex 003 |
+| 8463.20.10 | Ex 001 |
+| 8463.20.99 | Ex 033 |
+| 8463.30.00 | Ex 167, Ex 168, Ex 170, Ex 172 |
+| 8463.90.10 | Ex 001, Ex 002 |
+| 8463.90.90 | Ex 012, Ex 014 |
+| 8464.20.90 | Ex 047, Ex 048, Ex 049, Ex 050, Ex 051, Ex 052 |
+| 8464.90.19 | Ex 223 |
+| 8464.90.90 | Ex 143, Ex 144, Ex 146 |
+| 8465.20.00 | Ex 019 |
+| 8465.92.11 | Ex 010 |
+| 8465.92.90 | Ex 034 |
+| 8465.93.90 | Ex 025 |
+| 8465.94.00 | Ex 051, Ex 052, Ex 053 |
+| 8465.96.00 | Ex 003 |
+| 8465.99.00 | Ex 179, Ex 180, Ex 181 |
+| 8466.93.20 | Ex 025 |
+| 8466.94.20 | Ex 002, Ex 009 |
+| 8467.19.00 | Ex 006, Ex 007 |
+| 8467.29.93 | Ex 002, Ex 003, Ex 004, Ex 005, Ex 006 |
+| 8467.91.00 | Ex 010 |
+| 8467.92.00 | Ex 002, Ex 003 |
+| 8468.20.00 | Ex 005 |
+| 8472.90.30 | Ex 006 |
+| 8474.20.10 | Ex 036 |
+| 8474.20.90 | Ex 172, Ex 173 |
+| 8474.31.00 | Ex 010 |
+| 8474.80.90 | Ex 185 |
+| 8475.29.90 | Ex 015, Ex 016 |
+| 8477.10.11 | Ex 151, Ex 154 |
+| 8477.10.21 | Ex 068 |
+| 8477.10.91 | Ex 022, Ex 023 |
+| 8477.10.99 | Ex 097, Ex 098, Ex 100, Ex 102 |
+| 8477.20.10 | Ex 311, Ex 312, Ex 314, Ex 318 |
+| 8477.20.90 | Ex 127, Ex 129 |
+| 8477.30.90 | Ex 091 |
+| 8477.40.90 | Ex 043, Ex 044, Ex 045, Ex 046, Ex 047, Ex 048, Ex 049, Ex 050, Ex 051, Ex 052 |
+| 8477.59.11 | Ex 028, Ex 038, Ex 039, Ex 041 |
+| 8477.59.90 | Ex 160, Ex 161 |
+| 8477.80.90 | Ex 622, Ex 624, Ex 625, Ex 628, Ex 629, Ex 636, Ex 641, Ex 643, Ex 649, Ex 650, Ex 651, Ex 653, Ex 654, Ex 673 |
+| 8477.90.00 | Ex 465 |
+| 8479.20.00 | Ex 035, Ex 038 |
+| 8479.30.00 | Ex 048, Ex 050 |
+| 8479.40.00 | Ex 031, Ex 033, Ex 035, Ex 036, Ex 038, Ex 039, Ex 040 |
+| 8479.60.00 | Ex 002, Ex 004, Ex 006 |
+| 8479.81.90 | Ex 464 |
+| 8479.82.10 | Ex 274, Ex 275, Ex 276, Ex 277, Ex 278, Ex 280 |
+| 8479.82.90 | Ex 218, Ex 219, Ex 220, Ex 221, Ex 223 |
+| 8479.89.11 | Ex 171, Ex 172 |
+| 8479.89.12 | Ex 172 |
+| 8479.89.91 | Ex 013 |
+| 8479.89.99 | Ex 011, Ex 015, Ex 021, Ex 023, Ex 024, Ex 027, Ex 028, Ex 030, Ex 032, Ex 033, Ex 034, Ex 035, Ex 038, Ex 039, Ex 047, Ex 055, Ex 059, Ex 060, Ex 061, Ex 068, Ex 070, Ex 072, Ex 073, Ex 076, Ex 096, Ex 116, Ex 135, Ex 181, Ex 206, Ex 217, Ex 237, Ex 240, Ex 269, Ex 274, Ex 276, Ex 283, Ex 310, Ex 326, Ex 343, Ex 349, Ex 383, Ex 386, Ex 387, Ex 393, Ex 394, Ex 395, Ex 411, Ex 423, Ex 454, Ex 457, Ex 523, Ex 543, Ex 578, Ex 593, Ex 757, Ex 816, Ex 828, Ex 864, Ex 923, Ex 947, Ex 948, Ex 949, Ex 950, Ex 951, Ex 952, Ex 953, Ex 954, Ex 955, Ex 956, Ex 957, Ex 959, Ex 961, Ex 962, Ex 963, Ex 964, Ex 967, Ex 968, Ex 969, Ex 972, Ex 977, Ex 981, Ex 982, Ex 998 |
+| 8479.90.90 | Ex 354, Ex 355, Ex 356, Ex 357, Ex 358, Ex 359, Ex 360, Ex 361, Ex 365, Ex 366, Ex 371 |
+| 8480.41.00 | Ex 005 |
+| 8480.60.00 | Ex 040 |
+| 8480.71.00 | Ex 239, Ex 251, Ex 252, Ex 253, Ex 254, Ex 255, Ex 256 |
+| 8480.79.90 | Ex 015 |
+| 8481.40.00 | Ex 041 |
+| 8481.80.93 | Ex 009, Ex 010 |
+| 8481.80.95 | Ex 040, Ex 041 |
+| 8481.80.99 | Ex 140, Ex 142 |
+| 8483.60.11 | Ex 001, Ex 002 |
+| 8483.90.00 | Ex 071 |
+| 8484.20.00 | Ex 005 |
+| 8485.10.00 | Ex 002 |
+| 8485.20.00 | Ex 026, Ex 028 |
+| 8486.40.00 | Ex 007, Ex 008 |
+| 8501.34.11 | Ex 005 |
+| 8501.61.00 | Ex 001, Ex 002 |
+| 8502.20.11 | Ex 002, Ex 004, Ex 005, Ex 006, Ex 007, Ex 009, Ex 010, Ex 011, Ex 012, Ex 013, Ex 015, Ex 016, Ex 018, Ex 019, Ex 020, Ex 021, Ex 022, Ex 023, Ex 024, Ex 058, Ex 061, Ex 062, Ex 063, Ex 064, Ex 066, Ex 067 |
+| 8503.00.90 | Ex 059 |
+| 8504.40.30 | Ex 021 |
+| 8504.40.50 | Ex 004, Ex 005 |
+| 8504.40.90 | Ex 290, Ex 292, Ex 331, Ex 336, Ex 351, Ex 366, Ex 367, Ex 368, Ex 387, Ex 395, Ex 397, Ex 403, Ex 407, Ex 419, Ex 420, Ex 421, Ex 422, Ex 423, Ex 427, Ex 446, Ex 471, Ex 473, Ex 496, Ex 518, Ex 568, Ex 582, Ex 591 |
+| 8504.90.30 | Ex 022 |
+| 8504.90.40 | Ex 003, Ex 022 |
+| 8505.20.90 | Ex 004 |
+| 8514.19.00 | Ex 018, Ex 019, Ex 020, Ex 022, Ex 023, Ex 024 |
+| 8514.20.11 | Ex 004 |
+| 8514.20.20 | Ex 013, Ex 014 |
+| 8514.39.00 | Ex 005, Ex 009 |
+| 8515.21.00 | Ex 195, Ex 197, Ex 198, Ex 200, Ex 202, Ex 203, Ex 204 |
+| 8515.31.90 | Ex 178 |
+| 8515.80.90 | Ex 154 |
+| 8530.10.90 | Ex 017 |
+| 8530.90.00 | Ex 004 |
+| 8543.30.90 | Ex 033, Ex 037, Ex 041, Ex 047 |
+| 8604.00.90 | Ex 081, Ex 083, Ex 084 |
+| 8608.00.90 | Ex 063, Ex 065 |
+| 8709.19.00 | Ex 008 |
+| 9015.80.90 | Ex 089, Ex 090 |
+| 9018.11.00 | Ex 020 |
+| 9018.19.80 | Ex 162 |
+| 9018.19.90 | Ex 104 |
+| 9018.20.90 | Ex 026, Ex 027 |
+| 9018.50.90 | Ex 185 |
+| 9018.90.10 | Ex 071, Ex 075 |
+| 9018.90.50 | Ex 001 |
+| 9019.10.00 | Ex 029 |
+| 9019.20.10 | Ex 060 |
+| 9019.20.30 | Ex 003 |
+| 9019.20.90 | Ex 039 |
+| 9022.14.19 | Ex 056 |
+| 9022.90.91 | Ex 034, Ex 036 |
+| 9024.10.90 | Ex 009 |
+| 9024.80.90 | Ex 064, Ex 067, Ex 068, Ex 069 |
+| 9027.10.00 | Ex 216, Ex 218, Ex 222 |
+| 9027.30.19 | Ex 063 |
+| 9027.50.90 | Ex 182, Ex 200, Ex 201, Ex 202, Ex 205, Ex 209 |
+| 9027.89.12 | Ex 015 |
+| 9027.89.99 | Ex 309, Ex 310, Ex 312, Ex 323, Ex 326, Ex 327, Ex 329, Ex 330, Ex 332, Ex 336, Ex 337, Ex 339, Ex 340, Ex 342, Ex 343, Ex 344, Ex 346, Ex 347, Ex 348, Ex 350, Ex 353, Ex 355, Ex 358 |
+| 9030.32.00 | Ex 003, Ex 004 |
+| 9030.33.90 | Ex 022 |
+| 9030.39.90 | Ex 065 |
+| 9031.10.00 | Ex 133, Ex 134 |
+| 9031.20.10 | Ex 034 |
+| 9031.20.90 | Ex 218, Ex 219, Ex 220, Ex 229, Ex 230, Ex 231, Ex 232, Ex 235, Ex 236, Ex 237, Ex 238, Ex 239, Ex 240 |
+| 9031.49.90 | Ex 511, Ex 512, Ex 514, Ex 516, Ex 529, Ex 530, Ex 531, Ex 532, Ex 533, Ex 535, Ex 537, Ex 538, Ex 539, Ex 544, Ex 546, Ex 547, Ex 556 |
+| 9031.80.20 | Ex 247, Ex 248, Ex 249, Ex 250, Ex 251, Ex 253 |
+| 9031.80.30 | Ex 001 |
+| 9031.80.99 | Ex 126, Ex 132, Ex 166, Ex 167, Ex 170, Ex 172, Ex 180, Ex 184, Ex 186, Ex 187, Ex 503, Ex 506, Ex 508, Ex 509, Ex 510, Ex 514 |
+| 9031.90.90 | Ex 020, Ex 029 |
+| 9406.90.20 | Ex 013 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Relação de Ex Tarifários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8422.40.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 132</p></td>     </tr>    </tbody>   </table>
+| NCM | Relação de Ex Tarifários |
+| --- | --- |
+| 8422.40.90 | Ex 132 |
 
 ## ANEXO III
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Relação de Ex Tarifários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.32.39</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.32.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 064</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8443.99.41</p></td>      <td rowspan="1" colspan="1"><p>Ex 003, Ex 004, Ex 005, Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8471.41.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 009, Ex 011, Ex 012</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8471.50.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8471.50.40</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8473.30.41</p></td>      <td rowspan="1" colspan="1"><p>Ex 004</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.14.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.61.49</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.61.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 005, Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.41</p></td>      <td rowspan="1" colspan="1"><p>Ex 007, Ex 008, Ex 009, Ex 013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.59</p></td>      <td rowspan="1" colspan="1"><p>Ex 106, Ex 107, Ex 108</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.62</p></td>      <td rowspan="1" colspan="1"><p>Ex 029, Ex 030</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.62.72</p></td>      <td rowspan="1" colspan="1"><p>Ex 011, Ex 012, Ex 013, Ex 020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8517.79.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8523.52.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 005, Ex 007, Ex 008, Ex 017, Ex 018, Ex 019, Ex 020</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8530.80.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8531.20.00</p></td>      <td rowspan="1" colspan="1"><p>Ex 039</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8536.50.90</p></td>      <td rowspan="1" colspan="1"><p>Ex 125, Ex 129</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8537.10.20</p></td>      <td rowspan="1" colspan="1"><p>Ex 052</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8538.90.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 010, Ex 011</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8543.70.13</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 003, Ex 004, Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8543.70.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 270, Ex 275, Ex 279, Ex 280</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8544.70.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 002, Ex 006</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9001.10.19</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9030.40.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.11</p></td>      <td rowspan="1" colspan="1"><p>Ex 013, Ex 014</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.30</p></td>      <td rowspan="1" colspan="1"><p>Ex 007</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.89.82</p></td>      <td rowspan="1" colspan="1"><p>Ex 030</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.90.10</p></td>      <td rowspan="1" colspan="1"><p>Ex 004, Ex 005</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9032.90.99</p></td>      <td rowspan="1" colspan="1"><p>Ex 031, Ex 032</p></td>     </tr>    </tbody>   </table>
+| NCM | Relação de Ex Tarifários |
+| --- | --- |
+| 8443.32.39 | Ex 001 |
+| 8443.32.99 | Ex 064 |
+| 8443.99.41 | Ex 003, Ex 004, Ex 005, Ex 006 |
+| 8471.41.00 | Ex 009, Ex 011, Ex 012 |
+| 8471.50.10 | Ex 024 |
+| 8471.50.40 | Ex 001 |
+| 8473.30.41 | Ex 004 |
+| 8517.14.90 | Ex 018 |
+| 8517.61.49 | Ex 001 |
+| 8517.61.99 | Ex 005, Ex 006 |
+| 8517.62.41 | Ex 007, Ex 008, Ex 009, Ex 013 |
+| 8517.62.59 | Ex 106, Ex 107, Ex 108 |
+| 8517.62.62 | Ex 029, Ex 030 |
+| 8517.62.72 | Ex 011, Ex 012, Ex 013, Ex 020 |
+| 8517.79.00 | Ex 020 |
+| 8523.52.10 | Ex 005, Ex 007, Ex 008, Ex 017, Ex 018, Ex 019, Ex 020 |
+| 8530.80.10 | Ex 001 |
+| 8531.20.00 | Ex 039 |
+| 8536.50.90 | Ex 125, Ex 129 |
+| 8537.10.20 | Ex 052 |
+| 8538.90.10 | Ex 010, Ex 011 |
+| 8543.70.13 | Ex 002, Ex 003, Ex 004, Ex 005 |
+| 8543.70.99 | Ex 270, Ex 275, Ex 279, Ex 280 |
+| 8544.70.10 | Ex 002, Ex 006 |
+| 9001.10.19 | Ex 001 |
+| 9030.40.30 | Ex 001 |
+| 9032.89.11 | Ex 013, Ex 014 |
+| 9032.89.30 | Ex 007 |
+| 9032.89.82 | Ex 030 |
+| 9032.90.10 | Ex 004, Ex 005 |
+| 9032.90.99 | Ex 031, Ex 032 |

@@ -21,11 +21,32 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Agregar os valores abaixo relacionados de funções comissionadas, nos termos do quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Código FC</p></td>      <td rowspan="1" colspan="1"><p>Nível/Descrição/Localização FC</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5901</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>7713</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.508,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5899</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>5900</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>7767</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>7768</p></td>      <td rowspan="1" colspan="1"><p>FC-01 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.592,30</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>Código FC</td><td>Nível/Descrição/Localização FC</td><td>valor</td></tr>
+<tr><td>1</td><td>5901</td><td>FC-05 da Assessoria do Cerimonial da Presidência</td><td>R$ 2.508,30</td></tr>
+<tr><td>2</td><td>7713</td><td>FC-05 da Assessoria do Cerimonial da Presidência</td><td>R$ 2.508,30</td></tr>
+<tr><td>3</td><td>5899</td><td>FC-03 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.549,52</td></tr>
+<tr><td>4</td><td>5900</td><td>FC-03 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.549,52</td></tr>
+<tr><td>5</td><td>7767</td><td>FC-02 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.331,52</td></tr>
+<tr><td>6</td><td>7768</td><td>FC-01 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="3">total</td><td>R$ 10.592,30</td></tr>
+</table>
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação das funções comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>Nível/Descrição/Localização FC</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Assessoria do Cerimonial da Presidência</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.557,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 34,90</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>Nível/Descrição/Localização FC</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-04 da Assessoria do Cerimonial da Presidência</td><td>R$ 2.179,66</td></tr>
+<tr><td>2</td><td>FC-04 da Assessoria do Cerimonial da Presidência</td><td>R$ 2.179,66</td></tr>
+<tr><td>3</td><td>FC-03 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.549,52</td></tr>
+<tr><td>4</td><td>FC-03 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.549,52</td></tr>
+<tr><td>5</td><td>FC-03 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.549,52</td></tr>
+<tr><td>6</td><td>FC-03 da Assessoria do Cerimonial da Presidência</td><td>R$ 1.549,52</td></tr>
+<tr><td colspan="2">total</td><td>R$ 10.557,40</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 34,90</td></tr>
+</table>
 
 **Art.3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 02 SC 06</p></td></tr><tr><td><p>II - membro: Daniel Fernando Soares e Silva, gastroenterologista, CRM 9770.</p></td></tr></table>
+I - Nº do SNT 1 02 02 SC 06
+
+II - membro: Daniel Fernando Soares e Silva, gastroenterologista, CRM 9770.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

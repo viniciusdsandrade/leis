@@ -47,4 +47,12 @@ MARIA HELENA GUIMARÃES DE CASTRO
 
 PRAZOS DOS ATOS REGULATÓRIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>ATO PÚBLICO DE LIBERAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>PRAZO EM DIAS</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Credenciamento e credenciamento na modalidade EaD</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Credenciamento de Centro Universitário</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Aditamento - credenciamento de<em>campus</em>fora de sede</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Credenciamento de Escola de Governo</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Credenciamento<em>lato sensu</em>na modalidade EaD</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recredenciamento e recredenciamento na modalidade EaD</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recredenciamento<em>lato sensu</em>na modalidade EaD</p></td>      <td rowspan="1" colspan="1"><p>120</p></td>     </tr>    </tbody>   </table>
+| **ATO PÚBLICO DE LIBERAÇÃO** | **PRAZO EM DIAS** |
+| --- | --- |
+| Credenciamento e credenciamento na modalidade EaD | 120 |
+| Credenciamento de Centro Universitário | 120 |
+| Aditamento - credenciamento de*campus*fora de sede | 120 |
+| Credenciamento de Escola de Governo | 120 |
+| Credenciamento*lato sensu*na modalidade EaD | 120 |
+| Recredenciamento e recredenciamento na modalidade EaD | 120 |
+| Recredenciamento*lato sensu*na modalidade EaD | 120 |

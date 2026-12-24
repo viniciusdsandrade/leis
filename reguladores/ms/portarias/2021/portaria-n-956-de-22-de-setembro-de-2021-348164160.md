@@ -35,11 +35,40 @@ Considerando a avaliação da Coordenação-Geral do Componente Especializado da
 
 Art 2º Ficam incluídos, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, no Grupo 06 - Medicamentos, Subgrupo 04 - Componente Especializado da Assistência Farmacêutica, Forma de Organização 84 - Outras drogas sistêmicas para doenças respiratórias obstrutivas, o medicamento a seguir especificado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Procedimento:</p></td>      <td rowspan="1" colspan="1"><p>06.04.84.001-2- OMALIZUMABE 150MG (POR FRASCO AMPOLA de 2ML)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Instrumento de Registro</p></td>      <td rowspan="1" colspan="1"><p>06- APAC (Proc. Principal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>01-Ambulatorial</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Complexidade</p></td>      <td rowspan="1" colspan="1"><p>AC- Alta Complexidade</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tipo de Financiamento</p></td>      <td rowspan="1" colspan="1"><p>02- Assistência Farmacêutica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quantidade máxima</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sexo</p></td>      <td rowspan="1" colspan="1"><p>Ambos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Mínima</p></td>      <td rowspan="1" colspan="1"><p>6 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Idade Máxima</p></td>      <td rowspan="1" colspan="1"><p>130 Anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial SA:</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.835,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Ambulatorial Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.835,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SP:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar SH:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor Hospitalar Total:</p></td>      <td rowspan="1" colspan="1"><p>R$ 0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CID-10</p></td>      <td rowspan="1" colspan="1"><p>J45.0 - Asma predominante alérgica</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>J45.8 - Asma mista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CBO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviço/classificação</p></td>      <td rowspan="1" colspan="1"><p>125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Atributo Complementar</p></td>      <td rowspan="1" colspan="1"><p>009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares</p></td>     </tr>    </tbody>   </table>
+| Procedimento: | 06.04.84.001-2- OMALIZUMABE 150MG (POR FRASCO AMPOLA de 2ML) |
+| --- | --- |
+| Instrumento de Registro | 06- APAC (Proc. Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 02- Assistência Farmacêutica |
+| Quantidade máxima | 12 |
+| Sexo | Ambos |
+| Idade Mínima | 6 anos |
+| Idade Máxima | 130 Anos |
+| Valor Ambulatorial SA: | R$ 1.835,20 |
+| Valor Ambulatorial Total: | R$ 1.835,20 |
+| Valor Hospitalar SP: | R$ 0,00 |
+| Valor Hospitalar SH: | R$ 0,00 |
+| Valor Hospitalar Total: | R$ 0,00 |
+| CID-10 | J45.0 - Asma predominante alérgica |
+|  | J45.8 - Asma mista |
+| CBO |  |
+| Serviço/classificação | 125-Serviço de farmácia-001 - Dispensação de Medicamentos do Componente Especializado da Assistência Farmacêutica. |
+| Atributo Complementar | 009- Exige CNS, 014-Admite APAC de Continuidade, 022-Exige registro na APAC de dados complementares |
 
 **Art. 3º** Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS, os atributos dos medicamentos pertencentes ao Componente Especializado da Assistência Farmacêutica (CEAF), a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO/NOME</p></td>      <td rowspan="1" colspan="1"><p>ALTERAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.32.008-6 - SIROLIMO 1 MG (POR DRAGEA)</p></td>      <td rowspan="1" colspan="1"><p>Incluir CID 10: J84.8 Outras doenças pulmonares intersticiais especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Incluir descrição: PARA O CID J84.8, ESTE MEDICAMENTO DEVERÁ SER DISPENSADO PARA PACIENTES ACIMA DE 18 ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.32.009-4 - SIROLIMO 2 MG (POR DRAGEA)</p></td>      <td rowspan="1" colspan="1"><p>Incluir CID 10: J84.8 Outras doenças pulmonares intersticiais especificadas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Incluir descrição: PARA O CID J84.8, ESTE MEDICAMENTO DEVERÁ SER DISPENSADO PARA PACIENTES ACIMA DE 18 ANOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.60.001-1 - ACITRETINA 10 MG (POR CAPSULA)</p></td>      <td rowspan="1" colspan="1"><p>Incluir CID 10: Q80.9 Ictiose congênita não especificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.60.002-0 - ACITRETINA 25 MG (POR CAPSULA)</p></td>      <td rowspan="1" colspan="1"><p>Incluir CID 10: Q80.9 Ictiose congênita não especificada</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.001-7 - SACUBITRIL 24 MG + VALSARTANA 26 MG (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Alterar Idade Máxima para 75 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.002-5 - SACUBITRIL 49 MG + VALSARTANA 51 MG (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Alterar Idade Máxima para 75 anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06.04.83.003-3 - SACUBITRIL 97 MG + VALSARTANA 103 MG (POR COMPRIMIDO)</p></td>      <td rowspan="1" colspan="1"><p>Alterar Idade Máxima para 75 anos</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO/NOME | ALTERAÇÃO |
+| --- | --- |
+| 06.04.32.008-6 - SIROLIMO 1 MG (POR DRAGEA) | Incluir CID 10: J84.8 Outras doenças pulmonares intersticiais especificadas |
+|  | Incluir descrição: PARA O CID J84.8, ESTE MEDICAMENTO DEVERÁ SER DISPENSADO PARA PACIENTES ACIMA DE 18 ANOS |
+| 06.04.32.009-4 - SIROLIMO 2 MG (POR DRAGEA) | Incluir CID 10: J84.8 Outras doenças pulmonares intersticiais especificadas |
+|  | Incluir descrição: PARA O CID J84.8, ESTE MEDICAMENTO DEVERÁ SER DISPENSADO PARA PACIENTES ACIMA DE 18 ANOS |
+| 06.04.60.001-1 - ACITRETINA 10 MG (POR CAPSULA) | Incluir CID 10: Q80.9 Ictiose congênita não especificada |
+| 06.04.60.002-0 - ACITRETINA 25 MG (POR CAPSULA) | Incluir CID 10: Q80.9 Ictiose congênita não especificada |
+| 06.04.83.001-7 - SACUBITRIL 24 MG + VALSARTANA 26 MG (POR COMPRIMIDO) | Alterar Idade Máxima para 75 anos |
+| 06.04.83.002-5 - SACUBITRIL 49 MG + VALSARTANA 51 MG (POR COMPRIMIDO) | Alterar Idade Máxima para 75 anos |
+| 06.04.83.003-3 - SACUBITRIL 97 MG + VALSARTANA 103 MG (POR COMPRIMIDO) | Alterar Idade Máxima para 75 anos |
 
 **Art. 4º** Cabe à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação, Avaliação e Controle da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (CGSI/DRAC/SAES/MS) a adoção de providências necessárias para adequar o Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do SUS - SIGTAP e o Repositório de Terminologias em Saúde - RTS, conforme as disposições desta Portaria.
 

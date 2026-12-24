@@ -25,34 +25,53 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. UniversidadeVale do Rio Doce – UNIVALE – FPF
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     SISTEMAS INTEGRA DE INFORMATICA LTDA - ME    </p>   </td>   <td>    <p>     05.469.772/0001-90    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FPF0072014, nome: INTEGRA, versão: 3.2, código: MD-5:  98488b0af4b9301345392ae3cd70cd3d    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SISTEMAS INTEGRA DE INFORMATICA LTDA - ME | 05.469.772/0001-90 | Laudo de Análise Funcional de PAF-ECF número: FPF0072014, nome: INTEGRA, versão: 3.2, código: MD-5: 98488b0af4b9301345392ae3cd70cd3d |
 
 2\. Fundação Visconde de Cairu - FVC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Designer Informatica Comercio Serviço e  Representações LTDA.    </p>   </td>   <td>    <p>     04.593.172/0001-77    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FVC0392014, nome: Gestor Soluções, versão: 3.0, código MD-5: DD3260388A48E58CAAAAC15FC6B963E3    </p>   </td>  </tr><tr><td>    <p>     Valgney da Hora Cabral    </p>   </td>   <td>    <p>     05.577.748/0001-75    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  FVC0412014, nome: Gerente PDV, versão: 1.2.5, código MD-5: 447a01487df91068d55dc91742651667    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Designer Informatica Comercio Serviço e Representações LTDA. | 04.593.172/0001-77 | Laudo de Análise Funcional de PAF-ECF número: FVC0392014, nome: Gestor Soluções, versão: 3.0, código MD-5: DD3260388A48E58CAAAAC15FC6B963E3 |
+| Valgney da Hora Cabral | 05.577.748/0001-75 | Laudo de Análise Funcional de PAF-ECF número: FVC0412014, nome: Gerente PDV, versão: 1.2.5, código MD-5: 447a01487df91068d55dc91742651667 |
 
 3\. Instituto de Pesquisas Tecnológicas - IPT
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Raia Drogasil S.A.    </p>   </td>   <td>    <p>     61.585.865/0001-51    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número: IPT0622014,  nome: PDV, versão: 3.05.109, código MD-5:    </p>    <p>     94001adbbb9116ed4bff738aaa34ff64    </p>    <p>                                     pdv.jar                           </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Raia Drogasil S.A. | 61.585.865/0001-51 | Laudo de Análise Funcional de PAF-ECF número: IPT0622014, nome: PDV, versão: 3.05.109, código MD-5:<br>94001adbbb9116ed4bff738aaa34ff64<br>pdv.jar |
 
 4\. Pontifícia Universidade Católica de São Paulo -PUC-SP
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     CITEL ANALISE E PROGRAMAÇÃO DE SISTEMAS S/C  LTDA    </p>   </td>   <td>    <p>     51.212.892/0001-25    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  PSP0112014, nome: PDVCitel, versão: 1.0.0.0, código MD-5:    </p>    <p>     2E4C40C5DE9C2629CBEE29900DC551E4    </p>   </td>  </tr><tr><td>    <p>     Visual Mix Ltda    </p>   </td>   <td>    <p>     01.548.637/0001-80    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  PSP0102014, nome: Visual Store, versão: 100.19.23, código MD-5:    </p>    <p>     8d613eac7b5558c742811db0bdb81164    </p>   </td>  </tr><tr><td>    <p>     LINX SISTEMAS E CONSULTORIA LTDA     </p>   </td>   <td>    <p>     54.517.628/0001-98    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  PSP0072014, nome: Linx. OmniPOS, versão: 8.0, código MD-5:    </p>    <p>     8F05A3531FD3F6C2A7F175EB284EBF01    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CITEL ANALISE E PROGRAMAÇÃO DE SISTEMAS S/C LTDA | 51.212.892/0001-25 | Laudo de Análise Funcional de PAF-ECF número PSP0112014, nome: PDVCitel, versão: 1.0.0.0, código MD-5:<br>2E4C40C5DE9C2629CBEE29900DC551E4 |
+| Visual Mix Ltda | 01.548.637/0001-80 | Laudo de Análise Funcional de PAF-ECF número PSP0102014, nome: Visual Store, versão: 100.19.23, código MD-5:<br>8d613eac7b5558c742811db0bdb81164 |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número PSP0072014, nome: Linx. OmniPOS, versão: 8.0, código MD-5:<br>8F05A3531FD3F6C2A7F175EB284EBF01 |
 
 5\. Universidade Comunitária da Região de Chapecó –UNOCHAPECÓ
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MICROSYS SISTEMAS LTDA    </p>   </td>   <td>    <p>     86.910.502/0001-75    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  UNO1472014, nome: MSYSPDV, versão: 2.2, código MD-5:    </p>    <p>     F2F6C78132981C4E4CE9B8A6E382A9CF    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MICROSYS SISTEMAS LTDA | 86.910.502/0001-75 | Laudo de Análise Funcional de PAF-ECF número: UNO1472014, nome: MSYSPDV, versão: 2.2, código MD-5:<br>F2F6C78132981C4E4CE9B8A6E382A9CF |
 
 6.Universidade Federal de Goiás - UFG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>      eSolution Tecnologia LTDA    </p>   </td>   <td>    <p>     09.107.581/0001-30    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  UFG0062014, nome: eSolution, versão: 2.1, código MD-5:    </p>    <p>     9fe48c3e2aa2186c2ebe8f9f839c9832 *Executaveis\esPortal    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| eSolution Tecnologia LTDA | 09.107.581/0001-30 | Laudo de Análise Funcional de PAF-ECF número: UFG0062014, nome: eSolution, versão: 2.1, código MD-5:<br>9fe48c3e2aa2186c2ebe8f9f839c9832 \*Executaveis\esPortal |
 
 7.Universidade Potiguar – UNP
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     NATALSOFT LTDA    </p>   </td>   <td>    <p>     03.136.246/0001-83    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  UNP1152014, nome: PEGASUS PDV, versão: 7.0.06a, código MD-5:    </p>    <p>     0B42C4F528298F1480F1260FA91ED3EB    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NATALSOFT LTDA | 03.136.246/0001-83 | Laudo de Análise Funcional de PAF-ECF número: UNP1152014, nome: PEGASUS PDV, versão: 7.0.06a, código MD-5:<br>0B42C4F528298F1480F1260FA91ED3EB |
 
 8.Universidade Federal do Piauí – UFPI
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     NET USE &amp; CIA LTDA    </p>   </td>   <td>    <p>     05.127.084/0001-42    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número  UPI0022014, nome: NET USE, versão: MPDV3, código MD-5:  35d7048d58bdae78c400b662dad680b0    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| NET USE &amp; CIA LTDA | 05.127.084/0001-42 | Laudo de Análise Funcional de PAF-ECF número UPI0022014, nome: NET USE, versão: MPDV3, código MD-5: 35d7048d58bdae78c400b662dad680b0 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

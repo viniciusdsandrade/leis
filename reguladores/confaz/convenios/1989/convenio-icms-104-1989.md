@@ -164,4 +164,30 @@ Brasília, DF, 24 de outubro de 1989.
 
 NOMES GENÉRICOS DOS MEDICAMENTOS
 
-<table><tbody><tr><td> <p>Aldesleukina</p> </td> <td> <p>Interferon Alfa 2ª</p> </td> </tr><tr><td> <p>Domatostatina cíclica sintética</p> </td> <td> <p>Tamoxifeno</p> </td> </tr><tr><td> <p>Teixoplanin</p> </td> <td> <p>Paclitaxel</p> </td> </tr><tr><td> <p>Imipenem</p> </td> <td> <p>Tramadol</p> </td> </tr><tr><td> <p>Iodamida Meglumínica</p> </td> <td> <p>Vancomicina</p> </td> </tr><tr><td> <p>Vimblastina</p> </td> <td> <p>Etoposide</p> </td> </tr><tr><td> <p>Teniposide</p> </td> <td> <p>Idarrubicina</p> </td> </tr><tr><td> <p>Ondansetron</p> </td> <td> <p>Doxorrubicina</p> </td> </tr><tr><td> <p>Albumina</p> </td> <td> <p>Citarabina</p> </td> </tr><tr><td> <p>Acetato de Ciproterona</p> </td> <td> <p>Ramitidina</p> </td> </tr><tr><td> <p>Pamidronato Dissódico</p> </td> <td> <p>Bleomicina</p> </td> </tr><tr><td> <p>Clindamicina</p> </td> <td> <p>Propofol</p> </td> </tr><tr><td> <p>Cloridrato de Dobutamina</p> </td> <td> <p>Midazolam</p> </td> </tr><tr><td> <p>Dacarbazina</p> </td> <td> <p>Enflurano</p> </td> </tr><tr><td> <p>Fludarabina</p> </td> <td> <p>5 Fluoro Uracil</p> </td> </tr><tr><td> <p>Isoflurano</p> </td> <td> <p>Ceftazidima</p> </td> </tr><tr><td> <p>Ciclofosfamida</p> </td> <td> <p>Filgrastima</p> </td> </tr><tr><td> <p>Isosfamida</p> </td> <td> <p>Lopamidol</p> </td> </tr><tr><td> <p>Cefalotina</p> </td> <td> <p>Granisetrona</p> </td> </tr><tr><td> <p>Molgramostima</p> </td> <td> <p>Ácido Folínico</p> </td> </tr><tr><td> <p>Cladribina</p> </td> <td> <p>Cefoxitina</p> </td> </tr><tr><td> <p>Acetato de Megestrol</p> </td> <td> <p>Methotrexate</p> </td> </tr><tr><td> <p>Mesna (2 Mercaptoetano - Sulfonato Sódico)</p> </td> <td> <p>Mitomicina</p> </td> </tr><tr><td> <p>Vinorelbine</p> </td> <td> <p>Amicacina</p> </td> </tr><tr><td> <p>Vincristina</p> </td> <td> <p>Carboplatina</p> </td> </tr><tr><td> <p>Cisplatina</p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| Aldesleukina | Interferon Alfa 2ª |
+| --- | --- |
+| Domatostatina cíclica sintética | Tamoxifeno |
+| Teixoplanin | Paclitaxel |
+| Imipenem | Tramadol |
+| Iodamida Meglumínica | Vancomicina |
+| Vimblastina | Etoposide |
+| Teniposide | Idarrubicina |
+| Ondansetron | Doxorrubicina |
+| Albumina | Citarabina |
+| Acetato de Ciproterona | Ramitidina |
+| Pamidronato Dissódico | Bleomicina |
+| Clindamicina | Propofol |
+| Cloridrato de Dobutamina | Midazolam |
+| Dacarbazina | Enflurano |
+| Fludarabina | 5 Fluoro Uracil |
+| Isoflurano | Ceftazidima |
+| Ciclofosfamida | Filgrastima |
+| Isosfamida | Lopamidol |
+| Cefalotina | Granisetrona |
+| Molgramostima | Ácido Folínico |
+| Cladribina | Cefoxitina |
+| Acetato de Megestrol | Methotrexate |
+| Mesna (2 Mercaptoetano - Sulfonato Sódico) | Mitomicina |
+| Vinorelbine | Amicacina |
+| Vincristina | Carboplatina |
+| Cisplatina |  |

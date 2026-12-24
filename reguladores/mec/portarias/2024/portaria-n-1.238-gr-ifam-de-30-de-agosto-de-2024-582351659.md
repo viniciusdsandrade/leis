@@ -21,7 +21,10 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO AMAZONAS -
 
 **Art. 1º** CRIAR, na estrutura organizacional do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM/Campus Lábrea, os Núcleos, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Produção Animal</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa e Extensão</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Produção Vegetal</p></td>      <td rowspan="1" colspan="1"><p>Departamento de Ensino, Pesquisa e Extensão</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Núcleo de Produção Animal | Departamento de Ensino, Pesquisa e Extensão | S/F |
+| Núcleo de Produção Vegetal | Departamento de Ensino, Pesquisa e Extensão | S/F |
 
 **Art. 2º** Esta Portaria entra em vigor a contar desta data.
 

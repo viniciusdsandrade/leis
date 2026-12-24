@@ -33,23 +33,43 @@ Considerando a Deliberação de Comissão nº 32/2018, da Comissão de Planejame
 
 CAU/DF - PROGRAMAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>R$ 3.181.937,00</p></td><td><p>Despesa Corrente</p></td><td><p>R$ 3.181.937,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>R$ 58.000,00</p></td><td><p>Despesa Capital</p></td><td><p>R$ 58.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 3.239.937,00</p></td><td><p>Total</p></td><td><p>R$ 3.239.937,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 3.181.937,00 | Despesa Corrente | R$ 3.181.937,00 |
+| Receita Capital | R$ 58.000,00 | Despesa Capital | R$ 58.000,00 |
+| Total | R$ 3.239.937,00 | Total | R$ 3.239.937,00 |
 
 CAU/MA - PROGRAMAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>R$ 1.218.096,00</p></td><td><p>Despesa Corrente</p></td><td><p>R$ 1.218.096,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>0,00</p></td><td><p>Despesa Capital</p></td><td><p>0,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 1.218.096,00</p></td><td><p>Total</p></td><td><p>R$ 1.218.096,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 1.218.096,00 | Despesa Corrente | R$ 1.218.096,00 |
+| Receita Capital | 0,00 | Despesa Capital | 0,00 |
+| Total | R$ 1.218.096,00 | Total | R$ 1.218.096,00 |
 
 CAU/PA - PROGRAMAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>R$ 1.629.204,00</p></td><td><p>Despesa Corrente</p></td><td><p>R$ 1.629.204,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>R$ 809.360,00</p></td><td><p>Despesa Capital</p></td><td><p>R$ 809.360,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 2.438.564,00</p></td><td><p>Total</p></td><td><p>R$ 2.438.564,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 1.629.204,00 | Despesa Corrente | R$ 1.629.204,00 |
+| Receita Capital | R$ 809.360,00 | Despesa Capital | R$ 809.360,00 |
+| Total | R$ 2.438.564,00 | Total | R$ 2.438.564,00 |
 
 CAU/PB - PROGRAMAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>R$ 1.632.625,00</p></td><td><p>Despesa Corrente</p></td><td><p>R$ 1.632.625,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>R$ 10.000,00</p></td><td><p>Despesa Capital</p></td><td><p>R$ 10.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 1.642.625,00</p></td><td><p>Total</p></td><td><p>R$ 1.642.625,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 1.632.625,00 | Despesa Corrente | R$ 1.632.625,00 |
+| Receita Capital | R$ 10.000,00 | Despesa Capital | R$ 10.000,00 |
+| Total | R$ 1.642.625,00 | Total | R$ 1.642.625,00 |
 
 CAU/SC - PROGRAMAÇÃO ORÇAMENTÁRIA - 2018
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>R$ 8.066.739,00</p></td><td><p>Despesa Corrente</p></td><td><p>R$ 8.066.739,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>R$ 5.959.935,00</p></td><td><p>Despesa Capital</p></td><td><p>R$ 5.959.935,00</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 14.026.674,00</p></td><td><p>Total</p></td><td><p>R$ 14.026.674,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | R$ 8.066.739,00 | Despesa Corrente | R$ 8.066.739,00 |
+| Receita Capital | R$ 5.959.935,00 | Despesa Capital | R$ 5.959.935,00 |
+| Total | R$ 14.026.674,00 | Total | R$ 14.026.674,00 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação, com efeitos a partir da sua edição.
 

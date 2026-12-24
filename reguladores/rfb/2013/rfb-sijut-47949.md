@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47949/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47949/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47949"
-sha256_texto: "48265f32dc4678e9590ed333c2fc242982e832ef3d1a8e75e5b11600e3ed2167"
+sha256_texto: "9d13061224ddad514faf18c8b51db01220fa050bad72fcc7403cf26e21f14900"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 252, de 19 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso da a
 
 INCLUIR no Registro de Ajudantes de Despachante Aduaneiro a seguinte pessoa:
 
-<table>   <tr>    <td>    <p>CPF Nº REGISTRO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>Nº do Processo </p>    </td>   </tr>   <tr>    <td>    <p>825.761.140-91 </p>    </td>    <td>    <p>DOUGLAS LUCAS SCORTEGAGNA </p>    </td>    <td>    <p>11020.723.734/2013-71 </p>    </td>   </tr>  </table>
+| CPF Nº REGISTRO | NOME | Nº do Processo |
+| --- | --- | --- |
+| 825.761.140-91 | DOUGLAS LUCAS SCORTEGAGNA | 11020.723.734/2013-71 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

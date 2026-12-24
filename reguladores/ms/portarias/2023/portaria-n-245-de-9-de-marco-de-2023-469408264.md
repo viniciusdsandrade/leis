@@ -39,7 +39,13 @@ QUALIDOT NÍVEL C: 24.33
 
 CEARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: HM Hospital de Messejana Dr. Carlos Alberto Studart Gomes</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 07.954.571/0022-39</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2479214</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Frei Cirilo, nº 3.480, Bairro: Cajazeiras, Fortaleza/CE, CEP: 60.840-285.</p></td>     </tr>    </tbody>   </table>
+I - denominação: HM Hospital de Messejana Dr. Carlos Alberto Studart Gomes
+
+II - CNPJ: 07.954.571/0022-39
+
+III - CNES: 2479214
+
+IV - endereço: Avenida Frei Cirilo, nº 3.480, Bairro: Cajazeiras, Fortaleza/CE, CEP: 60.840-285.
 
 **Art. 2º** A classificação concedida para o estabelecimento de saúde por meio desta Portaria, em conformidade com o art. 4º, § 2º da Portaria GM/MS nº 3.265, de 11 de agosto de 2022, terá duração de 2 (dois) anos.
 

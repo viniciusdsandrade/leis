@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71885/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71885"
-sha256_texto: "8cbf5550bc20181328b18aa629f878d84d6551d2c5165c3020fb5ebdc9c61439"
+sha256_texto: "d36d55c856a567be0e98cc719309e30a109b1b1a93b3f74022d5ef33ed59dc5e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 17, de 29 de fevereiro de 2016
@@ -25,7 +25,23 @@ O CHEFE DO SERVIÇO DE ORIENTAÇÃO E ANALISE TRIBUTÁRIA (SEORT) DA DELEGACIA D
 
 Art. 1°- Habilitar a pessoa jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144/2007, consoante o disposto no artigo 11 da Instrução Normativa nº 758, de 25 de julho de 2007, publicada no D.O.U de 27 de julho de 2007, com suas alterações nos exatos termos da Portaria SPDE MME nº 291, de 03 de setembro de 2015, publicada no D.O.U de 04 de setembro de 2015.
 
-<table>  	<col>  	<tr>  		<td>  			<p>EMPRESA:  			USINA DE ENERGIA EOLICA PARAISO DOS VENTOS DO NORDESTE S/A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			21.909.032/0001-84</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CEI:  			51.233.22792/74</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ENQUADRAMENTO  			AO REIDI: Portaria SPDE/MME Nº 291, de 03 de setembro de  			2015, publicada no DOU de 04 de setembro de 2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p> NOME  			DO PROJETO: EOL PARAISO DOS VENTOS DO NORDESTE  Central  			Geradora Eólica denominada EOL Paraíso dos Ventos do  			Nordeste, compreendendo: I – dez Unidades Geradoras de  			3.000kW, totalizando 30.000 kW de capacidade instalada; e</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>II  			– Sistema de Transmissão de Interesse Restrito  			constituído de uma Subestação Elevadora  			12/230 kV, junto à Usina, e uma Linha de Transmissão  			em 230 kV, com cerca de trinta e cinco quilômetros de  			extensão em Circuito Simples, interligando a Subestação  			Elevadora à futura Subestação Touros, de  			propriedade da Companhia Hidroelétrica do São  			Francisco – Chesf.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ATO  			AUTORIZATIVO:  Portaria MME Nº 182, de 08 de maio de  			2015, Leilão nº 08/2014 – Aneel   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PRAZO  			ESTIMADO DE EXECUÇÃO: 01/01/2015 a 30/09/2017  			conforme anexo da Portaria SPDE/MME 291/2015.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>SETOR  			DE INFRAESTRUTURA: Energia Elétrica.</p>  		</td>  	</tr>  </table>
+EMPRESA: USINA DE ENERGIA EOLICA PARAISO DOS VENTOS DO NORDESTE S/A
+
+CNPJ: 21.909.032/0001-84
+
+CEI: 51.233.22792/74
+
+ENQUADRAMENTO AO REIDI: Portaria SPDE/MME Nº 291, de 03 de setembro de 2015, publicada no DOU de 04 de setembro de 2015.
+
+NOME DO PROJETO: EOL PARAISO DOS VENTOS DO NORDESTE Central Geradora Eólica denominada EOL Paraíso dos Ventos do Nordeste, compreendendo: I – dez Unidades Geradoras de 3.000kW, totalizando 30.000 kW de capacidade instalada; e
+
+II – Sistema de Transmissão de Interesse Restrito constituído de uma Subestação Elevadora 12/230 kV, junto à Usina, e uma Linha de Transmissão em 230 kV, com cerca de trinta e cinco quilômetros de extensão em Circuito Simples, interligando a Subestação Elevadora à futura Subestação Touros, de propriedade da Companhia Hidroelétrica do São Francisco – Chesf.
+
+ATO AUTORIZATIVO: Portaria MME Nº 182, de 08 de maio de 2015, Leilão nº 08/2014 – Aneel
+
+PRAZO ESTIMADO DE EXECUÇÃO: 01/01/2015 a 30/09/2017 conforme anexo da Portaria SPDE/MME 291/2015.
+
+SETOR DE INFRAESTRUTURA: Energia Elétrica.
 
 **Art. 2°** - Nos casos de aquisição com suspensão do PIS e da COFINS, a pessoa jurídica vendedora ou prestadora de serviços deve fazer constar na nota fiscal, conforme determina o art. 11 do Decreto nº 6.144, de 2007:
 

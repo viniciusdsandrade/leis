@@ -41,7 +41,15 @@ RIM: 24.08
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 01 21 MA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital São Domingos LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 11.006.293/0001-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2308665</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Jerônimo de Albuquerque, nº 540, Bairro: Cohama, São Luís/MA, CEP: 65.060-645.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 01 21 MA 01
+
+I - denominação: Hospital São Domingos LTDA
+
+II - CNPJ: 11.006.293/0001-30
+
+III - CNES: 2308665
+
+IV - endereço: Avenida Jerônimo de Albuquerque, nº 540, Bairro: Cohama, São Luís/MA, CEP: 65.060-645.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +63,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 21 SP 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Paulistano / ESHO Empresa de Serviços Hospitalares SA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 29.435.005/0026-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2084376</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Martiniano de Carvalho, nº 741, Bairro: Bela Vista, São Paulo/SP, CEP: 01.321-001.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 21 SP 01
+
+I - denominação: Hospital Paulistano / ESHO Empresa de Serviços Hospitalares SA
+
+II - CNPJ: 29.435.005/0026-87
+
+III - CNES: 2084376
+
+IV - endereço: Rua Martiniano de Carvalho, nº 741, Bairro: Bela Vista, São Paulo/SP, CEP: 01.321-001.
 
 **Art. 3º** Fica concedida autorização para realizar transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -65,7 +81,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 21 MG 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto da Visao Hospital de Olhos LTDA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.857.133/0002-60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 9835601</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Nossa Senhora do Carmo, nº 90, Bairro: São Pedro, Belo Horizonte/MG, CEP: 30.330-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 21 MG 03
+
+I - denominação: Instituto da Visao Hospital de Olhos LTDA
+
+II - CNPJ: 00.857.133/0002-60
+
+III - CNES: 9835601
+
+IV - endereço: Avenida Nossa Senhora do Carmo, nº 90, Bairro: São Pedro, Belo Horizonte/MG, CEP: 30.330-000.
 
 **Art. 4º** Fica concedida autorização para realizar retirada e transplante de rim às equipes de saúde a seguir identificadas:
 
@@ -73,11 +97,33 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 SP 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Tiago Jose Borelli Bovo, urologista, CRM 94246 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Andre Antonio Batista, urologista, CRM 170808 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Yuri Tulio Dantas Andrez Nobre, urologista, CRM 111236 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rafael Bozzo Tacino, urologista, CRM 108598 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Sergio Ricardo de Antonio, nefrologista, CRM 97590 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Osvaldo Merege Vieira Neto, nefrologista, CRM 63391 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Alan Fernandes Laurindo, nefrologista, CRM 107967 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 SP 04
+
+I - responsável técnico: Tiago Jose Borelli Bovo, urologista, CRM 94246 - SP;
+
+II - membro: Andre Antonio Batista, urologista, CRM 170808 - SP;
+
+III - membro: Yuri Tulio Dantas Andrez Nobre, urologista, CRM 111236 - SP;
+
+IV - membro: Rafael Bozzo Tacino, urologista, CRM 108598 - SP;
+
+V - membro: Sergio Ricardo de Antonio, nefrologista, CRM 97590 - SP;
+
+VI - membro: Osvaldo Merege Vieira Neto, nefrologista, CRM 63391 - SP;
+
+VII - membro: Alan Fernandes Laurindo, nefrologista, CRM 107967 - SP.
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 21 MA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: José de Ribamar Rodrigues Calixto, urologista, CRM 2463 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Ricardo Ferreira Santos, nefrologista, CRM 2609 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Katia Cronemberger Sousa, nefrologista, CRM 9189 - MA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Rodrigo Pinto Diniz, urologista, CRM 5131 - MA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 21 MA 01
+
+I - responsável técnico: José de Ribamar Rodrigues Calixto, urologista, CRM 2463 - MA;
+
+II - membro: Ricardo Ferreira Santos, nefrologista, CRM 2609 - MA;
+
+III - membro: Katia Cronemberger Sousa, nefrologista, CRM 9189 - MA;
+
+IV - membro: Rodrigo Pinto Diniz, urologista, CRM 5131 - MA.
 
 **Art. 5º** Fica concedida autorização para realizar retirada e transplante de coração à equipe de saúde a seguir identificada:
 
@@ -85,7 +131,23 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 21 SP 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Robinson Poffo, cirurgião cardiovascular, CRM 133469 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Sergio Augusto Fudaba Curcio, cirurgião cardiovascular, CRM 155851 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Carlos Eduardo Tossuniam, cirurgião cardiovascular, CRM 93842 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Ernesto Frank Cisneros Lopez, cirurgião cardiovascular, CRM 151878 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Jorge Flaquer Neto, anestesiologista, CRM 86012 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Marcel Martins Sandrini, cirurgião torácico, CRM 141412 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Rodolfo de Melo Rebuglio, anestesiologista, CRM 117766 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Jose Rogerio da Silva, cardiologista, CRM 172346 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 03 21 SP 03
+
+I - responsável técnico: Robinson Poffo, cirurgião cardiovascular, CRM 133469 - SP;
+
+II - membro: Sergio Augusto Fudaba Curcio, cirurgião cardiovascular, CRM 155851 - SP;
+
+III - membro: Carlos Eduardo Tossuniam, cirurgião cardiovascular, CRM 93842 - SP;
+
+IV - membro: Ernesto Frank Cisneros Lopez, cirurgião cardiovascular, CRM 151878 - SP;
+
+V - membro: Jorge Flaquer Neto, anestesiologista, CRM 86012 - SP;
+
+VI - membro: Marcel Martins Sandrini, cirurgião torácico, CRM 141412 - SP;
+
+VII - membro: Rodolfo de Melo Rebuglio, anestesiologista, CRM 117766 - SP;
+
+VIII - membro: Jose Rogerio da Silva, cardiologista, CRM 172346 - SP.
 
 **Art. 6º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado às equipes de saúde a seguir identificadas:
 
@@ -97,9 +159,23 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 21 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Suzana de Franca Ribeiro Gonzaga, hematologista e hemoterapeuta, CRM 148118 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Tathiana Rodrigues Peres Braz, hematologista e hemoterapeuta, CRM 145738 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Gabriela Rodriguez de Souza, hematologista e hemoterapeuta, CRM 147586 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 21 SP 05
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 21 SP 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Rodrigo Santucci Alves da Silva, hematologista e hemoterapeuta, CRM 101254 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Daniela Ferreira Dias, hematologista e hemoterapeuta, CRM 105000 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Milton Alexandre Ferreira Aranha, hematologista e hemoterapeuta, CRM 141627 - SP.</p></td>     </tr>    </tbody>   </table>
+I - responsável técnico: Guilherme Fleury Perini, hematologista e hemoterapeuta, CRM 114634 - SP;
+
+II - membro: Suzana de Franca Ribeiro Gonzaga, hematologista e hemoterapeuta, CRM 148118 - SP;
+
+III - membro: Tathiana Rodrigues Peres Braz, hematologista e hemoterapeuta, CRM 145738 - SP;
+
+IV - membro: Gabriela Rodriguez de Souza, hematologista e hemoterapeuta, CRM 147586 - SP.
+
+Nº do SNT: 1 21 21 SP 06
+
+I - responsável técnico: Rodrigo Santucci Alves da Silva, hematologista e hemoterapeuta, CRM 101254 - SP;
+
+II - membro: Daniela Ferreira Dias, hematologista e hemoterapeuta, CRM 105000 - SP;
+
+III - membro: Milton Alexandre Ferreira Aranha, hematologista e hemoterapeuta, CRM 141627 - SP.
 
 **Art. 7º** Fica concedida autorização para realizar transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -107,11 +183,21 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 MG 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Guilherme Kfoury Muinhos, oftalmologista, CRM 26002 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Joel Edmur Boteon, oftalmologista, CRM 9001 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcio Bittar Nehemy, oftalmologista, CRM 10526 - MG;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Leticia Maria Coelho , oftalmologista, CRM 49081 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 MG 05
+
+I - responsável técnico: Guilherme Kfoury Muinhos, oftalmologista, CRM 26002 - MG;
+
+II - membro: Joel Edmur Boteon, oftalmologista, CRM 9001 - MG;
+
+III - membro: Marcio Bittar Nehemy, oftalmologista, CRM 10526 - MG;
+
+IV - membro: Leticia Maria Coelho , oftalmologista, CRM 49081 - MG.
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 21 MS 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Souza Goncalves, oftalmologista, CRM 10549 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 21 MS 01
+
+I - responsável técnico: Gustavo Souza Goncalves, oftalmologista, CRM 10549 - MS.
 
 **Art. 8º** As autorizações concedidas por meio desta Portaria - aos estabelecimentos de saúde e equipes especializadas - terão validade de quatro anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

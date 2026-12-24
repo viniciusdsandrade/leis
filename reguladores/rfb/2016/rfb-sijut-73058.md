@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73058/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73058/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73058"
-sha256_texto: "fde1e7ef127f00df1be384c7511864a8e2f652bb3b2ee75bd677bd1efd01c11f"
+sha256_texto: "cce8727810dde4bb5564092610eef30e057bd3e1735cfd0474c01be98fe7db4b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 5, de 14 de abril de 2016
@@ -27,7 +27,10 @@ Art. 1~~º~~ Incluir no Registro de Ajudantes de Despachante Aduaneiro as seguin
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Nº  			processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>VINICIUS  			ETIENNE DE ALMEIDA SANTOS</p>  		</td>  		<td>  			<p>073.198.489-70</p>  		</td>  		<td>  			<p>15165.720672/2016-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GAMALIEL  			KRUPNITSKI DE SOUZA</p>  		</td>  		<td>  			<p>006.141.759-92</p>  		</td>  		<td>  			<p>15165.720673/2016-40</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Nº processo |
+| --- | --- | --- |
+| VINICIUS ETIENNE DE ALMEIDA SANTOS | 073.198.489-70 | 15165.720672/2016-03 |
+| GAMALIEL KRUPNITSKI DE SOUZA | 006.141.759-92 | 15165.720673/2016-40 |
 
 Art. 2~~º~~ Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

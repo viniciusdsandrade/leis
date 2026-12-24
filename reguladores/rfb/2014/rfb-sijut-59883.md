@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59883/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59883/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59883"
-sha256_texto: "e18d1968332f89136ae8f3d7833c2febc2d3b47b4df22deaadf7fe3c7a7519d0"
+sha256_texto: "8697d6439a3a15472574d7e53c17f7cb87e2b874b047eb6d199912401ad2f700"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 12, de 23 de dezembro de 2014
@@ -27,7 +27,10 @@ DECLARA:
 
 **Art. 1º** A inclusão no Registro de Despachantes Aduaneiros das seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>024.773.589-28</p>  		</td>  		<td>  			<p>FABIOLA  			MAGALHAES PINTO GONCALVES</p>  		</td>  		<td>  			<p>10907.721751/2014-17</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>734.437.199-53</p>  		</td>  		<td>  			<p>SERGIO  			LUIZ DOS SANTOS CARDOSO</p>  		</td>  		<td>  			<p>10907.721781/2014-23</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 024.773.589-28 | FABIOLA MAGALHAES PINTO GONCALVES | 10907.721751/2014-17 |
+| 734.437.199-53 | SERGIO LUIZ DOS SANTOS CARDOSO | 10907.721781/2014-23 |
 
 **Art. 2º** Os Despachantes Aduaneiros supramencionados deverão incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior – sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de despachantes aduaneiros e ajudantes de despachante aduaneiro, de acordo com o ADE-COANA n° 16 de 08/06/2012, publicado no DOU de 11/06/2012.
 

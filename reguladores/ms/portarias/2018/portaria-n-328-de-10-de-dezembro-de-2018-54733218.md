@@ -29,4 +29,6 @@ MARCELO HENRIQUE DE MELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.079983/2014-41</p></td><td><p>EMERSON TIBRES DE CAMPOS</p></td><td><p>4100789</p></td><td><p>PR</p></td><td><p>Guarapuava/PR</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.079983/2014-41 | EMERSON TIBRES DE CAMPOS | 4100789 | PR | Guarapuava/PR |

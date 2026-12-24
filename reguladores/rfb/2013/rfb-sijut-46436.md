@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46436/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46436/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46436"
-sha256_texto: "2c18ec2569ee00ee0bd17e128e6dba079f31210aad55654054e10a059d43e2e9"
+sha256_texto: "2ff218287a0f52349a4ad956505adc4984d2f5d71de305e2abc9b8afd9e45251"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 57, de 26 de setembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 \- Baixa da inscrição no CNPJ abaixo, dada a constatação de sua inexistência de fato:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>05.373.215/0001-71    </p>    </td>    <td>    <p>ENGESYL    POWER LTDA </p>    </td>    <td>    <p>15586.000486/2009-66    </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.373.215/0001-71 | ENGESYL POWER LTDA | 15586.000486/2009-66 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

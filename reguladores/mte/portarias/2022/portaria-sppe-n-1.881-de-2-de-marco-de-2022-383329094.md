@@ -45,7 +45,8 @@ I) EXECUÇÃO FÍSICA:
 
 4\. Apresentação dos resultados alcançados relativos às ações efetivas de qualificação profissional (Resolução CODEFAT nº 866/2020, art. 8º), conforme modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso/Ação</p></td>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>Carga horária</p></td>      <td rowspan="1" colspan="1"><p>Total de horas</p></td>      <td rowspan="1" colspan="1"><p>Correspondência na plataforma SuperTec</p></td>      <td rowspan="1" colspan="1"><p>Previsão em instrumento com incentivo de desempenho</p></td>     </tr>    </tbody>   </table>
+| Curso/Ação | Meta | Carga horária | Total de horas | Correspondência na plataforma SuperTec | Previsão em instrumento com incentivo de desempenho |
+| --- | --- | --- | --- | --- | --- |
 
 5\. Outros (a critério do ente parceiro).
 
@@ -57,7 +58,8 @@ II) EXECUÇÃO ORÇAMENTÁRIA E FINANCEIRA:
 
 3\. Identificação das despesas executadas com recursos alocados no Fundo do Trabalho, Bloco Qualificação Profissional, conforme modelo abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rubrica</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Física ou Jurídica Contratada</p></td>      <td rowspan="1" colspan="1"><p>Valor Contratado</p></td>      <td rowspan="1" colspan="1"><p>Valor Pago</p></td>      <td rowspan="1" colspan="1"><p>Saldo</p></td>     </tr>    </tbody>   </table>
+| Rubrica | Pessoa Física ou Jurídica Contratada | Valor Contratado | Valor Pago | Saldo |
+| --- | --- | --- | --- | --- |
 
 III) Análise de Gestão:
 

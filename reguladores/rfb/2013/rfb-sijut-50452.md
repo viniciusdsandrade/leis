@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/50452/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/50452/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "50452"
-sha256_texto: "812c125f3300258a990e6ade1b850349a22720c914beb008eb91d77fcf07f74d"
+sha256_texto: "a30a1c1aee3e1f9fe0476d94810103c81c639991e0ca2962b6ad558fd94a1bc4"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 6, de 7 de março de 2013
@@ -25,7 +25,10 @@ O Delegado da Receita Federal em Goiânia - GO, exercendo a atribuição contida
 
 **Art. 1º** Inscrito no Registro Especial, sob o nº UP-01201/265, o estabelecimento identificado abaixo, por realizar operações com papel destinado à impressão de livros, jornais e periódicos, na atividade de usuário (UP), enquadrando-o no art. 1º, §1º, inciso II, da mencionada Instrução Normativa.
 
-<table>   <tr>    <td>    <p>Estabelecimento: </p>    </td>    <td>    <p>RAÍZES EDITORA LTDA EPP </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ nº: </p>    </td>    <td>    <p>16.880.052/0001-30 </p>    </td>   </tr>   <tr>    <td>    <p>Endereço: </p>    </td>    <td>    <p>Rua 132 A, Qd F 45 A, Lt 03,    Setor Sul, Goiânia/GO, CEP 74093-220 </p>    </td>   </tr>  </table>
+| Estabelecimento: | RAÍZES EDITORA LTDA EPP |
+| --- | --- |
+| CNPJ nº: | 16.880.052/0001-30 |
+| Endereço: | Rua 132 A, Qd F 45 A, Lt 03, Setor Sul, Goiânia/GO, CEP 74093-220 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF - Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

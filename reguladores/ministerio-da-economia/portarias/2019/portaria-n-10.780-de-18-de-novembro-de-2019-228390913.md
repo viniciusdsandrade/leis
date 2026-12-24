@@ -23,7 +23,9 @@ O SECRETÁRIO DA SECRETARIA DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio da Companhia Brasileira de Trens Urbanos - CBTU, conforme abaixo:
 
-<table><tr></tr><tr><td><p>Quadro Permanente</p></td><td><p>Anistiados</p></td><td><p>Reintegrados</p></td><td><p>Quadro Total</p></td></tr><tr><td><p>3.775</p></td><td><p>512</p></td><td><p>258</p></td><td><p>4.545</p></td></tr></table>
+| Quadro Permanente | Anistiados | Reintegrados | Quadro Total |
+| --- | --- | --- | --- |
+| 3.775 | 512 | 258 | 4.545 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas estatais federais ficam contabilizados, à exceção dos empregados com contrato de trabalho suspenso por aposentadoria por invalidez, os empregados efetivos, contratados antes de 5.10.1988 ou admitidos por intermédio de concursos públicos, os empregados que possuem cargos, empregos ou funções comissionadas, os empregados que estão cedidos a outros órgãos, os empregados requisitados de outros órgãos, os empregados anistiados com base na Lei nº 8.878, de 11.5.1994, os empregados reintegrados, os empregados que estão afastados por doença, por acidente de trabalho ou por qualquer outra razão, e os empregados contratados por tempo determinado em substituição aos empregados afastados por licença médica.
 

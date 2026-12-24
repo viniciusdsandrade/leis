@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO, DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃ
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União em São Paulo a realizar os procedimentos para alienação onerosa, mediante venda com dispensa de licitação ao município de Lins/SP, do imóvel da União, a seguir discriminado, nos termos das Leis nº 14.133 de 1º de abril de 2021, e nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Lins</p></td>      <td rowspan="1" colspan="1"><p>Rua Minas Gerais - Km 136+475,5m - Vila Militar</p></td>      <td rowspan="1" colspan="1"><p>50.845</p></td>      <td rowspan="1" colspan="1"><p>Registro de Imóveis da Comarca de Lins</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>6.990,70 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | Lins | Rua Minas Gerais - Km 136+475,5m - Vila Militar | 50.845 | Registro de Imóveis da Comarca de Lins | Terreno | 6.990,70 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

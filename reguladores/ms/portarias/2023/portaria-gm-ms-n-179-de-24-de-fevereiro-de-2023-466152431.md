@@ -33,4 +33,14 @@ NÍSIA TRINDADE LIMA
 
 POLOS DO PROGRAMA ACADEMIA DA SAÚDE DESCREDENCIADOS, POR MUNICÍPIO E POR CÓDIGO DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE, REFERENTES AO PERÍODO DAS COMPETÊNCIAS DO SISTEMA DO CADASTRO NACIONAL DE ESTABELECIMENTOS DE SAÚDE (SCNES) DE OUTUBRO DE 2021 A OUTUBRO DE 2022.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510520</p></td>      <td rowspan="1" colspan="1"><p>JUSCIMEIRA</p></td>      <td rowspan="1" colspan="1"><p>9304983</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>150520</p></td>      <td rowspan="1" colspan="1"><p>OEIRAS DO PARÁ</p></td>      <td rowspan="1" colspan="1"><p>9228810</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>260260</p></td>      <td rowspan="1" colspan="1"><p>BREJO DA MADRE DE DEUS</p></td>      <td rowspan="1" colspan="1"><p>6869858</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430050</p></td>      <td rowspan="1" colspan="1"><p>ALPESTRE</p></td>      <td rowspan="1" colspan="1"><p>7407114</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430163</p></td>      <td rowspan="1" colspan="1"><p>BALNEÁRIO PINHAL</p></td>      <td rowspan="1" colspan="1"><p>9444599</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>355310</p></td>      <td rowspan="1" colspan="1"><p>TAIAÇU</p></td>      <td rowspan="1" colspan="1"><p>9031405</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>6 POLOS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>CNES</td></tr>
+<tr><td>MT</td><td>510520</td><td>JUSCIMEIRA</td><td>9304983</td></tr>
+<tr><td>PA</td><td>150520</td><td>OEIRAS DO PARÁ</td><td>9228810</td></tr>
+<tr><td>PE</td><td>260260</td><td>BREJO DA MADRE DE DEUS</td><td>6869858</td></tr>
+<tr><td>RS</td><td>430050</td><td>ALPESTRE</td><td>7407114</td></tr>
+<tr><td>RS</td><td>430163</td><td>BALNEÁRIO PINHAL</td><td>9444599</td></tr>
+<tr><td>SP</td><td>355310</td><td>TAIAÇU</td><td>9031405</td></tr>
+<tr><td colspan="2">TOTAL</td><td colspan="2">6 POLOS</td></tr>
+</table>

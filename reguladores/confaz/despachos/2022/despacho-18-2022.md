@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Vision System Sistemas De Informática Ltda - Epp</p> <p>Rua Guaporé, 1040D, Presidente Médici</p> <p>Chapecó/SC</p> <p>CEP: 89.801-101</p> </td> <td> <p>04.940.926/0001-18</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3942022</p> <p>Nome: VISION SYSTEM PAF</p> <p>Versão: 3.2.4</p> <p>Código MD5: 54E2693C6DBDAFBC6D491EB0AFDDBC70</p> <p>Data do término da análise: 05/04/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Vision System Sistemas De Informática Ltda - Epp<br>Rua Guaporé, 1040D, Presidente Médici<br>Chapecó/SC<br>CEP: 89.801-101 | 04.940.926/0001-18 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3942022<br>Nome: VISION SYSTEM PAF<br>Versão: 3.2.4<br>Código MD5: 54E2693C6DBDAFBC6D491EB0AFDDBC70<br>Data do término da análise: 05/04/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

@@ -55,4 +55,9 @@ ANDERSON DA SILVA COSTA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TRECHO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>DIA</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO DA RESTRIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR 101, BR 226, BR 110, BR 304, BR 405, BR 406 e BR 427</p></td>      <td rowspan="1" colspan="1"><p>17/02/2023</p></td>      <td rowspan="1" colspan="1"><p>sexta-feira</p></td>      <td rowspan="1" colspan="1"><p>14:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>18/02/2023</p></td>      <td rowspan="1" colspan="1"><p>sábado</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>21/02/2023</p></td>      <td rowspan="1" colspan="1"><p>terça-feira</p></td>      <td rowspan="1" colspan="1"><p>16:00 às 22:00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>22/02/2023</p></td>      <td rowspan="1" colspan="1"><p>Quarta-feira</p></td>      <td rowspan="1" colspan="1"><p>06:00 às 12:00</p></td>     </tr>    </tbody>   </table>
+| TRECHO | DATA | DIA | HORÁRIO DA RESTRIÇÃO |
+| --- | --- | --- | --- |
+| BR 101, BR 226, BR 110, BR 304, BR 405, BR 406 e BR 427 | 17/02/2023 | sexta-feira | 14:00 às 22:00 |
+|  | 18/02/2023 | sábado | 06:00 às 12:00 |
+|  | 21/02/2023 | terça-feira | 16:00 às 22:00 |
+|  | 22/02/2023 | Quarta-feira | 06:00 às 12:00 |

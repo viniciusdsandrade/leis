@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69104/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69104/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69104"
-sha256_texto: "a7bc14f8d59a67565c4008b8edac0b6cc91ac28b1de178a124514789d72998b0"
+sha256_texto: "57ce7a8add12ed9c7eb16bfcd79866c0a4be2e0958cdfa0b36ffb35aa6d02775"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 13, de 29 de outubro de 2015
@@ -27,25 +27,42 @@ O ASSISTENTE DO INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃ
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>307.581.268-40</p>  		</td>  		<td>  			<p>CLAUDIO  			ROBERTO SOZA VALENZUELA</p>  		</td>  		<td>  			<p>10314.726506/2015-57   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>274.435.308-62</p>  		</td>  		<td>  			<p>ELIANE  			CRISTINA MONTEIRO</p>  		</td>  		<td>  			<p>10314.726697/2015-57   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>438.448.508-56</p>  		</td>  		<td>  			<p>AMANDA  			DA SILVA FARIAS</p>  		</td>  		<td>  			<p>10314.726818/2015-61   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>047.387.589-69</p>  		</td>  		<td>  			<p>CARLOS  			PASCOAL NETO</p>  		</td>  		<td>  			<p>10314.726822/2015-29   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>401.699.588-41</p>  		</td>  		<td>  			<p>VAGNER  			SANTOS DE LACERDA</p>  		</td>  		<td>  			<p>10314.726855/2015-79   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>219.831.728-12</p>  		</td>  		<td>  			<p>BRUNA  			MARIA NUNES TAKEUTI GOMES</p>  		</td>  		<td>  			<p>10314.726930/2015-00   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 307.581.268-40 | CLAUDIO ROBERTO SOZA VALENZUELA | 10314.726506/2015-57 |
+| 274.435.308-62 | ELIANE CRISTINA MONTEIRO | 10314.726697/2015-57 |
+| 438.448.508-56 | AMANDA DA SILVA FARIAS | 10314.726818/2015-61 |
+| 047.387.589-69 | CARLOS PASCOAL NETO | 10314.726822/2015-29 |
+| 401.699.588-41 | VAGNER SANTOS DE LACERDA | 10314.726855/2015-79 |
+| 219.831.728-12 | BRUNA MARIA NUNES TAKEUTI GOMES | 10314.726930/2015-00 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>295.592.248-08</p>  		</td>  		<td>  			<p>DURVAL  			NOVELLI DE MORAES</p>  		</td>  		<td>  			<p>10314.726257/2015-08   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>045.779.914-54</p>  		</td>  		<td>  			<p>MARCIA  			SIBELLE MARTINS FERREIRA</p>  		</td>  		<td>  			<p>10314.726733/2015-82   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>307.791.048-97</p>  		</td>  		<td>  			<p>ELIENE  			ARAUJO DAS MERCES FERNANDES</p>  		</td>  		<td>  			<p>10314.727001/2015-18   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 295.592.248-08 | DURVAL NOVELLI DE MORAES | 10314.726257/2015-08 |
+| 045.779.914-54 | MARCIA SIBELLE MARTINS FERREIRA | 10314.726733/2015-82 |
+| 307.791.048-97 | ELIENE ARAUJO DAS MERCES FERNANDES | 10314.727001/2015-18 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>295.592.248-08</p>  		</td>  		<td>  			<p>DURVAL  			NOVELLI DE MORAES</p>  		</td>  		<td>  			<p>10314.726257/2015-08   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>045.779.914-54</p>  		</td>  		<td>  			<p>MARCIA  			SIBELLE MARTINS FERREIRA</p>  		</td>  		<td>  			<p>10314.726733/2015-82   			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>307.791.048-97</p>  		</td>  		<td>  			<p>ELIENE  			ARAUJO DAS MERCES FERNANDES</p>  		</td>  		<td>  			<p>10314.727001/2015-18   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 295.592.248-08 | DURVAL NOVELLI DE MORAES | 10314.726257/2015-08 |
+| 045.779.914-54 | MARCIA SIBELLE MARTINS FERREIRA | 10314.726733/2015-82 |
+| 307.791.048-97 | ELIENE ARAUJO DAS MERCES FERNANDES | 10314.727001/2015-18 |
 
 4\. Cancelar, no Registro de Despachantes Aduaneiros, as seguintes inscrições, em virtude de renúncia expressa dos interessados:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>392.457.808-72</p>  		</td>  		<td>  			<p>ANTONIO  			CARLOS ZACCARIA</p>  		</td>  		<td>  			<p>10314.726896/2015-65   			  			</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 392.457.808-72 | ANTONIO CARLOS ZACCARIA | 10314.726896/2015-65 |
 
 MARCELO BORTOLOTI WETLER
 

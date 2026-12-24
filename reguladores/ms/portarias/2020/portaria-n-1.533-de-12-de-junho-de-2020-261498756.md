@@ -51,4 +51,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIÁRIA COVID-19 (MÊS)</p></td><td><p>VALOR</p></td></tr><tr><td><p>RR</p></td><td><p>140010</p></td><td><p>BOA VISTA</p></td><td><p>HOSPITAL DA CRIANÇA SANTO ANTONIO</p></td><td><p>2320681</p></td><td><p>MUNICIPAL</p></td><td><p>UTI PEDIÁTRICO II - COVID-19</p></td><td><p>26.13 - UTI PEDIÁTRICO II - COVID-19</p></td><td><p>5</p></td><td><p>5</p></td><td><p>R$ 240.000,00</p></td><td><p>R$ 720.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIÁRIA COVID-19 (MÊS) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RR | 140010 | BOA VISTA | HOSPITAL DA CRIANÇA SANTO ANTONIO | 2320681 | MUNICIPAL | UTI PEDIÁTRICO II - COVID-19 | 26.13 - UTI PEDIÁTRICO II - COVID-19 | 5 | 5 | R$ 240.000,00 | R$ 720.000,00 |

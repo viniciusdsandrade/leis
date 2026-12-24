@@ -125,32 +125,114 @@ ROGÉRIO MARINHO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério do Desenvolvimento Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano</p></td>     </tr>    </tbody>   </table>
+Ministério do Desenvolvimento Regional
+
+Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano
 
 INFORMAÇÕES DO PROJETO PARA ENQUADRAMENTO AO REIDI - IRRIGAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PESSOA JURÍDICA TITULAR DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01 Nome Empresarial 02 CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03 Logradouro 04 Número</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05 Complemento 06 Bairro/Distrito 07 CEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08 Município 09 UF 10 Telefone</p></td>     </tr>    </tbody>   </table>
+PESSOA JURÍDICA TITULAR DO PROJETO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>11 DADOS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição do projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Período de execução</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Localidade do projeto (município/UF)</p></td>     </tr>    </tbody>   </table>
+01 Nome Empresarial 02 CNPJ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>12 REPRESENTANTE LEGAL DA PESSOA JURÍDICA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correio eletrônico Telefone</p></td>     </tr>    </tbody>   </table>
+03 Logradouro 04 Número
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>13 ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM INCIDÊNCIA DE PIS E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>     </tr>    </tbody>   </table>
+05 Complemento 06 Bairro/Distrito 07 CEP
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>14 ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM SUSPENSÃO DE PIS E COFINS (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bens</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Serviços</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outros</p></td>     </tr>    </tbody>   </table>
+08 Município 09 UF 10 Telefone
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>15 RESPONSÁVEL PELO PREENCHIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Correio eletrônico Telefone</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Local Data</p></td>     </tr>    </tbody>   </table>
+11 DADOS DO PROJETO
+
+Nome do projeto
+
+Descrição do projeto
+
+Período de execução
+
+Localidade do projeto (município/UF)
+
+12 REPRESENTANTE LEGAL DA PESSOA JURÍDICA
+
+Nome CPF
+
+Correio eletrônico Telefone
+
+13 ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM INCIDÊNCIA DE PIS E COFINS (R$)
+
+Bens
+
+Serviços
+
+Outros
+
+14 ESTIMATIVAS DOS VALORES DOS BENS E SERVIÇOS DO PROJETO COM SUSPENSÃO DE PIS E COFINS (R$)
+
+Bens
+
+Serviços
+
+Outros
+
+15 RESPONSÁVEL PELO PREENCHIMENTO
+
+Nome CPF
+
+Correio eletrônico Telefone
+
+Local Data
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ministério do Desenvolvimento Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano</p></td>     </tr>    </tbody>   </table>
+Ministério do Desenvolvimento Regional
+
+Secretaria Nacional de Mobilidade e Desenvolvimento Regional e Urbano
 
 FORMULÁRIO DE SOLICITAÇÃO DE ENQUADRAMENTO DE PROJETO DE IRRIGAÇÃO AO REIDI - IRRIGAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1 - IDENTIFICAÇÃO DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Endereço do projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Município UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEP Latitude Longitude Altitude</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Referências para localização</p></td>     </tr>    </tbody>   </table>
+1 - IDENTIFICAÇÃO DO PROJETO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>2 - DADOS DO PROJETO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bacia e sub-bacia hidrográfica</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Fonte hídrica (curso d'água, reservatório, poço, outras)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reservatórios</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Conjunto motobomba (quantidade, vazão e altura manométrica, potência instalada, fonte de energia e outras informações)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Adutora ou canal (extensão, diâmetro, material e outras informações)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Equipamentos de controle e medição de vazão</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Forma da distribuição de água</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Área a ser irrigada (ha)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Culturas</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema de irrigação</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lâmina de projeto</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pressão de serviço</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema de fertirrigação</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sistema de drenagem</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Descrição sucinta do projeto (principais componentes, número de unidades, funcionamento)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outras informações relevantes ao projeto</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+Nome do projeto
+
+Endereço do projeto
+
+Município UF
+
+CEP Latitude Longitude Altitude
+
+Referências para localização
+
+<table>
+<tr></tr>
+<tr><td colspan="2">2 - DADOS DO PROJETO</td></tr>
+<tr><td>Bacia e sub-bacia hidrográfica</td><td></td></tr>
+<tr><td>Fonte hídrica (curso d'água, reservatório, poço, outras)</td><td></td></tr>
+<tr><td>Reservatórios</td><td></td></tr>
+<tr><td>Conjunto motobomba (quantidade, vazão e altura manométrica, potência instalada, fonte de energia e outras informações)</td><td></td></tr>
+<tr><td>Adutora ou canal (extensão, diâmetro, material e outras informações)</td><td></td></tr>
+<tr><td>Equipamentos de controle e medição de vazão</td><td></td></tr>
+<tr><td>Forma da distribuição de água</td><td></td></tr>
+<tr><td>Área a ser irrigada (ha)</td><td></td></tr>
+<tr><td>Culturas</td><td></td></tr>
+<tr><td>Sistema de irrigação</td><td></td></tr>
+<tr><td>Lâmina de projeto</td><td></td></tr>
+<tr><td>Pressão de serviço</td><td></td></tr>
+<tr><td>Sistema de fertirrigação</td><td></td></tr>
+<tr><td>Sistema de drenagem</td><td></td></tr>
+<tr><td>Descrição sucinta do projeto (principais componentes, número de unidades, funcionamento)</td><td></td></tr>
+<tr><td>Outras informações relevantes ao projeto</td><td></td></tr>
+</table>
 
 4 - INFORMAÇÕES SOCIOECONÔMICAS E FINANCEIRAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Itens</p></td>      <td rowspan="1" colspan="1"><p>Sem Projeto de Irrigação</p></td>      <td rowspan="1" colspan="1"><p>Com Projeto de Irrigação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produção</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtividade</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Rentabilidade (R$/ha)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregos diretos gerados</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Empregos indiretos gerados</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo Fixo (R$/ha)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Custo Variável (R$/ha)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa Interna de Retorno (TIR)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tempo Recuperação do Investimento (Payback)</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Relação Benefício/Custo</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Itens | Sem Projeto de Irrigação | Com Projeto de Irrigação |
+| --- | --- | --- |
+| Produção |  |  |
+| Produtividade |  |  |
+| Rentabilidade (R$/ha) |  |  |
+| Empregos diretos gerados |  |  |
+| Empregos indiretos gerados |  |  |
+| Custo Fixo (R$/ha) |  |  |
+| Custo Variável (R$/ha) |  |  |
+| Taxa Interna de Retorno (TIR) |  |  |
+| Tempo Recuperação do Investimento (Payback) |  |  |
+| Relação Benefício/Custo |  |  |

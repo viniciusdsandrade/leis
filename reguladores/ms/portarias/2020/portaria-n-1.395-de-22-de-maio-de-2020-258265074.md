@@ -51,4 +51,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO DIARIA COVID-19 (MES)</p></td><td><p>VALOR</p></td></tr><tr><td><p>DF</p></td><td><p>530000</p></td><td><p>BRASILIA</p></td><td><p>HOSPITAL REGIONAL DA ASA NORTE</p></td><td><p>0010464</p></td><td><p>ESTADUAL</p></td><td><p>UTI ADULTO II - COVID-19</p></td><td><p>26.12 - UTI ADULTO II - COVID-19</p></td><td><p>20</p></td><td><p>30</p></td><td><p>R$ 960.000,00</p></td><td><p>R$ 2.880.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>HOSPITAL DE BASE DO DISTRITO FEDERAL</p></td><td><p>0010456</p></td><td></td><td></td><td></td><td><p>45</p></td><td><p>45</p></td><td><p>R$ 2.160.000,00</p></td><td><p>R$ 6.480.000,00</p></td></tr><tr><td></td><td></td><td></td><td><p>HOSPITAL REGIONAL DE SANTA MARIA</p></td><td><p>5717515</p></td><td></td><td></td><td></td><td><p>30</p></td><td><p>90</p></td><td><p>R$ 1.440.000,00</p></td><td><p>R$ 4.320.000,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>95</p></td><td><p>165</p></td><td><p>R$ 4.560.000,00</p></td><td><p>R$ 13.680.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO DIARIA COVID-19 (MES) | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| DF | 530000 | BRASILIA | HOSPITAL REGIONAL DA ASA NORTE | 0010464 | ESTADUAL | UTI ADULTO II - COVID-19 | 26.12 - UTI ADULTO II - COVID-19 | 20 | 30 | R$ 960.000,00 | R$ 2.880.000,00 |
+|  |  |  | HOSPITAL DE BASE DO DISTRITO FEDERAL | 0010456 |  |  |  | 45 | 45 | R$ 2.160.000,00 | R$ 6.480.000,00 |
+|  |  |  | HOSPITAL REGIONAL DE SANTA MARIA | 5717515 |  |  |  | 30 | 90 | R$ 1.440.000,00 | R$ 4.320.000,00 |
+| TOTAL | 95 | 165 | R$ 4.560.000,00 | R$ 13.680.000,00 |  |  |  |  |  |  |  |

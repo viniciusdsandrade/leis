@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47235/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47235/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47235"
-sha256_texto: "b13797202d298c286e8423179aff9f776acfc3cd18fba83b614483bde40f23f8"
+sha256_texto: "f9e044b587874625e5ae785261c2f08b12992c4899e7586aa8556e10a95ba28d"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 68, de 22 de outubro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>25.100.223/0001-51</p>    </td>    <td>    <p>RODOVIÁRIO RAMOS LTDA</p>    </td>    <td>    <p>10580.729.333/2013-17</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 25.100.223/0001-51 | RODOVIÁRIO RAMOS LTDA | 10580.729.333/2013-17 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

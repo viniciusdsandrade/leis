@@ -31,7 +31,9 @@ I - os itens 2.0 e 6.0 do Anexo IV:
 
 "
 
-<table><tbody><tr><td> <p>2.0</p> </td> <td> <p>03.002.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em embalagem com capacidade igual ou superior a 5.000 ml; exceto as classificadas no CEST 03.024.00 e 03.025.00</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>03.006.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas; exceto as classificadas no CEST 03.024.00 e 03.025.00</p> </td> </tr></tbody></table>
+| 2.0 | 03.002.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em embalagem com capacidade igual ou superior a 5.000 ml; exceto as classificadas no CEST 03.024.00 e 03.025.00 |
+| --- | --- | --- | --- |
+| 6.0 | 03.006.00 | 2201.10.00 | Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas; exceto as classificadas no CEST 03.024.00 e 03.025.00 |
 
 ";
 
@@ -39,7 +41,9 @@ II - os itens 2 e 6 do grupo de "Bebidas não Alcoólicas constantes dos Anexos 
 
 "
 
-<table><tbody><tr><td> <p>2</p> </td> <td> <p>03.002.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral, gasosa ou não, ou potável, naturais, em embalagem com capacidade igual ou superior a 5.000 ml; exceto as classificadas no CEST 03.024.00 e 03.025.00</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>03.006.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas; exceto as classificadas no CEST 03.024.00 e 03.025.00</p> </td> </tr></tbody></table>
+| 2 | 03.002.00 | 2201.10.00 | Água mineral, gasosa ou não, ou potável, naturais, em embalagem com capacidade igual ou superior a 5.000 ml; exceto as classificadas no CEST 03.024.00 e 03.025.00 |
+| --- | --- | --- | --- |
+| 6 | 03.006.00 | 2201.10.00 | Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas; exceto as classificadas no CEST 03.024.00 e 03.025.00 |
 
 ".
 
@@ -49,7 +53,9 @@ I - os itens 24.0 e 25.0 ao Anexo IV:
 
 "
 
-<table><tbody><tr><td> <p>24.0</p> </td> <td> <p>03.024.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros</p> </td> </tr><tr><td> <p>25.0</p> </td> <td> <p>03.025.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros</p> </td> </tr></tbody></table>
+| 24.0 | 03.024.00 | 2201.10.00 | Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros |
+| --- | --- | --- | --- |
+| 25.0 | 03.025.00 | 2201.10.00 | Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros |
 
 ";
 
@@ -57,7 +63,9 @@ II - os itens 26 e 27 ao grupo de "Bebidas não Alcoólicas constantes dos Anexo
 
 "
 
-<table><tbody><tr><td> <p>26</p> </td> <td> <p>03.024.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>03.025.00</p> </td> <td> <p>2201.10.00</p> </td> <td> <p>Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros</p> </td> </tr></tbody></table>
+| 26 | 03.024.00 | 2201.10.00 | Água mineral em embalagens retornáveis com capacidade igual ou superior a 10 (dez) e inferior a 20 (vinte) litros |
+| --- | --- | --- | --- |
+| 27 | 03.025.00 | 2201.10.00 | Água mineral em embalagens retornáveis com capacidade igual ou superior a 20 (vinte) litros |
 
 ".
 

@@ -33,8 +33,15 @@ MARCELO TERRA CAMARGO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>144576</p></td><td><p>11º ChorandoSemParar - Edição Chiquinha Gonzaga</p></td><td><p>Fund de Apoio Inst. ao Des. Científico e Tec.</p></td><td><p>Realizar o 11ª edição do festival de música instrumental em homenagem ao Choro Brasileiro e gêneros afins.</p></td><td><p>210.857,43</p></td></tr><tr><td><p>152084</p></td><td><p>Qual é o pente que te penteia?</p></td><td><p>Promosonhos Comunicação e Eventos</p></td><td><p>Promover a valorização da identidade negra por meio de fotografias que realçam os penteados de origem africana.</p></td><td><p>75.550,00</p></td></tr><tr><td><p>147558</p></td><td><p>CARPE DIEM</p></td><td><p>Josaine Aparecida Melo</p></td><td><p>O projeto contempla 19 apresentações gratuitas na praça, sendo 9 apresentações de música e 10 de teatro de rua.</p></td><td><p>100.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 144576 | 11º ChorandoSemParar - Edição Chiquinha Gonzaga | Fund de Apoio Inst. ao Des. Científico e Tec. | Realizar o 11ª edição do festival de música instrumental em homenagem ao Choro Brasileiro e gêneros afins. | 210.857,43 |
+| 152084 | Qual é o pente que te penteia? | Promosonhos Comunicação e Eventos | Promover a valorização da identidade negra por meio de fotografias que realçam os penteados de origem africana. | 75.550,00 |
+| 147558 | CARPE DIEM | Josaine Aparecida Melo | O projeto contempla 19 apresentações gratuitas na praça, sendo 9 apresentações de música e 10 de teatro de rua. | 100.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>160005</p></td><td><p>Insones</p></td><td><p>Erika Mader Produções Artísticas LTDA</p></td><td><p>Produção do espetáculo teatral de gênero policial.</p></td><td><p>200.000,00</p></td><td><p>224.641,64</p></td></tr><tr><td><p>148504</p></td><td><p>PULSÕES</p></td><td><p>Umbu De-Vez Produções Culturais - ME</p></td><td><p>temporada de 3 meses do espetáculo "Pulsões".</p></td><td><p>1.382.960,00</p></td><td><p>1.741.832,03</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 160005 | Insones | Erika Mader Produções Artísticas LTDA | Produção do espetáculo teatral de gênero policial. | 200.000,00 | 224.641,64 |
+| 148504 | PULSÕES | Umbu De-Vez Produções Culturais - ME | temporada de 3 meses do espetáculo "Pulsões". | 1.382.960,00 | 1.741.832,03 |

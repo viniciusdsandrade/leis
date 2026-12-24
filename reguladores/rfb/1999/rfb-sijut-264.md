@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/264/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/264/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "264"
-sha256_texto: "84d58e3cbfdc2d73a282b60f7ae70ebcb0c2967563fd5d94b620103949ccb3c1"
+sha256_texto: "593ed6b5a403778ab5c77f090b8fcc178619a62051e4b6113b343cb4096a1f86"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 1, de 5 de janeiro de 1999
@@ -27,6 +27,6 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 ----------------------------------------------------------- EMPRESA CLASSES VALOR - R$ VIGÊNCIA ----------------------------------------------------------- Ciamérica Cigarros A 30,30 21 de novem- Americana Ltda bro de 1998 ----------------------------------------------------------- Alfredo Fantini Ind. A 26,26 2 de janei- Com. Ltda ro de 1999 -----------------------------------------------------------
 
-<table>        <tbody>          <tr>            <td>              -----------------------------------------------------------              EMPRESA                 CLASSES   VALOR - R$   VIGÊNCIA              -----------------------------------------------------------              Ciamérica Cigarros         A         30,30     21 de novem-              Americana Ltda                                 bro de 1998              -----------------------------------------------------------              Alfredo Fantini Ind.       A         26,26     2 de janei-              Com. Ltda                                      ro de 1999              -----------------------------------------------------------            </td>          </tr>        </tbody>      </table>
+----------------------------------------------------------- EMPRESA CLASSES VALOR - R$ VIGÊNCIA ----------------------------------------------------------- Ciamérica Cigarros A 30,30 21 de novem- Americana Ltda bro de 1998 ----------------------------------------------------------- Alfredo Fantini Ind. A 26,26 2 de janei- Com. Ltda ro de 1999 -----------------------------------------------------------
 
 EVERARDO MACIEL

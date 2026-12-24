@@ -27,7 +27,12 @@ Considerando:
 
 **Art. 1º** - Tornar público o seu resultado final.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>Nome do Projeto</p></td>      <td rowspan="1" colspan="1"><p>Proponente</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>O Barulho das Pedras</p></td>      <td rowspan="1" colspan="1"><p>Ricardo Cabral Pereira</p></td>      <td rowspan="1" colspan="1"><p>94,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>O Futuro é Ancestral</p></td>      <td rowspan="1" colspan="1"><p>Fabio Motta</p></td>      <td rowspan="1" colspan="1"><p>91,6</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>Impermanência_Impermanence</p></td>      <td rowspan="1" colspan="1"><p>Thembi Rosa Leste</p></td>      <td rowspan="1" colspan="1"><p>91,3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>Afrokosmos</p></td>      <td rowspan="1" colspan="1"><p>A. C. Silva Ltda.</p></td>      <td rowspan="1" colspan="1"><p>90,7</p></td>     </tr>    </tbody>   </table>
+| Nº de Inscrição | Nome do Projeto | Proponente | Nota |
+| --- | --- | --- | --- |
+| 8 | O Barulho das Pedras | Ricardo Cabral Pereira | 94,8 |
+| 9 | O Futuro é Ancestral | Fabio Motta | 91,6 |
+| 44 | Impermanência\_Impermanence | Thembi Rosa Leste | 91,3 |
+| 46 | Afrokosmos | A. C. Silva Ltda. | 90,7 |
 
 **Art. 2º** - Esta Portaria entra em vigor na data da sua publicação.
 

@@ -29,4 +29,6 @@ ANTONIO VLADIMIR MOURA LIMA
 
 ANEXOSELEÇÃO NOVO PAC - MOBILIDADE URBANA SUBEIXO RENOVAÇÃO DE FROTA - PRÓ-TRANSPORTE
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Empresa</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Objeto da Proposta</p></td>      <td rowspan="1" colspan="1"><p>Agente Financeiro</p></td>      <td rowspan="1" colspan="1"><p>Valor do Financiamento (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaquaquecetuba</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>Quatai Transporte de Passageiros SPE S/A</p></td>      <td rowspan="1" colspan="1"><p>31.599.393/0001-25</p></td>      <td rowspan="1" colspan="1"><p>Aquisição de Ônibus para Transporte Público Coletivo Urbano</p></td>      <td rowspan="1" colspan="1"><p>Banco Bradesco S.A</p></td>      <td rowspan="1" colspan="1"><p>R$ 10.358.325,00</p></td>     </tr>    </tbody>   </table>
+| Município | UF | Empresa | CNPJ | Objeto da Proposta | Agente Financeiro | Valor do Financiamento (R$) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Itaquaquecetuba | SP | Quatai Transporte de Passageiros SPE S/A | 31.599.393/0001-25 | Aquisição de Ônibus para Transporte Público Coletivo Urbano | Banco Bradesco S.A | R$ 10.358.325,00 |

@@ -143,7 +143,14 @@ Nota: ficam excetuadas do requisito de curada as cebolas precoces de ciclo curto
 
 Tabela 1. Calibres para cebolas expressos em milímetros.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Calibre</p></td>      <td rowspan="1" colspan="1"><p>Maior diâmetro transversal do bulbo (mm)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mini</p></td>      <td rowspan="1" colspan="1"><p>Menor que 25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Entre 25 e 40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Maior que 40 e menor que 55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Maior ou igual a 55 e menor que 75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Maior ou igual a 75 e menor que 90</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Maior ou igual a 90</p></td>     </tr>    </tbody>   </table>
+| Calibre | Maior diâmetro transversal do bulbo (mm) |
+| --- | --- |
+| Mini | Menor que 25 |
+| 1 | Entre 25 e 40 |
+| 2 | Maior que 40 e menor que 55 |
+| 3 | Maior ou igual a 55 e menor que 75 |
+| 4 | Maior ou igual a 75 e menor que 90 |
+| 5 | Maior ou igual a 90 |
 
 5.1.1.1 - Tolerância de calibre: para todas as categorias permite-se uma tolerância total de dez por cento (10%) em número ou em peso de cebolas que não cumpram com os requisitos de calibre, desde que os bulbos pertençam ao calibre imediatamente inferior ou superior.
 
@@ -157,7 +164,11 @@ Tabela 2 - Limites máximos de tolerância de defeitos por categoria, expressos 
 
 DEFEITOS GRAVES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL GRAVES</p></td>      <td rowspan="1" colspan="1"><p>TOTAL LEVES</p></td>      <td rowspan="1" colspan="1"><p>PODRIDÃO</p></td>      <td rowspan="1" colspan="1"><p>MOFADO</p></td>      <td rowspan="1" colspan="1"><p>MANCHA NEGRA</p></td>      <td rowspan="1" colspan="1"><p>TALO GROSSO</p></td>      <td rowspan="1" colspan="1"><p>BROTADO</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EXTRA</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA I</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATEGORIA II</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>10</p></td>     </tr>    </tbody>   </table>
+| TOTAL GRAVES | TOTAL LEVES | PODRIDÃO | MOFADO | MANCHA NEGRA | TALO GROSSO | BROTADO |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EXTRA | 1 | 1 | 1 | 1 | 1 | 2 | 5 |
+| CATEGORIA I | 1 | 2 | 3 | 3 | 3 | 5 | 10 |
+| CATEGORIA II | 2 | 3 | 5 | 5 | 5 | 10 | 10 |
 
 5.1.2.1 - Será considerado como fora de categoria, o lote de cebolas que apresentar os percentuais de tolerância de defeitos graves isoladamente, ou o total de defeitos graves, ou o total de defeitos leves, que excedam os limites máximos estabelecidos para a Categoria II, da Tabela 2 do presente RTM, devendo ser rebeneficiado e reclassificado para efeito de enquadramento em categoria.
 
@@ -229,7 +240,14 @@ III - odor estranho, impróprio ao produto, e que inviabilize sua utilização p
 
 Tabela 3: Tomada de amostra no lote.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número de embalagens que compõem o lote</p></td>      <td rowspan="1" colspan="1"><p>Número mínimo de embalagens a amostrar</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01 a 10</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11 a 100</p></td>      <td rowspan="1" colspan="1"><p>02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101 a 300</p></td>      <td rowspan="1" colspan="1"><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>301 a 500</p></td>      <td rowspan="1" colspan="1"><p>05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>501 a 10.000</p></td>      <td rowspan="1" colspan="1"><p>1% do lote</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Mais de 10.000</p></td>      <td rowspan="1" colspan="1"><p>raiz quadrada do número de embalagens que compõem o lote</p></td>     </tr>    </tbody>   </table>
+| Número de embalagens que compõem o lote | Número mínimo de embalagens a amostrar |
+| --- | --- |
+| 01 a 10 | 01 |
+| 11 a 100 | 02 |
+| 101 a 300 | 04 |
+| 301 a 500 | 05 |
+| 501 a 10.000 | 1% do lote |
+| Mais de 10.000 | raiz quadrada do número de embalagens que compõem o lote |
 
 10.1.1 - Formação da amostra composta:
 

@@ -25,14 +25,20 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. InstitutoFiladélfia de Londrina – IFL
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>             WebTech  Tecnologia da Informação Ltda. - EPP       </p><p></p>                <p>                    </p><p></p>               </td>    <td>     <p>             08.760.941/0001-35       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número IFL0412011, nome: SIAGN PAF- ECF,  versão: 2.0, código MD-5: F83AAA3D589AAB657CFEF9F821C5131E       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WebTech Tecnologia da Informação Ltda. - EPP | 08.760.941/0001-35 | Laudo de Análise Funcional de PAF-ECF número IFL0412011, nome: SIAGN PAF- ECF, versão: 2.0, código MD-5: F83AAA3D589AAB657CFEF9F821C5131E |
 
 2.Universidade Católica Dom Bosco – UDB
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>      Yuzuri &amp; Neto Ltda ME     </p>     <p>                    </p><p></p>               </td>    <td>     <p>             05.557.971/0001-50       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número UDB0232011, nome: SIGE, versão: 1.0,  código MD-5: b39fb26c3db5562cb449a775ac174510           </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Yuzuri &amp; Neto Ltda ME | 05.557.971/0001-50 | Laudo de Análise Funcional de PAF-ECF número UDB0232011, nome: SIGE, versão: 1.0, código MD-5: b39fb26c3db5562cb449a775ac174510 |
 
 3.Pontifícia Universidade Católica do Rio Grande do Sul – PUCRS
 
-<table><tr><td>     <p>             EMPRESA  DESENVOLVEDORA       </p><p></p>               </td>    <td>     <p>             CNPJ       </p><p></p>               </td>    <td>     <p>             ESPECIFICAÇÕES  DO LAUDO       </p><p></p>               </td>   </tr><tr><td>     <p>      Market Automações Ltda     </p>     <p>             </p><p></p>         </td>    <td>     <p>             03.049.617/0001-90       </p><p></p>               </td>    <td>     <p>             Laudo  de Análise Funcional de PAF-ECF número PRS0742011, nome: Market Frente, versão:  8.00, código MD-5: d0cec4cf54bfae11bba836bc736719c3       </p><p></p>               </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Market Automações Ltda | 03.049.617/0001-90 | Laudo de Análise Funcional de PAF-ECF número PRS0742011, nome: Market Frente, versão: 8.00, código MD-5: d0cec4cf54bfae11bba836bc736719c3 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

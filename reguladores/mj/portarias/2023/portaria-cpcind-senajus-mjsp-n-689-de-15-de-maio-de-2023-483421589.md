@@ -19,6 +19,26 @@ PORTARIA CPCIND/SENAJUS/MJSP Nº 689, DE 15 DE MAIO DE 2023
 
 O COORDENADOR DE POLÍTICA DE CLASSIFICAÇÃO INDICATIVA - SUBSTITUTO, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 502, de 23 de novembro de 2021, resolve classificar:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Novela: Mulheres Apaixonadas - Versão Editada (Mulheres Apaixonadas, Brasil - 2003)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtor(es): Central Globo de Produção</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Diretor(es): Ricardo Waddington</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Distribuidor(es): Globo Comunicação e Participações S/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Pretendida: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gênero: Drama</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação Atribuída: não recomendado para menores de 12 (doze) anos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Contém: Conteúdo Sexual , Drogas Lícitas e Temas Sensíveis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 08017.000880/2023-41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Requerente: Globo Comunicação e Participações S/A</p></td>     </tr>    </tbody>   </table>
+Novela: Mulheres Apaixonadas - Versão Editada (Mulheres Apaixonadas, Brasil - 2003)
+
+Produtor(es): Central Globo de Produção
+
+Diretor(es): Ricardo Waddington
+
+Distribuidor(es): Globo Comunicação e Participações S/A
+
+Classificação Pretendida: não recomendado para menores de 12 (doze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 12 (doze) anos
+
+Recomenda-se sua exibição a partir das 20 (vinte) horas, quando apresentado em TV aberta
+
+Contém: Conteúdo Sexual , Drogas Lícitas e Temas Sensíveis
+
+Processo: 08017.000880/2023-41
+
+Requerente: Globo Comunicação e Participações S/A
 
 ANTÔNIO CARLOS RAMOS DANTAS

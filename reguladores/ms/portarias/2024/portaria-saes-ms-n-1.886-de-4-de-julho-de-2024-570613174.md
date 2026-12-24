@@ -37,7 +37,9 @@ Considerando a manifestação favorável da respectiva Secretaria Estadual de Sa
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 72 14 SP 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 72 14 SP 05
+
+I - responsável técnico: Igor Lepski Calil, cirurgião do aparelho digestivo, CRM 130079 - SP.
 
 **Parágrafo único.** Rafael Antonio Arruda Pécora, cirurgião do aparelho digestivo, CRM 93933 - SP, será excluído da referida equipe de transplante.
 

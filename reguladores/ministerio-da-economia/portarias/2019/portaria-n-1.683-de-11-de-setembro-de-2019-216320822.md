@@ -23,7 +23,16 @@ O SECRETÁRIO ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINIST
 
 Art. 1oFica alterada para dois por cento a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM, pelo prazo de 12 meses, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição</p></td><td><p>Quota</p></td></tr><tr><td><p>2832.10.10</p></td><td><p>De dissódio</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Metabissulfito de sódio, com teor de Na2S2O5 igual ou superior a 98%, em peso</p></td><td><p>24.650 toneladas</p></td></tr><tr><td><p>7507.12.00</p></td><td><p>De ligas de níquel</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Tubos de liga de níquel-cromo-molibdênio, de diâmetro externo igual ou superior a 114,3 mm, mas não superior a 406,4 mm, próprios para revestimento interno de outros tipos de tubos de ferro ou aço.</p><p></p></td><td><p>2.500 toneladas</p></td></tr><tr><td><p>9001.30.00</p></td><td><p>Lentes de contato</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Lentes de contato, de silicone-hidrogel, concebidas para o tratamento de miopia, hipermetropia e astigmatismo</p><p></p></td><td><p>6.500.000 unidades</p></td></tr><tr><td><p>9018.90.92</p></td><td><p>Aparelhos para medida da pressão arterial</p></td><td><p></p></td></tr><tr><td></td><td><p>Ex 001 - Braçadeiras, dos tipos para serem aplicados em braços ou pulsos, próprias para serem utilizadas em aparelhos para medida da pressão arterial</p><p></p></td><td><p>2.500.000 unidades</p></td></tr></table>
+| NCM | Descrição | Quota |
+| --- | --- | --- |
+| 2832.10.10 | De dissódio |  |
+|  | Ex 001 - Metabissulfito de sódio, com teor de Na2S2O5 igual ou superior a 98%, em peso | 24.650 toneladas |
+| 7507.12.00 | De ligas de níquel |  |
+|  | Ex 001 - Tubos de liga de níquel-cromo-molibdênio, de diâmetro externo igual ou superior a 114,3 mm, mas não superior a 406,4 mm, próprios para revestimento interno de outros tipos de tubos de ferro ou aço. | 2.500 toneladas |
+| 9001.30.00 | Lentes de contato |  |
+|  | Ex 001 - Lentes de contato, de silicone-hidrogel, concebidas para o tratamento de miopia, hipermetropia e astigmatismo | 6.500.000 unidades |
+| 9018.90.92 | Aparelhos para medida da pressão arterial |  |
+|  | Ex 001 - Braçadeiras, dos tipos para serem aplicados em braços ou pulsos, próprias para serem utilizadas em aparelhos para medida da pressão arterial | 2.500.000 unidades |
 
 Art. 2oAs alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do Mercosul - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

@@ -41,4 +41,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410690</p></td>      <td rowspan="1" colspan="1"><p>CURITIBA</p></td>      <td rowspan="1" colspan="1"><p>CLÍNICA PARANAENSE DE TUMORES</p></td>      <td rowspan="1" colspan="1"><p>0015598</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>17.15 - SERVICO DE RADIOTERAPIA DE COMPLEXO HOSPITALAR</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR | 410690 | CURITIBA | CLÍNICA PARANAENSE DE TUMORES | 0015598 | MUNICIPAL | 17.15 - SERVICO DE RADIOTERAPIA DE COMPLEXO HOSPITALAR |

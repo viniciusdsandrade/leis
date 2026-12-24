@@ -29,6 +29,10 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rangel Machado Simon</p></td>      <td rowspan="1" colspan="1"><p>9,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Natana Lopes Pereira</p></td>      <td rowspan="1" colspan="1"><p>8,91</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Fabiano Rodrigues Fernandes</p></td>      <td rowspan="1" colspan="1"><p>7,87</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Rangel Machado Simon | 9,62 |
+| 2º | Natana Lopes Pereira | 8,91 |
+| 3º | Fabiano Rodrigues Fernandes | 7,87 |
 
 CARLA CERDOTE DA SILVA

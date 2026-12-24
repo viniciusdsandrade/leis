@@ -29,7 +29,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6.9</p> </td> <td> <p>06.006.09</p> </td> <td> <p>2710.19.2</p> </td> <td> <p>Outros óleos combustíveis, exceto os classificados no CEST 06.006.10 e 06.006.11</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 6.9 | 06.006.09 | 2710.19.2 | Outros óleos combustíveis, exceto os classificados no CEST 06.006.10 e 06.006.11 |
 
 ”;
 
@@ -37,7 +39,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>6.9</p> </td> <td> <p>06.006.09</p> </td> <td> <p>2710.19.2</p> </td> <td> <p>Outros óleos combustíveis, exceto os classificados no CEST 06.006.10 e 06.006.11</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 6.9 | 06.006.09 | 2710.19.2 | Outros óleos combustíveis, exceto os classificados no CEST 06.006.10 e 06.006.11 |
 
 ”.
 

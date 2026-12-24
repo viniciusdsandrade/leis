@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56191/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56191/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56191"
-sha256_texto: "5b613566ef17974ae836f6368976ff289c8151faf8ec78139cd4b6371322dcdd"
+sha256_texto: "a34405da8be311d2b7bcdec2c70e81679951d5d408b8c49a6640a9d68cfb8150"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 231, de 5 de setembro de 2014
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  		<tr>  			<td>  				<p>Empresa:</p>  			</td>  			<td>  				<p>CNPJ  				nº:</p>  			</td>  			<td>  				<p>Processo:</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CREDTAXI  				MEIOS DE PAGAMENTO LTDA</p>  			</td>  			<td>  				<p>08.401.715/0001-68</p>  			</td>  			<td>  				<p>19515.720649/2014-82</p>  			</td>  		</tr>  	</table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| CREDTAXI MEIOS DE PAGAMENTO LTDA | 08.401.715/0001-68 | 19515.720649/2014-82 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 30, de 03 de julho de 2014, publicado no DOU nº 128, de 08 de julho de 2014, pág. 90, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

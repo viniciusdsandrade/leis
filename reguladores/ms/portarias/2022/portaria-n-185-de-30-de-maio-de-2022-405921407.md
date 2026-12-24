@@ -39,7 +39,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 3 51 04 RS 07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Denominação: Hospital de Clínicas de Porto Alegre</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 87.020.517/0001-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2237601</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Endereço: Rua Ramiro Barcelos, nº 2.350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 3 51 04 RS 07
+
+I - Denominação: Hospital de Clínicas de Porto Alegre
+
+II - CNPJ: 87.020.517/0001-20
+
+III - CNES: 2237601
+
+IV - Endereço: Rua Ramiro Barcelos, nº 2.350, Bairro: Santana, Porto Alegre/RS, CEP: 90.035-903.
 
 **Art. 2º** A renovação de autorização concedida por meio desta portaria terá validade de quatro anos.
 

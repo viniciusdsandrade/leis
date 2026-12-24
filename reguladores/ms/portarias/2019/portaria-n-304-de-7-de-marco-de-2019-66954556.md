@@ -37,7 +37,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 12 00 PR 17</p></td></tr><tr><td><p>II - denominação: Hospital de Clínicas da Universidade Federal do Paraná</p></td></tr><tr><td><p>III - CNPJ: 75.095.679/0002-20</p></td></tr><tr><td><p>IV - CNES: 2384299</p></td></tr><tr><td><p>V - endereço: Rua General Carneiro, nº 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.</p></td></tr></table>
+I - Nº do SNT: 2 12 00 PR 17
+
+II - denominação: Hospital de Clínicas da Universidade Federal do Paraná
+
+III - CNPJ: 75.095.679/0002-20
+
+IV - CNES: 2384299
+
+V - endereço: Rua General Carneiro, nº 181, Bairro: Centro, Curitiba/PR, CEP: 80.060-900.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,43 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 12 00 PR 07</p></td></tr><tr><td><p>II - responsável técnico: Paulo Gilberto Cimbalista de Alencar, ortopedista e traumatologista, CRM 7200;</p></td></tr><tr><td><p>III - membro: Ayrton Andrade Martins Neto, ortopedista, CRM 24339;</p></td></tr><tr><td><p>IV - membro: Carlos Henrique Ramos, ortopedista, CRM 13098;</p></td></tr><tr><td><p>V - membro: Celso Junio Aguiar Mendonça, ortopedista, CRM 26471;</p></td></tr><tr><td><p>VI - membro: Cyro Pereira de Camargo Neto, ortopedista, CRM 24895;</p></td></tr><tr><td><p>VII - membro: Edilson Forlin, ortopedista, CRM 9484;</p></td></tr><tr><td><p>VIII- membro: Edmar Stieven Filho, ortopedista, CRM 21449;</p></td></tr><tr><td><p>IX - membro: Jamil Faissal Soni, ortopedista, CRM 15172;</p></td></tr><tr><td><p>X - membro: João Luiz Vieira da Silva, ortopedista, CRM 1340;</p></td></tr><tr><td><p>XI - membro: Luciano Rocha Loures Pacheco, ortopedista, CRM 8480;</p></td></tr><tr><td><p>XII - membro: Luiz Antônio Munhoz da Cunha, ortopedista, CRM 4698;</p></td></tr><tr><td><p>XIII - membro: Marcio Fernando Aparecido de Moura, ortopedista, CRM 13354;</p></td></tr><tr><td><p>XIV - membro: Marcello Zaia Oliveira, ortopedista, CRM 21121;</p></td></tr><tr><td><p>XV - membro: Mauro Batista Albano, ortopedista, CRM 11307;</p></td></tr><tr><td><p>XVI - membro: Munif Ahmad Hatem, ortopedista, CRM27806;</p></td></tr><tr><td><p>XVII - membro: Mario Massatomo Namba, ortopedista, CRM 8382;</p></td></tr><tr><td><p>XVIII - membro: Luiz Antonio Munhoz da cunha, ortopedista, CRM 4698;</p></td></tr><tr><td><p>XIX - membro: Pedro Reggiani Anzuategui, ortopedista, CRM 22734.</p></td></tr></table>
+I - Nº do SNT: 1 12 00 PR 07
+
+II - responsável técnico: Paulo Gilberto Cimbalista de Alencar, ortopedista e traumatologista, CRM 7200;
+
+III - membro: Ayrton Andrade Martins Neto, ortopedista, CRM 24339;
+
+IV - membro: Carlos Henrique Ramos, ortopedista, CRM 13098;
+
+V - membro: Celso Junio Aguiar Mendonça, ortopedista, CRM 26471;
+
+VI - membro: Cyro Pereira de Camargo Neto, ortopedista, CRM 24895;
+
+VII - membro: Edilson Forlin, ortopedista, CRM 9484;
+
+VIII- membro: Edmar Stieven Filho, ortopedista, CRM 21449;
+
+IX - membro: Jamil Faissal Soni, ortopedista, CRM 15172;
+
+X - membro: João Luiz Vieira da Silva, ortopedista, CRM 1340;
+
+XI - membro: Luciano Rocha Loures Pacheco, ortopedista, CRM 8480;
+
+XII - membro: Luiz Antônio Munhoz da Cunha, ortopedista, CRM 4698;
+
+XIII - membro: Marcio Fernando Aparecido de Moura, ortopedista, CRM 13354;
+
+XIV - membro: Marcello Zaia Oliveira, ortopedista, CRM 21121;
+
+XV - membro: Mauro Batista Albano, ortopedista, CRM 11307;
+
+XVI - membro: Munif Ahmad Hatem, ortopedista, CRM27806;
+
+XVII - membro: Mario Massatomo Namba, ortopedista, CRM 8382;
+
+XVIII - membro: Luiz Antonio Munhoz da cunha, ortopedista, CRM 4698;
+
+XIX - membro: Pedro Reggiani Anzuategui, ortopedista, CRM 22734.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7º e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -33,7 +33,13 @@ CONVÊNIO
 
 Ficam os Estados de São Paulo, Paraná, Paraíba e Goiás autorizados a conceder, em substituição aos percentuais de que trata o Convênio ICMS 15/91 , de 25 de abril de 1991, redução da base de cálculo do ICMS de 100% (cem por cento), na exportação dos produtos semi-elaborados a seguir indicados:
 
-<table><tr><td>            <p>     PRODUTO    </p>   </td>   <td>            <p>     CÓDIGO/POSIÇÃO DA NBM/SH    </p>   </td>  </tr><tr><td>            <p>     casulos de bicho-da-seda próprios para dobar    </p>   </td>   <td>            <p>     5001.00    </p>   </td>  </tr><tr><td>            <p>     Desperdícios de seda (incluídos os casulos de bicho da seda impróprios para dobar os desperdícios de fios e os fiapos)    </p>   </td>   <td>            <p>     5003    </p>   </td>  </tr><tr><td>            <p>     não cardados nem penteados    </p>   </td>   <td>            <p>     5003.10.0000    </p>   </td>  </tr><tr><td>            <p>     Outros    </p>   </td>   <td>            <p>     5003.90.0000    </p>   </td>  </tr><tr><td>            <p>     fios de seda (exceto fios de desperdícios de seda) não acondicionados para venda a retalho    </p>   </td>   <td>            <p>     5004.00    </p>   </td>  </tr></table>
+| PRODUTO | CÓDIGO/POSIÇÃO DA NBM/SH |
+| --- | --- |
+| casulos de bicho-da-seda próprios para dobar | 5001.00 |
+| Desperdícios de seda (incluídos os casulos de bicho da seda impróprios para dobar os desperdícios de fios e os fiapos) | 5003 |
+| não cardados nem penteados | 5003.10.0000 |
+| Outros | 5003.90.0000 |
+| fios de seda (exceto fios de desperdícios de seda) não acondicionados para venda a retalho | 5004.00 |
 
 **Cláusula segunda**
 

@@ -27,6 +27,11 @@ Regime de Trabalho: 40 (quarenta) horas semanais.
 
 Nº de Vagas: 01 (uma).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Everton Lampe de Araujo</p></td>      <td rowspan="1" colspan="1"><p>9,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Mariana da Silveira Schmitz</p></td>      <td rowspan="1" colspan="1"><p>8,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Jussyanne Rodrigues Emidio</p></td>      <td rowspan="1" colspan="1"><p>7,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Túlio Fernandes Silveira</p></td>      <td rowspan="1" colspan="1"><p>7,20</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Everton Lampe de Araujo | 9,50 |
+| 2º | Mariana da Silveira Schmitz | 8,50 |
+| 3º | Jussyanne Rodrigues Emidio | 7,51 |
+| 4º | Túlio Fernandes Silveira | 7,20 |
 
 CARLA CERDOTE DA SILVA

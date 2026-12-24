@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art.1º da Portaria nº 3.911, de 11 de fevereiro de 2020, o modelo de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Terminal de Transferência Eletrônica de Débito e Crédito</p></td><td><p>C680</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Terminal de Transferência Eletrônica de Débito e Crédito | C680 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Tributação do Estado do
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>RN</p> </td> <td> <p>10.941.603/0002-22</p> </td> <td> <p>20.236.073-3</p> </td> <td> <p>BRASERV PETROLEO LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO GRANDE DO NORTE</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>22</td><td>RN</td><td>10.941.603/0002-22</td><td>20.236.073-3</td><td>BRASERV PETROLEO LTDA</td></tr>
+</table>
 
 ”.
 

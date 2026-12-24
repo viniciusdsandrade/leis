@@ -29,6 +29,11 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Rosânia Maria Silvano Bittencourt</p></td>      <td rowspan="1" colspan="1"><p>8,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Tainah de Castro Abreu</p></td>      <td rowspan="1" colspan="1"><p>7,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Paula Moreira de Souza Dias</p></td>      <td rowspan="1" colspan="1"><p>7,29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Bruno Dalton Felisbino</p></td>      <td rowspan="1" colspan="1"><p>7,06</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Rosânia Maria Silvano Bittencourt | 8,10 |
+| 2º | Tainah de Castro Abreu | 7,59 |
+| 3º | Paula Moreira de Souza Dias | 7,29 |
+| 4º | Bruno Dalton Felisbino | 7,06 |
 
 CARLA CERDOTE DA SILVA

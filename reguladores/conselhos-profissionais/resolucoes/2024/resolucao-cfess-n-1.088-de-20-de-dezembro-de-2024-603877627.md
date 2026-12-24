@@ -37,55 +37,246 @@ Considerando, por fim, a aprovação desta Resolução ad referendum do Conselho
 
 Proposta Orçamentária - Exercício 2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CFESS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 22.043.765,82</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 22.228,601,46</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 94.279,58</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 1.005.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dotação Adicional por Fonte - Superávit Financeiro:R$ 1.277.000,00</p></td>      <td rowspan="1" colspan="1"><p>Reserva de Contingência: R$181.443,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 23.415.045,40</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 23.415.045,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CFESS</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 22.043.765,82</td><td>Despesas Correntes: R$ 22.228,601,46</td></tr>
+<tr><td>Receitas de Capital: R$ 94.279,58</td><td>Despesas de Capital: R$ 1.005.000,00</td></tr>
+<tr><td>Dotação Adicional por Fonte - Superávit Financeiro:R$ 1.277.000,00</td><td>Reserva de Contingência: R$181.443,94</td></tr>
+<tr><td>Total Geral: R$ 23.415.045,40</td><td>Total Geral: R$ 23.415.045,40</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 1ª Região - PA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 3.622.371,40</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 3.657.371,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 1.880.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 1.845.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 5.502.371,40</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 5.502.371,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 1ª Região - PA</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 3.622.371,40</td><td>Despesas Correntes: R$ 3.657.371,40</td></tr>
+<tr><td>Receitas de Capital: R$ 1.880.000,00</td><td>Despesas de Capital: R$ 1.845.000,00</td></tr>
+<tr><td>Total Geral: R$ 5.502.371,40</td><td>Total Geral: R$ 5.502.371,40</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 2ª Região - MA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 3.442.672,04</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 3.443.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital: R$ 48.327,96</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 48.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.491.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.491.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 2ª Região - MA</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 3.442.672,04</td><td>Despesas Correntes: R$ 3.443.000,00</td></tr>
+<tr><td>Receita de Capital: R$ 48.327,96</td><td>Despesas de Capital: R$ 48.000,00</td></tr>
+<tr><td>Total Geral: R$ 3.491.000,00</td><td>Total Geral: R$ 3.491.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 3ª Região - CE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 2.635.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 2.553.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 82.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 2.635.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 2.635.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 3ª Região - CE</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 2.635.000,00</td><td>Despesas Correntes: R$ 2.553.000,00</td></tr>
+<tr><td></td><td>Despesas de Capital: R$ 82.000,00</td></tr>
+<tr><td>Total Geral: R$ 2.635.000,00</td><td>Total Geral: R$ 2.635.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 4ª Região - PE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 3.149.805,28</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 3.139.805,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.149.805,28</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.149.805,28</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 4ª Região - PE</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 3.149.805,28</td><td>Despesas Correntes: R$ 3.139.805,28</td></tr>
+<tr><td></td><td>Despesas de Capital: R$ 10.000,00</td></tr>
+<tr><td>Total Geral: R$ 3.149.805,28</td><td>Total Geral: R$ 3.149.805,28</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 5ª Região - BA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 4.318.498,79</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$: 4.318.498,79</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital: R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 4.368.498,79</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$: 4.368.498,79</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 5ª Região - BA</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 4.318.498,79</td><td>Despesas Correntes: R$: 4.318.498,79</td></tr>
+<tr><td>Receita de Capital: R$ 50.000,00</td><td>Despesas de Capital: R$ 50.000,00</td></tr>
+<tr><td>Total Geral: R$ 4.368.498,79</td><td>Total Geral: R$: 4.368.498,79</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 6ª Região - MG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 10.153.843,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 10.153.843,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 1.100.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 1.100.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 11.253.843,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 11.253.843,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 6ª Região - MG</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 10.153.843,00</td><td>Despesas Correntes: R$ 10.153.843,00</td></tr>
+<tr><td>Receitas de Capital: R$ 1.100.000,00</td><td>Despesas de Capital: R$ 1.100.000,00</td></tr>
+<tr><td>Total Geral: R$ 11.253.843,00</td><td>Total Geral: R$ 11.253.843,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 7ª Região - RJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 7.783.646,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 8.891.960,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 1.324.464,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 216.150,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 9.108.110,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 9.108.110,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 7ª Região - RJ</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 7.783.646,00</td><td>Despesas Correntes: R$ 8.891.960,00</td></tr>
+<tr><td>Receitas de Capital: R$ 1.324.464,00</td><td>Despesas de Capital: R$ 216.150,00</td></tr>
+<tr><td>Total Geral: R$ 9.108.110,00</td><td>Total Geral: R$ 9.108.110,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 8ª Região - DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.840.985,93</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.840.985,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 515.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$.2.355.985,93</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 2.355.985,93</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 8ª Região - DF</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.840.985,93</td><td>Despesas Correntes: R$ 1.840.985,93</td></tr>
+<tr><td>Receitas de Capital: R$ 515.000,00</td><td>Despesas de Capital: R$ 515.000,00</td></tr>
+<tr><td>Total Geral: R$.2.355.985,93</td><td>Total Geral: R$ 2.355.985,93</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 9ª Região - SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 13.444.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 13.900.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital: R$ 456.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 13.900.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 13.900.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 9ª Região - SP</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 13.444.000,00</td><td>Despesas Correntes: R$ 13.900.000,00</td></tr>
+<tr><td>Receita de Capital: R$ 456.000,00</td><td>Despesas de Capital:</td></tr>
+<tr><td>Total Geral: R$ 13.900.000,00</td><td>Total Geral: R$ 13.900.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 10ª Região - RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 3.812.055,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 3.812.055,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital R$ 200.0,00,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 4.012.055,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 4.012.055,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 10ª Região - RS</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 3.812.055,00</td><td>Despesas Correntes: R$ 3.812.055,00</td></tr>
+<tr><td>Receitas de Capital R$ 200.0,00,00</td><td>Despesas de Capital: R$ 200.000,00</td></tr>
+<tr><td>Total Geral: R$ 4.012.055,00</td><td>Total Geral: R$ 4.012.055,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 11ª Região - PR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 4.240.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 4.240.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 515.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 515.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 4.755.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 4.755.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 11ª Região - PR</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 4.240.000,00</td><td>Despesas Correntes: R$ 4.240.000,00</td></tr>
+<tr><td>Receitas de Capital: R$ 515.000,00</td><td>Despesas de Capital: R$ 515.000,00</td></tr>
+<tr><td>Total Geral: R$ 4.755.000,00</td><td>Total Geral: R$ 4.755.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 12ª Região -SC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 3.792.140,14</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 3.792.140,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 55.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 55.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.847.140,14</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.847.140,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 13ª Região - PB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.906.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.790.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 818.600,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 935.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 2.725.100,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 2.725.100,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 12ª Região -SC</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 3.792.140,14</td><td>Despesas Correntes: R$ 3.792.140,14</td></tr>
+<tr><td>Receitas de Capital: R$ 55.000,00</td><td>Despesas de Capital: R$ 55.000,00</td></tr>
+<tr><td>Total Geral: R$ 3.847.140,14</td><td>Total Geral: R$ 3.847.140,14</td></tr>
+<tr><td colspan="2">CRESS 13ª Região - PB</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.906.500,00</td><td>Despesas Correntes: R$ 1.790.100,00</td></tr>
+<tr><td>Receitas de Capital: R$ 818.600,00</td><td>Despesas de Capital: R$ 935.000,00</td></tr>
+<tr><td>Total Geral: R$ 2.725.100,00</td><td>Total Geral: R$ 2.725.100,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 14ª Região - RN</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.595.041,04</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.591.657,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 15.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 18.384,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.610.041,04</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.610.041,04</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 14ª Região - RN</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.595.041,04</td><td>Despesas Correntes: R$ 1.591.657,04</td></tr>
+<tr><td>Receitas de Capital: R$ 15.000,00</td><td>Despesas de Capital: R$ 18.384,00</td></tr>
+<tr><td>Total Geral: R$ 1.610.041,04</td><td>Total Geral: R$ 1.610.041,04</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 15ª Região - AM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 2.855.322,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 2.855.322,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.355.322,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.355.322,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 15ª Região - AM</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 2.855.322,00</td><td>Despesas Correntes: R$ 2.855.322,00</td></tr>
+<tr><td>Receitas de Capital: R$ 500.000,00</td><td>Despesas de Capital: R$ 500.000,00</td></tr>
+<tr><td>Total Geral: R$ 3.355.322,00</td><td>Total Geral: R$ 3.355.322,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 16ª Região - AL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.672.500,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.682.719,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital: R$ 94.219,37</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 84.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.766.719,37</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.766.719,37</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 17ª Região - ES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 2.992.041,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 2.902.028,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital: R$ 525.987,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 616.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.518.028,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.518.028,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 16ª Região - AL</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.672.500,00</td><td>Despesas Correntes: R$ 1.682.719,37</td></tr>
+<tr><td>Receita de Capital: R$ 94.219,37</td><td>Despesas de Capital: R$ 84.000,00</td></tr>
+<tr><td>Total Geral: R$ 1.766.719,37</td><td>Total Geral: R$ 1.766.719,37</td></tr>
+<tr><td colspan="2">CRESS 17ª Região - ES</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 2.992.041,00</td><td>Despesas Correntes: R$ 2.902.028,00</td></tr>
+<tr><td>Receita de Capital: R$ 525.987,00</td><td>Despesas de Capital: R$ 616.000,00</td></tr>
+<tr><td>Total Geral: R$ 3.518.028,00</td><td>Total Geral: R$ 3.518.028,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 18ª Região - SE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.240.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.057.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital R$</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 183.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.240.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.240.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 18ª Região - SE</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.240.000,00</td><td>Despesas Correntes: R$ 1.057.000,00</td></tr>
+<tr><td>Receitas de Capital R$</td><td>Despesas de Capital: R$ 183.000,00</td></tr>
+<tr><td>Total Geral: R$ 1.240.000,00</td><td>Total Geral: R$ 1.240.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 19ª Região - GO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 3.091.408,75</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 3.091.408,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital R$ 388.700,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 388.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.480.108,75</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 3.480.108,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 20ª Região - MT</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 2.046.006,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 2.452.349,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 500.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 93.656,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 2.546.006,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 2.546.006,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 19ª Região - GO</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 3.091.408,75</td><td>Despesas Correntes: R$ 3.091.408,75</td></tr>
+<tr><td>Receitas de Capital R$ 388.700,00</td><td>Despesas de Capital: R$ 388.700,00</td></tr>
+<tr><td>Total Geral: R$ 3.480.108,75</td><td>Total Geral: R$ 3.480.108,75</td></tr>
+<tr><td colspan="2">CRESS 20ª Região - MT</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 2.046.006,00</td><td>Despesas Correntes: R$ 2.452.349,93</td></tr>
+<tr><td>Receitas de Capital: R$ 500.000,00</td><td>Despesas de Capital: R$ 93.656,07</td></tr>
+<tr><td>Total Geral: R$ 2.546.006,00</td><td>Total Geral: R$ 2.546.006,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 21ª Região - MS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.839.231,41</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.818.731,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 20.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.839.231,41</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.839.231,41</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 21ª Região - MS</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.839.231,41</td><td>Despesas Correntes: R$ 1.818.731,41</td></tr>
+<tr><td>Receitas de Capital: R$</td><td>Despesas de Capital: R$ 20.500,00</td></tr>
+<tr><td>Total Geral: R$ 1.839.231,41</td><td>Total Geral: R$ 1.839.231,41</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 22ª Região - PI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.304.0000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.304.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 676.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 676.0000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.980.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.980.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 22ª Região - PI</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.304.0000,00</td><td>Despesas Correntes: R$ 1.304.000,00</td></tr>
+<tr><td>Receitas de Capital: R$ 676.000,00</td><td>Despesas de Capital: R$ 676.0000,00</td></tr>
+<tr><td>Total Geral: R$ 1.980.000,00</td><td>Total Geral: R$ 1.980.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 23ª Região - RO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 928.518,10</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 928.518,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital: R$ 795.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 795.00,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.723.518,40</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.723.518,10</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 23ª Região - RO</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 928.518,10</td><td>Despesas Correntes: R$ 928.518,10</td></tr>
+<tr><td>Receitas de Capital: R$ 795.000,00</td><td>Despesas de Capital: R$ 795.00,00</td></tr>
+<tr><td>Total Geral: R$ 1.723.518,40</td><td>Total Geral: R$ 1.723.518,10</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 24ª Região - AP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 557.518,80</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 552.518,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 557.518,80</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 557.518,80</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 24ª Região - AP</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 557.518,80</td><td>Despesas Correntes: R$ 552.518,80</td></tr>
+<tr><td>Total Geral: R$ 557.518,80</td><td>Despesas de Capital: R$ 5.000,00</td></tr>
+<tr><td></td><td>Total Geral: R$ 557.518,80</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 25ª Região - TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 1.412.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 1.403.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.412.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 9.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 1.412.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 25ª Região - TO</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 1.412.000,00</td><td>Despesas Correntes: R$ 1.403.000,00</td></tr>
+<tr><td>Total Geral: R$ 1.412.000,00</td><td>Despesas de Capital: R$ 9.000,00</td></tr>
+<tr><td></td><td>Total Geral: R$ 1.412.000,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 26ª Região - AC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 683.700,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 683.700,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita de Capital: R$ 10.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 693.700,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 693.700,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 26ª Região - AC</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 683.700,00</td><td>Despesas Correntes: R$ 683.700,00</td></tr>
+<tr><td>Receita de Capital: R$ 10.000,00</td><td>Despesas de Capital: R$ 10.000,00</td></tr>
+<tr><td>Total Geral: R$ 693.700,00</td><td>Total Geral: R$ 693.700,00</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>CRESS 27ª Região - RR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RECEITA</p></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes: R$ 420.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes: R$ 410.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital: R$ 10.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 420.000,00</p></td>      <td rowspan="1" colspan="1"><p>Total Geral: R$ 420.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">CRESS 27ª Região - RR</td></tr>
+<tr><td>RECEITA</td><td>DESPESA</td></tr>
+<tr><td>Receitas Correntes: R$ 420.000,00</td><td>Despesas Correntes: R$ 410.000,00</td></tr>
+<tr><td></td><td>Despesas de Capital: R$ 10.000,00</td></tr>
+<tr><td>Total Geral: R$ 420.000,00</td><td>Total Geral: R$ 420.000,00</td></tr>
+</table>
 
 **Art. 2º** Esta resolução entra em vigor na data de sua publicação.
 

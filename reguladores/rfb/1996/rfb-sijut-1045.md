@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1045/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1045/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1045"
-sha256_texto: "dd4c28a3566960e1adf3afca99c00c3f613bf8f6f87b04d34f9f20bfe1e0ffa7"
+sha256_texto: "2fa5353981aa8093aeffa17d27b8d1370b0b55cfeb1458b392dc413f91448a64"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 16, de 29 de maio de 1996
@@ -27,6 +27,6 @@ que os produtos relacionados abaixo, para efeito de cálculo e pagamento do impo
 
 Empresa Classe Valor Vigência A R$ 33,94 B R$ 38,38 C R$ 43,23 Souza Cruz S.A. D R$ 48,48 6 de abril de 1995 E R$ 54,54 F R$ 62,62 G R$ 70,70 A R$ 33,94 B R$ 38,38 C R$ 43,63 Philip Morris Marketing S.A. D R$ 48,88 5 de abril de 1995 E R$ 54,94 F R$ 64,64 G R$ 72,72 SUDAN Indústira e Comércio de Cigarros Ltda A R$ 30,30 13 de abril de 1995 CIBRASA Indústria e Comércio de Tabacos SA A R$ 30,30 15 de abril de 1995 Produto Estrangeiro Especial R$ 87,26 1º de abril de 1995 EVERARDO
 
-<table>        <tbody>          <tr>            <td>               CGC              MARCA COMERCIAL   CÓD. DA TIPI   CAP.   LT  73.851.958/0002-40  Nazdorovia      2208.90.0201   150 ml  A  53.412.912/0001-37  Oncinha         2208.90.0305   970 ml  G  88.999.230/0001-57  Martelo         2208.90.0302 1.000 ml  G  73.851.958/0002-40  Nazdorovia      2208.90.0201   500 ml  I  88.649.488/0001-23  Walessa         2208.90.0201   600 ml  I  62.261.391/0008-21  Smirnoff Citrus 2208.90.0201   500 ml  K  73.851.958/0002-40  Nazdorovia      2208.90.0201   980 ml  L  62.261.391/0008-21  Smirnoff Citrus 2208.90.0201 1.000 ml  N  62.261.391/0008-21  Gold Cup Rich &amp;                      Dark            2208.30.0400 1.000 ml  Q              </td>          </tr>        </tbody>      </table>
+CGC MARCA COMERCIAL CÓD. DA TIPI CAP. LT 73.851.958/0002-40 Nazdorovia 2208.90.0201 150 ml A 53.412.912/0001-37 Oncinha 2208.90.0305 970 ml G 88.999.230/0001-57 Martelo 2208.90.0302 1.000 ml G 73.851.958/0002-40 Nazdorovia 2208.90.0201 500 ml I 88.649.488/0001-23 Walessa 2208.90.0201 600 ml I 62.261.391/0008-21 Smirnoff Citrus 2208.90.0201 500 ml K 73.851.958/0002-40 Nazdorovia 2208.90.0201 980 ml L 62.261.391/0008-21 Smirnoff Citrus 2208.90.0201 1.000 ml N 62.261.391/0008-21 Gold Cup Rich &amp; Dark 2208.30.0400 1.000 ml Q
 
 EVERARDO MACIEL

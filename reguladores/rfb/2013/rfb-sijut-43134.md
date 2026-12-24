@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43134/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43134/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43134"
-sha256_texto: "48030a57b18bea92170141eb5f2f0f8a7818d71e129007b95111f601ada408c2"
+sha256_texto: "f984b6641e436d7adc2c2da7405e9c61ebb1bfd267967defc19167ce9bbba944"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/SJR nº 38, de 18 de junho de 2013
@@ -25,7 +25,9 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM SÃO JOSÉ DO RIO PRETO/SP, tendo em
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000; a pessoa jurídica relacionada no quadro abaixo, com efeito a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>59.929.570/0001-03 </p>    </td>    <td>    <p>INDUSMAR - INDUSTRIA E COMERCIO DE MOVEIS LTDA -    EPP </p>    </td>    <td>    <p>10850.720588/2013-97 </p>    </td>    <td>    <p>01/07/13 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 59.929.570/0001-03 | INDUSMAR - INDUSTRIA E COMERCIO DE MOVEIS LTDA - EPP | 10850.720588/2013-97 | 01/07/13 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

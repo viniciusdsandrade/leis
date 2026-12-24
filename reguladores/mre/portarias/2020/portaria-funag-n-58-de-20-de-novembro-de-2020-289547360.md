@@ -69,60 +69,128 @@ ROBERTO GOIDANICH
 
 (QUADRO DE PONTOS)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ÍNDICE DE ATINGIMENTO DAS METAS DE DESEMPENHO INSTITUCIONAL</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO A SER ATRIBUÍDA AOS SERVIDORES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A partir de 76%</p></td>      <td rowspan="1" colspan="1"><p>80 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 51% a 75%</p></td>      <td rowspan="1" colspan="1"><p>60 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De 26% a 50%</p></td>      <td rowspan="1" colspan="1"><p>40 pontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até 25%</p></td>      <td rowspan="1" colspan="1"><p>20 pontos</p></td>     </tr>    </tbody>   </table>
+| ÍNDICE DE ATINGIMENTO DAS METAS DE DESEMPENHO INSTITUCIONAL | PONTUAÇÃO A SER ATRIBUÍDA AOS SERVIDORES |
+| --- | --- |
+| A partir de 76% | 80 pontos |
+| De 51% a 75% | 60 pontos |
+| De 26% a 50% | 40 pontos |
+| Até 25% | 20 pontos |
 
 ## ANEXO II
 
 (FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - GDPGPE/GDACE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG</p><p>COORDENAÇÃO-GERAL DE ADMINISTRAÇÃO, ORÇAMENTO E FINANÇAS - CGAOF</p><p>COORDENAÇÃO DE ADMINISTRAÇÃO E FINANÇAS - CAFI</p><p>DIVISÃO DE RECURSOS HUMANOS - DRH</p><p></p><p>FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - GDPGPE/GDACE</p></td>     </tr>    </tbody>   </table>
+FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG
+
+COORDENAÇÃO-GERAL DE ADMINISTRAÇÃO, ORÇAMENTO E FINANÇAS - CGAOF
+
+COORDENAÇÃO DE ADMINISTRAÇÃO E FINANÇAS - CAFI
+
+DIVISÃO DE RECURSOS HUMANOS - DRH
+
+FORMULÁRIO DE AVALIAÇÃO DE DESEMPENHO INDIVIDUAL - GDPGPE/GDACE
 
 1- PERÍODO DE AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INÍCIO:</p></td>      <td rowspan="1" colspan="1"><p>TÉRMINO:</p></td>     </tr>    </tbody>   </table>
+| INÍCIO: | TÉRMINO: |
+| --- | --- |
 
 2 - IDENTIFICAÇÃO DO SERVIDOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="2"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL:</p></td>      <td rowspan="1" colspan="2"><p>CARGO EM COMISSÃO:</p></td>      <td rowspan="1" colspan="1"><p>LOTAÇÃO:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">NOME:</td></tr>
+<tr><td colspan="2">CARGO EFETIVO:</td><td colspan="2">MATRÍCULA SIAPE:</td></tr>
+<tr><td>NÍVEL:</td><td colspan="2">CARGO EM COMISSÃO:</td><td>LOTAÇÃO:</td></tr>
+</table>
 
 3 - IDENTIFICAÇÃO DO AVALIADOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="1"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO EM COMISSÃO:</p></td>      <td rowspan="1" colspan="2"><p>LOTAÇÃO:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">NOME:</td></tr>
+<tr><td colspan="2">CARGO EFETIVO:</td><td>MATRÍCULA SIAPE:</td></tr>
+<tr><td>CARGO EM COMISSÃO:</td><td colspan="2">LOTAÇÃO:</td></tr>
+</table>
 
 4 - INDICADORES DE AVALIAÇÃO
 
 (Deverão ser atribuídas as seguintes pontuações; 1-Insatisfatório 2-Razoável, 3-Satisfatório e 4-Plenamente Satisfatório)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Descrição</p></td>      <td rowspan="1" colspan="2"><p>Servidor</p></td>      <td rowspan="1" colspan="2"><p>Chefia Imediata</p></td>      <td rowspan="1" colspan="2"><p>Equipe de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>      <td rowspan="1" colspan="1"><p>Peso</p></td>      <td rowspan="1" colspan="1"><p>Pontuação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>- Qualidade e Produtividade: capacidade de produzir com aperfeiçoamento as atividades em menor espaço de tempo.</p></td>      <td rowspan="1" colspan="1"><p>0,15</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,60</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>0,25</p></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>- Iniciativa e Autodesenvolvimento: capacidade de buscar novos conhecimentos ou atualizações sobre sua área de atuação, propondo a melhoria de processos e procedimentos sob sua responsabilidade.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>- Conhecimento de Métodos, Técnicas e Cumprimento de Normas e Procedimentos: Capacidade de implementar as suas atividades de acordo com os trâmites burocráticos e legais exigidos para cada procedimento.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>- Comprometimento com os resultados do trabalho: Capacidade de cumprir as atividades e metas que lhes são atribuídas, nos prazos estipulados pelas chefias.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>- Trabalho em equipe e Relacionamento Interpessoal: capacidade de interagir com as pessoas, inclusive diante de situações conflitantes, com prática de convívio cordial com os demais servidores e o público alvo desta Fundação.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Reservado à DRH</p></td>      <td rowspan="1" colspan="1"><p>Subtotal (por Grupo)</p></td>      <td rowspan="1" colspan="2"><p>20x0,15 = 3</p></td>      <td rowspan="1" colspan="2"><p>20x0,60= 12</p></td>      <td rowspan="1" colspan="2"><p>20x0,25=5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Total Geral</p></td>      <td rowspan="1" colspan="6"><p>20</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Descrição</td><td colspan="2">Servidor</td><td colspan="2">Chefia Imediata</td><td colspan="2">Equipe de Trabalho</td></tr>
+<tr><td colspan="2"></td><td>Peso</td><td>Pontuação</td><td>Peso</td><td>Pontuação</td><td>Peso</td><td>Pontuação</td></tr>
+<tr><td colspan="2">- Qualidade e Produtividade: capacidade de produzir com aperfeiçoamento as atividades em menor espaço de tempo.</td><td>0,15</td><td>4</td><td>0,60</td><td>4</td><td>0,25</td><td>4</td></tr>
+<tr><td colspan="2">- Iniciativa e Autodesenvolvimento: capacidade de buscar novos conhecimentos ou atualizações sobre sua área de atuação, propondo a melhoria de processos e procedimentos sob sua responsabilidade.</td><td></td><td>4</td><td></td><td>4</td><td></td><td>4</td></tr>
+<tr><td colspan="2">- Conhecimento de Métodos, Técnicas e Cumprimento de Normas e Procedimentos: Capacidade de implementar as suas atividades de acordo com os trâmites burocráticos e legais exigidos para cada procedimento.</td><td></td><td>4</td><td></td><td>4</td><td></td><td>4</td></tr>
+<tr><td colspan="2">- Comprometimento com os resultados do trabalho: Capacidade de cumprir as atividades e metas que lhes são atribuídas, nos prazos estipulados pelas chefias.</td><td></td><td>4</td><td></td><td>4</td><td></td><td>4</td></tr>
+<tr><td colspan="2">- Trabalho em equipe e Relacionamento Interpessoal: capacidade de interagir com as pessoas, inclusive diante de situações conflitantes, com prática de convívio cordial com os demais servidores e o público alvo desta Fundação.</td><td></td><td>4</td><td></td><td>4</td><td></td><td>4</td></tr>
+<tr><td>Reservado à DRH</td><td>Subtotal (por Grupo)</td><td colspan="2">20x0,15 = 3</td><td colspan="2">20x0,60= 12</td><td colspan="2">20x0,25=5</td></tr>
+<tr><td></td><td>Total Geral</td><td colspan="6">20</td></tr>
+</table>
 
 5 - ANUÊNCIA DO AVALIADO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( ) Concordo com a avaliação acima.</p><p>( ) Não concordo com a avaliação acima e estou ciente de que disponho de 5 (cinco) dias úteis para interpor recurso.</p></td>      <td rowspan="1" colspan="2"><p>DATA:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>ASSINATURA:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>( ) Concordo com a avaliação acima.<br>( ) Não concordo com a avaliação acima e estou ciente de que disponho de 5 (cinco) dias úteis para interpor recurso.</td><td colspan="2">DATA:</td></tr>
+<tr><td colspan="3">ASSINATURA:</td></tr>
+</table>
 
 6 - AVALIADOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSINATURA:</p></td>      <td rowspan="1" colspan="1"><p>DATA:</p></td>     </tr>    </tbody>   </table>
+| ASSINATURA: | DATA: |
+| --- | --- |
 
 7 - EFEITO FINANCEIRO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PERÍODO:</p></td>     </tr>    </tbody>   </table>
+PERÍODO:
 
 ## ANEXO III
 
 (FORMULÁRIO DE AVALIAÇÃO - EQUIPES DE TRABALHO - GDPGPE/GDACE)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG</p><p>COORDENAÇÃO-GERAL DE ADMINISTRAÇÃO, ORÇAMENTO E FINANÇAS - CGAOF</p><p>COORDENAÇÃO DE ADMINISTRAÇÃO E FINANÇAS - CAFI</p><p>DIVISÃO DE RECURSOS HUMANOS - DRH</p><p></p><p>FORMULÁRIO DE AVALIAÇÃO - EQUIPES DE TRABALHO - GDPGPE/GDACE</p></td>     </tr>    </tbody>   </table>
+FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG
+
+COORDENAÇÃO-GERAL DE ADMINISTRAÇÃO, ORÇAMENTO E FINANÇAS - CGAOF
+
+COORDENAÇÃO DE ADMINISTRAÇÃO E FINANÇAS - CAFI
+
+DIVISÃO DE RECURSOS HUMANOS - DRH
+
+FORMULÁRIO DE AVALIAÇÃO - EQUIPES DE TRABALHO - GDPGPE/GDACE
 
 1- PERÍODO DE AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INÍCIO:</p></td>      <td rowspan="1" colspan="1"><p>TÉRMINO:</p></td>     </tr>    </tbody>   </table>
+| INÍCIO: | TÉRMINO: |
+| --- | --- |
 
 2 - IDENTIFICAÇÃO DO SERVIDOR
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="4"><p>NOME:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>CARGO EFETIVO:</p></td>      <td rowspan="1" colspan="2"><p>MATRÍCULA SIAPE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NÍVEL:</p></td>      <td rowspan="1" colspan="2"><p>CARGO EM COMISSÃO:</p></td>      <td rowspan="1" colspan="1"><p>LOTAÇÃO:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="4">NOME:</td></tr>
+<tr><td colspan="2">CARGO EFETIVO:</td><td colspan="2">MATRÍCULA SIAPE:</td></tr>
+<tr><td>NÍVEL:</td><td colspan="2">CARGO EM COMISSÃO:</td><td>LOTAÇÃO:</td></tr>
+</table>
 
 3- INDICADORES DE AVALIAÇÃO
 
 (Deverão ser atribuídas as seguintes pontuações; 1-Insatisfatório 2-Razoável, 3-Satisfatório e 4-Plenamente Satisfatório)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p></p><p>Qualidade e Produtividade</p></td>      <td rowspan="1" colspan="1"><p></p><p>Iniciativa e Auto Desenvolvimento</p></td>      <td rowspan="1" colspan="1"><p>Conhecimento de Métodos, Técnicas e Cumprimento de Normas e Procedimentos</p></td>      <td rowspan="1" colspan="1"><p></p><p>Comprometimento com os resultados do trabalho</p></td>      <td rowspan="1" colspan="1"><p></p><p>Trabalho em equipe e Relacionamento Interpessoal</p></td>      <td rowspan="1" colspan="1"><p>Nome completo e rubrica do avaliador</p></td>      <td rowspan="1" colspan="1"><p></p><p>Pontuação</p><p>Geral</p><p>(a cargo da DRH)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 4</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 5</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 6</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 7</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 8</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 9</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Avaliador 10</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>MÉDIA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Descrição</td><td>Qualidade e Produtividade</td><td>Iniciativa e Auto Desenvolvimento</td><td>Conhecimento de Métodos, Técnicas e Cumprimento de Normas e Procedimentos</td><td>Comprometimento com os resultados do trabalho</td><td>Trabalho em equipe e Relacionamento Interpessoal</td><td>Nome completo e rubrica do avaliador</td><td>Pontuação<br>Geral<br>(a cargo da DRH)</td></tr>
+<tr><td>Avaliador 1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 2</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 3</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 5</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 6</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 7</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 8</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 9</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Avaliador 10</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="6">MÉDIA</td><td></td><td></td></tr>
+</table>

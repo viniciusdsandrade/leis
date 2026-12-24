@@ -29,7 +29,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art. 1º** Fica habilitado o número de leitos da Unidade de Terapia Intensivo - UTI Adulto, Tipo II do hospital a seguir relacionado:
 
-<table><tr></tr><tr><td><p>Proposta SAIPS 17.864</p></td><td><p>Hospital</p></td><td><p>Nº leitos</p></td></tr><tr><td><p>CNES 0003859</p></td><td><p>Hospital Geral Roberto Santos - Bahia Secretaria de Saúde do Estado - Salvador/BA</p></td><td><p></p></td></tr><tr><td><p>Leito: 26.04 Adulto</p></td><td><p></p></td><td><p>10</p></td></tr></table>
+| Proposta SAIPS 17.864 | Hospital | Nº leitos |
+| --- | --- | --- |
+| CNES 0003859 | Hospital Geral Roberto Santos - Bahia Secretaria de Saúde do Estado - Salvador/BA |  |
+| Leito: 26.04 Adulto |  | 10 |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017 - Título X - Do Cuidado Progressivo ao Paciente Critico ou Grave, terão suspensos os efeitos de seu cadastramento.
 
@@ -47,4 +50,7 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>Proposta SAIPS</p></td><td><p>GESTÃO</p></td><td><p>LEITOS UTI ADULTO TIPO III - NOVOS</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>BA</p></td><td><p>SALVADOR</p></td><td><p>HOSPITAL GERAL ROBERTO SANTOS</p></td><td><p>0003859</p></td><td><p>17.864</p></td><td><p>ESTADUAL</p></td><td><p>10</p></td><td><p>1.485.199,60</p></td></tr><tr><td><p>TOTAL IMPACTO FINANCEIRO</p></td><td><p>10</p></td><td><p>R$ 1.485.199,60</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | Proposta SAIPS | GESTÃO | LEITOS UTI ADULTO TIPO III - NOVOS | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | SALVADOR | HOSPITAL GERAL ROBERTO SANTOS | 0003859 | 17.864 | ESTADUAL | 10 | 1.485.199,60 |
+| TOTAL IMPACTO FINANCEIRO | 10 | R$ 1.485.199,60 |  |  |  |  |  |

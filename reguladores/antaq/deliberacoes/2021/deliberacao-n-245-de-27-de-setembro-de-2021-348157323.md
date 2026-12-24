@@ -29,4 +29,11 @@ EDUARDO NERY MACHADO FILHO
 
 CALENDÁRIO DE REUNIÕES ORDINÁRIAS DA DIRETORIA COLEGIADA DA ANTAQ - 2º SEMESTRE/2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NÚMERO</p></td>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>MODALIDADE</p></td>      <td rowspan="1" colspan="1"><p>HORÁRIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>510ª</p></td>      <td rowspan="1" colspan="1"><p>04/10/2021</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>      <td rowspan="1" colspan="1"><p>14h30 (pauta de assuntos internos) 15h (pauta externa)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>511ª</p></td>      <td rowspan="1" colspan="1"><p>18 a 20/10/2021</p></td>      <td rowspan="1" colspan="1"><p>Virtual</p></td>      <td rowspan="1" colspan="1"><p>12h de 18/10/2021 às 12h de 20/10/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>512ª</p></td>      <td rowspan="1" colspan="1"><p>11/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>      <td rowspan="1" colspan="1"><p>15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>513ª</p></td>      <td rowspan="1" colspan="1"><p>22 a 24/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Virtual</p></td>      <td rowspan="1" colspan="1"><p>12h de 22/11/2021 às 12h de 24/11/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>514ª</p></td>      <td rowspan="1" colspan="1"><p>09/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Videoconferência</p></td>      <td rowspan="1" colspan="1"><p>15h</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>515ª</p></td>      <td rowspan="1" colspan="1"><p>20 a 22/12/2021</p></td>      <td rowspan="1" colspan="1"><p>Virtual</p></td>      <td rowspan="1" colspan="1"><p>12h de 20/12/2021 às 12h de 22/12/2021</p></td>     </tr>    </tbody>   </table>
+| NÚMERO | DATA | MODALIDADE | HORÁRIO |
+| --- | --- | --- | --- |
+| 510ª | 04/10/2021 | Videoconferência | 14h30 (pauta de assuntos internos) 15h (pauta externa) |
+| 511ª | 18 a 20/10/2021 | Virtual | 12h de 18/10/2021 às 12h de 20/10/2021 |
+| 512ª | 11/11/2021 | Videoconferência | 15h |
+| 513ª | 22 a 24/11/2021 | Virtual | 12h de 22/11/2021 às 12h de 24/11/2021 |
+| 514ª | 09/12/2021 | Videoconferência | 15h |
+| 515ª | 20 a 22/12/2021 | Virtual | 12h de 20/12/2021 às 12h de 22/12/2021 |

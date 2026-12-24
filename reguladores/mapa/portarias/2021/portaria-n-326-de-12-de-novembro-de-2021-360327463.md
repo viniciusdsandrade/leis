@@ -27,4 +27,18 @@ HELENA PAN RUGERI
 
 ## ANEXO I — MÉDICOS VETERINÁRIOS APROVADOS EM CAPACITAÇÃO EAD PARA HABILITAÇÃO AO PROGRAMA NACIONAL DE SANIDADE EQUÍDEA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CRMV PRIMÁRIO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA PAULA POZZEBON PERES</p></td>      <td rowspan="1" colspan="1"><p>19672</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CAROLINA RIGOTTO MURARI</p></td>      <td rowspan="1" colspan="1"><p>19423</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANIEL OLIVEIRA TEIXEIRA</p></td>      <td rowspan="1" colspan="1"><p>18234</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELIANA BURTET PARMEGGIANI</p></td>      <td rowspan="1" colspan="1"><p>14221</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FELIPE AJALA PILAR</p></td>      <td rowspan="1" colspan="1"><p>18590</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIEL MAGGI</p></td>      <td rowspan="1" colspan="1"><p>19408</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GABRIELLI ALMEIDA</p></td>      <td rowspan="1" colspan="1"><p>18975</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LARISSA ROSA</p></td>      <td rowspan="1" colspan="1"><p>19689</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LUCAS ASTÉRIO TABORDA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>19695</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MARCELO DE SOUZA MAGGI</p></td>      <td rowspan="1" colspan="1"><p>18962</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RENATA DA SILVA MARTINS</p></td>      <td rowspan="1" colspan="1"><p>19790</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TARIKE SCHVERZ</p></td>      <td rowspan="1" colspan="1"><p>19728</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>THAYLA VIEIRA LANGHNZ</p></td>      <td rowspan="1" colspan="1"><p>19625</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>     </tr>    </tbody>   </table>
+| NOME | CRMV PRIMÁRIO | UF |
+| --- | --- | --- |
+| ANA PAULA POZZEBON PERES | 19672 | RS |
+| CAROLINA RIGOTTO MURARI | 19423 | RS |
+| DANIEL OLIVEIRA TEIXEIRA | 18234 | RS |
+| ELIANA BURTET PARMEGGIANI | 14221 | RS |
+| FELIPE AJALA PILAR | 18590 | RS |
+| GABRIEL MAGGI | 19408 | RS |
+| GABRIELLI ALMEIDA | 18975 | RS |
+| LARISSA ROSA | 19689 | RS |
+| LUCAS ASTÉRIO TABORDA DE OLIVEIRA | 19695 | RS |
+| MARCELO DE SOUZA MAGGI | 18962 | RS |
+| RENATA DA SILVA MARTINS | 19790 | RS |
+| TARIKE SCHVERZ | 19728 | RS |
+| THAYLA VIEIRA LANGHNZ | 19625 | RS |

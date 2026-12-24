@@ -35,19 +35,51 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 CEARÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 3 51 06 CE 02</p></td></tr><tr><td><p>II - Denominação: Hospital Geral de Fortaleza</p></td></tr><tr><td><p>III - CNPJ: 07.954.571/0014-29</p></td></tr><tr><td><p>IV - CNES: 2497654</p></td></tr><tr><td><p>V - Endereço: Rua Avila Goulart, n° 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.150-160.</p></td></tr></table>
+I - Nº do SNT: 3 51 06 CE 02
+
+II - Denominação: Hospital Geral de Fortaleza
+
+III - CNPJ: 07.954.571/0014-29
+
+IV - CNES: 2497654
+
+V - Endereço: Rua Avila Goulart, n° 900, Bairro: Papicu, Fortaleza/CE, CEP: 60.150-160.
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 3 51 05 MG 03</p></td></tr><tr><td><p>II - Denominação: Hospital João XXIII</p></td></tr><tr><td><p>III - CNPJ: 19.843.929/0013-44</p></td></tr><tr><td><p>IV - CNES: 0026921</p></td></tr><tr><td><p>V - Endereço: Avenida Prof. Alfredo Balena, n° 400, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.</p></td></tr></table>
+I - Nº do SNT: 3 51 05 MG 03
+
+II - Denominação: Hospital João XXIII
+
+III - CNPJ: 19.843.929/0013-44
+
+IV - CNES: 0026921
+
+V - Endereço: Avenida Prof. Alfredo Balena, n° 400, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 3 51 09 PB 01</p></td></tr><tr><td><p>II - Denominação: Hospital de Emergência e Trauma Senador Humberto Lucena</p></td></tr><tr><td><p>III - CNPJ: 08.778.268/0037-71</p></td></tr><tr><td><p>IV - CNES: 2593262</p></td></tr><tr><td><p>V - Endereço: Avenida Orestes Lisboa, s/n°, Bairro: Pedro Godim, João Pessoa/PB, CEP: 58.031-090.</p></td></tr></table>
+I - Nº do SNT: 3 51 09 PB 01
+
+II - Denominação: Hospital de Emergência e Trauma Senador Humberto Lucena
+
+III - CNPJ: 08.778.268/0037-71
+
+IV - CNES: 2593262
+
+V - Endereço: Avenida Orestes Lisboa, s/n°, Bairro: Pedro Godim, João Pessoa/PB, CEP: 58.031-090.
 
 PIAUÍ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 3 51 12 PI 01</p></td></tr><tr><td><p>II - Denominação: Hospital Getúlio Vargas</p></td></tr><tr><td><p>III - CNPJ: 06.553.564/0104-43</p></td></tr><tr><td><p>IV - CNES: 2726971</p></td></tr><tr><td><p>V - Endereço: Avenida Frei Serafim, n° 2.352, Bairro: Centro, Teresina/PI, CEP: 64.001-020.</p></td></tr></table>
+I - Nº do SNT: 3 51 12 PI 01
+
+II - Denominação: Hospital Getúlio Vargas
+
+III - CNPJ: 06.553.564/0104-43
+
+IV - CNES: 2726971
+
+V - Endereço: Avenida Frei Serafim, n° 2.352, Bairro: Centro, Teresina/PI, CEP: 64.001-020.
 
 **Art. 2º** As renovações de autorização concedidas por meio desta portaria terão validade de quatro anos a contar desta publicação.
 

@@ -29,4 +29,6 @@ ROGÉRIO LUIZ ZERAIK ABDALLA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.435263/2017-13</p></td><td><p>EVILLA DA SILVA BEZERRA</p></td><td><p>1400241</p></td><td><p>RR</p></td><td><p>AMAJARI</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.435263/2017-13 | EVILLA DA SILVA BEZERRA | 1400241 | RR | AMAJARI |

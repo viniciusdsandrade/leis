@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58884/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58884"
-sha256_texto: "e86678f4f8b5bc01dbe9b1af5076ba9860aa4a332cfcff560b250a419c5cb646"
+sha256_texto: "a74a210a0b564eda391aaefb674cfb61e56ff4c8267467d830cd9a5d30363643"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 10036, de 19 de novembro de 2014
@@ -25,7 +25,9 @@ A Delegada da Receita Federal em Cuiabá-MT, no uso da atribuição que lhe conf
 
 **Art. 1º** Fica excluída do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional a pessoa jurídica, a seguir identificada, em virtude de infração ao disposto no art. 3º da Lei Complementar nº 123, de 2006, regulamentado pela Resolução CGSN nº 4, de 30 de maio de 2007 – Existência de sócio que também possui participação do capital superior a 10% em outras empresas não beneficiadas pela Lei Complementar nº 123, de 2006, ultrapassando os limites máximos de Receita estabelecidos pela Legislação.
 
-<table>  	<col>  	<tr>  		<td>  			<p>Nome  			Empresarial: TROPICAL COMERCIO IMPORTADORA E EXPORTADORA DE PEÇAS  			LTDA ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			11.249.981/0001-21</p>  		</td>  	</tr>  </table>
+Nome Empresarial: TROPICAL COMERCIO IMPORTADORA E EXPORTADORA DE PEÇAS LTDA ME
+
+CNPJ: 11.249.981/0001-21
 
 **Art. 2º** Os efeitos da exclusão dar-se-ão a partir de 1º de outubro de 2010, conforme disposto no Inciso II do art. 31 da Lei Complementar nº 123, de 2006.
 

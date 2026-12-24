@@ -29,13 +29,21 @@ Considerando a adequação do Plano de Trabalho para o exercício de 2022 em con
 
 SUPLEMENTA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p><strong>6.3.1.9</strong></p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01</p></td>      <td rowspan="1" colspan="1"><p>OUTRAS DESPESAS CORRENTES</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Sentenças Judiciais</p></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>     </tr>    </tbody>   </table>
+| **6.3.1.9** | OUTRAS DESPESAS CORRENTES |  | R$90.000,00 |
+| --- | --- | --- | --- |
+| 6.3.1.9.01 | OUTRAS DESPESAS CORRENTES |  | R$90.000,00 |
+| 6.3.1.9.01.01.001 | Sentenças Judiciais | R$90.000,00 |  |
+|  | TOTAL |  | R$90.000,00 |
 
 **Parágrafo único.** O recurso utilizado para a cobertura do crédito será oriundo de anulação parcial de rubrica orçamentária, em conformidade com o artigo 43, item III do § 1º, da Lei n.º 4.320/1964, conforme evidenciado no quadro abaixo.
 
 ANULA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01</p></td>      <td rowspan="1" colspan="1"><p>OBRAS, INSTALAÇÕES E REFORMA</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Obras e Instalações</p></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$90.000,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.2.1 | DESPESAS DE CAPITAL |  | R$90.000,00 |
+| --- | --- | --- | --- |
+| 6.3.2.1.01 | OBRAS, INSTALAÇÕES E REFORMA |  | R$90.000,00 |
+| 6.3.2.1.01.01.001 | Obras e Instalações | R$90.000,00 |  |
+|  | TOTAL |  | R$90.000,00 |
 
 **Art. 2º** Esta resolução entra em vigor na data de sua publicação.
 

@@ -43,7 +43,10 @@ II - JETON: é o valor pago pelo comparecimento de conselheiros efetivos em sess
 
 **Art. 2º** Os conselheiros efetivos e suplentes, funcionários e demais convidados, quando em viagem nacional, nos moldes do inciso I do art. 1º, desta resolução, farão jus à percepção de diária nos valores demonstrados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Itens</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DIÁRIA NACIONAL</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>VALOR</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Para conselheiros efetivos e suplentes do CREMAM</p></td>      <td rowspan="1" colspan="1"><p>R$ 830,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Para empregados, Assessores e demais convidados</p></td>      <td rowspan="1" colspan="1"><p>R$ 700,00</p></td>     </tr>    </tbody>   </table>
+| **Itens** | **DIÁRIA NACIONAL** | **VALOR** |
+| --- | --- | --- |
+| I | Para conselheiros efetivos e suplentes do CREMAM | R$ 830,00 |
+| II | Para empregados, Assessores e demais convidados | R$ 700,00 |
 
 **Art. 3º** Fica estabelecido o valor de R$ 400,00 (quatrocentos reais) para o jeton e de R$ 500,00 (quinhentos reais) para o auxílio de representação.
 

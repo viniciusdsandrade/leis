@@ -201,8 +201,47 @@ Diretor de Regulação
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Unidades de Negócio</p></td></tr><tr><td><p>Varejo</p></td></tr><tr><td><p>Comercial</p></td></tr><tr><td><p>Finanças corporativas</p></td></tr><tr><td><p>Negociação e vendas</p></td></tr><tr><td><p>Pagamentos e liquidações</p></td></tr><tr><td><p>Serviços de agente financeiro</p></td></tr><tr><td><p>Administração de ativos</p></td></tr><tr><td><p>Corretagem de varejo</p></td></tr></table>
+Unidades de Negócio
+
+Varejo
+
+Comercial
+
+Finanças corporativas
+
+Negociação e vendas
+
+Pagamentos e liquidações
+
+Serviços de agente financeiro
+
+Administração de ativos
+
+Corretagem de varejo
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Categorias de Eventos de Risco Operacional</p></td></tr><tr><td><p>Categoria Nível 1</p></td><td><p>Categoria Nível 2</p></td></tr><tr><td><p>Fraudes internas</p></td><td><p>Atividade não autorizada</p></td></tr><tr><td></td><td><p>Roubo e fraude (origem interna)</p></td></tr><tr><td><p>Fraudes externas</p></td><td><p>Roubo e fraude (origem externa)</p></td></tr><tr><td></td><td><p>Segurança de sistemas</p></td></tr><tr><td><p>Demandas trabalhistas e segurança deficiente do local de trabalho</p></td><td><p>Relações de trabalho</p></td></tr><tr><td></td><td><p>Segurança do local de trabalho</p></td></tr><tr><td></td><td><p>Diversidade e discriminação</p></td></tr><tr><td><p>Práticas inadequadas relativas a clientes, produtos e serviços</p></td><td><p>Adequação de produto a cliente, divulgação de informações sobre produtos e serviços, desrespeito ao dever fiduciário</p></td></tr><tr><td></td><td><p>Práticas impróprias de negócios e em mercados</p></td></tr><tr><td></td><td><p>Falhas no produto</p></td></tr><tr><td></td><td><p>Seleção, patrocínio e exposição</p></td></tr><tr><td></td><td><p>Atividades de assessoramento</p></td></tr><tr><td><p>Danos a ativos físicos próprios ou em uso pela instituição</p></td><td><p>Desastres e outros eventos</p></td></tr><tr><td><p>Situações que acarretem a interrupção das atividades da instituição</p></td><td><p>Interrupção de atividades</p></td></tr><tr><td><p>Falhas em sistemas, processos ou infraestrutura de tecnologia da informação</p><p>(TI)</p></td><td><p>Falhas em sistemas, processos ou infraestrutura de TI</p></td></tr><tr><td><p>Falhas na execução, no cumprimento de prazos ou no gerenciamento das atividades da instituição</p></td><td><p>Captura, execução e manutenção de transações</p></td></tr><tr><td></td><td><p>Monitoramento e reporte</p></td></tr><tr><td></td><td><p>Aquisição de clientes e documentação</p></td></tr><tr><td></td><td><p>Gestão de contas correntes e de não correntistas</p></td></tr><tr><td></td><td><p>Contrapartes em transações</p></td></tr><tr><td></td><td><p>Representantes e fornecedores</p></td></tr></table>
+| Categorias de Eventos de Risco Operacional |  |
+| --- | --- |
+| Categoria Nível 1 | Categoria Nível 2 |
+| Fraudes internas | Atividade não autorizada |
+|  | Roubo e fraude (origem interna) |
+| Fraudes externas | Roubo e fraude (origem externa) |
+|  | Segurança de sistemas |
+| Demandas trabalhistas e segurança deficiente do local de trabalho | Relações de trabalho |
+|  | Segurança do local de trabalho |
+|  | Diversidade e discriminação |
+| Práticas inadequadas relativas a clientes, produtos e serviços | Adequação de produto a cliente, divulgação de informações sobre produtos e serviços, desrespeito ao dever fiduciário |
+|  | Práticas impróprias de negócios e em mercados |
+|  | Falhas no produto |
+|  | Seleção, patrocínio e exposição |
+|  | Atividades de assessoramento |
+| Danos a ativos físicos próprios ou em uso pela instituição | Desastres e outros eventos |
+| Situações que acarretem a interrupção das atividades da instituição | Interrupção de atividades |
+| Falhas em sistemas, processos ou infraestrutura de tecnologia da informação<br>(TI) | Falhas em sistemas, processos ou infraestrutura de TI |
+| Falhas na execução, no cumprimento de prazos ou no gerenciamento das atividades da instituição | Captura, execução e manutenção de transações |
+|  | Monitoramento e reporte |
+|  | Aquisição de clientes e documentação |
+|  | Gestão de contas correntes e de não correntistas |
+|  | Contrapartes em transações |
+|  | Representantes e fornecedores |

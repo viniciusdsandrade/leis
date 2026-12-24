@@ -37,7 +37,9 @@ Considerando a correspondente avaliação da Secretaria Especial de Saúde Indí
 
 **Art. 1º** Fica habilitado o estabelecimento descrito a seguir, ao recebimento do Incentivo de Atenção Especializada aos Povos Indígenas (IAE-PI), em conformidade com a Portaria nº 2.663/GM/MS, de 11 de outubro de 2017.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>PA</p></td><td><p>150125</p></td><td><p>Bannach</p></td><td><p>Hospital Municipal José Vieira dos Santos</p></td><td><p>2676001</p></td><td><p>Municipal</p></td><td><p>81.04 - IAE - PI</p></td><td><p>166.499,99</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PA | 150125 | Bannach | Hospital Municipal José Vieira dos Santos | 2676001 | Municipal | 81.04 - IAE - PI | 166.499,99 |
 
 **Art. 2º** Fica estabelecido recurso financeiro do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado do Pará e Município de Bannach, no montante anual de R$ 166.499,99 (cento e sessenta e seis mil quatrocentos e noventa e nove reais e noventa e nove centavos), da seguinte forma:
 

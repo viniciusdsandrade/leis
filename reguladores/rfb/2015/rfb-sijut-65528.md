@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65528/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65528/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65528"
-sha256_texto: "56aa98dd2694b030cc9b59080fa457c66a37aa7579ff2187e56911f56457d6fa"
+sha256_texto: "19bf4eaf20297db86bb7290b2d983972151a8016db65996f16918bc099fd50eb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 102, de 22 de junho de 2015
@@ -25,7 +25,9 @@ A DELEGADA-ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCALI
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Empresa:</p>  		</td>  		<td>  			<p>CNPJ  			nº:</p>  		</td>  		<td>  			<p>Processo:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>BBS-BMS  			BINOTTO SOLUTIONS LOGÍSTICA E TRANSPORTES LTDA</p>  		</td>  		<td>  			<p>03.947.797/0001-27</p>  		</td>  		<td>  			<p>19515.720184/2015-41</p>  		</td>  	</tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| BBS-BMS BINOTTO SOLUTIONS LOGÍSTICA E TRANSPORTES LTDA | 03.947.797/0001-27 | 19515.720184/2015-41 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual o contribuinte foi intimado, conforme o Edital de Intimação nº 17, de 9 de abril de 2015, publicado no DOU nº 71, de 15 de abril de 2015, pág.126, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

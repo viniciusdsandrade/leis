@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/74006/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/74006/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "74006"
-sha256_texto: "073c6422ec7107d34025af7f112073192ddc6ac734d616124c52fea5d8f586f9"
+sha256_texto: "354df7a3b19e665a95f0abbc579b0d39ea9718db85c1e0515178a63dff48a0a2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo ALF/PGA nº 9, de 18 de maio de 2016
@@ -27,7 +27,10 @@ Art. 1~~º~~ A inclusão no Registro de Ajudantes de Despachante Aduaneiro das s
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>639.899.309-82</p>  		</td>  		<td>  			<p>CLORIS  			DE ROCCO CAMPOS</p>  		</td>  		<td>  			<p>10907.720676/2016-39</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>075.059.129-33</p>  		</td>  		<td>  			<p>JESSICA  			DOS SANTOS ALVES</p>  		</td>  		<td>  			<p>10907.720677/2016-83</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 639.899.309-82 | CLORIS DE ROCCO CAMPOS | 10907.720676/2016-39 |
+| 075.059.129-33 | JESSICA DOS SANTOS ALVES | 10907.720677/2016-83 |
 
 Art. 2~~º~~- O número de registro do Ajudante de Despachante Aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoa Física (CPF) na Receita Federal do Brasil, conforme dispõe o § 2~~º~~ do art. 9~~º~~ da Instrução Normativa RFB n~~º~~ 1.273, de 06 de junho de 2012.
 

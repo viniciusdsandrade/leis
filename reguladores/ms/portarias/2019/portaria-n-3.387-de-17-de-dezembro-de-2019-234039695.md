@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR R$ ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>GO</p></td><td><p>520870</p></td><td><p>GOIÂNIA</p></td><td><p>HOSPITAL DE URGÊNCIAS GOV OTAVIO LAGE DE SIQUEIRA HUGOL</p></td><td><p>7743068</p></td><td><p>MUNICIPAL</p></td><td><p>102845</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>10</p></td><td><p>59</p></td><td><p>1.397.862,40</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR R$ ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | 520870 | GOIÂNIA | HOSPITAL DE URGÊNCIAS GOV OTAVIO LAGE DE SIQUEIRA HUGOL | 7743068 | MUNICIPAL | 102845 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 10 | 59 | 1.397.862,40 |

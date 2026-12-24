@@ -39,9 +39,12 @@ CONVÊNIO
 
 "ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>MERCADORIAS</p> </td> </tr></tbody></table>
+| ITEM | NCM | MERCADORIAS |
+| --- | --- | --- |
 
-<table><tbody><tr><td> <p>56</p> </td> <td> <p>2933.19.90</p> </td> <td> <p>Fluindapyr</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>2934.99.39</p> </td> <td> <p>Bixlozone</p> </td> </tr></tbody></table>
+| 56 | 2933.19.90 | Fluindapyr |
+| --- | --- | --- |
+| 57 | 2934.99.39 | Bixlozone |
 
 ".
 

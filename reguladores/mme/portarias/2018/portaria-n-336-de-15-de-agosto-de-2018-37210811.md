@@ -119,14 +119,49 @@ W. MOREIRA FRANCO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Paulo Alexandre Coelho Abranches.</p></td><td><p>CPF: 063.234.517-94.</p></td></tr><tr><td><p>Responsável técnico: Thyago Felipe da Silva.</p></td><td><p>CPF: 010.790.843.39.</p></td></tr><tr><td><p>Contador: Uipiquer Gomes dos Santos.</p></td><td><p>CPF: 110.910.958-09.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>131.188.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>22.810.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>3.303.000,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>157.301.000,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>121.087.000,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>22.718.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>3.303.000,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>147.108.000,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2021 a 1º de janeiro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Paulo Alexandre Coelho Abranches. | CPF: 063.234.517-94. |
+| Responsável técnico: Thyago Felipe da Silva. | CPF: 010.790.843.39. |
+| Contador: Uipiquer Gomes dos Santos. | CPF: 110.910.958-09. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 131.188.000,00. |
+| Serviços | 22.810.000,00. |
+| Outros | 3.303.000,00. |
+| Total (1) | 157.301.000,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 121.087.000,00. |
+| Serviços | 22.718.000,00. |
+| Outros | 3.303.000,00. |
+| Total (2) | 147.108.000,00. |
+| Período de execução do projeto: De 1º de janeiro de 2021 a 1º de janeiro de 2022. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>EDF EN do Brasil Participações Ltda.</p><p>Ventos de São Januário Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>21.812.954/0001-79.</p><p>13.312.571/0001-03.</p></td><td><p>Participação</p><p>99,99 %</p><p>0,01 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>EDF EN do Brasil Participações Ltda.<br>Ventos de São Januário Energias Renováveis S.A. | CNPJ<br>21.812.954/0001-79.<br>13.312.571/0001-03. | Participação<br>99,99 %<br>0,01 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de São Januário 14</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>339501</p></td><td><p>8867718</p></td></tr><tr><td><p>2</p></td><td><p>339497</p></td><td><p>8867528</p></td></tr><tr><td><p>3</p></td><td><p>339493</p></td><td><p>8867338</p></td></tr><tr><td><p>4</p></td><td><p>339490</p></td><td><p>8867148</p></td></tr><tr><td><p>5</p></td><td><p>339485</p></td><td><p>8866960</p></td></tr><tr><td><p>6</p></td><td><p>339482</p></td><td><p>8866770</p></td></tr><tr><td><p>7</p></td><td><p>339477</p></td><td><p>8866582</p></td></tr><tr><td><p>8</p></td><td><p>339473</p></td><td><p>8866392</p></td></tr><tr><td><p>9</p></td><td><p>339471</p></td><td><p>8866201</p></td></tr><tr><td><p>10</p></td><td><p>339465</p></td><td><p>8866012</p></td></tr><tr><td><p>11</p></td><td><p>339462</p></td><td><p>8865823</p></td></tr><tr><td><p>12</p></td><td><p>339458</p></td><td><p>8865633</p></td></tr><tr><td><p>13</p></td><td><p>339455</p></td><td><p>8865443</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de São Januário 14 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 339501 | 8867718 |
+| 2 | 339497 | 8867528 |
+| 3 | 339493 | 8867338 |
+| 4 | 339490 | 8867148 |
+| 5 | 339485 | 8866960 |
+| 6 | 339482 | 8866770 |
+| 7 | 339477 | 8866582 |
+| 8 | 339473 | 8866392 |
+| 9 | 339471 | 8866201 |
+| 10 | 339465 | 8866012 |
+| 11 | 339462 | 8865823 |
+| 12 | 339458 | 8865633 |
+| 13 | 339455 | 8865443 |
 
 Fuso/Datum: 24S/SIRGAS2000.

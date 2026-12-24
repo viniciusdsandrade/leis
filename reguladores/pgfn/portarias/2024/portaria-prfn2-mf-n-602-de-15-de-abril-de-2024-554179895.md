@@ -23,7 +23,9 @@ A PROCURADORA-REGIONAL DA FAZENDA NACIONAL NA 2ª REGIÃO, no uso das atribuiç�
 
 **Art. 1º** Anular a Certidão Conjunta de Regularidade Fiscal em favor de Leonicia Maciel Tavares, CPF \*\*\*.669.417-\*\*, expedida sob o código de controle constante na tabela a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código de Controle</p></td>      <td rowspan="1" colspan="1"><p>Data de Emissão</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DA2C.11D5.244E.DD18</p></td>      <td rowspan="1" colspan="1"><p>11/10/2023</p></td>     </tr>    </tbody>   </table>
+| Código de Controle | Data de Emissão |
+| --- | --- |
+| DA2C.11D5.244E.DD18 | 11/10/2023 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

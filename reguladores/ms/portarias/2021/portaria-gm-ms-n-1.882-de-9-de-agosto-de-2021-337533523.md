@@ -29,8 +29,25 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I — EQUIPES DE ATENÇÃO PRIMÁRIA PRISIONAL DESCREDENCIADAS, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Abadiânia</p></td>      <td rowspan="1" colspan="1"><p>5200100</p></td>      <td rowspan="1" colspan="1"><p>1625233</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Bom Jesus de Goiás</p></td>      <td rowspan="1" colspan="1"><p>5203500</p></td>      <td rowspan="1" colspan="1"><p>1630148</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Campinorte</p></td>      <td rowspan="1" colspan="1"><p>5204706</p></td>      <td rowspan="1" colspan="1"><p>1631829</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Nerópolis</p></td>      <td rowspan="1" colspan="1"><p>5214507</p></td>      <td rowspan="1" colspan="1"><p>1584359</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Arapoema</p></td>      <td rowspan="1" colspan="1"><p>1702307</p></td>      <td rowspan="1" colspan="1"><p>1683047</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Peixe</p></td>      <td rowspan="1" colspan="1"><p>1716604</p></td>      <td rowspan="1" colspan="1"><p>1664077</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>Xambioá</p></td>      <td rowspan="1" colspan="1"><p>1722107</p></td>      <td rowspan="1" colspan="1"><p>1586920</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>7 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="2"><p>7 EQUIPES</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>INE</td><td>QUANTIDADE</td></tr>
+<tr><td>GO</td><td>Abadiânia</td><td>5200100</td><td>1625233</td><td>1</td></tr>
+<tr><td>GO</td><td>Bom Jesus de Goiás</td><td>5203500</td><td>1630148</td><td>1</td></tr>
+<tr><td>GO</td><td>Campinorte</td><td>5204706</td><td>1631829</td><td>1</td></tr>
+<tr><td>GO</td><td>Nerópolis</td><td>5214507</td><td>1584359</td><td>1</td></tr>
+<tr><td>TO</td><td>Arapoema</td><td>1702307</td><td>1683047</td><td>1</td></tr>
+<tr><td>TO</td><td>Peixe</td><td>1716604</td><td>1664077</td><td>1</td></tr>
+<tr><td>TO</td><td>Xambioá</td><td>1722107</td><td>1586920</td><td>1</td></tr>
+<tr><td>TOTAL</td><td colspan="2">7 MUNICÍPIOS</td><td colspan="2">7 EQUIPES</td></tr>
+</table>
 
 ## ANEXO II — EQUIPES DE AVALIAÇÃO E ACOMPANHAMENTO DE MEDIDAS TERAPÊUTICAS APLICÁVEIS À PESSOA COM TRANSTORNO MENTAL EM CONFLITO COM A LEI DESCREDENCIADAS, POR MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>Sidrolândia</p></td>      <td rowspan="1" colspan="1"><p>5007901</p></td>      <td rowspan="1" colspan="1"><p>Nº 3.855 de 27 de dezembro de 2017</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>Esperantina</p></td>      <td rowspan="1" colspan="1"><p>2203701</p></td>      <td rowspan="1" colspan="1"><p>Nº 3.855 de 27 de dezembro de 2017</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>2 MUNICÍPIOS</p></td>      <td rowspan="1" colspan="2"><p>2 EQUIPES</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>IBGE</td><td>PORTARIA DE HABILITAÇÃO</td><td>QUANTIDADE</td></tr>
+<tr><td>MS</td><td>Sidrolândia</td><td>5007901</td><td>Nº 3.855 de 27 de dezembro de 2017</td><td>1</td></tr>
+<tr><td>PI</td><td>Esperantina</td><td>2203701</td><td>Nº 3.855 de 27 de dezembro de 2017</td><td>1</td></tr>
+<tr><td>TOTAL</td><td colspan="2">2 MUNICÍPIOS</td><td colspan="2">2 EQUIPES</td></tr>
+</table>

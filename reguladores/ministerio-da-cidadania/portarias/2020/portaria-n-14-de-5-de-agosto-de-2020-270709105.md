@@ -39,4 +39,9 @@ LUCIANA SIQUEIRA LIRA DE MIRANDA
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>nº</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>DATA PREENCHIMENTO GESTÃO</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE MENSAL DE VAGAS ACEITAS</p></td></tr><tr><td rowspan="1" colspan="1"><p>1</p></td><td rowspan="1" colspan="1"><p>2801306</p></td><td rowspan="1" colspan="1"><p>SE</p></td><td rowspan="1" colspan="1"><p>Capela</p></td><td rowspan="1" colspan="1"><p>31/07/2020</p></td><td rowspan="1" colspan="1"><p>150</p></td></tr><tr><td rowspan="1" colspan="1"><p>2</p></td><td rowspan="1" colspan="1"><p>2806107</p></td><td rowspan="1" colspan="1"><p>SE</p></td><td rowspan="1" colspan="1"><p>Rosário do Catete</p></td><td rowspan="1" colspan="1"><p>01/07/2020</p></td><td rowspan="1" colspan="1"><p>100</p></td></tr><tr><td rowspan="1" colspan="1"><p>3</p></td><td rowspan="1" colspan="1"><p>2903409</p></td><td rowspan="1" colspan="1"><p>BA</p></td><td rowspan="1" colspan="1"><p>Belmonte</p></td><td rowspan="1" colspan="1"><p>07/07/2020</p></td><td rowspan="1" colspan="1"><p>150</p></td></tr><tr><td rowspan="1" colspan="1"><p>4</p></td><td rowspan="1" colspan="1"><p>3303500</p></td><td rowspan="1" colspan="1"><p>RJ</p></td><td rowspan="1" colspan="1"><p>Nova Iguaçu</p></td><td rowspan="1" colspan="1"><p>14/07/2020</p></td><td rowspan="1" colspan="1"><p>2000</p></td></tr></table>
+| nº | IBGE | UF | MUNICÍPIO | DATA PREENCHIMENTO GESTÃO | QUANTIDADE MENSAL DE VAGAS ACEITAS |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 2801306 | SE | Capela | 31/07/2020 | 150 |
+| 2 | 2806107 | SE | Rosário do Catete | 01/07/2020 | 100 |
+| 3 | 2903409 | BA | Belmonte | 07/07/2020 | 150 |
+| 4 | 3303500 | RJ | Nova Iguaçu | 14/07/2020 | 2000 |

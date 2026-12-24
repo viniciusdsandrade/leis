@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Datamais Sistemas Ltda EPP</p> <p>Rua General Osório, 311, Centro</p> <p>Timbó/SC</p> <p>CEP: 89.120-000</p> </td> <td> <p>01.470.919/0001-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0292020</p> <p>Nome: SGCA</p> <p>Versão: 3.5</p> <p>Código MD5: 1308c14e2adda8f0a05d0cee9d89a4ef</p> <p>Data do término da análise: 01/12/2020</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Datamais Sistemas Ltda EPP<br>Rua General Osório, 311, Centro<br>Timbó/SC<br>CEP: 89.120-000 | 01.470.919/0001-01 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0292020<br>Nome: SGCA<br>Versão: 3.5<br>Código MD5: 1308c14e2adda8f0a05d0cee9d89a4ef<br>Data do término da análise: 01/12/2020 |
 
 RENATA LARISSA SILVESTRE

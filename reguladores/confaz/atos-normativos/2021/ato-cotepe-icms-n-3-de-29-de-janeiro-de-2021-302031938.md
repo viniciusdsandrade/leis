@@ -29,7 +29,12 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 **Art. 1º** Ficam incluídos no Anexo Único do Ato COTEPE/ICMS 67/19, de 3 de dezembro de 2019, os itens 566 e 567, no campo referente ao Estado de São Paulo, com as seguintes redações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>SÃO PAULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>566.</p></td>      <td rowspan="1" colspan="1"><p>GMC MARCATTO INDÚSTRIA E COMÉRCIO DE PEÇAS LTDA</p><p>CNPJ: 06.217.611/0001-72</p><p>IE: 454.290.083.110</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>567.</p></td>      <td rowspan="1" colspan="1"><p>TAXI AEREO PIRACICABA LTDA</p><p>CNPJ: 65.485.922/0001-81</p><p>IE: 535.157.328.113</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>566.</td><td>GMC MARCATTO INDÚSTRIA E COMÉRCIO DE PEÇAS LTDA<br>CNPJ: 06.217.611/0001-72<br>IE: 454.290.083.110</td></tr>
+<tr><td>567.</td><td>TAXI AEREO PIRACICABA LTDA<br>CNPJ: 65.485.922/0001-81<br>IE: 535.157.328.113</td></tr>
+</table>
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

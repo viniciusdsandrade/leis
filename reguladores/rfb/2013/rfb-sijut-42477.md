@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42477/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42477/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42477"
-sha256_texto: "b1ee9b3d790d145b09e9e477cb220c858e6dcd0b5c65696002fdfc1b2abe574b"
+sha256_texto: "eb57e54655818571b81fb782aef3f8a1af465333c21dc5c9175d065e1bed3681"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 12, de 27 de maio de 2013
@@ -41,4 +41,5 @@ Relação das pessoas excluídas do Parcelamento Especial (Paes).
 
 Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhimento inferior ao fixado nos incisos II e III do § 3º, incisos I e II do § 4º e § 6º do art. 1º da Lei nº 10.684, de 2003.
 
-<table>   <tr>    <td>    <p>02.138.389/0001-61 </p>    </td>    <td>    <p>02.904.210/0001-30 </p>    </td>    <td>    <p>54.679.006/0001-66 </p>    </td>   </tr>  </table>
+| 02.138.389/0001-61 | 02.904.210/0001-30 | 54.679.006/0001-66 |
+| --- | --- | --- |

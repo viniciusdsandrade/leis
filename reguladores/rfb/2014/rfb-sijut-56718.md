@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56718/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56718/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56718"
-sha256_texto: "3d11b7cc733ad3e88bf47a3f21e17b004a1c4e4515ac3b0a1166b0a78ecddc59"
+sha256_texto: "96603a1a0eb5e5ea4a17c36fe1033c710ebaf352743dd65fdc3a680e2610810f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 156, de 30 de setembro de 2014
@@ -27,7 +27,10 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 1.320 (mil trezentos e vinte) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Solar do Prado Vitivinicultura Agr. Agraot. Ltda, localizado no Paço Episcopal Rua do Adro, 9, Prado 5130-421 – Trevões S. João da Pesqueira - Portugal.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino</p>  		</td>  		<td>  			<p>O  			Solar Do Prado Allegro Vivace</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2009</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>660</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino</p>  		</td>  		<td>  			<p>O  			Solar Do Prado Allegro Vivace Reserva</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2010</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>660</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino | O Solar Do Prado Allegro Vivace | 750 ml | 2009 | 13,5% | 660 |
+| Vinho Tinto Seco Fino | O Solar Do Prado Allegro Vivace Reserva | 750 ml | 2010 | 13,5% | 660 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

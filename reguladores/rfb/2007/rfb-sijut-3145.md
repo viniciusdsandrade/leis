@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3145/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3145/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3145"
-sha256_texto: "0872ba85eb71415e303287626c0d4c8c3e9f957080aac4ae3d1edd8f28d5f671"
+sha256_texto: "9efb70db0fd92daf3b88a7c63b064067bcfae67a77a68b5d8579790cd88fb4d6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 1, de 3 de janeiro de 2007
@@ -31,6 +31,12 @@ Dezembro/2006
 
 Moeda COTAÇÃO COMPRA R$ Cotação Venda R$ Dólar dos Estados Unidos 2,13720 2,13800 Euro 2,81833 2,82024 Franco Suíço 1,75152 1,75303 Iene Japonês 0,017943 0,017954 Libra Esterlina 4,18250 4,18535
 
-<table>      <tbody><tr>     <td>     <p>Moeda</p>        </td>          <td>     <p>COTAÇÃO COMPRA R$</p>        </td>          <td>       <p>Cotação Venda R$</p>        </td>         </tr>    <tr>     <td>     <p>Dólar dos Estados Unidos</p>        </td>          <td>       <p>2,13720</p>        </td>          <td>     <p>2,13800</p>        </td>         </tr>    <tr>     <td>       <p>Euro</p>        </td>          <td>     <p>2,81833</p>        </td>          <td>     <p>2,82024</p>          </td>         </tr>    <tr>     <td>     <p>Franco Suíço</p>        </td>          <td>     <p>1,75152</p>          </td>          <td>     <p>1,75303</p>        </td>         </tr>    <tr>     <td>     <p>Iene Japonês</p>          </td>          <td>     <p>0,017943</p>        </td>          <td>     <p>0,017954</p>        </td>         </tr>      <tr>     <td>     <p>Libra Esterlina</p>        </td>          <td>     <p>4,18250</p>        </td>          <td>       <p>4,18535</p>        </td>         </tr>   </tbody></table>
+| Moeda | COTAÇÃO COMPRA R$ | Cotação Venda R$ |
+| --- | --- | --- |
+| Dólar dos Estados Unidos | 2,13720 | 2,13800 |
+| Euro | 2,81833 | 2,82024 |
+| Franco Suíço | 1,75152 | 1,75303 |
+| Iene Japonês | 0,017943 | 0,017954 |
+| Libra Esterlina | 4,18250 | 4,18535 |
 
 REGINA MARIA FERNANDES BARROSO

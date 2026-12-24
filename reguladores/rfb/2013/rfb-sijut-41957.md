@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41957/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41957/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41957"
-sha256_texto: "b385c5031dd61d9800dd4a6a78141e54230d6ecf0ec8c675e608168eed58da3b"
+sha256_texto: "82fc77838b18a6a48e707b6c0049aeb072953df3f8f02ff6b40cf63bee7353c4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 25, de 13 de maio de 2013
@@ -41,4 +41,16 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>CONTRIBUINTE    </p>    </td>   </tr>   <tr>    <td>    <p>00.806.554/0001-80    </p>    </td>    <td>    <p>PROMASSAS    COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA </p>    </td>   </tr>   <tr>    <td>    <p>00.885.064/0001-17    </p>    </td>    <td>    <p>MERCEBENZ    AUTO PECAS LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.609.957/0001-00    </p>    </td>    <td>    <p>GERALDO    DOMINGOS GONCALVES - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.616.450/0001-76    </p>    </td>    <td>    <p>EURIPEDES    AUGUSTA GENEROSA - ME </p>    </td>   </tr>   <tr>    <td>    <p>01.948.030/0001-97    </p>    </td>    <td>    <p>SUPERMERCADO    RAFAELA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>02.648.269/0001-04    </p>    </td>    <td>    <p>MOTEL    PALOMA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>03.875.879/0001-03    </p>    </td>    <td>    <p>MARCO    ANTONIO CALDAS E ADVOGADOS ASSOCIADOS - EPP </p>    </td>   </tr>   <tr>    <td>    <p>24.794.562/0001-12    </p>    </td>    <td>    <p>CELEIRO    DA CHACARA COM DE PROD VETERINÁRIO - LTDA </p>    </td>   </tr>   <tr>    <td>    <p>25.040.023/0001-50    </p>    </td>    <td>    <p>HONORATO    ADMINISTRADORA DE CONSORCIOS LTDA </p>    </td>   </tr>   <tr>    <td>    <p>37.402.229/0001-62    </p>    </td>    <td>    <p>FRANCA E    BARBOSA LTDA - ME </p>    </td>   </tr>   <tr>    <td>    <p>37.832.367/0001-81    </p>    </td>    <td>    <p>CONSTRUTORA    MEGA LTDA </p>    </td>   </tr>  </table>
+| CNPJ | CONTRIBUINTE |
+| --- | --- |
+| 00.806.554/0001-80 | PROMASSAS COMÉRCIO DE PRODUTOS ALIMENTÍCIOS LTDA |
+| 00.885.064/0001-17 | MERCEBENZ AUTO PECAS LTDA - ME |
+| 01.609.957/0001-00 | GERALDO DOMINGOS GONCALVES - ME |
+| 01.616.450/0001-76 | EURIPEDES AUGUSTA GENEROSA - ME |
+| 01.948.030/0001-97 | SUPERMERCADO RAFAELA LTDA - ME |
+| 02.648.269/0001-04 | MOTEL PALOMA LTDA - ME |
+| 03.875.879/0001-03 | MARCO ANTONIO CALDAS E ADVOGADOS ASSOCIADOS - EPP |
+| 24.794.562/0001-12 | CELEIRO DA CHACARA COM DE PROD VETERINÁRIO - LTDA |
+| 25.040.023/0001-50 | HONORATO ADMINISTRADORA DE CONSORCIOS LTDA |
+| 37.402.229/0001-62 | FRANCA E BARBOSA LTDA - ME |
+| 37.832.367/0001-81 | CONSTRUTORA MEGA LTDA |

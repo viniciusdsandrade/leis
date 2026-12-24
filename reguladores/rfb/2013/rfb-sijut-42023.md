@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42023/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42023/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42023"
-sha256_texto: "86c5ff1b60526823b5129ee633a27d8c5ec69e4690cb974a7fdc4234893d090d"
+sha256_texto: "5b37c412e818e3e7bc7580b882bce27be9ff4d81f2d85a16515be56e036e7eaa"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 146, de 12 de maio de 2013
@@ -35,4 +35,9 @@ CARLOS ALBERTO DE OLIVEIRA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>11.708.974/0001-40 </p>    </td>    <td>    <p>CASA FAMÌLIA FARDO CABERNET SAUVIGNON (VINHO FINO) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>11.708.974/0001-40 </p>    </td>    <td>    <p>CASA FAMÌLIA FARDO MERLOT (VINHO FINO) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>11.708.974/0001-40 </p>    </td>    <td>    <p>CASA FAMÌLIA FARDO TANNAT (VINHO FINO) </p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2204.21.00 </p>    </td>    <td>    <p>J </p>    </td>   </tr>   <tr>    <td>    <p>11.708.974/0001-40 </p>    </td>    <td>    <p>FAMÌLIA FARDO GRAPPA (GRAPPA) </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.20.00 </p>    </td>    <td>    <p>O </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 11.708.974/0001-40 | CASA FAMÌLIA FARDO CABERNET SAUVIGNON (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 11.708.974/0001-40 | CASA FAMÌLIA FARDO MERLOT (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 11.708.974/0001-40 | CASA FAMÌLIA FARDO TANNAT (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 11.708.974/0001-40 | FAMÌLIA FARDO GRAPPA (GRAPPA) | De 376ml até 670ml | 2208.20.00 | O |

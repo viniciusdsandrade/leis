@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52138/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52138/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52138"
-sha256_texto: "108e09d8ad522eb6fe525a8f84c4aff44531e0626121982dd53b9bc4c37810c8"
+sha256_texto: "a1faabad3b03039b1c6f3b221434f74cb90d50127fb642dd88c68423376b4e67"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 52, de 2 de maio de 2014
@@ -27,7 +27,11 @@ DECLARA:
 
 **Art. 1º** Fica autorizado o fornecimento de 1.320 (mil trezentos e vinte) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sylvestra S.A, localizado em Cartagena 1188 – Godoy Cruz – Mendonza – Argentina:
 
-<table>   <tr>    <td>    <p>Descrição do Produto</p>    </td>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Safra</p>    </td>    <td>    <p>Graduação Alcoólica</p>    </td>    <td>    <p>Unidades Importadas</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino Sauvignon Blanc</p>    </td>    <td>    <p>Sylvestra</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>12,9%</p>    </td>    <td>    <p>300</p>    </td>   </tr>   <tr>    <td>    <p>Vinho  Branco    Seco Fino Torrontes</p>    </td>    <td>    <p>Sylvestra</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>13,8%</p>    </td>    <td>    <p>420</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino</p>    </td>    <td>    <p>Sylvestra</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>2013</p>    </td>    <td>    <p>14,3%</p>    </td>    <td>    <p>600</p>    </td>   </tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino Sauvignon Blanc | Sylvestra | 750 ml | 2013 | 12,9% | 300 |
+| Vinho Branco Seco Fino Torrontes | Sylvestra | 750 ml | 2013 | 13,8% | 420 |
+| Vinho Tinto Seco Fino | Sylvestra | 750 ml | 2013 | 14,3% | 600 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

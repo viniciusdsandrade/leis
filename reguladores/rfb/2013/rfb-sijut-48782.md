@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48782/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48782/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48782"
-sha256_texto: "450751855d00ccdae87c8a9eeadc1e431ea4976b6485dbbfccdea5f90eff0323"
+sha256_texto: "4ce262613052e6e5c9786717eed1ccc216eca6e3a3e885f55cd4fb2d4792a0e3"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FSA nº 60, de 19 de dezembro de 2013
@@ -25,7 +25,12 @@ O CHEFE DO SERVIÇO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL 
 
 **Art. 1º** Inscrito no Registro Especial instituído pelo art. 1º do Decreto-lei nº 1.593, de 21 de dezembro de 1977, com redação dada pela Lei nº 10.833, de 29 de dezembro de 2003, o estabelecimento abaixo especificado, para a atividade de engarrafador de bebidas alcoólicas, sob nº 05102/0059, de que trata o inciso II do § 1º do art. 2º da Instrução Normativa SRF nº 504, de 3 de fevereiro de 2005, e alterações posteriores.
 
-<table>   <tr>    <td>    <p>Nome empresarial </p>    </td>    <td>    <p>J C Alves da Silva </p>    </td>   </tr>   <tr>    <td>    <p>Endereço </p>    </td>    <td>    <p>Av. Getúlio Vargas, nº 735,    União, Seabra-BA - CEP 46900-000</p>    </td>   </tr>   <tr>    <td>    <p>Nº do CNPJ </p>    </td>    <td>    <p>32.669.558/0001-50 </p>    </td>   </tr>   <tr>    <td>    <p>Nº do processo </p>    </td>    <td>    <p>10530.721266/2012-05 </p>    </td>   </tr>   <tr>    <td>    <p>Nº do Registro Especial </p>    </td>    <td>    <p>05102/0059 </p>    </td>   </tr>  </table>
+| Nome empresarial | J C Alves da Silva |
+| --- | --- |
+| Endereço | Av. Getúlio Vargas, nº 735, União, Seabra-BA - CEP 46900-000 |
+| Nº do CNPJ | 32.669.558/0001-50 |
+| Nº do processo | 10530.721266/2012-05 |
+| Nº do Registro Especial | 05102/0059 |
 
 **Art. 2º** Este Ato Declaratório Executivo autoriza o estabelecimento acima a engarrafar os produtos, próprios ou de terceiros, com classificação fiscal TIPI nº 2206.00.90, 2208.70.00 e 2208.90.00.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143863
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143863/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143863"
-sha256_texto: "30fec1c4b9ddb3ff42de3a2e2691a70523723e0d19d15f98b032ed4945fd297d"
+sha256_texto: "566d89b1e02e0d6949dccfd5cbf9582043ae6f17761ee7df10871e1d5b4e2bbe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 101, de 8 de junho de 1990
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, tendo em
 
 DECLARA que o valor do BTN Fiscal, no período de 05 a 11 de junho de 1990, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (Cr$)</p>    </td>   </tr>   <tr>    <td>    <p>05.06.90</p>    </td>    <td>    <p>44,1733</p>    </td>   </tr>   <tr>    <td>    <p>06.06.90</p>    </td>    <td>    <p>44,2707</p>    </td>   </tr>   <tr>    <td>    <p>07.06.90</p>    </td>    <td>    <p>44,3682</p>    </td>   </tr>   <tr>    <td>    <p>08.06.90</p>    </td>    <td>    <p>44,4660</p>    </td>   </tr>   <tr>    <td>    <p>09.06.90</p>    </td>    <td>    <p>44,5639</p>    </td>   </tr>   <tr>    <td>    <p>10.06.90</p>    </td>    <td>    <p>44,5639</p>    </td>   </tr>   <tr>    <td>    <p>11.06.90</p>    </td>    <td>    <p>44,5639</p>    </td>   </tr>  </table>
+| DIA | VALOR (Cr$) |
+| --- | --- |
+| 05.06.90 | 44,1733 |
+| 06.06.90 | 44,2707 |
+| 07.06.90 | 44,3682 |
+| 08.06.90 | 44,4660 |
+| 09.06.90 | 44,5639 |
+| 10.06.90 | 44,5639 |
+| 11.06.90 | 44,5639 |
 
 SANDRO MARTINS SILVA
 

@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia.
 
-<table><tr></tr><tr><td><p>Razão Social/Nome fantasia/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Tipo de Habilitação</p></td><td><p>Código da Habilitação</p></td><td><p>Serviços</p></td></tr><tr><td><p>HOSPITAL SAO CARLOS / HOSPITAL BENEFICENTE SAO CARLOS / FARROUPILHA/RS</p></td><td><p>2240335</p></td><td><p>89.847.370/0001-72</p></td><td><p>Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia.</p></td><td><p>25.02</p></td><td><p>155/001</p><p>155/003</p></td></tr></table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | Tipo de Habilitação | Código da Habilitação | Serviços |
+| --- | --- | --- | --- | --- | --- |
+| HOSPITAL SAO CARLOS / HOSPITAL BENEFICENTE SAO CARLOS / FARROUPILHA/RS | 2240335 | 89.847.370/0001-72 | Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia. | 25.02 | 155/001<br>155/003 |
 
 **Art. 2º** O custeio do incentivo financeiro gerado por esta habilitação correrá por conta de realocação do Teto MAC do Fundo Municipal de Caxias do Sul/RS para o Fundo Municipal de Farroupilha/RS.
 

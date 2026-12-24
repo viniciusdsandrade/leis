@@ -31,7 +31,23 @@ Diretor de Desenvolvimento Setorial
 
 Relatório de Divulgação de Resultados
 
-<table><tr></tr><tr><td><p>DIRETORIA: Diretoria de Desenvolvimento Setorial</p></td></tr><tr><td><p>PERÍODO DO TELETRABALHO:</p></td><td><p>01/10/2019 a 31/12/2019</p></td></tr><tr><td><p>Nº DO PLANO DE TRABALHO</p></td><td><p>UNIDADE ADMINISTRATIVA</p></td><td><p>Nº DE SERVIDORES PARTICIPANTES</p></td><td><p>RESULTADO ALCANÇADO</p></td></tr><tr><td><p>02/2019</p></td><td><p>COIME/GEEIQ</p></td><td><p>2</p></td><td><p>145%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COAIM/GEIRS</p></td><td><p>7</p></td><td><p>124%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COARE/GEIRS</p></td><td><p>1</p></td><td><p>101%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COGED/GEIRS</p></td><td><p>2</p></td><td><p>108%</p></td></tr><tr><td><p>01/2018</p></td><td><p>NÚCLEOS</p></td><td><p>21</p></td><td><p>140%</p></td></tr><tr><td><p>01/2019</p></td><td><p>COAED/GEIRS</p></td><td><p>1</p></td><td><p>129%</p></td></tr><tr><td><p>01/2018</p></td><td><p>COREP/GASNT</p></td><td><p>2**</p></td><td><p>145%</p></td></tr><tr><td><p>02/2018</p></td><td><p>COCTT/GASNT</p></td><td><p>1</p></td><td><p>104%</p></td></tr><tr><td><p>01/2019</p></td><td><p>ASSNT/DIRAD-DIDES</p></td><td><p>1</p></td><td><p>109%</p></td></tr><tr><td><p>03/2019</p></td><td><p>CODAD/GEPIN</p></td><td><p>2</p></td><td><p>131%</p></td></tr><tr><td><p>05/2019</p></td><td><p>GEPIN</p></td><td><p>1</p></td><td><p>326%</p></td></tr><tr><td><p>03/2019</p></td><td><p>COEST/GEPIN</p></td><td><p>2</p></td><td><p>106%</p></td></tr><tr><td><p>04/2019</p></td><td><p>COINE/GEPIN</p></td><td><p>3*</p></td><td><p>103%</p></td></tr></table>
+| DIRETORIA: Diretoria de Desenvolvimento Setorial |  |  |  |
+| --- | --- | --- | --- |
+| PERÍODO DO TELETRABALHO: | 01/10/2019 a 31/12/2019 |  |  |
+| Nº DO PLANO DE TRABALHO | UNIDADE ADMINISTRATIVA | Nº DE SERVIDORES PARTICIPANTES | RESULTADO ALCANÇADO |
+| 02/2019 | COIME/GEEIQ | 2 | 145% |
+| 01/2018 | COAIM/GEIRS | 7 | 124% |
+| 01/2018 | COARE/GEIRS | 1 | 101% |
+| 01/2018 | COGED/GEIRS | 2 | 108% |
+| 01/2018 | NÚCLEOS | 21 | 140% |
+| 01/2019 | COAED/GEIRS | 1 | 129% |
+| 01/2018 | COREP/GASNT | 2\*\* | 145% |
+| 02/2018 | COCTT/GASNT | 1 | 104% |
+| 01/2019 | ASSNT/DIRAD-DIDES | 1 | 109% |
+| 03/2019 | CODAD/GEPIN | 2 | 131% |
+| 05/2019 | GEPIN | 1 | 326% |
+| 03/2019 | COEST/GEPIN | 2 | 106% |
+| 04/2019 | COINE/GEPIN | 3\* | 103% |
 
 (\*) Média de servidores em teletrabalho no período.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45027/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45027/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45027"
-sha256_texto: "eb2645acef320fbf063c9cb57068cf646b8b24c3286f636c505817004ee51a8b"
+sha256_texto: "c585ffaa8353e61fe2d8247626d8b51fe44e4701dfe1c3cc99169c96c95d0051"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MRA nº 33, de 19 de agosto de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM MARÍLIA, no uso das atribuições qu
 
 **Art. 1°** Incluir no Registro de Ajudantes de Despachante Aduaneiro, a seguinte inscrição:
 
-<table>   <tr>    <td>    <p>CPF </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>360.833. 258-89 </p>    </td>    <td>    <p>JESSICA MENDES PESTANA DOS SANTOS </p>    </td>    <td>    <p>13830.721474/2013- 91 </p>    </td>   </tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 360.833. 258-89 | JESSICA MENDES PESTANA DOS SANTOS | 13830.721474/2013- 91 |
 
 **Art. 2°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

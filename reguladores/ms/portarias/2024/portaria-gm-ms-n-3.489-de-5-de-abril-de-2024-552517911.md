@@ -39,4 +39,7 @@ NÍSIA TRINDADE LIMA
 
 VALORES DESTINADOS AOS MUNICÍPIOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>Mimoso do Sul</p></td>      <td rowspan="1" colspan="1"><p>320340</p></td>      <td rowspan="1" colspan="1"><p>R$ 64.613,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>Cáceres</p></td>      <td rowspan="1" colspan="1"><p>510250</p></td>      <td rowspan="1" colspan="1"><p>R$ 292.131,00</p></td>     </tr>    </tbody>   </table>
+| UF | GESTÃO MUNICIPAL | IBGE | TOTAL |
+| --- | --- | --- | --- |
+| ES | Mimoso do Sul | 320340 | R$ 64.613,00 |
+| MT | Cáceres | 510250 | R$ 292.131,00 |

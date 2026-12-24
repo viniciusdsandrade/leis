@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 MUNICÍPIOS CREDENCIADOS - UNIDADE ODONTOLÓGICA MÓVEL
 
-<table><tr></tr><tr><td><p>Estado</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>UOM - Novo Credenciamento</p></td><td><p>UOM -Total após Credenciamento</p></td></tr><tr><td><p>TO</p></td><td><p>170550</p></td><td><p>Colinas do Tocantins</p></td><td><p>1</p></td><td><p>1</p></td></tr></table>
+| Estado | IBGE | Município | UOM - Novo Credenciamento | UOM -Total após Credenciamento |
+| --- | --- | --- | --- | --- |
+| TO | 170550 | Colinas do Tocantins | 1 | 1 |

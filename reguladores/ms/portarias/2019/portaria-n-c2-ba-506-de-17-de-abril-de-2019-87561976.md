@@ -31,7 +31,9 @@ Considerando a avaliação da Coordenação Geral de Atenção Especializada do 
 
 **Art. 1º** Fica desabilitado como Serviço de Oncologia Pediátrica, código 17.09, o estabelecimento a seguir relacionado:
 
-<table><tr></tr><tr><td><p>ESTABELECIMENTO/MUNICÍPIO/UF</p></td><td><p>CNES</p></td><td><p>HABILITAÇÃO</p></td><td><p>CNPJ</p></td></tr><tr><td><p>HOSPITAL SANTO AMARO - Associação Santamarense de Beneficência do Guarujá/SP</p></td><td><p>2754843</p></td><td><p>Serviço de Oncologia Pediátrica (17.09)</p></td><td><p>48697338/0001-70</p></td></tr></table>
+| ESTABELECIMENTO/MUNICÍPIO/UF | CNES | HABILITAÇÃO | CNPJ |
+| --- | --- | --- | --- |
+| HOSPITAL SANTO AMARO - Associação Santamarense de Beneficência do Guarujá/SP | 2754843 | Serviço de Oncologia Pediátrica (17.09) | 48697338/0001-70 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

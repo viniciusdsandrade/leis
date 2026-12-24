@@ -37,11 +37,27 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 04 DF 02</p></td></tr><tr><td><p>II - Denominação: Banco de Órgãos e Tecidos do Distrito Federal</p></td></tr><tr><td><p>III - CNPJ: 00.394.700/0019-37</p></td></tr><tr><td><p>IV - CNES: 3206874</p></td></tr><tr><td><p>V - Endereço: SMHS Quadra 101, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.</p></td></tr></table>
+I - Nº do SNT 3 51 04 DF 02
+
+II - Denominação: Banco de Órgãos e Tecidos do Distrito Federal
+
+III - CNPJ: 00.394.700/0019-37
+
+IV - CNES: 3206874
+
+V - Endereço: SMHS Quadra 101, Bairro: Asa Sul, Brasília/DF, CEP: 70.335-900.
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 08 SP 04</p></td></tr><tr><td><p>II - Denominação: Hospital das Clínicas da UNICAMP de Campinas</p></td></tr><tr><td><p>III - CNPJ: 46.068.425/0001-33</p></td></tr><tr><td><p>IV - CNES: 2079798</p></td></tr><tr><td><p>V - Endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.</p></td></tr></table>
+I - Nº do SNT 3 51 08 SP 04
+
+II - Denominação: Hospital das Clínicas da UNICAMP de Campinas
+
+III - CNPJ: 46.068.425/0001-33
+
+IV - CNES: 2079798
+
+V - Endereço: Rua Vital Brasil, n° 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

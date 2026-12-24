@@ -25,6 +25,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade do Sul de Santa Catarina – UNISUL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LOGTEC DESENVOLVIMENTO EM SERVICOS DE INFORMATICA LTDA - ME</p> </td> <td> <p> </p> <p>01.733.130/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0082018, nome: SUPERCAIXA, versão:18.01.001, código MD5:</p> <p>aea3fe845dce529290094cbdcfb78c2e</p> <p>SuperCaixa</p> </td> </tr><tr><td> <p> </p> <p>TRIER COMERCIO DE SOFTWARES S.A.</p> </td> <td> <p> </p> <p>03.009.299/0001-33</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0092018, nome: USUALPDV, versão: 01.01.001, código MD5:</p> <p>b672a7b715d2da61597971593c09edea</p> <p>UsualPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LOGTEC DESENVOLVIMENTO EM SERVICOS DE INFORMATICA LTDA - ME | 01.733.130/0001-04 | Laudo de Análise Funcional PAF-ECF número: UNS0082018, nome: SUPERCAIXA, versão:18.01.001, código MD5:<br>aea3fe845dce529290094cbdcfb78c2e<br>SuperCaixa |
+| TRIER COMERCIO DE SOFTWARES S.A. | 03.009.299/0001-33 | Laudo de Análise Funcional PAF-ECF número: UNS0092018, nome: USUALPDV, versão: 01.01.001, código MD5:<br>b672a7b715d2da61597971593c09edea<br>UsualPDV |
 
 BRUNO PESSANHA NEGRIS

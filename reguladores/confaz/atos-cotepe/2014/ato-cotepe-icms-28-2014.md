@@ -25,7 +25,13 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art 1º** Ficam acrescidos ao Anexo Único do Ato COTEPE/ICMS 50/13 , de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p> NOME </p> </td> <td> <p> CNPJ </p> </td> </tr><tr><td> <p> 46 </p> </td> <td> <p> ESPN PRODUCTIONS INC. </p> </td> <td> <p> 19.977.802/0001-84 </p> </td> </tr><tr><td> <p> 47 </p> </td> <td> <p> FEDERATION FRANCAISE DE FOOTBALL </p> </td> <td> <p> 20.421.956/0001-74 </p> </td> </tr><tr><td> <p> 48 </p> </td> <td> <p> CROATIAN FOOTBALL FEDERATION </p> </td> <td> <p> 20.048.612/0001-61 </p> </td> </tr><tr><td> <p> 49 </p> </td> <td> <p> ZDF ZWEITES DEUTSCHES FERNSEHEN </p> </td> <td> <p> 20.409.259/0001-06 </p> </td> </tr><tr><td> <p> 50 </p> </td> <td> <p> INFRONT HOSPITALITY MANAGEMENT AG </p> </td> <td> <p> 17.938.843/0001-36 </p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 46 | ESPN PRODUCTIONS INC. | 19.977.802/0001-84 |
+| 47 | FEDERATION FRANCAISE DE FOOTBALL | 20.421.956/0001-74 |
+| 48 | CROATIAN FOOTBALL FEDERATION | 20.048.612/0001-61 |
+| 49 | ZDF ZWEITES DEUTSCHES FERNSEHEN | 20.409.259/0001-06 |
+| 50 | INFRONT HOSPITALITY MANAGEMENT AG | 17.938.843/0001-36 |
 
 **Art 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -25,7 +25,11 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **Art 1º** Ficam acrescidos ao Anexo Único do Ato COTEPE/ICMS 50/13 , de 21 de novembro 2013, as seguintes pessoas beneficiadas:
 
-<table><tbody><tr><td> <p> </p> </td> <td> <p> NOME </p> </td> <td> <p> CNPJ </p> </td> </tr><tr><td> <p> 43 </p> </td> <td> <p> FEDERATION CAMEROUNAISE DE FOOTBALL (FECAFOTT) </p> </td> <td> <p> 20.352.592/0001-18 </p> </td> </tr><tr><td> <p> 44 </p> </td> <td> <p> C.S.M PROJETOS ORGANIZAÇÃO DE EVENTOS SPE LTDA </p> </td> <td> <p> 18.546.933/0001-44 </p> </td> </tr><tr><td> <p> 45 </p> </td> <td> <p> FEDERACION NACIONAL AUTONOMA DE FUTBOL DE HONDURAS - FENAFUTH </p> </td> <td> <p> 20.350.287/0001-97 </p> </td> </tr></tbody></table>
+|  | NOME | CNPJ |
+| --- | --- | --- |
+| 43 | FEDERATION CAMEROUNAISE DE FOOTBALL (FECAFOTT) | 20.352.592/0001-18 |
+| 44 | C.S.M PROJETOS ORGANIZAÇÃO DE EVENTOS SPE LTDA | 18.546.933/0001-44 |
+| 45 | FEDERACION NACIONAL AUTONOMA DE FUTBOL DE HONDURAS - FENAFUTH | 20.350.287/0001-97 |
 
 **Art 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

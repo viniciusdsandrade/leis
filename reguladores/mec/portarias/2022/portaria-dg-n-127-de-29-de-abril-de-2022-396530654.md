@@ -25,12 +25,21 @@ ANDERSON ROZENO BOZETTI BATISTA
 
 ## ANEXO I — CURSO/DISCIPLINA: ADMINISTRAÇÃO - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Não houve candidatos habilitados.</p></td>     </tr>    </tbody>   </table>
+Não houve candidatos habilitados.
 
 ## ANEXO II — CURSO/DISCIPLINA: GEOLOGIA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº. INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>014</p></td>      <td rowspan="1" colspan="1"><p>AURÉLIO FAGUNDES SILVA</p></td>      <td rowspan="1" colspan="1"><p>78,20</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>036</p></td>      <td rowspan="1" colspan="1"><p>THAYLA ALMEIDA TEIXEIRA VIEIRA</p></td>      <td rowspan="1" colspan="1"><p>60,80</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| Nº. INSCRIÇÃO | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 014 | AURÉLIO FAGUNDES SILVA | 78,20 | 1º |
+| 036 | THAYLA ALMEIDA TEIXEIRA VIEIRA | 60,80 | 2º |
 
 ## ANEXO III — CURSO/DISCIPLINA: SOCIOLOGIA - 40 HORAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº. INSCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>029</p></td>      <td rowspan="1" colspan="1"><p>LARISSA DE ALBUQUERQUE SILVA</p></td>      <td rowspan="1" colspan="1"><p>77,56</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>010</p></td>      <td rowspan="1" colspan="1"><p>DANIELA CRISTINA NEVES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>72,60</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>034</p></td>      <td rowspan="1" colspan="1"><p>LUCAS FERREIRA PIMENTEL</p></td>      <td rowspan="1" colspan="1"><p>55,20</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>032</p></td>      <td rowspan="1" colspan="1"><p>GUILHERME ALVES BARBOSA COGO</p></td>      <td rowspan="1" colspan="1"><p>53,39</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>035</p></td>      <td rowspan="1" colspan="1"><p>LÓISE ARAUJO GUIMARÃES</p></td>      <td rowspan="1" colspan="1"><p>38,60</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| Nº. INSCRIÇÃO | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| 029 | LARISSA DE ALBUQUERQUE SILVA | 77,56 | 1º |
+| 010 | DANIELA CRISTINA NEVES DE OLIVEIRA | 72,60 | 2º |
+| 034 | LUCAS FERREIRA PIMENTEL | 55,20 | 3º |
+| 032 | GUILHERME ALVES BARBOSA COGO | 53,39 | 4º |
+| 035 | LÓISE ARAUJO GUIMARÃES | 38,60 | 5º |

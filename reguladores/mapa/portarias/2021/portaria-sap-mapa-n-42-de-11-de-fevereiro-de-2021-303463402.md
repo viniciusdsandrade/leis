@@ -23,7 +23,9 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO DA AGRICULTURA, PECUÁRIA E 
 
 **Art. 1º** Revogar o item 75 do anexo da Portaria nº SAP/MAPA 2.522, de 3 de junho de 2019, o qual cancela a Licença de Pescador Profissional do senhor:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>MOTIVO DO CANCELAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>REGINALDO DOS REIS SOUZA</p></td>      <td rowspan="1" colspan="1"><p>573.957.136-72</p></td>      <td rowspan="1" colspan="1"><p>00361.004122/2012-18</p></td>      <td rowspan="1" colspan="1"><p>Inciso I do Artigo 17 da Instrução Normativa MPA nº 06, de 29 de junho de 2012</p></td>     </tr>    </tbody>   </table>
+| Nº | NOME | CPF | PROCESSO | MOTIVO DO CANCELAMENTO |
+| --- | --- | --- | --- | --- |
+| 75 | REGINALDO DOS REIS SOUZA | 573.957.136-72 | 00361.004122/2012-18 | Inciso I do Artigo 17 da Instrução Normativa MPA nº 06, de 29 de junho de 2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

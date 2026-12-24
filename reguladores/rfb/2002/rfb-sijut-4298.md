@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4298/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4298/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4298"
-sha256_texto: "347c1a055a71b4422aeb680bafcdf30205a7549d29a403570e2b8e5f971de5a3"
+sha256_texto: "875abdbfe4447301c31408ea47afaafa121d71f9f33e52614b8f233f2df8e1a0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 29, de 7 de junho de 2002
@@ -35,4 +35,12 @@ TABELA DE ENQUADRAMENTO DAS MARCAS DE CIGARROS
 
 I SOUZA CRUZ S/A DERBY PRATA 07/02/2002 I SOUZA CRUZ S/A DERBY VERMELHO 07/02/2002 I SOUZA CRUZ S/A DERBY AZUL 07/02/2002 III - BOX SOUZA CRUZ S/A ROMEO & JULIETA 18/02/2002 III - BOX SOUZA CRUZ S/A LUCKY STRIKE WHITE 04/02/2002 III - BOX SOUZA CRUZ S/A FREE, na versão 4 21/02/2002 III - BOX SOUZA CRUZ S/A FREE, na versão 1 21/02/2002
 
-<table>   <tbody><tr>    <td>    <p>C0LASSE FISCAL </p>    </td>    <td>     <p>EMPRESA FABRICANTE </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>VIGÊNCIA </p>     </td>    </tr>   <tr>    <td>    <p>I </p>    </td>    <td>    <p>SOUZA CRUZ S/A </p>     </td>    <td>    <p>DERBY PRATA </p>    </td>    <td>    <p>07/02/2002 </p>    </td>    </tr>    <tr>    <td>    <p>I </p>    </td>    <td>    <p>SOUZA CRUZ S/A </p>    </td>    <td>     <p>DERBY VERMELHO </p>    </td>    <td>    <p>07/02/2002 </p>    </td>    </tr>   <tr>    <td>     <p>I </p>    </td>    <td>    <p>SOUZA CRUZ S/A </p>    </td>    <td>    <p>DERBY    AZUL </p>     </td>    <td>    <p>07/02/2002    </p>    </td>    </tr>   <tr>    <td>    <p>III -    BOX </p>     </td>    <td>    <p>SOUZA CRUZ S/A </p>    </td>    <td>    <p>ROMEO &amp; JULIETA </p>    </td>     <td>    <p>18/02/2002 </p>    </td>    </tr>   <tr>    <td>    <p>III - BOX </p>    </td>     <td>    <p>SOUZA CRUZ S/A </p>    </td>    <td>    <p>LUCKY STRIKE WHITE </p>    </td>    <td>    <p>04/02/2002 </p>     </td>    </tr>   <tr>    <td>    <p>III - BOX </p>    </td>    <td>    <p>SOUZA CRUZ S/A </p>     </td>    <td>    <p>FREE, na versão 4 </p>    </td>    <td>    <p>21/02/2002 </p>    </td>    </tr>    <tr>    <td>    <p>III - BOX </p>    </td>    <td>    <p>SOUZA CRUZ S/A </p>    </td>    <td>     <p>FREE, na versão 1 </p>    </td>    <td>    <p>21/02/2002 </p>    </td>    </tr>  </tbody></table>
+| C0LASSE FISCAL | EMPRESA FABRICANTE | MARCA COMERCIAL | VIGÊNCIA |
+| --- | --- | --- | --- |
+| I | SOUZA CRUZ S/A | DERBY PRATA | 07/02/2002 |
+| I | SOUZA CRUZ S/A | DERBY VERMELHO | 07/02/2002 |
+| I | SOUZA CRUZ S/A | DERBY AZUL | 07/02/2002 |
+| III - BOX | SOUZA CRUZ S/A | ROMEO &amp; JULIETA | 18/02/2002 |
+| III - BOX | SOUZA CRUZ S/A | LUCKY STRIKE WHITE | 04/02/2002 |
+| III - BOX | SOUZA CRUZ S/A | FREE, na versão 4 | 21/02/2002 |
+| III - BOX | SOUZA CRUZ S/A | FREE, na versão 1 | 21/02/2002 |

@@ -33,7 +33,14 @@ I - os itens 8.0, 13.0, 14.0, 15.0, 16.0 e 22.0 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>03.008.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>03.013.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas energéticas em embalagem com capacidade inferior a 600ml</p> </td> </tr><tr><td> <p>14.0</p> </td> <td> <p>03.014.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml</p> </td> </tr><tr><td> <p>15.0</p> </td> <td> <p>03.015.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade inferior a 600ml</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>03.016.00</p> </td> <td> <p>2106.90</p> <p>2202.99.00</p> </td> <td> <p>Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade igual ou superior a 600ml</p> </td> </tr><tr><td> <p>22.0</p> </td> <td> <p>03.022.00</p> </td> <td> <p>2202.91.00</p> </td> <td> <p>Cerveja sem álcool</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 8.0 | 03.008.00 | 2202.99.00 | Outras águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente |
+| 13.0 | 03.013.00 | 2106.90<br>2202.99.00 | Bebidas energéticas em embalagem com capacidade inferior a 600ml |
+| 14.0 | 03.014.00 | 2106.90<br>2202.99.00 | Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml |
+| 15.0 | 03.015.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade inferior a 600ml |
+| 16.0 | 03.016.00 | 2106.90<br>2202.99.00 | Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade igual ou superior a 600ml |
+| 22.0 | 03.022.00 | 2202.91.00 | Cerveja sem álcool |
 
 ”;
 
@@ -41,7 +48,9 @@ II - o item 5.0 do Anexo X:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>09.005.00</p> </td> <td> <p>8539.50.00</p> </td> <td> <p>Lâmpadas de LED (Diodos Emissores de Luz)</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 5.0 | 09.005.00 | 8539.50.00 | Lâmpadas de LED (Diodos Emissores de Luz) |
 
 ”;
 
@@ -49,13 +58,21 @@ III - os itens 30.0 e 30.1 do Anexo XI:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>30.0</p> </td> <td> <p>10.030.00</p> </td> <td> <p>6907</p> </td> <td> <p>Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento</p> </td> </tr><tr><td> <p>30.1</p> </td> <td> <p>10.030.01</p> </td> <td> <p>6907</p> </td> <td> <p>Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte.</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 30.0 | 10.030.00 | 6907 | Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento |
+| 30.1 | 10.030.01 | 6907 | Cubos, pastilhas e artigos semelhantes de cerâmica, mesmo com suporte. |
 
 ”;
 
 IV - os itens 112.0 a 115.0 do Anexo XVIII:
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>112.0</p> </td> <td> <p>17.112.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos</p> </td> </tr><tr><td> <p>113.0</p> </td> <td> <p>17.113.00</p> </td> <td> <p>2101.20</p> <p>2202.99.00</p> </td> <td> <p>Bebidas prontas à base de mate ou chá</p> </td> </tr><tr><td> <p>114.0</p> </td> <td> <p>17.114.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Bebidas prontas à base de café</p> </td> </tr><tr><td> <p>115.0</p> </td> <td> <p>17.115.00</p> </td> <td> <p>2202.99.00</p> </td> <td> <p>Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 112.0 | 17.112.00 | 2202.99.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos |
+| 113.0 | 17.113.00 | 2101.20<br>2202.99.00 | Bebidas prontas à base de mate ou chá |
+| 114.0 | 17.114.00 | 2202.99.00 | Bebidas prontas à base de café |
+| 115.0 | 17.115.00 | 2202.99.00 | Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas |
 
 ”;
 
@@ -63,7 +80,11 @@ V - os itens 67.1, 68.0 e 74.0 do Anexo XXII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>67.1</p> </td> <td> <p>21.067.01</p> </td> <td> <p>8528.62.00</p> </td> <td> <p>Projetores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina</p> </td> </tr><tr><td> <p>68.0</p> </td> <td> <p>21.068.00</p> </td> <td> <p>8528.52.20</p> </td> <td> <p>Outros monitores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina, policromáticos</p> </td> </tr><tr><td> <p>74.0</p> </td> <td> <p>21.074.00</p> </td> <td> <p>9006.59</p> </td> <td> <p>Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 67.1 | 21.067.01 | 8528.62.00 | Projetores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina |
+| 68.0 | 21.068.00 | 8528.52.20 | Outros monitores capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 84.71 e concebidos para serem utilizados com esta máquina, policromáticos |
+| 74.0 | 21.074.00 | 9006.59 | Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão |
 
 ”.
 

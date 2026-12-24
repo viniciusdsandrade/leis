@@ -27,7 +27,12 @@ Onde se lê:
 
 **Art. 21.** São as modalidades de bolsas a serem concedidas no âmbito do PRP, e seus respectivos valores:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Modalidade de bolsa</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I</p></td>      <td rowspan="1" colspan="1"><p>Coordenador Institucional</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II</p></td>      <td rowspan="1" colspan="1"><p>Docente Orientador</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III</p></td>      <td rowspan="1" colspan="1"><p>Preceptor</p></td>      <td rowspan="1" colspan="1"><p>R$ 765,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV</p></td>      <td rowspan="1" colspan="1"><p>Residente</p></td>      <td rowspan="1" colspan="1"><p>R$ 400,00</p></td>     </tr>    </tbody>   </table>
+|  | Modalidade de bolsa | Valor |
+| --- | --- | --- |
+| I | Coordenador Institucional | R$ 1.500,00 |
+| II | Docente Orientador | R$ 1.400,00 |
+| III | Preceptor | R$ 765,00 |
+| IV | Residente | R$ 400,00 |
 
 Leia-se:
 

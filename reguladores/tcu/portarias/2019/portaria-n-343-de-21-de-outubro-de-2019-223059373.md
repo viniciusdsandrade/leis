@@ -37,7 +37,10 @@ Ampliação de limite de empenho e movimentação financeira
 
 Em Reais
 
-<table><tr></tr><tr><td><p>Projeto/Atividade</p></td><td><p>Natureza de Despesa</p></td><td><p>Fonte</p></td><td><p>Valor</p></td></tr><tr><td><p>01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais - PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</p></td><td><p>4.4.90.00</p></td><td><p>0100</p></td><td><p>16.159,00</p></td></tr><tr><td><p>Total</p></td><td><p>16.159,00</p></td></tr></table>
+| Projeto/Atividade | Natureza de Despesa | Fonte | Valor |
+| --- | --- | --- | --- |
+| 01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais - PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais) | 4.4.90.00 | 0100 | 16.159,00 |
+| Total | 16.159,00 |  |  |
 
 ## ANEXO II
 
@@ -49,4 +52,9 @@ Demonstrativo da dotação orçamentária aprovada na LOA 2019 e limitação de 
 
 Em Reais
 
-<table><tr></tr><tr><td><p>Ação</p></td><td><p>Natureza de Despesa</p></td><td><p>Dotação Autorizada</p></td><td><p>Limitação de Empenho e Movimentação Financeira</p></td></tr><tr><td><p>01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais - PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais)</p></td><td><p>4.4.90.00</p></td><td><p>22.951.335,00</p></td><td><p>0,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>22.951.335,00</p></td><td><p>0,00</p></td></tr><tr><td><p></p><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>UNIDADE ORÇAMENTÁRIA</p></td><td><p>Dotação Total Autorizada</p></td><td><p>Limitação de Empenho e Movimentação Financeira</p></td></tr><tr><td><p>TRIBUNAL DE CONTAS DA UNIÃO</p></td><td><p>2.233.179.976,00</p></td><td><p>0,00</p></td></tr></table>
+| Ação | Natureza de Despesa | Dotação Autorizada | Limitação de Empenho e Movimentação Financeira |
+| --- | --- | --- | --- |
+| 01.032.0550.4018.0001 - Fiscalização da Aplicação dos Recursos Públicos Federais - PO 0000 (Fiscalização da Aplicação dos Recursos Públicos Federais) | 4.4.90.00 | 22.951.335,00 | 0,00 |
+| TOTAL | 22.951.335,00 | 0,00 |  |
+| UNIDADE ORÇAMENTÁRIA | Dotação Total Autorizada | Limitação de Empenho e Movimentação Financeira |  |
+| TRIBUNAL DE CONTAS DA UNIÃO | 2.233.179.976,00 | 0,00 |  |

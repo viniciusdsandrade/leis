@@ -38,75 +38,197 @@ Os representantes das unidades federadas signatárias do Protocolo ICMS 41/06 me
 
 1\. Termo Descritivo Funcional:
 
-<table><tr><td>     <p>      Número     </p>    </td>    <td>     <p>      Data da emissão     </p>    </td>    <td>     <p>      Finalidade (análise inicial ou de revisão)     </p>    </td>    <td>     <p>      Legislação aplicável/ data do protocolo     </p>    </td>    <td>     <p>      Laudo da     </p>     <p>      análise estrutural     </p>    </td>   </tr><tr><td>     <p>      017/2009     </p>    </td>    <td>     <p>      27/11/2009     </p>    </td>    <td>     <p>      Análise Revisão/ inovação tecnológica     </p>    </td>    <td>     <p>                     Conv. ICMS 85/01                   ,     </p>     <p>      até alterações do     </p>     <p>      Conv. ICMS 80/07     </p>    </td>    <td>     <p>      Universidade do Estado de Santa Catarina - UDESC -  019/2009     </p>    </td>   </tr></table>
+| Número | Data da emissão | Finalidade (análise inicial ou de revisão) | Legislação aplicável/ data do protocolo | Laudo da<br>análise estrutural |
+| --- | --- | --- | --- | --- |
+| 017/2009 | 27/11/2009 | Análise Revisão/ inovação tecnológica | Conv. ICMS 85/01 ,<br>até alterações do<br>Conv. ICMS 80/07 | Universidade do Estado de Santa Catarina - UDESC - 019/2009 |
 
 2\. Identificação do equipamento e do Software Básico:
 
-<table><tr><td colspan="3">     <p>      Equipamento     </p>    </td>    <td colspan="3">     <p>      Software básico     </p>    </td>   </tr><tr><td>     <p>      Tipo     </p>    </td>    <td>     <p>      Marca     </p>    </td>    <td>     <p>      Modelo     </p>    </td>    <td>     <p>      Versão     </p>    </td>    <td>     <p>      Checksum     </p>    </td>    <td>     <p>      Dispositivo     </p>    </td>   </tr><tr><td>     <p>      ECF-IF     </p>    </td>    <td>     <p>      Bematech     </p>    </td>    <td>     <p>      MP-4000 TH FI     </p>    </td>    <td>     <p>      01.00.02     </p>    </td>    <td>     <p>      2E91     </p>    </td>    <td>     <p>             OTP  EPROM AM27C4001 ou AM27C040       </p><p></p>               </td>   </tr><tr><td colspan="6">     <p>      Autenticação do arquivo binário do Software  Básico:     </p>    </td>   </tr><tr><td colspan="6">     <p>      MD5: 0AD150CB501666E5C63E4ED013ED33D4     </p>    </td>   </tr><tr><td colspan="6">     <p>      SHA1: A2432543AA9BC86F78E6A86D8CB61C3C62C49432     </p>    </td>   </tr><tr><td colspan="6">     <p>      O código nacional de identificação de equipamento  ecf (cniee) para este modelo e versão de software básico é: 03.21.02     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">Equipamento</td><td colspan="3">Software básico</td></tr>
+<tr><td>Tipo</td><td>Marca</td><td>Modelo</td><td>Versão</td><td>Checksum</td><td>Dispositivo</td></tr>
+<tr><td>ECF-IF</td><td>Bematech</td><td>MP-4000 TH FI</td><td>01.00.02</td><td>2E91</td><td>OTP EPROM AM27C4001 ou AM27C040</td></tr>
+<tr><td colspan="6">Autenticação do arquivo binário do Software Básico:</td></tr>
+<tr><td colspan="6">MD5: 0AD150CB501666E5C63E4ED013ED33D4</td></tr>
+<tr><td colspan="6">SHA1: A2432543AA9BC86F78E6A86D8CB61C3C62C49432</td></tr>
+<tr><td colspan="6">O código nacional de identificação de equipamento ecf (cniee) para este modelo e versão de software básico é: 03.21.02</td></tr>
+</table>
 
 2.1. Identificação e codificação do número de fabricaçãodo equipamento:
 
-<table><tr><td>     <p>      FORMATAÇAO GERAL:     </p>     <p>      FFMMAALLLLLLLLLLLLLL     </p>    </td>    <td>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      FF (COD. FABRICANTE):     </p>    </td>    <td>     <p>      BE     </p>    </td>   </tr><tr><td>     <p>      MM (MODELO):     </p>    </td>    <td>     <p>      09     </p>    </td>   </tr><tr><td>     <p>      AA     </p>    </td>    <td>     <p>      Ano de fabricação do equipamento     </p>    </td>   </tr><tr><td>     <p>      LLLLLLLLLLLLLL     </p>    </td>    <td>     <p>      Caracteres seqüenciais livres atribuídos pelo  fabricante     </p>    </td>   </tr></table>
+| FORMATAÇAO GERAL:<br>FFMMAALLLLLLLLLLLLLL |  |
+| --- | --- |
+| FF (COD. FABRICANTE): | BE |
+| MM (MODELO): | 09 |
+| AA | Ano de fabricação do equipamento |
+| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
 
 3\. Identificação do fabricante:
 
-<table><tr><td>     <p>      Razão Social     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      Inscrição Estadual (no estado de localização)     </p>    </td>   </tr><tr><td>     <p>      Bematech S/A     </p>    </td>    <td>     <p>      82.373.077/0001-71     </p>    </td>    <td>     <p>      10181465-30     </p>    </td>   </tr></table>
+| Razão Social | CNPJ | Inscrição Estadual (no estado de localização) |
+| --- | --- | --- |
+| Bematech S/A | 82.373.077/0001-71 | 10181465-30 |
 
 4\. Operações de cancelamentos:
 
-<table><tr><td colspan="14">     <p>      Cancelamentos     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Cupom emitido     </p>    </td>    <td colspan="2">     <p>      Cupom em emissão     </p>    </td>    <td colspan="2">     <p>      Operação acresc. item     </p>    </td>    <td colspan="2">     <p>      Operação desconto item     </p>    </td>    <td colspan="2">     <p>      Operação acresc. subtotal     </p>    </td>    <td colspan="2">     <p>      Operação desconto subtotal     </p>    </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="14">Cancelamentos</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom emitido</td><td colspan="2">Cupom em emissão</td><td colspan="2">Operação acresc. item</td><td colspan="2">Operação desconto item</td><td colspan="2">Operação acresc. subtotal</td><td colspan="2">Operação desconto subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td></tr>
+</table>
 
 5\. Operações de acréscimos e descontos:
 
-<table><tr><td colspan="4">     <p>      Acréscimos     </p>    </td>    <td colspan="4">     <p>      Descontos     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      Parametrizável     </p>    </td>    <td>     <p>      SIM     </p>    </td>    <td>     <p>      Parametrizável     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="4">Acréscimos</td><td colspan="4">Descontos</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>SIM</td><td>Parametrizável</td><td>SIM</td><td>Parametrizável</td></tr>
+</table>
 
 6\. Totalizadores:
 
-<table><tr><td>     <p>      Denominação     </p>    </td>    <td>     <p>      Qtde     </p>    </td>    <td>     <p>      Identificação textual     </p>    </td>   </tr><tr><td>     <p>      Totalizador Geral     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      TOTALIZADOR GERAL     </p>    </td>   </tr><tr><td>     <p>      Venda Bruta Diária     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      VENDA BRUTA DIÁRIA     </p>    </td>   </tr><tr><td>     <p>      Cancelamento de ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      CANCELAMENTO ICMS     </p>    </td>   </tr><tr><td>     <p>      Cancelamento de ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      CANCELAMENTO ISSQN     </p>    </td>   </tr><tr><td>     <p>      Desconto ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      DESCONTO ICMS     </p>    </td>   </tr><tr><td>     <p>      Desconto ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      DESCONTO ISSQN     </p>    </td>   </tr><tr><td>     <p>      Geral de ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      Total de ISSQN     </p>    </td>   </tr><tr><td>     <p>      Venda Líquida Diária     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      VENDA LÍQUIDA     </p>    </td>   </tr><tr><td>     <p>      Acréscimo ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      ACRÉSCIMO ICMS     </p>    </td>   </tr><tr><td>     <p>      Acréscimo ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      ACRÉSCIMO ISSQN     </p>    </td>   </tr><tr><td>     <p>      Isento do ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      I1     </p>    </td>   </tr><tr><td>     <p>      Substituição Tributária do ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      F1     </p>    </td>   </tr><tr><td>     <p>      Não Incidência do ICMS     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      N1     </p>    </td>   </tr><tr><td>     <p>      Tributados, programáveis para o ICMS ou para o  ISSQN     </p>    </td>    <td>     <p>      16 (1)     </p>    </td>    <td>     <p>      Tnn,nn% ou Snn,nn%     </p>    </td>   </tr><tr><td>     <p>      Meios de pagamento     </p>    </td>    <td>     <p>      20 (2)     </p>    </td>    <td>     <p>      De acordo com o cadastramento para o usuário     </p>    </td>   </tr><tr><td>     <p>      Comprovante Não Fiscal Não-Vinculado     </p>    </td>    <td>     <p>      30 (3)     </p>    </td>    <td>     <p>      Sangria, Suprimento e os demais de acordo com o  cadastramento para o usuário     </p>    </td>   </tr><tr><td>     <p>      Relatório Gerencial     </p>    </td>    <td>     <p>      30 (4)     </p>    </td>    <td>     <p>      Relatório Geral e os demais de acordo com o  cadastramento para o usuário     </p>    </td>   </tr><tr><td>     <p>      Isento do ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      IS1     </p>    </td>   </tr><tr><td>     <p>      Substituição Tributária do ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      FS1     </p>    </td>   </tr><tr><td>     <p>      Não Incidência do ISSQN     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      NS1     </p>    </td>   </tr><tr><td>     <p>      Cancelamento Não Fiscal     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      CANC NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      Acréscimo Não Fiscal     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      ACRE NÃO-FISC     </p>    </td>   </tr><tr><td>     <p>      Desconto Não Fiscal     </p>    </td>    <td>     <p>      01     </p>    </td>    <td>     <p>      DESC NÃO-FISC     </p>    </td>   </tr><tr><td colspan="3">     <p>      Observações:     </p>     <p>      (1) Podem ser programados na seguinte forma:     </p>     <p>      a) no máximo 15 (quinze) totalizadores para ICMS,  sendo reservado, obrigatoriamente, pelo menos 1 (um) para ISSQN;     </p>     <p>      b) no máximo 15 (quinze) totalizadores para ISSQN,  sendo reservado, obrigatoriamente, pelo menos 1 (um) para o ICMS.     </p>     <p>      (2) A forma de pagamento “Dinheiro” é cadastrada  pelo software básico, e as restantes de acordo com o cadastramento para o  usuário.     </p>     <p>      (3) O Comprovante Não Fiscal Não-Vinculado para  Sangria e o Comprovante Não Fiscal Não-Vinculado para Suprimento já são  cadastrados pelo software básico, ocupando as duas últimas posições na lista,  as de números 29 e 30 respectivamente. Os demais, de acordo com o  cadastramento para o usuário.     </p>     <p>      (4) O “Relatório Geral” é cadastrado pelo software  básico, e os 29 (vinte e nove) restantes de acordo com o cadastramento para o  usuário.     </p>    </td>   </tr></table>
+<table>
+<tr><td>Denominação</td><td>Qtde</td><td>Identificação textual</td></tr>
+<tr><td>Totalizador Geral</td><td>01</td><td>TOTALIZADOR GERAL</td></tr>
+<tr><td>Venda Bruta Diária</td><td>01</td><td>VENDA BRUTA DIÁRIA</td></tr>
+<tr><td>Cancelamento de ICMS</td><td>01</td><td>CANCELAMENTO ICMS</td></tr>
+<tr><td>Cancelamento de ISSQN</td><td>01</td><td>CANCELAMENTO ISSQN</td></tr>
+<tr><td>Desconto ICMS</td><td>01</td><td>DESCONTO ICMS</td></tr>
+<tr><td>Desconto ISSQN</td><td>01</td><td>DESCONTO ISSQN</td></tr>
+<tr><td>Geral de ISSQN</td><td>01</td><td>Total de ISSQN</td></tr>
+<tr><td>Venda Líquida Diária</td><td>01</td><td>VENDA LÍQUIDA</td></tr>
+<tr><td>Acréscimo ICMS</td><td>01</td><td>ACRÉSCIMO ICMS</td></tr>
+<tr><td>Acréscimo ISSQN</td><td>01</td><td>ACRÉSCIMO ISSQN</td></tr>
+<tr><td>Isento do ICMS</td><td>01</td><td>I1</td></tr>
+<tr><td>Substituição Tributária do ICMS</td><td>01</td><td>F1</td></tr>
+<tr><td>Não Incidência do ICMS</td><td>01</td><td>N1</td></tr>
+<tr><td>Tributados, programáveis para o ICMS ou para o ISSQN</td><td>16 (1)</td><td>Tnn,nn% ou Snn,nn%</td></tr>
+<tr><td>Meios de pagamento</td><td>20 (2)</td><td>De acordo com o cadastramento para o usuário</td></tr>
+<tr><td>Comprovante Não Fiscal Não-Vinculado</td><td>30 (3)</td><td>Sangria, Suprimento e os demais de acordo com o cadastramento para o usuário</td></tr>
+<tr><td>Relatório Gerencial</td><td>30 (4)</td><td>Relatório Geral e os demais de acordo com o cadastramento para o usuário</td></tr>
+<tr><td>Isento do ISSQN</td><td>01</td><td>IS1</td></tr>
+<tr><td>Substituição Tributária do ISSQN</td><td>01</td><td>FS1</td></tr>
+<tr><td>Não Incidência do ISSQN</td><td>01</td><td>NS1</td></tr>
+<tr><td>Cancelamento Não Fiscal</td><td>01</td><td>CANC NÃO-FISC</td></tr>
+<tr><td>Acréscimo Não Fiscal</td><td>01</td><td>ACRE NÃO-FISC</td></tr>
+<tr><td>Desconto Não Fiscal</td><td>01</td><td>DESC NÃO-FISC</td></tr>
+<tr><td colspan="3">Observações:<br>(1) Podem ser programados na seguinte forma:<br>a) no máximo 15 (quinze) totalizadores para ICMS, sendo reservado, obrigatoriamente, pelo menos 1 (um) para ISSQN;<br>b) no máximo 15 (quinze) totalizadores para ISSQN, sendo reservado, obrigatoriamente, pelo menos 1 (um) para o ICMS.<br>(2) A forma de pagamento “Dinheiro” é cadastrada pelo software básico, e as restantes de acordo com o cadastramento para o usuário.<br>(3) O Comprovante Não Fiscal Não-Vinculado para Sangria e o Comprovante Não Fiscal Não-Vinculado para Suprimento já são cadastrados pelo software básico, ocupando as duas últimas posições na lista, as de números 29 e 30 respectivamente. Os demais, de acordo com o cadastramento para o usuário.<br>(4) O “Relatório Geral” é cadastrado pelo software básico, e os 29 (vinte e nove) restantes de acordo com o cadastramento para o usuário.</td></tr>
+</table>
 
 7\. Contadores:
 
-<table><tr><td>     <p>      Denominação     </p>    </td>    <td>     <p>      Sigla     </p>    </td>    <td>     <p>      Identificação textual     </p>    </td>   </tr><tr><td>     <p>      Contador de Reinício de Operação     </p>    </td>    <td>     <p>      CRO     </p>    </td>    <td>     <p>      Contador de Reinício de Operação     </p>    </td>   </tr><tr><td>     <p>      Contador de Reduções Z     </p>    </td>    <td>     <p>      CRZ     </p>    </td>    <td>     <p>      Contador de Reduções Z     </p>    </td>   </tr><tr><td>     <p>      Contador de Ordem de Operação     </p>    </td>    <td>     <p>      COO     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Contador Geral de Operação Não-Fiscal     </p>    </td>    <td>     <p>      GNF     </p>    </td>    <td>     <p>      Geral de Operação Não-Fiscal     </p>    </td>   </tr><tr><td>     <p>      Contador de Cupom Fiscal     </p>    </td>    <td>     <p>      CCF     </p>    </td>    <td>     <p>      Contador de Cupom Fiscal     </p>    </td>   </tr><tr><td>     <p>      Contador Geral de Relatório Gerencial     </p>    </td>    <td>     <p>      GRG     </p>    </td>    <td>     <p>      Geral de Relatório Gerencial     </p>    </td>   </tr><tr><td>     <p>      Contador Geral de Operação Não-Fiscal Cancelada     </p>    </td>    <td>     <p>      -----     </p>    </td>    <td>     <p>      Geral Oper. Não-Fiscal Canc.     </p>    </td>   </tr><tr><td>     <p>      Contador de Cupom Fiscal Cancelado     </p>    </td>    <td>     <p>      -----     </p>    </td>    <td>     <p>      Cupom Fiscal Cancelado     </p>    </td>   </tr><tr><td>     <p>      Contadores Específicos de Operações Não-Fiscais     </p>    </td>    <td>     <p>      COM     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Contadores Específicos de Relatórios Gerenciais     </p>    </td>    <td>     <p>      CER     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Contador de Comprovante de Crédito ou Débito     </p>    </td>    <td>     <p>      CDC     </p>    </td>    <td>     <p>      Comprovante de Crédito ou Débito     </p>    </td>   </tr><tr><td>     <p>      Contador de Fita-detalhe     </p>    </td>    <td>     <p>      CFD     </p>    </td>    <td>     <p>      Contador de Fita-Detalhe     </p>    </td>   </tr></table>
+| Denominação | Sigla | Identificação textual |
+| --- | --- | --- |
+| Contador de Reinício de Operação | CRO | Contador de Reinício de Operação |
+| Contador de Reduções Z | CRZ | Contador de Reduções Z |
+| Contador de Ordem de Operação | COO | ----- |
+| Contador Geral de Operação Não-Fiscal | GNF | Geral de Operação Não-Fiscal |
+| Contador de Cupom Fiscal | CCF | Contador de Cupom Fiscal |
+| Contador Geral de Relatório Gerencial | GRG | Geral de Relatório Gerencial |
+| Contador Geral de Operação Não-Fiscal Cancelada | ----- | Geral Oper. Não-Fiscal Canc. |
+| Contador de Cupom Fiscal Cancelado | ----- | Cupom Fiscal Cancelado |
+| Contadores Específicos de Operações Não-Fiscais | COM | ----- |
+| Contadores Específicos de Relatórios Gerenciais | CER | ----- |
+| Contador de Comprovante de Crédito ou Débito | CDC | Comprovante de Crédito ou Débito |
+| Contador de Fita-detalhe | CFD | Contador de Fita-Detalhe |
 
 8\. Indicadores:
 
-<table><tr><td>     <p>      Denominação     </p>    </td>    <td>     <p>      Sigla     </p>    </td>    <td>     <p>      Identificação textual     </p>    </td>   </tr><tr><td>     <p>      Número de Ordem Seqüencial do ECF     </p>    </td>    <td>     <p>      ECF:     </p>    </td>    <td>     <p>      ------     </p>    </td>   </tr><tr><td>     <p>      Número de Comprovantes de Crédito ou Débito Não  Emitidos     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      Comprovante Não Emitido:     </p>    </td>   </tr><tr><td>     <p>      Tempo Emitindo Documento Fiscal     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      Tempo Emitindo Doc. Fiscal:     </p>    </td>   </tr><tr><td>     <p>      Tempo Operacional     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      Tempo Operacional:     </p>    </td>   </tr><tr><td>     <p>      Operador     </p>    </td>    <td>     <p>      ----     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr><tr><td>     <p>      Loja     </p>    </td>    <td>     <p>      LJ:     </p>    </td>    <td>     <p>      -----     </p>    </td>   </tr></table>
+| Denominação | Sigla | Identificação textual |
+| --- | --- | --- |
+| Número de Ordem Seqüencial do ECF | ECF: | ------ |
+| Número de Comprovantes de Crédito ou Débito Não Emitidos | ---- | Comprovante Não Emitido: |
+| Tempo Emitindo Documento Fiscal | ---- | Tempo Emitindo Doc. Fiscal: |
+| Tempo Operacional | ---- | Tempo Operacional: |
+| Operador | ---- | ----- |
+| Loja | LJ: | ----- |
 
 9\. Símbolo indicador de acumulação de valor no TotalizadorGeral (GT):
 
-<table><tr><td>     <p>      Símbolo     </p>    </td>    <td>     <p>            </p>    </td>    <td>     <p>      Local de impressão no cupom fiscal: à direita do  valor do item     </p>    </td>   </tr></table>
+| Símbolo | Local de impressão no cupom fiscal: à direita do valor do item |
+| --- | --- |
 
 10\. Características do equipamento conferidas pelohardware:
 
 10.1. Sistema de lacração:
 
-<table><tr><td>     <p>      Qtde de lacres     </p>    </td>    <td>     <p>      Local de instalação     </p>    </td>   </tr><tr><td>     <p>      Externo: 01     </p>    </td>    <td>     <p>      O “Módulo Fiscal” é transpassado por pino com  perfuração numa das extremidades por onde deve passar o lacre.     </p>    </td>   </tr><tr><td>     <p>      Interno: 01     </p>    </td>    <td>     <p>      O lacre passa por abas de caixa plástica, que  contem a MFD resinada sobre a Eprom do Software Básico, fixando à placa  controladora fiscal.     </p>    </td>   </tr></table>
+| Qtde de lacres | Local de instalação |
+| --- | --- |
+| Externo: 01 | O “Módulo Fiscal” é transpassado por pino com perfuração numa das extremidades por onde deve passar o lacre. |
+| Interno: 01 | O lacre passa por abas de caixa plástica, que contem a MFD resinada sobre a Eprom do Software Básico, fixando à placa controladora fiscal. |
 
 10.2. Plaqueta de identificação:
 
-<table><tr><td>     <p>      Material     </p>    </td>    <td>     <p>      Fixação     </p>    </td>    <td>     <p>      Localização     </p>    </td>   </tr><tr><td>     <p>      Alumínio     </p>    </td>    <td>     <p>      Colada no “Módulo fiscal”     </p>    </td>    <td>     <p>      Lateral direita     </p>    </td>   </tr></table>
+| Material | Fixação | Localização |
+| --- | --- | --- |
+| Alumínio | Colada no “Módulo fiscal” | Lateral direita |
 
 10.3. Mecanismo Impressor:
 
-<table><tr><td>     <p>      Marca     </p>    </td>    <td>     <p>      Modelo     </p>    </td>    <td>     <p>      Tipo     </p>    </td>    <td>     <p>      Colunas     </p>    </td>   </tr><tr><td>     <p>      Bematech     </p>    </td>    <td>     <p>      Atenas     </p>    </td>    <td>     <p>      Térmica     </p>    </td>    <td>     <p>      48     </p>    </td>   </tr><tr><td colspan="4">     <p>      Observações: 1 - Sensor de Papel: Ótico     </p>     <p>      2 - Guilhotina: Opcional     </p>    </td>   </tr></table>
+<table>
+<tr><td>Marca</td><td>Modelo</td><td>Tipo</td><td>Colunas</td></tr>
+<tr><td>Bematech</td><td>Atenas</td><td>Térmica</td><td>48</td></tr>
+<tr><td colspan="4">Observações: 1 - Sensor de Papel: Ótico<br>2 - Guilhotina: Opcional</td></tr>
+</table>
 
 10.4. Memória Fiscal:
 
-<table><tr><td>     <p>      Tipo de dispositivo     </p>    </td>    <td>     <p>      Identificação     </p>    </td>    <td>     <p>      Capacidade     </p>    </td>    <td>     <p>      Receptáculo adicional     </p>    </td>   </tr><tr><td>     <p>      CMOS EPROM     </p>    </td>    <td>     <p>      M27C801, AM27C080     </p>    </td>    <td>     <p>      1 MByte     </p>    </td>    <td>     <p>      Não possui     </p>    </td>   </tr></table>
+| Tipo de dispositivo | Identificação | Capacidade | Receptáculo adicional |
+| --- | --- | --- | --- |
+| CMOS EPROM | M27C801, AM27C080 | 1 MByte | Não possui |
 
 10.5. Memória de Fita Detalhe:
 
-<table><tr><td>     <p>      Tipo de dispositivo     </p>    </td>    <td>     <p>      Identificação     </p>    </td>    <td>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             SAMSUNG       </p><p></p>                <p>             MICRON       </p><p></p>                <p>             MICRON       </p><p></p>                <p>             MICRON       </p><p></p>                <p>             MICRON       </p><p></p>                <p>             MICRON       </p><p></p>                <p>             MICRON       </p><p></p>                <p>             MICRON       </p><p></p>                <p>             HYNIX       </p><p></p>                <p>             HYNIX       </p><p></p>                <p>             HYNIX       </p><p></p>                <p>             SPANSION       </p><p></p>                <p>      SPANSION     </p>     <p>      SPANSION     </p>     <p>      TOSHIBA     </p>    </td>    <td>     <p>             K9F8G08U0M-PCB00       </p><p></p>                <p>                                    K9F8G08U0M-PCB0T       </p><p></p>                <p>             K9F8G08U0M-PIB00       </p><p></p>                <p>             K9F8G08U0M-PIB0T       </p><p></p>                <p>             K9K8G08U0A       </p><p></p>                <p>             K9K8G08U0A-PCB00       </p><p></p>                <p>             K9K8G08U0A-PCB0T       </p><p></p>                <p>             K9K8G08U0A-PIB00       </p><p></p>                <p>             K9K8G08U0A-PIB0T       </p><p></p>                <p>             K9F4G08U0A       </p><p></p>                <p>             K9F4G08U0A-PCB00       </p><p></p>                <p>             K9F4G08U0A-PCB0T       </p><p></p>                <p>             K9F4G08U0A-PCG10       </p><p></p>                <p>             K9F4G08U0A-PCG20       </p><p></p>                <p>             K9F4G08U0A-PIB00       </p><p></p>                <p>             K9F4G08U0A-PIB0T       </p><p></p>                <p>             K9F2G08U0A       </p><p></p>                <p>             K9F2G08U0A-PCB00       </p><p></p>                <p>             K9F2G08U0A-PCB0T       </p><p></p>                <p>                                    K9F2G08U0A-PIB00       </p><p></p>                <p>             K9F2G08U0A-PIB0T       </p><p></p>                <p>             K9F1G08U0B       </p><p></p>                <p>             K9F1G08U0B-PCB00       </p><p></p>                <p>             K9F1G08U0B-PCB0T       </p><p></p>                <p>             K9F1G08U0B-PIB00       </p><p></p>                <p>             K9F1G08U0B-PIB0T       </p><p></p>                <p>             M29F1G08,  M29F2G08,       </p><p></p>                <p>             M29F4G08,  M29F8G08,       </p><p></p>                <p>             T29F2G08AABWP       </p><p></p>                <p>             MT29F2G16AABWP       </p><p></p>                <p>                                    MT29F4G08BABWP       </p><p></p>                <p>             MT29F4G16BABWP       </p><p></p>                <p>             MT29F8G08FABWP       </p><p></p>                <p>             HY27UT088G2M-TPCB       </p><p></p>                <p>             HY27UT084G2M-TPCB       </p><p></p>                <p>             27UF082G2A-TPCB       </p><p></p>                <p>             S30ML01GP30TFI50       </p><p></p>                <p>             S30ML01GP30TFI00       </p><p></p>                <p>      S30ML01GP30TFE00     </p>     <p>      TC58DVG02A1FT0     </p>    </td>    <td>     <p>      Circuitos integrados de memória flash de  capacidade variável de 128, 256, 512 e 1024 Mbytes).     </p>     <p>             </p><p></p>         </td>   </tr></table>
+| Tipo de dispositivo | Identificação |  |
+| --- | --- | --- |
+| SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>SAMSUNG<br>MICRON<br>MICRON<br>MICRON<br>MICRON<br>MICRON<br>MICRON<br>MICRON<br>HYNIX<br>HYNIX<br>HYNIX<br>SPANSION<br>SPANSION<br>SPANSION<br>TOSHIBA | K9F8G08U0M-PCB00<br>K9F8G08U0M-PCB0T<br>K9F8G08U0M-PIB00<br>K9F8G08U0M-PIB0T<br>K9K8G08U0A<br>K9K8G08U0A-PCB00<br>K9K8G08U0A-PCB0T<br>K9K8G08U0A-PIB00<br>K9K8G08U0A-PIB0T<br>K9F4G08U0A<br>K9F4G08U0A-PCB00<br>K9F4G08U0A-PCB0T<br>K9F4G08U0A-PCG10<br>K9F4G08U0A-PCG20<br>K9F4G08U0A-PIB00<br>K9F4G08U0A-PIB0T<br>K9F2G08U0A<br>K9F2G08U0A-PCB00<br>K9F2G08U0A-PCB0T<br>K9F2G08U0A-PIB00<br>K9F2G08U0A-PIB0T<br>K9F1G08U0B<br>K9F1G08U0B-PCB00<br>K9F1G08U0B-PCB0T<br>K9F1G08U0B-PIB00<br>K9F1G08U0B-PIB0T<br>M29F1G08, M29F2G08,<br>M29F4G08, M29F8G08,<br>T29F2G08AABWP<br>MT29F2G16AABWP<br>MT29F4G08BABWP<br>MT29F4G16BABWP<br>MT29F8G08FABWP<br>HY27UT088G2M-TPCB<br>HY27UT084G2M-TPCB<br>27UF082G2A-TPCB<br>S30ML01GP30TFI50<br>S30ML01GP30TFI00<br>S30ML01GP30TFE00<br>TC58DVG02A1FT0 | Circuitos integrados de memória flash de capacidade variável de 128, 256, 512 e 1024 Mbytes). |
 
 10.6. Portas:
 
 10.6.1. Placa Controladora Fiscal (de acordo comCertificado de Conformidade de Hardware emitido pela UDESC):
 
-<table><tr><td>     <p>      Conector     </p>    </td>    <td>     <p>      Tipo     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      Porta Serial Nº 1 (Fisco)     </p>    </td>    <td>     <p>      Conector DB-9     </p>    </td>    <td>     <p>      Porta serial exclusiva para uso do fisco     </p>    </td>   </tr><tr><td>     <p>      Porta Serial Nº 2 (Usuário)     </p>    </td>    <td>     <p>      Conector DB-9     </p>    </td>    <td>     <p>      Porta serial para comunicação com o  microcomputador     </p>    </td>   </tr><tr><td>     <p>      Gaveta     </p>    </td>    <td>     <p>      Conector RJ-11     </p>    </td>    <td>     <p>      Conector para acionamento de gaveta     </p>    </td>   </tr><tr><td>     <p>      Entrada DC     </p>    </td>    <td>     <p>      Conector circular de alimentação 3 pinos     </p>    </td>    <td>     <p>      Entrada DC para conectar a fonte de alimentação     </p>    </td>   </tr><tr><td>     <p>      Porta USB (Usuário)     </p>    </td>    <td>     <p>      Conector USB tipo B     </p>    </td>    <td>     <p>      Porta USB para comunicação com o microcomputador     </p>    </td>   </tr></table>
+| Conector | Tipo | Função |
+| --- | --- | --- |
+| Porta Serial Nº 1 (Fisco) | Conector DB-9 | Porta serial exclusiva para uso do fisco |
+| Porta Serial Nº 2 (Usuário) | Conector DB-9 | Porta serial para comunicação com o microcomputador |
+| Gaveta | Conector RJ-11 | Conector para acionamento de gaveta |
+| Entrada DC | Conector circular de alimentação 3 pinos | Entrada DC para conectar a fonte de alimentação |
+| Porta USB (Usuário) | Conector USB tipo B | Porta USB para comunicação com o microcomputador |
 
 Conectores e jumpers da PCF (de acordo com Certificado deConformidade de Hardware emitido pela UDESC):
 
-<table><tr><td>     <p>      Identificação     </p>    </td>    <td>     <p>      Local     </p>    </td>    <td>     <p>      Tipo     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      CN1     </p>    </td>    <td>     <p>      Externo     </p>    </td>    <td>     <p>      Circular de 3 pinos A-1009     </p>    </td>    <td>     <p>      Alimentação 24V     </p>    </td>   </tr><tr><td>     <p>      CN2     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Barra de pinos 2X8     </p>    </td>    <td>     <p>      Conecta a controladora ao módulo GPRS     </p>    </td>   </tr><tr><td>     <p>      CN3     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      SOQUETE 2X8     </p>    </td>    <td>     <p>      Conecta a Controladora com a MF     </p>    </td>   </tr><tr><td>     <p>      CN4     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      CONECTOR 2 PINOS     </p>    </td>    <td>     <p>      Conecta a chave liga/desliga     </p>    </td>   </tr><tr><td>     <p>      CN5     </p>    </td>    <td>     <p>      Externo     </p>    </td>    <td>     <p>      Conector RJ12 (JACK RJ12)     </p>    </td>    <td>     <p>      Conector da Gaveta de dinheiro     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      CN6     </p>    </td>    <td>     <p>      Externo     </p>    </td>    <td>     <p>      Conector USB tipo B     </p>    </td>    <td>     <p>      Conexão USB     </p>    </td>   </tr><tr><td>     <p>      CN7     </p>    </td>    <td>     <p>      Externo     </p>    </td>    <td>     <p>      Conector DB9 Fêmea     </p>    </td>    <td>     <p>      Conexão RS-232 do Usuário     </p>    </td>   </tr><tr><td>     <p>      CN8     </p>    </td>    <td>     <p>      Externo     </p>    </td>    <td>     <p>      Conector 40 vias macho     </p>    </td>    <td>     <p>      Conexão com mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      CN9     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Barra de pinos 2mm 2X18     </p>    </td>    <td>     <p>      Conecta a Controladora com a MFD     </p>     <p>             </p><p></p>         </td>   </tr><tr><td>     <p>      CN10     </p>    </td>    <td>     <p>      Externo     </p>    </td>    <td>     <p>      Conector DB9 Fêmea     </p>    </td>    <td>     <p>      Conexão RS-232 do Fisco     </p>    </td>   </tr><tr><td>     <p>      CN11     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Barra de pinos 2x5     </p>    </td>    <td>     <p>      Interface JTAG (não montado)     </p>    </td>   </tr><tr><td>     <p>      JPF1     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Conecta alimentação de +3,3V     </p>    </td>   </tr><tr><td>     <p>      JPF2     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Une GND de potência com Terra     </p>    </td>   </tr><tr><td>     <p>      JPF3     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Habilita saída de 5V nos conectores DB9     </p>    </td>   </tr><tr><td>     <p>      JPF4     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Une GND lógico com GND analógico     </p>    </td>   </tr><tr><td>     <p>      JPF5     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Une GND lógico com GND de potência     </p>    </td>   </tr><tr><td>     <p>      JP1     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Alimenta o circuito com 5V     </p>    </td>   </tr><tr><td>     <p>      JP2     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Alimenta o circuito com 24V     </p>    </td>   </tr><tr><td>     <p>      JP3     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Ativa o circuito da guilhotina     </p>    </td>   </tr><tr><td>     <p>      JP4     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Barra de pinos 3X1     </p>    </td>    <td>     <p>      Seleciona entre modo de operação e intervenção  técnica     </p>    </td>   </tr><tr><td>     <p>      JP5     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Liga a alimentação da Bateria     </p>    </td>   </tr><tr><td>     <p>      JP6     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper aberto     </p>    </td>    <td>     <p>      Seleciona tipo de gaveta de dinheiro     </p>    </td>   </tr><tr><td>     <p>      JP7-JP16     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper SMD     </p>    </td>    <td>     <p>      Proteção da cabeça térmica     </p>    </td>   </tr><tr><td>     <p>      JP17-JP-21     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Seleciona alimentação externa para Serial     </p>    </td>   </tr><tr><td>     <p>      JP18     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper aberto     </p>    </td>    <td>     <p>      Proteção contra sinal espúrio     </p>    </td>   </tr><tr><td>     <p>      JP19     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Jumper de teste em fábrica     </p>    </td>   </tr><tr><td>     <p>      JP20     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Seleciona o tamanho da RAM     </p>    </td>   </tr><tr><td>     <p>      JP22     </p>    </td>    <td>     <p>      Interno     </p>    </td>    <td>     <p>      Jumper pré-fiado     </p>    </td>    <td>     <p>      Conecta reset da Jtag c/ reset interno da placa     </p>    </td>   </tr></table>
+| Identificação | Local | Tipo | Função |
+| --- | --- | --- | --- |
+| CN1 | Externo | Circular de 3 pinos A-1009 | Alimentação 24V |
+| CN2 | Interno | Barra de pinos 2X8 | Conecta a controladora ao módulo GPRS |
+| CN3 | Interno | SOQUETE 2X8 | Conecta a Controladora com a MF |
+| CN4 | Interno | CONECTOR 2 PINOS | Conecta a chave liga/desliga |
+| CN5 | Externo | Conector RJ12 (JACK RJ12) | Conector da Gaveta de dinheiro |
+| CN6 | Externo | Conector USB tipo B | Conexão USB |
+| CN7 | Externo | Conector DB9 Fêmea | Conexão RS-232 do Usuário |
+| CN8 | Externo | Conector 40 vias macho | Conexão com mecanismo impressor |
+| CN9 | Interno | Barra de pinos 2mm 2X18 | Conecta a Controladora com a MFD |
+| CN10 | Externo | Conector DB9 Fêmea | Conexão RS-232 do Fisco |
+| CN11 | Interno | Barra de pinos 2x5 | Interface JTAG (não montado) |
+| JPF1 | Interno | Jumper pré-fiado | Conecta alimentação de +3,3V |
+| JPF2 | Interno | Jumper pré-fiado | Une GND de potência com Terra |
+| JPF3 | Interno | Jumper pré-fiado | Habilita saída de 5V nos conectores DB9 |
+| JPF4 | interno | Jumper pré-fiado | Une GND lógico com GND analógico |
+| JPF5 | interno | Jumper pré-fiado | Une GND lógico com GND de potência |
+| JP1 | Interno | Jumper pré-fiado | Alimenta o circuito com 5V |
+| JP2 | Interno | Jumper pré-fiado | Alimenta o circuito com 24V |
+| JP3 | Interno | Jumper pré-fiado | Ativa o circuito da guilhotina |
+| JP4 | Interno | Barra de pinos 3X1 | Seleciona entre modo de operação e intervenção técnica |
+| JP5 | Interno | Jumper pré-fiado | Liga a alimentação da Bateria |
+| JP6 | Interno | Jumper aberto | Seleciona tipo de gaveta de dinheiro |
+| JP7-JP16 | Interno | Jumper SMD | Proteção da cabeça térmica |
+| JP17-JP-21 | Interno | Jumper pré-fiado | Seleciona alimentação externa para Serial |
+| JP18 | Interno | Jumper aberto | Proteção contra sinal espúrio |
+| JP19 | Interno | Jumper pré-fiado | Jumper de teste em fábrica |
+| JP20 | Interno | Jumper pré-fiado | Seleciona o tamanho da RAM |
+| JP22 | Interno | Jumper pré-fiado | Conecta reset da Jtag c/ reset interno da placa |
 
 11\. Disposições Gerais:
 
@@ -140,7 +262,9 @@ c) leitura do Software Básico via porta serial;
 
 11.8 - Identificação eletrônica por meio do código MD-5 (MessageDigest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivos auxiliaresnecessários ao funcionamento do programa eECFc:
 
-<table><tr><td>    <p>     Nome arquivo    </p>   </td>   <td>    <p>     Autenticação eletrônica (código md-5)    </p>   </td>  </tr><tr><td>    <p>     BemaMFD2_MP4000THFI.dll    </p>   </td>   <td>    <p>     83D0C4DEE65BABB38BCDBFB2E2B76B98    </p>   </td>  </tr></table>
+| Nome arquivo | Autenticação eletrônica (código md-5) |
+| --- | --- |
+| BemaMFD2\_MP4000THFI.dll | 83D0C4DEE65BABB38BCDBFB2E2B76B98 |
 
 11.9 - na emissão de um Comprovante Não-Fiscal de SANGRIA,o Software Básico incrementa o totalizador de Sangria, mas não reduz nenhumtotalizador de Meios de Pagamento (por não identificar qual deles sofreu asangria);
 
@@ -156,11 +280,41 @@ c) leitura do Software Básico via porta serial;
 
 Integrantes da equipe de análise funcional:
 
-<table><tr><td colspan="2">     <p>      Coordenador Operacional     </p>    </td>   </tr><tr><td>     <p>      Thereza Marina C. M. Cunha     </p>    </td>    <td>     <p>      UF: RJ     </p>    </td>   </tr><tr><td colspan="2">     <p>      Analisadores     </p>    </td>   </tr><tr><td>     <p>      Nome     </p>    </td>    <td>     <p>      UF     </p>    </td>   </tr><tr><td>     <p>      Luiz Gonzaga Mello de Almeida     </p>    </td>    <td>     <p>      BA     </p>    </td>   </tr><tr><td>     <p>      Eli Junior Lombardi     </p>    </td>    <td>     <p>      PR     </p>    </td>   </tr><tr><td>     <p>      Mauro Ganaha     </p>    </td>    <td>     <p>      RO     </p>    </td>   </tr><tr><td>     <p>      Cristiane Chaves Calazans     </p>    </td>    <td>     <p>      RJ     </p>    </td>   </tr><tr><td>     <p>      Rogério de Mello Macedo da Silva     </p>    </td>    <td>     <p>      SC     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="2">Coordenador Operacional</td></tr>
+<tr><td>Thereza Marina C. M. Cunha</td><td>UF: RJ</td></tr>
+<tr><td colspan="2">Analisadores</td></tr>
+<tr><td>Nome</td><td>UF</td></tr>
+<tr><td>Luiz Gonzaga Mello de Almeida</td><td>BA</td></tr>
+<tr><td>Eli Junior Lombardi</td><td>PR</td></tr>
+<tr><td>Mauro Ganaha</td><td>RO</td></tr>
+<tr><td>Cristiane Chaves Calazans</td><td>RJ</td></tr>
+<tr><td>Rogério de Mello Macedo da Silva</td><td>SC</td></tr>
+</table>
 
 13\. Representantes do fabricante na análise funcional:
 
-<table><tr><td>     <p>      Nome: Alexandre da Silva Rios     </p>     <p>      CPF: 718.802.759-53     </p>     <p>      Cargo ou Função: Engenheiro Especialista Técnico     </p>     <p>      Nome: Marcelo Pires Adur     </p>     <p>      CPF: 030.858.909-20     </p>     <p>      Cargo ou função: Engenheiro     </p>     <p>      Nome: Milton de Andrade Ribeiro Filho     </p>     <p>      CPF: 050.269.188-32     </p>     <p>      Cargo ou Função: Diretor Vice-Presidente     </p>     <p>             </p><p></p>          <p>      Local e data da análise: Rio de Janeiro, 27 de  novembro de 2009     </p>     <p>             </p><p></p>          <p>             </p><p></p>          <p>      Assinatura do coordenador operacional:     </p>    </td>   </tr></table>
+Nome: Alexandre da Silva Rios
+
+CPF: 718.802.759-53
+
+Cargo ou Função: Engenheiro Especialista Técnico
+
+Nome: Marcelo Pires Adur
+
+CPF: 030.858.909-20
+
+Cargo ou função: Engenheiro
+
+Nome: Milton de Andrade Ribeiro Filho
+
+CPF: 050.269.188-32
+
+Cargo ou Função: Diretor Vice-Presidente
+
+Local e data da análise: Rio de Janeiro, 27 de novembro de 2009
+
+Assinatura do coordenador operacional:
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -198,7 +352,9 @@ c) leitura do Software Básico via porta serial;
 
 11.8 - Identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc:
 
-<table><tr><td>    <p>     Nome arquivo    </p>   </td>   <td>    <p>     Autenticação eletrônica (código md-5)    </p>   </td>  </tr><tr><td>    <p>     BemaMFD2_MP4000THFI.dll    </p>   </td>   <td>    <p>     83D0C4DEE65BABB38BCDBFB2E2B76B98    </p>   </td>  </tr></table>
+| Nome arquivo | Autenticação eletrônica (código md-5) |
+| --- | --- |
+| BemaMFD2\_MP4000THFI.dll | 83D0C4DEE65BABB38BCDBFB2E2B76B98 |
 
 11.9 - na emissão de um Comprovante Não-Fiscal de SANGRIA,o Software Básico incrementa o totalizador de Sangria, mas não reduz nenhumtotalizador de Meios de Pagamento (por não identificar qual deles sofreu asangria).
 
@@ -236,7 +392,9 @@ c) leitura do Software Básico via porta serial;
 
 11.8 - Identificação eletrônica por meio do código MD-5(Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivosauxiliares necessários ao funcionamento do programa eECFc:
 
-<table><tr><td>    <p>     NOME ARQUIVO    </p>   </td>   <td>    <p>     AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5)    </p>   </td>  </tr><tr><td>    <p>     BemaMFD2_MP4000THFI.dll    </p>   </td>   <td>    <p>     83D0C4DEE65BABB38BCDBFB2E2B76B98    </p>   </td>  </tr></table>
+| NOME ARQUIVO | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
+| --- | --- |
+| BemaMFD2\_MP4000THFI.dll | 83D0C4DEE65BABB38BCDBFB2E2B76B98 |
 
 11.9 - na emissão de um Comprovante Não-Fiscal de SANGRIA,o Software Básico incrementa o totalizador de Sangria, mas não reduz nenhumtotalizador de Meios de Pagamento (por não identificar qual deles sofreu asangria);
 

@@ -31,4 +31,9 @@ Diretor-Geral Substituto
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Meta (TKU)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha Tronco Norte</p></td>      <td rowspan="1" colspan="1"><p>6.565.454.095</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Linha Tronco Sul</p></td>      <td rowspan="1" colspan="1"><p>141.716.008</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ramal Ponta da Madeira</p></td>      <td rowspan="1" colspan="1"><p>77.334.547</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>6.784.504.651</p></td>     </tr>    </tbody>   </table>
+| Trecho | Meta (TKU) |
+| --- | --- |
+| Linha Tronco Norte | 6.565.454.095 |
+| Linha Tronco Sul | 141.716.008 |
+| Ramal Ponta da Madeira | 77.334.547 |
+| Total | 6.784.504.651 |

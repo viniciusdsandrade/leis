@@ -31,7 +31,9 @@ Considerando que o art. 26 da Portaria nº 86, de 12 de março de 2019, do Minis
 
 **Art. 1º** Credenciar como prioritário, para os fins de que trata a Lei nº 13.755, de 10 de dezembro de 2019, o seguinte programa:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Programa Prioritário</p></td>      <td rowspan="1" colspan="1"><p>Instituição Coordenadora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Estímulo à produção de tecnologias relacionadas à conectividade veicular</p></td>      <td rowspan="1" colspan="1"><p>Fundação de Desenvolvimento da Pesquisa - FUNDEP</p><p>CNPJ/MF nº 18.720.938/0001-41</p></td>     </tr>    </tbody>   </table>
+| Programa Prioritário | Instituição Coordenadora |
+| --- | --- |
+| Estímulo à produção de tecnologias relacionadas à conectividade veicular | Fundação de Desenvolvimento da Pesquisa - FUNDEP<br>CNPJ/MF nº 18.720.938/0001-41 |
 
 **Art. 2º** Após a publicação deste ato de credenciamento em Diário Oficial da União, a instituição coordenadora do programa prioritário acima elencado será convocada para formalização de Acordo de Cooperação Técnica com o Ministério da Economia, representado pela Secretaria Especial de Produtividade e Competitividade.
 

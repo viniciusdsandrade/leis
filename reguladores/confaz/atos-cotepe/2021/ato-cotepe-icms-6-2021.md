@@ -31,7 +31,10 @@ CONSIDERANDO a solicitação encaminhada pela Secretaria de Fazenda do Estado de
 
 “
 
-<table><tbody><tr><td colspan="2"> <p>SÃO PAULO</p> </td> </tr><tr><td> <p>568.</p> </td> <td> <p>MARCATTO LASER – INDÚSTRIA E COMÉRCIO DE PEÇAS LTDA.</p> <p>CNPJ: 09.286.532/0001-01</p> <p>IE: 454.334.211.112</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">SÃO PAULO</td></tr>
+<tr><td>568.</td><td>MARCATTO LASER – INDÚSTRIA E COMÉRCIO DE PEÇAS LTDA.<br>CNPJ: 09.286.532/0001-01<br>IE: 454.334.211.112</td></tr>
+</table>
 
 ”.
 

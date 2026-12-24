@@ -23,7 +23,21 @@ O CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE DO NORTE, no uso de suas atri
 
 **Art. 1º** - Aprovar o pedido de abertura de Crédito Adicional Suplementar ao orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2019, no valor de R$ 121.000,00 (cento e vinte mil reais), conforme demonstrado a seguir: SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>121.000,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>121.000,00</p></td></tr><tr><td><p>6.3.1.1</p></td><td><p>Pessoal e Encargos</p></td><td><p>121.000,00</p></td></tr><tr><td><p>6.3.1.1.01</p></td><td><p>Pessoal e Encargos</p></td><td><p>121.000,00</p></td></tr><tr><td><p>6.3.1.1.01.01</p></td><td><p>Remuneração Pessoal</p></td><td><p>92.710,03</p></td></tr><tr><td><p>6.3.1.1.01.01.001</p></td><td><p>Salários</p></td><td><p>85.518,13</p></td></tr><tr><td><p>6.3.1.1.01.01.004</p></td><td><p>Gratificação de Natal - 13º Salário</p></td><td><p>7.191,90</p></td></tr><tr><td><p>6.3.1.1.01.02</p></td><td><p>Encargos Patronais</p></td><td><p>20.859,76</p></td></tr><tr><td><p>6.3.1.1.01.02.001</p></td><td><p>INSS Entidade</p></td><td><p>19.932,66</p></td></tr><tr><td><p>6.3.1.1.01.02.002</p></td><td><p>PIS sobre Folha de Pagamento</p></td><td><p>927,10</p></td></tr><tr><td><p>6.3.1.1.01.03</p></td><td><p>Benefícios a Pessoal</p></td><td><p>7.430,21</p></td></tr><tr><td><p>6.3.1.1.01.03.002</p></td><td><p>Programa de Aliment. Ao Trabalhador - PAT</p></td><td><p>4.299,20</p></td></tr><tr><td><p>6.3.1.1.01.03.003</p></td><td><p>Plano de Saúde</p></td><td><p>3.131,01</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 121.000,00 |
+| 6.3.1 | Despesas Correntes | 121.000,00 |
+| 6.3.1.1 | Pessoal e Encargos | 121.000,00 |
+| 6.3.1.1.01 | Pessoal e Encargos | 121.000,00 |
+| 6.3.1.1.01.01 | Remuneração Pessoal | 92.710,03 |
+| 6.3.1.1.01.01.001 | Salários | 85.518,13 |
+| 6.3.1.1.01.01.004 | Gratificação de Natal - 13º Salário | 7.191,90 |
+| 6.3.1.1.01.02 | Encargos Patronais | 20.859,76 |
+| 6.3.1.1.01.02.001 | INSS Entidade | 19.932,66 |
+| 6.3.1.1.01.02.002 | PIS sobre Folha de Pagamento | 927,10 |
+| 6.3.1.1.01.03 | Benefícios a Pessoal | 7.430,21 |
+| 6.3.1.1.01.03.002 | Programa de Aliment. Ao Trabalhador - PAT | 4.299,20 |
+| 6.3.1.1.01.03.003 | Plano de Saúde | 3.131,01 |
 
 **Art.2º** - Os recursos utilizados para a cobertura do presente Crédito Adicional Suplementar foram oriundos da aprovação da Deliberação do CFC - CDO nº 302/19 pelo reembolso ao Regional para pagamento às despesas com processo judicial (ação trabalhista) - exercício 2019 - referente à reintegração do funcionário Francisco de Assis Araújo no valor de R$ 121.000,00 (cento e vinte e um mil reais). Art.3º - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

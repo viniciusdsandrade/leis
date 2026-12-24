@@ -21,7 +21,9 @@ A REITORA SUBSTITUTA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA D
 
 **Art. 1º** CRIAR, na Estrutura Organizacional da Pró-Reitoria de Administração do Instituto Federal de Educação Ciência e Tecnologia do Amazonas - PROAD/IFAM, a Coordenação, conforme especificação a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Administração e Fiscalização dos Serviços da Reitoria - CAFR</p></td>      <td rowspan="1" colspan="1"><p>Diretoria de Logística - DILOG</p></td>      <td rowspan="1" colspan="1"><p>FG-02</p></td>     </tr>    </tbody>   </table>
+| NOMENCLATURA | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação de Administração e Fiscalização dos Serviços da Reitoria - CAFR | Diretoria de Logística - DILOG | FG-02 |
 
 **Art. 2º** Compete à Coordenação de Administração e Fiscalização dos Serviços da Reitoria - CAFR:
 

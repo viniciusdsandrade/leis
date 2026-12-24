@@ -45,4 +45,126 @@ Brasília, DF, 27 de fevereiro de 1989.
 
 LISTA A QUE SE REFERE A CLÁUSULA PRIMEIRA DO CONVÊNIO ICM 09/89
 
-<table><tr><td>            <p>     POSIÇÃO    </p>   </td>   <td>            <p>     SUBPOSIÇÃO    </p>   </td>   <td>            <p>     ITEM / SUBITEM    </p>   </td>  </tr><tr><td>            <p>     0401    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     0402    </p>   </td>   <td>            <p>     10    </p>   </td>   <td>            <p>     0100    </p>   </td>  </tr><tr><td>            <p>     0402    </p>   </td>   <td>            <p>     21    </p>   </td>   <td>            <p>     0101, 0102 e 0200    </p>   </td>  </tr><tr><td>            <p>     0402    </p>   </td>   <td>            <p>     29    </p>   </td>   <td>            <p>     0101, 0102 e 0200    </p>   </td>  </tr><tr><td>            <p>     0402    </p>   </td>   <td>            <p>     9    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     0403 a 0406    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td colspan="3">             <p>     O percentual referido abaixo foi alterado de 10% para 7% pelo Conv. ICMS 119/93, efeitos a partir de 01.0.1.94.    </p>    <p>     Os produtos classificados no código 0901.21.0200 foram excluídos pelo Conv. ICMS 122/89, efeitos a partir de 01.01.90, permitida a adoção do percentual de 10% sobre o valor FOB da exportação, em substituição ao estorno integral dos créditos.    </p>             <p>     Redação original do código excluído:    </p>   </td>  </tr><tr><td>            <p>     0901    </p>   </td>   <td>            <p>     21    </p>   </td>   <td>            <p>     0200    </p>   </td>  </tr><tr><td>            <p>     0902    </p>   </td>   <td>            <p>     10    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     0902    </p>   </td>   <td>            <p>     30 e 40    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1508    </p>   </td>   <td>            <p>     90    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1509    </p>   </td>   <td>            <p>     90    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1510    </p>   </td>   <td>            <p>     00    </p>   </td>   <td>            <p>     9900    </p>   </td>  </tr><tr><td>            <p>     1512    </p>   </td>   <td>            <p>     19    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1512    </p>   </td>   <td>            <p>     29    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1513    </p>   </td>   <td>            <p>     19    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1514    </p>   </td>   <td>            <p>     90    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1515    </p>   </td>   <td>            <p>     19, 29    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1515    </p>   </td>   <td>            <p>     30    </p>   </td>   <td>            <p>     9900    </p>   </td>  </tr><tr><td>            <p>     1515    </p>   </td>   <td>            <p>     40    </p>   </td>   <td>            <p>     9900    </p>   </td>  </tr><tr><td>            <p>     1515    </p>   </td>   <td>            <p>     50    </p>   </td>   <td>            <p>     9900    </p>   </td>  </tr><tr><td>            <p>     1515    </p>   </td>   <td>            <p>     60    </p>   </td>   <td>            <p>     9900    </p>   </td>  </tr><tr><td>            <p>     1515    </p>   </td>   <td>            <p>     90    </p>   </td>   <td>            <p>     99    </p>   </td>  </tr><tr><td>            <p>     1701    </p>   </td>   <td>            <p>     91    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1704    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     1806    </p>   </td>   <td>            <p>     10    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1806    </p>   </td>   <td>            <p>     20    </p>   </td>   <td>            <p>     0101, 0102, 0200, 0300, 0400, 9900    </p>   </td>  </tr><tr><td>            <p>     1806    </p>   </td>   <td>            <p>     3    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1806    </p>   </td>   <td>            <p>     90    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     1901 a 1905    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2001 a 2007    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2008    </p>   </td>   <td>            <p>     1, 20, 30, 40, 50, 60, 70, 80, 92, 99    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     2101    </p>   </td>   <td>            <p>     20    </p>   </td>   <td>            <p>     0101, 0201    </p>   </td>  </tr><tr><td>            <p>     2101    </p>   </td>   <td>            <p>     30    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     2103 a 2106    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2201 a 2206    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2208 e 2209    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2309    </p>   </td>   <td>            <p>     10    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     2309    </p>   </td>   <td>            <p>     90    </p>   </td>   <td>            <p>     0100, 0200, 03, 05, 06    </p>   </td>  </tr><tr><td>            <p>     2402    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2501    </p>   </td>   <td>            <p>     00    </p>   </td>   <td>            <p>     0102    </p>   </td>  </tr><tr><td>            <p>     2523    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2710    </p>   </td>   <td>            <p>     00    </p>   </td>   <td>            <p>     02, 06, 99    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     2715 e 2716    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3001 a 3006    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3101 a 3105    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3208 a 3215    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3303 a 3307    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3401 a 3407    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3506    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3601 a 3606    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3701 a 3707    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3801 a 3804    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3805    </p>   </td>   <td>            <p>     20, 90    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     3808 a 3823    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     3916 a 3926    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4007 a 4016    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4201 a 4206    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4303 e 4304    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td colspan="3">             <p>     Pelo Conv. ICMS 28/90 os Estados e o DF foram autorizados a incluir os produtos classificados nas posições 4410, 4411 e 4412, efeitos a partir de 04.10.90:    </p>   </td>  </tr><tr><td>            <p>     4410 a 4412    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4414 a 4421    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4503 e 4504    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4601 e 4602    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4801 a 4823    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     4901 a 4911    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5006 e 5007    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5109    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5111 a 5113    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5204    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5207 a 5212    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5309 a 5311    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5401    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5406 a 5408    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5501 e 5502    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5508    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5511 a 5516    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5601 a 5609    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5701 a 5705    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5801 a 5811    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     5901 a 5911    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6001 e 6002    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6101 a 6117    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6201 a 6217    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6301 a 6310    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6401 a 6406    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6501 a 6507    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6601 a 6603    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6701 a 6704    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6801 a 6815    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     6901 a 6914    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7001 a 7020    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7113 a 7118    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7217    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7301 a 7326    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7411 a 7419    </p>   </td>   <td>            <p>    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>     7507 e 7508    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7605    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7608 a 7616    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7805 e 7806    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     7906 e 7907    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8006 e 8007    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8201 a 8215    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8301 a 8311    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8401 a 8485    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8501 a 8548    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8601 a 8609    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8701 a 8716    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8801 a 8805    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     8901 a 8908    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9001 a 9033    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9101 a 9114    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9201 a 9209    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9301 a 9307    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9401 a 9406    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9501 a 9508    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9601 a 9618    </p>   </td>   <td>        </td>   <td>        </td>  </tr><tr><td>            <p>     9701 a 9706    </p>   </td>   <td>        </td>   <td>        </td>  </tr></table>
+<table>
+<tr><td>POSIÇÃO</td><td>SUBPOSIÇÃO</td><td>ITEM / SUBITEM</td></tr>
+<tr><td>0401</td><td></td><td></td></tr>
+<tr><td>0402</td><td>10</td><td>0100</td></tr>
+<tr><td>0402</td><td>21</td><td>0101, 0102 e 0200</td></tr>
+<tr><td>0402</td><td>29</td><td>0101, 0102 e 0200</td></tr>
+<tr><td>0402</td><td>9</td><td></td></tr>
+<tr><td>0403 a 0406</td><td></td><td></td></tr>
+<tr><td colspan="3">O percentual referido abaixo foi alterado de 10% para 7% pelo Conv. ICMS 119/93, efeitos a partir de 01.0.1.94.<br>Os produtos classificados no código 0901.21.0200 foram excluídos pelo Conv. ICMS 122/89, efeitos a partir de 01.01.90, permitida a adoção do percentual de 10% sobre o valor FOB da exportação, em substituição ao estorno integral dos créditos.<br>Redação original do código excluído:</td></tr>
+<tr><td>0901</td><td>21</td><td>0200</td></tr>
+<tr><td>0902</td><td>10</td><td></td></tr>
+<tr><td>0902</td><td>30 e 40</td><td></td></tr>
+<tr><td>1508</td><td>90</td><td></td></tr>
+<tr><td>1509</td><td>90</td><td></td></tr>
+<tr><td>1510</td><td>00</td><td>9900</td></tr>
+<tr><td>1512</td><td>19</td><td></td></tr>
+<tr><td>1512</td><td>29</td><td></td></tr>
+<tr><td>1513</td><td>19</td><td></td></tr>
+<tr><td>1514</td><td>90</td><td></td></tr>
+<tr><td>1515</td><td>19, 29</td><td></td></tr>
+<tr><td>1515</td><td>30</td><td>9900</td></tr>
+<tr><td>1515</td><td>40</td><td>9900</td></tr>
+<tr><td>1515</td><td>50</td><td>9900</td></tr>
+<tr><td>1515</td><td>60</td><td>9900</td></tr>
+<tr><td>1515</td><td>90</td><td>99</td></tr>
+<tr><td>1701</td><td>91</td><td></td></tr>
+<tr><td>1704</td><td></td><td></td></tr>
+<tr><td>1806</td><td>10</td><td></td></tr>
+<tr><td>1806</td><td>20</td><td>0101, 0102, 0200, 0300, 0400, 9900</td></tr>
+<tr><td>1806</td><td>3</td><td></td></tr>
+<tr><td>1806</td><td>90</td><td></td></tr>
+<tr><td>1901 a 1905</td><td></td><td></td></tr>
+<tr><td>2001 a 2007</td><td></td><td></td></tr>
+<tr><td>2008</td><td>1, 20, 30, 40, 50, 60, 70, 80, 92, 99</td><td></td></tr>
+<tr><td>2101</td><td>20</td><td>0101, 0201</td></tr>
+<tr><td>2101</td><td>30</td><td></td></tr>
+<tr><td>2103 a 2106</td><td></td><td></td></tr>
+<tr><td>2201 a 2206</td><td></td><td></td></tr>
+<tr><td>2208 e 2209</td><td></td><td></td></tr>
+<tr><td>2309</td><td>10</td><td></td></tr>
+<tr><td>2309</td><td>90</td><td>0100, 0200, 03, 05, 06</td></tr>
+<tr><td>2402</td><td></td><td></td></tr>
+<tr><td>2501</td><td>00</td><td>0102</td></tr>
+<tr><td>2523</td><td></td><td></td></tr>
+<tr><td>2710</td><td>00</td><td>02, 06, 99</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td>2715 e 2716</td><td></td><td></td></tr>
+<tr><td>3001 a 3006</td><td></td><td></td></tr>
+<tr><td>3101 a 3105</td><td></td><td></td></tr>
+<tr><td>3208 a 3215</td><td></td><td></td></tr>
+<tr><td>3303 a 3307</td><td></td><td></td></tr>
+<tr><td>3401 a 3407</td><td></td><td></td></tr>
+<tr><td>3506</td><td></td><td></td></tr>
+<tr><td>3601 a 3606</td><td></td><td></td></tr>
+<tr><td>3701 a 3707</td><td></td><td></td></tr>
+<tr><td>3801 a 3804</td><td></td><td></td></tr>
+<tr><td>3805</td><td>20, 90</td><td></td></tr>
+<tr><td>3808 a 3823</td><td></td><td></td></tr>
+<tr><td>3916 a 3926</td><td></td><td></td></tr>
+<tr><td>4007 a 4016</td><td></td><td></td></tr>
+<tr><td>4201 a 4206</td><td></td><td></td></tr>
+<tr><td>4303 e 4304</td><td></td><td></td></tr>
+<tr><td colspan="3">Pelo Conv. ICMS 28/90 os Estados e o DF foram autorizados a incluir os produtos classificados nas posições 4410, 4411 e 4412, efeitos a partir de 04.10.90:</td></tr>
+<tr><td>4410 a 4412</td><td></td><td></td></tr>
+<tr><td>4414 a 4421</td><td></td><td></td></tr>
+<tr><td>4503 e 4504</td><td></td><td></td></tr>
+<tr><td>4601 e 4602</td><td></td><td></td></tr>
+<tr><td>4801 a 4823</td><td></td><td></td></tr>
+<tr><td>4901 a 4911</td><td></td><td></td></tr>
+<tr><td>5006 e 5007</td><td></td><td></td></tr>
+<tr><td>5109</td><td></td><td></td></tr>
+<tr><td>5111 a 5113</td><td></td><td></td></tr>
+<tr><td>5204</td><td></td><td></td></tr>
+<tr><td>5207 a 5212</td><td></td><td></td></tr>
+<tr><td>5309 a 5311</td><td></td><td></td></tr>
+<tr><td>5401</td><td></td><td></td></tr>
+<tr><td>5406 a 5408</td><td></td><td></td></tr>
+<tr><td>5501 e 5502</td><td></td><td></td></tr>
+<tr><td>5508</td><td></td><td></td></tr>
+<tr><td>5511 a 5516</td><td></td><td></td></tr>
+<tr><td>5601 a 5609</td><td></td><td></td></tr>
+<tr><td>5701 a 5705</td><td></td><td></td></tr>
+<tr><td>5801 a 5811</td><td></td><td></td></tr>
+<tr><td>5901 a 5911</td><td></td><td></td></tr>
+<tr><td>6001 e 6002</td><td></td><td></td></tr>
+<tr><td>6101 a 6117</td><td></td><td></td></tr>
+<tr><td>6201 a 6217</td><td></td><td></td></tr>
+<tr><td>6301 a 6310</td><td></td><td></td></tr>
+<tr><td>6401 a 6406</td><td></td><td></td></tr>
+<tr><td>6501 a 6507</td><td></td><td></td></tr>
+<tr><td>6601 a 6603</td><td></td><td></td></tr>
+<tr><td>6701 a 6704</td><td></td><td></td></tr>
+<tr><td>6801 a 6815</td><td></td><td></td></tr>
+<tr><td>6901 a 6914</td><td></td><td></td></tr>
+<tr><td>7001 a 7020</td><td></td><td></td></tr>
+<tr><td>7113 a 7118</td><td></td><td></td></tr>
+<tr><td>7217</td><td></td><td></td></tr>
+<tr><td>7301 a 7326</td><td></td><td></td></tr>
+<tr><td>7411 a 7419</td><td></td><td></td></tr>
+<tr><td>7507 e 7508</td><td></td><td></td></tr>
+<tr><td>7605</td><td></td><td></td></tr>
+<tr><td>7608 a 7616</td><td></td><td></td></tr>
+<tr><td>7805 e 7806</td><td></td><td></td></tr>
+<tr><td>7906 e 7907</td><td></td><td></td></tr>
+<tr><td>8006 e 8007</td><td></td><td></td></tr>
+<tr><td>8201 a 8215</td><td></td><td></td></tr>
+<tr><td>8301 a 8311</td><td></td><td></td></tr>
+<tr><td>8401 a 8485</td><td></td><td></td></tr>
+<tr><td>8501 a 8548</td><td></td><td></td></tr>
+<tr><td>8601 a 8609</td><td></td><td></td></tr>
+<tr><td>8701 a 8716</td><td></td><td></td></tr>
+<tr><td>8801 a 8805</td><td></td><td></td></tr>
+<tr><td>8901 a 8908</td><td></td><td></td></tr>
+<tr><td>9001 a 9033</td><td></td><td></td></tr>
+<tr><td>9101 a 9114</td><td></td><td></td></tr>
+<tr><td>9201 a 9209</td><td></td><td></td></tr>
+<tr><td>9301 a 9307</td><td></td><td></td></tr>
+<tr><td>9401 a 9406</td><td></td><td></td></tr>
+<tr><td>9501 a 9508</td><td></td><td></td></tr>
+<tr><td>9601 a 9618</td><td></td><td></td></tr>
+<tr><td>9701 a 9706</td><td></td><td></td></tr>
+</table>

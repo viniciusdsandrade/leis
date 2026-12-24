@@ -27,7 +27,25 @@ O Secretário Executivo do Ministério da Economia, no uso da atribuição que l
 
 Tabela 1: Etapas e prazos do chamamento público
 
-<table><tr></tr><tr><td><p>PRIMEIRA FASE - PARA A AMPLA CONCORRÊNCIA</p><p></p></td></tr><tr><td><p>ETAPA</p></td><td><p>DESCRIÇÃO DA ETAPA</p></td><td><p>DATA</p></td></tr><tr><td><p>1</p></td><td><p>Divulgação do chamamento público.</p></td><td><p>04/09/2018</p></td></tr><tr><td><p>2</p></td><td><p>Início do período de recebimento das propostas.</p></td><td><p>19/10/2018</p></td></tr><tr><td></td><td><p>Término do período de recebimento das propostas.</p></td><td><p>24/10/2018</p></td></tr><tr><td></td><td><p>Prazo para avaliação documental das propostas.</p></td><td><p>31/10/2018</p></td></tr><tr><td></td><td><p>Prazo de apresentação oral das propostas.</p></td><td><p>05/11/2018 a 16/11/2018</p></td></tr><tr><td></td><td><p>Entrevista com até cinco membros sêniores das equipes gerenciais e científicas da entidade privada.</p></td><td><p>05/11/2018 a 16/11/2018</p></td></tr><tr><td><p>3</p></td><td><p>Publicação de relatório conclusivo, contendo o resultado preliminar do certame.</p></td><td><p>21/11/2018</p></td></tr><tr><td><p>4</p></td><td><p>Prazo para apresentação de recurso dirigido à Comissão de Avaliação.</p></td><td><p>03/12/2018</p></td></tr><tr><td><p>5</p></td><td><p>Prazo para divulgação do resultado do recurso ou do seu encaminhamento ao Ministro da Indústria, Comércio Exterior e Serviços.</p></td><td><p>10/12/2018</p></td></tr><tr><td><p>6</p></td><td><p>Prazo para decisão ministerial sobre o recurso e publicação do resultado final da primeira fase.</p></td><td><p>09/01/2019</p></td></tr><tr><td><p>SEGUNDA FASE - PARA A ENTIDADE VENCEDORA DA 1ª FASE</p><p></p></td></tr><tr><td><p>7</p></td><td><p>Prazo para envio dos documentos probatórios exigidos para a qualificação como organização social.</p></td><td><p>23/02/2019</p></td></tr><tr><td><p>8</p></td><td><p>Publicação de parecer da Comissão de Avaliação quanto ao cumprimento dos requisitos de qualificação como organização social.</p></td><td><p>29/04/2019</p></td></tr><tr><td><p>9</p></td><td><p>Prazo para apresentação de recurso dirigido à Comissão de Avaliação.</p></td><td><p>10/05/2019</p></td></tr><tr><td><p>10</p></td><td><p>Prazo para divulgação do resultado do recurso ou do seu encaminhamento ao Ministro da Indústria, Comércio Exterior e Serviços.</p></td><td><p>17/05/2019</p></td></tr><tr><td><p>11</p></td><td><p>Prazo para decisão ministerial sobre o recurso e publicação do resultado final da segunda fase.</p></td><td><p>17/06/2019</p></td></tr></table>
+| PRIMEIRA FASE - PARA A AMPLA CONCORRÊNCIA |  |  |
+| --- | --- | --- |
+| ETAPA | DESCRIÇÃO DA ETAPA | DATA |
+| 1 | Divulgação do chamamento público. | 04/09/2018 |
+| 2 | Início do período de recebimento das propostas. | 19/10/2018 |
+|  | Término do período de recebimento das propostas. | 24/10/2018 |
+|  | Prazo para avaliação documental das propostas. | 31/10/2018 |
+|  | Prazo de apresentação oral das propostas. | 05/11/2018 a 16/11/2018 |
+|  | Entrevista com até cinco membros sêniores das equipes gerenciais e científicas da entidade privada. | 05/11/2018 a 16/11/2018 |
+| 3 | Publicação de relatório conclusivo, contendo o resultado preliminar do certame. | 21/11/2018 |
+| 4 | Prazo para apresentação de recurso dirigido à Comissão de Avaliação. | 03/12/2018 |
+| 5 | Prazo para divulgação do resultado do recurso ou do seu encaminhamento ao Ministro da Indústria, Comércio Exterior e Serviços. | 10/12/2018 |
+| 6 | Prazo para decisão ministerial sobre o recurso e publicação do resultado final da primeira fase. | 09/01/2019 |
+| SEGUNDA FASE - PARA A ENTIDADE VENCEDORA DA 1ª FASE |  |  |
+| 7 | Prazo para envio dos documentos probatórios exigidos para a qualificação como organização social. | 23/02/2019 |
+| 8 | Publicação de parecer da Comissão de Avaliação quanto ao cumprimento dos requisitos de qualificação como organização social. | 29/04/2019 |
+| 9 | Prazo para apresentação de recurso dirigido à Comissão de Avaliação. | 10/05/2019 |
+| 10 | Prazo para divulgação do resultado do recurso ou do seu encaminhamento ao Ministro da Indústria, Comércio Exterior e Serviços. | 17/05/2019 |
+| 11 | Prazo para decisão ministerial sobre o recurso e publicação do resultado final da segunda fase. | 17/06/2019 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

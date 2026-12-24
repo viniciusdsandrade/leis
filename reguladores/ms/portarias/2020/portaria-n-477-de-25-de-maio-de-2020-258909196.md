@@ -45,7 +45,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 21 20 SP 06</p></td></tr><tr><td><p>I - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro/Hospital Alemão Oswaldo Cruz</p></td></tr><tr><td><p>II - CNPJ: 60.726.502/0007-11</p></td></tr><tr><td><p>III - CNES: 2078597</p></td></tr><tr><td><p>IV - endereço: Rua Vergueiro, n° 17, Bairro: Liberdade, São Paulo/SP, CEP: 01504-000.</p></td></tr></table>
+Nº do SNT: 2 21 20 SP 06
+
+I - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro/Hospital Alemão Oswaldo Cruz
+
+II - CNPJ: 60.726.502/0007-11
+
+III - CNES: 2078597
+
+IV - endereço: Rua Vergueiro, n° 17, Bairro: Liberdade, São Paulo/SP, CEP: 01504-000.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de pulmão ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +63,15 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 04 20 RJ 04</p></td></tr><tr><td><p>I - denominação: MS INC Instituto Nacional de Cardiologia</p></td></tr><tr><td><p>II - CNPJ: 00.394.544/0213-44</p></td></tr><tr><td><p>III - CNES: 2280132</p></td></tr><tr><td><p>IV - endereço: Rua das Laranjeiras, n° 374, Bairro: Laranjeiras, Rio de Janeiro/RJ, CEP: 22.240-006.</p></td></tr></table>
+Nº do SNT: 2 04 20 RJ 04
+
+I - denominação: MS INC Instituto Nacional de Cardiologia
+
+II - CNPJ: 00.394.544/0213-44
+
+III - CNES: 2280132
+
+IV - endereço: Rua das Laranjeiras, n° 374, Bairro: Laranjeiras, Rio de Janeiro/RJ, CEP: 22.240-006.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano ao estabelecimento de saúde a seguir identificado:
 
@@ -65,7 +81,15 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 11 12 RJ 03</p></td></tr><tr><td><p>I - denominação: UFRJ Hospital Universitário Clementino Fraga Filho/ Hospital Universitário Clementino Fraga Filho</p></td></tr><tr><td><p>II - CNPJ: 33.663.683/0053-47</p></td></tr><tr><td><p>III - CNES: 2280167</p></td></tr><tr><td><p>IV - endereço: Rua Professor Rodolpho Paulo Rocco, n° 255, Bairro: Ilha do Fundão, Rio De Janeiro/RJ, CEP: 21941-590.</p></td></tr></table>
+Nº do SNT: 2 11 12 RJ 03
+
+I - denominação: UFRJ Hospital Universitário Clementino Fraga Filho/ Hospital Universitário Clementino Fraga Filho
+
+II - CNPJ: 33.663.683/0053-47
+
+III - CNES: 2280167
+
+IV - endereço: Rua Professor Rodolpho Paulo Rocco, n° 255, Bairro: Ilha do Fundão, Rio De Janeiro/RJ, CEP: 21941-590.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -77,7 +101,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 21 20 SP 16</p></td></tr><tr><td><p>I - responsável técnico: Phllip Bachour, hematologista e hemoterapeuta, CRM 123248.</p></td></tr></table>
+Nº do SNT: 1 21 20 SP 16
+
+I - responsável técnico: Phllip Bachour, hematologista e hemoterapeuta, CRM 123248.
 
 **Art. 5°** Fica concedida autorização para realizar retirada e transplante de pulmão à equipe de saúde a seguir identificada:
 
@@ -85,7 +111,23 @@ PULMÃO: 24.10
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 04 20 RJ 09</p></td></tr><tr><td><p>I - responsável técnico: Alexandre Siciliano Colafranceshi, cirurgião cardiovascular e torácico, CRM 52627259;</p></td></tr><tr><td><p>II - membro: Patrícia Fabrício Guerra Faveret, pneumologista, CRM 52675431;</p></td></tr><tr><td><p>III - membro: Anderson Fontes, cirurgião torácico, CRM 52696722;</p></td></tr><tr><td><p>IV - membro: Carlos Galhardo Júnior, anestesiologista, CRM 52588954;</p></td></tr><tr><td><p>V - membro: Alexandre Fernandes da Silva, anestesiologista, CRM 52624314;</p></td></tr><tr><td><p>VI - membro: Rodrigo Coelho Segalote, cirurgião cardiovascular, CRM 5200706981;</p></td></tr><tr><td><p>VII - membro: Alexandre Rouge Felipe, médico intensivista, CRM 52464172;</p></td></tr><tr><td><p>VIII - membro: Sérgio Araújo Olival, cirurgião cardiovascular, CRM 520048339.</p></td></tr></table>
+Nº do SNT: 1 04 20 RJ 09
+
+I - responsável técnico: Alexandre Siciliano Colafranceshi, cirurgião cardiovascular e torácico, CRM 52627259;
+
+II - membro: Patrícia Fabrício Guerra Faveret, pneumologista, CRM 52675431;
+
+III - membro: Anderson Fontes, cirurgião torácico, CRM 52696722;
+
+IV - membro: Carlos Galhardo Júnior, anestesiologista, CRM 52588954;
+
+V - membro: Alexandre Fernandes da Silva, anestesiologista, CRM 52624314;
+
+VI - membro: Rodrigo Coelho Segalote, cirurgião cardiovascular, CRM 5200706981;
+
+VII - membro: Alexandre Rouge Felipe, médico intensivista, CRM 52464172;
+
+VIII - membro: Sérgio Araújo Olival, cirurgião cardiovascular, CRM 520048339.
 
 **Art. 6°** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -93,7 +135,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 08 RJ 09</p></td></tr><tr><td><p>I - responsável técnico: Vinicius da Silva Varanda, oftalmologista, CRM 52624586.</p></td></tr></table>
+Nº do SNT: 1 11 08 RJ 09
+
+I - responsável técnico: Vinicius da Silva Varanda, oftalmologista, CRM 52624586.
 
 **Art. 7°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -101,7 +145,21 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 20 SP 15</p></td></tr><tr><td><p>I - responsável técnico: Riberto Garcia da Silva, nefrologista, CRM 77583;</p></td></tr><tr><td><p>II - membro: Saurus Mayer Coutinho, nefrologista, CRM 131720;</p></td></tr><tr><td><p>III - membro: Alexandre Sallum Bull, urologista, CRM 129592;</p></td></tr><tr><td><p>IV - membro: Eduardo Muracca Yoshinaga, urologista, CRM 120259;</p></td></tr><tr><td><p>V - membro: Elcio Tadashi Nakano, urologista, CRM 116022;</p></td></tr><tr><td><p>VI - membro: Giovanni Scala Marchini, urologista, CRM 124952;</p></td></tr><tr><td><p>VII - membro: Diego Shiguemi Ikejiri, urologista, CRM 116116.</p></td></tr></table>
+Nº do SNT: 1 01 20 SP 15
+
+I - responsável técnico: Riberto Garcia da Silva, nefrologista, CRM 77583;
+
+II - membro: Saurus Mayer Coutinho, nefrologista, CRM 131720;
+
+III - membro: Alexandre Sallum Bull, urologista, CRM 129592;
+
+IV - membro: Eduardo Muracca Yoshinaga, urologista, CRM 120259;
+
+V - membro: Elcio Tadashi Nakano, urologista, CRM 116022;
+
+VI - membro: Giovanni Scala Marchini, urologista, CRM 124952;
+
+VII - membro: Diego Shiguemi Ikejiri, urologista, CRM 116116.
 
 **Art. 8°** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -109,7 +167,9 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 11 17 RS 03</p></td></tr><tr><td><p>I - responsável técnico: Mauro Antônio Chies, oftalmologista, CRM 22334</p></td></tr></table>
+Nº do SNT: 1 11 17 RS 03
+
+I - responsável técnico: Mauro Antônio Chies, oftalmologista, CRM 22334
 
 **Art. 9º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

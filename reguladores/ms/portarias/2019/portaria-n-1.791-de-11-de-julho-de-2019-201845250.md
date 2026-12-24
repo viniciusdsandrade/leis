@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO R$ ANO</p></td></tr><tr><td><p>410000</p></td><td><p>PR</p></td><td><p>FRANCISCO BELTRÃO</p></td><td><p>HOSPITAL REGIONAL DO SUDOESTE WALTER ALBERTO PECOITS</p></td><td><p>6424341</p></td><td><p>ESTADUAL</p></td><td><p>23.04 - ENTERAL E PARENTERAL</p></td><td><p>210.096,50</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO R$ ANO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 410000 | PR | FRANCISCO BELTRÃO | HOSPITAL REGIONAL DO SUDOESTE WALTER ALBERTO PECOITS | 6424341 | ESTADUAL | 23.04 - ENTERAL E PARENTERAL | 210.096,50 |

@@ -29,6 +29,9 @@ Nº de Vagas: 01 (uma).
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Marcello Bragança Figueiredo</p></td>      <td rowspan="1" colspan="1"><p>8,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Mariana Maraschin da Rocha</p></td>      <td rowspan="1" colspan="1"><p>7,49</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Marcello Bragança Figueiredo | 8,64 |
+| 2º | Mariana Maraschin da Rocha | 7,49 |
 
 CARLA CERDOTE DA SILVA

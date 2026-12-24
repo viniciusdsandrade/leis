@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46435/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46435/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46435"
-sha256_texto: "a1028653b9a5929764902a39ffc5e06dac892ea076097f77145072bd79eb5a66"
+sha256_texto: "8ba887545d23bebeb20442ca299143032b17dec2b982094d759c7719daf955ec"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 56, de 23 de setembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribui�
 
 \- Nulidade dos cadastros abaixo, em razão da coexistência em multiplicidade com a inscrição 02.749.896/0001-31:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>02.750.501/0001-10 </p>    </td>    <td>    <p>VITACAP INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA </p>    </td>    <td>    <p>10580.006070/2007-26 </p>    </td>   </tr>   <tr>    <td>    <p>02.752.560/0001-28 </p>    </td>    <td>    <p>VITACAP INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA </p>    </td>    <td>    <p>10580.006070/2007-26    </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 02.750.501/0001-10 | VITACAP INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA | 10580.006070/2007-26 |
+| 02.752.560/0001-28 | VITACAP INDÚSTRIA E COMÉRCIO DE COSMÉTICOS LTDA | 10580.006070/2007-26 |
 
 CRISTIANO RIBEIRO SAMPAIO
 

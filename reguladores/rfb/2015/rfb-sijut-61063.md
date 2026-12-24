@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/61063/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61063/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "61063"
-sha256_texto: "d361f3df24f4aaede863dad7d5e988f998a14e779a32cc94a48cc9676287c5c4"
+sha256_texto: "04c0273e2ec6da82ab6f0728703ceaf5717bacf9f74c223202422b2332f2ecac"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 28, de 10 de fevereiro de 2015
@@ -25,6 +25,8 @@ A Chefe da Seção de Programação, Avaliação e Controle da Atividade Fiscal 
 
 1\. Autorizar o fornecimento de 21.996(vinte e um mil, novecentos e noventa e seis) selos de controle, tipo Vinho, cor vermelha, para selagem no exterior, a empresa RIDOURO IMPORTAÇÃO LTDA., CNPJ nº 20.838.530/0001-10, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Marca  				Comercial</p>  			</td>  			<td>  				<p>Características  				do Produto</p>  			</td>  			<td>  				<p>Quantidade  				de Unidade</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>QUINTA  				MARIA IZABEL</p>  			</td>  			<td>  				<p>Caixas  				de 12 garrafas de 750 ml</p>  			</td>  			<td>  				<p>21.996</p>  			</td>  		</tr>  	</table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| QUINTA MARIA IZABEL | Caixas de 12 garrafas de 750 ml | 21.996 |
 
 JANAÍNA CAVALCANTI BEZERRA DE MELO

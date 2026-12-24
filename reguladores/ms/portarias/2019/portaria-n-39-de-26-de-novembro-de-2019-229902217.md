@@ -29,4 +29,6 @@ ERNO HARZHEIN
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.436849/2017-03</p></td><td><p>VANDERLI ANTONIO PAGOTO JUNIOR</p></td><td><p>1100476</p></td><td><p>RO</p></td><td><p>São Francisco do Guaporé/RO</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.436849/2017-03 | VANDERLI ANTONIO PAGOTO JUNIOR | 1100476 | RO | São Francisco do Guaporé/RO |

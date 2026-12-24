@@ -33,4 +33,13 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Trecho</p></td><td><p>TKU</p></td></tr><tr><td><p>Araguari - Pedreira Rio das Velhas</p></td><td><p>5.904.517.947</p></td></tr><tr><td><p>Araguari - Roncador Novo</p></td><td><p>408.869.801</p></td></tr><tr><td><p>Boa Vista Nova - Uberaba</p></td><td><p>6.308.019.743</p></td></tr><tr><td><p>Centro Oeste</p></td><td><p>342.474.157</p></td></tr><tr><td><p>Ibiá - Uberaba</p></td><td><p>693.356.651</p></td></tr><tr><td><p>Minas - Bahia</p></td><td><p>1.237.606.813</p></td></tr><tr><td><p>Minas - Rio</p></td><td><p>1.071.436.883</p></td></tr><tr><td><p>Uberaba - Araguari</p></td><td><p>1.038.833.665</p></td></tr></table>
+| Trecho | TKU |
+| --- | --- |
+| Araguari - Pedreira Rio das Velhas | 5.904.517.947 |
+| Araguari - Roncador Novo | 408.869.801 |
+| Boa Vista Nova - Uberaba | 6.308.019.743 |
+| Centro Oeste | 342.474.157 |
+| Ibiá - Uberaba | 693.356.651 |
+| Minas - Bahia | 1.237.606.813 |
+| Minas - Rio | 1.071.436.883 |
+| Uberaba - Araguari | 1.038.833.665 |

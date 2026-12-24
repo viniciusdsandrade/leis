@@ -39,4 +39,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>IBGE</p></td><td><p>CATEGORIA</p></td><td><p>PROPOSTA</p></td><td><p>SIPAR</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>VALOR DA PROPOSTA R$</p></td><td><p>RECURSOS REPASSADOS R$</p></td></tr><tr><td><p>GO</p></td><td><p>Goiânia</p></td><td><p>520870</p><p></p></td><td><p>Ampliada Porte I</p></td><td><p>37623.3520001/12-009</p></td><td><p>25000.111742/2012-32</p></td><td><p>Portaria GM/MS nº 1.397, de 4 de julho de 2012</p></td><td><p>359.445,00</p></td><td><p>359.445,00</p></td></tr></table>
+| UF | MUNICÍPIO | IBGE | CATEGORIA | PROPOSTA | SIPAR | PORTARIA DE HABILITAÇÃO | VALOR DA PROPOSTA R$ | RECURSOS REPASSADOS R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GO | Goiânia | 520870 | Ampliada Porte I | 37623.3520001/12-009 | 25000.111742/2012-32 | Portaria GM/MS nº 1.397, de 4 de julho de 2012 | 359.445,00 | 359.445,00 |

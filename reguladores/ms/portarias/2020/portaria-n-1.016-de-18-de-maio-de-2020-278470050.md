@@ -23,6 +23,11 @@ Credencia Município de Ananindeua/PA a receber incentivo financeiro referente �
 
 ANEXO(\*)
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="2"><p>ESF</p></td><td rowspan="1" colspan="4"><p>ESB</p></td></tr><tr><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"><p>Novo Credenciamento</p></td><td rowspan="1" colspan="1"><p>Total após Credenciamento</p></td><td rowspan="1" colspan="1"><p>Novo Credenciamento ESB1</p></td><td rowspan="1" colspan="1"><p>Total após Credenciamento ESb1</p></td><td rowspan="1" colspan="1"><p>Novo Credenciamento ESB2</p></td><td rowspan="1" colspan="1"><p>Total após Credenciamento ESB2</p></td></tr><tr><td rowspan="1" colspan="1"><p>PA</p></td><td rowspan="1" colspan="1"><p>150080</p></td><td rowspan="1" colspan="1"><p>Ananindeua</p></td><td rowspan="1" colspan="1"><p>41</p></td><td rowspan="1" colspan="1"><p>160</p></td><td rowspan="1" colspan="1"><p>20</p></td><td rowspan="1" colspan="1"><p>46</p></td><td rowspan="1" colspan="1"><p>0</p></td><td rowspan="1" colspan="1"><p>3</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td colspan="2">ESF</td><td colspan="4">ESB</td></tr>
+<tr><td></td><td></td><td></td><td>Novo Credenciamento</td><td>Total após Credenciamento</td><td>Novo Credenciamento ESB1</td><td>Total após Credenciamento ESb1</td><td>Novo Credenciamento ESB2</td><td>Total após Credenciamento ESB2</td></tr>
+<tr><td>PA</td><td>150080</td><td>Ananindeua</td><td>41</td><td>160</td><td>20</td><td>46</td><td>0</td><td>3</td></tr>
+</table>
 
 Republicado por ter saído no Diário Oficial da União n° 97, de 22 de maio de 2020, Seção 1, página 137, com incorreção no original.

@@ -33,7 +33,10 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada do 
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir descrito, como Unidade de Assistência em Alta Complexidade Cardiovascular (0801), para realizar procedimentos no serviço especificado:
 
-<table><tr></tr><tr><td><p>Hospital/Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Hospital Universitário Mário Palmério / Uberaba / MG</p></td><td><p>2195585</p></td><td><p>25.452.301/0005-00</p></td></tr><tr><td><p>Cirurgia Vascular (0805)</p></td></tr></table>
+| Hospital/Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| Hospital Universitário Mário Palmério / Uberaba / MG | 2195585 | 25.452.301/0005-00 |
+| Cirurgia Vascular (0805) |  |  |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 267.558,36 (duzentos e sessenta e sete mil quinhentos e cinquenta e oito reais e trinta e seis centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar (MAC), do Estado de Minas Gerais e Município de Uberaba.
 

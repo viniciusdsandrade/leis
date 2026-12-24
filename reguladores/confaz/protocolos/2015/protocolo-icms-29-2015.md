@@ -29,7 +29,12 @@ P R O T O C O L O
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CÓDIGO NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>7323.9<br> 7418<br> 7615</p> </td> <td> <p>Artigos para serviço de mesa ou de cozinha e suas partes, de ferro fundido, ferro, aço, cobre e alumínio</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>7615.10.00</p> </td> <td> <p>Outros artefatos de uso doméstico e suas partes, de alumínio; esponjas, esfregões, luvas e artefatos semelhantes, para limpeza, polimento ou usos semelhantes, de alumínio. Formas comercializadas individualmente e em conjunto.</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>7615.10.00</p> </td> <td> <p>Outros artefatos de uso doméstico de alumínio: panelas, inclusive de pressão, frigideiras, caçarolas e assadeiras</p> </td> </tr></tbody></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, não descartáveis |
+| 13 | 7323.9<br>7418<br>7615 | Artigos para serviço de mesa ou de cozinha e suas partes, de ferro fundido, ferro, aço, cobre e alumínio |
+| 14 | 7615.10.00 | Outros artefatos de uso doméstico e suas partes, de alumínio; esponjas, esfregões, luvas e artefatos semelhantes, para limpeza, polimento ou usos semelhantes, de alumínio. Formas comercializadas individualmente e em conjunto. |
+| 15 | 7615.10.00 | Outros artefatos de uso doméstico de alumínio: panelas, inclusive de pressão, frigideiras, caçarolas e assadeiras |
 
 ”.
 
@@ -39,7 +44,9 @@ VII - PRODUTOS A BASE DE TRIGO E FARINHAS
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis</p> </td> </tr></tbody></table>
+| ITEM | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- |
+| 1.1 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, descartáveis |
 
 ”.
 

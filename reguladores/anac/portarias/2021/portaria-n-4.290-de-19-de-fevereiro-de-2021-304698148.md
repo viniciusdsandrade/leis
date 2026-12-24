@@ -23,7 +23,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA SUBSTITUTO, no uso da atribui
 
 I - exclusão do Aeroporto Lauro Carneiro de Loyola (Código OACI: SBJV), localizado em Joinville (S), com as seguintes informações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Aeronave crítica</p></td>      <td rowspan="1" colspan="1"><p>Tipo de aproximação</p></td>      <td rowspan="1" colspan="1"><p>Frequência semanal</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SBJV</p></td>      <td rowspan="1" colspan="1"><p>Lauro Carneiro de Loyola</p></td>      <td rowspan="1" colspan="1"><p>Joinville</p></td>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>4C</p></td>      <td rowspan="1" colspan="1"><p>PA 1</p></td>      <td rowspan="1" colspan="1"><p>34</p></td>     </tr>    </tbody>   </table>
+| Código | Nome | Município | UF | Aeronave crítica | Tipo de aproximação | Frequência semanal |
+| --- | --- | --- | --- | --- | --- | --- |
+| SBJV | Lauro Carneiro de Loyola | Joinville | SC | 4C | PA 1 | 34 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

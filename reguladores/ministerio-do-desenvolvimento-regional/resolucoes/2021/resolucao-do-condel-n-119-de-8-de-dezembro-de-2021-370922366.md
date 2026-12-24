@@ -23,7 +23,12 @@ O PRESIDENTE DO CONSELHO DELIBERATIVO DO DESENVOLVIMENTO DO CENTRO-OESTE (CONDEL
 
 **Art. 1°** Aprovar a proposta formulada pela Secretaria-Executiva do Colegiado, conforme Parecer CONDEL n. 9, de 25/11/2021, no que se refere ao calendário anual para a realização das reuniões ordinárias do Conselho para o exercício de 2022, nas datas previstas na tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Dia</p></td>      <td rowspan="1" colspan="1"><p>Local</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16º Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>16/03/2022</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17º Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>15/06/2022</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18º Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>14/09/2022</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19º Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>07/12/2022</p></td>      <td rowspan="1" colspan="1"><p>Quarta-Feira</p></td>      <td rowspan="1" colspan="1"><p>Brasília/DF</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data | Dia | Local |
+| --- | --- | --- | --- |
+| 16º Reunião Ordinária | 16/03/2022 | Quarta-Feira | Brasília/DF |
+| 17º Reunião Ordinária | 15/06/2022 | Quarta-Feira | Brasília/DF |
+| 18º Reunião Ordinária | 14/09/2022 | Quarta-Feira | Brasília/DF |
+| 19º Reunião Ordinária | 07/12/2022 | Quarta-Feira | Brasília/DF |
 
 **Art. 2º** Fica revogada a Resolução CONDEL n. 106, de 7 de dezembro de 2020.
 

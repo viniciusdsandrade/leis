@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Gestor Local do Sistema Único de
 
 **Art. 1º** Fica desabilitado, no código 11.01 - Serviço Hospitalar para Tratamento AIDS, o Hospital Municipal Passo Fundo (RS), conforme descrito a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>PASSO FUNDO</p></td>      <td rowspan="1" colspan="1"><p>2246996</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL PASSO FUNDO</p></td>      <td rowspan="1" colspan="1"><p>ESTADUAL</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CNES | ESTABELECIMENTO | GESTÃO |
+| --- | --- | --- | --- | --- |
+| RS | PASSO FUNDO | 2246996 | HOSPITAL MUNICIPAL PASSO FUNDO | ESTADUAL |
 
 **Art. 2º** A habilitação concedida por esta Portaria não acarretará impacto financeiro ao estado e/ou município, conforme dispõe o inciso V do art. 7º, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017.
 

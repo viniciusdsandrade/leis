@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Dário Meira</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>018</p></td>      <td rowspan="1" colspan="1"><p>02/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018987/2022-80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Mutuípe</p></td>      <td rowspan="1" colspan="1"><p>Chuvas Intensas - 1.3.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>145</p></td>      <td rowspan="1" colspan="1"><p>13/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018997/2022-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Juruaia</p></td>      <td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td>      <td rowspan="1" colspan="1"><p>1.549</p></td>      <td rowspan="1" colspan="1"><p>09/11/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018990/2022-01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>Currais Novos</p></td>      <td rowspan="1" colspan="1"><p>Seca - 1.4.1.2.0</p></td>      <td rowspan="1" colspan="1"><p>5.222</p></td>      <td rowspan="1" colspan="1"><p>12/12/2022</p></td>      <td rowspan="1" colspan="1"><p>59051.018919/2022-11</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| BA | Dário Meira | Chuvas Intensas - 1.3.2.1.4 | 018 | 02/12/2022 | 59051.018987/2022-80 |
+| BA | Mutuípe | Chuvas Intensas - 1.3.2.1.4 | 145 | 13/12/2022 | 59051.018997/2022-15 |
+| MG | Juruaia | Vendaval - 1.3.2.1.5 | 1.549 | 09/11/2022 | 59051.018990/2022-01 |
+| RN | Currais Novos | Seca - 1.4.1.2.0 | 5.222 | 12/12/2022 | 59051.018919/2022-11 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -139,8 +139,342 @@ Nova redação dada pelo Prot. ICMS 33/06, efeitos a partir de 16.10.06.
 
 ANEXO ÚNICO
 
-<table><tr><td>     <p>             1-FILIAL CUIABÁ       </p><p></p>                <p>             Rua P Quadra 15 Distrito Industrial - Cuiabá - MT       </p><p></p>                <p>             Inscrição Estadual n. 13.200.275-8       </p><p></p>                <p>             CNPJ    n. 77.294.254/0035-33       </p><p></p>               </td>   </tr><tr><td>     <p>             2-FILIAL BRASNORTE       </p><p></p>                <p>             Rodovia MT 170, Km 180 Zona Rural - Brasnorte - MT       </p><p></p>                <p>             Inscrição Estadual n. 13.193.686-7       </p><p></p>                <p>             CNPJ n.77.294.254/0031-00       </p><p></p>               </td>   </tr><tr><td>     <p>             3-FILIAL CAMPOS DE JÚLIO       </p><p></p>                <p>             Rodovia MT 235, Km 195 - Campos de Júlio - MT       </p><p></p>                <p>             Inscrição Estadual n. 13.053.551-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0010-85       </p><p></p>               </td>   </tr><tr><td>     <p>             4-FILIAL CAMPO NOVO DO PARECIS       </p><p></p>                <p>             Rodovia MT 170, Km 74 - Campo Novo do Parecis - MT       </p><p></p>                <p>             Inscrição Estadual n. 13.056.071-5       </p><p></p>                <p>             CNPJ n.    77.294.254/0007-80       </p><p></p>               </td>   </tr><tr><td>     <p>             5-FILIAL SAPEZAL       </p><p></p>                <p>             Rodovia MT 235, Km 121,5 - Sapezal - MT       </p><p></p>                <p>             Inscrição Estadual n. 13.076.269-5       </p><p></p>                <p>             CNPJ n.77.294.254/0011-66       </p><p></p>               </td>   </tr><tr><td>     <p>             6-FILIAL    ITIQUIRA       </p><p></p>                <p>             Rodovia BR 163, Km 10 –    Itiquira – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.015.257-9       </p><p></p>                <p>             CNPJ n.    77.294.254/0004-37       </p><p></p>               </td>   </tr><tr><td>     <p>             7-FILIAL    CAMPO VERDE       </p><p></p>                <p>             Rodovia BR 364, Km 310 –    Campo Verde – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.125.061-2       </p><p></p>                <p>             CNPJ n.    77.294.254/0013-28       </p><p></p>               </td>   </tr><tr><td>     <p>             8-FILIAL    PRIMAVERA DO LESTE       </p><p></p>                <p>             Rua B, nº 215 Distrito    Industrial – Primavera do Leste – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.146.383-7       </p><p></p>                <p>             CNPJ n.    77.294.254/0014-09       </p><p></p>               </td>   </tr><tr><td>     <p>             9-FILIAL    PONTE DE PEDRA       </p><p></p>                <p>             Rodovia BR 163, Km 102 –    Ponte de Pedra – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.151.173-4       </p><p></p>                <p>             CNPJ n.    77.294.254/0015-90       </p><p></p>               </td>   </tr><tr><td>     <p>             10-FILIAL    SORRISO       </p><p></p>                <p>             Rodovia MT 242, Km 01 –    Sorriso – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.198.869-7       </p><p></p>                <p>             CNPJ n.    77.294.254/0017-51       </p><p></p>               </td>   </tr><tr><td>     <p>             11-FILIAL    PRIMAVERA DO LESTE II       </p><p></p>                <p>             Rua Asa Delta, 333 –    Primavera do Leste – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.198.868-9       </p><p></p>                <p>             CNPJ n.    77.294.254/0018-32       </p><p></p>               </td>   </tr><tr><td>     <p>             12-FILIAL    SORRISO II       </p><p></p>                <p>             Rodovia BR 163, Km 805 –    Sorriso – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.191.575-4       </p><p></p>                <p>             CNPJ n.    77.294.254/0023-08       </p><p></p>               </td>   </tr><tr><td>     <p>             13-FILIAL    SINOP       </p><p></p>                <p>             Rodovia BR 163, Km 840,    Zona Rural – Sinop – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.178.718-7       </p><p></p>                <p>             CNPJ n.    77.294.254/0024-80       </p><p></p>               </td>   </tr><tr><td>     <p>             14-FILIAL NOVA    MUTUM       </p><p></p>                <p>             Rodovia BR 163, Km 595,    mais 40 km à direita, Zona Rural – Nova Mutum – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.191.879-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0026-42       </p><p></p>               </td>   </tr><tr><td>     <p>             15-FILIAL    SAPEZAL II       </p><p></p>                <p>             Rodovia MT 235, Km 120,    mais 15 km à direita, Zona Rural – Sapezal – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.197.541-2       </p><p></p>                <p>             CNPJ n.    77.294.254/0028-04       </p><p></p>               </td>   </tr><tr><td>     <p>             16-FILIAL    CAMPO NOVO DO PARECIS II       </p><p></p>                <p>             Rodovia MT 170, Km 86 –    Campo Novo do Parecis – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.197.542-0       </p><p></p>                <p>             CNPJ n.    77.294.254/0029-95       </p><p></p>               </td>   </tr><tr><td>     <p>             17-FILIAL    TAPURAH       </p><p></p>                <p>             Rodovia MT 10, Km 140 –    Tapurah – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.197.556-0       </p><p></p>                <p>             CNPJ n.    77.294.254/0030-29       </p><p></p>               </td>   </tr><tr><td>     <p>             18-FILIAL    SAPEZAL III       </p><p></p>                <p>             Rodovia MT 235, Km 91 –    Sapezal – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.198.333-4       </p><p></p>                <p>             CNPJ n.    77.294.254/0032-90       </p><p></p>               </td>   </tr><tr><td>     <p>             19-FILIAL    NOVA MUTUM II       </p><p></p>                <p>             Rodovia BR 163, Km 630 –    Nova Mutum – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.198.870-0       </p><p></p>                <p>             CNPJ n.    77.294.254/0033-71       </p><p></p>               </td>   </tr><tr><td>     <p>             20-FILIAL    ITIQUIRA II       </p><p></p>                <p>             Rodovia BR 163, Km 28 –    Itiquira – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.198.872-7       </p><p></p>                <p>             CNPJ n.    77.294.254/0034-52       </p><p></p>               </td>   </tr><tr><td>     <p>             21-FILIAL    DIAMANTINO       </p><p></p>                <p>             Rua Principal, s/nº –    Diamantino – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.205.160-5       </p><p></p>                <p>             CNPJ n.    77.294.254/0036-14       </p><p></p>               </td>   </tr><tr><td>     <p>             22-FILIAL    DIAMANTINO II       </p><p></p>                <p>             Rodovia BR 364, Km 325,    Distrito de Deciolândia – Diamantino – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.199.075-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0037-03       </p><p></p>               </td>   </tr><tr><td>     <p>             23-FILIAL    LUCAS DO RIO VERDE       </p><p></p>                <p>             Av. da Produção, 166, W,    Bandeirantes – Lucas do Rio Verde - MT       </p><p></p>                <p>             Inscrição Estadual n.    13.199.463-8       </p><p></p>                <p>             CNPJ n.    77.294.254/0038-86       </p><p></p>               </td>   </tr><tr><td>     <p>             24-FILIAL    SANTA RITA DO TRIVELATO       </p><p></p>                <p>             Rodovia MT 235, Km 98 –    Santa Rita do Trivelato – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.198.871-9       </p><p></p>                <p>             CNPJ n.    77.294.254/0039-67       </p><p></p>               </td>   </tr><tr><td>     <p>             25-FILIAL               Tapurah II        </p><p></p>                       <p>             Rodovia MT 338, Km 86 –    Tapurah – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.199.464-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0040-09       </p><p></p>               </td>   </tr><tr><td>     <p>             26-FILIAL    Campo Novo do Parecis III       </p><p></p>                <p>             Rodovia MT 170, s/nº,    Entroncamento BR 364 – Campo Novo do Parecis – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.210.743-0       </p><p></p>                <p>             CNPJ n.    77.294.254/0041-81       </p><p></p>               </td>   </tr><tr><td>     <p>             27-FILIAL    Nova Mutum III       </p><p></p>                <p>             Rodovia BR 163, Km 585 –    Nova Mutum – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.211.337-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0042-62       </p><p></p>               </td>   </tr><tr><td>     <p>             28-FILIAL    Sorriso III       </p><p></p>                <p>             Lote nº 10, s/nº, Zona    Rural – Sorriso – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.210.747-3       </p><p></p>                <p>             CNPJ n.    77.294.254/0043-43       </p><p></p>               </td>   </tr><tr><td>     <p>             29-FILIAL               Sorriso IV        </p><p></p>                       <p>             Rodovia MT 404, Km 65,    s/nº, Comunidade São Luiz Gonzaga – Sorriso – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.236.559-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0046-96       </p><p></p>               </td>   </tr><tr><td>     <p>             30-FIILIAL               Vera        </p><p></p>                       <p>             Estrada Diva, s/nº, Lote    XIII, D. G. Celeste – Vera – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.236.558-8       </p><p></p>                <p>             CNPJ n.    77.294.254/0047-77       </p><p></p>               </td>   </tr><tr><td>     <p>             31-FILIAL               Sapezal IV        </p><p></p>                       <p>             Estrada ZG 01, KM 14,    margem esquerda - Sapezal – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.241.890-8       </p><p></p>                <p>             CNPJ n.    77.294.254/0048-58       </p><p></p>               </td>   </tr><tr><td>     <p>             32-FILIAL               QUERÊNCIA        </p><p></p>                       <p>             Rodovia MT 320, Km 104,    mais 20 km à direita – Querência – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.246.644-9       </p><p></p>                <p>             CNPJ n.    77.294.254/0049-39       </p><p></p>               </td>   </tr><tr><td>     <p>             33-FILIAL    Feliz Natal       </p><p></p>                <p>             Lote nº 88, s/nº – Feliz    Natal – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.256.554-4       </p><p></p>                <p>             CNPJ n.    77.294.254/0050-72       </p><p></p>               </td>   </tr><tr><td>     <p>             34-FILIAL    Novo São Joaquim       </p><p></p>                <p>             Rua 03, Quadra 15,    Agrovila Itaquere – Novo São Joaquim – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.284.135-5       </p><p></p>                <p>             CNPJ n.    77.294.254/0051-53       </p><p></p>               </td>   </tr><tr><td>     <p>             35-FILIAL    Tapurah III       </p><p></p>                <p>             Rodovia MT 338, Km 109 –    Tapurah – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.286.376-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0052-34       </p><p></p>               </td>   </tr><tr><td>     <p>             36-FILIAL    QUERÊNCIA II       </p><p></p>                <p>             Rodovia MT 109, s/nº, Km    4,3 – Querência – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.286.372-3       </p><p></p>                <p>             CNPJ n.    77.294.254/0053-15       </p><p></p>               </td>   </tr><tr><td>     <p>             Acrescido o    item 37 pelo Prot. ICMS 65/11, efeitos a partir de 07.10.11.       </p><p></p>               </td>   </tr><tr><td>     <p>             37- FILIAL LUCAS DO RIO    VERDE II       </p><p></p>                <p>             Rodovia MT 449, s/nº, Km    4,6 – Lucas do Rio Verde – MT       </p><p></p>                <p>             Inscrição Estadual n.    13.324.155-6       </p><p></p>                <p>             CNPJ n.    77.294.254/0055-87       </p><p></p>               </td>   </tr></table>
+1-FILIAL CUIABÁ
+
+Rua P Quadra 15 Distrito Industrial - Cuiabá - MT
+
+Inscrição Estadual n. 13.200.275-8
+
+CNPJ n. 77.294.254/0035-33
+
+2-FILIAL BRASNORTE
+
+Rodovia MT 170, Km 180 Zona Rural - Brasnorte - MT
+
+Inscrição Estadual n. 13.193.686-7
+
+CNPJ n.77.294.254/0031-00
+
+3-FILIAL CAMPOS DE JÚLIO
+
+Rodovia MT 235, Km 195 - Campos de Júlio - MT
+
+Inscrição Estadual n. 13.053.551-6
+
+CNPJ n. 77.294.254/0010-85
+
+4-FILIAL CAMPO NOVO DO PARECIS
+
+Rodovia MT 170, Km 74 - Campo Novo do Parecis - MT
+
+Inscrição Estadual n. 13.056.071-5
+
+CNPJ n. 77.294.254/0007-80
+
+5-FILIAL SAPEZAL
+
+Rodovia MT 235, Km 121,5 - Sapezal - MT
+
+Inscrição Estadual n. 13.076.269-5
+
+CNPJ n.77.294.254/0011-66
+
+6-FILIAL ITIQUIRA
+
+Rodovia BR 163, Km 10 – Itiquira – MT
+
+Inscrição Estadual n. 13.015.257-9
+
+CNPJ n. 77.294.254/0004-37
+
+7-FILIAL CAMPO VERDE
+
+Rodovia BR 364, Km 310 – Campo Verde – MT
+
+Inscrição Estadual n. 13.125.061-2
+
+CNPJ n. 77.294.254/0013-28
+
+8-FILIAL PRIMAVERA DO LESTE
+
+Rua B, nº 215 Distrito Industrial – Primavera do Leste – MT
+
+Inscrição Estadual n. 13.146.383-7
+
+CNPJ n. 77.294.254/0014-09
+
+9-FILIAL PONTE DE PEDRA
+
+Rodovia BR 163, Km 102 – Ponte de Pedra – MT
+
+Inscrição Estadual n. 13.151.173-4
+
+CNPJ n. 77.294.254/0015-90
+
+10-FILIAL SORRISO
+
+Rodovia MT 242, Km 01 – Sorriso – MT
+
+Inscrição Estadual n. 13.198.869-7
+
+CNPJ n. 77.294.254/0017-51
+
+11-FILIAL PRIMAVERA DO LESTE II
+
+Rua Asa Delta, 333 – Primavera do Leste – MT
+
+Inscrição Estadual n. 13.198.868-9
+
+CNPJ n. 77.294.254/0018-32
+
+12-FILIAL SORRISO II
+
+Rodovia BR 163, Km 805 – Sorriso – MT
+
+Inscrição Estadual n. 13.191.575-4
+
+CNPJ n. 77.294.254/0023-08
+
+13-FILIAL SINOP
+
+Rodovia BR 163, Km 840, Zona Rural – Sinop – MT
+
+Inscrição Estadual n. 13.178.718-7
+
+CNPJ n. 77.294.254/0024-80
+
+14-FILIAL NOVA MUTUM
+
+Rodovia BR 163, Km 595, mais 40 km à direita, Zona Rural – Nova Mutum – MT
+
+Inscrição Estadual n. 13.191.879-6
+
+CNPJ n. 77.294.254/0026-42
+
+15-FILIAL SAPEZAL II
+
+Rodovia MT 235, Km 120, mais 15 km à direita, Zona Rural – Sapezal – MT
+
+Inscrição Estadual n. 13.197.541-2
+
+CNPJ n. 77.294.254/0028-04
+
+16-FILIAL CAMPO NOVO DO PARECIS II
+
+Rodovia MT 170, Km 86 – Campo Novo do Parecis – MT
+
+Inscrição Estadual n. 13.197.542-0
+
+CNPJ n. 77.294.254/0029-95
+
+17-FILIAL TAPURAH
+
+Rodovia MT 10, Km 140 – Tapurah – MT
+
+Inscrição Estadual n. 13.197.556-0
+
+CNPJ n. 77.294.254/0030-29
+
+18-FILIAL SAPEZAL III
+
+Rodovia MT 235, Km 91 – Sapezal – MT
+
+Inscrição Estadual n. 13.198.333-4
+
+CNPJ n. 77.294.254/0032-90
+
+19-FILIAL NOVA MUTUM II
+
+Rodovia BR 163, Km 630 – Nova Mutum – MT
+
+Inscrição Estadual n. 13.198.870-0
+
+CNPJ n. 77.294.254/0033-71
+
+20-FILIAL ITIQUIRA II
+
+Rodovia BR 163, Km 28 – Itiquira – MT
+
+Inscrição Estadual n. 13.198.872-7
+
+CNPJ n. 77.294.254/0034-52
+
+21-FILIAL DIAMANTINO
+
+Rua Principal, s/nº – Diamantino – MT
+
+Inscrição Estadual n. 13.205.160-5
+
+CNPJ n. 77.294.254/0036-14
+
+22-FILIAL DIAMANTINO II
+
+Rodovia BR 364, Km 325, Distrito de Deciolândia – Diamantino – MT
+
+Inscrição Estadual n. 13.199.075-6
+
+CNPJ n. 77.294.254/0037-03
+
+23-FILIAL LUCAS DO RIO VERDE
+
+Av. da Produção, 166, W, Bandeirantes – Lucas do Rio Verde - MT
+
+Inscrição Estadual n. 13.199.463-8
+
+CNPJ n. 77.294.254/0038-86
+
+24-FILIAL SANTA RITA DO TRIVELATO
+
+Rodovia MT 235, Km 98 – Santa Rita do Trivelato – MT
+
+Inscrição Estadual n. 13.198.871-9
+
+CNPJ n. 77.294.254/0039-67
+
+25-FILIAL Tapurah II
+
+Rodovia MT 338, Km 86 – Tapurah – MT
+
+Inscrição Estadual n. 13.199.464-6
+
+CNPJ n. 77.294.254/0040-09
+
+26-FILIAL Campo Novo do Parecis III
+
+Rodovia MT 170, s/nº, Entroncamento BR 364 – Campo Novo do Parecis – MT
+
+Inscrição Estadual n. 13.210.743-0
+
+CNPJ n. 77.294.254/0041-81
+
+27-FILIAL Nova Mutum III
+
+Rodovia BR 163, Km 585 – Nova Mutum – MT
+
+Inscrição Estadual n. 13.211.337-6
+
+CNPJ n. 77.294.254/0042-62
+
+28-FILIAL Sorriso III
+
+Lote nº 10, s/nº, Zona Rural – Sorriso – MT
+
+Inscrição Estadual n. 13.210.747-3
+
+CNPJ n. 77.294.254/0043-43
+
+29-FILIAL Sorriso IV
+
+Rodovia MT 404, Km 65, s/nº, Comunidade São Luiz Gonzaga – Sorriso – MT
+
+Inscrição Estadual n. 13.236.559-6
+
+CNPJ n. 77.294.254/0046-96
+
+30-FIILIAL Vera
+
+Estrada Diva, s/nº, Lote XIII, D. G. Celeste – Vera – MT
+
+Inscrição Estadual n. 13.236.558-8
+
+CNPJ n. 77.294.254/0047-77
+
+31-FILIAL Sapezal IV
+
+Estrada ZG 01, KM 14, margem esquerda - Sapezal – MT
+
+Inscrição Estadual n. 13.241.890-8
+
+CNPJ n. 77.294.254/0048-58
+
+32-FILIAL QUERÊNCIA
+
+Rodovia MT 320, Km 104, mais 20 km à direita – Querência – MT
+
+Inscrição Estadual n. 13.246.644-9
+
+CNPJ n. 77.294.254/0049-39
+
+33-FILIAL Feliz Natal
+
+Lote nº 88, s/nº – Feliz Natal – MT
+
+Inscrição Estadual n. 13.256.554-4
+
+CNPJ n. 77.294.254/0050-72
+
+34-FILIAL Novo São Joaquim
+
+Rua 03, Quadra 15, Agrovila Itaquere – Novo São Joaquim – MT
+
+Inscrição Estadual n. 13.284.135-5
+
+CNPJ n. 77.294.254/0051-53
+
+35-FILIAL Tapurah III
+
+Rodovia MT 338, Km 109 – Tapurah – MT
+
+Inscrição Estadual n. 13.286.376-6
+
+CNPJ n. 77.294.254/0052-34
+
+36-FILIAL QUERÊNCIA II
+
+Rodovia MT 109, s/nº, Km 4,3 – Querência – MT
+
+Inscrição Estadual n. 13.286.372-3
+
+CNPJ n. 77.294.254/0053-15
+
+Acrescido o item 37 pelo Prot. ICMS 65/11, efeitos a partir de 07.10.11.
+
+37- FILIAL LUCAS DO RIO VERDE II
+
+Rodovia MT 449, s/nº, Km 4,6 – Lucas do Rio Verde – MT
+
+Inscrição Estadual n. 13.324.155-6
+
+CNPJ n. 77.294.254/0055-87
 
 Redação original, efeitos até 15.10.06.
 
-<table><tr><td>     <p>      1-FILIAL CUIABÁ     </p>     <p>      Rua P Quadra 15 Distrito Industrial - Cuiabá - MT     </p>     <p>      Inscrição Estadual n. 13.200.275-8     </p>     <p>      CNPJ n. 77.294.254/0035-33     </p>    </td>   </tr><tr><td>     <p>      2-FILIAL BRASNORTE     </p>     <p>      Rodovia MT 170, Km 180 Zona Rural - Brasnorte - MT     </p>     <p>      Inscrição Estadual n. 13.193.686-7     </p>     <p>      CNPJ n.77.294.254/0031-00     </p>    </td>   </tr><tr><td>     <p>      3-FILIAL CAMPOS DE JÚLIO     </p>     <p>      Rodovia MT 235, Km 195 - Campos de Júlio - MT     </p>     <p>      Inscrição Estadual n. 13.053.551-6     </p>     <p>      CNPJ n. 77.294.254/0010-85.     </p>    </td>   </tr><tr><td>     <p>      4-FILIAL CAMPO NOVO DO PARECIS     </p>     <p>      Rodovia MT 170, Km 74 - Campo Novo do Parecis - MT     </p>     <p>      Inscrição Estadual n. 13.056.071-5     </p>     <p>      CNPJ n. 77.294.254/0007-80     </p>    </td>   </tr><tr><td>     <p>      5-FILIAL SAPEZAL     </p>     <p>      Rodovia MT 235, Km 121,5 - Sapezal - MT     </p>     <p>      Inscrição Estadual n. 13.076.269-5     </p>     <p>      CNPJ n.77.294.254/0011-66     </p>    </td>   </tr></table>
+1-FILIAL CUIABÁ
+
+Rua P Quadra 15 Distrito Industrial - Cuiabá - MT
+
+Inscrição Estadual n. 13.200.275-8
+
+CNPJ n. 77.294.254/0035-33
+
+2-FILIAL BRASNORTE
+
+Rodovia MT 170, Km 180 Zona Rural - Brasnorte - MT
+
+Inscrição Estadual n. 13.193.686-7
+
+CNPJ n.77.294.254/0031-00
+
+3-FILIAL CAMPOS DE JÚLIO
+
+Rodovia MT 235, Km 195 - Campos de Júlio - MT
+
+Inscrição Estadual n. 13.053.551-6
+
+CNPJ n. 77.294.254/0010-85.
+
+4-FILIAL CAMPO NOVO DO PARECIS
+
+Rodovia MT 170, Km 74 - Campo Novo do Parecis - MT
+
+Inscrição Estadual n. 13.056.071-5
+
+CNPJ n. 77.294.254/0007-80
+
+5-FILIAL SAPEZAL
+
+Rodovia MT 235, Km 121,5 - Sapezal - MT
+
+Inscrição Estadual n. 13.076.269-5
+
+CNPJ n.77.294.254/0011-66

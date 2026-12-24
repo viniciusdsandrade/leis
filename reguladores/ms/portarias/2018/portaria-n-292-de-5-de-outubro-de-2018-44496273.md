@@ -27,4 +27,6 @@ CLÁUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>TANIA UR SALAZAR</p></td><td><p>G010290-G</p></td><td><p>4200294</p></td><td><p>25000.038201/2014-14</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| TANIA UR SALAZAR | G010290-G | 4200294 | 25000.038201/2014-14 |

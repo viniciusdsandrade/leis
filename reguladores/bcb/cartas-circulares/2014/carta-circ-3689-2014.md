@@ -26,7 +26,20 @@ RESOLVE:
 
 “Origem do Documento:
 
-<table> 	<tbody> 		<tr> 			<td> 				<p> 					Código Cadoc</p> 			</td> 			<td> 				<p> 					Segmentos</p> 			</td> 			<td> 				<p> 					Subsegmentos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					20.1.0.002-1</p> 			</td> 			<td> 				<p> 					Bancos Comerciais</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					21.1.0.001-3</p> 			</td> 			<td> 				<p> 					Sociedades Corretoras de Câmbio</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					22.1.0.003-6</p> 			</td> 			<td> 				<p> 					Bancos de Desenvolvimento</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					24.1.0.002-7</p> 			</td> 			<td> 				<p> 					Bancos de Investimento</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					26.1.0.002-5</p> 			</td> 			<td> 				<p> 					Bancos Múltiplos</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					27.1.0.001-7</p> 			</td> 			<td> 				<p> 					Bancos de Câmbio</p> 			</td> 			<td> 				<p> 					Todas as instituições</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					28.0.0.003-7</p> 			</td> 			<td> 				<p> 					Banco Nacional de Desenvolvimento Econômico e Social</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					38.0.0.002-7</p> 			</td> 			<td> 				<p> 					Caixa Econômica Federal</p> 			</td> 			<td> 				<p> 					Instituição única</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					46.1.0.001-2</p> 			</td> 			<td> 				<p> 					Conglomerados Prudenciais</p> 			</td> 			<td> 				<p> 					Todos</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					77.1.0.002-9</p> 			</td> 			<td> 				<p> 					Sociedades de Arrendamento Mercantil</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					79.1.0.003-4</p> 			</td> 			<td> 				<p> 					Sociedades Corretoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 		<tr> 			<td> 				<br> 				<p> 					85.1.0.003-5</p> 			</td> 			<td> 				<p> 					Sociedades Distribuidoras de Títulos e Valores Mobiliários</p> 			</td> 			<td> 				<p> 					(*)</p> 			</td> 		</tr> 	</tbody> </table>
+| Código Cadoc | Segmentos | Subsegmentos |
+| --- | --- | --- |
+| 20.1.0.002-1 | Bancos Comerciais | Todas as instituições |
+| 21.1.0.001-3 | Sociedades Corretoras de Câmbio | (\*) |
+| 22.1.0.003-6 | Bancos de Desenvolvimento | Todas as instituições |
+| 24.1.0.002-7 | Bancos de Investimento | Todas as instituições |
+| 26.1.0.002-5 | Bancos Múltiplos | Todas as instituições |
+| 27.1.0.001-7 | Bancos de Câmbio | Todas as instituições |
+| 28.0.0.003-7 | Banco Nacional de Desenvolvimento Econômico e Social | Instituição única |
+| 38.0.0.002-7 | Caixa Econômica Federal | Instituição única |
+| 46.1.0.001-2 | Conglomerados Prudenciais | Todos |
+| 77.1.0.002-9 | Sociedades de Arrendamento Mercantil | (\*) |
+| 79.1.0.003-4 | Sociedades Corretoras de Títulos e Valores Mobiliários | (\*) |
+| 85.1.0.003-5 | Sociedades Distribuidoras de Títulos e Valores Mobiliários | (\*) |
 
 (\*) Exceto as instituições dispensadas segundo o contido no inciso VII do art. 2º da Circular nº 3.399, de 23 de julho de 2008.” (NR)
 

@@ -41,7 +41,15 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 24 AM 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Oftalcenter - Centro Oftalmológico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 05.649.085/0001-57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 3179583</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Joaquim Nabuco, nº 1700, Bairro: Centro, Manaus/AM, CEP: 69020-031.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 24 AM 01
+
+I - denominação: Oftalcenter - Centro Oftalmológico
+
+II - CNPJ: 05.649.085/0001-57
+
+III - CNES: 3179583
+
+IV - endereço: Rua Joaquim Nabuco, nº 1700, Bairro: Centro, Manaus/AM, CEP: 69020-031.
 
 **Art. 2º** Fica concedida autorização para realizar transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,9 @@ TRANSPLANTE DE CÓRNEA/ESCLERA: 24.07
 
 AMAZONAS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 24 AM 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Omar Ernesto Neira Bonilla, oftalmologista, CRM 2233 - AM.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 24 AM 01
+
+I - responsável técnico: Omar Ernesto Neira Bonilla, oftalmologista, CRM 2233 - AM.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria para equipes especializadas e estabelecimentos de saúde terão validade de 1 (um) ano, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

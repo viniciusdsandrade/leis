@@ -134,14 +134,667 @@ Nova redação dada ao Anexo Único pelo Conv. ICMS 80/02, efeitos a partir de 2
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>EQUIPAMENTOS E INSUMOS</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>3006.10.19</p> </td> <td> <p>Fio de nylon 8.0</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>3006.10.19</p> </td> <td> <p>Fio de nylon 10.0</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>3006.10.19</p> </td> <td> <p>Fio de nylon 9.0</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 4 pelo Conv. ICMS 90/04, efeitos a partir de 19.10.04.</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>Conjuntos de troca e concentrados polieletrolíticos para diálise</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior, efeitos de 23.07.02 até 18.10.04.</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>3004.90.99</p> </td> <td> <p>Conjunto de troca para diálise peritonial ambulatorial e automática</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 5 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>3006.10.90</p> </td> <td> <p>Hemostático absorvível</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.05.21</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>3006.10.90</p> </td> <td> <p>Hemostático (base celulose ou colágeno)</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>3006.10.90</p> </td> <td> <p>Tela inorgânica pequena (até 100 cm2)</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>3006.10.90</p> </td> <td> <p>Tela inorgânica média (101 a 400 cm2)</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>3006.10.90</p> </td> <td> <p>Tela inorgânica grande (acima de 401 cm2)</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 5 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>3006.40.20</p> </td> <td> <p>Cimento ortopédico com medicamento ou não</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.05.21</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>3006.40.20</p> </td> <td> <p>Cimento ortopédico (dose 40 g)</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 10 pelo Conv. ICMS 149/02, efeitos 08.01.03.</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>3701.10.10</p> </td> <td> <p>Chapas e Filmes para raios-X, sensibilizados em uma face</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 07.01.03.</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>3702.10.10</p> </td> <td> <p>Chapas e Filmes para raios-X, sensibilizados em uma face</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>3701.10.29</p> </td> <td> <p>Outras chapas e filmes para raios-X</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>3702.10.10</p> </td> <td> <p>Filmes especiais para raios-X sensibilizados em uma face</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>3702.10.20</p> </td> <td> <p>Filmes especiais para raios-X sensibilizados em ambas as faces</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>3917.40.00</p> </td> <td> <p>Conector completo com tampa</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>8421.29.11</p> </td> <td> <p>Hemodialisador capilar</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>9018.39.21</p> </td> <td> <p>Sonda para nutrição enteral</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>9018.39.22</p> </td> <td> <p>Cateter balão para embolectomia arterial ou venosa</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter ureteral duplo "rabo de porco"</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter para subclavia duplo lumen para hemodiálise</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Guia metálico para introdução de cateter duplo lumen</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Dilatador para implante de cateter duplo lumen</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter balão para septostomia</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter balão para angioplastia, recém-nato, lactente., Berrmann</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter balão para angioplastia transluminal percuta</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter guia para angioplastia transluminal percuta</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter balão para valvoplastia</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Guia de troca para angioplastia</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter multipolar (estudo eletrofisiológico/diagnóstico)</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter multipolar (estudo eletrofisiológico/terapêutico)</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter atrial/peritoneal</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter ventricular com reservatório</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Conjunto de cateter de drenagem externa</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter ventricular isolado</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter total implantável para infusão quimioterápica</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Introdutor para cateter com e sem válvula</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter de termodiluição</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cateter tenckhoff ou similar de longa permanência para diálise peritoneal</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Kit cânula</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Conjunto para autotransfusão</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Dreno para sucção</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Cânula para traqueostomia sem balão</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Sistema de drenagem mediastinal</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>9018.90.40</p> </td> <td> <p>Rins artificiais</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clips para aneurisma</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Kit grampeador intraluminar Sap</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Kit grampeador linear cortante</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Kit grampeador linear cortante + uma carga</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Kit grampeador linear cortante + duas cargas</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Grampos de Blount</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Grampos de Coventry</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 51 pelo Conv. ICMS 75/21, efeitos a partir de 01.06.21.</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clipe venoso</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 51 pelo Conv. ICMS 48/21, sem efeitos</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clipe para aneurisma</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 51 pelo Conv. ICMS 140/13, efeitos 13.11.13. a 31.05.21.</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clipe venoso de prata ou titânio</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 51 pelo Conv. ICMS 80/02, efeitosde 23.07.02 a 12.11.13.</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Clips venoso de prata</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Bolsa para drenagem</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Linhas arteriais</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 54 pelo Conv. ICMS 75/21, efeitos a partir de 01.08.21.</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Conjunto de circulação assistida; equipo cassete.</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 31.07.21</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Conjunto descartável de circulação assistida</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Conjunto descartável de balão intra-aórtico</p> </td> </tr><tr><td> <p>56</p> </td> <td> <p>9018.90.10</p> </td> <td> <p>Oxigenador de bolha com tubos para Circulação Extra Corpórea</p> </td> </tr><tr><td> <p>57</p> </td> <td> <p>9018.90.10</p> </td> <td> <p>Oxigenador de membrana com tubos para Circulação Extra Corpórea</p> </td> </tr><tr><td> <p>58</p> </td> <td> <p>9018.90.10</p> </td> <td> <p>Hemoconcentrador para Circulação Extra Corpórea</p> </td> </tr><tr><td> <p>59</p> </td> <td> <p>9018.90.10</p> </td> <td> <p>Reservatório para cardioplegia com tubo sem filtro</p> </td> </tr><tr><td> <p>60</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Endoprótese total biarticulada</p> </td> </tr><tr><td> <p>61</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Componente femural não cimentado</p> </td> </tr><tr><td> <p>62</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Componente femural não cimentado para revisão</p> </td> </tr><tr><td> <p>63</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Cabeça intercambiável</p> </td> </tr><tr><td> <p>64</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Componente femural</p> </td> </tr><tr><td> <p>65</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Prótese de quadril thompson normal</p> </td> </tr><tr><td> <p>66</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Componente total femural cimentado</p> </td> </tr><tr><td> <p>67</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Componente femural parcial sem cabeça</p> </td> </tr><tr><td> <p>68</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Componente femural total cimentado sem cabeça</p> </td> </tr><tr><td> <p>69</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Endoprótese femural distal com articulação</p> </td> </tr><tr><td> <p>70</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Endoprótese femural proximal</p> </td> </tr><tr><td> <p>71</p> </td> <td> <p>9021.31.10</p> </td> <td> <p>Endoprótese femural diafisária</p> </td> </tr><tr><td> <p>72</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Espacador de tendão</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 73 do Anexo Único pelo Conv. ICMS 212/17, efeitos a partir de 01.03.18</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>9021.39.80</p> </td> <td> <p>Prótese de silicone</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao Anexo Único pelo Conv. ICMS 80/02, efeitos de 23.07.02 a 28.02.18.</p> </td> </tr><tr><td> <p>73</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Prótese de silicone</p> </td> </tr><tr><td> <p>74</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente acetabular metálico + polietileno</p> </td> </tr><tr><td> <p>75</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente acetabular metálico + polietileno para revisão</p> </td> </tr><tr><td> <p>76</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente patelar</p> </td> </tr><tr><td> <p>77</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente base tibial</p> </td> </tr><tr><td> <p>78</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente patelar não cimentado</p> </td> </tr><tr><td> <p>79</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente plateau tibial</p> </td> </tr><tr><td> <p>80</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente acetabular charnley convencional</p> </td> </tr><tr><td> <p>81</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Tela de reforço de fundo acetabular</p> </td> </tr><tr><td> <p>82</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Restritor de cimento acetabular</p> </td> </tr><tr><td> <p>83</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Restritor de cimento femural</p> </td> </tr><tr><td> <p>84</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Anel de reforço acetabular</p> </td> </tr><tr><td> <p>85</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente acetabular polietileno para revisão</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente umeral</p> </td> </tr><tr><td> <p>87</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Prótese total de cotovelo</p> </td> </tr><tr><td> <p>88</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Prótese ligamentar qualquer segmento</p> </td> </tr><tr><td> <p>89</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Componente glenoidal</p> </td> </tr><tr><td> <p>90</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Endoprótese umeral distal com articulação</p> </td> </tr><tr><td> <p>91</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Endoprótese umeral proximal</p> </td> </tr><tr><td> <p>92</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Endoprótese umeral total</p> </td> </tr><tr><td> <p>93</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Endoprótese umeral diafisária</p> </td> </tr><tr><td> <p>94</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Endoprótese proximal com articulação</p> </td> </tr><tr><td> <p>95</p> </td> <td> <p>9021.31.90</p> </td> <td> <p>Endoprótese diafisária</p> </td> </tr><tr><td> <p>96</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Parafuso para componente acetabular</p> </td> </tr><tr><td> <p>97</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa com finalidade específica L/T/Y</p> </td> </tr><tr><td> <p>98</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa auto compressão largura ate 15 mm comprimento até 150 mm</p> </td> </tr><tr><td> <p>99</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa auto compressão largura até 15 mm comprimemto acima 150 mm</p> </td> </tr><tr><td> <p>100</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa auto compressão largura até 15 mm para uso parafuso 3,5 mm</p> </td> </tr><tr><td> <p>101</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa auto compressão largura acima 15 mm comprimento até 220 mm</p> </td> </tr><tr><td> <p>102</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa auto compressão largura acima 15 mm comprimento acima 220 mm</p> </td> </tr><tr><td> <p>103</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa reta auto compressão estreita (abaixo 16 mm)</p> </td> </tr><tr><td> <p>104</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa semitubular para parafuso 4,5 mm</p> </td> </tr><tr><td> <p>105</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa semitubular para parafuso 3,5 mm</p> </td> </tr><tr><td> <p>106</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa semitubular para parafuso 2,7 mm</p> </td> </tr><tr><td> <p>107</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa angulada perfil "U" osteotomia</p> </td> </tr><tr><td> <p>108</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa angulada perfil "U" autocompressão</p> </td> </tr><tr><td> <p>109</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Conjunto placa angular (placa tubo + parafuso deslizante + contra-parafuso)</p> </td> </tr><tr><td> <p>110</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa Jewett comprimento até 150 mm</p> </td> </tr><tr><td> <p>111</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa Jewett comprimento acima 150 mm</p> </td> </tr><tr><td> <p>112</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Conjunto placa tipo coventry (placa e parafuso pediátrico)</p> </td> </tr><tr><td> <p>113</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa com finalidade específica - todas para parafuso até 3,5 mm</p> </td> </tr><tr><td> <p>114</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa com finalidade específica - todas para parafuso acima 3,5 mm</p> </td> </tr><tr><td> <p>115</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Placa com finalidade específica - cobra para parafuso 4,5 mm</p> </td> </tr><tr><td> <p>116</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste intramedular de ender</p> </td> </tr><tr><td> <p>117</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste de compressão</p> </td> </tr><tr><td> <p>118</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste de distração</p> </td> </tr><tr><td> <p>119</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste de luque lisa</p> </td> </tr><tr><td> <p>120</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste de luque em "L"</p> </td> </tr><tr><td> <p>121</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste intramedular de rush</p> </td> </tr><tr><td> <p>122</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Retângulo tipo hartshill ou similar</p> </td> </tr><tr><td> <p>123</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste intramedular de Kuntscher tibial bifenestrada</p> </td> </tr><tr><td> <p>124</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Haste intramedular de Kuntscher femural bifenestrada</p> </td> </tr><tr><td> <p>125</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Arruela para parafuso</p> </td> </tr><tr><td> <p>126</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Arruela em "C"</p> </td> </tr><tr><td> <p>127</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Gancho superior de distração (todos)</p> </td> </tr><tr><td> <p>128</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Gancho inferior de distração (todos)</p> </td> </tr><tr><td> <p>129</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Ganchos de compressão (todos)</p> </td> </tr><tr><td> <p>130</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Arruela dentada para ligamento</p> </td> </tr><tr><td> <p>131</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Pino de Kknowles</p> </td> </tr><tr><td> <p>132</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Pino tipo Barr e Tibiais</p> </td> </tr><tr><td> <p>133</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Pino de Gouffon</p> </td> </tr><tr><td> <p>134</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Prego "OPS"</p> </td> </tr><tr><td> <p>135</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Parafuso cortical, diâmetro de 4,5 mm</p> </td> </tr><tr><td> <p>136</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Parafuso cortical diâmetro &gt;= a 4,5 mm</p> </td> </tr><tr><td> <p>137</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Parafuso maleolar (todos)</p> </td> </tr><tr><td> <p>138</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Parafuso esponjoso, diâmetro de 6,5 mm</p> </td> </tr><tr><td> <p>139</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Parafuso esponjoso, diâmetro de 4,0 mm</p> </td> </tr><tr><td> <p>140</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Porca para haste de compressão</p> </td> </tr><tr><td> <p>141</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fio liso de Kirschner</p> </td> </tr><tr><td> <p>142</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fio liso de Steinmann</p> </td> </tr><tr><td> <p>143</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Prego intramedular "rush"</p> </td> </tr><tr><td> <p>144</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fio rosqueado de Kirschner</p> </td> </tr><tr><td> <p>145</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fio rosqueado de Steinmann</p> </td> </tr><tr><td> <p>146</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fio maleável (sutura ou cerclagem diâmetro menor 1,00 mm por metro)</p> </td> </tr><tr><td> <p>147</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fio maleável (sutura ou cerclagem diâmetro &gt;= 1,00 mm por metro)</p> </td> </tr><tr><td> <p>148</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fio maleável tipo luque diâmetro =&gt;1,00 mm</p> </td> </tr><tr><td> <p>149</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fixador dinâmico para mão ou pé</p> </td> </tr><tr><td> <p>150</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fixador dinâmico para buco-maxilo-facial</p> </td> </tr><tr><td> <p>151</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fixador dinâmico para radio ulna ou úmero</p> </td> </tr><tr><td> <p>152</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fixador dinâmico para pelve</p> </td> </tr><tr><td> <p>153</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fixador dinâmico para tíbia</p> </td> </tr><tr><td> <p>154</p> </td> <td> <p>9021.10.20</p> </td> <td> <p>Fixador dinâmico para femur</p> </td> </tr><tr><td> <p>155</p> </td> <td> <p>9021.39.11</p> </td> <td> <p>Prótese valvular mecânica de bola</p> </td> </tr><tr><td> <p>156</p> </td> <td> <p>9021.39.11</p> </td> <td> <p>Anel para aneloplastia valvular</p> </td> </tr><tr><td> <p>157</p> </td> <td> <p>9021.39.11</p> </td> <td> <p>Prótese valvular mecânica de duplo folheto</p> </td> </tr><tr><td> <p>158</p> </td> <td> <p>9021.39.11</p> </td> <td> <p>Prótese valvular mecânica de baixo perfil (disco)</p> </td> </tr><tr><td> <p>159</p> </td> <td> <p>9021.39.19</p> </td> <td> <p>Prótese valvular biológica</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 160 pelo Conv. ICMS 96/10, efeitos a partir de 01.09.10.</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>9021.39.30</p> </td> <td> <p>Enxerto arterial tubular inorgânico</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 160 pelo Conv. ICMS 80/02, efeitos de 23.07.02 a 31.08.10.</p> </td> </tr><tr><td> <p>160</p> </td> <td> <p>9021.39.30</p> </td> <td> <p>Enxerto arterial tubular bifurcado inorgânico</p> </td> </tr><tr><td> <p>161</p> </td> <td> <p>9021.39.30</p> </td> <td> <p>Enxerto arterial tubular orgânico</p> </td> </tr><tr><td> <p>162</p> </td> <td> <p>9021.39.30</p> </td> <td> <p>Enxerto arterial tubular valvado orgânico</p> </td> </tr><tr><td> <p>163</p> </td> <td> <p>9021.39.80</p> </td> <td> <p>Prótese para esôfago</p> </td> </tr><tr><td> <p>164</p> </td> <td> <p>9021.39.80</p> </td> <td> <p>Tubo de ventilação de teflon ou silicone</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>9021.39.80</p> </td> <td> <p>Prótese de aço-teflon</p> </td> </tr><tr><td> <p>166</p> </td> <td> <p>9021.39.80</p> </td> <td> <p>Patch inorgânico (por cm2)</p> </td> </tr><tr><td> <p>167</p> </td> <td> <p>9021.39.80</p> </td> <td> <p>Patch orgânico (por cm2)</p> </td> </tr><tr><td> <p>168</p> </td> <td> <p>9021.50.00</p> </td> <td> <p>Marcapasso cardíaco multiprogramável com telimetria</p> </td> </tr><tr><td> <p>169</p> </td> <td> <p>9021.50.00</p> </td> <td> <p>Marcapasso cardíaco câmara dupla</p> </td> </tr><tr><td> <p>170</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Filtro de linha arterial</p> </td> </tr><tr><td> <p>171</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Reservatório de cardiotomia</p> </td> </tr><tr><td> <p>172</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Filtro de sangue arterial para recirculação</p> </td> </tr><tr><td> <p>173</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Filtro para cardioplegia</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 174 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Conjunto para hidrocefalia de baixo perfil</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 23.10.25.</p> </td> </tr><tr><td> <p>174</p> </td> <td> <p>9021.90.89</p> </td> <td> <p>Conjunto para hidrocefalia de baixo perfil</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 175 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</p> </td> </tr><tr><td> <p>175</p> </td> <td> <p>3926.90.40</p> </td> <td> <p>Coletor para unidade de drenagem externa</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 23.10.25.</p> </td> </tr><tr><td> <p>175</p> </td> <td> <p>9021.90.89</p> </td> <td> <p>Coletor para unidade de drenagem externa</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 176 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</p> </td> </tr><tr><td> <p>176</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>"Shunt" lombo-peritonial</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 23.10.25.</p> </td> </tr><tr><td> <p>176</p> </td> <td> <p>9021.90.89</p> </td> <td> <p>Shunt lombo-peritonal</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 177 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</p> </td> </tr><tr><td> <p>177</p> </td> <td> <p>3917.40</p> </td> <td> <p>Conector em “Y”</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 23.10.25.</p> </td> </tr><tr><td> <p>177</p> </td> <td> <p>9021.90.89</p> </td> <td> <p>Conector em "Y"</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 178 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</p> </td> </tr><tr><td> <p>178</p> </td> <td> <p>9021.90.19 e 9021.90.80</p> </td> <td> <p>Conjunto para hidrocefalia "standard"</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 23.10.25.</p> </td> </tr><tr><td> <p>178</p> </td> <td> <p>9021.90.89</p> </td> <td> <p>Conjunto para hidrocefalia standard</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 179 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</p> </td> </tr><tr><td> <p>179</p> </td> <td> <p>9021.90.19 e 9021.90.89</p> </td> <td> <p>Válvula hidrocefalia</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 23.10.25.</p> </td> </tr><tr><td> <p>179</p> </td> <td> <p>9021.90.89</p> </td> <td> <p>Válvula para hidrocefalia</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 180 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</p> </td> </tr><tr><td> <p>180</p> </td> <td> <p>9021.90.19</p> </td> <td> <p>Válvula para tratamento de ascite</p> </td> </tr><tr><td colspan="3"> <p>Redação original, efeitos até 23.10.25.</p> </td> </tr><tr><td> <p>180</p> </td> <td> <p>9021.90.89</p> </td> <td> <p>Válvula para tratamento de ascite</p> </td> </tr><tr><td> <p>181</p> </td> <td> <p>9021.90.91</p> </td> <td> <p>Introdutor de punção para implante de eletrodo endocárdico</p> </td> </tr><tr><td> <p>182</p> </td> <td> <p>9021.90.91</p> </td> <td> <p>Eletrodo para marcapasso temporário endocárdico</p> </td> </tr><tr><td> <p>183</p> </td> <td> <p>9021.90.91</p> </td> <td> <p>Eletrodo endocárdico definitivo</p> </td> </tr><tr><td> <p>184</p> </td> <td> <p>9021.90.91</p> </td> <td> <p>Eletrodo epicárdico definitivo</p> </td> </tr><tr><td> <p>185</p> </td> <td> <p>9021.90.91</p> </td> <td> <p>Eletrodo para marcapasso temporário epicárdico</p> </td> </tr><tr><td> <p>186</p> </td> <td> <p>9021.90.99</p> </td> <td> <p>Substituto temporário de pele (biológica/sinética) (por cm2)</p> </td> </tr><tr><td> <p>187</p> </td> <td> <p>9021.90.99</p> </td> <td> <p>Enxerto tubular de ptfe (por cm2)</p> </td> </tr><tr><td> <p>188</p> </td> <td> <p>9021.90.99</p> </td> <td> <p>Enxerto arterial tubular inorgânico</p> </td> </tr><tr><td> <p>189</p> </td> <td> <p>9021.90.99</p> </td> <td> <p>Botão para crâneo</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 190 pelo Conv. ICMS 75/05, efeitos a partir de 22.07.05.</p> </td> </tr><tr><td> <p>190</p> </td> <td> <p>2844.40.90</p> </td> <td> <p>Fonte de irídio - 192</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 191 pelo Conv. ICMS 75/21, efeitos a partir de 01.06.21.</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>9021.90.12</p> </td> <td> <p>Stent vascular</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 191 pelo Conv. ICMS 48/21, sem efeitos.</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Stent para artérias coronárias, farmacológico ou não</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 191 pelo Conv. ICMS 30/09, efeitos de 27.04.09.  a 31.05.21.</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Implantes expansíveis, de aço inoxidável e de cromo cobalto, para dilatar artérias "Stents"</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 191 pelo Conv. ICMS 113/05, efeitos de 24.10.05 a 26.04.09.</p> </td> </tr><tr><td> <p>191</p> </td> <td> <p>90.21.90.81</p> </td> <td> <p>Implantes expandíveis, de aço inoxidável, para dilatar artérias “Stents”</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 192 pelo Conv. ICMS 36/06, efeitos a partir de 31.07.06.</p> </td> </tr><tr><td> <p>192</p> </td> <td> <p>8479.89.99</p> </td> <td> <p>Reprocessador de filtros utilizados em hemodiálise</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 193 pelo Conv. ICMS 181/10, efeitos a partir de 01.03.11.</p> </td> </tr><tr><td> <p>193</p> </td> <td> <p>9018.90.95</p> </td> <td> <p>Grampos para kit grampeador linear cortante</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 194 pelo Conv. ICMS 176/10, efeitos a partir de 01.03.11.</p> </td> </tr><tr><td> <p>194</p> </td> <td> <p>9021.29.00</p> <p>9021.10.10</p> <p>9021.10.20</p> </td> <td> <p>Implantes ósseo integráveis, na forma de parafuso, e seus componentes manufaturados, tais como tampas de proteção, montadores, conjuntos, pilares (cicatrizador, conector, de transferência ou temporário), cilindros, seus acessórios, destinados a sustentar, amparar, acoplar ou fixar próteses dentárias.</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 195 pelo Conv. ICMS 136/13, efeitos a partir de 01.01.14.</p> </td> </tr><tr><td> <p>195</p> </td> <td> <p>9018.90.99</p> </td> <td> <p>Linhas venosas.</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 196 pelo Conv. ICMS 140/13, efeitos a partir de 13.11.13.</p> </td> </tr><tr><td> <p>196</p> </td> <td> <p>9021.90.11</p> </td> <td> <p>Cardio-Desfibrilador Implantável</p> </td> </tr><tr><td colspan="3"> <p>Nova redação dada ao item 197 pelo Conv. ICMS 75/21, efeitos a partir de 01.06.21.</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>9021.90.12</p> </td> <td> <p>Espiral para embolização</p> </td> </tr><tr><td colspan="3"> <p>Redação anterior dada ao item 197 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Espiral para embolização neurovascular</p> </td> </tr><tr><td colspan="3"> <p>Redação original do item 197 pelo Conv. ICMS 149/13, efeitos 01.01.14. a 31.05.21.</p> </td> </tr><tr><td> <p>197</p> </td> <td> <p>9021.90.81</p> </td> <td> <p>Espirais de platina, para dilatar artérias “coils”</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 198 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</p> </td> </tr><tr><td> <p>198</p> </td> <td> <p>9018.39.29</p> </td> <td> <p>Sonda vesical para incontinência e continência</p> </td> </tr></tbody></table>
+<table>
+<tr><td>ITEM</td><td>NCM</td><td>EQUIPAMENTOS E INSUMOS</td></tr>
+<tr><td>1</td><td>3006.10.19</td><td>Fio de nylon 8.0</td></tr>
+<tr><td>2</td><td>3006.10.19</td><td>Fio de nylon 10.0</td></tr>
+<tr><td>3</td><td>3006.10.19</td><td>Fio de nylon 9.0</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 4 pelo Conv. ICMS 90/04, efeitos a partir de 19.10.04.</td></tr>
+<tr><td>4</td><td>3004.90.99</td><td>Conjuntos de troca e concentrados polieletrolíticos para diálise</td></tr>
+<tr><td colspan="3">Redação anterior, efeitos de 23.07.02 até 18.10.04.</td></tr>
+<tr><td>4</td><td>3004.90.99</td><td>Conjunto de troca para diálise peritonial ambulatorial e automática</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 5 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</td></tr>
+<tr><td>5</td><td>3006.10.90</td><td>Hemostático absorvível</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.05.21</td></tr>
+<tr><td>5</td><td>3006.10.90</td><td>Hemostático (base celulose ou colágeno)</td></tr>
+<tr><td>6</td><td>3006.10.90</td><td>Tela inorgânica pequena (até 100 cm2)</td></tr>
+<tr><td>7</td><td>3006.10.90</td><td>Tela inorgânica média (101 a 400 cm2)</td></tr>
+<tr><td>8</td><td>3006.10.90</td><td>Tela inorgânica grande (acima de 401 cm2)</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 5 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</td></tr>
+<tr><td>9</td><td>3006.40.20</td><td>Cimento ortopédico com medicamento ou não</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.05.21</td></tr>
+<tr><td>9</td><td>3006.40.20</td><td>Cimento ortopédico (dose 40 g)</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 10 pelo Conv. ICMS 149/02, efeitos 08.01.03.</td></tr>
+<tr><td>10</td><td>3701.10.10</td><td>Chapas e Filmes para raios-X, sensibilizados em uma face</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 07.01.03.</td></tr>
+<tr><td>10</td><td>3702.10.10</td><td>Chapas e Filmes para raios-X, sensibilizados em uma face</td></tr>
+<tr><td>11</td><td>3701.10.29</td><td>Outras chapas e filmes para raios-X</td></tr>
+<tr><td>12</td><td>3702.10.10</td><td>Filmes especiais para raios-X sensibilizados em uma face</td></tr>
+<tr><td>13</td><td>3702.10.20</td><td>Filmes especiais para raios-X sensibilizados em ambas as faces</td></tr>
+<tr><td>14</td><td>3917.40.00</td><td>Conector completo com tampa</td></tr>
+<tr><td>15</td><td>8421.29.11</td><td>Hemodialisador capilar</td></tr>
+<tr><td>16</td><td>9018.39.21</td><td>Sonda para nutrição enteral</td></tr>
+<tr><td>17</td><td>9018.39.22</td><td>Cateter balão para embolectomia arterial ou venosa</td></tr>
+<tr><td>18</td><td>9018.39.29</td><td>Cateter ureteral duplo "rabo de porco"</td></tr>
+<tr><td>19</td><td>9018.39.29</td><td>Cateter para subclavia duplo lumen para hemodiálise</td></tr>
+<tr><td>20</td><td>9018.39.29</td><td>Guia metálico para introdução de cateter duplo lumen</td></tr>
+<tr><td>21</td><td>9018.39.29</td><td>Dilatador para implante de cateter duplo lumen</td></tr>
+<tr><td>22</td><td>9018.39.29</td><td>Cateter balão para septostomia</td></tr>
+<tr><td>23</td><td>9018.39.29</td><td>Cateter balão para angioplastia, recém-nato, lactente., Berrmann</td></tr>
+<tr><td>24</td><td>9018.39.29</td><td>Cateter balão para angioplastia transluminal percuta</td></tr>
+<tr><td>25</td><td>9018.39.29</td><td>Cateter guia para angioplastia transluminal percuta</td></tr>
+<tr><td>26</td><td>9018.39.29</td><td>Cateter balão para valvoplastia</td></tr>
+<tr><td>27</td><td>9018.39.29</td><td>Guia de troca para angioplastia</td></tr>
+<tr><td>28</td><td>9018.39.29</td><td>Cateter multipolar (estudo eletrofisiológico/diagnóstico)</td></tr>
+<tr><td>29</td><td>9018.39.29</td><td>Cateter multipolar (estudo eletrofisiológico/terapêutico)</td></tr>
+<tr><td>30</td><td>9018.39.29</td><td>Cateter atrial/peritoneal</td></tr>
+<tr><td>31</td><td>9018.39.29</td><td>Cateter ventricular com reservatório</td></tr>
+<tr><td>32</td><td>9018.39.29</td><td>Conjunto de cateter de drenagem externa</td></tr>
+<tr><td>33</td><td>9018.39.29</td><td>Cateter ventricular isolado</td></tr>
+<tr><td>34</td><td>9018.39.29</td><td>Cateter total implantável para infusão quimioterápica</td></tr>
+<tr><td>35</td><td>9018.39.29</td><td>Introdutor para cateter com e sem válvula</td></tr>
+<tr><td>36</td><td>9018.39.29</td><td>Cateter de termodiluição</td></tr>
+<tr><td>37</td><td>9018.39.29</td><td>Cateter tenckhoff ou similar de longa permanência para diálise peritoneal</td></tr>
+<tr><td>38</td><td>9018.39.29</td><td>Kit cânula</td></tr>
+<tr><td>39</td><td>9018.39.29</td><td>Conjunto para autotransfusão</td></tr>
+<tr><td>40</td><td>9018.39.29</td><td>Dreno para sucção</td></tr>
+<tr><td>41</td><td>9018.39.29</td><td>Cânula para traqueostomia sem balão</td></tr>
+<tr><td>42</td><td>9018.39.29</td><td>Sistema de drenagem mediastinal</td></tr>
+<tr><td>43</td><td>9018.90.40</td><td>Rins artificiais</td></tr>
+<tr><td>44</td><td>9018.90.95</td><td>Clips para aneurisma</td></tr>
+<tr><td>45</td><td>9018.90.95</td><td>Kit grampeador intraluminar Sap</td></tr>
+<tr><td>46</td><td>9018.90.95</td><td>Kit grampeador linear cortante</td></tr>
+<tr><td>47</td><td>9018.90.95</td><td>Kit grampeador linear cortante + uma carga</td></tr>
+<tr><td>48</td><td>9018.90.95</td><td>Kit grampeador linear cortante + duas cargas</td></tr>
+<tr><td>49</td><td>9018.90.95</td><td>Grampos de Blount</td></tr>
+<tr><td>50</td><td>9018.90.95</td><td>Grampos de Coventry</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 51 pelo Conv. ICMS 75/21, efeitos a partir de 01.06.21.</td></tr>
+<tr><td>51</td><td>9018.90.95</td><td>Clipe venoso</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 51 pelo Conv. ICMS 48/21, sem efeitos</td></tr>
+<tr><td>51</td><td>9018.90.95</td><td>Clipe para aneurisma</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 51 pelo Conv. ICMS 140/13, efeitos 13.11.13. a 31.05.21.</td></tr>
+<tr><td>51</td><td>9018.90.95</td><td>Clipe venoso de prata ou titânio</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 51 pelo Conv. ICMS 80/02, efeitosde 23.07.02 a 12.11.13.</td></tr>
+<tr><td>51</td><td>9018.90.95</td><td>Clips venoso de prata</td></tr>
+<tr><td>52</td><td>9018.90.99</td><td>Bolsa para drenagem</td></tr>
+<tr><td>53</td><td>9018.90.99</td><td>Linhas arteriais</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 54 pelo Conv. ICMS 75/21, efeitos a partir de 01.08.21.</td></tr>
+<tr><td>54</td><td>9018.90.99</td><td>Conjunto de circulação assistida; equipo cassete.</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 31.07.21</td></tr>
+<tr><td>54</td><td>9018.90.99</td><td>Conjunto descartável de circulação assistida</td></tr>
+<tr><td>55</td><td>9018.90.99</td><td>Conjunto descartável de balão intra-aórtico</td></tr>
+<tr><td>56</td><td>9018.90.10</td><td>Oxigenador de bolha com tubos para Circulação Extra Corpórea</td></tr>
+<tr><td>57</td><td>9018.90.10</td><td>Oxigenador de membrana com tubos para Circulação Extra Corpórea</td></tr>
+<tr><td>58</td><td>9018.90.10</td><td>Hemoconcentrador para Circulação Extra Corpórea</td></tr>
+<tr><td>59</td><td>9018.90.10</td><td>Reservatório para cardioplegia com tubo sem filtro</td></tr>
+<tr><td>60</td><td>9021.31.10</td><td>Endoprótese total biarticulada</td></tr>
+<tr><td>61</td><td>9021.31.10</td><td>Componente femural não cimentado</td></tr>
+<tr><td>62</td><td>9021.31.10</td><td>Componente femural não cimentado para revisão</td></tr>
+<tr><td>63</td><td>9021.31.10</td><td>Cabeça intercambiável</td></tr>
+<tr><td>64</td><td>9021.31.10</td><td>Componente femural</td></tr>
+<tr><td>65</td><td>9021.31.10</td><td>Prótese de quadril thompson normal</td></tr>
+<tr><td>66</td><td>9021.31.10</td><td>Componente total femural cimentado</td></tr>
+<tr><td>67</td><td>9021.31.10</td><td>Componente femural parcial sem cabeça</td></tr>
+<tr><td>68</td><td>9021.31.10</td><td>Componente femural total cimentado sem cabeça</td></tr>
+<tr><td>69</td><td>9021.31.10</td><td>Endoprótese femural distal com articulação</td></tr>
+<tr><td>70</td><td>9021.31.10</td><td>Endoprótese femural proximal</td></tr>
+<tr><td>71</td><td>9021.31.10</td><td>Endoprótese femural diafisária</td></tr>
+<tr><td>72</td><td>9021.31.90</td><td>Espacador de tendão</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 73 do Anexo Único pelo Conv. ICMS 212/17, efeitos a partir de 01.03.18</td></tr>
+<tr><td>73</td><td>9021.39.80</td><td>Prótese de silicone</td></tr>
+<tr><td colspan="3">Redação anterior dada ao Anexo Único pelo Conv. ICMS 80/02, efeitos de 23.07.02 a 28.02.18.</td></tr>
+<tr><td>73</td><td>9021.31.90</td><td>Prótese de silicone</td></tr>
+<tr><td>74</td><td>9021.31.90</td><td>Componente acetabular metálico + polietileno</td></tr>
+<tr><td>75</td><td>9021.31.90</td><td>Componente acetabular metálico + polietileno para revisão</td></tr>
+<tr><td>76</td><td>9021.31.90</td><td>Componente patelar</td></tr>
+<tr><td>77</td><td>9021.31.90</td><td>Componente base tibial</td></tr>
+<tr><td>78</td><td>9021.31.90</td><td>Componente patelar não cimentado</td></tr>
+<tr><td>79</td><td>9021.31.90</td><td>Componente plateau tibial</td></tr>
+<tr><td>80</td><td>9021.31.90</td><td>Componente acetabular charnley convencional</td></tr>
+<tr><td>81</td><td>9021.31.90</td><td>Tela de reforço de fundo acetabular</td></tr>
+<tr><td>82</td><td>9021.31.90</td><td>Restritor de cimento acetabular</td></tr>
+<tr><td>83</td><td>9021.31.90</td><td>Restritor de cimento femural</td></tr>
+<tr><td>84</td><td>9021.31.90</td><td>Anel de reforço acetabular</td></tr>
+<tr><td>85</td><td>9021.31.90</td><td>Componente acetabular polietileno para revisão</td></tr>
+<tr><td>86</td><td>9021.31.90</td><td>Componente umeral</td></tr>
+<tr><td>87</td><td>9021.31.90</td><td>Prótese total de cotovelo</td></tr>
+<tr><td>88</td><td>9021.31.90</td><td>Prótese ligamentar qualquer segmento</td></tr>
+<tr><td>89</td><td>9021.31.90</td><td>Componente glenoidal</td></tr>
+<tr><td>90</td><td>9021.31.90</td><td>Endoprótese umeral distal com articulação</td></tr>
+<tr><td>91</td><td>9021.31.90</td><td>Endoprótese umeral proximal</td></tr>
+<tr><td>92</td><td>9021.31.90</td><td>Endoprótese umeral total</td></tr>
+<tr><td>93</td><td>9021.31.90</td><td>Endoprótese umeral diafisária</td></tr>
+<tr><td>94</td><td>9021.31.90</td><td>Endoprótese proximal com articulação</td></tr>
+<tr><td>95</td><td>9021.31.90</td><td>Endoprótese diafisária</td></tr>
+<tr><td>96</td><td>9021.10.20</td><td>Parafuso para componente acetabular</td></tr>
+<tr><td>97</td><td>9021.10.20</td><td>Placa com finalidade específica L/T/Y</td></tr>
+<tr><td>98</td><td>9021.10.20</td><td>Placa auto compressão largura ate 15 mm comprimento até 150 mm</td></tr>
+<tr><td>99</td><td>9021.10.20</td><td>Placa auto compressão largura até 15 mm comprimemto acima 150 mm</td></tr>
+<tr><td>100</td><td>9021.10.20</td><td>Placa auto compressão largura até 15 mm para uso parafuso 3,5 mm</td></tr>
+<tr><td>101</td><td>9021.10.20</td><td>Placa auto compressão largura acima 15 mm comprimento até 220 mm</td></tr>
+<tr><td>102</td><td>9021.10.20</td><td>Placa auto compressão largura acima 15 mm comprimento acima 220 mm</td></tr>
+<tr><td>103</td><td>9021.10.20</td><td>Placa reta auto compressão estreita (abaixo 16 mm)</td></tr>
+<tr><td>104</td><td>9021.10.20</td><td>Placa semitubular para parafuso 4,5 mm</td></tr>
+<tr><td>105</td><td>9021.10.20</td><td>Placa semitubular para parafuso 3,5 mm</td></tr>
+<tr><td>106</td><td>9021.10.20</td><td>Placa semitubular para parafuso 2,7 mm</td></tr>
+<tr><td>107</td><td>9021.10.20</td><td>Placa angulada perfil "U" osteotomia</td></tr>
+<tr><td>108</td><td>9021.10.20</td><td>Placa angulada perfil "U" autocompressão</td></tr>
+<tr><td>109</td><td>9021.10.20</td><td>Conjunto placa angular (placa tubo + parafuso deslizante + contra-parafuso)</td></tr>
+<tr><td>110</td><td>9021.10.20</td><td>Placa Jewett comprimento até 150 mm</td></tr>
+<tr><td>111</td><td>9021.10.20</td><td>Placa Jewett comprimento acima 150 mm</td></tr>
+<tr><td>112</td><td>9021.10.20</td><td>Conjunto placa tipo coventry (placa e parafuso pediátrico)</td></tr>
+<tr><td>113</td><td>9021.10.20</td><td>Placa com finalidade específica - todas para parafuso até 3,5 mm</td></tr>
+<tr><td>114</td><td>9021.10.20</td><td>Placa com finalidade específica - todas para parafuso acima 3,5 mm</td></tr>
+<tr><td>115</td><td>9021.10.20</td><td>Placa com finalidade específica - cobra para parafuso 4,5 mm</td></tr>
+<tr><td>116</td><td>9021.10.20</td><td>Haste intramedular de ender</td></tr>
+<tr><td>117</td><td>9021.10.20</td><td>Haste de compressão</td></tr>
+<tr><td>118</td><td>9021.10.20</td><td>Haste de distração</td></tr>
+<tr><td>119</td><td>9021.10.20</td><td>Haste de luque lisa</td></tr>
+<tr><td>120</td><td>9021.10.20</td><td>Haste de luque em "L"</td></tr>
+<tr><td>121</td><td>9021.10.20</td><td>Haste intramedular de rush</td></tr>
+<tr><td>122</td><td>9021.10.20</td><td>Retângulo tipo hartshill ou similar</td></tr>
+<tr><td>123</td><td>9021.10.20</td><td>Haste intramedular de Kuntscher tibial bifenestrada</td></tr>
+<tr><td>124</td><td>9021.10.20</td><td>Haste intramedular de Kuntscher femural bifenestrada</td></tr>
+<tr><td>125</td><td>9021.10.20</td><td>Arruela para parafuso</td></tr>
+<tr><td>126</td><td>9021.10.20</td><td>Arruela em "C"</td></tr>
+<tr><td>127</td><td>9021.10.20</td><td>Gancho superior de distração (todos)</td></tr>
+<tr><td>128</td><td>9021.10.20</td><td>Gancho inferior de distração (todos)</td></tr>
+<tr><td>129</td><td>9021.10.20</td><td>Ganchos de compressão (todos)</td></tr>
+<tr><td>130</td><td>9021.10.20</td><td>Arruela dentada para ligamento</td></tr>
+<tr><td>131</td><td>9021.10.20</td><td>Pino de Kknowles</td></tr>
+<tr><td>132</td><td>9021.10.20</td><td>Pino tipo Barr e Tibiais</td></tr>
+<tr><td>133</td><td>9021.10.20</td><td>Pino de Gouffon</td></tr>
+<tr><td>134</td><td>9021.10.20</td><td>Prego "OPS"</td></tr>
+<tr><td>135</td><td>9021.10.20</td><td>Parafuso cortical, diâmetro de 4,5 mm</td></tr>
+<tr><td>136</td><td>9021.10.20</td><td>Parafuso cortical diâmetro &gt;= a 4,5 mm</td></tr>
+<tr><td>137</td><td>9021.10.20</td><td>Parafuso maleolar (todos)</td></tr>
+<tr><td>138</td><td>9021.10.20</td><td>Parafuso esponjoso, diâmetro de 6,5 mm</td></tr>
+<tr><td>139</td><td>9021.10.20</td><td>Parafuso esponjoso, diâmetro de 4,0 mm</td></tr>
+<tr><td>140</td><td>9021.10.20</td><td>Porca para haste de compressão</td></tr>
+<tr><td>141</td><td>9021.10.20</td><td>Fio liso de Kirschner</td></tr>
+<tr><td>142</td><td>9021.10.20</td><td>Fio liso de Steinmann</td></tr>
+<tr><td>143</td><td>9021.10.20</td><td>Prego intramedular "rush"</td></tr>
+<tr><td>144</td><td>9021.10.20</td><td>Fio rosqueado de Kirschner</td></tr>
+<tr><td>145</td><td>9021.10.20</td><td>Fio rosqueado de Steinmann</td></tr>
+<tr><td>146</td><td>9021.10.20</td><td>Fio maleável (sutura ou cerclagem diâmetro menor 1,00 mm por metro)</td></tr>
+<tr><td>147</td><td>9021.10.20</td><td>Fio maleável (sutura ou cerclagem diâmetro &gt;= 1,00 mm por metro)</td></tr>
+<tr><td>148</td><td>9021.10.20</td><td>Fio maleável tipo luque diâmetro =&gt;1,00 mm</td></tr>
+<tr><td>149</td><td>9021.10.20</td><td>Fixador dinâmico para mão ou pé</td></tr>
+<tr><td>150</td><td>9021.10.20</td><td>Fixador dinâmico para buco-maxilo-facial</td></tr>
+<tr><td>151</td><td>9021.10.20</td><td>Fixador dinâmico para radio ulna ou úmero</td></tr>
+<tr><td>152</td><td>9021.10.20</td><td>Fixador dinâmico para pelve</td></tr>
+<tr><td>153</td><td>9021.10.20</td><td>Fixador dinâmico para tíbia</td></tr>
+<tr><td>154</td><td>9021.10.20</td><td>Fixador dinâmico para femur</td></tr>
+<tr><td>155</td><td>9021.39.11</td><td>Prótese valvular mecânica de bola</td></tr>
+<tr><td>156</td><td>9021.39.11</td><td>Anel para aneloplastia valvular</td></tr>
+<tr><td>157</td><td>9021.39.11</td><td>Prótese valvular mecânica de duplo folheto</td></tr>
+<tr><td>158</td><td>9021.39.11</td><td>Prótese valvular mecânica de baixo perfil (disco)</td></tr>
+<tr><td>159</td><td>9021.39.19</td><td>Prótese valvular biológica</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 160 pelo Conv. ICMS 96/10, efeitos a partir de 01.09.10.</td></tr>
+<tr><td>160</td><td>9021.39.30</td><td>Enxerto arterial tubular inorgânico</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 160 pelo Conv. ICMS 80/02, efeitos de 23.07.02 a 31.08.10.</td></tr>
+<tr><td>160</td><td>9021.39.30</td><td>Enxerto arterial tubular bifurcado inorgânico</td></tr>
+<tr><td>161</td><td>9021.39.30</td><td>Enxerto arterial tubular orgânico</td></tr>
+<tr><td>162</td><td>9021.39.30</td><td>Enxerto arterial tubular valvado orgânico</td></tr>
+<tr><td>163</td><td>9021.39.80</td><td>Prótese para esôfago</td></tr>
+<tr><td>164</td><td>9021.39.80</td><td>Tubo de ventilação de teflon ou silicone</td></tr>
+<tr><td>165</td><td>9021.39.80</td><td>Prótese de aço-teflon</td></tr>
+<tr><td>166</td><td>9021.39.80</td><td>Patch inorgânico (por cm2)</td></tr>
+<tr><td>167</td><td>9021.39.80</td><td>Patch orgânico (por cm2)</td></tr>
+<tr><td>168</td><td>9021.50.00</td><td>Marcapasso cardíaco multiprogramável com telimetria</td></tr>
+<tr><td>169</td><td>9021.50.00</td><td>Marcapasso cardíaco câmara dupla</td></tr>
+<tr><td>170</td><td>9021.90.19</td><td>Filtro de linha arterial</td></tr>
+<tr><td>171</td><td>9021.90.19</td><td>Reservatório de cardiotomia</td></tr>
+<tr><td>172</td><td>9021.90.19</td><td>Filtro de sangue arterial para recirculação</td></tr>
+<tr><td>173</td><td>9021.90.19</td><td>Filtro para cardioplegia</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 174 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</td></tr>
+<tr><td>174</td><td>9021.90.19</td><td>Conjunto para hidrocefalia de baixo perfil</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 23.10.25.</td></tr>
+<tr><td>174</td><td>9021.90.89</td><td>Conjunto para hidrocefalia de baixo perfil</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 175 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</td></tr>
+<tr><td>175</td><td>3926.90.40</td><td>Coletor para unidade de drenagem externa</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 23.10.25.</td></tr>
+<tr><td>175</td><td>9021.90.89</td><td>Coletor para unidade de drenagem externa</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 176 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</td></tr>
+<tr><td>176</td><td>9021.90.19</td><td>"Shunt" lombo-peritonial</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 23.10.25.</td></tr>
+<tr><td>176</td><td>9021.90.89</td><td>Shunt lombo-peritonal</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 177 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</td></tr>
+<tr><td>177</td><td>3917.40</td><td>Conector em “Y”</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 23.10.25.</td></tr>
+<tr><td>177</td><td>9021.90.89</td><td>Conector em "Y"</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 178 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</td></tr>
+<tr><td>178</td><td>9021.90.19 e 9021.90.80</td><td>Conjunto para hidrocefalia "standard"</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 23.10.25.</td></tr>
+<tr><td>178</td><td>9021.90.89</td><td>Conjunto para hidrocefalia standard</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 179 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</td></tr>
+<tr><td>179</td><td>9021.90.19 e 9021.90.89</td><td>Válvula hidrocefalia</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 23.10.25.</td></tr>
+<tr><td>179</td><td>9021.90.89</td><td>Válvula para hidrocefalia</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 180 pelo Conv. ICMS 142/25, efeitos a partir de 24.10.25.</td></tr>
+<tr><td>180</td><td>9021.90.19</td><td>Válvula para tratamento de ascite</td></tr>
+<tr><td colspan="3">Redação original, efeitos até 23.10.25.</td></tr>
+<tr><td>180</td><td>9021.90.89</td><td>Válvula para tratamento de ascite</td></tr>
+<tr><td>181</td><td>9021.90.91</td><td>Introdutor de punção para implante de eletrodo endocárdico</td></tr>
+<tr><td>182</td><td>9021.90.91</td><td>Eletrodo para marcapasso temporário endocárdico</td></tr>
+<tr><td>183</td><td>9021.90.91</td><td>Eletrodo endocárdico definitivo</td></tr>
+<tr><td>184</td><td>9021.90.91</td><td>Eletrodo epicárdico definitivo</td></tr>
+<tr><td>185</td><td>9021.90.91</td><td>Eletrodo para marcapasso temporário epicárdico</td></tr>
+<tr><td>186</td><td>9021.90.99</td><td>Substituto temporário de pele (biológica/sinética) (por cm2)</td></tr>
+<tr><td>187</td><td>9021.90.99</td><td>Enxerto tubular de ptfe (por cm2)</td></tr>
+<tr><td>188</td><td>9021.90.99</td><td>Enxerto arterial tubular inorgânico</td></tr>
+<tr><td>189</td><td>9021.90.99</td><td>Botão para crâneo</td></tr>
+<tr><td colspan="3">Acrescido o item 190 pelo Conv. ICMS 75/05, efeitos a partir de 22.07.05.</td></tr>
+<tr><td>190</td><td>2844.40.90</td><td>Fonte de irídio - 192</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 191 pelo Conv. ICMS 75/21, efeitos a partir de 01.06.21.</td></tr>
+<tr><td>191</td><td>9021.90.12</td><td>Stent vascular</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 191 pelo Conv. ICMS 48/21, sem efeitos.</td></tr>
+<tr><td>191</td><td>9021.90.81</td><td>Stent para artérias coronárias, farmacológico ou não</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 191 pelo Conv. ICMS 30/09, efeitos de 27.04.09. a 31.05.21.</td></tr>
+<tr><td>191</td><td>9021.90.81</td><td>Implantes expansíveis, de aço inoxidável e de cromo cobalto, para dilatar artérias "Stents"</td></tr>
+<tr><td colspan="3">Acrescido o item 191 pelo Conv. ICMS 113/05, efeitos de 24.10.05 a 26.04.09.</td></tr>
+<tr><td>191</td><td>90.21.90.81</td><td>Implantes expandíveis, de aço inoxidável, para dilatar artérias “Stents”</td></tr>
+<tr><td colspan="3">Acrescido o item 192 pelo Conv. ICMS 36/06, efeitos a partir de 31.07.06.</td></tr>
+<tr><td>192</td><td>8479.89.99</td><td>Reprocessador de filtros utilizados em hemodiálise</td></tr>
+<tr><td colspan="3">Acrescido o item 193 pelo Conv. ICMS 181/10, efeitos a partir de 01.03.11.</td></tr>
+<tr><td>193</td><td>9018.90.95</td><td>Grampos para kit grampeador linear cortante</td></tr>
+<tr><td colspan="3">Acrescido o item 194 pelo Conv. ICMS 176/10, efeitos a partir de 01.03.11.</td></tr>
+<tr><td>194</td><td>9021.29.00<br>9021.10.10<br>9021.10.20</td><td>Implantes ósseo integráveis, na forma de parafuso, e seus componentes manufaturados, tais como tampas de proteção, montadores, conjuntos, pilares (cicatrizador, conector, de transferência ou temporário), cilindros, seus acessórios, destinados a sustentar, amparar, acoplar ou fixar próteses dentárias.</td></tr>
+<tr><td colspan="3">Acrescido o item 195 pelo Conv. ICMS 136/13, efeitos a partir de 01.01.14.</td></tr>
+<tr><td>195</td><td>9018.90.99</td><td>Linhas venosas.</td></tr>
+<tr><td colspan="3">Acrescido o item 196 pelo Conv. ICMS 140/13, efeitos a partir de 13.11.13.</td></tr>
+<tr><td>196</td><td>9021.90.11</td><td>Cardio-Desfibrilador Implantável</td></tr>
+<tr><td colspan="3">Nova redação dada ao item 197 pelo Conv. ICMS 75/21, efeitos a partir de 01.06.21.</td></tr>
+<tr><td>197</td><td>9021.90.12</td><td>Espiral para embolização</td></tr>
+<tr><td colspan="3">Redação anterior dada ao item 197 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</td></tr>
+<tr><td>197</td><td>9021.90.81</td><td>Espiral para embolização neurovascular</td></tr>
+<tr><td colspan="3">Redação original do item 197 pelo Conv. ICMS 149/13, efeitos 01.01.14. a 31.05.21.</td></tr>
+<tr><td>197</td><td>9021.90.81</td><td>Espirais de platina, para dilatar artérias “coils”</td></tr>
+<tr><td colspan="3">Acrescido o item 198 pelo Conv. ICMS 48/21, efeitos a partir de 01.06.21.</td></tr>
+<tr><td>198</td><td>9018.39.29</td><td>Sonda vesical para incontinência e continência</td></tr>
+</table>
 
 Redação anterior dada ao Anexo Único pelo Conv. ICMS 05/99, efeitos de 01.05.99 a 22.07.02.
 
 ANEXO AO CONVÊNIO ICMS 01/99
 
-<table><tbody><tr><td colspan="2"> <p>Cód. NBM/SH</p> </td> <td colspan="2"> <p>MATERIAL</p> </td> </tr><tr><td colspan="2"> <p>3006.10.19</p> </td> <td colspan="2"> <p>Fio de nylon 8.0</p> </td> </tr><tr><td colspan="2"> <p>3006.10.19</p> </td> <td colspan="2"> <p>Fio de nylon 10.0</p> </td> </tr><tr><td colspan="2"> <p>3006.10.19</p> </td> <td colspan="2"> <p>Fio de nylon 9.0</p> </td> </tr><tr><td colspan="2"> <p>3004.90.99</p> </td> <td colspan="2"> <p>Conjunto de troca para diálise peritonial ambulatorial e automática</p> </td> </tr><tr><td colspan="2"> <p>3006.10.90</p> </td> <td colspan="2"> <p>Hemostático (base celulose ou colágeno)</p> </td> </tr><tr><td colspan="2"> <p>3006.10.90</p> </td> <td colspan="2"> <p>Tela inorgânica pequena (até 100 cm2)</p> </td> </tr><tr><td colspan="2"> <p>3006.10.90</p> </td> <td colspan="2"> <p>Tela inorgânica média (101 a400 cm2)</p> </td> </tr><tr><td colspan="2"> <p>3006.10.90</p> </td> <td colspan="2"> <p>Tela inorgânica grande (acima de 401 cm2)</p> </td> </tr><tr><td colspan="2"> <p>3006.40.20</p> </td> <td colspan="2"> <p>Cimento ortopédico (dose40 g)</p> </td> </tr><tr><td colspan="2"> <p>3702.10.10</p> </td> <td colspan="2"> <p>Chapas e Filmes para raios-X, sensibilizados em uma face</p> </td> </tr><tr><td colspan="2"> <p>3701.10.29</p> </td> <td colspan="2"> <p>Outras chapas e filmes para raios-X</p> </td> </tr><tr><td colspan="2"> <p>3702.10.10</p> </td> <td colspan="2"> <p>Filmes especiais para raios-X sensibilizados em uma face</p> </td> </tr><tr><td colspan="2"> <p>3702.10.20</p> </td> <td colspan="2"> <p>Filmes especiais para raios-X sensibilizados em ambas as faces</p> </td> </tr><tr><td colspan="2"> <p>3917.40.10</p> </td> <td colspan="2"> <p>Conector completo com tampa</p> </td> </tr><tr><td colspan="2"> <p>8421.29.11</p> </td> <td colspan="2"> <p>Hemodialisador capilar</p> </td> </tr><tr><td colspan="2"> <p>9018.39.21</p> </td> <td colspan="2"> <p>Sonda para nutrição enteral</p> </td> </tr><tr><td colspan="2"> <p>9018.39.22</p> </td> <td colspan="2"> <p>Cateter balão para embolectomia arterial ou venosa</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter ureteral duplo "rabo de porco"</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter para subclavia duplo lumen para hemodiálise</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Guia metálico para introdução de cateter duplo lumen</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Dilatador para implante de cateter duplo lumen</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter balão para septostomia</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter balão para angioplastia, recém-nato, lactente., Berrmann</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter balão para angioplastia transluminal percuta</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter guia para angioplastia transluminal percuta</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter balão para valvoplastia</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Guia de troca para angioplastia</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter multipolar (estudo eletrofisiológico/diagnóstico)</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter multipolar (estudo eletrofisiológico/terapêutico)</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter atrial/peritoneal</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter ventricular com reservatório</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Conjunto de cateter de drenagem externa</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter ventricular isolado</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter total implantável para infusão quimioterápica</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Introdutor para cateter com e sem válvula</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter de termodiluição</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cateter tenckhoff ou similar de longa permanência para diálise peritoneal</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Kit cânula</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Conjunto para autotransfusão</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Dreno para sucção</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Cânula para traqueostomia sem balão</p> </td> </tr><tr><td colspan="2"> <p>9018.39.29</p> </td> <td colspan="2"> <p>Sistema de drenagem mediastinal</p> </td> </tr><tr><td colspan="2"> <p>9018.90.40</p> </td> <td colspan="2"> <p>Rins artificiais</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Clips para aneurisma</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Kit grampeador intraluminar Sap</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Kit grampeador linear cortante</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Kit grampeador linear cortante + uma carga</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Kit grampeador linear cortante + duas cargas</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Grampos de Blount</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Grampos de Coventry</p> </td> </tr><tr><td colspan="2"> <p>9018.90.95</p> </td> <td colspan="2"> <p>Clips venoso de prata</p> </td> </tr><tr><td colspan="2"> <p>9018.90.99</p> </td> <td colspan="2"> <p>Bolsa para drenagem</p> </td> </tr><tr><td colspan="2"> <p>9018.90.99</p> </td> <td colspan="2"> <p>Linhas arteriais</p> </td> </tr><tr><td colspan="2"> <p>9018.90.99</p> </td> <td colspan="2"> <p>Conjunto descartável de circulação assistida</p> </td> </tr><tr><td colspan="2"> <p>9018.90.99</p> </td> <td colspan="2"> <p>Conjunto descartável de balão intra-aórtico</p> </td> </tr><tr><td colspan="4"> <p>Redação anterior pelo Conv. ICMS 65/01, efeitos a partir de 09.08.01.</p> </td> </tr><tr><td colspan="2"> <p>9018.90.10</p> </td> <td colspan="2"> <p>Oxigenador de bolha com tubos para Circulação Extra Corpórea</p> </td> </tr><tr><td colspan="2"> <p>9018.90.10</p> </td> <td colspan="2"> <p>Oxigenador de membrana com tubos para Circulação Extra Corpórea</p> </td> </tr><tr><td colspan="2"> <p>9018.90.10</p> </td> <td colspan="2"> <p>Hemoconcentrador para Circulação Extra Corpórea</p> </td> </tr><tr><td colspan="2"> <p>9018.90.10</p> </td> <td colspan="2"> <p>Reservatório para cardioplegia com tubo sem filtro</p> </td> </tr><tr><td colspan="4"> <p>Redação original dos códigos 9019.20.10 e 9019.20.90, efeitos até 08.08.01.</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p>Oxigenador de bolha com tubos para Circulação Extra Corpórea            </p> </td> <td> <p>9019.20.10</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p>Oxigenador de membrana com tubos para Circulação Extra Corpórea</p> </td> <td> <p>9019.20.10</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p>Hemoconcentrador para circulação extracorpórea</p> </td> <td> <p>9019.20.90</p> </td> </tr><tr><td> <p> </p> </td> <td colspan="2"> <p>Reservatório para cardioplegia com tubo sem filtro</p> </td> <td> <p>9019.20.90</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Endoprótese total biarticulada</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Componente femural não cimentado</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Componente femural não cimentado para revisão</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Cabeça intercambiável</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Componente femural</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Prótese de quadril thompson normal</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Componente total femural cimentado</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Componente femural parcial sem cabeça</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Componente femural total cimentado sem cabeça</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Endoprótese femural distal com articulação</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Endoprótese femural proximal</p> </td> </tr><tr><td colspan="2"> <p>9021.11.10</p> </td> <td colspan="2"> <p>Endoprótese femural diafisária</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Espacador de tendão</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Prótese de silicone</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente acetabular metálico + polietileno</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente acetabular metálico + polietileno para revisão</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente patelar</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente base tibial</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente patelar não cimentado</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente plateau tibial</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente acetabular charnley convencional</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Tela de reforço de fundo acetabular</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Restritor de cimento acetabular</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Restritor de cimento femural</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Anel de reforço acetabular</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente acetabular polietileno para revisão</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente umeral</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Prótese total de cotovelo</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Prótese ligamentar qualquer segmento</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Componente glenoidal</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Endoprótese umeral distal com articulação</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Endoprótese umeral proximal</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Endoprótese umeral total</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Endoprótese umeral diafisária</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Endoprótese proximal com articulação</p> </td> </tr><tr><td colspan="2"> <p>9021.11.90</p> </td> <td colspan="2"> <p>Endoprótese diafisária</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Parafuso para componente acetabular</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa com finalidade específica L/T/Y</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa auto compressão largura ate15 mmcomprimento até150 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa auto compressão largura até15 mmcomprimemto acima150 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa auto compressão largura até15 mmpara uso parafuso3,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa auto compressão largura acima15 mmcomprimento até220 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa auto compressão largura acima15 mmcomprimento acima220 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa reta auto compressão estreita (abaixo16 mm)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa semitubular para parafuso4,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa semitubular para parafuso3,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa semitubular para parafuso2,7 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa angulada perfil "U" osteotomia</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa angulada perfil "U" autocompressão</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Conjunto placa angular (placa tubo + parafuso deslizante + contra-parafuso)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa Jewett comprimento até150 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa Jewett comprimento acima150 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Conjunto placa tipo coventry (placa e parafuso pediátrico)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa com finalidade específica - todas para parafuso até3,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa com finalidade específica - todas para parafuso acima3,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Placa com finalidade específica - cobra para parafuso4,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste intramedular de ender</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste de compressão</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste de distração</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste de luque lisa</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste de luque em "L"</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste intramedular de rush</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Retângulo tipo hartshill ou similar</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste intramedular de Kuntscher tibial bifenestrada</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Haste intramedular de Kuntscher femural bifenestrada</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Arruela para parafuso</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Arruela em "C"</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Gancho superior de distração (todos)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Gancho inferior de distração (todos)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Ganchos de compressão (todos)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Arruela dentada para ligamento</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Pino de Kknowles</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Pino tipo Barr e Tibiais</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Pino de Gouffon</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Prego "OPS"</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Parafuso cortical, diâmetro de4,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Parafuso cortical diâmetro &gt;= a4,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Parafuso maleolar (todos)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Parafuso esponjoso, diâmetro de6,5 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Parafuso esponjoso, diâmetro de4,0 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Porca para haste de compressão</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fio liso de Kirschner</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fio liso de Steinmann</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Prego intramedular "rush"</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fio rosqueado de Kirschner</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fio rosqueado de Steinmann</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fio maleável (sutura ou cerclagem diâmetro menor1,00 mmpor metro)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fio maleável (sutura ou cerclagem diâmetro &gt;=1,00 mmpor metro)</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fio maleável tipo luque diâmetro =&gt;1,00 mm</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fixador dinâmico para mão ou pé</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fixador dinâmico para buco-maxilo-facial</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fixador dinâmico para radio ulna ou úmero</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fixador dinâmico para pelve</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fixador dinâmico para tíbia</p> </td> </tr><tr><td colspan="2"> <p>9021.19.20</p> </td> <td colspan="2"> <p>Fixador dinâmico para femur</p> </td> </tr><tr><td colspan="2"> <p>9021.30.11</p> </td> <td colspan="2"> <p>Prótese valvular mecânica de bola</p> </td> </tr><tr><td colspan="2"> <p>9021.30.11</p> </td> <td colspan="2"> <p>Anel para aneloplastia valvular</p> </td> </tr><tr><td colspan="2"> <p>9021.30.11</p> </td> <td colspan="2"> <p>Prótese valvular mecânica de duplo folheto</p> </td> </tr><tr><td colspan="2"> <p>9021.30.11</p> </td> <td colspan="2"> <p>Prótese valvular mecânica de baixo perfil (disco)</p> </td> </tr><tr><td colspan="2"> <p>9021.30.19</p> </td> <td colspan="2"> <p>Prótese valvular biológica</p> </td> </tr><tr><td colspan="2"> <p>9021.30.30</p> </td> <td colspan="2"> <p>Enxerto arterial tubular bifurcado inorgânico</p> </td> </tr><tr><td colspan="2"> <p>9021.30.30</p> </td> <td colspan="2"> <p>Enxerto arterial tubular orgânico</p> </td> </tr><tr><td colspan="2"> <p>9021.30.30</p> </td> <td colspan="2"> <p>Enxerto arterial tubular valvado orgânico</p> </td> </tr><tr><td colspan="2"> <p>9021.30.80</p> </td> <td colspan="2"> <p>Prótese para esôfago</p> </td> </tr><tr><td colspan="2"> <p>9021.30.80</p> </td> <td colspan="2"> <p>Tubo de ventilação de teflon ou silicone</p> </td> </tr><tr><td colspan="2"> <p>9021.30.80</p> </td> <td colspan="2"> <p>Prótese de aço-teflon</p> </td> </tr><tr><td colspan="2"> <p>9021.30.80</p> </td> <td colspan="2"> <p>Patch inorgânico (por cm2)</p> </td> </tr><tr><td colspan="2"> <p>9021.30.80</p> </td> <td colspan="2"> <p>Patch orgânico (por cm2)</p> </td> </tr><tr><td colspan="2"> <p>9021.50.00</p> </td> <td colspan="2"> <p>Marcapasso cardíaco multiprogramável com telimetria</p> </td> </tr><tr><td colspan="2"> <p>9021.50.00</p> </td> <td colspan="2"> <p>Marcapasso cardíaco câmara dupla</p> </td> </tr><tr><td colspan="2"> <p>9021.90.19</p> </td> <td colspan="2"> <p>Filtro de linha arterial</p> </td> </tr><tr><td colspan="2"> <p>9021.90.19</p> </td> <td colspan="2"> <p>Reservatório de cardiotomia</p> </td> </tr><tr><td colspan="2"> <p>9021.90.19</p> </td> <td colspan="2"> <p>Filtro de sangue arterial para recirculação</p> </td> </tr><tr><td colspan="2"> <p>9021.90.19</p> </td> <td colspan="2"> <p>Filtro para cardioplegia</p> </td> </tr><tr><td colspan="2"> <p>9021.90.80</p> </td> <td colspan="2"> <p>Conjunto para hidrocefalia de baixo perfil</p> </td> </tr><tr><td colspan="2"> <p>9021.90.80</p> </td> <td colspan="2"> <p>Coletor para unidade de drenagem externa</p> </td> </tr><tr><td colspan="2"> <p>9021.90.80</p> </td> <td colspan="2"> <p>Shunt lombo-peritonal</p> </td> </tr><tr><td colspan="2"> <p>9021.90.80</p> </td> <td colspan="2"> <p>Conector em "Y"</p> </td> </tr><tr><td colspan="2"> <p>9021.90.80</p> </td> <td colspan="2"> <p>Conjunto para hidrocefalia standard</p> </td> </tr><tr><td colspan="2"> <p>9021.90.80</p> </td> <td colspan="2"> <p>Válvula para hidrocefalia</p> </td> </tr><tr><td colspan="2"> <p>9021.90.80</p> </td> <td colspan="2"> <p>Válvula para tratamento de ascite</p> </td> </tr><tr><td colspan="2"> <p>9021.90.91</p> </td> <td colspan="2"> <p>Introdutor de punção para implante de eletrodo endocárdico</p> </td> </tr><tr><td colspan="2"> <p>9021.90.91</p> </td> <td colspan="2"> <p>Eletrodo para marcapasso temporário endocárdico</p> </td> </tr><tr><td colspan="2"> <p>9021.90.91</p> </td> <td colspan="2"> <p>Eletrodo endocárdico definitivo</p> </td> </tr><tr><td colspan="2"> <p>9021.90.91</p> </td> <td colspan="2"> <p>Eletrodo epicárdico definitivo</p> </td> </tr><tr><td colspan="2"> <p>9021.90.91</p> </td> <td colspan="2"> <p>Eletrodo para marcapasso temporário epicárdico</p> </td> </tr><tr><td colspan="2"> <p>9021.90.99</p> </td> <td colspan="2"> <p>Substituto temporário de pele (biológica/sinética) (por cm2)</p> </td> </tr><tr><td colspan="2"> <p>9021.90.99</p> </td> <td colspan="2"> <p>Enxerto tubular de ptfe (por cm2)</p> </td> </tr><tr><td colspan="2"> <p>9021.90.99</p> </td> <td colspan="2"> <p>Enxerto arterial tubular inorgânico</p> </td> </tr><tr><td colspan="2"> <p>9021.90.99</p> </td> <td colspan="2"> <p>Botão para crâneo</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">Cód. NBM/SH</td><td colspan="2">MATERIAL</td></tr>
+<tr><td colspan="2">3006.10.19</td><td colspan="2">Fio de nylon 8.0</td></tr>
+<tr><td colspan="2">3006.10.19</td><td colspan="2">Fio de nylon 10.0</td></tr>
+<tr><td colspan="2">3006.10.19</td><td colspan="2">Fio de nylon 9.0</td></tr>
+<tr><td colspan="2">3004.90.99</td><td colspan="2">Conjunto de troca para diálise peritonial ambulatorial e automática</td></tr>
+<tr><td colspan="2">3006.10.90</td><td colspan="2">Hemostático (base celulose ou colágeno)</td></tr>
+<tr><td colspan="2">3006.10.90</td><td colspan="2">Tela inorgânica pequena (até 100 cm2)</td></tr>
+<tr><td colspan="2">3006.10.90</td><td colspan="2">Tela inorgânica média (101 a400 cm2)</td></tr>
+<tr><td colspan="2">3006.10.90</td><td colspan="2">Tela inorgânica grande (acima de 401 cm2)</td></tr>
+<tr><td colspan="2">3006.40.20</td><td colspan="2">Cimento ortopédico (dose40 g)</td></tr>
+<tr><td colspan="2">3702.10.10</td><td colspan="2">Chapas e Filmes para raios-X, sensibilizados em uma face</td></tr>
+<tr><td colspan="2">3701.10.29</td><td colspan="2">Outras chapas e filmes para raios-X</td></tr>
+<tr><td colspan="2">3702.10.10</td><td colspan="2">Filmes especiais para raios-X sensibilizados em uma face</td></tr>
+<tr><td colspan="2">3702.10.20</td><td colspan="2">Filmes especiais para raios-X sensibilizados em ambas as faces</td></tr>
+<tr><td colspan="2">3917.40.10</td><td colspan="2">Conector completo com tampa</td></tr>
+<tr><td colspan="2">8421.29.11</td><td colspan="2">Hemodialisador capilar</td></tr>
+<tr><td colspan="2">9018.39.21</td><td colspan="2">Sonda para nutrição enteral</td></tr>
+<tr><td colspan="2">9018.39.22</td><td colspan="2">Cateter balão para embolectomia arterial ou venosa</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter ureteral duplo "rabo de porco"</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter para subclavia duplo lumen para hemodiálise</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Guia metálico para introdução de cateter duplo lumen</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Dilatador para implante de cateter duplo lumen</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter balão para septostomia</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter balão para angioplastia, recém-nato, lactente., Berrmann</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter balão para angioplastia transluminal percuta</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter guia para angioplastia transluminal percuta</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter balão para valvoplastia</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Guia de troca para angioplastia</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter multipolar (estudo eletrofisiológico/diagnóstico)</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter multipolar (estudo eletrofisiológico/terapêutico)</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter atrial/peritoneal</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter ventricular com reservatório</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Conjunto de cateter de drenagem externa</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter ventricular isolado</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter total implantável para infusão quimioterápica</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Introdutor para cateter com e sem válvula</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter de termodiluição</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cateter tenckhoff ou similar de longa permanência para diálise peritoneal</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Kit cânula</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Conjunto para autotransfusão</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Dreno para sucção</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Cânula para traqueostomia sem balão</td></tr>
+<tr><td colspan="2">9018.39.29</td><td colspan="2">Sistema de drenagem mediastinal</td></tr>
+<tr><td colspan="2">9018.90.40</td><td colspan="2">Rins artificiais</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Clips para aneurisma</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Kit grampeador intraluminar Sap</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Kit grampeador linear cortante</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Kit grampeador linear cortante + uma carga</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Kit grampeador linear cortante + duas cargas</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Grampos de Blount</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Grampos de Coventry</td></tr>
+<tr><td colspan="2">9018.90.95</td><td colspan="2">Clips venoso de prata</td></tr>
+<tr><td colspan="2">9018.90.99</td><td colspan="2">Bolsa para drenagem</td></tr>
+<tr><td colspan="2">9018.90.99</td><td colspan="2">Linhas arteriais</td></tr>
+<tr><td colspan="2">9018.90.99</td><td colspan="2">Conjunto descartável de circulação assistida</td></tr>
+<tr><td colspan="2">9018.90.99</td><td colspan="2">Conjunto descartável de balão intra-aórtico</td></tr>
+<tr><td colspan="4">Redação anterior pelo Conv. ICMS 65/01, efeitos a partir de 09.08.01.</td></tr>
+<tr><td colspan="2">9018.90.10</td><td colspan="2">Oxigenador de bolha com tubos para Circulação Extra Corpórea</td></tr>
+<tr><td colspan="2">9018.90.10</td><td colspan="2">Oxigenador de membrana com tubos para Circulação Extra Corpórea</td></tr>
+<tr><td colspan="2">9018.90.10</td><td colspan="2">Hemoconcentrador para Circulação Extra Corpórea</td></tr>
+<tr><td colspan="2">9018.90.10</td><td colspan="2">Reservatório para cardioplegia com tubo sem filtro</td></tr>
+<tr><td colspan="4">Redação original dos códigos 9019.20.10 e 9019.20.90, efeitos até 08.08.01.</td></tr>
+<tr><td></td><td colspan="2">Oxigenador de bolha com tubos para Circulação Extra Corpórea</td><td>9019.20.10</td></tr>
+<tr><td></td><td colspan="2">Oxigenador de membrana com tubos para Circulação Extra Corpórea</td><td>9019.20.10</td></tr>
+<tr><td></td><td colspan="2">Hemoconcentrador para circulação extracorpórea</td><td>9019.20.90</td></tr>
+<tr><td></td><td colspan="2">Reservatório para cardioplegia com tubo sem filtro</td><td>9019.20.90</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Endoprótese total biarticulada</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Componente femural não cimentado</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Componente femural não cimentado para revisão</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Cabeça intercambiável</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Componente femural</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Prótese de quadril thompson normal</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Componente total femural cimentado</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Componente femural parcial sem cabeça</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Componente femural total cimentado sem cabeça</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Endoprótese femural distal com articulação</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Endoprótese femural proximal</td></tr>
+<tr><td colspan="2">9021.11.10</td><td colspan="2">Endoprótese femural diafisária</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Espacador de tendão</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Prótese de silicone</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente acetabular metálico + polietileno</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente acetabular metálico + polietileno para revisão</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente patelar</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente base tibial</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente patelar não cimentado</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente plateau tibial</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente acetabular charnley convencional</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Tela de reforço de fundo acetabular</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Restritor de cimento acetabular</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Restritor de cimento femural</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Anel de reforço acetabular</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente acetabular polietileno para revisão</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente umeral</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Prótese total de cotovelo</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Prótese ligamentar qualquer segmento</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Componente glenoidal</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Endoprótese umeral distal com articulação</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Endoprótese umeral proximal</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Endoprótese umeral total</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Endoprótese umeral diafisária</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Endoprótese proximal com articulação</td></tr>
+<tr><td colspan="2">9021.11.90</td><td colspan="2">Endoprótese diafisária</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Parafuso para componente acetabular</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa com finalidade específica L/T/Y</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa auto compressão largura ate15 mmcomprimento até150 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa auto compressão largura até15 mmcomprimemto acima150 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa auto compressão largura até15 mmpara uso parafuso3,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa auto compressão largura acima15 mmcomprimento até220 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa auto compressão largura acima15 mmcomprimento acima220 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa reta auto compressão estreita (abaixo16 mm)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa semitubular para parafuso4,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa semitubular para parafuso3,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa semitubular para parafuso2,7 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa angulada perfil "U" osteotomia</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa angulada perfil "U" autocompressão</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Conjunto placa angular (placa tubo + parafuso deslizante + contra-parafuso)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa Jewett comprimento até150 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa Jewett comprimento acima150 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Conjunto placa tipo coventry (placa e parafuso pediátrico)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa com finalidade específica - todas para parafuso até3,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa com finalidade específica - todas para parafuso acima3,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Placa com finalidade específica - cobra para parafuso4,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste intramedular de ender</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste de compressão</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste de distração</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste de luque lisa</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste de luque em "L"</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste intramedular de rush</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Retângulo tipo hartshill ou similar</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste intramedular de Kuntscher tibial bifenestrada</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Haste intramedular de Kuntscher femural bifenestrada</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Arruela para parafuso</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Arruela em "C"</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Gancho superior de distração (todos)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Gancho inferior de distração (todos)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Ganchos de compressão (todos)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Arruela dentada para ligamento</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Pino de Kknowles</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Pino tipo Barr e Tibiais</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Pino de Gouffon</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Prego "OPS"</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Parafuso cortical, diâmetro de4,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Parafuso cortical diâmetro &gt;= a4,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Parafuso maleolar (todos)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Parafuso esponjoso, diâmetro de6,5 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Parafuso esponjoso, diâmetro de4,0 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Porca para haste de compressão</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fio liso de Kirschner</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fio liso de Steinmann</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Prego intramedular "rush"</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fio rosqueado de Kirschner</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fio rosqueado de Steinmann</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fio maleável (sutura ou cerclagem diâmetro menor1,00 mmpor metro)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fio maleável (sutura ou cerclagem diâmetro &gt;=1,00 mmpor metro)</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fio maleável tipo luque diâmetro =&gt;1,00 mm</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fixador dinâmico para mão ou pé</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fixador dinâmico para buco-maxilo-facial</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fixador dinâmico para radio ulna ou úmero</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fixador dinâmico para pelve</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fixador dinâmico para tíbia</td></tr>
+<tr><td colspan="2">9021.19.20</td><td colspan="2">Fixador dinâmico para femur</td></tr>
+<tr><td colspan="2">9021.30.11</td><td colspan="2">Prótese valvular mecânica de bola</td></tr>
+<tr><td colspan="2">9021.30.11</td><td colspan="2">Anel para aneloplastia valvular</td></tr>
+<tr><td colspan="2">9021.30.11</td><td colspan="2">Prótese valvular mecânica de duplo folheto</td></tr>
+<tr><td colspan="2">9021.30.11</td><td colspan="2">Prótese valvular mecânica de baixo perfil (disco)</td></tr>
+<tr><td colspan="2">9021.30.19</td><td colspan="2">Prótese valvular biológica</td></tr>
+<tr><td colspan="2">9021.30.30</td><td colspan="2">Enxerto arterial tubular bifurcado inorgânico</td></tr>
+<tr><td colspan="2">9021.30.30</td><td colspan="2">Enxerto arterial tubular orgânico</td></tr>
+<tr><td colspan="2">9021.30.30</td><td colspan="2">Enxerto arterial tubular valvado orgânico</td></tr>
+<tr><td colspan="2">9021.30.80</td><td colspan="2">Prótese para esôfago</td></tr>
+<tr><td colspan="2">9021.30.80</td><td colspan="2">Tubo de ventilação de teflon ou silicone</td></tr>
+<tr><td colspan="2">9021.30.80</td><td colspan="2">Prótese de aço-teflon</td></tr>
+<tr><td colspan="2">9021.30.80</td><td colspan="2">Patch inorgânico (por cm2)</td></tr>
+<tr><td colspan="2">9021.30.80</td><td colspan="2">Patch orgânico (por cm2)</td></tr>
+<tr><td colspan="2">9021.50.00</td><td colspan="2">Marcapasso cardíaco multiprogramável com telimetria</td></tr>
+<tr><td colspan="2">9021.50.00</td><td colspan="2">Marcapasso cardíaco câmara dupla</td></tr>
+<tr><td colspan="2">9021.90.19</td><td colspan="2">Filtro de linha arterial</td></tr>
+<tr><td colspan="2">9021.90.19</td><td colspan="2">Reservatório de cardiotomia</td></tr>
+<tr><td colspan="2">9021.90.19</td><td colspan="2">Filtro de sangue arterial para recirculação</td></tr>
+<tr><td colspan="2">9021.90.19</td><td colspan="2">Filtro para cardioplegia</td></tr>
+<tr><td colspan="2">9021.90.80</td><td colspan="2">Conjunto para hidrocefalia de baixo perfil</td></tr>
+<tr><td colspan="2">9021.90.80</td><td colspan="2">Coletor para unidade de drenagem externa</td></tr>
+<tr><td colspan="2">9021.90.80</td><td colspan="2">Shunt lombo-peritonal</td></tr>
+<tr><td colspan="2">9021.90.80</td><td colspan="2">Conector em "Y"</td></tr>
+<tr><td colspan="2">9021.90.80</td><td colspan="2">Conjunto para hidrocefalia standard</td></tr>
+<tr><td colspan="2">9021.90.80</td><td colspan="2">Válvula para hidrocefalia</td></tr>
+<tr><td colspan="2">9021.90.80</td><td colspan="2">Válvula para tratamento de ascite</td></tr>
+<tr><td colspan="2">9021.90.91</td><td colspan="2">Introdutor de punção para implante de eletrodo endocárdico</td></tr>
+<tr><td colspan="2">9021.90.91</td><td colspan="2">Eletrodo para marcapasso temporário endocárdico</td></tr>
+<tr><td colspan="2">9021.90.91</td><td colspan="2">Eletrodo endocárdico definitivo</td></tr>
+<tr><td colspan="2">9021.90.91</td><td colspan="2">Eletrodo epicárdico definitivo</td></tr>
+<tr><td colspan="2">9021.90.91</td><td colspan="2">Eletrodo para marcapasso temporário epicárdico</td></tr>
+<tr><td colspan="2">9021.90.99</td><td colspan="2">Substituto temporário de pele (biológica/sinética) (por cm2)</td></tr>
+<tr><td colspan="2">9021.90.99</td><td colspan="2">Enxerto tubular de ptfe (por cm2)</td></tr>
+<tr><td colspan="2">9021.90.99</td><td colspan="2">Enxerto arterial tubular inorgânico</td></tr>
+<tr><td colspan="2">9021.90.99</td><td colspan="2">Botão para crâneo</td></tr>
+</table>
 
 Redação original, efeitos até 30.04.99.
 
-<table><tbody><tr><td> <p>MATERIAL</p> </td> <td> <p>NBM/SH</p> </td> </tr><tr><td> <p>Conector completo com tampa</p> </td> <td> <p>3917.40.10</p> </td> </tr><tr><td> <p>Filme plástico composto de polipropileno e nylon</p> </td> <td> <p>3920.20.90</p> </td> </tr><tr><td> <p>Filme extrusado tubular, PVC, não estratificado, sem costura</p> </td> <td> <p>3920.42.90</p> </td> </tr><tr><td> <p>Hemodialisador capilar</p> </td> <td> <p>8421.29.11</p> </td> </tr><tr><td> <p>Cateter ureteral duplo "rabo de porco"</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter para subclavia duplo lumen para hemodiálise (2)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Guia metálico para introdução de cateter duplo lumen</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Dilatador para implante de cateter duplo lumen (2)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Bolsa para drenagem</p> </td> <td> <p>9018.90.99</p> </td> </tr><tr><td> <p>Marcapasso cardíaco multiprogramável com telimetria</p> </td> <td> <p>9021.50.00</p> </td> </tr><tr><td> <p>Marcapasso cardíaco câmara dupla (1,2)</p> </td> <td> <p>9021.50.00</p> </td> </tr><tr><td> <p>Introdutor de punção para implante de eletrodo endocárdico</p> </td> <td> <p>9021.90.91</p> </td> </tr><tr><td> <p>Rins artificiais</p> </td> <td> <p>9018.90.40</p> </td> </tr><tr><td> <p>Linhas arteriais</p> </td> <td> <p>9018.90.99</p> </td> </tr><tr><td> <p>Eletrodo para marcapasso temporário endocárdico</p> </td> <td> <p>9021.90.91</p> </td> </tr><tr><td> <p>Eletrodo endocárdico definitivo (1)</p> </td> <td> <p>9021.90.91</p> </td> </tr><tr><td> <p>Eletrodo epicárdico definitivo (1)</p> </td> <td> <p>9021.90.91</p> </td> </tr><tr><td> <p>Eletrodo para marcapasso temporário epicárdico</p> </td> <td> <p>9021.90.91</p> </td> </tr><tr><td> <p>Prótese valvular mecânica de duplo folheto (1,2)</p> </td> <td> <p>9121.30.11</p> </td> </tr><tr><td> <p>Prótese valvular mecânica de baixo perfil (disco) (1,2)</p> </td> <td> <p>9121.30.11</p> </td> </tr><tr><td> <p>Enxerto tubular de ptfe (por cm2)</p> </td> <td> <p>9021.90.99</p> </td> </tr><tr><td> <p>Enxerto arterial tubular inorgânico</p> </td> <td> <p>9021.90.99</p> </td> </tr><tr><td> <p>Enxerto arterial tubular bifurcado inorgânico</p> </td> <td> <p>9021.30.30</p> </td> </tr><tr><td> <p>Patch inorgânico (por cm2)</p> </td> <td> <p>9021.90.99</p> </td> </tr><tr><td> <p>Partes e acessórios para máquinas</p> </td> <td> <p>9033.00.00</p> </td> </tr><tr><td> <p>Cateter balão para embolectomia arterial ou venosa</p> </td> <td> <p>9018.39.22</p> </td> </tr><tr><td> <p>Cateter balão para septostomia (1)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter balão para angioplastia, recém-nato, lact., Berrmann (1)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter balão para angioplastia transluminal percuta</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter guia para angioplastia transluminal percuta</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter balão para valvoplastia</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Guia de troca para angioplastia (1)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter multipolar (estudo eletrofisiológico/diagnóstico)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter multipolar (estudo eletrofisiológico/terapêutico)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Espacador de tendão</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Prótese de silicone (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente femural não cimentado (1)</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Componente femural não cimentado para revisão (1)</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Componente acetabular metálico + polietileno</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Cabeça intercambiável</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Parafuso para componente acetabular</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Componente acetabular metálico + polietileno para revisão</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente patelar (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente base tibial (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente patelar não cimentado</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente femural (1)</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Componente plateau tibial (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Cimento ortopédico (dose40 g)</p> </td> <td> <p>3006.40.20</p> </td> </tr><tr><td> <p>Cateter atrial/peritoneal</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Cateter ventricular com reservatório</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Conjunto para hidrocefalia de baixo perfil</p> </td> <td> <p>9021.90.80</p> </td> </tr><tr><td> <p>Clips para aneurisma</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Conjunto de cateter de drenagem externa</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Coletor para unidade de drenagem externa</p> </td> <td> <p>9021.90.80</p> </td> </tr><tr><td> <p>Shunt lombo-peritonal</p> </td> <td> <p>9021.90.80</p> </td> </tr><tr><td> <p>Conector em "Y"</p> </td> <td> <p>9021.90.80</p> </td> </tr><tr><td> <p>Conjunto para hidrocefalia standard</p> </td> <td> <p>9021.90.80</p> </td> </tr><tr><td> <p>Válvula para hidrocefalia</p> </td> <td> <p>9021.90.80</p> </td> </tr><tr><td> <p>Cateter ventricular isolado</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Hemostático (base celulose ou colágeno)</p> </td> <td> <p>3006.10.90</p> </td> </tr><tr><td> <p>Cateter total implantável para infusão quimioterápica</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Introdutor para cateter com e sem válvula</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Kit grampeador intraluminar sap</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Cateter de termodiluição</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Tela inorgânica pequena (até 100 cm2)</p> </td> <td> <p>9021.30.30</p> </td> </tr><tr><td> <p>Tela inorgânica média (101 a400 cm2)</p> </td> <td> <p>9021.30.30</p> </td> </tr><tr><td> <p>Tela inorgânica grande (acima de 401 cm2)</p> </td> <td> <p>9021.30.30</p> </td> </tr><tr><td> <p>Conjunto descartável de circulação assistida (1,2)</p> </td> <td> <p>9018.90.99</p> </td> </tr><tr><td> <p>Conjunto descartável de balão intra-aórtico</p> </td> <td> <p>9018.90.99</p> </td> </tr><tr><td> <p>Kit grampeador linear cortante</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Kit grampeador linear cortante + uma carga</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Kit grampeador linear cortante + duas cargas</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Válvula para tratamento de ascite</p> </td> <td> <p>9021.90.80</p> </td> </tr><tr><td> <p>Cateter tenckhoff ou sim. de longa perm. para diálise peritoneal</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Prótese valvular mecânica de bola (1)</p> </td> <td> <p>9021.30.11</p> </td> </tr><tr><td> <p>Prótese valvular biológica (1)</p> </td> <td> <p>9021.30.19</p> </td> </tr><tr><td> <p>Anel para aneloplastia valvular (1)</p> </td> <td> <p>9021.30.11</p> </td> </tr><tr><td> <p>Enxerto arterial tubular orgânico</p> </td> <td> <p>9021.30.30</p> </td> </tr><tr><td> <p>Enxerto arterial tubular valvado orgânico</p> </td> <td> <p>9021.30.30</p> </td> </tr><tr><td> <p>Patch orgânico (por cm2)</p> </td> <td> <p>9021.90.99</p> </td> </tr><tr><td> <p>Filtro de linha arterial (1)</p> </td> <td> <p>9021.90.19</p> </td> </tr><tr><td> <p>Hemoconcentrador para circulação extracorpórea (1,2)</p> </td> <td> <p>9019.20.90</p> </td> </tr><tr><td> <p>Reservatório de cardiotomia (1)</p> </td> <td> <p>9021.90.19</p> </td> </tr><tr><td> <p>Reservatório para cardioplegia com tubo sem filtro</p> </td> <td> <p>9019.20.90</p> </td> </tr><tr><td> <p>Filtro de sangue arterial para recirculação</p> </td> <td> <p>9021.90.19</p> </td> </tr><tr><td> <p>Filtro para cardioplegia (1)</p> </td> <td> <p>9021.90.19</p> </td> </tr><tr><td> <p>Oxigenador de bolha com tubos para C.E.C. (1)</p> </td> <td> <p>9019.20.10</p> </td> </tr><tr><td> <p>Oxigenador de membrana com tubos para C.E.C. (1,2)</p> </td> <td> <p>9019.20.10</p> </td> </tr><tr><td> <p>Kit canula</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Conjunto para autotransfusão (1,2)</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Tubo de ventilação de teflon ou silicone</p> </td> <td> <p>9021.30.80</p> </td> </tr><tr><td> <p>Prótese de aço-teflon (3)</p> </td> <td> <p>9021.30.80</p> </td> </tr><tr><td> <p>Prótese de quadril thompson normal</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Componente total femural cimentado</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Componente femural parcial sem cabeça</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Componente femural total cimentado sem cabeça</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Componente acetabular charnley convencional</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Tela de reforço de fundo acetabular</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Restritor de cimento acetabular</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Restritor de cimento femural</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Anel de reforço acetabular</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente acetabular polietileno para revisão</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente umeral (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Prótese total de cotovelo (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Prótese ligamentar qualquer segmento (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Componente glenoidal (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Endoprótese umeral distal com articulação (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Endoprótese umeral proximal (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Endoprótese umeral total (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Endoprótese umeral diafisaria (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Endoprótese femural distal com articulação (1)</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Endoprótese femural proximal (1)</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Endoprótese femural diafisária (1,3)</p> </td> <td> <p>9021.11.10</p> </td> </tr><tr><td> <p>Endoprótese total biarticulada (1)</p> </td> <td> <p>90.21.11.10</p> </td> </tr><tr><td> <p>Endoprótese proximal com articulação (1)</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Endoprótese diafisária</p> </td> <td> <p>9021.11.90</p> </td> </tr><tr><td> <p>Placa com finalidade específica L/T/Y</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa auto compress. largura ate15 mmcomprimento até150 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa auto compress. largura até15 mmcomprimemto acima150 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa auto compress. largura até15 mmpara uso parafuso3,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa auto compress. largura acima15 mmcomprimento até220 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa auto compress. largura acima15 mmcomprimento acima220 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa reta auto compress. estr. (abaixo16 mm)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa semitubular para parafuso4,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa semitubular para parafuso3,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa semitubular para parafuso2,7 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa angulada perfil "U" osteotomia</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa angulada perfil "U" autocompressão</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Conj. Placa ang. (placa tubo + parafuso deslizante + contra-parafuso)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa jewett comprimento até150 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa jewett comprimento acima150 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Conj. Placa tipo coventry (placa e paraf. pediátrico)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa com finalidade específica - todas para parafuso até3,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa com finalidade específica - todas para parafuso acima3,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Placa com finalidade específica - cobra para parafuso4,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste intramedular de ender</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste de compressão</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste de distração</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste de luque lisa</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste de luque em "L"</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste intramedular de rush</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Retângulo tipo hartshill ou similar</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste intramedular de kuntscher tibial bifenestrada</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Haste intramedular de kuntscher femural bifenestrada</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Grampos de blount</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Grampos de coventry</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Arruela para parafuso</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Arruela em "C"</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Gancho superior de distração (todos)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Gancho inferior de distração (todos)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Ganchos de compressão (todos)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Arruela dentada para ligamento</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Pino de Kknowles</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Pino tipo barr e tibias</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Pino de gouffon</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Prego "ops"</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Parafuso cortical, diâmetro de4,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Parafuso cortical diam. &gt;= a4,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Parafuso maleolar (todos)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Parafuso esponjoso, diâmetro de6,5 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Parafuso esponjoso, diâmetro de4,0 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Porca para haste de compressão</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio liso de kirschner</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio liso de steinmann</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Prego intramedular "rush"</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio rosqueado de kirschner</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio rosqueado de steinmann</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio maleável (sut. ou cerclagem diâmetro menor1,00 mmpor metro)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio maleável (sut. ou cerclagem diâmetro &gt;=1,00 mmpor metro)</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio maleável tipo luque diâmetro =&gt;1,00 mm</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fio de nylon 8.0 (1)</p> </td> <td> <p>3006.10.19</p> </td> </tr><tr><td> <p>Fio de nylon 10.0 (1)</p> </td> <td> <p>3006.10.19</p> </td> </tr><tr><td> <p>Fio de nylon 9.0 (1)</p> </td> <td> <p>3006.10.19</p> </td> </tr><tr><td> <p>Fixador dinâmico para mão ou pé</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fixador dinâmico para buco-maxilo-facial</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fixador dinâmico para radio ulna ou úmero</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fixador dinâmico para pelve</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fixador dinâmico para tíbia</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Fixador dinâmico para femur</p> </td> <td> <p>9021.19.20</p> </td> </tr><tr><td> <p>Clips venoso de prata</p> </td> <td> <p>9018.90.95</p> </td> </tr><tr><td> <p>Botão para crâneo</p> </td> <td> <p>9021.90.99</p> </td> </tr><tr><td> <p>Dreno para sucção</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Sonda para nutrição enteral</p> </td> <td> <p>9018.39.21</p> </td> </tr><tr><td> <p>Substituto temp. de pele (biol./sinte). (por cm2)</p> </td> <td> <p>9021.90.90</p> </td> </tr><tr><td> <p>Prótese para esôfago</p> </td> <td> <p>9021.30.19</p> </td> </tr><tr><td> <p>Canula para traqueostomia sem balão</p> </td> <td> <p>9018.39.29</p> </td> </tr><tr><td> <p>Sistema de drenagem mediastinal</p> </td> <td> <p>9018.39.29</p> </td> </tr></tbody></table>
+| MATERIAL | NBM/SH |
+| --- | --- |
+| Conector completo com tampa | 3917.40.10 |
+| Filme plástico composto de polipropileno e nylon | 3920.20.90 |
+| Filme extrusado tubular, PVC, não estratificado, sem costura | 3920.42.90 |
+| Hemodialisador capilar | 8421.29.11 |
+| Cateter ureteral duplo "rabo de porco" | 9018.39.29 |
+| Cateter para subclavia duplo lumen para hemodiálise (2) | 9018.39.29 |
+| Guia metálico para introdução de cateter duplo lumen | 9018.39.29 |
+| Dilatador para implante de cateter duplo lumen (2) | 9018.39.29 |
+| Bolsa para drenagem | 9018.90.99 |
+| Marcapasso cardíaco multiprogramável com telimetria | 9021.50.00 |
+| Marcapasso cardíaco câmara dupla (1,2) | 9021.50.00 |
+| Introdutor de punção para implante de eletrodo endocárdico | 9021.90.91 |
+| Rins artificiais | 9018.90.40 |
+| Linhas arteriais | 9018.90.99 |
+| Eletrodo para marcapasso temporário endocárdico | 9021.90.91 |
+| Eletrodo endocárdico definitivo (1) | 9021.90.91 |
+| Eletrodo epicárdico definitivo (1) | 9021.90.91 |
+| Eletrodo para marcapasso temporário epicárdico | 9021.90.91 |
+| Prótese valvular mecânica de duplo folheto (1,2) | 9121.30.11 |
+| Prótese valvular mecânica de baixo perfil (disco) (1,2) | 9121.30.11 |
+| Enxerto tubular de ptfe (por cm2) | 9021.90.99 |
+| Enxerto arterial tubular inorgânico | 9021.90.99 |
+| Enxerto arterial tubular bifurcado inorgânico | 9021.30.30 |
+| Patch inorgânico (por cm2) | 9021.90.99 |
+| Partes e acessórios para máquinas | 9033.00.00 |
+| Cateter balão para embolectomia arterial ou venosa | 9018.39.22 |
+| Cateter balão para septostomia (1) | 9018.39.29 |
+| Cateter balão para angioplastia, recém-nato, lact., Berrmann (1) | 9018.39.29 |
+| Cateter balão para angioplastia transluminal percuta | 9018.39.29 |
+| Cateter guia para angioplastia transluminal percuta | 9018.39.29 |
+| Cateter balão para valvoplastia | 9018.39.29 |
+| Guia de troca para angioplastia (1) | 9018.39.29 |
+| Cateter multipolar (estudo eletrofisiológico/diagnóstico) | 9018.39.29 |
+| Cateter multipolar (estudo eletrofisiológico/terapêutico) | 9018.39.29 |
+| Espacador de tendão | 9021.11.90 |
+| Prótese de silicone (1) | 9021.11.90 |
+| Componente femural não cimentado (1) | 9021.11.10 |
+| Componente femural não cimentado para revisão (1) | 9021.11.10 |
+| Componente acetabular metálico + polietileno | 9021.11.90 |
+| Cabeça intercambiável | 9021.11.10 |
+| Parafuso para componente acetabular | 9021.19.20 |
+| Componente acetabular metálico + polietileno para revisão | 9021.11.90 |
+| Componente patelar (1) | 9021.11.90 |
+| Componente base tibial (1) | 9021.11.90 |
+| Componente patelar não cimentado | 9021.11.90 |
+| Componente femural (1) | 9021.11.10 |
+| Componente plateau tibial (1) | 9021.11.90 |
+| Cimento ortopédico (dose40 g) | 3006.40.20 |
+| Cateter atrial/peritoneal | 9018.39.29 |
+| Cateter ventricular com reservatório | 9018.39.29 |
+| Conjunto para hidrocefalia de baixo perfil | 9021.90.80 |
+| Clips para aneurisma | 9018.90.95 |
+| Conjunto de cateter de drenagem externa | 9018.39.29 |
+| Coletor para unidade de drenagem externa | 9021.90.80 |
+| Shunt lombo-peritonal | 9021.90.80 |
+| Conector em "Y" | 9021.90.80 |
+| Conjunto para hidrocefalia standard | 9021.90.80 |
+| Válvula para hidrocefalia | 9021.90.80 |
+| Cateter ventricular isolado | 9018.39.29 |
+| Hemostático (base celulose ou colágeno) | 3006.10.90 |
+| Cateter total implantável para infusão quimioterápica | 9018.39.29 |
+| Introdutor para cateter com e sem válvula | 9018.39.29 |
+| Kit grampeador intraluminar sap | 9018.90.95 |
+| Cateter de termodiluição | 9018.39.29 |
+| Tela inorgânica pequena (até 100 cm2) | 9021.30.30 |
+| Tela inorgânica média (101 a400 cm2) | 9021.30.30 |
+| Tela inorgânica grande (acima de 401 cm2) | 9021.30.30 |
+| Conjunto descartável de circulação assistida (1,2) | 9018.90.99 |
+| Conjunto descartável de balão intra-aórtico | 9018.90.99 |
+| Kit grampeador linear cortante | 9018.90.95 |
+| Kit grampeador linear cortante + uma carga | 9018.90.95 |
+| Kit grampeador linear cortante + duas cargas | 9018.90.95 |
+| Válvula para tratamento de ascite | 9021.90.80 |
+| Cateter tenckhoff ou sim. de longa perm. para diálise peritoneal | 9018.39.29 |
+| Prótese valvular mecânica de bola (1) | 9021.30.11 |
+| Prótese valvular biológica (1) | 9021.30.19 |
+| Anel para aneloplastia valvular (1) | 9021.30.11 |
+| Enxerto arterial tubular orgânico | 9021.30.30 |
+| Enxerto arterial tubular valvado orgânico | 9021.30.30 |
+| Patch orgânico (por cm2) | 9021.90.99 |
+| Filtro de linha arterial (1) | 9021.90.19 |
+| Hemoconcentrador para circulação extracorpórea (1,2) | 9019.20.90 |
+| Reservatório de cardiotomia (1) | 9021.90.19 |
+| Reservatório para cardioplegia com tubo sem filtro | 9019.20.90 |
+| Filtro de sangue arterial para recirculação | 9021.90.19 |
+| Filtro para cardioplegia (1) | 9021.90.19 |
+| Oxigenador de bolha com tubos para C.E.C. (1) | 9019.20.10 |
+| Oxigenador de membrana com tubos para C.E.C. (1,2) | 9019.20.10 |
+| Kit canula | 9018.39.29 |
+| Conjunto para autotransfusão (1,2) | 9018.39.29 |
+| Tubo de ventilação de teflon ou silicone | 9021.30.80 |
+| Prótese de aço-teflon (3) | 9021.30.80 |
+| Prótese de quadril thompson normal | 9021.11.10 |
+| Componente total femural cimentado | 9021.11.10 |
+| Componente femural parcial sem cabeça | 9021.11.10 |
+| Componente femural total cimentado sem cabeça | 9021.11.10 |
+| Componente acetabular charnley convencional | 9021.11.90 |
+| Tela de reforço de fundo acetabular | 9021.11.90 |
+| Restritor de cimento acetabular | 9021.11.90 |
+| Restritor de cimento femural | 9021.11.90 |
+| Anel de reforço acetabular | 9021.11.90 |
+| Componente acetabular polietileno para revisão | 9021.11.90 |
+| Componente umeral (1) | 9021.11.90 |
+| Prótese total de cotovelo (1) | 9021.11.90 |
+| Prótese ligamentar qualquer segmento (1) | 9021.11.90 |
+| Componente glenoidal (1) | 9021.11.90 |
+| Endoprótese umeral distal com articulação (1) | 9021.11.90 |
+| Endoprótese umeral proximal (1) | 9021.11.90 |
+| Endoprótese umeral total (1) | 9021.11.90 |
+| Endoprótese umeral diafisaria (1) | 9021.11.90 |
+| Endoprótese femural distal com articulação (1) | 9021.11.10 |
+| Endoprótese femural proximal (1) | 9021.11.10 |
+| Endoprótese femural diafisária (1,3) | 9021.11.10 |
+| Endoprótese total biarticulada (1) | 90.21.11.10 |
+| Endoprótese proximal com articulação (1) | 9021.11.90 |
+| Endoprótese diafisária | 9021.11.90 |
+| Placa com finalidade específica L/T/Y | 9021.19.20 |
+| Placa auto compress. largura ate15 mmcomprimento até150 mm | 9021.19.20 |
+| Placa auto compress. largura até15 mmcomprimemto acima150 mm | 9021.19.20 |
+| Placa auto compress. largura até15 mmpara uso parafuso3,5 mm | 9021.19.20 |
+| Placa auto compress. largura acima15 mmcomprimento até220 mm | 9021.19.20 |
+| Placa auto compress. largura acima15 mmcomprimento acima220 mm | 9021.19.20 |
+| Placa reta auto compress. estr. (abaixo16 mm) | 9021.19.20 |
+| Placa semitubular para parafuso4,5 mm | 9021.19.20 |
+| Placa semitubular para parafuso3,5 mm | 9021.19.20 |
+| Placa semitubular para parafuso2,7 mm | 9021.19.20 |
+| Placa angulada perfil "U" osteotomia | 9021.19.20 |
+| Placa angulada perfil "U" autocompressão | 9021.19.20 |
+| Conj. Placa ang. (placa tubo + parafuso deslizante + contra-parafuso) | 9021.19.20 |
+| Placa jewett comprimento até150 mm | 9021.19.20 |
+| Placa jewett comprimento acima150 mm | 9021.19.20 |
+| Conj. Placa tipo coventry (placa e paraf. pediátrico) | 9021.19.20 |
+| Placa com finalidade específica - todas para parafuso até3,5 mm | 9021.19.20 |
+| Placa com finalidade específica - todas para parafuso acima3,5 mm | 9021.19.20 |
+| Placa com finalidade específica - cobra para parafuso4,5 mm | 9021.19.20 |
+| Haste intramedular de ender | 9021.19.20 |
+| Haste de compressão | 9021.19.20 |
+| Haste de distração | 9021.19.20 |
+| Haste de luque lisa | 9021.19.20 |
+| Haste de luque em "L" | 9021.19.20 |
+| Haste intramedular de rush | 9021.19.20 |
+| Retângulo tipo hartshill ou similar | 9021.19.20 |
+| Haste intramedular de kuntscher tibial bifenestrada | 9021.19.20 |
+| Haste intramedular de kuntscher femural bifenestrada | 9021.19.20 |
+| Grampos de blount | 9018.90.95 |
+| Grampos de coventry | 9018.90.95 |
+| Arruela para parafuso | 9021.19.20 |
+| Arruela em "C" | 9021.19.20 |
+| Gancho superior de distração (todos) | 9021.19.20 |
+| Gancho inferior de distração (todos) | 9021.19.20 |
+| Ganchos de compressão (todos) | 9021.19.20 |
+| Arruela dentada para ligamento | 9021.19.20 |
+| Pino de Kknowles | 9021.19.20 |
+| Pino tipo barr e tibias | 9021.19.20 |
+| Pino de gouffon | 9021.19.20 |
+| Prego "ops" | 9021.19.20 |
+| Parafuso cortical, diâmetro de4,5 mm | 9021.19.20 |
+| Parafuso cortical diam. &gt;= a4,5 mm | 9021.19.20 |
+| Parafuso maleolar (todos) | 9021.19.20 |
+| Parafuso esponjoso, diâmetro de6,5 mm | 9021.19.20 |
+| Parafuso esponjoso, diâmetro de4,0 mm | 9021.19.20 |
+| Porca para haste de compressão | 9021.19.20 |
+| Fio liso de kirschner | 9021.19.20 |
+| Fio liso de steinmann | 9021.19.20 |
+| Prego intramedular "rush" | 9021.19.20 |
+| Fio rosqueado de kirschner | 9021.19.20 |
+| Fio rosqueado de steinmann | 9021.19.20 |
+| Fio maleável (sut. ou cerclagem diâmetro menor1,00 mmpor metro) | 9021.19.20 |
+| Fio maleável (sut. ou cerclagem diâmetro &gt;=1,00 mmpor metro) | 9021.19.20 |
+| Fio maleável tipo luque diâmetro =&gt;1,00 mm | 9021.19.20 |
+| Fio de nylon 8.0 (1) | 3006.10.19 |
+| Fio de nylon 10.0 (1) | 3006.10.19 |
+| Fio de nylon 9.0 (1) | 3006.10.19 |
+| Fixador dinâmico para mão ou pé | 9021.19.20 |
+| Fixador dinâmico para buco-maxilo-facial | 9021.19.20 |
+| Fixador dinâmico para radio ulna ou úmero | 9021.19.20 |
+| Fixador dinâmico para pelve | 9021.19.20 |
+| Fixador dinâmico para tíbia | 9021.19.20 |
+| Fixador dinâmico para femur | 9021.19.20 |
+| Clips venoso de prata | 9018.90.95 |
+| Botão para crâneo | 9021.90.99 |
+| Dreno para sucção | 9018.39.29 |
+| Sonda para nutrição enteral | 9018.39.21 |
+| Substituto temp. de pele (biol./sinte). (por cm2) | 9021.90.90 |
+| Prótese para esôfago | 9021.30.19 |
+| Canula para traqueostomia sem balão | 9018.39.29 |
+| Sistema de drenagem mediastinal | 9018.39.29 |

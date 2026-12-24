@@ -45,4 +45,10 @@ LUIZ HENRIQUE MANDETTA
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código de incentivo</p></td><td><p>Proposta</p></td><td><p>Incentivo financeiro para Qualificação Anual</p></td></tr><tr><td><p>SP</p></td><td><p>Itapeva</p></td><td><p>352240</p></td><td><p>6944701</p></td><td><p>CRU</p></td><td><p>25000.031245/2014-13</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>63093</p></td><td><p>R$ 127.260,00</p></td></tr><tr><td><p>SP</p></td><td><p>Itapeva</p></td><td><p>352240</p></td><td><p>7261675</p></td><td><p>USA</p></td><td><p>25000.031245/2014-13</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>63093</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>SP</p></td><td><p>Itapeva</p></td><td><p>352240</p></td><td><p>6937861</p></td><td><p>USB</p></td><td><p>25000.031245/2014-13</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>63093</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>SP</p></td><td><p>Itapirapuã Paulista</p></td><td><p>352265</p></td><td><p>7261152</p></td><td><p>USB</p></td><td><p>25000.031245/2014-13</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>12458</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p></p></td><td><p>TOTAL</p></td><td><p>R$ 454.968,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código de incentivo | Proposta | Incentivo financeiro para Qualificação Anual |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | Itapeva | 352240 | 6944701 | CRU | 25000.031245/2014-13 | Municipal | 82.51 | 63093 | R$ 127.260,00 |
+| SP | Itapeva | 352240 | 7261675 | USA | 25000.031245/2014-13 | Municipal | 82.51 | 63093 | R$ 116.652,00 |
+| SP | Itapeva | 352240 | 6937861 | USB | 25000.031245/2014-13 | Municipal | 82.51 | 63093 | R$ 105.528,00 |
+| SP | Itapirapuã Paulista | 352265 | 7261152 | USB | 25000.031245/2014-13 | Municipal | 82.51 | 12458 | R$ 105.528,00 |
+|  | TOTAL | R$ 454.968,00 |  |  |  |  |  |  |  |

@@ -97,4 +97,21 @@ W. MOREIRA FRANCO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Rafael Teixeira da Silva Ribeiro.</p></td><td><p>CPF: 066.323.646-08.</p></td></tr><tr><td><p>Representante legal: Eugenio Leite de Figueiredo.</p></td><td><p>CPF: 074.759.717-08.</p></td></tr><tr><td><p>Responsável técnico: José Carlos Ferreira Maia.</p></td><td><p>CPF: 008.378.957-07.</p></td></tr><tr><td><p>Contador: Leonardo Fortuna Bernardo Ribeiro.</p></td><td><p>CPF: 051.943.587-76.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>2.674.998.630,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>1.290.490.000,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>529.859.350,00.</p></td></tr><tr><td><p>Total (1)</p></td><td><p>4.495.347.980,00.</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>2.427.670.790,00.</p></td></tr><tr><td><p>Serviços</p></td><td><p>1.192.449.180,00.</p></td></tr><tr><td><p>Outros</p></td><td><p>529.859.350,00.</p></td></tr><tr><td><p>Total (2)</p></td><td><p>4.149.979.320,00.</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2020 a 1º de janeiro de 2023.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Rafael Teixeira da Silva Ribeiro. | CPF: 066.323.646-08. |
+| Representante legal: Eugenio Leite de Figueiredo. | CPF: 074.759.717-08. |
+| Responsável técnico: José Carlos Ferreira Maia. | CPF: 008.378.957-07. |
+| Contador: Leonardo Fortuna Bernardo Ribeiro. | CPF: 051.943.587-76. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 2.674.998.630,00. |
+| Serviços | 1.290.490.000,00. |
+| Outros | 529.859.350,00. |
+| Total (1) | 4.495.347.980,00. |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 2.427.670.790,00. |
+| Serviços | 1.192.449.180,00. |
+| Outros | 529.859.350,00. |
+| Total (2) | 4.149.979.320,00. |
+| Período de execução do projeto: De 1º de janeiro de 2020 a 1º de janeiro de 2023. |  |

@@ -25,7 +25,13 @@ baixado_em: 2026-11-28
 
 **Art. 1º** Incluir no rol de empresas constantes do Anexo Único do Ato COTEPE/ICMS 60/14, de 15 de dezembro de 2015, a empresa abaixo relacionada localizada no Estado do Rio de Janeiro:
 
-<table><tbody><tr><td> <p>COMAF INDÚSTRIA AERONÁUTICA LTDA</p> <p>CNPJ29.746.625/0001-89 I.E: 82.083.138</p> <p>ESTRADA DO CAPENHA, 913 – PECHINCHA</p> <p>CEP 22.743-041 – RIO DE JANEIRO - RJ</p> </td> </tr></tbody></table>
+COMAF INDÚSTRIA AERONÁUTICA LTDA
+
+CNPJ29.746.625/0001-89 I.E: 82.083.138
+
+ESTRADA DO CAPENHA, 913 – PECHINCHA
+
+CEP 22.743-041 – RIO DE JANEIRO - RJ
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -23,7 +23,12 @@ O SECRETÁRIO ESPECIAL DE COMÉRCIO EXTERIOR E ASSUNTOS INTERNACIONAIS DO MINIST
 
 Art. 1oFica alterada para dois por cento a alíquota ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM conforme quotas e prazos discriminados na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>Descrição NCM</p></td><td><p>Quota</p></td><td><p>Prazo</p></td></tr><tr><td><p>2933.69.91</p></td><td><p>Ametrina</p></td><td><p>3.750 toneladas</p></td><td><p>170 dias</p></td></tr><tr><td><p>3804.00.20</p></td><td><p>Lignossulfonatos</p></td><td><p>72.000 toneladas</p></td><td><p>12 meses</p></td></tr><tr><td><p>3907.20.39</p></td><td><p>Outros</p></td><td><p></p></td><td><p></p></td></tr><tr><td></td><td><p>001 - Poliacetal poliéter (Pape), em suloção aquosa</p></td><td><p>2.000 toneladas</p></td><td><p>12 meses</p></td></tr></table>
+| NCM | Descrição NCM | Quota | Prazo |
+| --- | --- | --- | --- |
+| 2933.69.91 | Ametrina | 3.750 toneladas | 170 dias |
+| 3804.00.20 | Lignossulfonatos | 72.000 toneladas | 12 meses |
+| 3907.20.39 | Outros |  |  |
+|  | 001 - Poliacetal poliéter (Pape), em suloção aquosa | 2.000 toneladas | 12 meses |
 
 Art. 2oAs alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do Mercosul - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

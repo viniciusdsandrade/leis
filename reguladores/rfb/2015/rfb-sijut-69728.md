@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69728/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69728/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69728"
-sha256_texto: "a4e32061916b31012b79c2821e64cec6f118df5347a92dfb0125821a5f14c9d5"
+sha256_texto: "97989c7dbf449369b56ce19b8799dca5f7672d3d3f2d2a4c0c18fc0f998bd966"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 66, de 19 de novembro de 2015
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribuições qu
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>RAZÃO  				SOCIAL</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>05.990.732/0001-90</p>  			</td>  			<td>  				<p>CBE  				EXPORTAÇÃO E COMERCIO LTDA-ME</p>  			</td>  			<td>  				<p>10580.729182/2015-69</p>  			</td>  		</tr>  	</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.990.732/0001-90 | CBE EXPORTAÇÃO E COMERCIO LTDA-ME | 10580.729182/2015-69 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2801/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2801/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2801"
-sha256_texto: "e8a2f40e768895079171cc0a05143eb9b0b81ef7a2a84bab513d5004986eb337"
+sha256_texto: "b8c6c524d3b58266ec0502d872a4327e4466ddeb3aa85998990a8685d9642521"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 140, de 22 de setembro de 1993
@@ -27,6 +27,6 @@ declara a expressão monetária da UFIR diária para o dia 24 de setembro de 199
 
 DIA CR$ 24/09/93 70,20
 
-<table>    <tbody>      <tr>        <td>          <div>                           DIA              CR$              24/09/93           70,20          </div>        </td>      </tr>    </tbody>  </table>
+DIA CR$ 24/09/93 70,20
 
 OSIRIS DE AZEVEDO LOPES FILHO

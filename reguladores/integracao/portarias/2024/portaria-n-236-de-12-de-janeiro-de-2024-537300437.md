@@ -21,7 +21,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência nas áreas descritas no Formulário de Informações do Desastre - FIDE, conforme as informações relacionadas abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Desastre</p></td>      <td rowspan="1" colspan="1"><p>Decreto</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Araruna</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>037</p></td>      <td rowspan="1" colspan="1"><p>17/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026527/2024-97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Cabaceiras</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>411</p></td>      <td rowspan="1" colspan="1"><p>14/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026288/2024-75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Damião</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>042</p></td>      <td rowspan="1" colspan="1"><p>14/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026610/2024-66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>Taperoá</p></td>      <td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td>      <td rowspan="1" colspan="1"><p>021</p></td>      <td rowspan="1" colspan="1"><p>16/11/2023</p></td>      <td rowspan="1" colspan="1"><p>59051.026228/2024-52</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| PB | Araruna | Estiagem - 1.4.1.1.0 | 037 | 17/11/2023 | 59051.026527/2024-97 |
+| PB | Cabaceiras | Estiagem - 1.4.1.1.0 | 411 | 14/11/2023 | 59051.026288/2024-75 |
+| PB | Damião | Estiagem - 1.4.1.1.0 | 042 | 14/11/2023 | 59051.026610/2024-66 |
+| PB | Taperoá | Estiagem - 1.4.1.1.0 | 021 | 16/11/2023 | 59051.026228/2024-52 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

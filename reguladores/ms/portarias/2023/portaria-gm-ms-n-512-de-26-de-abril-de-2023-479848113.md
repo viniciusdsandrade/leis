@@ -49,4 +49,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>430910</p></td>      <td rowspan="1" colspan="1"><p>GRAMADO</p></td>      <td rowspan="1" colspan="1"><p>HOSPITAL ARCANJO SÃO MIGUEL</p></td>      <td rowspan="1" colspan="1"><p>2241153</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>134034</p></td>      <td rowspan="1" colspan="1"><p>16.16 - CENTRO DE ATENDIMENTO DE URGENCIA TIPO II AOS PACIENTES COM AVC</p></td>      <td rowspan="1" colspan="1"><p>R$ 577.288,99</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 430910 | GRAMADO | HOSPITAL ARCANJO SÃO MIGUEL | 2241153 | MUNICIPAL | 134034 | 16.16 - CENTRO DE ATENDIMENTO DE URGENCIA TIPO II AOS PACIENTES COM AVC | R$ 577.288,99 |

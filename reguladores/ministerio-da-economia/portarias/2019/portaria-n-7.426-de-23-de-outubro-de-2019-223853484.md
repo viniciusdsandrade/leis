@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa UTECH TECNOLOGIA LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 12.819.340/0001-28, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação do seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTOS</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Central automática de comutação telefônica privada, de capacidade superior a 25 ramais e inferior ou igual a 200 ramais.</p></td><td><p>PABX IP 100-1E; PABX IP 200-1E; PABX IP 100-2E; PABX IP 200-2E.</p></td></tr><tr><td><p>Central automática de comutação telefônica privada, de capacidade superior a 200 ramais.</p></td><td><p>PABX IP 500-1E; PABX IP 500-2E; PABX IP 500-2E; PABX IP 1000-1E; PABX IP 1000-2E.</p></td></tr></table>
+| PRODUTOS | MODELOS |
+| --- | --- |
+| Central automática de comutação telefônica privada, de capacidade superior a 25 ramais e inferior ou igual a 200 ramais. | PABX IP 100-1E; PABX IP 200-1E; PABX IP 100-2E; PABX IP 200-2E. |
+| Central automática de comutação telefônica privada, de capacidade superior a 200 ramais. | PABX IP 500-1E; PABX IP 500-2E; PABX IP 500-2E; PABX IP 1000-1E; PABX IP 1000-2E. |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo ME supracitado.
 

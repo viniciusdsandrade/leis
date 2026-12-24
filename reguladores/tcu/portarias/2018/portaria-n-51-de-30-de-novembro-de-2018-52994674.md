@@ -35,4 +35,7 @@ ANEXO ÚNICO
 
 Grupo Natureza de Despesa: Outras Despesas Correntes
 
-<table><tr></tr><tr><td><p>Projeto/Atividade</p></td><td><p>Natureza de Despesa</p></td><td><p>Descrição</p></td><td><p>Valor (em R$)</p></td></tr><tr><td><p>01.032.0550.4018.0001 (PO 0000)</p><p>Fiscalização da Aplicação dos Recursos Públicos Federais</p></td><td><p>3.3.90.36</p></td><td><p>Outros Serviços de Terceiros - Pessoa Física</p></td><td><p>3.800,00</p></td></tr><tr><td><p>Total</p></td><td><p>3.800,00</p></td></tr></table>
+| Projeto/Atividade | Natureza de Despesa | Descrição | Valor (em R$) |
+| --- | --- | --- | --- |
+| 01.032.0550.4018.0001 (PO 0000)<br>Fiscalização da Aplicação dos Recursos Públicos Federais | 3.3.90.36 | Outros Serviços de Terceiros - Pessoa Física | 3.800,00 |
+| Total | 3.800,00 |  |  |

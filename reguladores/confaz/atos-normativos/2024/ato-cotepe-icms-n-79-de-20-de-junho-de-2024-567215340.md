@@ -29,7 +29,15 @@ I - os itens 2 a 5 ao campo referente ao Estado do Rio de Janeiro:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>RIO DE JANEIRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>DIESEL, GLP E GASOLINA</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0088-62</p></td>      <td rowspan="1" colspan="1"><p>80170270</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>DIESEL, GLP E GASOLINA</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/0183-10</p></td>      <td rowspan="1" colspan="1"><p>78838418</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>DIESEL, GLP E GASOLINA</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1007-50</p></td>      <td rowspan="1" colspan="1"><p>80929501</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>DIESEL, GLP E GASOLINA</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO E TRANSFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>33.000.167/1044-03</p></td>      <td rowspan="1" colspan="1"><p>80931638</p></td>      <td rowspan="1" colspan="1"><p>PETROLEO BRASILEIRO S A PETROBRAS</p></td>      <td rowspan="1" colspan="1"><p>1º.06.2023</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">RIO DE JANEIRO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>2</td><td>RJ</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/0088-62</td><td>80170270</td><td>PETROLEO BRASILEIRO S A PETROBRAS</td><td>1º.06.2023</td></tr>
+<tr><td>3</td><td>RJ</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/0183-10</td><td>78838418</td><td>PETROLEO BRASILEIRO S A PETROBRAS</td><td>1º.06.2023</td></tr>
+<tr><td>4</td><td>RJ</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/1007-50</td><td>80929501</td><td>PETROLEO BRASILEIRO S A PETROBRAS</td><td>1º.06.2023</td></tr>
+<tr><td>5</td><td>RJ</td><td>DIESEL, GLP E GASOLINA</td><td>IMPORTAÇÃO E TRANSFERÊNCIA</td><td>33.000.167/1044-03</td><td>80931638</td><td>PETROLEO BRASILEIRO S A PETROBRAS</td><td>1º.06.2023</td></tr>
+</table>
 
 ";
 
@@ -37,7 +45,12 @@ II - o item 15 ao campo referente ao Estado do Rio Grande do Sul:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="8"><p>RIO GRANDE DO SUL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>EAC</p></td>      <td rowspan="1" colspan="1"><p>IMPORTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>33.337.122/0159-06</p></td>      <td rowspan="1" colspan="1"><p>024/0411803</p></td>      <td rowspan="1" colspan="1"><p>IPIRANGA PRODUTOS DE PETRÓLEO S/A</p></td>      <td rowspan="1" colspan="1"><p>18.06.2024</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="8">RIO GRANDE DO SUL</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO / TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>15</td><td>RS</td><td>EAC</td><td>IMPORTAÇÃO</td><td>33.337.122/0159-06</td><td>024/0411803</td><td>IPIRANGA PRODUTOS DE PETRÓLEO S/A</td><td>18.06.2024</td></tr>
+</table>
 
 ".
 

@@ -419,19 +419,44 @@ LEONARDO JOSÉ ROLIM GUIMARÃES
 
 ## ANEXO I
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>1. ATIVIDADES DE GESTÃO DA PERICIA MÉDICA FEDERAL - Para os Chefes Regionais e Coordenadores Regionais</p> 			</td> 			<td> 			<p>Pontos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Programação das escalas e as agendas</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Programação das atividades realizadas fora das unidades de atendimento (inspeções, perícias externas, assistência judicial, reuniões, grupos de trabalho, representações, etc)</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cadastramento ou alteração de evento/afastamento em sistema de agendamento</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Acompanhamento dos resultados quantitativos e qualitativos de perícias realizadas</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Planejamento, supervisão e atendimento das demandas da Perícia Médica Federal em sua área de abrangência</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Elaboração de projetos de capacitação e treinamento para os servidores</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Resposta a ofício, memorando e outro tipo de documento afeto à sua área de atuação</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Atividades administrativas internas</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 	</tbody> </table>
+| 1. ATIVIDADES DE GESTÃO DA PERICIA MÉDICA FEDERAL - Para os Chefes Regionais e Coordenadores Regionais | Pontos |
+| --- | --- |
+| Programação das escalas e as agendas | 4 |
+| Programação das atividades realizadas fora das unidades de atendimento (inspeções, perícias externas, assistência judicial, reuniões, grupos de trabalho, representações, etc) | 2 |
+| Cadastramento ou alteração de evento/afastamento em sistema de agendamento | 1 |
+| Acompanhamento dos resultados quantitativos e qualitativos de perícias realizadas | 2 |
+| Planejamento, supervisão e atendimento das demandas da Perícia Médica Federal em sua área de abrangência | 1 |
+| Elaboração de projetos de capacitação e treinamento para os servidores | 1 |
+| Resposta a ofício, memorando e outro tipo de documento afeto à sua área de atuação | 2 |
+| Atividades administrativas internas | 2 |
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>1. ATIVIDADES DE GESTÃO DA PERICIA MÉDICA FEDERAL - Para os participantes lotados nos Serviços Regionais e Coordenações Regionais e para os portariados para exercer atividade de supervisão da perícia médica federal</p> 			</td> 			<td> 			<p>Pontos</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Programação das escalas e as agendas</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Programação das atividades realizadas fora das unidades de atendimento (inspeções, perícias externas, assistência judicial, reuniões, grupos de trabalho, representações, etc)</p> 			</td> 			<td> 			<p>2</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Planejamento, supervisão e atendimento das demandas da Perícia Médica Federal em sua área de abrangência</p> 			</td> 			<td> 			<p>1</p> 			</td> 		</tr> 	</tbody> </table>
+| 1. ATIVIDADES DE GESTÃO DA PERICIA MÉDICA FEDERAL - Para os participantes lotados nos Serviços Regionais e Coordenações Regionais e para os portariados para exercer atividade de supervisão da perícia médica federal | Pontos |
+| --- | --- |
+| Programação das escalas e as agendas | 4 |
+| Programação das atividades realizadas fora das unidades de atendimento (inspeções, perícias externas, assistência judicial, reuniões, grupos de trabalho, representações, etc) | 2 |
+| Planejamento, supervisão e atendimento das demandas da Perícia Médica Federal em sua área de abrangência | 1 |
 
 ## ANEXO II — SOLICITAÇÃO DE DESLIGAMENTO DO PROGRAMA DE REVISÃO
 
 SOLICITANTE:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>( )Participante ( ) Chefe de Serviço Regional</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Nome:</p>  			<p>Cargo:</p>  			<p>Matrícula.</p>  			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>De acordo com os regramentos do Programa de Revisão, solicito desligamento do Perito(a) Médico(a) Federal _____________________________________, Matrícula ___________, com a seguinte base legal:</p>  			<p> </p>  			<p>( ) - Requerimento<em>ex-officio</em>(art. 11)</p>  			<p>( ) - Requerimento a pedido (art. 15)</p> 			</td> 		</tr> 	</tbody> </table>
+( )Participante ( ) Chefe de Serviço Regional
+
+Nome:
+
+Cargo:
+
+Matrícula.
+
+De acordo com os regramentos do Programa de Revisão, solicito desligamento do Perito(a) Médico(a) Federal \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Matrícula \_\_\_\_\_\_\_\_\_\_\_, com a seguinte base legal:
+
+( ) - Requerimento*ex-officio*(art. 11)
+
+( ) - Requerimento a pedido (art. 15)
 
 MOTIVAÇÃO:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p> </p>  			<p> </p>  			<p> </p>  			<p>* Estou ciente de que o desligamento, oriundo de requerimento a pedido, somente ocorrerá 30 dias após a solicitação.</p> 			</td> 		</tr> 	</tbody> </table>
+\* Estou ciente de que o desligamento, oriundo de requerimento a pedido, somente ocorrerá 30 dias após a solicitação.
 
 Local, data
 
@@ -449,7 +474,7 @@ Assunto: Comunicado de solicitação de desligamento do Programa de Revisão.
 
 Considerando os compromissos assumidos por ocasião da adesão ao Programa de Revisão, bem como diante da identificação de circunstâncias que ensejam o não cumprimento dos requisitos para inclusão e/ou para manutenção ao programa, comunicamos que será solicitado seu desligamento.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Justificativa:</p> 			</td> 		</tr> 	</tbody> </table>
+Justificativa:
 
 Para a devida instrução processual, é facultada a apresentação de defesa, no prazo máximo de 10 (dez) dias, a contar do recebimento da presente notificação.
 

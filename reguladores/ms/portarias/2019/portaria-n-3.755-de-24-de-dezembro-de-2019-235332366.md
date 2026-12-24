@@ -59,4 +59,7 @@ LUIZ HENRIQUE MANDETTA
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE REFORMA
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>PR</p></td><td><p>PAICANDU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE PAICANDU</p></td><td><p>09113516000119002</p></td><td><p>33320005</p></td><td><p>99.255,00</p></td><td><p>99.255,00</p></td><td><p>10301201585810041</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1 PROPOSTAS</p></td><td></td><td><p>99.255,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | PAICANDU | FUNDO MUNICIPAL DE SAUDE DE PAICANDU | 09113516000119002 | 33320005 | 99.255,00 | 99.255,00 | 10301201585810041 |
+| TOTAL | 1 PROPOSTAS |  | 99.255,00 |  |  |  |  |

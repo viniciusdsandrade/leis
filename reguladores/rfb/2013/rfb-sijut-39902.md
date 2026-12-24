@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39902/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39902/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39902"
-sha256_texto: "8487d14ac3fcbdda988a50ac29a16218a8598a1e7dd8c9b08795eab15556ffce"
+sha256_texto: "4787af268fdd8ed9d7a87056b88eeb0aa11fdf22ea865434c6606b7adf0e66ed"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PCA nº 19, de 4 de março de 2013
@@ -27,7 +27,38 @@ INSCRITO NO REGISTRO ESPECIAL sob nº 08125/044, como ENGARRAFADOR, o estabeleci
 
 Este Ato Declaratório Executivo autoriza o estabelecimento acima descrito a engarrafar os seguintes produtos:
 
-<table>   <tr>    <td>    <p>PRODUTO </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>TIPO DE RECIPIENTE </p>    </td>    <td>    <p>CAPACIDADE </p>    </td>   </tr>   <tr>    <td>    <p>Aguardente composta com    gengibre adoçada </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Amargo Fernet </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alcoólica Mista </p>    </td>    <td>    <p>Draft </p>    </td>    <td>    <p>Lata </p>    </td>    <td>    <p>350 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco composto com    Vermute Doce </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto composto com    Vermute Doce </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de mesa suave </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vodca </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alcoólica Mista </p>    </td>    <td>    <p>Draft Winner </p>    </td>    <td>    <p>Lata </p>    </td>    <td>    <p>350 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Coco </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Amendoim </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Chocolate </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Fogo Brasil </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Peppermint </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Menta </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Limão </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Boite Show Canela </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Fornov Citrus </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Fornov Blueberry </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Fornov Maracujá </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Fornov Red Fruits </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Fiorello </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Fiorello Red </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Casarão </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Chupa Cabra </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Coquetel Alcoólico </p>    </td>    <td>    <p>Juravida Show do Norte </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Fernet </p>    </td>    <td>    <p>Boite Show </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vodca </p>    </td>    <td>    <p>Cosmos </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Vodca </p>    </td>    <td>    <p>Fornov </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>870 ml </p>    </td>   </tr>   <tr>    <td>    <p>Bebida Alc. Mista Gaseifica    </p>    </td>    <td>    <p>Fornov Ice </p>    </td>    <td>    <p>Pet </p>    </td>    <td>    <p>300 ml </p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | TIPO DE RECIPIENTE | CAPACIDADE |
+| --- | --- | --- | --- |
+| Aguardente composta com gengibre adoçada | Cosmos | Pet | 870 ml |
+| Amargo Fernet | Cosmos | Pet | 870 ml |
+| Bebida Alcoólica Mista | Draft | Lata | 350 ml |
+| Coquetel | Cosmos | Pet | 870 ml |
+| Vinho Branco composto com Vermute Doce | Cosmos | Pet | 870 ml |
+| Vinho Tinto composto com Vermute Doce | Cosmos | Pet | 870 ml |
+| Vinho Tinto de mesa suave | Cosmos | Pet | 870 ml |
+| Vodca | Cosmos | Pet | 870 ml |
+| Bebida Alcoólica Mista | Draft Winner | Lata | 350 ml |
+| Coquetel Alcoólico | Boite Show Coco | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Amendoim | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Chocolate | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Fogo Brasil | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Peppermint | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Menta | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Limão | Pet | 870 ml |
+| Coquetel Alcoólico | Boite Show Canela | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Citrus | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Blueberry | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Maracujá | Pet | 870 ml |
+| Coquetel Alcoólico | Fornov Red Fruits | Pet | 870 ml |
+| Coquetel Alcoólico | Fiorello | Pet | 870 ml |
+| Coquetel Alcoólico | Fiorello Red | Pet | 870 ml |
+| Coquetel Alcoólico | Casarão | Pet | 870 ml |
+| Coquetel Alcoólico | Chupa Cabra | Pet | 870 ml |
+| Coquetel Alcoólico | Juravida Show do Norte | Pet | 870 ml |
+| Fernet | Boite Show | Pet | 870 ml |
+| Vodca | Cosmos | Pet | 870 ml |
+| Vodca | Fornov | Pet | 870 ml |
+| Bebida Alc. Mista Gaseifica | Fornov Ice | Pet | 300 ml |
 
 De acordo com o artigo 8º da IN SRF nº 504, a empresa fica obrigada a encaminhar a esta Delegacia cópia dos documentos das alterações ocorridas nos elementos constantes do Art. 4º, no prazo de 30 dias, contados da data de sua efetivação, bem como continuar atendendo a todos os requisitos que condicionaram a concessão do Registro Especial, sob pena de suspensão ou cancelamento do mesmo.
 

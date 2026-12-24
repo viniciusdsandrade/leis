@@ -35,11 +35,15 @@ Considerando as documentações apresentadas pelo Município de Brumadinho, do E
 
 **Art. 1º** Fica habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>BA</p></td><td><p>Brumadinho</p></td><td><p>3109006</p></td><td><p>CAPS Infanto-Juvenil</p></td><td><p>9269436</p></td><td><p>14.208.587/0001-33</p></td><td><p>Municipal</p></td><td><p>98854</p></td><td><p>R$ 385.560,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Brumadinho | 3109006 | CAPS Infanto-Juvenil | 9269436 | 14.208.587/0001-33 | Municipal | 98854 | R$ 385.560,00 |
 
 **Art. 2º** Fica alterada a classificação anterior e habilitado o Centro de Atenção Psicossocial a seguir relacionado, para realizar os procedimentos específicos previstos na Tabela de Procedimentos, Medicamentos, Órteses e Próteses e Materiais Especiais do Sistema Único de Saúde - SUS:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Código do IBGE</p></td><td><p>Tipo</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td><td><p>Gestão</p></td><td><p>Número da Proposta SAIPS</p></td><td></td><td><p>Valor Anual (R$)</p></td></tr><tr><td><p>MG</p></td><td><p>Brumadinho</p></td><td><p>3109006</p></td><td><p>CAPS II</p></td><td><p>2124297</p></td><td><p>14.208.587/0001-33</p></td><td><p>Municipal</p></td><td><p>98900</p></td><td></td><td><p>R$57.375,00</p></td></tr></table>
+| UF | Município | Código do IBGE | Tipo | CNES | CNPJ | Gestão | Número da Proposta SAIPS | Valor Anual (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Brumadinho | 3109006 | CAPS II | 2124297 | 14.208.587/0001-33 | Municipal | 98900 | R$57.375,00 |
 
 **Art. 3º** Ficam estabelecidos recursos no montante anual de R$ 442.935,00 (quatrocentos e quarenta e dois mil novecentos e trinta cinco reais) a serem incorporados ao Bloco de Custeio das Ações e Serviços Públicos de Saúde do Estado de Minas Gerais e Município de Brumadinho (MG).
 

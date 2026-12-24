@@ -33,12 +33,32 @@ DISTRIBUIÇÃO DE EFETIVOS DOS QUADROS DO CORPO DO PESSOAL GRADUADO DA AERONÁUT
 
 TABELA I - SUBOFICIAIS/SARGENTOS
 
-<table><tr></tr><tr><td><p>GRADUAÇÃO</p></td><td><p>QSS</p></td><td><p>QTA</p></td><td><p>QESA</p></td><td><p>S U B T O TA L</p></td></tr><tr><td></td><td><p>EFETIVO</p></td><td><p>EFETIVO</p></td><td><p>EFETIVO</p></td><td></td></tr><tr><td><p>SUBOFICIAL</p></td><td><p>3.999</p></td><td><p>35</p></td><td><p>-</p></td><td><p>4.034</p></td></tr><tr><td><p>PRIMEIRO-SARGENTO</p></td><td><p>5.565</p></td><td><p>53</p></td><td><p>-</p></td><td><p>5.618</p></td></tr><tr><td><p>SEGUNDO-SARGENTO</p></td><td><p>8.712</p></td><td><p>843</p></td><td><p>-</p></td><td><p>9.555</p></td></tr><tr><td><p>TERCEIRO-SARGENTO</p></td><td><p>7.274</p></td><td><p>866</p></td><td><p>414</p></td><td><p>8.554</p></td></tr><tr><td><p>T O T A L</p></td><td><p>25.550</p></td><td><p>1.797</p></td><td><p>414</p></td><td><p>27.761</p></td></tr><tr><td><p>EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</p></td><td><p>34.000</p></td></tr><tr><td><p>VAGAS NÃO DISTRIBUÍDAS</p></td><td><p>6.239</p></td></tr></table>
+| GRADUAÇÃO | QSS | QTA | QESA | S U B T O TA L |
+| --- | --- | --- | --- | --- |
+|  | EFETIVO | EFETIVO | EFETIVO |  |
+| SUBOFICIAL | 3.999 | 35 | - | 4.034 |
+| PRIMEIRO-SARGENTO | 5.565 | 53 | - | 5.618 |
+| SEGUNDO-SARGENTO | 8.712 | 843 | - | 9.555 |
+| TERCEIRO-SARGENTO | 7.274 | 866 | 414 | 8.554 |
+| T O T A L | 25.550 | 1.797 | 414 | 27.761 |
+| EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010 | 34.000 |  |  |  |
+| VAGAS NÃO DISTRIBUÍDAS | 6.239 |  |  |  |
 
 TABELA II - TAIFEIROS
 
-<table><tr></tr><tr><td><p>GRADUAÇÃO</p></td><td><p>EFETIVO</p></td></tr><tr><td><p>TAIFEIRO-MOR</p></td><td><p>148</p></td></tr><tr><td><p>TAIFEIRO DE PRIMEIRA-CLASSE</p></td><td><p>80</p></td></tr><tr><td><p>TAIFEIRO DE SEGUNDA-CLASSE</p></td><td><p>1</p></td></tr><tr><td><p>T O T A L</p></td><td><p>229</p></td></tr><tr><td><p>EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</p></td><td><p>1.750</p></td></tr><tr><td><p>VAGAS NÃO DISTRIBUÍDAS</p></td><td><p>1.521</p></td></tr></table>
+| GRADUAÇÃO | EFETIVO |
+| --- | --- |
+| TAIFEIRO-MOR | 148 |
+| TAIFEIRO DE PRIMEIRA-CLASSE | 80 |
+| TAIFEIRO DE SEGUNDA-CLASSE | 1 |
+| T O T A L | 229 |
+| EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010 | 1.750 |
+| VAGAS NÃO DISTRIBUÍDAS | 1.521 |
 
 TABELA III - CABOS E SOLDADOS
 
-<table><tr></tr><tr><td><p>QUADRO/GRADUAÇÃO</p></td><td><p>QCB</p></td><td><p>QSD</p></td><td><p>T O TA L</p></td></tr><tr><td><p>T O T A L</p></td><td><p>4.871</p></td><td><p>28.740</p></td><td><p>33.611</p></td></tr><tr><td><p>EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010</p></td><td><p>34.100</p></td></tr><tr><td><p>VAGAS NÃO DISTRIBUÍDAS</p></td><td><p>489</p></td></tr></table>
+| QUADRO/GRADUAÇÃO | QCB | QSD | T O TA L |
+| --- | --- | --- | --- |
+| T O T A L | 4.871 | 28.740 | 33.611 |
+| EFETIVO APROVADO NA LEI Nº 11.320, DE 6 DE JULHO DE 2006, ALTERADA PELA LEI Nº 12.243, DE 24 DE MAIO DE 2010 | 34.100 |  |  |
+| VAGAS NÃO DISTRIBUÍDAS | 489 |  |  |

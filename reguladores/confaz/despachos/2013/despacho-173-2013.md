@@ -27,6 +27,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VIDEO GREEN INFORMÁTICA LTDA</p> </td> <td> <p>72.393.085/0001-26</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL2712013, nome: SisLoja, versão: 2.1, código: MD-5: 6e3311fedb28736dd50f83e96ef9c1a7* SISLOJA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VIDEO GREEN INFORMÁTICA LTDA | 72.393.085/0001-26 | Laudo de Análise Funcional de PAF-ECF número: POL2712013, nome: SisLoja, versão: 2.1, código: MD-5: 6e3311fedb28736dd50f83e96ef9c1a7\* SISLOJA |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

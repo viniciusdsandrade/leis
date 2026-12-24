@@ -47,7 +47,23 @@ Nos termos da Resolução CAMEX nº 6, de 2017, foram excluídos da incidência 
 
 A Resolução CAMEX nº 6, de 2017, foi retificada pela Resolução CAMEX nº 1-SEI, publicada em 30 de maio de 2017, de forma que os direitos antidumping foram revistos, conforme montantes especificados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>País</p></td>      <td rowspan="1" colspan="1"><p>Produtor/Exportador</p></td>      <td rowspan="1" colspan="1"><p>Direito Antidumping Definitivo (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Alemanha</p></td>      <td rowspan="1" colspan="1"><p>Agrarfrost GMBH &amp; Co.</p></td>      <td rowspan="1" colspan="1"><p>39,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Wernsing Feinkost GMBH</p></td>      <td rowspan="1" colspan="1"><p>6,3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Schne - Frost Ernst Schnetkamp GMBH &amp; CO</p></td>      <td rowspan="1" colspan="1"><p>40,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais</p></td>      <td rowspan="1" colspan="1"><p>43,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Bélgica</p></td>      <td rowspan="1" colspan="1"><p>Clarebout Potatoes NV</p></td>      <td rowspan="1" colspan="1"><p>9,4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>NV Mydibel SA</p></td>      <td rowspan="1" colspan="1"><p>8,4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ecofrost SA</p></td>      <td rowspan="1" colspan="1"><p>10,8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Lutosa SA</p></td>      <td rowspan="1" colspan="1"><p>11,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Agristo NV, Bart's Potato Company, Eurofreez NV, Farm Frites Belgium NV</p></td>      <td rowspan="1" colspan="1"><p>11,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais,</p></td>      <td rowspan="1" colspan="1"><p>17,2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>França</p></td>      <td rowspan="1" colspan="1"><p>Todas as empresas, exceto McCain Alimentaire SAS</p></td>      <td rowspan="1" colspan="1"><p>78,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Países Baixos</p></td>      <td rowspan="1" colspan="1"><p>Agristo BV</p></td>      <td rowspan="1" colspan="1"><p>11,5</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Bergia Distributiebedrijven BV</p></td>      <td rowspan="1" colspan="1"><p>41,4</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aviko BV, Lamb Weston Meijer VOF, Mondial Foods BV, Oerlemans Foods Nederland BV</p></td>      <td rowspan="1" colspan="1"><p>28,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Demais, exceto Farm Frites BV e McCain Foods Holland BV</p></td>      <td rowspan="1" colspan="1"><p>73,6</p></td>     </tr>    </tbody>   </table>
+| País | Produtor/Exportador | Direito Antidumping Definitivo (%) |
+| --- | --- | --- |
+| Alemanha | Agrarfrost GMBH &amp; Co. | 39,7 |
+|  | Wernsing Feinkost GMBH | 6,3 |
+|  | Schne - Frost Ernst Schnetkamp GMBH &amp; CO | 40,5 |
+|  | Demais | 43,2 |
+| Bélgica | Clarebout Potatoes NV | 9,4 |
+|  | NV Mydibel SA | 8,4 |
+|  | Ecofrost SA | 10,8 |
+|  | Lutosa SA | 11,2 |
+|  | Agristo NV, Bart's Potato Company, Eurofreez NV, Farm Frites Belgium NV | 11,2 |
+|  | Demais, | 17,2 |
+| França | Todas as empresas, exceto McCain Alimentaire SAS | 78,9 |
+| Países Baixos | Agristo BV | 11,5 |
+|  | Bergia Distributiebedrijven BV | 41,4 |
+|  | Aviko BV, Lamb Weston Meijer VOF, Mondial Foods BV, Oerlemans Foods Nederland BV | 28,7 |
+|  | Demais, exceto Farm Frites BV e McCain Foods Holland BV | 73,6 |
 
 2\. DA AVALIAÇÃO DE ESCOPO
 

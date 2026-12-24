@@ -137,4 +137,21 @@ LUIZ PAULO TEIXEIRA FERREIRA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do território</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Municípios que compõem o território</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Organizações que compõem atualmente o Codeter</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Datas das últimas 5 reuniões do Codeter</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Este Codeter, em ______ de ____________________________ de 2024, confirma o interesse na homologação do território __________________, conforme o Art. 1 da Resolução do Condraf nº 16, de 23 de maio de 2024.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome:</p><p>Organização:</p></td>      <td rowspan="1" colspan="1"><p>Assinatura:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Nome do território</td><td></td></tr>
+<tr><td>Municípios que compõem o território</td><td></td></tr>
+<tr><td>Organizações que compõem atualmente o Codeter</td><td></td></tr>
+<tr><td>Datas das últimas 5 reuniões do Codeter</td><td></td></tr>
+<tr><td colspan="2">Este Codeter, em ______ de ____________________________ de 2024, confirma o interesse na homologação do território __________________, conforme o Art. 1 da Resolução do Condraf nº 16, de 23 de maio de 2024.</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+<tr><td>Nome:<br>Organização:</td><td>Assinatura:</td></tr>
+</table>

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/62223/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/62223/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "62223"
-sha256_texto: "c153f1841d6a78a505112a54967076b57f6acef51fe5d717e6ce5732be42e972"
+sha256_texto: "f03c2ab90c6128df2c3a27804043cea544dc10aa828d8ec43d42992d4ce5fae7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SLS nº 1, de 17 de março de 2015
@@ -25,7 +25,9 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE SÃO LU�
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF/Nº  			REGISTRO</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MAURICIO  			BRAGA DE SOUZA JUNIOR</p>  		</td>  		<td>  			<p>826.924.913-00</p>  		</td>  		<td>  			<p>18336.720092/2015-14</p>  		</td>  	</tr>  </table>
+| NOME | CPF/Nº REGISTRO | PROCESSO |
+| --- | --- | --- |
+| MAURICIO BRAGA DE SOUZA JUNIOR | 826.924.913-00 | 18336.720092/2015-14 |
 
 **Art. 2º** O interessado relacionado no art. 1º deverá se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

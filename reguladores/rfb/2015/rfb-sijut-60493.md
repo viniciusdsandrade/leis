@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60493/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60493/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60493"
-sha256_texto: "7100ffa9ae5da0b0b96716fee3feb1bccb2053f188d674ee9c090bfd073f8989"
+sha256_texto: "f1f49cf365414b79c826d6b51ebaa2e5695ec3b32ff364628eb174ca6d939f86"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 15, de 22 de janeiro de 2015
@@ -31,7 +31,9 @@ DATA INÍCIO VIGÊNCIA: 12/01/2015
 
 ENQUADRAMENTO: art. 11, da Lei nº 12.780/2013
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			  			</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEBORAH  			CORDINER</p>  		</td>  		<td>  			<p>063.107.717-01</p>  		</td>  	</tr>  </table>
+| NOME | CPF |
+| --- | --- |
+| DEBORAH CORDINER | 063.107.717-01 |
 
 **Art. 2º** - O aludido benefício será aplicado à matriz e a todos os seus estabelecimentos.
 

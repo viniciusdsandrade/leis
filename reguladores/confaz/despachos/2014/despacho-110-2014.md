@@ -25,22 +25,34 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Deak Sistemas e Produtos para Informática  Ltda.    </p>   </td>   <td>    <p>     71.881.833/0001-57    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  POL1142014, nome: DEAK Frente de Loja, versão: 8.10.0, código MD-5: D8A432DCE14D6F821DBF48C4DD26F412  *Vendascaixa    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Deak Sistemas e Produtos para Informática Ltda. | 71.881.833/0001-57 | Laudo de Análise Funcional de PAF-ECF número: POL1142014, nome: DEAK Frente de Loja, versão: 8.10.0, código MD-5: D8A432DCE14D6F821DBF48C4DD26F412 \*Vendascaixa |
 
 2\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     SOLUTION DESENVOLVIMENTO DE SOFTWARE LTDA    </p>   </td>   <td>    <p>     09.559.678/0001-83    </p>    <p>           </p><p></p>       </td>   <td>    <p>     Laudo de                      Análise Funcional de PAF-ECF número: FAE0142014, nome: SOLUTION  FRENTE DE LOJA, versão: 1.10.0, código MD-5:                     </p>    <p>     56C6FE48DDEC78E2ED6D23E8D9BD34B2    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SOLUTION DESENVOLVIMENTO DE SOFTWARE LTDA | 09.559.678/0001-83 | Laudo de Análise Funcional de PAF-ECF número: FAE0142014, nome: SOLUTION FRENTE DE LOJA, versão: 1.10.0, código MD-5:<br>56C6FE48DDEC78E2ED6D23E8D9BD34B2 |
 
 3\. Universidadedo Sul de Santa Catarina – UNS
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td colspan="2">    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     MENEGARO.COM LTDA ME    </p>   </td>   <td>    <p>     09.041.951/0001-83    </p>   </td>   <td colspan="2">    <p>     Laudo de Análise Funcional de PAF-ECF número: UNS0242014,  nome: ClikSYS PAF-ECF, versão: 2.0, código MD5:    </p>    <p>     33b0ddb91c29aec19ad5826d92be63bd                                        ClikSYS    </p>   </td>  </tr><tr><td>   </td>   <td>   </td>   <td>   </td>   <td>   </td>  </tr></table>
+<table>
+<tr><td>EMPRESA DESENVOLVEDORA</td><td colspan="2">CNPJ</td><td>ESPECIFICAÇÕES DO LAUDO</td></tr>
+<tr><td>MENEGARO.COM LTDA ME</td><td>09.041.951/0001-83</td><td colspan="2">Laudo de Análise Funcional de PAF-ECF número: UNS0242014, nome: ClikSYS PAF-ECF, versão: 2.0, código MD5:<br>33b0ddb91c29aec19ad5826d92be63bd ClikSYS</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4\. Pontifícia Universidade Católica do Rio Grande doSul – PUCRS
 
-<table><tr><td>    <p>     EMPRESA DESENVELVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     Octal Informática LTDA ME    </p>   </td>   <td>    <p>     00.212.503/0001-20    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  PRS0132014, nome: P8, versão: 4.0, código MD-5:    </p>    <p>     b649897383465f1341588f3f051886c6 *p8    </p>   </td>  </tr></table>
+| EMPRESA DESENVELVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Octal Informática LTDA ME | 00.212.503/0001-20 | Laudo de Análise Funcional de PAF-ECF número: PRS0132014, nome: P8, versão: 4.0, código MD-5:<br>b649897383465f1341588f3f051886c6 \*p8 |
 
 5\. Instituto de Tecnologia do Paraná - TEC
 
-<table><tr><td>    <p>     EMPRESA DESENVOLVEDORA    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ESPECIFICAÇÕES DO LAUDO    </p>   </td>  </tr><tr><td>    <p>     EDGAR DAL PONTE JUNIOR E CIA LTDA - ME    </p>   </td>   <td>    <p>     00.987.286/0001-40    </p>   </td>   <td>    <p>     Laudo de Análise Funcional de PAF-ECF número:  TEC0122014, nome: ADMFIS.Net, versão: 02.06.03, código MD-5:                     </p>    <p>     29FB70F6869D5F2A54C2D1DA7332C01E    </p>   </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| EDGAR DAL PONTE JUNIOR E CIA LTDA - ME | 00.987.286/0001-40 | Laudo de Análise Funcional de PAF-ECF número: TEC0122014, nome: ADMFIS.Net, versão: 02.06.03, código MD-5:<br>29FB70F6869D5F2A54C2D1DA7332C01E |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

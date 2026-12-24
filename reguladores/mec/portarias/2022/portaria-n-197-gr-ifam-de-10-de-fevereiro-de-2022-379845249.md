@@ -21,11 +21,15 @@ O REITOR SUBSTITUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO
 
 I. EXTINGUIR, da estrutura organizacional dos campi do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM, o Núcleo, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>DESCRIÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Núcleo de Atendimento as Pessoas com Necessidades Educacionais Especiais - NAPNE</p></td>      <td rowspan="1" colspan="1"><p>S/F</p></td>     </tr>    </tbody>   </table>
+| **DESCRIÇÃO** | CÓDIGO |
+| --- | --- |
+| Núcleo de Atendimento as Pessoas com Necessidades Educacionais Especiais - NAPNE | S/F |
 
 II. CRIAR, na estrutura organizacional dos campi do Instituto Federal de Educação, Ciência e Tecnologia do Amazonas - IFAM, a Coordenação, conforme abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VINCULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação de Atendimento às Pessoas com Necessidades Específicas - CAPNE</p></td>      <td rowspan="1" colspan="1"><p>DIREN ou DEPE</p></td>      <td rowspan="1" colspan="1"><p>FG-01</p></td>     </tr>    </tbody>   </table>
+| DESCRIÇÃO | VINCULAÇÃO | CÓDIGO |
+| --- | --- | --- |
+| Coordenação de Atendimento às Pessoas com Necessidades Específicas - CAPNE | DIREN ou DEPE | FG-01 |
 
 III. Esta Portaria entra em vigor a partir desta data.
 

@@ -23,7 +23,17 @@ O SECRETÁRIO DO TESOURO NACIONAL, no uso da atribuição que lhe confere o inci
 
 **Art. 1º** O Anexo da Portaria nº 831, de 7 de maio de 2021, publicada no Diário Oficial em 10/05/2021, edição 86, seção 1, página 17, passa a vigorar com a inclusão das classificações de naturezas de receitas relacionadas a seguir.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Especificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3.5.00.0.0</p></td>      <td rowspan="1" colspan="1"><p>Delegação dos Serviços de Saneamento Básico</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3.5.50.0.0</p></td>      <td rowspan="1" colspan="1"><p>Delegação dos serviços de abastecimento de água potável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3.5.51.0.0</p></td>      <td rowspan="1" colspan="1"><p>Delegação dos serviços de esgotamento sanitário</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3.5.52.0.0</p></td>      <td rowspan="1" colspan="1"><p>Delegação dos serviços de limpeza urbana e manejo de resíduos sólidos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.3.3.5.53.0.0</p></td>      <td rowspan="1" colspan="1"><p>Delegação dos serviços de drenagem e manejo das águas pluviais urbanas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.6.3.2.50.0.0</p></td>      <td rowspan="1" colspan="1"><p>Serviços de Assistência à Saúde Suplementar dos Militares</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p>...</p></td>     </tr>    </tbody>   </table>
+| Código | Especificação |
+| --- | --- |
+| ... | ... |
+| 1.3.3.5.00.0.0 | Delegação dos Serviços de Saneamento Básico |
+| 1.3.3.5.50.0.0 | Delegação dos serviços de abastecimento de água potável |
+| 1.3.3.5.51.0.0 | Delegação dos serviços de esgotamento sanitário |
+| 1.3.3.5.52.0.0 | Delegação dos serviços de limpeza urbana e manejo de resíduos sólidos |
+| 1.3.3.5.53.0.0 | Delegação dos serviços de drenagem e manejo das águas pluviais urbanas |
+| ... | ... |
+| 1.6.3.2.50.0.0 | Serviços de Assistência à Saúde Suplementar dos Militares |
+| ... | ... |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação, aplicando-se os efeitos a partir do exercício de 2025, inclusive no que se refere à elaboração do respectivo Projeto de Lei Orçamentária.
 

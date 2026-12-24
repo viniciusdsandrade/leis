@@ -21,7 +21,10 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso das suas atribuições, observad
 
 **Art. 1º** Fica outorgada autorização ao RÁDIO E TELEVISÃO GRANDE RIO FM STEREO LTDA., pessoa jurídica inscrita no CNPJ sob o nº 11.996.667/0001-02, para executar, por prazo indeterminado, o serviço de retransmissão de televisão, ancilar ao serviço de radiodifusão de sons e imagens, em caráter primário e com tecnologia digital, utilizando a capacidade ociosa no Programa Digitaliza Brasil, nas localidades indicadas na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CANAL DIGITAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>BODOCÓ</p></td>      <td rowspan="1" colspan="1"><p>32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>SALGUEIRO</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | CANAL DIGITAL |
+| --- | --- | --- |
+| PE | BODOCÓ | 32 |
+| PE | SALGUEIRO | 41 |
 
 **Art. 2º** A autorização ora outorgada tem caráter precário e tem por objetivo a retransmissão dos sinais provenientes da RÁDIO E TELEVISÃO GRANDE RIO FM STEREO LTDA., pessoa jurídica concessionária do serviço de radiodifusão de sons e imagens, inscrita no CNPJ sob o nº 11.996.667/0001-02, cuja outorga foi deferida por meio do Decreto nº 96.589, de 25 de agosto de 1988, publicado no Diário Oficial da União de 26 de agosto de 1988, para execução do serviço no município de Petrolina, estado de Pernambuco.
 

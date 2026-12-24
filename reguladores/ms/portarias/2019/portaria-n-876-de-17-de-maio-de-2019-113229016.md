@@ -45,4 +45,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Código de Incentivo</p></td><td><p>SIPAR</p></td><td><p>Valor anual de recurso repassado</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>TO</p></td><td><p>Araguaína</p></td><td><p>170210</p><p></p></td><td><p>6886345</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.034019/2016-56</p></td><td><p>R$ 1.950.000,00</p></td><td><p>Municipal</p></td><td><p>47533</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Código de Incentivo | SIPAR | Valor anual de recurso repassado | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TO | Araguaína | 170210 | 6886345 | Opção V | 82.02 | 25000.034019/2016-56 | R$ 1.950.000,00 | Municipal | 47533 |

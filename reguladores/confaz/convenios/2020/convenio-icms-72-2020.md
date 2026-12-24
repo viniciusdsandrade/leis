@@ -31,7 +31,16 @@ I – os itens 49.0 a 49.7 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>49.0</p> </td> <td> <p>17.049.00</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo</p> </td> </tr><tr><td> <p>49.1</p> </td> <td> <p>17.049.01</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo</p> </td> </tr><tr><td> <p>49.2</p> </td> <td> <p>17.049.02</p> </td> <td> <p>1902.11.00</p> </td> <td> <p>Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos</p> </td> </tr><tr><td> <p>49.3</p> </td> <td> <p>17.049.03</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo</p> </td> </tr><tr><td> <p>49.4</p> </td> <td> <p>17.049.04</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo</p> </td> </tr><tr><td> <p>49.5</p> </td> <td> <p>17.049.05</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos</p> </td> </tr><tr><td> <p>49.6</p> </td> <td> <p>17.049.06</p> </td> <td> <p>1902.11.00</p> </td> <td> <p>Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo</p> </td> </tr><tr><td> <p>49.7</p> </td> <td> <p>17.049.07</p> </td> <td> <p>1902.11.00</p> </td> <td> <p>Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 49.0 | 17.049.00 | 1902.1 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo |
+| 49.1 | 17.049.01 | 1902.1 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo |
+| 49.2 | 17.049.02 | 1902.11.00 | Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos |
+| 49.3 | 17.049.03 | 1902.19.00 | Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo |
+| 49.4 | 17.049.04 | 1902.19.00 | Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo |
+| 49.5 | 17.049.05 | 1902.19.00 | Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| 49.6 | 17.049.06 | 1902.11.00 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo |
+| 49.7 | 17.049.07 | 1902.11.00 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo |
 
 ”;
 
@@ -39,7 +48,16 @@ II – os itens 4 a 11 em “MASSAS ALIMENTÍCIAS CONSTANTES DO ANEXO XVII” do
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>17.049.00</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>17.049.01</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>17.049.02</p> </td> <td> <p>1902.11.00</p> </td> <td> <p>Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>17.049.03</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>17.049.04</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>17.049.05</p> </td> <td> <p>1902.19.00</p> </td> <td> <p>Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>17.049.06</p> </td> <td> <p>1902.11.00</p> </td> <td> <p>Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>17.049.07</p> </td> <td> <p>1902.11.00</p> </td> <td> <p>Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 4 | 17.049.00 | 1902.1 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo |
+| 5 | 17.049.01 | 1902.1 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, não derivadas do trigo |
+| 6 | 17.049.02 | 1902.11.00 | Massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos |
+| 7 | 17.049.03 | 1902.19.00 | Outras massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas de farinha de trigo |
+| 8 | 17.049.04 | 1902.19.00 | Outras massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos, derivadas do trigo |
+| 9 | 17.049.05 | 1902.19.00 | Outras massas alimentícias do tipo grano duro, não cozidas, nem recheadas, nem preparadas de outro modo, que não contenham ovos |
+| 10 | 17.049.06 | 1902.11.00 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas de farinha de trigo |
+| 11 | 17.049.07 | 1902.11.00 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo, que contenham ovos, derivadas do trigo |
 
 ”.
 

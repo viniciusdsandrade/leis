@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4897/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4897/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4897"
-sha256_texto: "ce09ae22013adf704e2144b65287e7811b50ebbb3cabd66d70a58894df1f227e"
+sha256_texto: "9cef4b7298e7f1c15ba44df93eb6f070fc2843038ccf195c3a01e6de9d3887d0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Corat nº 52, de 28 de julho de 2005
@@ -27,10 +27,12 @@ Onde se lê:
 
 15 Decred - Declaração de Operações com Cartões de Crédito Janeiro a Junho/2004
 
-<table>    <tbody><tr>     <td>     <p>15 </p>     </td>          <td>     <p>Decred -     Declaração de Operações com Cartões de Crédito </p>       </td>          <td>     <p>Janeiro     a Junho/2004 </p>     </td>         </tr>   </tbody></table>
+| 15 | Decred - Declaração de Operações com Cartões de Crédito | Janeiro a Junho/2004 |
+| --- | --- | --- |
 
 Leia-se:
 
 31 Decred - Declaração de Operações com Cartões de Crédito Janeiro a Junho/2005
 
-<table>    <tbody><tr>     <td>     <p>31 </p>     </td>          <td>     <p>Decred -     Declaração de Operações com Cartões de Crédito </p>       </td>          <td>     <p>Janeiro     a Junho/2005 </p>     </td>         </tr>   </tbody></table>
+| 31 | Decred - Declaração de Operações com Cartões de Crédito | Janeiro a Junho/2005 |
+| --- | --- | --- |

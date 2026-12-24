@@ -31,7 +31,12 @@ C O N V Ê N I O
 
 “ANEXO ÚNICO
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      NCM/SH     </p>    </td>    <td>     <p>      Medicamentos e Reagentes Químicos     </p>    </td>   </tr><tr><td>     <p>      87     </p>    </td>    <td>     <p>      3004.90.99     </p>    </td>    <td>     <p>      Celecoxibe     </p>    </td>   </tr><tr><td>     <p>      88     </p>    </td>    <td>     <p>      3004.90.99     </p>    </td>    <td>     <p>      CP-690,550     </p>    </td>   </tr><tr><td>     <p>      89     </p>    </td>    <td>     <p>      3004.90.78     </p>    </td>    <td>     <p>      Emtricitabina     </p>    </td>   </tr><tr><td>     <p>      90     </p>    </td>    <td>     <p>      3004.90.49     </p>    </td>    <td>     <p>      Raltegravir     </p>    </td>   </tr></table>
+| Item | NCM/SH | Medicamentos e Reagentes Químicos |
+| --- | --- | --- |
+| 87 | 3004.90.99 | Celecoxibe |
+| 88 | 3004.90.99 | CP-690,550 |
+| 89 | 3004.90.78 | Emtricitabina |
+| 90 | 3004.90.49 | Raltegravir |
 
 ”.
 

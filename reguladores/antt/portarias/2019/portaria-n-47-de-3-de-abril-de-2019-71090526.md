@@ -31,10 +31,66 @@ ANEXO A
 
 RELAÇÃO DE BENS MÓVEIS DESINCORPORADOS DO CONTRATO DE ARRENDAMENTO Nº 048/96.
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Modelo</p></td><td><p>NBP</p></td><td><p>Item</p></td><td><p>Modelo</p></td><td><p>NBP</p></td></tr><tr><td><p>1</p></td><td><p>ALCO MX-620</p></td><td><p>906101</p></td><td><p>26</p></td><td><p>ALCO MX-620</p></td><td><p>906153</p></td></tr><tr><td><p>2</p></td><td><p>ALCO MX-620</p></td><td><p>906102</p></td><td><p>27</p></td><td><p>ALCO MX-620</p></td><td><p>906154</p></td></tr><tr><td><p>3</p></td><td><p>ALCO MX-620</p></td><td><p>906103</p></td><td><p>28</p></td><td><p>ALCO MX-620</p></td><td><p>906156</p></td></tr><tr><td><p>4</p></td><td><p>ALCO MX-620</p></td><td><p>906108</p></td><td><p>29</p></td><td><p>ALCO MX-620</p></td><td><p>906157</p></td></tr><tr><td><p>5</p></td><td><p>ALCO MX-620</p></td><td><p>906110</p></td><td><p>30</p></td><td><p>ALCO MX-620</p></td><td><p>906159</p></td></tr><tr><td><p>6</p></td><td><p>ALCO MX-620</p></td><td><p>906111</p></td><td><p>31</p></td><td><p>ALCO MX-620</p></td><td><p>906168</p></td></tr><tr><td><p>7</p></td><td><p>ALCO MX-620</p></td><td><p>906113</p></td><td><p>32</p></td><td><p>ALCO MX-620</p></td><td><p>906169</p></td></tr><tr><td><p>8</p></td><td><p>ALCO MX-620</p></td><td><p>906114</p></td><td><p>33</p></td><td><p>ALCO MX-620</p></td><td><p>906171</p></td></tr><tr><td><p>9</p></td><td><p>ALCO MX-620</p></td><td><p>906123</p></td><td><p>34</p></td><td><p>ALCO MX-620</p></td><td><p>906172</p></td></tr><tr><td><p>10</p></td><td><p>ALCO MX-620</p></td><td><p>906124</p></td><td><p>35</p></td><td><p>ALCO MX-620</p></td><td><p>906112</p></td></tr><tr><td><p>11</p></td><td><p>ALCO MX-620</p></td><td><p>906125</p></td><td><p>36</p></td><td><p>ALCO MX-620</p></td><td><p>906118</p></td></tr><tr><td><p>12</p></td><td><p>ALCO MX-620</p></td><td><p>906127</p></td><td><p>37</p></td><td><p>ALCO MX-620</p></td><td><p>906140</p></td></tr><tr><td><p>13</p></td><td><p>ALCO MX-620</p></td><td><p>906130</p></td><td><p>38</p></td><td><p>ALCO MX-620</p></td><td><p>906161</p></td></tr><tr><td><p>14</p></td><td><p>ALCO MX-620</p></td><td><p>906131</p></td><td><p>39</p></td><td><p>ALCO MX-620</p></td><td><p>906126</p></td></tr><tr><td><p>15</p></td><td><p>ALCO MX-620</p></td><td><p>906132</p></td><td><p>40</p></td><td><p>ALCO MX-620</p></td><td><p>906145</p></td></tr><tr><td><p>16</p></td><td><p>ALCO MX-620</p></td><td><p>906133</p></td><td><p>41</p></td><td><p>ALCO MX-620</p></td><td><p>906147</p></td></tr><tr><td><p>17</p></td><td><p>ALCO MX-620</p></td><td><p>906136</p></td><td><p>42</p></td><td><p>ALCO MX-620</p></td><td><p>906165</p></td></tr><tr><td><p>18</p></td><td><p>ALCO MX-620</p></td><td><p>906137</p></td><td><p>43</p></td><td><p>ALCO MX-620</p></td><td><p>906166</p></td></tr><tr><td><p>19</p></td><td><p>ALCO MX-620</p></td><td><p>906138</p></td><td><p>44</p></td><td><p>GE U20</p></td><td><p>902547</p></td></tr><tr><td><p>20</p></td><td><p>ALCO MX-620</p></td><td><p>906143</p></td><td><p>45</p></td><td><p>GE U20</p></td><td><p>9703827</p></td></tr><tr><td><p>21</p></td><td><p>ALCO MX-620</p></td><td><p>906144</p></td><td><p>46</p></td><td><p>GE U20</p></td><td><p>9703853</p></td></tr><tr><td><p>22</p></td><td><p>ALCO MX-620</p></td><td><p>906146</p></td><td><p>47</p></td><td><p>GE U20</p></td><td><p>9703854</p></td></tr><tr><td><p>23</p></td><td><p>ALCO MX-620</p></td><td><p>906150</p></td><td><p>48</p></td><td><p>GE U20</p></td><td><p>9703893</p></td></tr><tr><td><p>24</p></td><td><p>ALCO MX-620</p></td><td><p>906151</p></td><td><p>49</p></td><td><p>GE U20</p></td><td><p>9703903</p></td></tr><tr><td><p>25</p></td><td><p>ALCO MX-620</p></td><td><p>906152</p></td><td><p>50</p></td><td><p>GE U20</p></td><td><p>9703904</p></td></tr></table>
+| Item | Modelo | NBP | Item | Modelo | NBP |
+| --- | --- | --- | --- | --- | --- |
+| 1 | ALCO MX-620 | 906101 | 26 | ALCO MX-620 | 906153 |
+| 2 | ALCO MX-620 | 906102 | 27 | ALCO MX-620 | 906154 |
+| 3 | ALCO MX-620 | 906103 | 28 | ALCO MX-620 | 906156 |
+| 4 | ALCO MX-620 | 906108 | 29 | ALCO MX-620 | 906157 |
+| 5 | ALCO MX-620 | 906110 | 30 | ALCO MX-620 | 906159 |
+| 6 | ALCO MX-620 | 906111 | 31 | ALCO MX-620 | 906168 |
+| 7 | ALCO MX-620 | 906113 | 32 | ALCO MX-620 | 906169 |
+| 8 | ALCO MX-620 | 906114 | 33 | ALCO MX-620 | 906171 |
+| 9 | ALCO MX-620 | 906123 | 34 | ALCO MX-620 | 906172 |
+| 10 | ALCO MX-620 | 906124 | 35 | ALCO MX-620 | 906112 |
+| 11 | ALCO MX-620 | 906125 | 36 | ALCO MX-620 | 906118 |
+| 12 | ALCO MX-620 | 906127 | 37 | ALCO MX-620 | 906140 |
+| 13 | ALCO MX-620 | 906130 | 38 | ALCO MX-620 | 906161 |
+| 14 | ALCO MX-620 | 906131 | 39 | ALCO MX-620 | 906126 |
+| 15 | ALCO MX-620 | 906132 | 40 | ALCO MX-620 | 906145 |
+| 16 | ALCO MX-620 | 906133 | 41 | ALCO MX-620 | 906147 |
+| 17 | ALCO MX-620 | 906136 | 42 | ALCO MX-620 | 906165 |
+| 18 | ALCO MX-620 | 906137 | 43 | ALCO MX-620 | 906166 |
+| 19 | ALCO MX-620 | 906138 | 44 | GE U20 | 902547 |
+| 20 | ALCO MX-620 | 906143 | 45 | GE U20 | 9703827 |
+| 21 | ALCO MX-620 | 906144 | 46 | GE U20 | 9703853 |
+| 22 | ALCO MX-620 | 906146 | 47 | GE U20 | 9703854 |
+| 23 | ALCO MX-620 | 906150 | 48 | GE U20 | 9703893 |
+| 24 | ALCO MX-620 | 906151 | 49 | GE U20 | 9703903 |
+| 25 | ALCO MX-620 | 906152 | 50 | GE U20 | 9703904 |
 
 ANEXO B
 
 RELAÇÃO DE BENS MÓVEIS INCORPORADOS DO CONTRATO DE ARRENDAMENTO Nº 048/96.
 
-<table><tr></tr><tr><td><p>Item</p></td><td><p>Modelo</p></td><td><p>NBP</p></td></tr><tr><td><p>1</p></td><td><p>GM SD40</p></td><td><p>906500-8</p></td></tr><tr><td><p>2</p></td><td><p>GM SD40</p></td><td><p>906501-6</p></td></tr><tr><td><p>3</p></td><td><p>GM SD40</p></td><td><p>906502-4</p></td></tr><tr><td><p>4</p></td><td><p>GM SD40</p></td><td><p>906503-2</p></td></tr><tr><td><p>5</p></td><td><p>GM SD40</p></td><td><p>906504-1</p></td></tr><tr><td><p>6</p></td><td><p>GM SD40</p></td><td><p>906505-9</p></td></tr><tr><td><p>7</p></td><td><p>GM SD40</p></td><td><p>906506-7</p></td></tr><tr><td><p>8</p></td><td><p>GM SD40</p></td><td><p>906507-5</p></td></tr><tr><td><p>9</p></td><td><p>GM SD40</p></td><td><p>906508-3</p></td></tr><tr><td><p>10</p></td><td><p>GM SD40</p></td><td><p>906509-1</p></td></tr><tr><td><p>11</p></td><td><p>GM SD40</p></td><td><p>906510-5</p></td></tr><tr><td><p>12</p></td><td><p>GM SD40</p></td><td><p>906511-3</p></td></tr><tr><td><p>13</p></td><td><p>GM SD40</p></td><td><p>906512-1</p></td></tr><tr><td><p>14</p></td><td><p>GM SD40</p></td><td><p>906513-0</p></td></tr><tr><td><p>15</p></td><td><p>GE Dash 9-40</p></td><td><p>906020-1</p></td></tr><tr><td><p>16</p></td><td><p>GE Dash 9-40</p></td><td><p>906021-9</p></td></tr><tr><td><p>17</p></td><td><p>GE Dash 9-40</p></td><td><p>906022-7</p></td></tr><tr><td><p>18</p></td><td><p>GE Dash 9-40</p></td><td><p>906023-5</p></td></tr><tr><td><p>19</p></td><td><p>GE Dash 9-40</p></td><td><p>906024-3</p></td></tr><tr><td><p>20</p></td><td><p>GE Dash 9-40</p></td><td><p>906025-1</p></td></tr><tr><td><p>21</p></td><td><p>GE Dash 9-40</p></td><td><p>906026-0</p></td></tr><tr><td><p>22</p></td><td><p>GE Dash 9-40</p></td><td><p>906027-8</p></td></tr><tr><td><p>23</p></td><td><p>GE Dash 9-40</p></td><td><p>906028-6</p></td></tr><tr><td><p>24</p></td><td><p>GE Dash 9-40</p></td><td><p>906029-4</p></td></tr><tr><td><p>25</p></td><td><p>GE Dash 9-40</p></td><td><p>906030-8</p></td></tr><tr><td><p>26</p></td><td><p>GE Dash 9-40</p></td><td><p>906031-6</p></td></tr><tr><td><p>27</p></td><td><p>GE Dash 9-40</p></td><td><p>906032-4</p></td></tr><tr><td><p>28</p></td><td><p>GE Dash 9-40</p></td><td><p>906033-2</p></td></tr><tr><td><p>29</p></td><td><p>GE Dash 9-40</p></td><td><p>906034-1</p></td></tr></table>
+| Item | Modelo | NBP |
+| --- | --- | --- |
+| 1 | GM SD40 | 906500-8 |
+| 2 | GM SD40 | 906501-6 |
+| 3 | GM SD40 | 906502-4 |
+| 4 | GM SD40 | 906503-2 |
+| 5 | GM SD40 | 906504-1 |
+| 6 | GM SD40 | 906505-9 |
+| 7 | GM SD40 | 906506-7 |
+| 8 | GM SD40 | 906507-5 |
+| 9 | GM SD40 | 906508-3 |
+| 10 | GM SD40 | 906509-1 |
+| 11 | GM SD40 | 906510-5 |
+| 12 | GM SD40 | 906511-3 |
+| 13 | GM SD40 | 906512-1 |
+| 14 | GM SD40 | 906513-0 |
+| 15 | GE Dash 9-40 | 906020-1 |
+| 16 | GE Dash 9-40 | 906021-9 |
+| 17 | GE Dash 9-40 | 906022-7 |
+| 18 | GE Dash 9-40 | 906023-5 |
+| 19 | GE Dash 9-40 | 906024-3 |
+| 20 | GE Dash 9-40 | 906025-1 |
+| 21 | GE Dash 9-40 | 906026-0 |
+| 22 | GE Dash 9-40 | 906027-8 |
+| 23 | GE Dash 9-40 | 906028-6 |
+| 24 | GE Dash 9-40 | 906029-4 |
+| 25 | GE Dash 9-40 | 906030-8 |
+| 26 | GE Dash 9-40 | 906031-6 |
+| 27 | GE Dash 9-40 | 906032-4 |
+| 28 | GE Dash 9-40 | 906033-2 |
+| 29 | GE Dash 9-40 | 906034-1 |

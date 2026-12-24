@@ -73,7 +73,35 @@ Caráter/projeto produtivo: corresponde à entrega de insumos e material de infr
 
 Os valores unitários de referência para a implementação da tecnologia social especificada, com e sem fossa ecológica, são os dispostos na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Tratamento e Reuso de Água Cinza</p></td>      <td rowspan="1" colspan="1"><p>Sistema de Tratamento e Reuso de Água (com fossa ecológica)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AC</p></td>      <td rowspan="1" colspan="1"><p>14.194,03</p></td>      <td rowspan="1" colspan="1"><p>18.697,58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AL</p></td>      <td rowspan="1" colspan="1"><p>12.230,09</p></td>      <td rowspan="1" colspan="1"><p>15.398,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>13.880,92</p></td>      <td rowspan="1" colspan="1"><p>18.228,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AP</p></td>      <td rowspan="1" colspan="1"><p>13.678,55</p></td>      <td rowspan="1" colspan="1"><p>18.018,31</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>12.743,82</p></td>      <td rowspan="1" colspan="1"><p>16.099,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CE</p></td>      <td rowspan="1" colspan="1"><p>13.142,56</p></td>      <td rowspan="1" colspan="1"><p>16.628,64</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>14.074,68</p></td>      <td rowspan="1" colspan="1"><p>17.798,05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>12.935,39</p></td>      <td rowspan="1" colspan="1"><p>16.658,11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>13.412,38</p></td>      <td rowspan="1" colspan="1"><p>16.887,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MA</p></td>      <td rowspan="1" colspan="1"><p>13.030,80</p></td>      <td rowspan="1" colspan="1"><p>16.203,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>13.956,08</p></td>      <td rowspan="1" colspan="1"><p>17.511,87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MS</p></td>      <td rowspan="1" colspan="1"><p>13.212,24</p></td>      <td rowspan="1" colspan="1"><p>16.547,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>13.475,43</p></td>      <td rowspan="1" colspan="1"><p>17.206,21</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>13.609,84</p></td>      <td rowspan="1" colspan="1"><p>17.763,89</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PB</p></td>      <td rowspan="1" colspan="1"><p>12.605,80</p></td>      <td rowspan="1" colspan="1"><p>15.909,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PE</p></td>      <td rowspan="1" colspan="1"><p>13.199,46</p></td>      <td rowspan="1" colspan="1"><p>16.727,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>13.053,57</p></td>      <td rowspan="1" colspan="1"><p>17.113,82</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>13.411,97</p></td>      <td rowspan="1" colspan="1"><p>16.867,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RJ</p></td>      <td rowspan="1" colspan="1"><p>14.211,35</p></td>      <td rowspan="1" colspan="1"><p>17.670,13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RN</p></td>      <td rowspan="1" colspan="1"><p>12.959,14</p></td>      <td rowspan="1" colspan="1"><p>16.331,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RO</p></td>      <td rowspan="1" colspan="1"><p>14.734,96</p></td>      <td rowspan="1" colspan="1"><p>18.837,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RR</p></td>      <td rowspan="1" colspan="1"><p>13.919,32</p></td>      <td rowspan="1" colspan="1"><p>18.403,09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>13.210,24</p></td>      <td rowspan="1" colspan="1"><p>16.444,26</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SC</p></td>      <td rowspan="1" colspan="1"><p>14.942,85</p></td>      <td rowspan="1" colspan="1"><p>18.676,65</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SE</p></td>      <td rowspan="1" colspan="1"><p>13.136,72</p></td>      <td rowspan="1" colspan="1"><p>16.572,61</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>14.108,29</p></td>      <td rowspan="1" colspan="1"><p>17.404,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TO</p></td>      <td rowspan="1" colspan="1"><p>13.190,75</p></td>      <td rowspan="1" colspan="1"><p>16.945,78</p></td>     </tr>    </tbody>   </table>
+| UF | Sistema de Tratamento e Reuso de Água Cinza | Sistema de Tratamento e Reuso de Água (com fossa ecológica) |
+| --- | --- | --- |
+| AC | 14.194,03 | 18.697,58 |
+| AL | 12.230,09 | 15.398,63 |
+| AM | 13.880,92 | 18.228,55 |
+| AP | 13.678,55 | 18.018,31 |
+| BA | 12.743,82 | 16.099,43 |
+| CE | 13.142,56 | 16.628,64 |
+| DF | 14.074,68 | 17.798,05 |
+| ES | 12.935,39 | 16.658,11 |
+| GO | 13.412,38 | 16.887,53 |
+| MA | 13.030,80 | 16.203,83 |
+| MG | 13.956,08 | 17.511,87 |
+| MS | 13.212,24 | 16.547,60 |
+| MT | 13.475,43 | 17.206,21 |
+| PA | 13.609,84 | 17.763,89 |
+| PB | 12.605,80 | 15.909,55 |
+| PE | 13.199,46 | 16.727,68 |
+| PI | 13.053,57 | 17.113,82 |
+| PR | 13.411,97 | 16.867,14 |
+| RJ | 14.211,35 | 17.670,13 |
+| RN | 12.959,14 | 16.331,44 |
+| RO | 14.734,96 | 18.837,60 |
+| RR | 13.919,32 | 18.403,09 |
+| RS | 13.210,24 | 16.444,26 |
+| SC | 14.942,85 | 18.676,65 |
+| SE | 13.136,72 | 16.572,61 |
+| SP | 14.108,29 | 17.404,04 |
+| TO | 13.190,75 | 16.945,78 |
 
 Os valores unitários de referência incluem recursos para adimplemento do Imposto Sobre Serviços (ISS) e, com vistas à garantia da exequibilidade nos diferentes municípios, preveem a exação fiscal mais onerosa possível - alíquota máxima de 5% e base de cálculo aferida sem deduções, sendo que a definição dos valores unitários efetivos a serem estabelecidos nos editais de chamada pública e nos contratos celebrados junto às entidades executoras deve considerar a exação efetiva do ISS em cada municipalidade.
 

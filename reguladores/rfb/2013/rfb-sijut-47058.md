@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47058/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47058/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47058"
-sha256_texto: "3d3f3f5cdaa813a2878daf7900d0b5edb7b7a9583edcc16e57bba8afd66c12aa"
+sha256_texto: "621f54f2a8b1d5b2ef7a62b8fac3cf78b6825c6fba91b6fdec995b0fd04f97dc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 221, de 16 de outubro de 2013
@@ -29,6 +29,18 @@ PROCESSO: 16062.000023/2008-95
 
 CONTRIBUINTE: ADILSON ADRIANO SALES DE SOUZA AMADEU
 
-<table>   <tr>    <td>    <p>CPF: 172.984.478-23 </p>    </td>   </tr>   <tr>    <td>    <p>CPF: 058.198.347-55 </p>    </td>   </tr>   <tr>    <td>    <p>CPF: 075.392.384-02 </p>    </td>   </tr>   <tr>    <td>    <p>CPF: 397.387.738-65 </p>    </td>   </tr>   <tr>    <td>    <p>CPF: 099.979.294-62 </p>    </td>   </tr>   <tr>    <td>    <p>CPF: 011.699.609-95 </p>    </td>   </tr>   <tr>    <td>    <p>CPF: 095.241.319-19 </p>    </td>   </tr>  </table>
+CPF: 172.984.478-23
+
+CPF: 058.198.347-55
+
+CPF: 075.392.384-02
+
+CPF: 397.387.738-65
+
+CPF: 099.979.294-62
+
+CPF: 011.699.609-95
+
+CPF: 095.241.319-19
 
 PAULO DE OLIVEIRA ABRAHÃO

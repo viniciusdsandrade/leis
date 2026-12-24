@@ -41,11 +41,37 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 12 PR 08</p><p>II - responsável técnico: Carmem Maria Sales Bonfim, hematologista e hemoterapeuta, CRM 11616;</p><p>III - membro: Lisandro Lima Ribeiro, Pediatria Cancerologia</p></td></tr><tr><td><p>Pediátrica, CRM18767;</p><p>IV - membro: Samanta Nichele, Pediatria Cancerologia Pediátrica,CRM 21917;</p><p>V - membro: Adriana Mello Rodrigues, hematologista e hemoterapeuta, CRM 32718;</p></td></tr><tr><td><p>VI - membro: Joanna Paula Trennepohl, hematologista e hemoterapeuta, CRM 28429:</p><p>VII - membro: Gisele Loth, hematologista e hemoterapeuta, CRM 21578.</p></td></tr></table>
+I - Nº do SNT: 1 21 12 PR 08
+
+II - responsável técnico: Carmem Maria Sales Bonfim, hematologista e hemoterapeuta, CRM 11616;
+
+III - membro: Lisandro Lima Ribeiro, Pediatria Cancerologia
+
+Pediátrica, CRM18767;
+
+IV - membro: Samanta Nichele, Pediatria Cancerologia Pediátrica,CRM 21917;
+
+V - membro: Adriana Mello Rodrigues, hematologista e hemoterapeuta, CRM 32718;
+
+VI - membro: Joanna Paula Trennepohl, hematologista e hemoterapeuta, CRM 28429:
+
+VII - membro: Gisele Loth, hematologista e hemoterapeuta, CRM 21578.
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 12 PR 09</p><p>II - responsável técnico: Veneuza Araújo Moreira Funke, hematologista e hemoterapeuta, CRM 15219;</p><p>III - membro: Caroline Bonamin dos Santos Sola, hematologista e</p></td></tr><tr><td><p>hemoterapeuta, CRM 19943;</p><p>IV - membro: Daniela Carinhanha Setubal, hematologista e hemoterapeuta,CRM 18419;</p><p>V - membro: Marco Antônio Bitencourt, hematologista e hemoterapeuta, CRM 10436;</p></td></tr><tr><td><p>VI - membro: Samir Kanaan Nabhan, hematologista e hemoterapeuta, CRM 20084.</p></td></tr></table>
+I - Nº do SNT: 1 21 12 PR 09
+
+II - responsável técnico: Veneuza Araújo Moreira Funke, hematologista e hemoterapeuta, CRM 15219;
+
+III - membro: Caroline Bonamin dos Santos Sola, hematologista e
+
+hemoterapeuta, CRM 19943;
+
+IV - membro: Daniela Carinhanha Setubal, hematologista e hemoterapeuta,CRM 18419;
+
+V - membro: Marco Antônio Bitencourt, hematologista e hemoterapeuta, CRM 10436;
+
+VI - membro: Samir Kanaan Nabhan, hematologista e hemoterapeuta, CRM 20084.
 
 **Art. 2º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

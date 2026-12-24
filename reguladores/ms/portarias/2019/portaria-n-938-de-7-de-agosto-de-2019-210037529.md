@@ -27,7 +27,9 @@ Considerando a avaliação técnica do Departamento de Atenção Especializada e
 
 **Art.1º** Ficam incluídos os códigos no atributo CID no procedimento a seguir:
 
-<table><tr></tr><tr><td><p>PROCEDIMENTO - CÓDIGO E NOME</p></td><td><p>ALTERAÇÃO</p></td></tr><tr><td><p>03.04.08.002-0 Internação para quimioterapia de administração contínua</p></td><td><p>Inclui códigos da CID:</p><p>C25.0, C25.1, C25.2, C25.3, C25.4, C25.7, C25.8, C25.9.</p></td></tr></table>
+| PROCEDIMENTO - CÓDIGO E NOME | ALTERAÇÃO |
+| --- | --- |
+| 03.04.08.002-0 Internação para quimioterapia de administração contínua | Inclui códigos da CID:<br>C25.0, C25.1, C25.2, C25.3, C25.4, C25.7, C25.8, C25.9. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação com efeitos operacionais no Sistema de Informação Hospitalar do SUS - SIH/SUS, a partir da competência seguinte à data de sua publicação.
 

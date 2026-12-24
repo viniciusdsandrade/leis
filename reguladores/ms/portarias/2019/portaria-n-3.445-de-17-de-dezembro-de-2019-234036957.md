@@ -49,4 +49,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>Nº DE LEITOS RECLASSIFICADOS DE TIPO I PARA TIPO II</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>355030</p></td><td><p>SÃO PAULO</p></td><td><p>INST. DO CANCER ARNALDO VIEIRA DE CARVALHO</p></td><td><p>2080125</p></td><td><p>MUNICIPAL</p></td><td><p>93.234</p></td><td><p>UTI ADULTO TIPO II</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>3</p></td><td><p>0</p></td><td><p>3</p></td><td><p>419.358,72</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17.359</p></td><td></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>0</p></td><td><p>5</p></td><td><p>5</p></td><td><p>495.991,20</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3</p></td><td><p>5</p></td><td><p>8</p></td><td><p>915.349,92</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | Nº DE LEITOS RECLASSIFICADOS DE TIPO I PARA TIPO II | TOTAL DE Nº LEITOS | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 355030 | SÃO PAULO | INST. DO CANCER ARNALDO VIEIRA DE CARVALHO | 2080125 | MUNICIPAL | 93.234 | UTI ADULTO TIPO II | 26.01 - UTI II ADULTO | 3 | 0 | 3 | 419.358,72 |
+|  |  |  |  |  |  | 17.359 |  | 26.01 - UTI II ADULTO | 0 | 5 | 5 | 495.991,20 |
+| TOTAL | 3 | 5 | 8 | 915.349,92 |  |  |  |  |  |  |  |  |

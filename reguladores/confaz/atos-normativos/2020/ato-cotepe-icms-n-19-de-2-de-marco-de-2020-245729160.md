@@ -29,7 +29,13 @@ CONSIDERANDO que as empresas abaixo relacionadas receberam manifestação favor�
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>17</p></td><td><p>EMPRESA: NSE Brasil - Aeroespacial - Ltda.</p><p>CNPJ: 13.357.592/0001-45 IE: 392.118.761.113</p><p>END: Rodovia Geraldo Scavone, 2080, Galpão 11, Jardim Califórnia</p><p>Jacareí - SP, CEP: 12.305-490</p></td></tr><tr><td><p>18</p></td><td><p>EMPRESA: SAFRAN Eletrônica &amp; Defesa Brasil Ltda</p><p>CNPJ: 53.977.542/0001-85 IE: 645.621.756.117</p><p>END: Avenida Shishima Hifumi, 2911, Andar 4, Sala 405, Pq Tec UNIVAP, Urbanova.</p><p>São José dos Campos - SP, CEP: 12.244-000</p></td></tr><tr><td><p>19</p></td><td><p>EMPRESA: EMBRAER S. A.</p><p>CNPJ: 07.689.002/0001-89 IE: 645.999.990.110</p><p>END: Avenida Brigadeiro Faria Lima, 2170, Putim.</p><p>São José dos Campos - SP, CEP: 12.227-901</p></td></tr><tr><td><p>20</p></td><td><p>EMPRESA: EMBRAER S. A.</p><p>CNPJ: 07.689.002/0008-55 IE: 122.060.239.110</p><p>END: Rua Sérgio Fernandes Borges Soares, 1000, Distrito Industrial.</p><p>Campinas - SP, CEP: 13.054-709</p></td></tr><tr><td><p>21</p></td><td><p>EMPRESA: EMBRAER S. A.</p><p>CNPJ: 07.689.002/0017-46 IE: 795.991.567.111</p><p>END: Rua Estácio de Sá, 788, Jardim Santa Genebra.</p><p>Campinas - SP, CEP: 13.080-010</p></td></tr><tr><td><p>22</p></td><td><p>EMPRESA: EMBRAER S. A.</p><p>CNPJ: 07.689.002/0018-27 IE: 645.918.563.111</p><p>END: Avenida Shishima Hifumi, 2911, Urbanova.</p><p>São José dos Campos- SP, CEP: 12.244-000</p></td></tr></table>
+| 17 | EMPRESA: NSE Brasil - Aeroespacial - Ltda.<br>CNPJ: 13.357.592/0001-45 IE: 392.118.761.113<br>END: Rodovia Geraldo Scavone, 2080, Galpão 11, Jardim Califórnia<br>Jacareí - SP, CEP: 12.305-490 |
+| --- | --- |
+| 18 | EMPRESA: SAFRAN Eletrônica &amp; Defesa Brasil Ltda<br>CNPJ: 53.977.542/0001-85 IE: 645.621.756.117<br>END: Avenida Shishima Hifumi, 2911, Andar 4, Sala 405, Pq Tec UNIVAP, Urbanova.<br>São José dos Campos - SP, CEP: 12.244-000 |
+| 19 | EMPRESA: EMBRAER S. A.<br>CNPJ: 07.689.002/0001-89 IE: 645.999.990.110<br>END: Avenida Brigadeiro Faria Lima, 2170, Putim.<br>São José dos Campos - SP, CEP: 12.227-901 |
+| 20 | EMPRESA: EMBRAER S. A.<br>CNPJ: 07.689.002/0008-55 IE: 122.060.239.110<br>END: Rua Sérgio Fernandes Borges Soares, 1000, Distrito Industrial.<br>Campinas - SP, CEP: 13.054-709 |
+| 21 | EMPRESA: EMBRAER S. A.<br>CNPJ: 07.689.002/0017-46 IE: 795.991.567.111<br>END: Rua Estácio de Sá, 788, Jardim Santa Genebra.<br>Campinas - SP, CEP: 13.080-010 |
+| 22 | EMPRESA: EMBRAER S. A.<br>CNPJ: 07.689.002/0018-27 IE: 645.918.563.111<br>END: Avenida Shishima Hifumi, 2911, Urbanova.<br>São José dos Campos- SP, CEP: 12.244-000 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

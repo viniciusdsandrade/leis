@@ -175,7 +175,8 @@ RTt= resíduos da subvenção econômica acrescida dos custos da PIS/Cofins inci
 
 2.2 Apuração da parcela fixa a ser aplicada para ajuste do preço de comercialização (PC) e do Preço de Referência (PR)
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Zt = RPTt-2 + RCTt-2 =</p>  			<p>E(V)t</p> 			</td> 			<td> 			<p>RTt-2 =</p>  			<p>E(V)t</p> 			</td> 			<td> 			<p>Pt +Ct</p> 			</td> 		</tr> 	</tbody> </table>
+| Zt = RPTt-2 + RCTt-2 =<br>E(V)t | RTt-2 =<br>E(V)t | Pt +Ct |
+| --- | --- | --- |
 
 Zt= parcela fixa total a ser aplicada para fins de ajuste do preço de comercialização e do preço de referência no período t, em reais por litro;
 

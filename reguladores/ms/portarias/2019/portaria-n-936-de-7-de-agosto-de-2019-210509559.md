@@ -29,17 +29,69 @@ Considerando a avaliação das áreas técnicas do Departamento de Atenção Esp
 
 **Art. 1º** Ficam incluídos os procedimentos conforme se seguem na Tabela de Procedimentos do SUS:
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>03.04.04.021-5 - QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁDIO II (PRÉVIA)</p></td></tr><tr><td><p>Descrição</p></td><td><p>Quimioterapia prévia a cirurgia ou a radioterapia do carcinoma de mama em estádio II</p></td></tr><tr><td><p>Instrumento de registro</p></td><td><p>02-APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>06- Média e Alta Complexidade (MAC)</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>01</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>19 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor ambulatorial SA</p></td><td><p>R$ 1400,00</p></td></tr><tr><td><p>Valor ambulatorial total</p></td><td><p>R$ 1400,00</p></td></tr><tr><td><p>Valor hospitalar SP</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SH</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID principal</p></td><td><p>C50.0, C50.1, C50.2. C50.3, C50.4, C50.5, C50.6, C50.8, C50.9</p></td></tr><tr><td><p>CBO</p></td><td><p>2251-21 Médico oncologista clínico</p></td></tr><tr><td><p>Habilitação</p></td><td><p>17.06 - UNACON, 17.07- UNACON com serviço de radioterapia, 17.08 - UNACON com serviço de hematologia, 17.09- UNACON com serviço de oncologia pediátrica, 17.12 - CACON, 17.13´- CACON com serviço de oncologia pediátrica, 17.16 - Serviço de Oncologia Clínica de Complexo hospitalar</p></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>132-Serviço de Oncologia - 003- Oncologia Clínica</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares</p></td></tr><tr><td><p>Renases</p></td><td><p>122 Tratamento Oncológico: Quimioterapia Prévia Neoadjuvante ou Citorredutora em Adultos</p></td></tr></table>
+| Procedimento | 03.04.04.021-5 - QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁDIO II (PRÉVIA) |
+| --- | --- |
+| Descrição | Quimioterapia prévia a cirurgia ou a radioterapia do carcinoma de mama em estádio II |
+| Instrumento de registro | 02-APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 06- Média e Alta Complexidade (MAC) |
+| Quantidade máxima | 01 |
+| Sexo | Ambos |
+| Idade Mínima | 19 Anos |
+| Idade Máxima | 130 Anos |
+| Valor ambulatorial SA | R$ 1400,00 |
+| Valor ambulatorial total | R$ 1400,00 |
+| Valor hospitalar SP | R$ 0,00 |
+| Valor hospitalar SH | R$ 0,00 |
+| Valor hospitalar total | R$ 0,00 |
+| CID principal | C50.0, C50.1, C50.2. C50.3, C50.4, C50.5, C50.6, C50.8, C50.9 |
+| CBO | 2251-21 Médico oncologista clínico |
+| Habilitação | 17.06 - UNACON, 17.07- UNACON com serviço de radioterapia, 17.08 - UNACON com serviço de hematologia, 17.09- UNACON com serviço de oncologia pediátrica, 17.12 - CACON, 17.13´- CACON com serviço de oncologia pediátrica, 17.16 - Serviço de Oncologia Clínica de Complexo hospitalar |
+| Serviço/Classificação | 132-Serviço de Oncologia - 003- Oncologia Clínica |
+| Atributo Complementar | 009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares |
+| Renases | 122 Tratamento Oncológico: Quimioterapia Prévia Neoadjuvante ou Citorredutora em Adultos |
 
-<table><tr></tr><tr><td><p>Procedimento</p></td><td><p>03.04.04.022-3 - POLIQUIMIOTERAPIA DO CARCINOMA DE MAMA HER 2 POSITIVO EM ESTÁDIO II (PRÉVIA)</p></td></tr><tr><td><p>Descrição</p></td><td><p>Poliquimioterapia prévia a cirurgia do carcinoma de mama HER-2 positivo em estádio II clínico ou patológico com exame imuno-</p></td></tr><tr><td></td><td><p>histoquímico de 2 a ou 3 cruzes confirmado por exame molecular. Máximo de 06 meses. Excludente com o procedimento 03.04.04.021-5 - Quimioterapia do carcinoma de mama em estágio II (prévia)</p></td></tr><tr><td><p>Instrumento de registro</p></td><td><p>02-APAC (Proc.Principal)</p></td></tr><tr><td><p>Modalidade</p></td><td><p>01-Ambulatorial</p></td></tr><tr><td><p>Complexidade</p></td><td><p>AC- Alta Complexidade</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>06- Média e Alta Complexidade (MAC)</p></td></tr><tr><td><p>Quantidade máxima</p></td><td><p>01</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade Mínima</p></td><td><p>19 Anos</p></td></tr><tr><td><p>Idade Máxima</p></td><td><p>130 Anos</p></td></tr><tr><td><p>Valor ambulatorial SA</p></td><td><p>R$ 1400,00</p></td></tr><tr><td><p>Valor ambulatorial total</p></td><td><p>R$ 1400,00</p></td></tr><tr><td><p>Valor hospitalar SP</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar SH</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor hospitalar total</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CID principal</p></td><td><p>C50.0, C50.1, C50.2. C50.3, C50.4, C50.5, C50.6, C50.8</p></td></tr><tr><td><p>CBO</p></td><td><p>2251-21 Médico oncologista clínico</p></td></tr><tr><td><p>Habilitação</p></td><td><p>17.06 - UNACON, 17.07- UNACON com serviço de radioterapia, 17.08 - UNACON com serviço de hematologia, 17.09- UNACON com serviço de oncologia pediátrica, 17.12 - CACON, 17.13´- CACON com serviço de oncologia pediátrica, 17.16 - Serviço de Oncologia Clínica de Complexo hospitalar</p></td></tr><tr><td><p>Serviço/Classificação</p></td><td><p>132-Serviço de Oncologia - 003- Oncologia Clínica</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares</p></td></tr><tr><td><p>Renases</p></td><td><p>122 Tratamento Oncológico: Quimioterapia Prévia Neoadjuvante ou Citorredutora em Adultos</p></td></tr></table>
+| Procedimento | 03.04.04.022-3 - POLIQUIMIOTERAPIA DO CARCINOMA DE MAMA HER 2 POSITIVO EM ESTÁDIO II (PRÉVIA) |
+| --- | --- |
+| Descrição | Poliquimioterapia prévia a cirurgia do carcinoma de mama HER-2 positivo em estádio II clínico ou patológico com exame imuno- |
+|  | histoquímico de 2 a ou 3 cruzes confirmado por exame molecular. Máximo de 06 meses. Excludente com o procedimento 03.04.04.021-5 - Quimioterapia do carcinoma de mama em estágio II (prévia) |
+| Instrumento de registro | 02-APAC (Proc.Principal) |
+| Modalidade | 01-Ambulatorial |
+| Complexidade | AC- Alta Complexidade |
+| Tipo de Financiamento | 06- Média e Alta Complexidade (MAC) |
+| Quantidade máxima | 01 |
+| Sexo | Ambos |
+| Idade Mínima | 19 Anos |
+| Idade Máxima | 130 Anos |
+| Valor ambulatorial SA | R$ 1400,00 |
+| Valor ambulatorial total | R$ 1400,00 |
+| Valor hospitalar SP | R$ 0,00 |
+| Valor hospitalar SH | R$ 0,00 |
+| Valor hospitalar total | R$ 0,00 |
+| CID principal | C50.0, C50.1, C50.2. C50.3, C50.4, C50.5, C50.6, C50.8 |
+| CBO | 2251-21 Médico oncologista clínico |
+| Habilitação | 17.06 - UNACON, 17.07- UNACON com serviço de radioterapia, 17.08 - UNACON com serviço de hematologia, 17.09- UNACON com serviço de oncologia pediátrica, 17.12 - CACON, 17.13´- CACON com serviço de oncologia pediátrica, 17.16 - Serviço de Oncologia Clínica de Complexo hospitalar |
+| Serviço/Classificação | 132-Serviço de Oncologia - 003- Oncologia Clínica |
+| Atributo Complementar | 009- Exige CNS, 014- Admite APAC de Continuidade, 022- Exige registro na APAC de dados complementares |
+| Renases | 122 Tratamento Oncológico: Quimioterapia Prévia Neoadjuvante ou Citorredutora em Adultos |
 
 **Art. 2º** Fica alterado o nome do procedimento da tabela de procedimento SUS conforme se segue:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td></tr><tr><td><p>03.04.04.002-9</p></td><td><p>QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁDIO III (PRÉVIA)</p></td></tr></table>
+| Código | Nome |
+| --- | --- |
+| 03.04.04.002-9 | QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁDIO III (PRÉVIA) |
 
 **Art. 3º** Ficam alteradas as descrições conforme se seguem de procedimentos da tabela de procedimentos SUS:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td><td><p>Descrição</p></td></tr><tr><td><p>03.04.05.007-5</p></td><td><p>QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁGIO II</p></td><td><p>Quimioterapia adjuvante do carcinoma de mama em estádio II clínico/patológico, incompatível com a autorização anterior do</p></td></tr><tr><td></td><td></td><td><p>procedimento 03.04.04.021-5 - QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁGIO II (PRÉVIA)</p></td></tr><tr><td><p>03.04..05.027-0</p></td><td><p>POLIQUIMIOTERAPIA DO CARCINOMA DE MAMA HER-2 POSITIVO EM ESTÁDIO II (ADJUVANTE)</p></td><td><p>Poliquimioterapia adjuvante o pós -cirurgia do carcinoma de mama HER-2 positivo em estágio II clínico ou patológico com exame imuno-histoquímico de 2 ou 3 cruzes</p></td></tr><tr><td></td><td></td><td><p>confirmado por exame molecular máximo de 03 meses. Excludente com a autorização anterior (adjuvância em forma abreviada) ou posterior (adjuvância em forma</p></td></tr><tr><td></td><td></td><td><p>estendida) do procedimento 03.04.05.0007-5-QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁGIO II e excludente com os procedimentos 03.04.04.021-5 - QUIMIOTERAPIA DO</p></td></tr><tr><td></td><td></td><td><p>CARCINOMA DE MAMA EM ESTÁDIO II (PRÉVIA) e 03.04.04.022-3 - POLIQUIMIOTERAPIA DO CARCINOMA DE MAMA HER 2 POSITIVO EM ESTÁDIO II (PRÉVIA)</p></td></tr></table>
+| Código | Nome | Descrição |
+| --- | --- | --- |
+| 03.04.05.007-5 | QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁGIO II | Quimioterapia adjuvante do carcinoma de mama em estádio II clínico/patológico, incompatível com a autorização anterior do |
+|  |  | procedimento 03.04.04.021-5 - QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁGIO II (PRÉVIA) |
+| 03.04..05.027-0 | POLIQUIMIOTERAPIA DO CARCINOMA DE MAMA HER-2 POSITIVO EM ESTÁDIO II (ADJUVANTE) | Poliquimioterapia adjuvante o pós -cirurgia do carcinoma de mama HER-2 positivo em estágio II clínico ou patológico com exame imuno-histoquímico de 2 ou 3 cruzes |
+|  |  | confirmado por exame molecular máximo de 03 meses. Excludente com a autorização anterior (adjuvância em forma abreviada) ou posterior (adjuvância em forma |
+|  |  | estendida) do procedimento 03.04.05.0007-5-QUIMIOTERAPIA DO CARCINOMA DE MAMA EM ESTÁGIO II e excludente com os procedimentos 03.04.04.021-5 - QUIMIOTERAPIA DO |
+|  |  | CARCINOMA DE MAMA EM ESTÁDIO II (PRÉVIA) e 03.04.04.022-3 - POLIQUIMIOTERAPIA DO CARCINOMA DE MAMA HER 2 POSITIVO EM ESTÁDIO II (PRÉVIA) |
 
 **Art. 4º** Caberá à Coordenação Geral de Sistemas de Informação (CGSI/DRAC/SAES/MS) a adoção das providências necessárias no sentido de adequar o Sistema de Informação Ambulatorial- SIA /SUS com vistas a implantar as alterações definidas por esta Portaria.
 

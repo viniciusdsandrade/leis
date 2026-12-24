@@ -41,4 +41,31 @@ ANEXO ÚNICO
 
 Relação das Comissões de Alfandegamento SRRF06, por Unidade Local da RFB
 
-<table><tr></tr><tr><td><p>UNIDADE DA RFB</p></td><td><p>NOME DO SERVIDOR</p></td><td><p>CARGO</p></td><td><p>SIAPE</p></td><td></td></tr><tr><td><p>IRF / BELO HORIZONTE</p></td><td><p>1- Marco Antônio Dumont</p></td><td><p>AFRFB</p></td><td><p>2235669</p></td><td><p>Presidente</p></td></tr><tr><td></td><td><p>2 - Gladson Alves Magalhães</p></td><td><p>AFRFB</p></td><td><p>1793722</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>3 - Luciano Coimbra Teixeira</p></td><td><p>AFRFB</p></td><td><p>2180469</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>4 - Reinaldo Magela Reis</p></td><td><p>AFRFB</p></td><td><p>0133953</p></td><td><p>Suplente</p></td></tr><tr><td></td><td><p>5 - João Batista de Souza Trigueiro</p></td><td><p>AFRFB</p></td><td><p>0122962</p></td><td><p>Suplente</p></td></tr><tr><td></td><td><p>6 - José Maria de Faria</p></td><td><p>AFRFB</p></td><td><p>6130529</p></td><td><p>Suplente</p></td></tr><tr><td><p>DRF / JUIZ DE FORA</p></td><td><p>1 - Rogério Martinho Testa</p></td><td><p>AFRFB</p></td><td><p>0148292</p></td><td><p>Presidente</p></td></tr><tr><td></td><td><p>2 - Hélio Rodrigues de Oliveira</p></td><td><p>AFRFB</p></td><td><p>1143189</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>3 - Breno Andrade Soares Silva</p></td><td><p>AFRFB</p></td><td><p>1371384</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>4 - Sérgio Enrique Conde Martinez</p></td><td><p>ATRFB</p></td><td><p>1180445</p></td><td><p>Suplente</p></td></tr><tr><td><p>DRF / GOVERNADOR VALADARES</p></td><td><p>1 - Geovania Nascimento Cunha Fernandes</p></td><td><p>AFRFB</p></td><td><p>2236917</p></td><td><p>Presidente</p></td></tr><tr><td></td><td><p>2 - João Carlos Klein Júnior</p></td><td><p>AFRFB</p></td><td><p>1455169</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>3 - Rizério de Faria Pinto</p></td><td><p>AFRFB</p></td><td><p>0111120</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>4 - Marcos Eduardo da Silveira Nascimento</p></td><td><p>AFRFB</p></td><td><p>1539885</p></td><td><p>Suplente</p></td></tr><tr><td><p>DRF / UBERABA</p></td><td><p>1 - Antônio Jorge Hubaide Júnior</p></td><td><p>AFRFB</p></td><td><p>1453802</p></td><td><p>Presidente</p></td></tr><tr><td></td><td><p>2 - Edson Omar da Cruz</p></td><td><p>AFRFB</p></td><td><p>0111238</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>3 - Adilson Vasconcellos da Fonseca</p></td><td><p>ATRFB</p></td><td><p>0147717</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>4 - Sizenando Ferreira de Oliveira</p></td><td><p>AFRFB</p></td><td><p>1150099</p></td><td><p>Suplente</p></td></tr><tr><td><p>DRF / UBERLÂNDIA</p></td><td><p>1 - Cosme Balthazar de Sousa</p></td><td><p>AFRFB</p></td><td><p>0983976</p></td><td><p>Presidente</p></td></tr><tr><td></td><td><p>2 - Carla Sílvia Simplício de Oliveira</p></td><td><p>AFRFB</p></td><td><p>1034514</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>3 - Fábio Aluísio Ferreira Damazo</p></td><td><p>ATRFB</p></td><td><p>1179090</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>4 - Marta Barros Dias</p></td><td><p>AFRFB</p></td><td><p>6111346</p></td><td><p>Suplente</p></td></tr><tr><td><p>DRF / VARGINHA</p></td><td><p>1- Henrique Viegas Cunha</p></td><td><p>AFRFB</p></td><td><p>1368397</p></td><td><p>Presidente</p></td></tr><tr><td></td><td><p>2 - Simone Rosa de Souza</p></td><td><p>AFRFB</p></td><td><p>1537360</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>3 - Ary Gonçalves de Alcântara Junior</p></td><td><p>ATRFB</p></td><td><p>0147934</p></td><td><p>Membro</p></td></tr><tr><td></td><td><p>4 - Jefferson Martins de Figueiredo</p></td><td><p>ATRFB</p></td><td><p>0149911</p></td><td><p>Suplente</p></td></tr></table>
+| UNIDADE DA RFB | NOME DO SERVIDOR | CARGO | SIAPE |  |
+| --- | --- | --- | --- | --- |
+| IRF / BELO HORIZONTE | 1- Marco Antônio Dumont | AFRFB | 2235669 | Presidente |
+|  | 2 - Gladson Alves Magalhães | AFRFB | 1793722 | Membro |
+|  | 3 - Luciano Coimbra Teixeira | AFRFB | 2180469 | Membro |
+|  | 4 - Reinaldo Magela Reis | AFRFB | 0133953 | Suplente |
+|  | 5 - João Batista de Souza Trigueiro | AFRFB | 0122962 | Suplente |
+|  | 6 - José Maria de Faria | AFRFB | 6130529 | Suplente |
+| DRF / JUIZ DE FORA | 1 - Rogério Martinho Testa | AFRFB | 0148292 | Presidente |
+|  | 2 - Hélio Rodrigues de Oliveira | AFRFB | 1143189 | Membro |
+|  | 3 - Breno Andrade Soares Silva | AFRFB | 1371384 | Membro |
+|  | 4 - Sérgio Enrique Conde Martinez | ATRFB | 1180445 | Suplente |
+| DRF / GOVERNADOR VALADARES | 1 - Geovania Nascimento Cunha Fernandes | AFRFB | 2236917 | Presidente |
+|  | 2 - João Carlos Klein Júnior | AFRFB | 1455169 | Membro |
+|  | 3 - Rizério de Faria Pinto | AFRFB | 0111120 | Membro |
+|  | 4 - Marcos Eduardo da Silveira Nascimento | AFRFB | 1539885 | Suplente |
+| DRF / UBERABA | 1 - Antônio Jorge Hubaide Júnior | AFRFB | 1453802 | Presidente |
+|  | 2 - Edson Omar da Cruz | AFRFB | 0111238 | Membro |
+|  | 3 - Adilson Vasconcellos da Fonseca | ATRFB | 0147717 | Membro |
+|  | 4 - Sizenando Ferreira de Oliveira | AFRFB | 1150099 | Suplente |
+| DRF / UBERLÂNDIA | 1 - Cosme Balthazar de Sousa | AFRFB | 0983976 | Presidente |
+|  | 2 - Carla Sílvia Simplício de Oliveira | AFRFB | 1034514 | Membro |
+|  | 3 - Fábio Aluísio Ferreira Damazo | ATRFB | 1179090 | Membro |
+|  | 4 - Marta Barros Dias | AFRFB | 6111346 | Suplente |
+| DRF / VARGINHA | 1- Henrique Viegas Cunha | AFRFB | 1368397 | Presidente |
+|  | 2 - Simone Rosa de Souza | AFRFB | 1537360 | Membro |
+|  | 3 - Ary Gonçalves de Alcântara Junior | ATRFB | 0147934 | Membro |
+|  | 4 - Jefferson Martins de Figueiredo | ATRFB | 0149911 | Suplente |

@@ -49,4 +49,54 @@ LUIZ HENRIQUE MANDETTA
 
 UNIDADES DE SAÚDE DA FAMÍLIA COM ADESÃO AO PROGRAMA SAÚDE NA HORA HOMOLOGADAS
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Formato de Funcionamento</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>7847866</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>5882664</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>2016184</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>2011867</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>2013932</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>3027163</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>5613094</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>7740905</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>2013878</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>2012898</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>7594372</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>2015323</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>MANAUS</p></td><td><p>2016273</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>AP</p></td><td><p>160027</p></td><td><p>LARANJAL DO JARI</p></td><td><p>2020157</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AP</p></td><td><p>160027</p></td><td><p>LARANJAL DO JARI</p></td><td><p>4006496</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>AP</p></td><td><p>160027</p></td><td><p>LARANJAL DO JARI</p></td><td><p>2020203</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>MA</p></td><td><p>210330</p></td><td><p>CODÓ</p></td><td><p>2449722</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>MA</p></td><td><p>210330</p></td><td><p>CODÓ</p></td><td><p>5474892</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>MA</p></td><td><p>210330</p></td><td><p>CODÓ</p></td><td><p>5474914</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>MA</p></td><td><p>211150</p></td><td><p>SÃO MATEUS DO MARANHÃO</p></td><td><p>2458519</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>2588811</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>2443937</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>2407051</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>5346150</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>2444062</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PI</p></td><td><p>221100</p></td><td><p>TERESINA</p></td><td><p>2406063</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PR</p></td><td><p>410370</p></td><td><p>CAMBÉ</p></td><td><p>2730774</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>PR</p></td><td><p>410370</p></td><td><p>CAMBÉ</p></td><td><p>2730812</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PR</p></td><td><p>410690</p></td><td><p>CURITIBA</p></td><td><p>17310</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>PR</p></td><td><p>411915</p></td><td><p>PINHAIS</p></td><td><p>18228</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>PR</p></td><td><p>411915</p></td><td><p>PINHAIS</p></td><td><p>18341</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>RS</p></td><td><p>430676</p></td><td><p>ELDORADO DO SUL</p></td><td><p>2224887</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>RS</p></td><td><p>431490</p></td><td><p>PORTO ALEGRE</p></td><td><p>2237210</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td><p>5372526</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td><p>2663651</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td><p>2663856</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td><p>2663813</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td><p>2663783</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SC</p></td><td><p>421660</p></td><td><p>SÃO JOSÉ</p></td><td><p>2663759</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SE</p></td><td><p>280680</p></td><td><p>SÃO DOMINGOS</p></td><td><p>7503180</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SE</p></td><td><p>280710</p></td><td><p>SIMÃO DIAS</p></td><td><p>2422263</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SP</p></td><td><p>350950</p></td><td><p>CAMPINAS</p></td><td><p>2022842</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>SP</p></td><td><p>351640</p></td><td><p>FRANCO DA ROCHA</p></td><td><p>2706059</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SP</p></td><td><p>351640</p></td><td><p>FRANCO DA ROCHA</p></td><td><p>2706105</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SP</p></td><td><p>351640</p></td><td><p>FRANCO DA ROCHA</p></td><td><p>2706067</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>HORTOLÂNDIA</p></td><td><p>3444929</p></td><td><p>USF com 60 horas com saúde bucal</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>HORTOLÂNDIA</p></td><td><p>2040603</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>SP</p></td><td><p>351907</p></td><td><p>HORTOLÂNDIA</p></td><td><p>2030829</p></td><td><p>USF com 60 horas</p></td></tr><tr><td><p>TOTAL</p></td><td><p>16 MUNICÍPIOS</p></td><td><p>48</p></td><td><p>-</p></td></tr></table>
+| UF | IBGE | Município | CNES | Formato de Funcionamento |
+| --- | --- | --- | --- | --- |
+| AM | 130260 | MANAUS | 7847866 | USF com 60 horas com saúde bucal |
+| AM | 130260 | MANAUS | 5882664 | USF com 60 horas com saúde bucal |
+| AM | 130260 | MANAUS | 2016184 | USF com 60 horas |
+| AM | 130260 | MANAUS | 2011867 | USF com 60 horas |
+| AM | 130260 | MANAUS | 2013932 | USF com 60 horas |
+| AM | 130260 | MANAUS | 3027163 | USF com 60 horas com saúde bucal |
+| AM | 130260 | MANAUS | 5613094 | USF com 60 horas com saúde bucal |
+| AM | 130260 | MANAUS | 7740905 | USF com 60 horas |
+| AM | 130260 | MANAUS | 2013878 | USF com 60 horas |
+| AM | 130260 | MANAUS | 2012898 | USF com 60 horas com saúde bucal |
+| AM | 130260 | MANAUS | 7594372 | USF com 60 horas |
+| AM | 130260 | MANAUS | 2015323 | USF com 60 horas com saúde bucal |
+| AM | 130260 | MANAUS | 2016273 | USF com 60 horas |
+| AP | 160027 | LARANJAL DO JARI | 2020157 | USF com 60 horas com saúde bucal |
+| AP | 160027 | LARANJAL DO JARI | 4006496 | USF com 60 horas com saúde bucal |
+| AP | 160027 | LARANJAL DO JARI | 2020203 | USF com 60 horas com saúde bucal |
+| MA | 210330 | CODÓ | 2449722 | USF com 60 horas |
+| MA | 210330 | CODÓ | 5474892 | USF com 60 horas com saúde bucal |
+| MA | 210330 | CODÓ | 5474914 | USF com 60 horas |
+| MA | 211150 | SÃO MATEUS DO MARANHÃO | 2458519 | USF com 60 horas com saúde bucal |
+| PI | 221100 | TERESINA | 2588811 | USF com 60 horas com saúde bucal |
+| PI | 221100 | TERESINA | 2443937 | USF com 60 horas com saúde bucal |
+| PI | 221100 | TERESINA | 2407051 | USF com 60 horas com saúde bucal |
+| PI | 221100 | TERESINA | 5346150 | USF com 60 horas com saúde bucal |
+| PI | 221100 | TERESINA | 2444062 | USF com 60 horas com saúde bucal |
+| PI | 221100 | TERESINA | 2406063 | USF com 60 horas com saúde bucal |
+| PR | 410370 | CAMBÉ | 2730774 | USF com 60 horas |
+| PR | 410370 | CAMBÉ | 2730812 | USF com 60 horas com saúde bucal |
+| PR | 410690 | CURITIBA | 17310 | USF com 60 horas com saúde bucal |
+| PR | 411915 | PINHAIS | 18228 | USF com 60 horas |
+| PR | 411915 | PINHAIS | 18341 | USF com 60 horas |
+| RS | 430676 | ELDORADO DO SUL | 2224887 | USF com 60 horas |
+| RS | 431490 | PORTO ALEGRE | 2237210 | USF com 60 horas |
+| SC | 421660 | SÃO JOSÉ | 5372526 | USF com 60 horas |
+| SC | 421660 | SÃO JOSÉ | 2663651 | USF com 60 horas |
+| SC | 421660 | SÃO JOSÉ | 2663856 | USF com 60 horas |
+| SC | 421660 | SÃO JOSÉ | 2663813 | USF com 60 horas |
+| SC | 421660 | SÃO JOSÉ | 2663783 | USF com 60 horas |
+| SC | 421660 | SÃO JOSÉ | 2663759 | USF com 60 horas |
+| SE | 280680 | SÃO DOMINGOS | 7503180 | USF com 60 horas |
+| SE | 280710 | SIMÃO DIAS | 2422263 | USF com 60 horas |
+| SP | 350950 | CAMPINAS | 2022842 | USF com 60 horas com saúde bucal |
+| SP | 351640 | FRANCO DA ROCHA | 2706059 | USF com 60 horas |
+| SP | 351640 | FRANCO DA ROCHA | 2706105 | USF com 60 horas |
+| SP | 351640 | FRANCO DA ROCHA | 2706067 | USF com 60 horas |
+| SP | 351907 | HORTOLÂNDIA | 3444929 | USF com 60 horas com saúde bucal |
+| SP | 351907 | HORTOLÂNDIA | 2040603 | USF com 60 horas |
+| SP | 351907 | HORTOLÂNDIA | 2030829 | USF com 60 horas |
+| TOTAL | 16 MUNICÍPIOS | 48 | - |  |

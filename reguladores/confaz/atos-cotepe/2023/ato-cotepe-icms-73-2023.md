@@ -29,7 +29,11 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado de Fazenda do Rio 
 
 “
 
-<table><tbody><tr><td colspan="5"> <p><strong>Unidade Federada: RIO DE JANEIRO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>RJ</p> </td> <td> <p>48.516.886/0001-57</p> </td> <td> <p>12.854.919</p> </td> <td> <p>MERCURIO COMERCIALIZADORA DE GÁS LTDA</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="5"><strong>Unidade Federada: RIO DE JANEIRO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>22</td><td>RJ</td><td>48.516.886/0001-57</td><td>12.854.919</td><td>MERCURIO COMERCIALIZADORA DE GÁS LTDA</td></tr>
+</table>
 
 ”.
 

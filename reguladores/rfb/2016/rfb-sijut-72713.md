@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72713/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72713/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72713"
-sha256_texto: "98f883c21ff8ad881bcf629ba309b228a83864160d6af414cdef28eac9d62d3d"
+sha256_texto: "6f043b8e2b491897b737d28fae815083ded98afa232b416c485178d7bd314d76"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/STM nº 19, de 31 de março de 2016
@@ -25,7 +25,9 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM SANTA MARIARS, no uso da a
 
 **Art. 1°** - Declarar baixado de oficio o CNPJ abaixo relacionado no Cadastro da Receita Federal do Brasil, em virtude do mesmo estar com seu registro cancelado na Junta Comercial do Rio Grande do Sul -JUCERGS.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>Nome  			Empresarial</p>  		</td>  		<td>  			<p>NIRE</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>91.957.209/0001-01</p>  		</td>  		<td>  			<p>P  			R Bobadilla</p>  		</td>  		<td>  			<p>43101737641</p>  		</td>  		<td>  			<p>10070.000617/1215-11</p>  		</td>  	</tr>  </table>
+| CNPJ | Nome Empresarial | NIRE | Processo |
+| --- | --- | --- | --- |
+| 91.957.209/0001-01 | P R Bobadilla | 43101737641 | 10070.000617/1215-11 |
 
 **Art. 2°** - Os efeitos da baixa dar-se-á a contar de 11/12/2015, data de cancelamento da inscrição na Junta Comercial do Rio Grande do Sul - JUCERGS.
 

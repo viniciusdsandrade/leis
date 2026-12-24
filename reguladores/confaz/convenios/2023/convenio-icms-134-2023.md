@@ -31,7 +31,15 @@ CONVÊNIO
 
 “
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>NCM</p> </td> <td> <p>MERCADORIAS</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>2930.90.59</p> </td> <td> <p>Malathion</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>2933.99.69</p> </td> <td> <p>Carfentrazone</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>2933.39.19</p> </td> <td> <p>Fluazinam</p> </td> </tr><tr><td> <p>52</p> </td> <td> <p>2934.99.29</p> </td> <td> <p>Indoxacarb</p> </td> </tr><tr><td> <p>53</p> </td> <td> <p>2928.00.90</p> </td> <td> <p>Cresoxim Metilico</p> </td> </tr><tr><td> <p>54</p> </td> <td> <p>2934.99.39</p> </td> <td> <p>Fenoxaprop</p> </td> </tr><tr><td> <p>55</p> </td> <td> <p>2933.39.29</p> </td> <td> <p>TRICLOPIR BUTOTILICO</p> </td> </tr></tbody></table>
+| ITEM | NCM | MERCADORIAS |
+| --- | --- | --- |
+| 49 | 2930.90.59 | Malathion |
+| 50 | 2933.99.69 | Carfentrazone |
+| 51 | 2933.39.19 | Fluazinam |
+| 52 | 2934.99.29 | Indoxacarb |
+| 53 | 2928.00.90 | Cresoxim Metilico |
+| 54 | 2934.99.39 | Fenoxaprop |
+| 55 | 2933.39.29 | TRICLOPIR BUTOTILICO |
 
 ”.
 

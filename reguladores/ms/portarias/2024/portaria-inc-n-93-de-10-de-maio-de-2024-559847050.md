@@ -21,7 +21,10 @@ A Diretora do Instituto Nacional de Cardiologia do Ministério da Saúde, no uso
 
 **Art. 1º.** Tornar pública a listagem dos alunos concluintes dos cursos de pós-graduação para o prosseguimento das atividades de validação de registros acadêmicos e certificação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ALUNO</p></td>      <td rowspan="1" colspan="1"><p>COREN</p></td>      <td rowspan="1" colspan="1"><p>CURSO</p></td>      <td rowspan="1" colspan="1"><p>ANO DE CONCLUSÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BIANCA ESTEVES TAVARES</p></td>      <td rowspan="1" colspan="1"><p>509526 - E</p></td>      <td rowspan="1" colspan="1"><p>Pós-Graduação em Circulação Extracorpórea e Assistência Circulatória Mecânica</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA PAULA DE TORRES RAMOS</p></td>      <td rowspan="1" colspan="1"><p>227728 - E</p></td>      <td rowspan="1" colspan="1"><p>Pós-Graduação em Circulação Extracorpórea e Assistência Circulatória Mecânica</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>     </tr>    </tbody>   </table>
+| ALUNO | COREN | CURSO | ANO DE CONCLUSÃO |
+| --- | --- | --- | --- |
+| BIANCA ESTEVES TAVARES | 509526 - E | Pós-Graduação em Circulação Extracorpórea e Assistência Circulatória Mecânica | 2024 |
+| ANA PAULA DE TORRES RAMOS | 227728 - E | Pós-Graduação em Circulação Extracorpórea e Assistência Circulatória Mecânica | 2023 |
 
 **Art.2º.** Esta Portaria entra em vigor na data de publicação.
 

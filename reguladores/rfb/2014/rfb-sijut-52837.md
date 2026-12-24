@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52837/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52837/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52837"
-sha256_texto: "40c55e2306d1f321e957840ebb9dde6f047efb61be0abd157b37d1fce9b42c45"
+sha256_texto: "51d67ceee145f72ea9aecb81309f404c5e877dcedf39bf2f7ab32695861fefa0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 21, de 29 de maio de 2014
@@ -29,6 +29,10 @@ O Auditor Fiscal da Receita Federal do Brasil (AFRFB) Raimundo Brasileiro Filho,
 
 **Art. 3º** - Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 
-<table>  					<col>  					<col>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>CNPJ</p>  						</td>  						<td>  							<p>MARCA  							COMERCIAL</p>  						</td>  						<td>  							<p>CAPACIDADE  							(mililitros)</p>  						</td>  						<td>  							<p>CÓDIGO  							TIPI</p>  						</td>  						<td>  							<p>ENQUADRAMENTO  							(letra)</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>05.463.953/0001-00</p>  						</td>  						<td>  							<p>COQUETEL  							SÃO JORGE</p>  						</td>  						<td>  							<p>De  							671ml até 1000ml</p>  						</td>  						<td>  							<p>2206.00.90</p>  						</td>  						<td>  							<p>D</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>05.463.953/0001-00</p>  						</td>  						<td>  							<p>SELEÇÃO  							SÃO JORGE   							</p>  						</td>  						<td>  							<p>De  							671ml até 1000ml</p>  						</td>  						<td>  							<p>2204.21.00</p>  						</td>  						<td>  							<p>I</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>05.463.953/0001-00</p>  						</td>  						<td>  							<p>VODKA  							ILHOSK</p>  						</td>  						<td>  							<p>De  							671ml até 1000ml</p>  						</td>  						<td>  							<p>2208.60.00</p>  						</td>  						<td>  							<p>N</p>  						</td>  					</tr>  				</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.463.953/0001-00 | COQUETEL SÃO JORGE | De 671ml até 1000ml | 2206.00.90 | D |
+| 05.463.953/0001-00 | SELEÇÃO SÃO JORGE | De 671ml até 1000ml | 2204.21.00 | I |
+| 05.463.953/0001-00 | VODKA ILHOSK | De 671ml até 1000ml | 2208.60.00 | N |
 
 RAIMUNDO BRASILEIRO FILHO

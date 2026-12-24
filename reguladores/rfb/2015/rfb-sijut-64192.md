@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64192/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64192/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64192"
-sha256_texto: "40c2fb39cef9693f1e26536a06e127452b02f796057303d43cf08458f5138462"
+sha256_texto: "573364df7577ff8013bed6a004b2658214469a309a381e5465e027cb7541f2d0"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 15, de 14 de maio de 2015
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuiç�
 
 **Art. 1º** - Excluir do Regime Especial Unificado de Arrecadação de Tributos e Contribuições Devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), a pessoa jurídica a seguir identificada, por ficar constatada a ocorrência da situação para exclusão de ofício prevista no inciso XII do caput do artigo 17 da Lei Complementar nº 123/2006, uma vez que exercia atividade de cessão de mão-de-obra (serviços de Portaria-CBO 5174-10), como se pode ver nos autos do processo administrativo nº 15983.720054/2015-31:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME  			EMPRESARIAL:</p>  		</td>  		<td>  			<p>D.  			C. GLORIA &amp; RODRIGUES LTDA EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:</p>  		</td>  		<td>  			<p>10.284.671/0001-85</p>  		</td>  	</tr>  </table>
+| NOME EMPRESARIAL: | D. C. GLORIA &amp; RODRIGUES LTDA EPP |
+| --- | --- |
+| CNPJ: | 10.284.671/0001-85 |
 
 **Art. 2º** - Os efeitos da exclusão dar-se-ão a partir de dia 18/07/2008, conforme disposto no artigo 76, inciso III, alínea “a”, da Resolução nº 94, de 29 de novembro de 2011, do Comitê Gestor do Simples Nacional.
 

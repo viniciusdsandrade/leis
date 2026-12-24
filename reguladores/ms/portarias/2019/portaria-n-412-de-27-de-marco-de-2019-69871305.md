@@ -35,11 +35,23 @@ NÍVEL C: 24.28
 
 ACRE
 
-<table><tr></tr><tr><td><p>I - denominação: Fundação Hospital Estadual do Acre - FUNDHACRE</p></td></tr><tr><td><p>II - CNPJ: 63.602.940/0001-70</p></td></tr><tr><td><p>III - CNES: 2001586</p></td></tr><tr><td><p>IV - endereço: BR 364, Km 2, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.</p></td></tr></table>
+I - denominação: Fundação Hospital Estadual do Acre - FUNDHACRE
+
+II - CNPJ: 63.602.940/0001-70
+
+III - CNES: 2001586
+
+IV - endereço: BR 364, Km 2, Bairro: Distrito Industrial, Rio Branco/AC, CEP: 69.920-193.
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - denominação: Santa Casa de Misericórdia de Juiz de Fora</p></td></tr><tr><td><p>II - CNPJ: 21.575.709/0001-95</p></td></tr><tr><td><p>III - CNES: 2153882</p></td></tr><tr><td><p>IV - endereço: Avenida Barão do Rio Branco, n° 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.</p></td></tr></table>
+I - denominação: Santa Casa de Misericórdia de Juiz de Fora
+
+II - CNPJ: 21.575.709/0001-95
+
+III - CNES: 2153882
+
+IV - endereço: Avenida Barão do Rio Branco, n° 3.353, Bairro: Passos, Juiz de Fora/MG, CEP: 36.021-630.
 
 **Art. 2º** As classificações concedidas para os estabelecimentos de saúde por meio desta Portaria, em conformidade com o art. 228 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017, terão validade pelo período de dois anos a contar desta publicação, de acordo com o estabelecido no § 3º do art. 229 da Portaria de consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

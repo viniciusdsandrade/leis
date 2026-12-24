@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/38896/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/38896/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "38896"
-sha256_texto: "5db0c7731afd2e5e11ea2f8d308cb7233264189e8e7223bba1b065d24571df95"
+sha256_texto: "c5e118aec33b8d2997d337cfdcaa2f7bf5e08b5baea71fe8313c1150f2d7a63d"
 baixado_em: "2026-10-21"
 ---
 # Portaria Sutri nº 2340, de 7 de novembro de 2012
@@ -35,4 +35,9 @@ ANEXO ÚNICO
 
 Relação de processos a serem transferidos da DRJ São Paulo (SP) para a DRJ Ribeirão Preto (SP)
 
-<table>   <tr>    <td>    <p>12585.000029/2010-27 </p>    </td>    <td>    <p>12585.000468/2010-30 </p>    </td>   </tr>   <tr>    <td>    <p>12585.000030/2010-51 </p>    </td>    <td>    <p>12585.000469/2010-84 </p>    </td>   </tr>   <tr>    <td>    <p>12585.000034/2010-30 </p>    </td>    <td>    <p>12585.000470/2010-17 </p>    </td>   </tr>   <tr>    <td>    <p>12585.000035/2010-84 </p>    </td>    <td>    <p>15868.000024/2011-05 </p>    </td>   </tr>   <tr>    <td>    <p>10820.001490/2008-27 </p>    </td>    <td>    <p>15868.000025/2011-41 </p>    </td>   </tr>  </table>
+| 12585.000029/2010-27 | 12585.000468/2010-30 |
+| --- | --- |
+| 12585.000030/2010-51 | 12585.000469/2010-84 |
+| 12585.000034/2010-30 | 12585.000470/2010-17 |
+| 12585.000035/2010-84 | 15868.000024/2011-05 |
+| 10820.001490/2008-27 | 15868.000025/2011-41 |

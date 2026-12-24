@@ -35,16 +35,27 @@ DAYVSON FRANKLIN DE SOUZA
 
 RELAÇÃO NOMINAL DAS EMBARCAÇÕES SELECIONADAS PARA AS VAGAS REMANESCENTES QUE CUMPRIRAM OS CRITÉRIOS, ESTABELECIDOS PELA PORTARIA SEAP/PR N° 11, DE 15 DE MAIO DE 2018, PARA CONCESSÃO DE AUTORIZAÇÃO DE PESCA COMPLEMENTAR PARA A CAPTURA DE TAINHA (MUGIL LIZA) NA MODALIDADE DE EMALHE ANILHADO NA TEMPORADA DE PESCA DO ANO DE 2018
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>EMBARCAÇÃO</p></td><td><p>RGP</p></td><td><p>N° MARINHA</p></td><td><p>AB</p></td></tr><tr><td><p>1</p></td><td><p>Águia Dourada II</p></td><td><p>SC-0005104-7</p></td><td><p>445-008387-3</p></td><td><p>4,7</p></td></tr><tr><td><p>2</p></td><td><p>Garanhão II</p></td><td><p>SC-0005592-1</p></td><td><p>445-007975-2</p></td><td><p>4,5</p></td></tr><tr><td><p>3</p></td><td><p>Sinuelo do Mar</p></td><td><p>SC-0019264-4</p></td><td><p>445-009803-0</p></td><td><p>5</p></td></tr><tr><td><p>4</p></td><td><p>Praia Mar I</p></td><td><p>SC-0005914-7</p></td><td><p>445-008078-5</p></td><td><p>5,4</p></td></tr></table>
+| N° | EMBARCAÇÃO | RGP | N° MARINHA | AB |
+| --- | --- | --- | --- | --- |
+| 1 | Águia Dourada II | SC-0005104-7 | 445-008387-3 | 4,7 |
+| 2 | Garanhão II | SC-0005592-1 | 445-007975-2 | 4,5 |
+| 3 | Sinuelo do Mar | SC-0019264-4 | 445-009803-0 | 5 |
+| 4 | Praia Mar I | SC-0005914-7 | 445-008078-5 | 5,4 |
 
 ## ANEXO II
 
 RELAÇÃO NOMINAL, POR ORDEM DE CLASSIFICAÇÃO, DAS EMBARCAÇÕES NÃO SELECIONADAS PARA AS VAGAS REMANESCENTES, ESTABELECIDAS PELA PORTARIA SEAP/PR N° 11, DE 15 DE MAIO DE 2018, PARA CONCESSÃO DE AUTORIZAÇÃO DE PESCA COMPLEMENTAR PARA A CAPTURA DE TAINHA (MUGIL LIZA) NA MODALIDADE DE EMALHE ANILHADO NA TEMPORADA DE PESCA DO ANO DE 2018
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>EMBARCAÇÃO</p></td><td><p>RGP</p></td><td><p>N° MARINHA</p></td><td><p>AB</p></td></tr><tr><td><p>1</p></td><td><p>Leticia M</p></td><td><p>SC-0020470-8</p></td><td><p>466-001071-6</p></td><td><p>19,3</p></td></tr></table>
+| N° | EMBARCAÇÃO | RGP | N° MARINHA | AB |
+| --- | --- | --- | --- | --- |
+| 1 | Leticia M | SC-0020470-8 | 466-001071-6 | 19,3 |
 
 ## ANEXO III
 
 RELAÇÃO NOMINAL DAS EMBARCAÇÕES QUE TIVERAM OS REQUERIMENTOS INDEFERIDOS PELO NÃO ATENDIMENTO DOS CRITÉRIOS DE HABILITAÇÃO PARA AS VAGAS REMANESCENTES ESTABELECIDOS PELA PORTARIA SEAP/PR N° 11, DE 15 DE MAIO DE 2018, PARA CONCESSÃO DE AUTORIZAÇÃO DE PESCA COMPLEMENTAR PARA A CAPTURA DE TAINHA (MUGIL LIZA) NA MODALIDADE DE EMALHE ANILHADO NA TEMPORADA DE PESCA DO ANO DE 2018.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>EMBARCAÇÃO</p></td><td><p>RGP</p></td><td><p>N° MARINHA</p></td><td><p>AB</p></td><td><p>INDEFERIMENTO</p></td></tr><tr><td><p>1</p></td><td><p>Amigo do Mar</p></td><td><p>SC-0017539-4</p></td><td><p>445-111246-0</p></td><td><p>5</p></td><td><p>Não cumpriu o estipulado no inciso I do Art. 4° da Portaria SEAP/PR n° 11, de 15 de maio de 2018.</p></td></tr><tr><td><p>2</p></td><td><p>Valmeci VI</p></td><td><p>SC-0023434-7</p></td><td><p>445-111503-5</p></td><td><p>8</p></td><td><p>Não cumpriu o estipulado no inciso I do Art. 4° da Portaria SEAP/PR n° 11, de 15 de maio de 2018.</p></td></tr><tr><td><p>3</p></td><td><p>Beira Mar VII</p></td><td><p>SC-0017945-4</p></td><td><p>445-008670-8</p></td><td><p>2,1</p></td><td><p>Não atendeu os incisos I e III do Art. 4° da Portaria SEAP/PR n° 11, de 15 de maio de 2018.</p></td></tr></table>
+| N° | EMBARCAÇÃO | RGP | N° MARINHA | AB | INDEFERIMENTO |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Amigo do Mar | SC-0017539-4 | 445-111246-0 | 5 | Não cumpriu o estipulado no inciso I do Art. 4° da Portaria SEAP/PR n° 11, de 15 de maio de 2018. |
+| 2 | Valmeci VI | SC-0023434-7 | 445-111503-5 | 8 | Não cumpriu o estipulado no inciso I do Art. 4° da Portaria SEAP/PR n° 11, de 15 de maio de 2018. |
+| 3 | Beira Mar VII | SC-0017945-4 | 445-008670-8 | 2,1 | Não atendeu os incisos I e III do Art. 4° da Portaria SEAP/PR n° 11, de 15 de maio de 2018. |

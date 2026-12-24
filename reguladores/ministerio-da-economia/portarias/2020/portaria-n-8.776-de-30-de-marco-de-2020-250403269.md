@@ -23,7 +23,14 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS - SEST, no us
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio das empresas estatais federais, a seguir relacionadas:
 
-<table><tr></tr><tr><td><p>Empresa</p></td><td><p>Quadro Permanente</p></td><td><p>Anistiados</p></td><td><p>Quadro Geral</p></td></tr><tr><td><p>BBTur Viagens e Turismo Ltda - BB Turismo</p></td><td><p>46</p></td><td><p>0</p></td><td><p>46</p></td></tr><tr><td><p>Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - Codevasf</p></td><td><p>1.756</p></td><td><p>15</p></td><td><p>1.771</p></td></tr><tr><td><p>Empresa de Tecnologia e Informações da Previdência Social - Dataprev</p></td><td><p>3.616</p></td><td><p>54</p></td><td><p>3.670</p></td></tr><tr><td><p>Empresa de Pesquisa Energética - EPE</p></td><td><p>298</p></td><td><p>0</p></td><td><p>298</p></td></tr><tr><td><p>Financiadora de Estudos e Projetos - Finep</p></td><td><p>635</p></td><td><p>1</p></td><td><p>636</p></td></tr><tr><td><p>Indústria de Material Bélico do Brasil - Imbel</p></td><td><p>2.048</p></td><td><p>50</p></td><td><p>2.098</p></td></tr></table>
+| Empresa | Quadro Permanente | Anistiados | Quadro Geral |
+| --- | --- | --- | --- |
+| BBTur Viagens e Turismo Ltda - BB Turismo | 46 | 0 | 46 |
+| Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba - Codevasf | 1.756 | 15 | 1.771 |
+| Empresa de Tecnologia e Informações da Previdência Social - Dataprev | 3.616 | 54 | 3.670 |
+| Empresa de Pesquisa Energética - EPE | 298 | 0 | 298 |
+| Financiadora de Estudos e Projetos - Finep | 635 | 1 | 636 |
+| Indústria de Material Bélico do Brasil - Imbel | 2.048 | 50 | 2.098 |
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

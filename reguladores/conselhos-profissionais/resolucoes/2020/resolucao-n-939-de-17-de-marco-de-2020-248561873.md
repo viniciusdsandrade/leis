@@ -35,7 +35,14 @@ Considerando finalmente a aprovação da presente Resolução pelo Conselho Plen
 
 **Art. 7º** Os Cargos em ComissaÞo estaÞo classificados em Cargo Comissionado Gerencial - CCG, Cargo Comissionado de Assessoria - CCA, e Cargo Comissionado de Coordenador Financeiro - CFO, conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA DO CARGO COMISSIONADO</p></td></tr><tr><td><p>CCG</p></td><td><p>- Coordenador-Executivo</p></td></tr><tr><td><p>CCA</p></td><td><p>- Assessor Especial</p></td></tr><tr><td><p>CCA</p></td><td><p>- Assessor de Comunicação e Imprensa</p></td></tr><tr><td><p>CCA</p></td><td><p>- Assessor de Tecnologia da Informação</p></td></tr><tr><td><p>CCA</p></td><td><p>- Assessor de Gestão Documental</p></td></tr><tr><td><p>CFO</p></td><td><p>- Coordenador Financeiro</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA DO CARGO COMISSIONADO |
+| --- | --- |
+| CCG | - Coordenador-Executivo |
+| CCA | - Assessor Especial |
+| CCA | - Assessor de Comunicação e Imprensa |
+| CCA | - Assessor de Tecnologia da Informação |
+| CCA | - Assessor de Gestão Documental |
+| CFO | - Coordenador Financeiro |
 
 **Art. 3º** - Incluir quadro no anexo II, que traz as descrições e especificações dos cargos comissionados (Seção II do Capitulo I):
 

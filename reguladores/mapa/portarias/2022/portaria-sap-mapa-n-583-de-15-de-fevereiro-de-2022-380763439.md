@@ -29,4 +29,9 @@ JORGE SEIF JÚNIOR
 
 ## ANEXO I — BENEFICIÁRIO E EMBARCAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Em Operação no Estado de Santa Catarina - SINDICATO DA INDUSTRIA DA PESCA DE ITAJAI (SINDIPI - SC)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME DO BENEFICIÁRIO</p><p>Nº do CPF</p></td>      <td rowspan="1" colspan="1"><p>Nome do Barco</p><p>Nº do Título da Capitania dos Portos</p></td>      <td rowspan="1" colspan="1"><p>Nº de Inscrição da Embarcação de Pesca no RGP</p></td>      <td rowspan="1" colspan="1"><p>Previsão Consumo</p><p>Diesel no período de fevereiro a dezembro 2022</p><p>(Litros)</p></td>      <td rowspan="1" colspan="1"><p>Previsão de Valor R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>ANDRE LUIZ DUTRA MATTOS</p><p>***.003.860-**</p><p></p></td>      <td rowspan="1" colspan="1"><p>D. MATTOS IV</p><p>4430058318</p></td>      <td rowspan="1" colspan="1"><p>SC00075859</p></td>      <td rowspan="1" colspan="1"><p>133.853,15</p></td>      <td rowspan="1" colspan="1"><p>R$ 361,40</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Em Operação no Estado de Santa Catarina - SINDICATO DA INDUSTRIA DA PESCA DE ITAJAI (SINDIPI - SC)</td></tr>
+<tr><td>NOME DO BENEFICIÁRIO<br>Nº do CPF</td><td>Nome do Barco<br>Nº do Título da Capitania dos Portos</td><td>Nº de Inscrição da Embarcação de Pesca no RGP</td><td>Previsão Consumo<br>Diesel no período de fevereiro a dezembro 2022<br>(Litros)</td><td>Previsão de Valor R$</td></tr>
+<tr><td>ANDRE LUIZ DUTRA MATTOS<br>***.003.860-**</td><td>D. MATTOS IV<br>4430058318</td><td>SC00075859</td><td>133.853,15</td><td>R$ 361,40</td></tr>
+</table>

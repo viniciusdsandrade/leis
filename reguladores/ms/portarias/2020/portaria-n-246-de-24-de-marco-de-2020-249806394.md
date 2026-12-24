@@ -31,11 +31,21 @@ Considerando a avaliação da Secretaria de Ciência, Tecnologia, Inovação e I
 
 **Art. 1º** Ficam excluídos, da Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, os seguintes medicamentos do Componente Especializado da Assistência Farmacêutica (CEAF), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td></tr><tr><td><p>06.04.64.003-0</p></td><td><p>SIMEPREVIR 150 mg (POR CÁPSULA)</p></td></tr><tr><td><p>06.04.76.004-3</p></td><td><p>OMBITASVIR 12,5mg/VERUPREVIR 75 mg/RITONAVIR 50mg POR COMPRIMIDO (COM 02 COMPRIMIDOS REVESTIDOS) + DASABUVIR 250 mg POR COMPRIMIDO (COM 02 COMPRIMIDOS REVESTIDOS)</p></td></tr></table>
+| Código | Nome |
+| --- | --- |
+| 06.04.64.003-0 | SIMEPREVIR 150 mg (POR CÁPSULA) |
+| 06.04.76.004-3 | OMBITASVIR 12,5mg/VERUPREVIR 75 mg/RITONAVIR 50mg POR COMPRIMIDO (COM 02 COMPRIMIDOS REVESTIDOS) + DASABUVIR 250 mg POR COMPRIMIDO (COM 02 COMPRIMIDOS REVESTIDOS) |
 
 **Art. 2º** Fica alterado, da Tabela de Procedimentos, Medicamentos, Órteses/Próteses e Materiais Especiais do SUS, o atributo referente ao CID-10 para os medicamentos pertencentes ao Componente Especializado da Assistência Farmacêutica (CEAF), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>Código /Nome</p></td><td><p>Alteração</p></td></tr><tr><td><p>06.04.34.001-0 - CICLOSPORINA 10 mg (POR CÁPSULA)</p></td><td><p>Excluir CID-10: H30.0</p></td></tr><tr><td><p>06.04.34.002-8 - CICLOSPORINA 25 mg (POR CÁPSULA)</p></td><td><p>Excluir CID-10: H30.0</p></td></tr><tr><td><p>06.04.34.003-6 - CICLOSPORINA 50 mg (POR CÁPSULA)</p></td><td><p>Excluir CID-10: H30.0</p></td></tr><tr><td><p>06.04.34.004-4 - CICLOSPORINA 100 mg (POR CÁPSULA)</p></td><td><p>Excluir CID-10: H30.0</p></td></tr><tr><td><p>06.04.34.005-2 - CICLOSPORINA 100 mg/mL SOLUÇÃO ORAL (POR FRASCO DE 50 mL)</p></td><td><p>Excluir CID-10: H30.0</p></td></tr><tr><td><p>06.04.53.001-3 - AZATIOPRINA 50 mg (POR COMPRIMIDO)</p></td><td><p>Excluir CID-10: H30.0</p></td></tr></table>
+| Código /Nome | Alteração |
+| --- | --- |
+| 06.04.34.001-0 - CICLOSPORINA 10 mg (POR CÁPSULA) | Excluir CID-10: H30.0 |
+| 06.04.34.002-8 - CICLOSPORINA 25 mg (POR CÁPSULA) | Excluir CID-10: H30.0 |
+| 06.04.34.003-6 - CICLOSPORINA 50 mg (POR CÁPSULA) | Excluir CID-10: H30.0 |
+| 06.04.34.004-4 - CICLOSPORINA 100 mg (POR CÁPSULA) | Excluir CID-10: H30.0 |
+| 06.04.34.005-2 - CICLOSPORINA 100 mg/mL SOLUÇÃO ORAL (POR FRASCO DE 50 mL) | Excluir CID-10: H30.0 |
+| 06.04.53.001-3 - AZATIOPRINA 50 mg (POR COMPRIMIDO) | Excluir CID-10: H30.0 |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação, com efeitos operacionais no Sistema de Gerenciamento da Tabela de Procedimentos, Medicamentos e OPM do SUS - SIGTAP a partir da competência abril de 2020.
 

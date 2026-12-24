@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46151/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46151/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46151"
-sha256_texto: "22934929a968622f579afaccf72705aa5e097053b90d330c9875f61cb873b15c"
+sha256_texto: "534b098bc41a75193478bc9e380b0b21c5905a419e04bdafe176edbde3af812e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 209, de 18 de setembro de 2013
@@ -39,4 +39,6 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    <p> </p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td>    <p>Letra</p>    </td>    <td>    <p>ENQUADRAMENTO </p>    <p>(Nº Recibo) </p>    </td>   </tr>   <tr>    <td>    <p>05.810.562/0001-14 </p>    </td>    <td>    <p>TERRA DOURADA (BATIDAS A    BASE DE AGUARDENTE DE CANA) </p>    </td>    <td>    <p>Até 180ml </p>    </td>    <td>    <p>2208.90.00-10 </p>    </td>    <td>    <p>E</p>    </td>    <td>    <p>05937705742476 </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | Letra | ENQUADRAMENTO<br>(Nº Recibo) |
+| --- | --- | --- | --- | --- | --- |
+| 05.810.562/0001-14 | TERRA DOURADA (BATIDAS A BASE DE AGUARDENTE DE CANA) | Até 180ml | 2208.90.00-10 | E | 05937705742476 |

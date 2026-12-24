@@ -23,7 +23,25 @@ O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inc
 
 **Art. 1º** Fica incluído no Anexo I da Portaria nº 3.528/GM/MS, de 30 de outubro de 2018, publicada no Diário Oficial da União n° 210, de 31 de outubro de 2018, Seção 1, página 36, os seguintes municípios:
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>População Prisional</p></td><td><p>Fonte de Informação Base Populacional</p></td></tr><tr><td><p>1</p></td><td><p>AC</p></td><td><p>120050</p></td><td><p>Sena Madureira</p></td><td><p>533</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>2</p></td><td><p>RN</p></td><td><p>240230</p></td><td><p>Caraúbas</p></td><td><p>207</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>3</p></td><td><p>RN</p></td><td><p>240260</p></td><td><p>Ceará-Mirim</p></td><td><p>100</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>4</p></td><td><p>RN</p></td><td><p>240310</p></td><td><p>Currais Novos</p></td><td><p>0</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>5</p></td><td><p>RN</p></td><td><p>240830</p></td><td><p>Nova Cruz</p></td><td><p>261</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>6</p></td><td><p>RN</p></td><td><p>241260</p></td><td><p>São Paulo do Potengi</p></td><td><p>85</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>7</p></td><td><p>SC</p></td><td><p>420210</p></td><td><p>Barra Velha</p></td><td><p>114</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>8</p></td><td><p>SC</p></td><td><p>420430</p></td><td><p>Concórdia</p></td><td><p>202</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>9</p></td><td><p>SC</p></td><td><p>421050</p></td><td><p>Maravilha</p></td><td><p>98</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>10</p></td><td><p>SC</p></td><td><p>421605</p></td><td><p>São Cristóvão do Sul</p></td><td><p>923</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>11</p></td><td><p>SC</p></td><td><p>421720</p></td><td><p>São Miguel do Oeste</p></td><td><p>102</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>12</p></td><td><p>TO</p></td><td><p>170700</p></td><td><p>Dianópolis</p></td><td><p>84</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>13</p></td><td><p>TO</p></td><td><p>170765</p></td><td><p>Figueirópolis</p></td><td><p>0</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>14</p></td><td><p>TO</p></td><td><p>170950</p></td><td><p>Gurupi</p></td><td><p>435</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>15</p></td><td><p>TO</p></td><td><p>171420</p></td><td><p>Natividade</p></td><td><p>42</p></td><td><p>Geopresídios</p></td></tr><tr><td><p>16</p></td><td><p>TO</p></td><td><p>171190</p></td><td><p>Lagoa da Confusão</p></td><td><p>8</p></td><td><p>INFOPEN/2016</p></td></tr><tr><td><p>17</p></td><td><p>TO</p></td><td><p>172097</p></td><td><p>Talismã</p></td><td><p>48</p></td><td><p>Geopresídios</p></td></tr></table>
+| N° | UF | IBGE | Município | População Prisional | Fonte de Informação Base Populacional |
+| --- | --- | --- | --- | --- | --- |
+| 1 | AC | 120050 | Sena Madureira | 533 | Geopresídios |
+| 2 | RN | 240230 | Caraúbas | 207 | Geopresídios |
+| 3 | RN | 240260 | Ceará-Mirim | 100 | Geopresídios |
+| 4 | RN | 240310 | Currais Novos | 0 | Geopresídios |
+| 5 | RN | 240830 | Nova Cruz | 261 | Geopresídios |
+| 6 | RN | 241260 | São Paulo do Potengi | 85 | Geopresídios |
+| 7 | SC | 420210 | Barra Velha | 114 | Geopresídios |
+| 8 | SC | 420430 | Concórdia | 202 | Geopresídios |
+| 9 | SC | 421050 | Maravilha | 98 | Geopresídios |
+| 10 | SC | 421605 | São Cristóvão do Sul | 923 | Geopresídios |
+| 11 | SC | 421720 | São Miguel do Oeste | 102 | Geopresídios |
+| 12 | TO | 170700 | Dianópolis | 84 | Geopresídios |
+| 13 | TO | 170765 | Figueirópolis | 0 | Geopresídios |
+| 14 | TO | 170950 | Gurupi | 435 | Geopresídios |
+| 15 | TO | 171420 | Natividade | 42 | Geopresídios |
+| 16 | TO | 171190 | Lagoa da Confusão | 8 | INFOPEN/2016 |
+| 17 | TO | 172097 | Talismã | 48 | Geopresídios |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

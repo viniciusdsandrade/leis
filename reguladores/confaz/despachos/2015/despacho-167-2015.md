@@ -27,14 +27,20 @@ Nº 167 - O Secretário Executivo do Conselho Nacional de Política Fazendária 
 
 1\. Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>            CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>C ARIEL PALU - ME</p> <p> </p> </td> <td> <p> </p> <p>14.208.058/0001-30</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FVC0692015, nome: CAIXASOFT, versão: 2.0.0.0, código MD-5:</p> <p>d1aa1c825d05f08d704fd893fa3f00fd</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| C ARIEL PALU - ME | 14.208.058/0001-30 | Laudo de Análise Funcional PAF-ECF número: FVC0692015, nome: CAIXASOFT, versão: 2.0.0.0, código MD-5:<br>d1aa1c825d05f08d704fd893fa3f00fd |
 
 2\. Universidade do Sul de SC – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>PANORAMA SISTEMAS E COMERCIO LTDA</p> </td> <td> <p> </p> <p>04.983.932/0001-52</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0102015, nome: PANORAMA SISTEMAS, versão: 302.02, código MD-5:</p> <p>42EC942BE5BCE689F197D0CBC8ACAB66</p> <p>Comercio</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PANORAMA SISTEMAS E COMERCIO LTDA | 04.983.932/0001-52 | Laudo de Análise Funcional PAF-ECF número: UNS0102015, nome: PANORAMA SISTEMAS, versão: 302.02, código MD-5:<br>42EC942BE5BCE689F197D0CBC8ACAB66<br>Comercio |
 
 3\. Pontificia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>             CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Primertech Comercio de Equipamentos De Informatica Ltda</p> <p> </p> </td> <td> <p> </p> <p>18.522.777/0001-81</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PRS0162015, nome: FIRE, versão: 2015.0.1, código MD-5:</p> <p>590b584ef141602a11fd6eeb5d8a803e</p> <p>*FirePDV</p> <p> </p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Primertech Comercio de Equipamentos De Informatica Ltda | 18.522.777/0001-81 | Laudo de Análise Funcional PAF-ECF número: PRS0162015, nome: FIRE, versão: 2015.0.1, código MD-5:<br>590b584ef141602a11fd6eeb5d8a803e<br>\*FirePDV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

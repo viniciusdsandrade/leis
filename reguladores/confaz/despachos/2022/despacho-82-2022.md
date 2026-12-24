@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Fundação Universitária do Desenvolvimento do Oeste - UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Zucchetti Software E Sistemas Ltda</p> <p>Rua Getúlio Vargas, 673, Sala 500 e 600, Centro</p> <p>Concórdia/SC</p> <p>CEP: 89.700-019</p> </td> <td> <p>03.916.076/0006-64</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3972022</p> <p>Nome: SMALL COMMERCE</p> <p>Versão: 2023.0.0.2</p> <p>Código MD5: C49EFF23BAD2C8DB82DADA2CF0860C70</p> <p>Data do término da análise: 12/12/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Zucchetti Software E Sistemas Ltda<br>Rua Getúlio Vargas, 673, Sala 500 e 600, Centro<br>Concórdia/SC<br>CEP: 89.700-019 | 03.916.076/0006-64 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO3972022<br>Nome: SMALL COMMERCE<br>Versão: 2023.0.0.2<br>Código MD5: C49EFF23BAD2C8DB82DADA2CF0860C70<br>Data do término da análise: 12/12/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

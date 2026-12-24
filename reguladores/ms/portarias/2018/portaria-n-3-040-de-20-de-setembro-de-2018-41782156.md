@@ -55,4 +55,7 @@ ADEILSON LOUREIRO CAVALCANTE
 
 Unidade Móvel (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município para a desabilitação</p></td><td><p>Fundo de repasse</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor mensal da habilitação</p></td><td><p>Portaria que renova a qualificação</p></td><td><p>Valor mensal da qualificação</p></td><td><p>Período referenciado:</p></td><td><p>Valor mensal do repasse do incentivo de custeio a ser devolvido</p></td></tr><tr><td><p>SP</p></td><td><p>São João da Boa Vista</p></td><td><p>Municipal</p></td><td><p>9002839</p></td><td><p>USB</p></td><td><p>nº 1.015/GM/MS, de 24/05/2012.</p></td><td><p>R$ 13.125,00</p></td><td><p>nº 1.959/GM/MS, de 29/06/2018.</p></td><td><p>R$ 8.794,00</p></td><td><p>de março de 2017 (até a publicação da Portaria de desabilitação)</p></td><td><p>R$ 21.919,00</p></td></tr><tr><td><p>Total mensal</p></td><td><p>R$ 21.919,00</p></td></tr></table>
+| UF | Município para a desabilitação | Fundo de repasse | CNES | Descrição | Portaria de Habilitação | Valor mensal da habilitação | Portaria que renova a qualificação | Valor mensal da qualificação | Período referenciado: | Valor mensal do repasse do incentivo de custeio a ser devolvido |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | São João da Boa Vista | Municipal | 9002839 | USB | nº 1.015/GM/MS, de 24/05/2012. | R$ 13.125,00 | nº 1.959/GM/MS, de 29/06/2018. | R$ 8.794,00 | de março de 2017 (até a publicação da Portaria de desabilitação) | R$ 21.919,00 |
+| Total mensal | R$ 21.919,00 |  |  |  |  |  |  |  |  |  |

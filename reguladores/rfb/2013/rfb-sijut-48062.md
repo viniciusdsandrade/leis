@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48062/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48062/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48062"
-sha256_texto: "a7a4056b8d68cc3e52a52175cfd9665d1844867f3b007b40fe67debcf9668413"
+sha256_texto: "3dd22ea5acae0f45f1e6e4590b1c63437aaaedc67931eff25ad15478f4268b83"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 76, de 21 de novembro de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 \- Inaptidão da empresa abaixo relacionada, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>05.894.873/0001-09</p>    </td>    <td>    <p>ULTRAPASS- ADMINISTRAÇÃO E    SERVIÇOS LTDA- EPP</p>    </td>    <td>    <p>10580.728.129/2013-89</p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 05.894.873/0001-09 | ULTRAPASS- ADMINISTRAÇÃO E SERVIÇOS LTDA- EPP | 10580.728.129/2013-89 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

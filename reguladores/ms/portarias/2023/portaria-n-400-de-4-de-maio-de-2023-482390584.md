@@ -39,4 +39,6 @@ HELVÉCIO MIRANDA MAGALHÃES JÚNIOR
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Resolução CIB/CE</p></td>      <td rowspan="1" colspan="1"><p>Município/UF</p></td>      <td rowspan="1" colspan="1"><p>Gestão</p></td>      <td rowspan="1" colspan="1"><p>Laboratório</p></td>      <td rowspan="1" colspan="1"><p>Número de Cadastros de DVMO/ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº 11/2023</p></td>      <td rowspan="1" colspan="1"><p>Fortaleza/CE</p></td>      <td rowspan="1" colspan="1"><p>Estadual</p></td>      <td rowspan="1" colspan="1"><p>HEMOCE - Centro de Hematologia e Hemoterapia do Ceará, CNES: 2479958</p></td>      <td rowspan="1" colspan="1"><p>7.573</p></td>     </tr>    </tbody>   </table>
+| Resolução CIB/CE | Município/UF | Gestão | Laboratório | Número de Cadastros de DVMO/ano |
+| --- | --- | --- | --- | --- |
+| Nº 11/2023 | Fortaleza/CE | Estadual | HEMOCE - Centro de Hematologia e Hemoterapia do Ceará, CNES: 2479958 | 7.573 |

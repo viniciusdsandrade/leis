@@ -27,7 +27,13 @@ A Pró-reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 1.1.1 - Seleção nº 93: Departamento de Ciências Humanas - Processo nº 23071.945107/2023-45 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>LAURA ROBERTA FONTANA</p></td>      <td rowspan="1" colspan="1"><p>8,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>EDMO VIDEIRA NETO</p></td>      <td rowspan="1" colspan="1"><p>7,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>SAMARA SOUZA SILVEIRA</p></td>      <td rowspan="1" colspan="1"><p>6,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>BIANCA MARLENE DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>6,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>IGOR DIAS DOMINGUES DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,12</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | LAURA ROBERTA FONTANA | 8,48 |
+| 2º | EDMO VIDEIRA NETO | 7,62 |
+| 3º | SAMARA SOUZA SILVEIRA | 6,60 |
+| 4º | BIANCA MARLENE DA SILVA | 6,44 |
+| 5º | IGOR DIAS DOMINGUES DE SOUZA | 6,12 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30190/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30190/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30190"
-sha256_texto: "e03480b672eb8295f04288c2fe317b4b9e6465ef475cc856c0fe07399d1b83b5"
+sha256_texto: "22eb8307700e08956739e225c63bd7af229583c08d3943a8093d2cd2270f4d7d"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 1195, de 27 de novembro de 2006
@@ -27,6 +27,14 @@ Artigo único. Divulgar o resultado do desempenho da arrecadação referente às
 
 ARRECADAÇÃO LÍQUIDA DE RESTITUIÇÕES Unidade: R$ milhões MÊS MENSAL ACUMULADA Julho 29.056 29.056 Agosto 28.751 57.807 Setembro 30.315 88.121 Outubro 30.946 119.067
 
-<table>    <tbody><tr>    <td colspan="3">    <p>ARRECADAÇÃO    LÍQUIDA DE RESTITUIÇÕES</p>    </td>    </tr>   <tr>    <td colspan="3">    <p>Unidade: R$ milhões</p>     </td>    </tr>   <tr>    <td>    <p>MÊS</p>    </td>    <td>    <p>MENSAL</p>     </td>    <td>    <p>ACUMULADA</p>    </td>    </tr>   <tr>    <td>    <p>Julho</p>     </td>    <td>    <p>29.056</p>    </td>    <td>    <p>29.056</p>    </td>    </tr>    <tr>    <td>    <p>Agosto</p>    </td>    <td>    <p>28.751</p>    </td>    <td>     <p>57.807</p>    </td>    </tr>   <tr>    <td>    <p>Setembro</p>    </td>    <td>     <p>30.315</p>    </td>    <td>    <p>88.121</p>    </td>    </tr>   <tr>    <td>     <p>Outubro</p>    </td>    <td>    <p>30.946</p>    </td>    <td>    <p>119.067</p>     </td>    </tr>  </tbody></table>
+<table>
+<tr><td colspan="3">ARRECADAÇÃO LÍQUIDA DE RESTITUIÇÕES</td></tr>
+<tr><td colspan="3">Unidade: R$ milhões</td></tr>
+<tr><td>MÊS</td><td>MENSAL</td><td>ACUMULADA</td></tr>
+<tr><td>Julho</td><td>29.056</td><td>29.056</td></tr>
+<tr><td>Agosto</td><td>28.751</td><td>57.807</td></tr>
+<tr><td>Setembro</td><td>30.315</td><td>88.121</td></tr>
+<tr><td>Outubro</td><td>30.946</td><td>119.067</td></tr>
+</table>
 
 JORGE ANTONIO DEHER RACHID

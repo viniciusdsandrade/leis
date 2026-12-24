@@ -25,7 +25,11 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária – CONF
 
 **Art. 1º** Aprovar o credenciamento dos convertedores abaixo identificados para fabricação de bobinas de papel térmico para uso em equipamento Emissor de Cupom Fiscal (ECF), tendo em vista a apresentação dos documentos exigidos no Art. 10 do Ato COTEPE/ICMS 04/10 .
 
-<table><tr><td>      <p>       <strong>        CONVERTEDOR        </strong></p><p></p>                  </td>     <td>      <p>                        </p><p></p>                   <p>       <strong>        CNPJ        </strong></p><p></p>                   <p>                        </p><p></p>                  </td>    </tr><tr><td>      <p>       DCR ARTEFATO DE PAPEL E PLÁSTICO LTDA      </p>     </td>     <td>      <p>       68.768.860/0001-03      </p>     </td>    </tr><tr><td>      <p>       DORNELES, RODOVALHO &amp; DORNELES LTDA      </p>     </td>     <td>      <p>       11.634.302/0001-38      </p>     </td>    </tr><tr><td>      <p>       CEARENSE FORMULÁRIOS E EDITORA LTDA      </p>     </td>     <td>      <p>       06.207.131/0001-20      </p>     </td>    </tr></table>
+| **CONVERTEDOR** | **CNPJ** |
+| --- | --- |
+| DCR ARTEFATO DE PAPEL E PLÁSTICO LTDA | 68.768.860/0001-03 |
+| DORNELES, RODOVALHO &amp; DORNELES LTDA | 11.634.302/0001-38 |
+| CEARENSE FORMULÁRIOS E EDITORA LTDA | 06.207.131/0001-20 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

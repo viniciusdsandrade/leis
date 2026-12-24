@@ -31,4 +31,12 @@ LEONARDO JOSÉ MATTOS SULTANI
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número do ato</p></td>      <td rowspan="1" colspan="1"><p>Espécie</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98-2016</p></td>      <td rowspan="1" colspan="1"><p>Portaria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50-1991</p></td>      <td rowspan="1" colspan="1"><p>Orientação Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23-1997</p></td>      <td rowspan="1" colspan="1"><p>Orientação Consultiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3-2004</p></td>      <td rowspan="1" colspan="1"><p>Portaria Normativa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2-2013</p></td>      <td rowspan="1" colspan="1"><p>Orientação</p></td>     </tr>    </tbody>   </table>
+| Número do ato | Espécie |
+| --- | --- |
+| 101-1991 | Orientação Normativa |
+| 98-2016 | Portaria |
+| 80-1991 | Orientação Normativa |
+| 50-1991 | Orientação Normativa |
+| 23-1997 | Orientação Consultiva |
+| 3-2004 | Portaria Normativa |
+| 2-2013 | Orientação |

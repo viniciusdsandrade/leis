@@ -27,4 +27,63 @@ CLAUDENIR BRITO PEREIRA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UO</p></td><td><p>Processo SEI</p></td><td><p>Teletrabalhadores</p></td><td><p>Período de aferido</p></td></tr><tr><td><p>Comissão de Anistia</p></td><td><p>08802.000260/2017-16</p></td><td><p>Adriana Soares Guimarães Pereira</p></td><td><p>1º/12/2017 a 28/02/2018</p></td></tr><tr><td></td><td><p>08802.000279/2017-54</p></td><td><p>Juliana Priscila de Oliveira</p></td><td></td></tr><tr><td></td><td><p>08802.000839/2016-90</p></td><td><p>Patrícia Rodrigues da Silva Gomes</p></td><td></td></tr><tr><td></td><td><p>08802.000819/2016-19</p></td><td><p>Lorena das Neves Chaveiro</p></td><td></td></tr><tr><td></td><td></td><td><p>Maria Angélica Leite Pereira de Morais</p></td><td></td></tr><tr><td></td><td></td><td><p>Paula Regina Montenegro Generino de Andrade</p></td><td></td></tr><tr><td></td><td><p>08802.000220/2017-66</p></td><td><p>Jeny Kim Batista</p></td><td></td></tr><tr><td></td><td></td><td><p>Sarah Oliveira Vasconcelos</p></td><td></td></tr><tr><td><p>Consultoria Jurídica</p></td><td><p>08003.000653/2016-46</p></td><td><p>Liliam Regina Martins Marçal</p></td><td></td></tr><tr><td></td><td><p>08003.000446/2016-91</p></td><td><p>Vitor Joaquim Viena da Silva</p></td><td></td></tr><tr><td></td><td><p>08003.000447/2016-36</p></td><td><p>Antônio Augusto Machado de Freitas Maciel</p></td><td></td></tr><tr><td></td><td></td><td><p>Danielle Cristina Fonseca Lovatto</p></td><td></td></tr><tr><td></td><td></td><td><p>Marcela Bianchi Storti Gonçalves</p></td><td></td></tr><tr><td></td><td><p>08003.000444/2016-01</p></td><td><p>Andréa de Andrade Pedrosa</p></td><td></td></tr><tr><td></td><td></td><td><p>Erika de Souza Freitas</p></td><td></td></tr><tr><td></td><td></td><td><p>Giovanna Thieme Barros Vieira</p></td><td></td></tr><tr><td></td><td></td><td><p>Rafaela Maia Valença</p></td><td></td></tr><tr><td></td><td></td><td><p>Rosilda de Oliveira Lira</p></td><td></td></tr><tr><td><p>Gabinete do Ministro</p></td><td><p>08001.000511/2017-80 (Corregedoria-Geral)</p></td><td><p>Alvacira Lopes de Souza Ribeiro</p></td><td></td></tr><tr><td></td><td></td><td><p>Eduardo Benedito Curtolo</p></td><td></td></tr><tr><td></td><td></td><td><p>Genibaldo Gonzaga de Medeiros Filho</p></td><td></td></tr><tr><td></td><td></td><td><p>Rafaela Gomes Rocha</p></td><td></td></tr><tr><td></td><td><p>08027.000842/2017-21</p><p>(AFEPAR)</p></td><td><p>Dário Machado Rocha</p></td><td></td></tr><tr><td><p>Secretaria Executiva</p></td><td><p>08004.000275/2016-91</p><p>(GT Convenios/SE)</p></td><td><p>Amanda de Souza Pinheiro</p></td><td></td></tr><tr><td></td><td></td><td><p>Bruna Pereira Farias</p></td><td></td></tr><tr><td></td><td></td><td><p>José Eustáquio Magalhães Fideles</p></td><td></td></tr><tr><td></td><td></td><td><p>Marcelo Moreira Pacheco Savino</p></td><td></td></tr><tr><td></td><td></td><td><p>Marcelo Lopes Cançado</p></td><td></td></tr><tr><td><p>Subsecretaria de Administração</p></td><td><p>08084.000705/2017-11 (CGDS)</p></td><td><p>Denise de Carvalho Pires Fulton</p></td><td></td></tr><tr><td></td><td><p>08000.020552/2016-11 (CGDS)</p></td><td><p>Patrícia de Jesus Ferreira Costa</p></td><td></td></tr><tr><td></td><td><p>08007.002259/2016-11 (CGGP)</p></td><td><p>Érika Carvalho Martins</p></td><td></td></tr><tr><td></td><td></td><td><p>Fernanda Orlandini Faneco</p></td><td></td></tr><tr><td></td><td></td><td><p>Mylene Ozório Corrêa Fernandes</p></td><td></td></tr><tr><td></td><td><p>08007.006834/2017-27</p><p>(CGGP)</p></td><td><p>Hellen Primo Teixeira</p></td><td></td></tr><tr><td></td><td></td><td><p>Priscila Alves de Oliveira Andriazzi</p></td><td></td></tr><tr><td></td><td><p>08007.004491/2016-85</p><p>(CGL)</p></td><td><p>Igor Excalibur de Araújo Pereira</p></td><td></td></tr><tr><td></td><td><p>08008.000086/2017-69 (CGL)</p></td><td><p>Renata Maria Cavalcanti de Moura Canjerana</p></td><td></td></tr><tr><td><p>Secretaria Nacional de Justiça</p></td><td><p>08071.000143/2017-46</p></td><td><p>Elisa Rachadel Andrijic Petro</p></td><td></td></tr><tr><td></td><td><p>08018.004061/2016-34</p></td><td><p>Tatiana Erhardt dos Santos</p></td><td></td></tr><tr><td></td><td><p>08018.005625/2016-56</p></td><td><p>Bianca Botelho Puntel Eloy</p></td><td></td></tr><tr><td></td><td></td><td><p>Déborah Cristina Coêlho de Oliveira Machado</p></td><td></td></tr><tr><td></td><td></td><td><p>Ismael Silva Macedo</p></td><td></td></tr><tr><td></td><td></td><td><p>Sandra Maria Mendes Adjafre Sindeaux</p></td><td></td></tr><tr><td></td><td></td><td><p>Roberta Coelho dos Santos</p></td><td></td></tr><tr><td><p>Secretaria Nacional de Políticas sobre Drogas</p></td><td><p>08129.000125/2017-51</p></td><td><p>Clarina Soares Meireles Pacheco</p></td><td></td></tr><tr><td></td><td><p>08129.002728/2017-98</p></td><td><p>Luciana Reis dos Santos</p></td><td></td></tr><tr><td></td><td><p>08129.006382/2017-05</p></td><td><p>Sueli Souza Silva</p></td><td></td></tr><tr><td></td><td><p>08129.015560/2017-81</p></td><td><p>André Luciano Araujo Gama</p></td><td></td></tr><tr><td><p>Secretaria Nacional de Segurança Pública</p></td><td><p>08020.005779/2016-07</p></td><td><p>Joab Santos Pereira</p></td><td></td></tr><tr><td></td><td><p>08020.002327/2017-46</p></td><td><p>Lenise de Almeida Santana</p></td><td></td></tr><tr><td></td><td><p>08020.002063/2017-21</p></td><td><p>Lucimeire Ferreira Machado</p></td><td></td></tr><tr><td></td><td><p>08020.005735/2016-79</p></td><td><p>Maiza Garrido de Sousa</p></td><td></td></tr><tr><td></td><td><p>08020.005531/2017-19</p></td><td><p>Cleiton Marcelino Pereira</p></td><td></td></tr><tr><td></td><td><p>08020.006916/2017-01</p></td><td><p>Lívia Vieira Braúna</p></td><td></td></tr><tr><td><p>Secretaria Nacional do Consumidor</p></td><td><p>08012.000226/2017-30</p></td><td><p>Gustavo Gonçalinho da Mota Gomes</p></td><td></td></tr><tr><td></td><td><p>08012.001592/2017-14</p></td><td><p>Josely da Silva Gomes</p></td><td></td></tr><tr><td></td><td><p>08012.001900/2017-01</p></td><td><p>Kelen Rodrigues de Oliveira</p></td><td></td></tr><tr><td><p>* Foram monitorados 57 (cinquenta e sete) servidores nesta etapa avaliativa, entre 1º de dezembro de 2017 a 28 de fevereiro de 2018, e todos alcançaram as metas de desempenho pactuadas com as Unidades.</p></td></tr></table>
+| UO | Processo SEI | Teletrabalhadores | Período de aferido |
+| --- | --- | --- | --- |
+| Comissão de Anistia | 08802.000260/2017-16 | Adriana Soares Guimarães Pereira | 1º/12/2017 a 28/02/2018 |
+|  | 08802.000279/2017-54 | Juliana Priscila de Oliveira |  |
+|  | 08802.000839/2016-90 | Patrícia Rodrigues da Silva Gomes |  |
+|  | 08802.000819/2016-19 | Lorena das Neves Chaveiro |  |
+|  |  | Maria Angélica Leite Pereira de Morais |  |
+|  |  | Paula Regina Montenegro Generino de Andrade |  |
+|  | 08802.000220/2017-66 | Jeny Kim Batista |  |
+|  |  | Sarah Oliveira Vasconcelos |  |
+| Consultoria Jurídica | 08003.000653/2016-46 | Liliam Regina Martins Marçal |  |
+|  | 08003.000446/2016-91 | Vitor Joaquim Viena da Silva |  |
+|  | 08003.000447/2016-36 | Antônio Augusto Machado de Freitas Maciel |  |
+|  |  | Danielle Cristina Fonseca Lovatto |  |
+|  |  | Marcela Bianchi Storti Gonçalves |  |
+|  | 08003.000444/2016-01 | Andréa de Andrade Pedrosa |  |
+|  |  | Erika de Souza Freitas |  |
+|  |  | Giovanna Thieme Barros Vieira |  |
+|  |  | Rafaela Maia Valença |  |
+|  |  | Rosilda de Oliveira Lira |  |
+| Gabinete do Ministro | 08001.000511/2017-80 (Corregedoria-Geral) | Alvacira Lopes de Souza Ribeiro |  |
+|  |  | Eduardo Benedito Curtolo |  |
+|  |  | Genibaldo Gonzaga de Medeiros Filho |  |
+|  |  | Rafaela Gomes Rocha |  |
+|  | 08027.000842/2017-21<br>(AFEPAR) | Dário Machado Rocha |  |
+| Secretaria Executiva | 08004.000275/2016-91<br>(GT Convenios/SE) | Amanda de Souza Pinheiro |  |
+|  |  | Bruna Pereira Farias |  |
+|  |  | José Eustáquio Magalhães Fideles |  |
+|  |  | Marcelo Moreira Pacheco Savino |  |
+|  |  | Marcelo Lopes Cançado |  |
+| Subsecretaria de Administração | 08084.000705/2017-11 (CGDS) | Denise de Carvalho Pires Fulton |  |
+|  | 08000.020552/2016-11 (CGDS) | Patrícia de Jesus Ferreira Costa |  |
+|  | 08007.002259/2016-11 (CGGP) | Érika Carvalho Martins |  |
+|  |  | Fernanda Orlandini Faneco |  |
+|  |  | Mylene Ozório Corrêa Fernandes |  |
+|  | 08007.006834/2017-27<br>(CGGP) | Hellen Primo Teixeira |  |
+|  |  | Priscila Alves de Oliveira Andriazzi |  |
+|  | 08007.004491/2016-85<br>(CGL) | Igor Excalibur de Araújo Pereira |  |
+|  | 08008.000086/2017-69 (CGL) | Renata Maria Cavalcanti de Moura Canjerana |  |
+| Secretaria Nacional de Justiça | 08071.000143/2017-46 | Elisa Rachadel Andrijic Petro |  |
+|  | 08018.004061/2016-34 | Tatiana Erhardt dos Santos |  |
+|  | 08018.005625/2016-56 | Bianca Botelho Puntel Eloy |  |
+|  |  | Déborah Cristina Coêlho de Oliveira Machado |  |
+|  |  | Ismael Silva Macedo |  |
+|  |  | Sandra Maria Mendes Adjafre Sindeaux |  |
+|  |  | Roberta Coelho dos Santos |  |
+| Secretaria Nacional de Políticas sobre Drogas | 08129.000125/2017-51 | Clarina Soares Meireles Pacheco |  |
+|  | 08129.002728/2017-98 | Luciana Reis dos Santos |  |
+|  | 08129.006382/2017-05 | Sueli Souza Silva |  |
+|  | 08129.015560/2017-81 | André Luciano Araujo Gama |  |
+| Secretaria Nacional de Segurança Pública | 08020.005779/2016-07 | Joab Santos Pereira |  |
+|  | 08020.002327/2017-46 | Lenise de Almeida Santana |  |
+|  | 08020.002063/2017-21 | Lucimeire Ferreira Machado |  |
+|  | 08020.005735/2016-79 | Maiza Garrido de Sousa |  |
+|  | 08020.005531/2017-19 | Cleiton Marcelino Pereira |  |
+|  | 08020.006916/2017-01 | Lívia Vieira Braúna |  |
+| Secretaria Nacional do Consumidor | 08012.000226/2017-30 | Gustavo Gonçalinho da Mota Gomes |  |
+|  | 08012.001592/2017-14 | Josely da Silva Gomes |  |
+|  | 08012.001900/2017-01 | Kelen Rodrigues de Oliveira |  |
+| \* Foram monitorados 57 (cinquenta e sete) servidores nesta etapa avaliativa, entre 1º de dezembro de 2017 a 28 de fevereiro de 2018, e todos alcançaram as metas de desempenho pactuadas com as Unidades. |  |  |  |

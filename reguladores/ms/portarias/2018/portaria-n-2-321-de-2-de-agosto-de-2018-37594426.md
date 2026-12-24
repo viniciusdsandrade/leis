@@ -43,4 +43,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Processo SEI</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Portaria de Custeio</p></td><td><p>Valor do incentivo de custeio mensal repassado</p></td><td><p>Valor do incentivo de custeio anual repassado</p></td></tr><tr><td><p>BA</p></td><td><p>Candeias</p></td><td><p>290650</p></td><td><p>6922333</p></td><td><p>25000.202766/2012-08</p></td><td><p>Nova</p></td><td><p>I</p></td><td><p>Portaria nº 2.844/GM/MS, de 14/12/2012</p></td><td><p>R$ 100.000,00</p></td><td><p>R$ 1.200.000,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Processo SEI | Categoria | Porte | Portaria de Custeio | Valor do incentivo de custeio mensal repassado | Valor do incentivo de custeio anual repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| BA | Candeias | 290650 | 6922333 | 25000.202766/2012-08 | Nova | I | Portaria nº 2.844/GM/MS, de 14/12/2012 | R$ 100.000,00 | R$ 1.200.000,00 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4615/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4615/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4615"
-sha256_texto: "aa6cbf11f1fcafc32d3f8e80ce0329780f4d81ff4cfec52442945896ee58795c"
+sha256_texto: "b6b9a9488c73bf2da7766401152331063a9c96691b9414af0d919a89dea99c06"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 39, de 12 de julho de 2005
@@ -27,6 +27,10 @@ Artigo único. O produto relacionado neste Ato Declaratório Executivo, para efe
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRAMENTO (letra) 2002 2003 35504133000180 Aguardente Composta com Lima Slova De 671 a 1000 2208.90.00 G I
 
-<table>   <tbody><tr>    <td rowspan="2">    <p>CNPJ </p>     </td>    <td rowspan="2">    <p>MARCA    COMERCIAL </p>    </td>    <td rowspan="2">    <p>CAPACIDADE    (mililitros) </p>    </td>    <td rowspan="2">     <p>CÓDIGO    TIPI </p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO    (letra) </p>    </td>    </tr>   <tr>    <td>     <p>2002 </p>    </td>    <td>    <p>2003 </p>    </td>    </tr>   <tr>    <td>     <p>35504133000180    </p>    </td>    <td>    <p>Aguardente    Composta com Lima Slova </p>    </td>    <td>    <p>De 671 a    1000 </p>     </td>    <td>    <p>2208.90.00    </p>    </td>    <td>    <p>G </p>    </td>    <td>     <p>I </p>    </td>    </tr>  </tbody></table>
+<table>
+<tr><td rowspan="2">CNPJ</td><td rowspan="2">MARCA COMERCIAL</td><td rowspan="2">CAPACIDADE (mililitros)</td><td rowspan="2">CÓDIGO TIPI</td><td colspan="2">ENQUADRAMENTO (letra)</td></tr>
+<tr><td>2002</td><td>2003</td></tr>
+<tr><td>35504133000180</td><td>Aguardente Composta com Lima Slova</td><td>De 671 a 1000</td><td>2208.90.00</td><td>G</td><td>I</td></tr>
+</table>
 
 PAULO RICARDO DE SOUZA CARDOSO

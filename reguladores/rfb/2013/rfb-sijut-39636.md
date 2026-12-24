@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39636/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39636/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39636"
-sha256_texto: "b7fef0b6edf21eb2481561c2341151f818e196dc271e926b0dbf9362fe48e47b"
+sha256_texto: "d67bffcddbb8af265dcd2a34bba60f119c6da78b0f472f52ff61cccd77d2db02"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 9, de 19 de fevereiro de 2013
@@ -25,7 +25,16 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** Autorizado o fornecimento de 9.300 (nove mil e trezentos) selos de controle, para produto estrangeiro a ser selado no exterior, Código 9822-13, Tipo vinho, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>QUANTIDADE CAIXAS </p>    </td>    <td>    <p>QUANTIDADE UNIDADES </p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Clasico </p>    </td>    <td>    <p>100 </p>    </td>    <td>    <p>600 </p>    </td>    <td>    <p>Vinho branco seco uruguaio, composto de uva    Sauvignon Blanc, safra 2012, com graduação al-coólica de 13,4º GL, em caixas    com 6 garrafasde 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Clasico </p>    </td>    <td>    <p>200 </p>    </td>    <td>    <p>1.200 </p>    </td>    <td>    <p>Vinho tinto seco, uruguaio, composto de uva Merlot,    safra 2011, com graduação alcoólica de13,1º GL, em caixas com 6 garrafas de    750 mlcada. </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Clasico </p>    </td>    <td>    <p>400 </p>    </td>    <td>    <p>2.400 </p>    </td>    <td>    <p>Vinho tinto seco, uruguaio, composto de uva Tannat,    safra 2011, com graduação alcoólica de13,3º GL, em caixas com 6 garrafas de    750 mlcada. </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Clasico </p>    </td>    <td>    <p>100 </p>    </td>    <td>    <p>600 </p>    </td>    <td>    <p>Vinho tinto seco, uruguaio, composto de uva    Tannat-Merlot, safra 2011, com graduação alco-ólica de 13,3º GL, em caixas    com 6 garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Clasico </p>    </td>    <td>    <p>500 </p>    </td>    <td>    <p>3.000 </p>    </td>    <td>    <p>Vinho tinto seco, uruguaio, composto de uva    Ca-bernet Sauvignon, safra 2011, com graduação al-coólica de 13º GL, em    caixas com 6 garrafas de 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Reserva </p>    </td>    <td>    <p>80 </p>    </td>    <td>    <p>480 </p>    </td>    <td>    <p>Vinho tinto seco, uruguaio, composto de uva Tannat,    safra 2010, com graduação alcoólica de13,9º GL, em caixas com 06 garrafas de    750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Reserva </p>    </td>    <td>    <p>100 </p>    </td>    <td>    <p>600 </p>    </td>    <td>    <p>Vinho tinto seco, uruguaio, composto de uva    Ca-bernet Sauvignon, safra 2010, com graduação al-coólica de 13,4º GL, em    caixas com 6 garrafasde 750 ml cada. </p>    </td>   </tr>   <tr>    <td>    <p>Toscanini Reserva </p>    </td>    <td>    <p>70 </p>    </td>    <td>    <p>420 </p>    </td>    <td>    <p>Vinho branco seco, uruguaio, composto de    uvaChardonnay, safra 2010, com graduação alcoó-lica de 13,4º GL, em caixas    com 6 garrafas de750 ml cada. </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| Toscanini Clasico | 100 | 600 | Vinho branco seco uruguaio, composto de uva Sauvignon Blanc, safra 2012, com graduação al-coólica de 13,4º GL, em caixas com 6 garrafasde 750 ml cada. |
+| Toscanini Clasico | 200 | 1.200 | Vinho tinto seco, uruguaio, composto de uva Merlot, safra 2011, com graduação alcoólica de13,1º GL, em caixas com 6 garrafas de 750 mlcada. |
+| Toscanini Clasico | 400 | 2.400 | Vinho tinto seco, uruguaio, composto de uva Tannat, safra 2011, com graduação alcoólica de13,3º GL, em caixas com 6 garrafas de 750 mlcada. |
+| Toscanini Clasico | 100 | 600 | Vinho tinto seco, uruguaio, composto de uva Tannat-Merlot, safra 2011, com graduação alco-ólica de 13,3º GL, em caixas com 6 garrafas de 750 ml cada. |
+| Toscanini Clasico | 500 | 3.000 | Vinho tinto seco, uruguaio, composto de uva Ca-bernet Sauvignon, safra 2011, com graduação al-coólica de 13º GL, em caixas com 6 garrafas de 750 ml cada. |
+| Toscanini Reserva | 80 | 480 | Vinho tinto seco, uruguaio, composto de uva Tannat, safra 2010, com graduação alcoólica de13,9º GL, em caixas com 06 garrafas de 750 ml cada. |
+| Toscanini Reserva | 100 | 600 | Vinho tinto seco, uruguaio, composto de uva Ca-bernet Sauvignon, safra 2010, com graduação al-coólica de 13,4º GL, em caixas com 6 garrafasde 750 ml cada. |
+| Toscanini Reserva | 70 | 420 | Vinho branco seco, uruguaio, composto de uvaChardonnay, safra 2010, com graduação alcoó-lica de 13,4º GL, em caixas com 6 garrafas de750 ml cada. |
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

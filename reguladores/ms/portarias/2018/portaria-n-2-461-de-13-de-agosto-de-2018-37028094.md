@@ -37,4 +37,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>IBGE</p> 			</td> 			<td> 			<p>Município</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>PE</p> 			</td> 			<td> 			<p>261550</p> 			</td> 			<td> 			<p>Tracunhaém</p> 			</td> 		</tr> 	</tbody> </table>
+| UF | IBGE | Município |
+| --- | --- | --- |
+| PE | 261550 | Tracunhaém |

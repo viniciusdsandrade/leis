@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66885/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66885"
-sha256_texto: "f263cc63cea1b5a3d055b2d50b7c304aafcd5626e90cd0f639a376612d0610d8"
+sha256_texto: "9c58c93f5d7c2dbb24eedbd84ba0882fec84a6aad3e17ae608e6f70e8de6d876"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SPO nº 8, de 3 de agosto de 2015
@@ -25,19 +25,36 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL EM SÃO PAULO, no us
 
 1\. Incluir no Registro de Ajudantes de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>174.746.098-27</p>  		</td>  		<td>  			<p>SANDRO  			RICARDO MORETTI</p>  		</td>  		<td>  			<p>10314.724269/2015-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>333.263.648-06</p>  		</td>  		<td>  			<p>LUIZ  			SCABIO JUNIOR</p>  		</td>  		<td>  			<p>10314.724388/2015-42</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>439.468.518-43</p>  		</td>  		<td>  			<p>VINICIUS  			PAGOTO DE MIRANDA</p>  		</td>  		<td>  			<p>10314.724983/2015-88</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>441.461.588-77</p>  		</td>  		<td>  			<p>CAROLINA  			CAVALCANTI MARIGHETTI</p>  		</td>  		<td>  			<p>10314.725070/2015-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>257.545.758-07</p>  		</td>  		<td>  			<p>CARLOS  			EDUARDO TADASHI KATAYAMA</p>  		</td>  		<td>  			<p>10314.725146/2015-76</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>325.579.318-10</p>  		</td>  		<td>  			<p>PRISCILA  			APARECIDA DE SOUZA MUNIZ</p>  		</td>  		<td>  			<p>10314.725216/2015-96</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 174.746.098-27 | SANDRO RICARDO MORETTI | 10314.724269/2015-90 |
+| 333.263.648-06 | LUIZ SCABIO JUNIOR | 10314.724388/2015-42 |
+| 439.468.518-43 | VINICIUS PAGOTO DE MIRANDA | 10314.724983/2015-88 |
+| 441.461.588-77 | CAROLINA CAVALCANTI MARIGHETTI | 10314.725070/2015-89 |
+| 257.545.758-07 | CARLOS EDUARDO TADASHI KATAYAMA | 10314.725146/2015-76 |
+| 325.579.318-10 | PRISCILA APARECIDA DE SOUZA MUNIZ | 10314.725216/2015-96 |
 
 2\. Incluir no Registro de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>309.023.958-23</p>  		</td>  		<td>  			<p>DIEGO  			SIMOES ROXO</p>  		</td>  		<td>  			<p>10314.724260/2015-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>125.850.487-13</p>  		</td>  		<td>  			<p>CRISTIANO  			CARVALHO DA COSTA</p>  		</td>  		<td>  			<p>10314.724359/2015-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>200.010.488-64</p>  		</td>  		<td>  			<p>LUIS  			CARLOS DA SILVA</p>  		</td>  		<td>  			<p>10314.725114/2015-71</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 309.023.958-23 | DIEGO SIMOES ROXO | 10314.724260/2015-89 |
+| 125.850.487-13 | CRISTIANO CARVALHO DA COSTA | 10314.724359/2015-81 |
+| 200.010.488-64 | LUIS CARLOS DA SILVA | 10314.725114/2015-71 |
 
 3\. Cancelar, no Registro de Ajudantes de Despachantes Aduaneiros, as seguintes inscrições, em virtude da inclusão dos interessados no Registro de Despachantes Aduaneiros:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>309.023.958-23</p>  		</td>  		<td>  			<p>DIEGO  			SIMOES ROXO</p>  		</td>  		<td>  			<p>10314.724260/2015-89</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>125.850.487-13</p>  		</td>  		<td>  			<p>CRISTIANO  			CARVALHO DA COSTA</p>  		</td>  		<td>  			<p>10314.724359/2015-81</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>200.010.488-64</p>  		</td>  		<td>  			<p>LUIS  			CARLOS DA SILVA</p>  		</td>  		<td>  			<p>10314.725114/2015-71</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 309.023.958-23 | DIEGO SIMOES ROXO | 10314.724260/2015-89 |
+| 125.850.487-13 | CRISTIANO CARVALHO DA COSTA | 10314.724359/2015-81 |
+| 200.010.488-64 | LUIS CARLOS DA SILVA | 10314.725114/2015-71 |
 
 4\. Cancelar, no Registro de Ajudante de Despachantes Aduaneiros, a seguinte inscrição, em virtude de renúncia expressa do interessado:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>148.896.028-36</p>  		</td>  		<td>  			<p>MARCOS  			ROBERTO SABINO</p>  		</td>  		<td>  			<p>10314.725364/2015-19</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 148.896.028-36 | MARCOS ROBERTO SABINO | 10314.725364/2015-19 |
 
 JOAO DE FIGUEIREDO CRUZ
 

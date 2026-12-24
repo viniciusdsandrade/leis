@@ -35,4 +35,8 @@ CAIO MARIO PAES DE ANDRADE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO</p></td>      <td rowspan="1" colspan="1"><p>ESCOLARIDADE</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agente Federal de Execução Penal</p></td>      <td rowspan="1" colspan="1"><p>NI</p></td>      <td rowspan="1" colspan="1"><p>294</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Especialista Federal em Assistência à Execução Penal</p></td>      <td rowspan="1" colspan="1"><p>NS</p></td>      <td rowspan="1" colspan="1"><p>15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>309</p></td>     </tr>    </tbody>   </table>
+| CARGO | ESCOLARIDADE | QUANTIDADE |
+| --- | --- | --- |
+| Agente Federal de Execução Penal | NI | 294 |
+| Especialista Federal em Assistência à Execução Penal | NS | 15 |
+| TOTAL |  | 309 |

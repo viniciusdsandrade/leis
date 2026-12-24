@@ -157,7 +157,25 @@ Revisão do ECF da marca OLIVETTI, tipo ECF-IF, modelo ECF-IF PR4/F, aprovado pe
 
 2.5.4. a placa fiscal possui os seguintes jumpers, conectores, interruptores e portas de comunicação:
 
-<table><tr><td>     <p>      Identificação     </p>    </td>    <td>     <p>      Tipo de Jumper     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      ST1     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Habilita/Desabilita a intervenção técnica     </p>    </td>   </tr><tr><td>     <p>      ST2     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>                          Permite    colocar a memória de trabalho no estado de iniciação     </p>    </td>   </tr><tr><td>     <p>      ST3     </p>    </td>    <td>     <p>      Fio fechado 1x2     </p>    </td>    <td>     <p>                          Seleção da    memória do Software Básico     </p>    </td>   </tr><tr><td>     <p>      ST4     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Conexão com o botão fiscal     </p>    </td>   </tr><tr><td>     <p>      ST6     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Define capacidade da memória fiscal     </p>    </td>   </tr><tr><td>     <p>      ST7     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Define capacidade da memória fiscal     </p>    </td>   </tr><tr><td>     <p>      ST8     </p>    </td>    <td>     <p>      Barra de pinos 1x2     </p>    </td>    <td>     <p>      Habilita/Desabilita a programação do relógio     </p>    </td>   </tr><tr><td>     <p>      ST9     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Define capacidade da memória fiscal     </p>    </td>   </tr><tr><td>     <p>      ST10     </p>    </td>    <td>     <p>      Fio fechado 2x3     </p>    </td>    <td>     <p>      Seleção do tamanho da Memória Software Básico     </p>    </td>   </tr><tr><td>     <p>      Identificação     </p>    </td>    <td>     <p>      Tipo de Conector     </p>    </td>    <td>     <p>      Função     </p>    </td>   </tr><tr><td>     <p>      CN1     </p>    </td>    <td>     <p>      Barra de pinos 1x6     </p>    </td>    <td>     <p>      Conexão do leitor de cartão magnético     </p>    </td>   </tr><tr><td>     <p>      CN2     </p>    </td>    <td>     <p>      Barra de pinos 1x3     </p>    </td>    <td>     <p>                          Conexão ao    botão de Reset     </p>    </td>   </tr><tr><td>     <p>             CN3       </p><p></p>               </td>    <td>     <p>                                    DB9 Fêmea       </p><p></p>               </td>    <td>     <p>                                         Comunicação com o PC     </p>    </td>   </tr><tr><td>     <p>      CN4     </p>    </td>    <td>     <p>      Barra de pinos 2x3     </p>    </td>    <td>     <p>      Interface de comunicação com a placa de controle do    mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      CN6     </p>    </td>    <td>     <p>      Barra de pinos 2x17     </p>    </td>    <td>     <p>      Interface com Memória Fiscal     </p>    </td>   </tr><tr><td>     <p>      CN8     </p>    </td>    <td>     <p>      RJ11     </p>    </td>    <td>     <p>      Interface com gaveta de valores     </p>    </td>   </tr><tr><td>     <p>             CN10       </p><p></p>               </td>    <td>     <p>             Header                              1x4       </p><p></p>               </td>    <td>     <p>      Alimentação DC da placa controladora fiscal     </p>    </td>   </tr></table>
+| Identificação | Tipo de Jumper | Função |
+| --- | --- | --- |
+| ST1 | Barra de pinos 1x2 | Habilita/Desabilita a intervenção técnica |
+| ST2 | Barra de pinos 1x2 | Permite colocar a memória de trabalho no estado de iniciação |
+| ST3 | Fio fechado 1x2 | Seleção da memória do Software Básico |
+| ST4 | Barra de pinos 1x2 | Conexão com o botão fiscal |
+| ST6 | Fio fechado 2x3 | Define capacidade da memória fiscal |
+| ST7 | Fio fechado 2x3 | Define capacidade da memória fiscal |
+| ST8 | Barra de pinos 1x2 | Habilita/Desabilita a programação do relógio |
+| ST9 | Fio fechado 2x3 | Define capacidade da memória fiscal |
+| ST10 | Fio fechado 2x3 | Seleção do tamanho da Memória Software Básico |
+| Identificação | Tipo de Conector | Função |
+| CN1 | Barra de pinos 1x6 | Conexão do leitor de cartão magnético |
+| CN2 | Barra de pinos 1x3 | Conexão ao botão de Reset |
+| CN3 | DB9 Fêmea | Comunicação com o PC |
+| CN4 | Barra de pinos 2x3 | Interface de comunicação com a placa de controle do mecanismo impressor |
+| CN6 | Barra de pinos 2x17 | Interface com Memória Fiscal |
+| CN8 | RJ11 | Interface com gaveta de valores |
+| CN10 | Header 1x4 | Alimentação DC da placa controladora fiscal |
 
 2.5.5. Memória Fiscal:
 

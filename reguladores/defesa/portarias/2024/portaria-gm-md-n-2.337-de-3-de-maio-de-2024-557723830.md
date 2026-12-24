@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 42a Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>PRODE</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL/CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>HILAB LENS</p></td>      <td rowspan="1" colspan="1"><p>HI TECHNOLOGIES LTDA</p><p>07.111.023/0001-12</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | PRODE | NOME EMPRESARIAL/CNPJ |
+| --- | --- | --- |
+| 1. | HILAB LENS | HI TECHNOLOGIES LTDA<br>07.111.023/0001-12 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

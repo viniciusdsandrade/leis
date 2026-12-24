@@ -95,7 +95,13 @@ I -parcelada até o número máximo de 24 (vinte e quatro) parcelas mensais e su
 
 II - reduzidos progressivamente os encargos moratórios de acordo com o número de parcelas na seguinte proporção:
 
-<table><tr></tr><tr><td><p>Quantidade de Parcelas</p></td><td><p>Desconto Multa</p></td><td><p>Desconto Juros</p></td></tr><tr><td><p>ÚNICA</p></td><td><p>100%</p></td><td><p>100%</p></td></tr><tr><td><p>2 a 6</p></td><td><p>80%</p></td><td><p>80%</p></td></tr><tr><td><p>7 a 12</p></td><td><p>60%</p></td><td><p>60%</p></td></tr><tr><td><p>13 a 18</p></td><td><p>40%</p></td><td><p>40%</p></td></tr><tr><td><p>19 a 24</p></td><td><p>20%</p></td><td><p>20%</p></td></tr></table>
+| Quantidade de Parcelas | Desconto Multa | Desconto Juros |
+| --- | --- | --- |
+| ÚNICA | 100% | 100% |
+| 2 a 6 | 80% | 80% |
+| 7 a 12 | 60% | 60% |
+| 13 a 18 | 40% | 40% |
+| 19 a 24 | 20% | 20% |
 
 **§ 1º** - A totalização de que trata o caput deste artigo abrangerá todos os débitos descritos no art. 1º desta Resolução existentes em nome do Profissional de Educação Física e/ou da Pessoa Jurídica, observado o disposto no parágrafo 1º do art. 1º deste normativo.
 

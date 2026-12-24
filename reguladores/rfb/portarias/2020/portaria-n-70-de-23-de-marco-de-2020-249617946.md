@@ -57,44 +57,389 @@ FRANCISCO LESSA RIBEIRO JUNIOR
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>ANEXO I</p></td></tr><tr><td><p>Equipe de Contencioso Administrativo (ECOA)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Salvador/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Ricardo José Dantas de Santana</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>José Ivan Brito Dantas</p></td></tr><tr><td><p>Competência: gerir e executar as atividades do contencioso fiscal decorrentes de lançamento de ofício ou eletrônico, nos termos dos incisos IV, V e VIII do art. 284, do Regimento Interno da RFB; gerir e executar os procedimentos de controle dos processos de representação fiscal para fins penais, nos termos do inciso I, do art. 284, do Regimento Interno da RFB.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Anádia Santos Arimatéa</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Ataã Damuedo Doria Prata</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Carlos Alberto de Andrade Rocha</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Daniela Ribeiro de Andrade</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ernany Barbosa Pamplona</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Gustavo Moreira Pujals Wisnheski</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>José César Bittencourt Andrade</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Leonardo Caldas Nunes Pereira</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Luciane Santos Nogueira Guimarães</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Suzana Patrícia Bezerra Rocha</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Tereza Cristina Rocha Bélico</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO I |  |  |
+| --- | --- | --- |
+| Equipe de Contencioso Administrativo (ECOA) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Salvador/BA |  |
+| Supervisor de Equipe | Ricardo José Dantas de Santana |  |
+| Supervisor de Equipe Substituto | José Ivan Brito Dantas |  |
+| Competência: gerir e executar as atividades do contencioso fiscal decorrentes de lançamento de ofício ou eletrônico, nos termos dos incisos IV, V e VIII do art. 284, do Regimento Interno da RFB; gerir e executar os procedimentos de controle dos processos de representação fiscal para fins penais, nos termos do inciso I, do art. 284, do Regimento Interno da RFB. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Anádia Santos Arimatéa | Analista-Tributário - DRF/AJU | Integral |
+| Ataã Damuedo Doria Prata | Analista-Tributário - DRF/AJU | Integral |
+| Carlos Alberto de Andrade Rocha | Analista-Tributário - DRF/SDR | Integral |
+| Daniela Ribeiro de Andrade | Analista-Tributário - DRF/SDR | Integral |
+| Ernany Barbosa Pamplona | Analista-Tributário - DRF/FSA | Integral |
+| Gustavo Moreira Pujals Wisnheski | Analista-Tributário - DRF/SDR | Integral |
+| José César Bittencourt Andrade | Analista-Tributário - DRF/SDR | Integral |
+| Leonardo Caldas Nunes Pereira | Analista-Tributário - DRF/FSA | Integral |
+| Luciane Santos Nogueira Guimarães | Analista-Tributário - DRF/SDR | Integral |
+| Suzana Patrícia Bezerra Rocha | Analista-Tributário - DRF/SDR | Integral |
+| Tereza Cristina Rocha Bélico | Analista-Tributário - DRF/SDR | Integral |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>ANEXO II</p></td></tr><tr><td><p>Equipe de Revisão do Crédito Tributário (EREV)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Aracaju/SE</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Alex Alves Carvalho</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Sérgio Campelo Ramiro</p></td></tr><tr><td><p>Competência: realizar a revisão do crédito tributário fazendário constituído por declaração da pessoa jurídica (exceto DCOMP), bem como do crédito tributário previdenciário constituído por declaração ou por confissão de dívida, quando comprovado, em ambos os casos, erro de fato, nos termos do inciso IV do art. 284, do Regimento Interno da RFB, do inciso III, do art. 145, do inciso VIII do art. 149, e do art. 204, todos do Código Tributário Nacional; realizar a revisão do crédito tributário fazendário ou previdenciário, por erro de pagamento, nos termos do art. 284, IV, do Regimento Interno da RFB; realizar a revisão do crédito tributário fazendário ou previdenciário constituído por multa por atraso na entrega da declaração, quando comprovado erro de fato, nos termos do art. 284, IV, do Regimento Interno RFB, do inciso III, do art. 145, do inciso VIII do art. 149, e do art. 204, todos do Código Tributário Nacional; realizar a revisão de ofício dos</p></td></tr><tr><td><p>créditos tributários lançados, inscritos ou não em Dívida Ativa da União, no âmbito de suas competências, nos termos do inciso IV do art. 284, e do inciso IV do art. 286, do Regimento Interno da RFB; realizar a revisão do crédito tributário, se for o caso, oriundo das Malhas GFIP e DCTF, quando comprovado erro de fato, nos termos do inciso IV do art. 284, do Regimento Interno da RFB, do inciso III, do art. 145, do inciso VIII do art. 149, e do art. 204, todos do Código Tributário nacional; realizar a análise de conversão de DARF em GPS e vice-versa (exceto de códigos relativos aos parcelamentos), encaminhando à ECRE para operacionalização, nos termos do art. 16-A da IN SRF nº 672/2006; cancelar e reativar declarações (exceto DCOMP) de pessoas físicas e jurídicas, nos termos do inciso III do art. 336, do Regimento Interno da RFB.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Adriana Barreto Plácido Gonzalez</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Alexandre Gentil Sena Gomes</p></td><td><p>Auditor-Fiscal - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Aluísio de Andrade Lima Neto</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ana Melo Fialho</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Anna Christina Lima Diniz da Silva Nascimento</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Clarice Kist Ibiapino</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Delma Teixeira de Souza</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Denys Souza Santos</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Domingos de Azevedo Milheiro Filho</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Erika Loiola de Oliveira</p></td><td><p>Auditor-Fiscal - DRF/ SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Gean Barreto de Melo</p></td><td><p>Auditor-Fiscal - DRF/ SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Geovânio Correia Brito</p></td><td><p>Auditor-Fiscal - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Gerusa Angélica Mota Melo</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Grazielle da Hora Barauna</p></td><td><p>Analista do Seguro Social - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Greico de Carvalho Pinto</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Helder Barros Góes</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Isabela Freire de Oliveira Santos Rossi</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ítalo Romano Eduardo</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>João Bosco de Queiroz</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>José Everaldo de Araújo Junior</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Lázaro Coutinho de Oliveira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Leandro Evangelista de Souza</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Leonardo Mello Nunes</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Marcio André Lima de Franca</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Marco Antônio Sanches</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Conceição Colavolpe Nogueira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Osvaldo Augusto Teixeira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Otávio Santos de Carvalho</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Paulo Antônio Ferreira Sylvestre</p></td><td><p>Auditor-Fiscal - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Paulo José da Silva</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Regina Célia Prata Pedroso</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Rita de Cássia Frazão</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Roberta Caetano Rybka</p></td><td><p>Analista-Tributário - DRF/ SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Sandro Nery Dortas Montargil</p></td><td><p>Analista do Seguro Social - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Simone Maria Martins Araújo Santos</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Walternei Lopes do Nascimento</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Zózimo Viana Brito</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO II |  |  |
+| --- | --- | --- |
+| Equipe de Revisão do Crédito Tributário (EREV) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Aracaju/SE |  |
+| Supervisor de Equipe | Alex Alves Carvalho |  |
+| Supervisor de Equipe Substituto | Sérgio Campelo Ramiro |  |
+| Competência: realizar a revisão do crédito tributário fazendário constituído por declaração da pessoa jurídica (exceto DCOMP), bem como do crédito tributário previdenciário constituído por declaração ou por confissão de dívida, quando comprovado, em ambos os casos, erro de fato, nos termos do inciso IV do art. 284, do Regimento Interno da RFB, do inciso III, do art. 145, do inciso VIII do art. 149, e do art. 204, todos do Código Tributário Nacional; realizar a revisão do crédito tributário fazendário ou previdenciário, por erro de pagamento, nos termos do art. 284, IV, do Regimento Interno da RFB; realizar a revisão do crédito tributário fazendário ou previdenciário constituído por multa por atraso na entrega da declaração, quando comprovado erro de fato, nos termos do art. 284, IV, do Regimento Interno RFB, do inciso III, do art. 145, do inciso VIII do art. 149, e do art. 204, todos do Código Tributário Nacional; realizar a revisão de ofício dos |  |  |
+| créditos tributários lançados, inscritos ou não em Dívida Ativa da União, no âmbito de suas competências, nos termos do inciso IV do art. 284, e do inciso IV do art. 286, do Regimento Interno da RFB; realizar a revisão do crédito tributário, se for o caso, oriundo das Malhas GFIP e DCTF, quando comprovado erro de fato, nos termos do inciso IV do art. 284, do Regimento Interno da RFB, do inciso III, do art. 145, do inciso VIII do art. 149, e do art. 204, todos do Código Tributário nacional; realizar a análise de conversão de DARF em GPS e vice-versa (exceto de códigos relativos aos parcelamentos), encaminhando à ECRE para operacionalização, nos termos do art. 16-A da IN SRF nº 672/2006; cancelar e reativar declarações (exceto DCOMP) de pessoas físicas e jurídicas, nos termos do inciso III do art. 336, do Regimento Interno da RFB. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Adriana Barreto Plácido Gonzalez | Auditor-Fiscal - DRF/SDR | Integral |
+| Alexandre Gentil Sena Gomes | Auditor-Fiscal - DRF/VCA | Integral |
+| Aluísio de Andrade Lima Neto | Auditor-Fiscal - DRF/FSA | Integral |
+| Ana Melo Fialho | Auditor-Fiscal - DRF/FSA | Integral |
+| Anna Christina Lima Diniz da Silva Nascimento | Analista-Tributário - DRF/SDR | Integral |
+| Clarice Kist Ibiapino | Analista-Tributário - DRF/ITA | Integral |
+| Delma Teixeira de Souza | Auditor-Fiscal - DRF/SDR | Integral |
+| Denys Souza Santos | Auditor-Fiscal - DRF/SDR | Integral |
+| Domingos de Azevedo Milheiro Filho | Auditor-Fiscal - DRF/SDR | Integral |
+| Erika Loiola de Oliveira | Auditor-Fiscal - DRF/ SDR | Integral |
+| Gean Barreto de Melo | Auditor-Fiscal - DRF/ SDR | Integral |
+| Geovânio Correia Brito | Auditor-Fiscal - DRF/VCA | Integral |
+| Gerusa Angélica Mota Melo | Auditor-Fiscal - DRF/SDR | Integral |
+| Grazielle da Hora Barauna | Analista do Seguro Social - DRF/ITA | Integral |
+| Greico de Carvalho Pinto | Analista-Tributário - DRF/FSA | Integral |
+| Helder Barros Góes | Analista-Tributário - DRF/FSA | Integral |
+| Isabela Freire de Oliveira Santos Rossi | Auditor-Fiscal - DRF/SDR | Integral |
+| Ítalo Romano Eduardo | Auditor-Fiscal - DRF/SDR | Integral |
+| João Bosco de Queiroz | Auditor-Fiscal - DRF/AJU | Integral |
+| José Everaldo de Araújo Junior | Analista-Tributário - DRF/AJU | Integral |
+| Lázaro Coutinho de Oliveira | Auditor-Fiscal - DRF/SDR | Integral |
+| Leandro Evangelista de Souza | Analista-Tributário - DRF/ITA | Integral |
+| Leonardo Mello Nunes | Auditor-Fiscal - DRF/SDR | Integral |
+| Marcio André Lima de Franca | Auditor-Fiscal - DRF/AJU | Integral |
+| Marco Antônio Sanches | Auditor-Fiscal - DRF/FSA | Integral |
+| Maria Conceição Colavolpe Nogueira | Auditor-Fiscal - DRF/SDR | Integral |
+| Osvaldo Augusto Teixeira | Auditor-Fiscal - DRF/SDR | Integral |
+| Otávio Santos de Carvalho | Auditor-Fiscal - DRF/SDR | Integral |
+| Paulo Antônio Ferreira Sylvestre | Auditor-Fiscal - DRF/ITA | Integral |
+| Paulo José da Silva | Auditor-Fiscal - DRF/SDR | Integral |
+| Regina Célia Prata Pedroso | Analista-Tributário - DRF/SDR | Integral |
+| Rita de Cássia Frazão | Auditor-Fiscal - DRF/SDR | Integral |
+| Roberta Caetano Rybka | Analista-Tributário - DRF/ SDR | Integral |
+| Sandro Nery Dortas Montargil | Analista do Seguro Social - DRF/ITA | Integral |
+| Simone Maria Martins Araújo Santos | Auditor-Fiscal - DRF/SDR | Integral |
+| Walternei Lopes do Nascimento | Auditor-Fiscal - DRF/FSA | Integral |
+| Zózimo Viana Brito | Auditor-Fiscal - DRF/SDR | Integral |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>ANEXO III</p></td></tr><tr><td><p>Equipe de Execução do Direito Creditório (ECRE)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Salvador/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>André Lepikson Carvalho de Oliveira</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Renata Mendes Araújo</p></td></tr><tr><td><p>Competência: gerir o direito creditório do contribuinte (exceto o reconhecimento do direito creditório), inclusive executar os procedimentos relativos à Malha Débito, no âmbito de sua competência, nos termos do inciso I do art. 286 do Regimento Interno da RFB; preparar, instruir, acompanhar e controlar os processos administrativos de contencioso fiscal, inclusive em relação às matérias objeto de manifestação de inconformidade, no âmbito de sua competência, nos termos do inciso VI do art. 286 do Regimento Interno da RFB; preparar, instruir e</p></td></tr><tr><td><p>acompanhar processos de consulta, nos termos da IN RFB nº 1.396/2013; realizar a revisão de cobrança dos créditos tributários lançados, inscritos ou não em Dívida Ativa da União, no âmbito de suas competências, nos termos do inciso IV do art. 284, e do inciso IV, do art. 286, do Regimento Interno da RFB; operacionalizar a conversão de DARF em GPS e vice-versa nos termos do art. 16-A da IN SRF nº 672/2006.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Alício José Queiroz Pinto Dantas</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Antônio Roque Ferreira Batista</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Daisy Luci Ribeiro de Aragão Hereda</p></td><td><p>Analista do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Eduardo Santana Silva</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Fernando Lima Ribeiro</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Larissa Maria Sampaio Carvalho</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Luciana Dantas Trindade</p></td><td><p>Analista-Tributário - DRF/LFS</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Luciana Noronha Sarmento</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Luís Antônio Joao</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Luiz Caires de Souza</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Marcus Augusto Chagas Sampaio</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Mário Carvalhal Moreno</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Munira Ribeiro Sampaio</p></td><td><p>Assistente Técnico Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Rodrigo Pedra Argollo</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ruy Hermann Soares Macedo</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Sandra Silva Laborda</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Valquíria da Silva Costa</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Vanessa Agra Moura</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Vanessa Quadros Ciacci</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO III |  |  |
+| --- | --- | --- |
+| Equipe de Execução do Direito Creditório (ECRE) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Salvador/BA |  |
+| Supervisor de Equipe | André Lepikson Carvalho de Oliveira |  |
+| Supervisor de Equipe Substituto | Renata Mendes Araújo |  |
+| Competência: gerir o direito creditório do contribuinte (exceto o reconhecimento do direito creditório), inclusive executar os procedimentos relativos à Malha Débito, no âmbito de sua competência, nos termos do inciso I do art. 286 do Regimento Interno da RFB; preparar, instruir, acompanhar e controlar os processos administrativos de contencioso fiscal, inclusive em relação às matérias objeto de manifestação de inconformidade, no âmbito de sua competência, nos termos do inciso VI do art. 286 do Regimento Interno da RFB; preparar, instruir e |  |  |
+| acompanhar processos de consulta, nos termos da IN RFB nº 1.396/2013; realizar a revisão de cobrança dos créditos tributários lançados, inscritos ou não em Dívida Ativa da União, no âmbito de suas competências, nos termos do inciso IV do art. 284, e do inciso IV, do art. 286, do Regimento Interno da RFB; operacionalizar a conversão de DARF em GPS e vice-versa nos termos do art. 16-A da IN SRF nº 672/2006. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Alício José Queiroz Pinto Dantas | Analista-Tributário - DRF/SDR | Integral |
+| Antônio Roque Ferreira Batista | Analista-Tributário - DRF/SDR | Integral |
+| Daisy Luci Ribeiro de Aragão Hereda | Analista do Seguro Social - DRF/SDR | Integral |
+| Eduardo Santana Silva | Analista-Tributário - DRF/AJU | Integral |
+| Fernando Lima Ribeiro | Analista-Tributário - DRF/ITA | Integral |
+| Larissa Maria Sampaio Carvalho | Analista-Tributário - DRF/SDR | Integral |
+| Luciana Dantas Trindade | Analista-Tributário - DRF/LFS | Parcial - 50% |
+| Luciana Noronha Sarmento | Analista-Tributário - DRF/FSA | Integral |
+| Luís Antônio Joao | Analista-Tributário - DRF/AJU | Integral |
+| Luiz Caires de Souza | Analista-Tributário - DRF/FSA | Integral |
+| Marcus Augusto Chagas Sampaio | Analista-Tributário - DRF/SDR | Integral |
+| Mário Carvalhal Moreno | Analista-Tributário - DRF/ITA | Integral |
+| Munira Ribeiro Sampaio | Assistente Técnico Administrativo - DRF/SDR | Integral |
+| Rodrigo Pedra Argollo | Analista-Tributário - DRF/FSA | Integral |
+| Ruy Hermann Soares Macedo | Analista-Tributário - DRF/VCA | Integral |
+| Sandra Silva Laborda | Analista-Tributário - DRF/ITA | Integral |
+| Valquíria da Silva Costa | Analista-Tributário - DRF/SDR | Integral |
+| Vanessa Agra Moura | Analista-Tributário - DRF/SDR | Integral |
+| Vanessa Quadros Ciacci | Analista-Tributário - DRF/VCA | Integral |
 
 ## ANEXO IV
 
-<table><tr></tr><tr><td><p>ANEXO IV</p></td></tr><tr><td><p>Equipe de Benefícios Fiscais (EBENF)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Feira de Santana/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Leandro Cardoso Santos</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Vítor Silvany Ramos</p></td></tr><tr><td><p>Competência: analisar imunidades, isenções e incentivos fiscais e proceder à inclusão e à exclusão de contribuintes em regimes especiais ou diferenciados de tributação, respectivamente, nos termos dos incisos III e VIII, do art. 286, do Regimento Interno da RFB; preparar, instruir, acompanhar e controlar os processos administrativos de contencioso fiscal, inclusive em relação às matérias objeto de manifestação de inconformidade, no âmbito de sua competência, nos termos do inciso VI, do art. 286, do Regimento Interno da RFB; tratar os processos relativos aos convênios de ITR com os municípios, nos termos da IN RFB nº 1.640, de 11 de maio de 2016.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Fernando Vitório Freitas Fonseca</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Francisco Thadeu de Souza Rabello Cavalcanti</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Márcio Pinto Marinho</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Nelson Gualberto de Souza Junior</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Pedro Fonseca Neto</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Ricardo Olímpio Scavuzzi de Souza</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Rony de Lemos Britto Balthazar</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Silvano Alves Rolemberg Mendonca</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO IV |  |  |
+| --- | --- | --- |
+| Equipe de Benefícios Fiscais (EBENF) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Feira de Santana/BA |  |
+| Supervisor de Equipe | Leandro Cardoso Santos |  |
+| Supervisor de Equipe Substituto | Vítor Silvany Ramos |  |
+| Competência: analisar imunidades, isenções e incentivos fiscais e proceder à inclusão e à exclusão de contribuintes em regimes especiais ou diferenciados de tributação, respectivamente, nos termos dos incisos III e VIII, do art. 286, do Regimento Interno da RFB; preparar, instruir, acompanhar e controlar os processos administrativos de contencioso fiscal, inclusive em relação às matérias objeto de manifestação de inconformidade, no âmbito de sua competência, nos termos do inciso VI, do art. 286, do Regimento Interno da RFB; tratar os processos relativos aos convênios de ITR com os municípios, nos termos da IN RFB nº 1.640, de 11 de maio de 2016. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Fernando Vitório Freitas Fonseca | Auditor-Fiscal - DRF/SDR | Integral |
+| Francisco Thadeu de Souza Rabello Cavalcanti | Auditor-Fiscal - DRF/FSA | Integral |
+| Márcio Pinto Marinho | Auditor-Fiscal - DRF/FSA | Integral |
+| Nelson Gualberto de Souza Junior | Auditor-Fiscal - DRF/SDR | Integral |
+| Pedro Fonseca Neto | Analista-Tributário - DRF/AJU | Integral |
+| Ricardo Olímpio Scavuzzi de Souza | Analista-Tributário - DRF/FSA | Integral |
+| Rony de Lemos Britto Balthazar | Auditor-Fiscal - DRF/SDR | Integral |
+| Silvano Alves Rolemberg Mendonca | Auditor-Fiscal - DRF/AJU | Integral |
 
 ## ANEXO V
 
-<table><tr></tr><tr><td><p>ANEXO V</p></td></tr><tr><td><p>Equipe de Cadastros (ECAD)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Salvador/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Cid Marocci Goncalves da Silva</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Patrícia Sena de Souza</p></td></tr><tr><td><p>Competência: gerir e executar os procedimentos necessários à atualização de ofício dos cadastros da RFB, nos termos do inciso VI do art. 284 do Regimento Interno da RFB, bem como gerir e executar as atividades relativas aos cadastros da RFB, de que trata o art. 311 do Regimento Interno da RFB.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Átila Leite Novaes</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Carlos André Vieira Santana</p></td><td><p>Assistente Técnico Administrativo - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Denise Andrade Gomes</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Emanuela Carneiro</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Eraldo Lemos Leal</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Fábio Matos Ribas Santos</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Flávia Auto de Souza Leão</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Graça Maria de Matos Souza</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ivaldo Freaza Luz</p></td><td><p>Assistente Técnico Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>José Carlos Santos Britto</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Juliana Bárbara Vieira de Macedo Santos</p></td><td><p>Assistente Técnico Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Mário Augusto Borges de Araújo</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Mariza Oliveira Santos</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Odair Ambrósio</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Renata Bárbara Carvalho Sacchi de Oliveira</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Sheila Santos Andrade</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Sílio Dutra Barreto</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Tácio Nunes Souza Silva</p></td><td><p>Técnico do Seguro Social - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Vera Lúcia da Costa Alves</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO V |  |  |
+| --- | --- | --- |
+| Equipe de Cadastros (ECAD) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Salvador/BA |  |
+| Supervisor de Equipe | Cid Marocci Goncalves da Silva |  |
+| Supervisor de Equipe Substituto | Patrícia Sena de Souza |  |
+| Competência: gerir e executar os procedimentos necessários à atualização de ofício dos cadastros da RFB, nos termos do inciso VI do art. 284 do Regimento Interno da RFB, bem como gerir e executar as atividades relativas aos cadastros da RFB, de que trata o art. 311 do Regimento Interno da RFB. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Átila Leite Novaes | Analista-Tributário - DRF/ITA | Integral |
+| Carlos André Vieira Santana | Assistente Técnico Administrativo - DRF/FSA | Parcial - 50% |
+| Denise Andrade Gomes | Analista-Tributário - DRF/AJU | Integral |
+| Emanuela Carneiro | Analista-Tributário - DRF/SDR | Integral |
+| Eraldo Lemos Leal | Analista-Tributário - DRF/SDR | Integral |
+| Fábio Matos Ribas Santos | Técnico do Seguro Social - DRF/SDR | Parcial - 50% |
+| Flávia Auto de Souza Leão | Analista-Tributário - DRF/AJU | Integral |
+| Graça Maria de Matos Souza | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Ivaldo Freaza Luz | Assistente Técnico Administrativo - DRF/SDR | Integral |
+| José Carlos Santos Britto | Analista-Tributário - DRF/VCA | Integral |
+| Juliana Bárbara Vieira de Macedo Santos | Assistente Técnico Administrativo - DRF/SDR | Integral |
+| Mário Augusto Borges de Araújo | Analista-Tributário - DRF/FSA | Integral |
+| Mariza Oliveira Santos | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Odair Ambrósio | Analista-Tributário - DRF/AJU | Integral |
+| Renata Bárbara Carvalho Sacchi de Oliveira | Assistente Técnico-Administrativo - DRF/SDR | Integral |
+| Sheila Santos Andrade | Assistente Técnico-Administrativo - DRF/SDR | Integral |
+| Sílio Dutra Barreto | Analista-Tributário - DRF/VCA | Integral |
+| Tácio Nunes Souza Silva | Técnico do Seguro Social - DRF/ITA | Integral |
+| Vera Lúcia da Costa Alves | Analista-Tributário - DRF/AJU | Integral |
 
 ## ANEXO VI
 
-<table><tr></tr><tr><td><p>ANEXO VI</p></td></tr><tr><td><p>Equipe de Contencioso Judicial (ECOJ)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Feira de Santana/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Nara Ferreira Ramos</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Karina Moniz de Aragão Marques de Souza</p></td></tr><tr><td><p>Competência: analisar e acompanhar as ações judiciais nos termos do inciso III, do art. 284 do Regimento Interno da RFB, particularmente, controlar os créditos tributários com exigibilidade suspensa por medida judicial e acompanhar as demais ações judiciais de interesse da Administração Tributária e informar as providências necessárias aos setores competentes; gerenciar as demandas judiciais acerca de laudos periciais, encaminhando aos setores competentes, se necessário; analisar pedidos de revisão de débitos, quando decorrentes de decisão ou depósito judicial e elaborar cálculos decorrentes de demandas judiciais relativas a tributos administrados pela RFB.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Ademilton Saldanha de Oliveira</p></td><td><p>Auditor-Fiscal - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Alexandre Freixo</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Braulindo Costa da Cruz</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Davi Santos Morais</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Delmo Pedreira Martins da Silva</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Diogo Garrido de Carvalho</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Edson Wander Barreto</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Eduardo Jorge Azzi Gantois</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Eunides Ramos da Cruz</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Fernanda Cristina Ramos Costa Lessa</p></td><td><p>Assistente Técnico Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Fernando Paraíso Lima</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Flávia Veloso Ramos de Queiroz</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Francisco Roberto Silva Teixeira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Geniberto Sousa de Araújo</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Gerson Ribeiro dos Santos</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Karina Desiree de Sousa Mendonca</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Lucas Oliveira Andrade</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Luciano Santos da Silva</p></td><td><p>Assistente Técnico Administrativo - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Marcos Jerônimo dos Santos</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Murilo da Costa Costa</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Nilson Correia de Santana Filho</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Peron da Silva Carneiro Filho</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Parcial - 25%</p></td></tr><tr><td><p>Polyana Oliveira Ferreira</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Rodrigo Magalhães Dantas</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Tiago Veras Verçosa Silva</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO VI |  |  |
+| --- | --- | --- |
+| Equipe de Contencioso Judicial (ECOJ) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Feira de Santana/BA |  |
+| Supervisor de Equipe | Nara Ferreira Ramos |  |
+| Supervisor de Equipe Substituto | Karina Moniz de Aragão Marques de Souza |  |
+| Competência: analisar e acompanhar as ações judiciais nos termos do inciso III, do art. 284 do Regimento Interno da RFB, particularmente, controlar os créditos tributários com exigibilidade suspensa por medida judicial e acompanhar as demais ações judiciais de interesse da Administração Tributária e informar as providências necessárias aos setores competentes; gerenciar as demandas judiciais acerca de laudos periciais, encaminhando aos setores competentes, se necessário; analisar pedidos de revisão de débitos, quando decorrentes de decisão ou depósito judicial e elaborar cálculos decorrentes de demandas judiciais relativas a tributos administrados pela RFB. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Ademilton Saldanha de Oliveira | Auditor-Fiscal - DRF/VCA | Integral |
+| Alexandre Freixo | Auditor-Fiscal - DRF/SDR | Integral |
+| Braulindo Costa da Cruz | Auditor-Fiscal - DRF/SDR | Integral |
+| Davi Santos Morais | Analista-Tributário - DRF/SDR | Integral |
+| Delmo Pedreira Martins da Silva | Auditor-Fiscal - DRF/FSA | Integral |
+| Diogo Garrido de Carvalho | Auditor-Fiscal - DRF/FSA | Integral |
+| Edson Wander Barreto | Analista-Tributário - DRF/FSA | Parcial - 50% |
+| Eduardo Jorge Azzi Gantois | Auditor-Fiscal - DRF/FSA | Integral |
+| Eunides Ramos da Cruz | Auditor-Fiscal - DRF/SDR | Integral |
+| Fernanda Cristina Ramos Costa Lessa | Assistente Técnico Administrativo - DRF/SDR | Integral |
+| Fernando Paraíso Lima | Analista-Tributário - DRF/SDR | Integral |
+| Flávia Veloso Ramos de Queiroz | Auditor-Fiscal - DRF/FSA | Integral |
+| Francisco Roberto Silva Teixeira | Auditor-Fiscal - DRF/SDR | Integral |
+| Geniberto Sousa de Araújo | Analista-Tributário - DRF/SDR | Integral |
+| Gerson Ribeiro dos Santos | Auditor-Fiscal - DRF/AJU | Integral |
+| Karina Desiree de Sousa Mendonca | Auditor-Fiscal - DRF/AJU | Integral |
+| Lucas Oliveira Andrade | Analista-Tributário - DRF/SDR | Integral |
+| Luciano Santos da Silva | Assistente Técnico Administrativo - DRF/FSA | Parcial - 50% |
+| Marcos Jerônimo dos Santos | Auditor-Fiscal - DRF/SDR | Integral |
+| Murilo da Costa Costa | Auditor-Fiscal - DRF/FSA | Integral |
+| Nilson Correia de Santana Filho | Auditor-Fiscal - DRF/SDR | Integral |
+| Peron da Silva Carneiro Filho | Auditor-Fiscal - DRF/FSA | Parcial - 25% |
+| Polyana Oliveira Ferreira | Analista-Tributário - DRF/FSA | Integral |
+| Rodrigo Magalhães Dantas | Auditor-Fiscal - DRF/SDR | Integral |
+| Tiago Veras Verçosa Silva | Auditor-Fiscal - DRF/SDR | Integral |
 
 ## ANEXO VII
 
-<table><tr></tr><tr><td><p>ANEXO VII</p></td></tr><tr><td><p>Equipe de Cobrança Administrativa (ECOB)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Vitória da Conquista/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Larissa de Andrade Nascimento Bahia</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Ricardo Gomes Araújo</p></td></tr><tr><td><p>Competência: gerir e executar as atividades de controle e cobrança do crédito tributário, inclusive monitorar e acompanhar os órgãos do poder público, atender os seus expedientes e realizar a retenção, bloqueio e desbloqueio do Fundo de Participação dos Estados e Municípios (FPEM) de valores devidos e não recolhidos, além de preparar e encaminhar processos para inscrição de débitos em Dívida Ativa da União, no âmbito de sua competência, nos termos dos incisos I e VII, do art. 284, e inciso VII do art. 286, todos do Regimento Interno da RFB; executar diligências e proceder ao lançamento do crédito tributário, no âmbito de sua competência, conforme previsto nos incisos I, VII e VIII, do art. 284, do Regimento Interno da RFB; analisar e tratar as Malhas GFIP e DCTF.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Admilson Silva Casé</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Aline Xavier França</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Álvaro de Sousa e Almeida</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Álvaro Mangueira Bastos</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ana Fernanda Neves Matos</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ana Tereza Teixeira Tourinho Costa</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Antônio de Araújo Chaves Neto</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Antônio Rafael Bastos Barretto</p></td><td><p>Técnico do Seguro Social - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Carlos Gomes dos Santos</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Charles Pires Neves</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Christiane Barbosa Behrens Cardoso</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Clemilda Maria Araújo do Nascimento</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Cristiane Ninck Silva</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Daniela Goncalves Cordeiro</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Diana Badaró de Almeida Heleno</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ednaldo Barbosa de Souza</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Emília Maria de Santana</p></td><td><p>Analista do Seguro Social - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Eurico Bartolomeu Ribeiro Filho</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Gabriela Mapurunga Rezende de Sales</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Giuliano Bruno Neves de Lima</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Helio Abreu de Oliveira</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Parcial - 75%</p></td></tr><tr><td><p>Ireni Lins Nunes</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>João Domingos Pinho Oliveira Santos</p></td><td><p>Auditor-Fiscal - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>João Fábio Paolilo Calazans</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Juliana Brandão Brasil</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Laércio Antônio Alves</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Manoela Santos Mutim</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Márcia Ferreira de Andrade Berndt</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Bernadete Anjos Guimarães Silva</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Mônica Lima da Rocha</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Mônica Silva Lima Damasceno</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Rita Maria Cruz Freitas</p></td><td><p>Analista do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Thiago dos Anjos Azevedo</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO VII |  |  |
+| --- | --- | --- |
+| Equipe de Cobrança Administrativa (ECOB) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Vitória da Conquista/BA |  |
+| Supervisor de Equipe | Larissa de Andrade Nascimento Bahia |  |
+| Supervisor de Equipe Substituto | Ricardo Gomes Araújo |  |
+| Competência: gerir e executar as atividades de controle e cobrança do crédito tributário, inclusive monitorar e acompanhar os órgãos do poder público, atender os seus expedientes e realizar a retenção, bloqueio e desbloqueio do Fundo de Participação dos Estados e Municípios (FPEM) de valores devidos e não recolhidos, além de preparar e encaminhar processos para inscrição de débitos em Dívida Ativa da União, no âmbito de sua competência, nos termos dos incisos I e VII, do art. 284, e inciso VII do art. 286, todos do Regimento Interno da RFB; executar diligências e proceder ao lançamento do crédito tributário, no âmbito de sua competência, conforme previsto nos incisos I, VII e VIII, do art. 284, do Regimento Interno da RFB; analisar e tratar as Malhas GFIP e DCTF. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Admilson Silva Casé | Auditor-Fiscal - DRF/FSA | Integral |
+| Aline Xavier França | Analista-Tributário - DRF/SDR | Integral |
+| Álvaro de Sousa e Almeida | Auditor-Fiscal - DRF/SDR | Integral |
+| Álvaro Mangueira Bastos | Analista-Tributário - DRF/VCA | Integral |
+| Ana Fernanda Neves Matos | Analista-Tributário - DRF/VCA | Integral |
+| Ana Tereza Teixeira Tourinho Costa | Analista-Tributário - DRF/VCA | Parcial - 50% |
+| Antônio de Araújo Chaves Neto | Analista-Tributário - DRF/VCA | Integral |
+| Antônio Rafael Bastos Barretto | Técnico do Seguro Social - DRF/ITA | Integral |
+| Carlos Gomes dos Santos | Analista-Tributário - DRF/SDR | Integral |
+| Charles Pires Neves | Auditor-Fiscal - DRF/AJU | Integral |
+| Christiane Barbosa Behrens Cardoso | Analista-Tributário - DRF/SDR | Integral |
+| Clemilda Maria Araújo do Nascimento | Técnico do Seguro Social - DRF/SDR | Integral |
+| Cristiane Ninck Silva | Analista-Tributário - DRF/VCA | Integral |
+| Daniela Goncalves Cordeiro | Analista-Tributário - DRF/VCA | Integral |
+| Diana Badaró de Almeida Heleno | Analista-Tributário - DRF/SDR | Integral |
+| Ednaldo Barbosa de Souza | Analista-Tributário - DRF/VCA | Integral |
+| Emília Maria de Santana | Analista do Seguro Social - DRF/AJU | Integral |
+| Eurico Bartolomeu Ribeiro Filho | Analista-Tributário - DRF/AJU | Integral |
+| Gabriela Mapurunga Rezende de Sales | Analista-Tributário - DRF/SDR | Integral |
+| Giuliano Bruno Neves de Lima | Analista-Tributário - DRF/ITA | Integral |
+| Helio Abreu de Oliveira | Analista-Tributário - DRF/VCA | Parcial - 75% |
+| Ireni Lins Nunes | Analista-Tributário - DRF/SDR | Integral |
+| João Domingos Pinho Oliveira Santos | Auditor-Fiscal - DRF/VCA | Integral |
+| João Fábio Paolilo Calazans | Auditor-Fiscal - DRF/SDR | Integral |
+| Juliana Brandão Brasil | Analista-Tributário - DRF/VCA | Integral |
+| Laércio Antônio Alves | Auditor-Fiscal - DRF/SDR | Integral |
+| Manoela Santos Mutim | Analista-Tributário - DRF/ITA | Integral |
+| Márcia Ferreira de Andrade Berndt | Auditor-Fiscal - DRF/SDR | Integral |
+| Maria Bernadete Anjos Guimarães Silva | Técnico do Seguro Social - DRF/SDR | Integral |
+| Mônica Lima da Rocha | Analista-Tributário - DRF/SDR | Integral |
+| Mônica Silva Lima Damasceno | Auditor-Fiscal - DRF/SDR | Integral |
+| Rita Maria Cruz Freitas | Analista do Seguro Social - DRF/SDR | Integral |
+| Thiago dos Anjos Azevedo | Auditor-Fiscal - DRF/FSA | Integral |
 
 ## ANEXO VIII
 
-<table><tr></tr><tr><td><p>ANEXO VIII</p></td></tr><tr><td><p>Equipe de Parcelamento (EPAR)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Aracaju/SE</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Anderson Melo Rodrigues</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Joroaldo dos Santos Brito</p></td></tr><tr><td><p>Competência: gerir e executar procedimentos referentes a todas as modalidades de parcelamentos, convencionais e especiais, nos termos do inciso II, do art. 284 do Regimento Interno da RFB; preparar, instruir, acompanhar e controlar os processos administrativos de contencioso fiscal, inclusive em relação às matérias objeto de manifestação de inconformidade, no âmbito de sua competência, nos termos dos inciso V, do art. 284 do Regimento Interno da RFB; realizar a revisão de cobrança dos créditos tributários lançados, inscritos ou não em Dívida Ativa da União, no âmbito de sua competência, nos termos do inciso do art. 284, e do inciso IV do art. 286, ambos do Regimento Interno da RFB; realizar a análise de conversão de DARF em GPS e vice-versa relativamente aos códigos de receita de parcelamentos, encaminhando à ECRE para operacionalização, nos termos do art. 16-A da IN SRF nº 672/2006.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Antônio Ualace Bispo Pinho</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Arthur Henrique de Azevedo Santana</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Daniel de Oliveira Santana</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Edmundo Conceição dos Santos</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ednalva Alves Pinto</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Eline Brunet de Aragão Santana</p></td><td><p>Assistente Técnico-Administrativo - DRF/AJU</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Érica Miranda Fonseca Moreira</p></td><td><p>Analista-Tributário - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Fernanda Fernandes Pereira</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Gabriela Ito Sakurai</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>George Augusto Pereira de Moura</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Gilvânio Alves dos Santos</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Janaína da Fonseca Araújo</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>José Carlos Porto de Moraes Rego</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>José Reinaldo Bastos Rodrigues</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Josué Queirós Fonseca Neto</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Junilde Pereira Marques Monteiro</p></td><td><p>Técnico do Seguro Social - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Jussara Vieira Silveira</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Laura Rodrigues Nunes</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Lourinete Bernardes Bezerra da Silva</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Luciana Alves de Souza</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Luiz Pinto Façanha Júnior</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria do Socorro Pinto Silva</p></td><td><p>Agente Administrativo - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Goretti Ribeiro de Santana</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Natália Rego Coelho Moreira</p></td><td><p>Assistente Técnico Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Rafael Nunes da Silva</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Rayner Viana Azar</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Renato Assunção Bastos</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Ritha de Cássia Moraes Mendonça Almeida</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Roberta Góes Soares de Melo</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Saulo Brasil Felix</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Sérgio Luis Menezes de Oliveira</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Tarsila Moreira Rocha</p></td><td><p>Analista-Tributário - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Thayla Abreu Oliveira Silva dos Anjos</p></td><td><p>Analista-Tributário - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Ulisses Paiva do Nascimento</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Valni de Souza</p></td><td><p>Analista do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Vanuza da Silva Gomes</p></td><td><p>Assistente Técnico Administrativo - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Vera Lúcia Andrade Evangelista</p></td><td><p>Técnico do Seguro Social - DRF/FSA</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO VIII |  |  |
+| --- | --- | --- |
+| Equipe de Parcelamento (EPAR) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Aracaju/SE |  |
+| Supervisor de Equipe | Anderson Melo Rodrigues |  |
+| Supervisor de Equipe Substituto | Joroaldo dos Santos Brito |  |
+| Competência: gerir e executar procedimentos referentes a todas as modalidades de parcelamentos, convencionais e especiais, nos termos do inciso II, do art. 284 do Regimento Interno da RFB; preparar, instruir, acompanhar e controlar os processos administrativos de contencioso fiscal, inclusive em relação às matérias objeto de manifestação de inconformidade, no âmbito de sua competência, nos termos dos inciso V, do art. 284 do Regimento Interno da RFB; realizar a revisão de cobrança dos créditos tributários lançados, inscritos ou não em Dívida Ativa da União, no âmbito de sua competência, nos termos do inciso do art. 284, e do inciso IV do art. 286, ambos do Regimento Interno da RFB; realizar a análise de conversão de DARF em GPS e vice-versa relativamente aos códigos de receita de parcelamentos, encaminhando à ECRE para operacionalização, nos termos do art. 16-A da IN SRF nº 672/2006. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Antônio Ualace Bispo Pinho | Analista-Tributário - DRF/FSA | Integral |
+| Arthur Henrique de Azevedo Santana | Analista-Tributário - DRF/SDR | Integral |
+| Daniel de Oliveira Santana | Analista-Tributário - DRF/SDR | Integral |
+| Edmundo Conceição dos Santos | Analista-Tributário - DRF/SDR | Integral |
+| Ednalva Alves Pinto | Analista-Tributário - DRF/VCA | Integral |
+| Eline Brunet de Aragão Santana | Assistente Técnico-Administrativo - DRF/AJU | Parcial - 50% |
+| Érica Miranda Fonseca Moreira | Analista-Tributário - DRF/VCA | Integral |
+| Fernanda Fernandes Pereira | Assistente Técnico-Administrativo - DRF/SDR | Integral |
+| Gabriela Ito Sakurai | Analista-Tributário - DRF/SDR | Integral |
+| George Augusto Pereira de Moura | Analista-Tributário - DRF/FSA | Integral |
+| Gilvânio Alves dos Santos | Analista-Tributário - DRF/AJU | Integral |
+| Janaína da Fonseca Araújo | Analista-Tributário - DRF/FSA | Integral |
+| José Carlos Porto de Moraes Rego | Técnico do Seguro Social - DRF/SDR | Integral |
+| José Reinaldo Bastos Rodrigues | Analista-Tributário - DRF/AJU | Integral |
+| Josué Queirós Fonseca Neto | Analista-Tributário - DRF/SDR | Integral |
+| Junilde Pereira Marques Monteiro | Técnico do Seguro Social - DRF/ITA | Integral |
+| Jussara Vieira Silveira | Analista-Tributário - DRF/FSA | Parcial - 50% |
+| Laura Rodrigues Nunes | Técnico do Seguro Social - DRF/SDR | Integral |
+| Lourinete Bernardes Bezerra da Silva | Técnico do Seguro Social - DRF/SDR | Integral |
+| Luciana Alves de Souza | Analista-Tributário - DRF/ITA | Parcial - 50% |
+| Luiz Pinto Façanha Júnior | Analista-Tributário - DRF/AJU | Integral |
+| Maria do Socorro Pinto Silva | Agente Administrativo - DRF/FSA | Integral |
+| Maria Goretti Ribeiro de Santana | Técnico do Seguro Social - DRF/SDR | Integral |
+| Maria Natália Rego Coelho Moreira | Assistente Técnico Administrativo - DRF/SDR | Integral |
+| Rafael Nunes da Silva | Analista-Tributário - DRF/FSA | Integral |
+| Rayner Viana Azar | Analista-Tributário - DRF/FSA | Parcial - 50% |
+| Renato Assunção Bastos | Analista-Tributário - DRF/AJU | Integral |
+| Ritha de Cássia Moraes Mendonça Almeida | Analista-Tributário - DRF/AJU | Integral |
+| Roberta Góes Soares de Melo | Assistente Técnico-Administrativo - DRF/SDR | Integral |
+| Saulo Brasil Felix | Analista-Tributário - DRF/ITA | Integral |
+| Sérgio Luis Menezes de Oliveira | Analista-Tributário - DRF/FSA | Parcial - 50% |
+| Tarsila Moreira Rocha | Analista-Tributário - DRF/ITA | Integral |
+| Thayla Abreu Oliveira Silva dos Anjos | Analista-Tributário - DRF/AJU | Integral |
+| Ulisses Paiva do Nascimento | Analista-Tributário - DRF/SDR | Integral |
+| Valni de Souza | Analista do Seguro Social - DRF/SDR | Integral |
+| Vanuza da Silva Gomes | Assistente Técnico Administrativo - DRF/FSA | Integral |
+| Vera Lúcia Andrade Evangelista | Técnico do Seguro Social - DRF/FSA | Integral |
 
 ## ANEXO IX
 
-<table><tr></tr><tr><td><p>ANEXO IX</p></td></tr><tr><td><p>Equipe de Garantia do Crédito Tributário (EGAR)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Salvador/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Miguel Castro dos Santos Junior</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Antônio Lázaro Medrado Andrade</p></td></tr><tr><td><p>Competência: gerir e executar procedimentos de garantia do crédito tributário e de monitoramento patrimonial, nos termos do inciso IX, do art. 284 do Regimento Interno da RFB.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Ângela Machado Góes</p></td><td><p>Auditor-Fiscal - SRRF05/Disit</p></td><td><p>Integral</p></td></tr><tr><td><p>Camille Maria Silva Guimarães Nepomuceno</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Cláudia Olívia Bastos Magnago</p></td><td><p>Auditor-Fiscal - SRRF05/Dirac</p></td><td><p>Integral</p></td></tr><tr><td><p>Elcimara Magalhães Silva</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Juliana Mesquita de Brito Castro</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Leonardo dos Santos Dantas</p></td><td><p>Auditor-Fiscal - SRRF05/Dirac</p></td><td><p>Integral</p></td></tr><tr><td><p>Luiz Augusto dos Santos Figueiredo</p></td><td><p>Analista-Tributário - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Lígia Muricy Cajazeira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Rosa Acácia Sarmento Dacach Schoucair</p></td><td><p>Auditor-Fiscal - SRRF05/Dirac</p></td><td><p>Integral</p></td></tr><tr><td><p>Victor João Freitas de Abreu Andrade</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr></table>
+| ANEXO IX |  |  |
+| --- | --- | --- |
+| Equipe de Garantia do Crédito Tributário (EGAR) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Salvador/BA |  |
+| Supervisor de Equipe | Miguel Castro dos Santos Junior |  |
+| Supervisor de Equipe Substituto | Antônio Lázaro Medrado Andrade |  |
+| Competência: gerir e executar procedimentos de garantia do crédito tributário e de monitoramento patrimonial, nos termos do inciso IX, do art. 284 do Regimento Interno da RFB. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Ângela Machado Góes | Auditor-Fiscal - SRRF05/Disit | Integral |
+| Camille Maria Silva Guimarães Nepomuceno | Analista-Tributário - DRF/FSA | Parcial - 50% |
+| Cláudia Olívia Bastos Magnago | Auditor-Fiscal - SRRF05/Dirac | Integral |
+| Elcimara Magalhães Silva | Auditor-Fiscal - DRF/SDR | Integral |
+| Juliana Mesquita de Brito Castro | Analista-Tributário - DRF/FSA | Integral |
+| Leonardo dos Santos Dantas | Auditor-Fiscal - SRRF05/Dirac | Integral |
+| Luiz Augusto dos Santos Figueiredo | Analista-Tributário - DRF/SDR | Integral |
+| Maria Lígia Muricy Cajazeira | Auditor-Fiscal - DRF/SDR | Integral |
+| Rosa Acácia Sarmento Dacach Schoucair | Auditor-Fiscal - SRRF05/Dirac | Integral |
+| Victor João Freitas de Abreu Andrade | Analista-Tributário - DRF/FSA | Parcial - 50% |
 
 ## ANEXO X
 
-<table><tr></tr><tr><td><p>ANEXO X</p></td></tr><tr><td><p>Equipe de Reconhecimento do Direito Creditório (EDICRE)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Salvador/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Jorge Luís de Oliveira Ribeiro</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Sara Maria Lobo Pessoa</p></td></tr><tr><td><p>Competência: gerir o direito creditório do contribuinte, em especial o reconhecimento do direito creditório, nos termos dos incisos I, IV e V do art. 286 do Regimento Interno da RFB; analisar pedido de habilitação de crédito tributário reconhecido em decisão judicial transitada em julgado, de que trata a IN RFB nº 1.717/2017.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Agatha de Paula Liebscher</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Alejandro Daniel Corbacho</p></td><td><p>Auditor-Fiscal - DRF/ITA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ana Florea Pinto de Oliveira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ana Lucia Sant Anna Zarife</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Ana Maria Mendonça Melo</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>André Luis Pituba</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Anne Mascarenhas Kertzman Duarte</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Antoniel de Oliveira Rios</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Cátia Rosana da Mota Ferreira</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Cátia Yamashita Pereira</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Círio Roberto Gomes de Lucena</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Eldene Maria Barbosa Rangel</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Elen Cristina Britto de Souza</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Eudes Dias Ferreira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Parcial - 90%</p></td></tr><tr><td><p>Giuliano de Almeida Muniz</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Haroldo Silva Torres</p></td><td><p>Auditor-Fiscal - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ilza Aleluia Santos de Oliveira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Jader Rocha de Oliveira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>José Raimundo da Silva Cerqueira</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>José Waldison Almeida Gois</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Lissandro Will Silva Souza</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Lucas Martins Lima</p></td><td><p>Auditor-Fiscal - DRF/VCA</p></td><td><p>Integral</p></td></tr><tr><td><p>Marcelo Amorim Tolentino</p></td><td><p>Auditor-Fiscal - DRF/ITA</p></td><td><p>Parcial - 90%</p></td></tr><tr><td><p>Marcelo Cardoso Ribeiro</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Marcelo Carvalho Santos Filho</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Mônica Cardoso de Almeida</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Murilo Regis Pinon</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Nivea de Paula Paesante</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Integral</p></td></tr><tr><td><p>Paulo Cezar do Nascimento Castro</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Pedro Henrique Vieira de Sousa</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Priscila Vieira Lessa de Almeida</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Renato Rodrigo de Andrade Caldana</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Ricardo Celso Ulisses de Melo</p></td><td><p>Auditor-Fiscal - DRF/AJU</p></td><td><p>Parcial - 90%</p></td></tr><tr><td><p>Rosana Maritea Machado Soares</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Rutinalva Ferreira Bacelar</p></td><td><p>Auditor-Fiscal - DRF/FSA</p></td><td><p>Integral</p></td></tr><tr><td><p>Sandro Aguiar Matos</p></td><td><p>Auditor-Fiscal - DRF/SDR</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO X |  |  |
+| --- | --- | --- |
+| Equipe de Reconhecimento do Direito Creditório (EDICRE) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Salvador/BA |  |
+| Supervisor de Equipe | Jorge Luís de Oliveira Ribeiro |  |
+| Supervisor de Equipe Substituto | Sara Maria Lobo Pessoa |  |
+| Competência: gerir o direito creditório do contribuinte, em especial o reconhecimento do direito creditório, nos termos dos incisos I, IV e V do art. 286 do Regimento Interno da RFB; analisar pedido de habilitação de crédito tributário reconhecido em decisão judicial transitada em julgado, de que trata a IN RFB nº 1.717/2017. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Agatha de Paula Liebscher | Auditor-Fiscal - DRF/AJU | Integral |
+| Alejandro Daniel Corbacho | Auditor-Fiscal - DRF/ITA | Integral |
+| Ana Florea Pinto de Oliveira | Auditor-Fiscal - DRF/SDR | Integral |
+| Ana Lucia Sant Anna Zarife | Auditor-Fiscal - DRF/SDR | Integral |
+| Ana Maria Mendonça Melo | Auditor-Fiscal - DRF/AJU | Integral |
+| André Luis Pituba | Auditor-Fiscal - DRF/FSA | Integral |
+| Anne Mascarenhas Kertzman Duarte | Auditor-Fiscal - DRF/SDR | Integral |
+| Antoniel de Oliveira Rios | Auditor-Fiscal - DRF/SDR | Integral |
+| Cátia Rosana da Mota Ferreira | Auditor-Fiscal - DRF/FSA | Integral |
+| Cátia Yamashita Pereira | Auditor-Fiscal - DRF/FSA | Integral |
+| Círio Roberto Gomes de Lucena | Auditor-Fiscal - DRF/AJU | Integral |
+| Eldene Maria Barbosa Rangel | Auditor-Fiscal - DRF/SDR | Integral |
+| Elen Cristina Britto de Souza | Auditor-Fiscal - DRF/SDR | Integral |
+| Eudes Dias Ferreira | Auditor-Fiscal - DRF/SDR | Parcial - 90% |
+| Giuliano de Almeida Muniz | Auditor-Fiscal - DRF/AJU | Integral |
+| Haroldo Silva Torres | Auditor-Fiscal - DRF/VCA | Integral |
+| Ilza Aleluia Santos de Oliveira | Auditor-Fiscal - DRF/SDR | Integral |
+| Jader Rocha de Oliveira | Auditor-Fiscal - DRF/SDR | Integral |
+| José Raimundo da Silva Cerqueira | Auditor-Fiscal - DRF/SDR | Integral |
+| José Waldison Almeida Gois | Auditor-Fiscal - DRF/AJU | Integral |
+| Lissandro Will Silva Souza | Auditor-Fiscal - DRF/SDR | Integral |
+| Lucas Martins Lima | Auditor-Fiscal - DRF/VCA | Integral |
+| Marcelo Amorim Tolentino | Auditor-Fiscal - DRF/ITA | Parcial - 90% |
+| Marcelo Cardoso Ribeiro | Auditor-Fiscal - DRF/AJU | Integral |
+| Marcelo Carvalho Santos Filho | Auditor-Fiscal - DRF/AJU | Integral |
+| Mônica Cardoso de Almeida | Auditor-Fiscal - DRF/SDR | Integral |
+| Murilo Regis Pinon | Auditor-Fiscal - DRF/AJU | Integral |
+| Nivea de Paula Paesante | Auditor-Fiscal - DRF/AJU | Integral |
+| Paulo Cezar do Nascimento Castro | Auditor-Fiscal - DRF/SDR | Integral |
+| Pedro Henrique Vieira de Sousa | Auditor-Fiscal - DRF/SDR | Integral |
+| Priscila Vieira Lessa de Almeida | Auditor-Fiscal - DRF/FSA | Integral |
+| Renato Rodrigo de Andrade Caldana | Auditor-Fiscal - DRF/FSA | Integral |
+| Ricardo Celso Ulisses de Melo | Auditor-Fiscal - DRF/AJU | Parcial - 90% |
+| Rosana Maritea Machado Soares | Auditor-Fiscal - DRF/SDR | Integral |
+| Rutinalva Ferreira Bacelar | Auditor-Fiscal - DRF/FSA | Integral |
+| Sandro Aguiar Matos | Auditor-Fiscal - DRF/SDR | Integral |
 
 ## ANEXO XI
 
-<table><tr></tr><tr><td><p>ANEXO XI</p></td></tr><tr><td><p>Equipe de Controle Processual (ECOP)</p></td></tr><tr><td><p>Delegado Dirigente</p></td><td><p>Delegado da Receita Federal do Brasil em Feira de Santana/BA</p></td></tr><tr><td><p>Supervisor de Equipe</p></td><td><p>Levi de Medeiros Santos</p></td></tr><tr><td><p>Supervisor de Equipe Substituto</p></td><td><p>Marcos Vitor Gomes Miron</p></td></tr><tr><td><p>Competência: gerenciar o fluxo processual, a ciência e o arquivamento de processos, prestando apoio às demais equipes especializadas; atendimento a expedientes, requisições e pedidos de informações, documentos e declarações, solicitando, quando necessário, informações às demais equipes especializadas.</p></td></tr><tr><td><p>COMPONENTES DA EQUIPE</p></td></tr><tr><td><p>Nome</p></td><td><p>Cargo e Lotação</p></td><td><p>Regime de Dedicação</p></td></tr><tr><td><p>Bruno Lima Previtera de Andrade</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Edilene Bomfim Reis</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Edna Paradella do Amaral</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Elineide Miranda Matos</p></td><td><p>Auxiliar Operacional Serviços Diversos - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Fábio Barbosa da Silva</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Flávia Barbosa Dantas</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Hilário Roberto Araújo Barreto</p></td><td><p>Agente Administrativo - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Hudson Pinto Sampaio Santos</p></td><td><p>Analista-Tributário - DRF/LFS</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Maria Aparecida Campos dos Santos</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Aparecida Fortes</p></td><td><p>Técnico do Seguro Social - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria de Fátima de Oliveira Ferreira</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria Olinda de Figueiredo Soares</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Maria José Santos</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Marilene Santos de Almeida</p></td><td><p>Agente Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Marizete Reis Siqueira</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Railda Paranagua dos Santos</p></td><td><p>Agente de Portaria - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Renildes Santos Sales de Carvalho</p></td><td><p>Auxiliar (PSE/SERPRO) - DRF/SDR</p></td><td><p>Integral</p></td></tr><tr><td><p>Richardson de Franca Lima</p></td><td><p>Analista-Tributário - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Wagner Alves Monzyne</p></td><td><p>Assistente Técnico-Administrativo - DRF/FSA</p></td><td><p>Parcial - 50%</p></td></tr><tr><td><p>Washington Fraga Costa dos Santos</p></td><td><p>Assistente Técnico-Administrativo - DRF/SDR</p></td><td><p>Integral</p></td></tr></table>
+| ANEXO XI |  |  |
+| --- | --- | --- |
+| Equipe de Controle Processual (ECOP) |  |  |
+| Delegado Dirigente | Delegado da Receita Federal do Brasil em Feira de Santana/BA |  |
+| Supervisor de Equipe | Levi de Medeiros Santos |  |
+| Supervisor de Equipe Substituto | Marcos Vitor Gomes Miron |  |
+| Competência: gerenciar o fluxo processual, a ciência e o arquivamento de processos, prestando apoio às demais equipes especializadas; atendimento a expedientes, requisições e pedidos de informações, documentos e declarações, solicitando, quando necessário, informações às demais equipes especializadas. |  |  |
+| COMPONENTES DA EQUIPE |  |  |
+| Nome | Cargo e Lotação | Regime de Dedicação |
+| Bruno Lima Previtera de Andrade | Assistente Técnico-Administrativo - DRF/SDR | Integral |
+| Edilene Bomfim Reis | Técnico do Seguro Social - DRF/SDR | Integral |
+| Edna Paradella do Amaral | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Elineide Miranda Matos | Auxiliar Operacional Serviços Diversos - DRF/SDR | Integral |
+| Fábio Barbosa da Silva | Analista-Tributário - DRF/FSA | Parcial - 50% |
+| Flávia Barbosa Dantas | Assistente Técnico-Administrativo - DRF/SDR | Integral |
+| Hilário Roberto Araújo Barreto | Agente Administrativo - DRF/FSA | Parcial - 50% |
+| Hudson Pinto Sampaio Santos | Analista-Tributário - DRF/LFS | Parcial - 50% |
+| Maria Aparecida Campos dos Santos | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Maria Aparecida Fortes | Técnico do Seguro Social - DRF/SDR | Integral |
+| Maria de Fátima de Oliveira Ferreira | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Maria Olinda de Figueiredo Soares | Assistente Técnico-Administrativo - DRF/SDR | Integral |
+| Maria José Santos | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Marilene Santos de Almeida | Agente Administrativo - DRF/SDR | Integral |
+| Marizete Reis Siqueira | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Railda Paranagua dos Santos | Agente de Portaria - DRF/SDR | Integral |
+| Renildes Santos Sales de Carvalho | Auxiliar (PSE/SERPRO) - DRF/SDR | Integral |
+| Richardson de Franca Lima | Analista-Tributário - DRF/FSA | Parcial - 50% |
+| Wagner Alves Monzyne | Assistente Técnico-Administrativo - DRF/FSA | Parcial - 50% |
+| Washington Fraga Costa dos Santos | Assistente Técnico-Administrativo - DRF/SDR | Integral |

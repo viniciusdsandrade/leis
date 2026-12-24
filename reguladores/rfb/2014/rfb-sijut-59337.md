@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/59337/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59337/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "59337"
-sha256_texto: "716a53a00e8d60eb4c2396072d63a703e6e459f3c090ef2cb1f9e1cb9051bde4"
+sha256_texto: "a36703699e5345e562ccf681523ef4ea2b1246365ccadb254c33d55621d35e75"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 160, de 9 de dezembro de 2014
@@ -31,7 +31,13 @@ CNPJ: 14.551.842/0001-46
 
 Rua Júlio Cesar Setenareski, nº 3797, Mergulhão - São José dos Pinhais - Pr.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Produto  			(em garrafas de vidro)</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Seco</p>  		</td>  		<td>  			<p>Irmãos  			Juliatto</p>  		</td>  		<td>  			<p>750,  			1800, 2000 e 4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Suave</p>  		</td>  		<td>  			<p>Irmãos  			Juliatto</p>  		</td>  		<td>  			<p>750,  			1800, 2000 e 4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Suave</p>  		</td>  		<td>  			<p>Irmãos  			Juliatto</p>  		</td>  		<td>  			<p>750,  			1800, 2000 e 4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Seco</p>  		</td>  		<td>  			<p>Irmãos  			Juliatto</p>  		</td>  		<td>  			<p>750,  			1800, 2000 e 4600 ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rose de Mesa Suave</p>  		</td>  		<td>  			<p>Irmãos  			Juliatto</p>  		</td>  		<td>  			<p>750,  			1800, 2000 e 4600 ml</p>  		</td>  	</tr>  </table>
+| Produto (em garrafas de vidro) | MARCA COMERCIAL | CAPACIDADE |
+| --- | --- | --- |
+| Vinho Tinto de Mesa Seco | Irmãos Juliatto | 750, 1800, 2000 e 4600 ml |
+| Vinho Tinto de Mesa Suave | Irmãos Juliatto | 750, 1800, 2000 e 4600 ml |
+| Vinho Branco de Mesa Suave | Irmãos Juliatto | 750, 1800, 2000 e 4600 ml |
+| Vinho Branco de Mesa Seco | Irmãos Juliatto | 750, 1800, 2000 e 4600 ml |
+| Vinho Rose de Mesa Suave | Irmãos Juliatto | 750, 1800, 2000 e 4600 ml |
 
 **Art. 2º** O estabelecimento inscrito fica obrigado ao cumprimento das normas previstas na Instrução Normativa RFB n° 1.432 de 2013 e demais atos normativos que regem a matéria, sob pena de cancelamento do registro nos termos do artigo 8º da referida Instrução Normativa.
 

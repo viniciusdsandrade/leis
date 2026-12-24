@@ -21,7 +21,12 @@ O MINISTRO DE ESTADO DA EDUCAÇÃO, no uso de suas atribuições legais, conside
 
 **Art. 1º** Destinar, para fins de reversão voluntária, a vaga de Enfermeiro-Área, nível superior, com as seguintes especificações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Unidade</strong></p></td>      <td rowspan="1" colspan="1"><p>Universidade Federal de Santa Maria</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Quantitativo de vagas para reversão voluntária</strong></p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Código de vaga</strong></p></td>      <td rowspan="1" colspan="1"><p>292612</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Cargo</strong></p></td>      <td rowspan="1" colspan="1"><p>Enfermeiro-Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Escolaridade</strong></p></td>      <td rowspan="1" colspan="1"><p>Superior</p></td>     </tr>    </tbody>   </table>
+| **Unidade** | Universidade Federal de Santa Maria |
+| --- | --- |
+| **Quantitativo de vagas para reversão voluntária** | 1 |
+| **Código de vaga** | 292612 |
+| **Cargo** | Enfermeiro-Área |
+| **Escolaridade** | Superior |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa QUADRAC TELECOMUNICAÇÕES E INFORMÁTICA LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 07.698.978/0001-18, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Distribuidor interno de rede de comunicação por fibra óptica</p></td><td><p>CDOI-F12-(30);CDOI-C08A+PIGT(40);CDOI-C12A-S:01:08(40);CDOI-12-12PIGTAIL (10);CDOI-12-S-01:08 (10);CDOI-A8C-S:01:08(10);CDOI-A8C-(10);CDOI-A8-S:01:08(10);CDOI-A8-(10);CDOI-A4C-S:01:04(10);CDOI-E-BASE (10);CDOI-E16-M-1X8-S-01:08 (10);M-1X4-S-01:04 (10);M-1X8-S-01:08 (10);M-1X16-S-01:16 (10)</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Distribuidor interno de rede de comunicação por fibra óptica | CDOI-F12-(30);CDOI-C08A+PIGT(40);CDOI-C12A-S:01:08(40);CDOI-12-12PIGTAIL (10);CDOI-12-S-01:08 (10);CDOI-A8C-S:01:08(10);CDOI-A8C-(10);CDOI-A8-S:01:08(10);CDOI-A8-(10);CDOI-A4C-S:01:04(10);CDOI-E-BASE (10);CDOI-E16-M-1X8-S-01:08 (10);M-1X4-S-01:04 (10);M-1X8-S-01:08 (10);M-1X16-S-01:16 (10) |
 
 **§ 1º** Farão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

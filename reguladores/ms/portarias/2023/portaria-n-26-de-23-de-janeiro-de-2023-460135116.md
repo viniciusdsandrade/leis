@@ -41,7 +41,15 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 23 DF 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Fundação Universidade de Brasília - Hospital Universitário de Brasília</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 00.038.174/0006-58</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0010510</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: SGAN Quadra 605, S/N, Unidade 3 HUB, Bairro: Asa Norte, Brasília/DF, CEP: 70.310-500.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 23 DF 03
+
+I - denominação: Fundação Universidade de Brasília - Hospital Universitário de Brasília
+
+II - CNPJ: 00.038.174/0006-58
+
+III - CNES: 0010510
+
+IV - endereço: SGAN Quadra 605, S/N, Unidade 3 HUB, Bairro: Asa Norte, Brasília/DF, CEP: 70.310-500.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autólogo à equipe de saúde a seguir identificada:
 
@@ -49,7 +57,13 @@ MEDULA ÓSSEA AUTÓLOGO: 24.01
 
 DISTRITO FEDERAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 23 DF 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Flavia Dias Xavier, hematologista e hemoterapeuta, CRM 13591 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Fernanda Queiroz Bastos, hematologista e hemoterapeuta, CRM 16186 - DF;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Gabriel de Carvalho Pereira, hematologista e hemoterapeuta, CRM 21386 - DF.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 23 DF 04
+
+I - responsável técnico: Flavia Dias Xavier, hematologista e hemoterapeuta, CRM 13591 - DF;
+
+II - membro: Fernanda Queiroz Bastos, hematologista e hemoterapeuta, CRM 16186 - DF;
+
+III - membro: Gabriel de Carvalho Pereira, hematologista e hemoterapeuta, CRM 21386 - DF.
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - ao estabelecimento de saúde e equipe especializada - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

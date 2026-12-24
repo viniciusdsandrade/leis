@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41166/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41166/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41166"
-sha256_texto: "0b25465cdd3454ecb771767093b999d498b6e2412583e27d52f8c08fa640848b"
+sha256_texto: "c61f49343787303eba2ff8fe86cb596dd51ead9dc68e3abf91b1786a79f64dc1"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FCA nº 7, de 15 de abril de 2013
@@ -27,7 +27,17 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL EM FRANCA, no uso das atribuições que lh
 
 Nome: JONATO DIAS ALVINO
 
-<table>   <tr>    <td>    <p>CPFs    CANCELADOS</p>    </td>   </tr>   <tr>    <td>    <p>083.008.119-40</p>    </td>   </tr>   <tr>    <td>    <p>105.559.366-78</p>    </td>   </tr>   <tr>    <td>    <p>283.519.098-82</p>    </td>   </tr>   <tr>    <td>    <p>285.115.718-33</p>    </td>   </tr>   <tr>    <td>    <p>287.019.888-40</p>    </td>   </tr>  </table>
+CPFs CANCELADOS
+
+083.008.119-40
+
+105.559.366-78
+
+283.519.098-82
+
+285.115.718-33
+
+287.019.888-40
 
 Motivo: Multiplicidade de Inscrição/Decisão Administrativa.
 

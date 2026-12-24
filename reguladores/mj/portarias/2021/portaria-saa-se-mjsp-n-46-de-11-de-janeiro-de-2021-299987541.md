@@ -411,4 +411,13 @@ ROGÉRIO XAVIER ROCHA
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Limite mensal de valores para reembolso a título de incentivo educacional</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso regular de idioma estrangeiro</p></td>      <td rowspan="1" colspan="1"><p>até R$ 500,00 (quinhentos reais).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de férias (limitados a três meses)</p></td>      <td rowspan="1" colspan="1"><p>até R$ 1.000,00 (mil reais).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso de graduação</p></td>      <td rowspan="1" colspan="1"><p>até R$ 900,00 (novecentos reais).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso ou programa de especialização<em>lato sensu</em></p></td>      <td rowspan="1" colspan="1"><p>até R$ 1.000,00 (mil reais).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso ou programa de Mestrado</p></td>      <td rowspan="1" colspan="1"><p>até R$ 1.500,00 (mil e quinhentos reais).</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Curso ou programa de Doutorado</p></td>      <td rowspan="1" colspan="1"><p>até R$ 2.000,00 (dois mil reais).</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Limite mensal de valores para reembolso a título de incentivo educacional</td></tr>
+<tr><td>Curso regular de idioma estrangeiro</td><td>até R$ 500,00 (quinhentos reais).</td></tr>
+<tr><td>Curso de férias (limitados a três meses)</td><td>até R$ 1.000,00 (mil reais).</td></tr>
+<tr><td>Curso de graduação</td><td>até R$ 900,00 (novecentos reais).</td></tr>
+<tr><td>Curso ou programa de especialização<em>lato sensu</em></td><td>até R$ 1.000,00 (mil reais).</td></tr>
+<tr><td>Curso ou programa de Mestrado</td><td>até R$ 1.500,00 (mil e quinhentos reais).</td></tr>
+<tr><td>Curso ou programa de Doutorado</td><td>até R$ 2.000,00 (dois mil reais).</td></tr>
+</table>

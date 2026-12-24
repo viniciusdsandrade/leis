@@ -43,7 +43,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SANTA CATARINA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Nº do SNT 3 51 18 SC 03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Denominação: Hospital Materno Infantil Santa Catarina</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNPJ: 82.916.818/0001-13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - CNES: 2594277</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Endereço: Rua Wenceslau Braz, n° 1.015, Bairro: Operária Nova, Criciúma/SC, CEP: 88.809-020.</p></td>     </tr>    </tbody>   </table>
+I - Nº do SNT 3 51 18 SC 03
+
+II - Denominação: Hospital Materno Infantil Santa Catarina
+
+III - CNPJ: 82.916.818/0001-13
+
+IV - CNES: 2594277
+
+V - Endereço: Rua Wenceslau Braz, n° 1.015, Bairro: Operária Nova, Criciúma/SC, CEP: 88.809-020.
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,19 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **ESPÍRITO SANTO**
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>OLAM AGRÍCOLA LTDA.</p> </td> <td> <p>07.028.528/0015-13</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>UNICAFÉ COMPANHIA DE COMÉRCIO EXTERIOR</p> </td> <td> <p>28.154.680/0001-17</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>NICCHIO SOBRINHO CAFÉ S/A.</p> </td> <td> <p>27.487.131/0001-00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>COOPEAVI – COOPERATIVA AGROPECUÁRIA CENTRO SERRANA</p> </td> <td> <p>27.942.085/0037-94</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>COOPERATIVA DOS CAFEICULTORES DA REGIÃO DE LAGINHA LTDA.</p> </td> <td> <p>21.025.069/0011-11</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>NICCHIO CAFÉ S/A. EXPORTAÇÃO E IMPORTAÇÃO</p> </td> <td> <p>28.127.579/0001-77</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>BTG PACTUAL COMMODITIES S/A.</p> </td> <td> <p>14.796.754/0008-80</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>ED&amp;F MAN VOLCAFÉ LTDA.</p> </td> <td> <p>33.729.690/0003-35</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>COOPERATIVA DOS CAFEICULTORES DO SUL DO ESTADO DO ES</p> </td> <td> <p>02.983.209/0001-48</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>LOUIS DREYFUS COMPANY S/A.</p> </td> <td> <p>47.067.525/0185-89</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>BLEDCOFFE COMÉRCIO EXPORTAÇÃO E IMPORTAÇÃO LTDA.</p> </td> <td> <p>13.527.082/0001-79</p> </td> </tr><tr><td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 1 | OLAM AGRÍCOLA LTDA. | 07.028.528/0015-13 |
+| 2 | UNICAFÉ COMPANHIA DE COMÉRCIO EXTERIOR | 28.154.680/0001-17 |
+| 3 | NICCHIO SOBRINHO CAFÉ S/A. | 27.487.131/0001-00 |
+| 4 | COOPEAVI – COOPERATIVA AGROPECUÁRIA CENTRO SERRANA | 27.942.085/0037-94 |
+| 5 | COOPERATIVA DOS CAFEICULTORES DA REGIÃO DE LAGINHA LTDA. | 21.025.069/0011-11 |
+| 6 | NICCHIO CAFÉ S/A. EXPORTAÇÃO E IMPORTAÇÃO | 28.127.579/0001-77 |
+| 7 | BTG PACTUAL COMMODITIES S/A. | 14.796.754/0008-80 |
+| 8 | ED&amp;F MAN VOLCAFÉ LTDA. | 33.729.690/0003-35 |
+| 9 | COOPERATIVA DOS CAFEICULTORES DO SUL DO ESTADO DO ES | 02.983.209/0001-48 |
+| 10 | LOUIS DREYFUS COMPANY S/A. | 47.067.525/0185-89 |
+| 11 | BLEDCOFFE COMÉRCIO EXPORTAÇÃO E IMPORTAÇÃO LTDA. | 13.527.082/0001-79 |
 
 **Art. 2º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

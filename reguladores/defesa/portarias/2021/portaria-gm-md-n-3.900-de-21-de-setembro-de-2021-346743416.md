@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 **Art. 1º** Descredenciar, como Empresa Estratégica de Defesa - EED, a instituição abaixo relacionada:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>EED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE CREDENCIAMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ANDRADE GUTIERREZ DEFESA &amp; SEGURANCA</p></td>      <td rowspan="1" colspan="1"><p>11.218.949/0001-89</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 1.346/MD, DE 28 DE MAIO DE 2014, publicada no DOU nº 102, de 30 de maio de 2014, Seção 1, pág. 61.</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | EED | CNPJ | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- |
+| 1. | ANDRADE GUTIERREZ DEFESA &amp; SEGURANCA | 11.218.949/0001-89 | PORTARIA Nº 1.346/MD, DE 28 DE MAIO DE 2014, publicada no DOU nº 102, de 30 de maio de 2014, Seção 1, pág. 61. |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

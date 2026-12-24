@@ -29,4 +29,6 @@ MAYRA ISABEL CORREIA PINHEIRO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.059074/2017-30</p></td><td><p>MARCIA DE JESUS AMORIM</p></td><td><p>3101603</p></td><td><p>MG</p></td><td><p>SALINAS</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.059074/2017-30 | MARCIA DE JESUS AMORIM | 3101603 | MG | SALINAS |

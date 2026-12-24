@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>OPÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR CUSTEIO (R$ ANO<strong>)</strong></p></td></tr><tr><td><p>510840</p></td><td><p>MT</p></td><td><p>VÁRZEA GRANDE</p></td><td><p>9792376</p></td><td><p>MUNICIPAL</p></td><td><p>101614</p></td><td><p>V</p></td><td><p>8242 - UPA 24H NOVA OPCAO V</p></td><td><p>2.100.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | OPÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR CUSTEIO (R$ ANO**)** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 510840 | MT | VÁRZEA GRANDE | 9792376 | MUNICIPAL | 101614 | V | 8242 - UPA 24H NOVA OPCAO V | 2.100.000,00 |

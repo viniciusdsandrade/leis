@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72554/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72554/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72554"
-sha256_texto: "c4f8807382c397fb3f1ab27f27a957384ae10424cd653ab0d0f7a8b20b4b18c2"
+sha256_texto: "64e6daece5bf15290b28cb7efb848ba12fa4db4389b191211dc1b6cedcfe8dec"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 52, de 28 de março de 2016
@@ -27,7 +27,11 @@ Art. 1~~º~~ - BAIXADAS - INEXISTENTES DE FATO, as inscrições no Cadastro Naci
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>FUND.  			LEGAL - INC. II, art. 27 da IN 1470 – ALÍNEA:</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16095720028/2015-80</p>  		</td>  		<td>  			<p>02.745.563/0001-34</p>  		</td>  		<td>  			<p>INSIDE  			ADMINISTRADORA E PARTICIPAÇÕES LTDA. - ME</p>  		</td>  		<td>  			<p>“b”  			e “c”</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16095720035/2015-81</p>  		</td>  		<td>  			<p>08.977.504/0001-78</p>  		</td>  		<td>  			<p>R  			N ARUJÁ CONSTRUÇÕES EIRELI - ME</p>  		</td>  		<td>  			<p>“b”</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>16095720139/2015-96</p>  		</td>  		<td>  			<p>12.294.429/0001-18</p>  		</td>  		<td>  			<p>GONÇALVES  			E LIMA COMÉRCIO E SERVIÇOS DE DECORAÇÕES  			LTDA. - EPP</p>  		</td>  		<td>  			<p>“b”</p>  		</td>  	</tr>  </table>
+| PROCESSO | CNPJ | CONTRIBUINTE | FUND. LEGAL - INC. II, art. 27 da IN 1470 – ALÍNEA: |
+| --- | --- | --- | --- |
+| 16095720028/2015-80 | 02.745.563/0001-34 | INSIDE ADMINISTRADORA E PARTICIPAÇÕES LTDA. - ME | “b” e “c” |
+| 16095720035/2015-81 | 08.977.504/0001-78 | R N ARUJÁ CONSTRUÇÕES EIRELI - ME | “b” |
+| 16095720139/2015-96 | 12.294.429/0001-18 | GONÇALVES E LIMA COMÉRCIO E SERVIÇOS DE DECORAÇÕES LTDA. - EPP | “b” |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União;
 

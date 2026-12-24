@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Smallsoft Tecnologia em Informática Eireli</p> <p> </p> </td> <td> <p> </p> <p>07.426.598/0001-24</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1162017,nome: Small Commerce, versão: 2018.0.0.2, código</p> <p>MD-5:</p> <p>4F32CAD1F355B8CA1C78AD00766E42E9</p> <p>* FRENTE</p> </td> </tr><tr><td> <p> </p> <p>PB e RL Processamento de Dados Ltda - EPP</p> <p> </p> </td> <td> <p> </p> <p>57.814.881/0001-00</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1172017,nome: SPARTAKUS, versão: V17.11.01, código</p> <p>MD-5:</p> <p>82E2E79218D6167448707CA110E9B8DD *SPARTAKUS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Smallsoft Tecnologia em Informática Eireli | 07.426.598/0001-24 | Laudo de Análise Funcional de PAF-ECF número:POL1162017,nome: Small Commerce, versão: 2018.0.0.2, código<br>MD-5:<br>4F32CAD1F355B8CA1C78AD00766E42E9<br>\* FRENTE |
+| PB e RL Processamento de Dados Ltda - EPP | 57.814.881/0001-00 | Laudo de Análise Funcional de PAF-ECF número:POL1172017,nome: SPARTAKUS, versão: V17.11.01, código<br>MD-5:<br>82E2E79218D6167448707CA110E9B8DD \*SPARTAKUS |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

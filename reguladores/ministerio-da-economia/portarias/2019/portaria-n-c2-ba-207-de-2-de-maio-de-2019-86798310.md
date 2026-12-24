@@ -41,4 +41,16 @@ PAULO ANTÔNIO SPENCER UEBEL
 
 ## ANEXO
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Função</p> 			</td> 			<td> 			<p>Quantidade</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenador Censitário de Subárea 1</p> 			</td> 			<td> 			<p>600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coordenador Censitário de Subárea 2</p> 			</td> 			<td> 			<p>850</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Agente Censitário Operacional</p> 			</td> 			<td> 			<p>1.760</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Supervisor (call center)</p> 			</td> 			<td> 			<p>4</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Agente Censitário Municipal</p> 			</td> 			<td> 			<p>6.100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Agente Censitário Supervisor</p> 			</td> 			<td> 			<p>23.578</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Codificador Censitário</p> 			</td> 			<td> 			<p>120</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recenseador</p> 			</td> 			<td> 			<p>196.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Supervisor PA</p> 			</td> 			<td> 			<p>1.304</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recenseador PA</p> 			</td> 			<td> 			<p>4.100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Total</p> 			</td> 			<td> 			<p>234.416</p> 			</td> 		</tr> 	</tbody> </table>
+| Função | Quantidade |
+| --- | --- |
+| Coordenador Censitário de Subárea 1 | 600 |
+| Coordenador Censitário de Subárea 2 | 850 |
+| Agente Censitário Operacional | 1.760 |
+| Supervisor (call center) | 4 |
+| Agente Censitário Municipal | 6.100 |
+| Agente Censitário Supervisor | 23.578 |
+| Codificador Censitário | 120 |
+| Recenseador | 196.000 |
+| Supervisor PA | 1.304 |
+| Recenseador PA | 4.100 |
+| Total | 234.416 |

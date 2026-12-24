@@ -35,7 +35,10 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Especial
 
 **Art. 1º** Fica habilitado o estabelecimento de saúde a seguir relacionado, como Centro de Atendimento de Urgência Tipo I aos Pacientes com AVC - código 16.15:
 
-<table><tr></tr><tr><td><p>Estabelecimento/ Município/UF</p></td><td><p>CNES</p></td><td><p>CNPJ</p></td></tr><tr><td><p>SANTA CASA DE MARILIA - IRMANDADE DA SANTA CASA DE MISERICORDIA DE MARILIA</p></td><td><p>2083116</p></td><td><p>52.049.244/0001-62</p></td></tr><tr><td><p>Código da habilitação</p></td><td><p>16.15 - Centro de Atendimento de Urgência Tipo I aos Pacientes com AVC</p></td></tr></table>
+| Estabelecimento/ Município/UF | CNES | CNPJ |
+| --- | --- | --- |
+| SANTA CASA DE MARILIA - IRMANDADE DA SANTA CASA DE MISERICORDIA DE MARILIA | 2083116 | 52.049.244/0001-62 |
+| Código da habilitação | 16.15 - Centro de Atendimento de Urgência Tipo I aos Pacientes com AVC |  |
 
 **Art. 2º** Fica determinado que a referida unidade poderá ser submetida à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação nº 2/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

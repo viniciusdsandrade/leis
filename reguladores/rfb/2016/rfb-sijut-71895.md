@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71895/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71895/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71895"
-sha256_texto: "1d2c9794e639ba1a63874315cdf3cb6bd66440a854426f5b37b8ae6572e753a0"
+sha256_texto: "5b93516ed71cbceb4f5097cd288ca929cc8738eef15f7bee826dfc8902e86460"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 45, de 26 de fevereiro de 2016
@@ -25,7 +25,9 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - PROMOVER A BAIXA DE OFÍCIO da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme artigos 27 - inciso IV (com registro cancelado no respectivo órgão de registro) e 31 da Instrução Normativa RFB nº 1.470:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>10010.028645/0914-12</p>  			</td>  			<td>  				<p>02.779.496/0001-79</p>  			</td>  			<td>  				<p>IDAMAE  				COMERCIO DE ROUPAS LTDA - ME</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 10010.028645/0914-12 | 02.779.496/0001-79 | IDAMAE COMERCIO DE ROUPAS LTDA - ME |
 
 **Art. 2º** - Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação, produzindo efeitos a partir da data do último arquivamento no órgão de registro para a sociedade.
 

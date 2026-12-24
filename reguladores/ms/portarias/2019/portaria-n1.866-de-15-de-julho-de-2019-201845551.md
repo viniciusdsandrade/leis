@@ -45,4 +45,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS EXISTENTES</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR CUSTEIO LEITOS NOVOS (R$ ANO)</p></td></tr><tr><td><p>330330</p></td><td><p>RJ</p></td><td><p>NITERÓI</p></td><td><p>HOSPITAL UNIVERSITARIO ANTONIO PEDRO</p></td><td><p>0012505</p></td><td><p>MUNICIPAL</p></td><td><p>57.333</p></td><td><p>UTIN</p></td><td><p>26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II</p></td><td><p>7</p></td><td><p>1</p></td><td><p>8</p></td><td><p>139.786,24</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>57.373</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p></p></td><td><p>4</p></td><td><p></p></td><td><p>197.100,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>336.886,24</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS EXISTENTES | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR CUSTEIO LEITOS NOVOS (R$ ANO) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330330 | RJ | NITERÓI | HOSPITAL UNIVERSITARIO ANTONIO PEDRO | 0012505 | MUNICIPAL | 57.333 | UTIN | 26.10 - UNIDADE DE TERAPIA INTENSIVA NEONATAL TIPO II - UTIN II | 7 | 1 | 8 | 139.786,24 |
+|  |  |  |  |  |  | 57.373 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) |  | 4 |  | 197.100,00 |
+| TOTAL | 336.886,24 |  |  |  |  |  |  |  |  |  |  |  |

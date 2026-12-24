@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71701/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71701/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71701"
-sha256_texto: "523dbfc282f0cedf1143ad2ee64705a4db89ae2e21afc630355401afc61332ff"
+sha256_texto: "896ac47f3fce3cc1318556a9861c55bd9a53683d162094b27b72c0db553f8d82"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/TAU nº 3, de 19 de fevereiro de 2016
@@ -29,7 +29,17 @@ O ASSISTENTE DO DELEGADO DA RECEITA FEDERAL DO BRASIL EM TAUBATÉ/SP, no uso das
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td rowspan="4">  			<p>Projeto</p>  		</td>  		<td>  			<p>Central  			Geradora Eólica denominada EOL Manineiro, compreendendo:</p>  			<p>I  			- três Unidades Geradoras de 3.000 kW e duas Unidades  			Geradoras de 2.700 kW, totalizando 14.400 kW de capacidade  			instalada; e</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>II  			- Sistema de Transmissão de Interesse Restrito constituído  			de uma Subestação Coletora A12.1 (Subestação  			Alto Sertão III), 34,5/230 kV - 2x100 MVA e 230/500 kV -  			(3+1) x 250 MVA, com uma Seção de Barramento de 34,5  			kV, na configuração de Arranjo Simples em Barra  			Simples, dois Transformadores 34,5/230 kV e uma Seção  			de Barramento de 230 kV, na configuração de Arranjo  			em</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Barra  			Principal e Transferência, além de quatro  			Transformadores Monofásicos 230/500 kV, sendo um reserva e  			uma Seção de Barramento de 500 kV, na configuração  			de Arranjo em Anel, compartilhada pelas EOL Anísio  			Teixeira, EOL Angelim, EOL Tingui, EOL Jequitibá, EOL  			Umbuzeiro, EOL Jurema Preta, EOL Manineiro, EOL Embiruçu,  			EOL Imburana de Cabão, EOL Sabiu, EOL Saboeiro e EOL  			Facheio e uma Linha de Transmissão, em 500 kV, Circuito  			Simples, com cerca de sete quilômetros de extensão  			que</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>interliga  			a Subestação A12.1 à Subestação  			Igaporã III, de propriedade da Companhia Hidro Elétrica  			do São Francisco - Chesf, compartilhada pelas EOL Anísio  			Teixeira, EOL Angelim, EOL Tingui, EOL Jequitibá, EOL  			Umbuzeiro, EOL Jurema Preta, EOL Manineiro, EOL Embiruçu,  			EOL Imburana de Cabão, EOL Sabiu, EOL Saboeiro e EOL  			Facheio.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Pessoa  			Jurídica Titular</p>  		</td>  		<td>  			<p>Centrais  			Eólicas Manineiro S.A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ  			nº</p>  		</td>  		<td>  			<p>18.560.162/0001-40</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Nº  			da Portaria de aprovação</p>  		</td>  		<td>  			<p>SPE/MME  			nº 223, de 10 de julho de 2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Setor  			de infraestrutura favorecido</p>  		</td>  		<td>  			<p>Energia  			elétrica</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Prazo  			estimado para execução da obra</p>  		</td>  		<td>  			<p>De  			01/04/2015 a 01/09/2015</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td rowspan="4">Projeto</td><td>Central Geradora Eólica denominada EOL Manineiro, compreendendo:<br>I - três Unidades Geradoras de 3.000 kW e duas Unidades Geradoras de 2.700 kW, totalizando 14.400 kW de capacidade instalada; e</td></tr>
+<tr><td>II - Sistema de Transmissão de Interesse Restrito constituído de uma Subestação Coletora A12.1 (Subestação Alto Sertão III), 34,5/230 kV - 2x100 MVA e 230/500 kV - (3+1) x 250 MVA, com uma Seção de Barramento de 34,5 kV, na configuração de Arranjo Simples em Barra Simples, dois Transformadores 34,5/230 kV e uma Seção de Barramento de 230 kV, na configuração de Arranjo em</td></tr>
+<tr><td>Barra Principal e Transferência, além de quatro Transformadores Monofásicos 230/500 kV, sendo um reserva e uma Seção de Barramento de 500 kV, na configuração de Arranjo em Anel, compartilhada pelas EOL Anísio Teixeira, EOL Angelim, EOL Tingui, EOL Jequitibá, EOL Umbuzeiro, EOL Jurema Preta, EOL Manineiro, EOL Embiruçu, EOL Imburana de Cabão, EOL Sabiu, EOL Saboeiro e EOL Facheio e uma Linha de Transmissão, em 500 kV, Circuito Simples, com cerca de sete quilômetros de extensão que</td></tr>
+<tr><td>interliga a Subestação A12.1 à Subestação Igaporã III, de propriedade da Companhia Hidro Elétrica do São Francisco - Chesf, compartilhada pelas EOL Anísio Teixeira, EOL Angelim, EOL Tingui, EOL Jequitibá, EOL Umbuzeiro, EOL Jurema Preta, EOL Manineiro, EOL Embiruçu, EOL Imburana de Cabão, EOL Sabiu, EOL Saboeiro e EOL Facheio.</td></tr>
+<tr><td>Pessoa Jurídica Titular</td><td>Centrais Eólicas Manineiro S.A.</td></tr>
+<tr><td>CNPJ nº</td><td>18.560.162/0001-40</td></tr>
+<tr><td>Nº da Portaria de aprovação</td><td>SPE/MME nº 223, de 10 de julho de 2015</td></tr>
+<tr><td>Setor de infraestrutura favorecido</td><td>Energia elétrica</td></tr>
+<tr><td>Prazo estimado para execução da obra</td><td>De 01/04/2015 a 01/09/2015</td></tr>
+</table>
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

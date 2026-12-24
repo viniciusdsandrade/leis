@@ -23,7 +23,10 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de bolsas concedidas a técnicos selecionados no âmbito do Edital 6/2018, listados no quadro abaixo, por um período de até 24 (vinte e quatro) meses, a contar de 01/11/2020, conforme disponibilidade orçamentária e financeira, objetivando a continuidade das atividades de apoio a Pesquisa, Desenvolvimento e Inovação no Centro de Equipamentos de Alta Tecnologia do Inmetro, para Multiusuários (Ceatim), inserido nos laboratórios da Diretoria de Metrologia Científica e Tecnologia (Dimci) e da Diretoria de Metrologia Aplicada às Ciências da Vida (Dimav).
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível de Bolsa</p></td>      <td rowspan="1" colspan="1"><p>%</p></td>      <td rowspan="1" colspan="1"><p>UP Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Carlos Alberto Senna</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>DIMCI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Lafaiete Palles Ramos Junior</p></td>      <td rowspan="1" colspan="1"><p>DCT-5A</p></td>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>DIMAV</p></td>     </tr>    </tbody>   </table>
+| Bolsista | Nível de Bolsa | % | UP Responsável |
+| --- | --- | --- | --- |
+| Carlos Alberto Senna | DCT-3A | 100 | DIMCI |
+| José Lafaiete Palles Ramos Junior | DCT-5A | 100 | DIMAV |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 01 de novembro de 2020.
 

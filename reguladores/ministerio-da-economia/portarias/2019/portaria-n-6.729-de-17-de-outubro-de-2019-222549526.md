@@ -29,8 +29,34 @@ BRUNO CÉSAR GROSSI DE SOUZA
 
 ## ANEXO I
 
-<table><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2037</p></td><td><p>Consolidação do Sistema Único de Assistência Social (SUAS)</p></td><td><p>75.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>08 243</p></td><td><p>2037 217M</p></td><td><p>Desenvolvimento Integral na Primeira Infância - Criança Feliz</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000.000</p></td></tr><tr><td><p>08 243</p></td><td><p>2037 217M 0001</p></td><td><p>Desenvolvimento Integral na Primeira Infância - Criança Feliz - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>41</p></td><td><p>0</p></td><td><p>121</p></td><td><p>75.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>75.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>75.000.000</p></td></tr></table>
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2037 | Consolidação do Sistema Único de Assistência Social (SUAS) | 75.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 08 243 | 2037 217M | Desenvolvimento Integral na Primeira Infância - Criança Feliz |  |  |  |  |  |  | 75.000.000 |
+| 08 243 | 2037 217M 0001 | Desenvolvimento Integral na Primeira Infância - Criança Feliz - Nacional |  |  |  |  |  |  | 75.000.000 |
+|  |  |  | S | 3 | 2 | 41 | 0 | 121 | 75.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 75.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 75.000.000 |  |  |  |  |  |  |  |  |
 
 ## ANEXO II
 
-<table><tr><td><p>ÓRGÃO: 55000 - Ministério da Cidadania</p></td></tr><tr><td><p>UNIDADE: 55101 - Ministério da Cidadania - Administração Direta</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2037</p></td><td><p>Consolidação do Sistema Único de Assistência Social (SUAS)</p></td><td><p>75.000.000</p></td></tr><tr><td></td><td></td><td><p>Atividades</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>08 243</p></td><td><p>2037 217M</p></td><td><p>Desenvolvimento Integral na Primeira Infância - Criança Feliz</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000.000</p></td></tr><tr><td><p>08 243</p></td><td><p>2037 217M 0001</p></td><td><p>Desenvolvimento Integral na Primeira Infância - Criança Feliz - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>75.000.000</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>2</p></td><td><p>41</p></td><td><p>0</p></td><td><p>151</p></td><td><p>75.000.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>75.000.000</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>75.000.000</p></td></tr></table>
+| ÓRGÃO: 55000 - Ministério da Cidadania |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 55101 - Ministério da Cidadania - Administração Direta |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2037 | Consolidação do Sistema Único de Assistência Social (SUAS) | 75.000.000 |  |  |  |  |  |  |  |
+|  |  | Atividades |  |  |  |  |  |  |  |
+| 08 243 | 2037 217M | Desenvolvimento Integral na Primeira Infância - Criança Feliz |  |  |  |  |  |  | 75.000.000 |
+| 08 243 | 2037 217M 0001 | Desenvolvimento Integral na Primeira Infância - Criança Feliz - Nacional |  |  |  |  |  |  | 75.000.000 |
+|  |  |  | S | 3 | 2 | 41 | 0 | 151 | 75.000.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 75.000.000 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 75.000.000 |  |  |  |  |  |  |  |  |

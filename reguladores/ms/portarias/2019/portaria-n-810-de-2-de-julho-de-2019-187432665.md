@@ -39,7 +39,15 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 19 PR 02</p></td></tr><tr><td><p>II - denominação: Hospital Angelina Caron</p></td></tr><tr><td><p>III - CNPJ: 07.088.017/0001-91</p></td></tr><tr><td><p>IV - CNES: 0013633</p></td></tr><tr><td><p>V - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.</p></td></tr></table>
+I - Nº do SNT: 2 21 19 PR 02
+
+II - denominação: Hospital Angelina Caron
+
+III - CNPJ: 07.088.017/0001-91
+
+IV - CNES: 0013633
+
+V - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado ao estabelecimento de saúde a seguir identificado:
 
@@ -53,7 +61,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 19 PR 01</p></td></tr><tr><td><p>II - denominação: Hospital Erasto Gartner</p></td></tr><tr><td><p>III - CNPJ: 76.591.049/0001-28</p></td></tr><tr><td><p>IV - CNES: 0015644</p></td></tr><tr><td><p>V - endereço: Rua Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.</p></td></tr></table>
+I - Nº do SNT: 2 21 19 PR 01
+
+II - denominação: Hospital Erasto Gartner
+
+III - CNPJ: 76.591.049/0001-28
+
+IV - CNES: 0015644
+
+V - endereço: Rua Ovande do Amaral, nº 201, Bairro: Jardim das Américas, Curitiba/PR, CEP: 81.520-060.
 
 **Art. 3°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico e alogênico aparentado à equipe de saúde a seguir identificada:
 
@@ -63,7 +79,9 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 19 PR 02</p></td></tr><tr><td><p>II - responsável técnico: Cristiane Lange Saboia, hematologista e hemoterapeuta, CRM 9967.</p></td></tr></table>
+I - Nº do SNT: 1 21 19 PR 02
+
+II - responsável técnico: Cristiane Lange Saboia, hematologista e hemoterapeuta, CRM 9967.
 
 **Art. 4°** Fica concedida autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -75,7 +93,29 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 19 PR 01</p></td></tr><tr><td><p>II - responsável técnico: Johnny Francisco Cordeiro Camargo, cancerologista, CRM 9938;</p></td></tr><tr><td><p>III - membro: Eduardo Cilião Munhoz, cancerologista, CRM 17871;</p></td></tr><tr><td><p>IV - membro: Nilz Gunnar Skare, cancerologista, CRM 4566</p></td></tr><tr><td><p>V - membro: Rosane do Rocio Johnsson, oncologista, CRM 11412;</p></td></tr><tr><td><p>VI - membro: Fabrício Augusto Martinelli de Oliveira, oncologista, CRM 17542;</p></td></tr><tr><td><p>VII - membro: Luciano Semensato Biela, oncologista, CRM 19068;</p></td></tr><tr><td><p>VIII - membro: Mara Albonei Dudeque Pianovski, hematologista e pediatra, CRM 6224;</p></td></tr><tr><td><p>IX - membro: Leniza Costa Lima, hematologista e pediatra, CRM 17906;</p></td></tr><tr><td><p>X - membro: Apoena Alves Lobato, cancerologista, CRM 26001;</p></td></tr><tr><td><p>XI - membro: João Samuel de Holanda Farias, cancerologista, CRM 27413;</p></td></tr><tr><td><p>XII - membro: Antonella Adriana Zanette, cancerologista, CRM 24431.</p></td></tr></table>
+I - Nº do SNT: 1 21 19 PR 01
+
+II - responsável técnico: Johnny Francisco Cordeiro Camargo, cancerologista, CRM 9938;
+
+III - membro: Eduardo Cilião Munhoz, cancerologista, CRM 17871;
+
+IV - membro: Nilz Gunnar Skare, cancerologista, CRM 4566
+
+V - membro: Rosane do Rocio Johnsson, oncologista, CRM 11412;
+
+VI - membro: Fabrício Augusto Martinelli de Oliveira, oncologista, CRM 17542;
+
+VII - membro: Luciano Semensato Biela, oncologista, CRM 19068;
+
+VIII - membro: Mara Albonei Dudeque Pianovski, hematologista e pediatra, CRM 6224;
+
+IX - membro: Leniza Costa Lima, hematologista e pediatra, CRM 17906;
+
+X - membro: Apoena Alves Lobato, cancerologista, CRM 26001;
+
+XI - membro: João Samuel de Holanda Farias, cancerologista, CRM 27413;
+
+XII - membro: Antonella Adriana Zanette, cancerologista, CRM 24431.
 
 **Art. 5º** As autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

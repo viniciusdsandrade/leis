@@ -29,6 +29,10 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Zélia de Oliveira Saldanha</p></td>      <td rowspan="1" colspan="1"><p>9,44</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Caroline Thaís Both</p></td>      <td rowspan="1" colspan="1"><p>9,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Karine Gomes Nogueira</p></td>      <td rowspan="1" colspan="1"><p>9,11</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Zélia de Oliveira Saldanha | 9,44 |
+| 2º | Caroline Thaís Both | 9,25 |
+| 3º | Karine Gomes Nogueira | 9,11 |
 
 CARLA CERDOTE DA SILVA

@@ -29,7 +29,11 @@ A Pró-Reitora de Gestão de Pessoas da Universidade Federal de Juiz de Fora, no
 
 Classe D I, Nível 1 - Regime de Trabalho: 40 horas semanais, em tempo integral, com Dedicação Exclusiva.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>CRISTINA HILL FÁVERO</p></td>      <td rowspan="1" colspan="1"><p>8,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>FILIPE GABRIEL RIBEIRO FRANCA</p></td>      <td rowspan="1" colspan="1"><p>7,96</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>GRAZIELLA MONTES VALVERDE</p></td>      <td rowspan="1" colspan="1"><p>7,65</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Nota Final |
+| --- | --- | --- |
+| 1º | CRISTINA HILL FÁVERO | 8,72 |
+| 2º | FILIPE GABRIEL RIBEIRO FRANCA | 7,96 |
+| 3º | GRAZIELLA MONTES VALVERDE | 7,65 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

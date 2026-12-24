@@ -111,4 +111,9 @@ Parágrafo Único. As disposições contidas neste protocolo não eximem os bene
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> <td> <p>IE</p> </td> <td> <p>LOCALIZAÇÃO</p> </td> </tr><tr><td> <p>ADORO S/A</p> </td> <td> <p>60.037.058/0003-01</p> </td> <td> <p>112.532.990.113</p> </td> <td> <p>VÁRZEA PAULISTA-SP</p> </td> </tr><tr><td> <p>COOPERATIVA PECUÁRIA HOLAMBRA</p> </td> <td> <p>04.831.281/0001-85</p> </td> <td> <p>747.003.734.114</p> </td> <td> <p>HOLAMBRA-SP</p> </td> </tr><tr><td> <p>FRIGORÍFICO AVÍCOLA VOTUPORANGA LTDA</p> </td> <td> <p>56.431.364/0001-80</p> </td> <td> <p>718.024.618.115</p> </td> <td> <p>VOTUPORANGA-SP</p> </td> </tr><tr><td> <p>ABATEDOURO DE AVES CALIFÓRNIA LTDA</p> </td> <td> <p>65.790.610/0001-81</p> </td> <td> <p>539.005.639.117</p> </td> <td> <p>PIRANGI-SP</p> </td> </tr></tbody></table>
+| RAZÃO SOCIAL | CNPJ | IE | LOCALIZAÇÃO |
+| --- | --- | --- | --- |
+| ADORO S/A | 60.037.058/0003-01 | 112.532.990.113 | VÁRZEA PAULISTA-SP |
+| COOPERATIVA PECUÁRIA HOLAMBRA | 04.831.281/0001-85 | 747.003.734.114 | HOLAMBRA-SP |
+| FRIGORÍFICO AVÍCOLA VOTUPORANGA LTDA | 56.431.364/0001-80 | 718.024.618.115 | VOTUPORANGA-SP |
+| ABATEDOURO DE AVES CALIFÓRNIA LTDA | 65.790.610/0001-81 | 539.005.639.117 | PIRANGI-SP |

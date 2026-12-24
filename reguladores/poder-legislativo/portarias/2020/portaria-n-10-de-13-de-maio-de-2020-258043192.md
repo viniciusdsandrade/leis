@@ -35,4 +35,18 @@ RODRIGO MAIA
 
 CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2020
 
-<table><tr><td></td><td><p>R$1,00</p></td></tr><tr><td><p>MÊS</p></td><td><p>OUTRAS DESPESAS CORRENTES E INVESTIMENTOS</p></td></tr><tr><td><p>Janeiro</p></td><td><p>102.862.000</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>205.724.000</p></td></tr><tr><td><p>Até março</p></td><td><p>308.586.000</p></td></tr><tr><td><p>Até abril</p></td><td><p>411.448.000</p></td></tr><tr><td><p>Até maio</p></td><td><p>514.310.000</p></td></tr><tr><td><p>Até junho</p></td><td><p>617.172.000</p></td></tr><tr><td><p>Até julho</p></td><td><p>720.034.000</p></td></tr><tr><td><p>Até agosto</p></td><td><p>822.896.000</p></td></tr><tr><td><p>Até setembro</p></td><td><p>925.758.000</p></td></tr><tr><td><p>Até outubro</p></td><td><p>1.028.620.000</p></td></tr><tr><td><p>Até novembro</p></td><td><p>1.131.482.000</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>1.234.348.653</p></td></tr></table>
+|  | R$1,00 |
+| --- | --- |
+| MÊS | OUTRAS DESPESAS CORRENTES E INVESTIMENTOS |
+| Janeiro | 102.862.000 |
+| Até fevereiro | 205.724.000 |
+| Até março | 308.586.000 |
+| Até abril | 411.448.000 |
+| Até maio | 514.310.000 |
+| Até junho | 617.172.000 |
+| Até julho | 720.034.000 |
+| Até agosto | 822.896.000 |
+| Até setembro | 925.758.000 |
+| Até outubro | 1.028.620.000 |
+| Até novembro | 1.131.482.000 |
+| Até dezembro | 1.234.348.653 |

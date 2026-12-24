@@ -25,7 +25,11 @@ O CONSELHO DE ARQUITETURA E URBANISMO DO BRASIL (CAU/BR), no exercício das comp
 
 CAU/RJ - REPROGRAMAÇÃO ORÇAMENTÁRIA - 2019
 
-<table><tr></tr><tr><td><p>RECEITAS</p></td><td><p>R$ 1,00</p></td><td><p>DESPESAS</p></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Receita Corrente</p></td><td><p>12.300.266,00</p></td><td><p>Despesa Corrente</p></td><td><p>13.163.883,00</p></td></tr><tr><td><p>Receita Capital</p></td><td><p>1.863.617,00</p></td><td><p>Despesa Capital</p></td><td><p>1.000.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>14.163.883,00</p></td><td><p>Total</p></td><td><p>14.163.883,00</p></td></tr></table>
+| RECEITAS | R$ 1,00 | DESPESAS | R$ 1,00 |
+| --- | --- | --- | --- |
+| Receita Corrente | 12.300.266,00 | Despesa Corrente | 13.163.883,00 |
+| Receita Capital | 1.863.617,00 | Despesa Capital | 1.000.000,00 |
+| Total | 14.163.883,00 | Total | 14.163.883,00 |
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

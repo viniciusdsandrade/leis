@@ -33,11 +33,17 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Atenção 
 
 Art 1º Ficam desabilitados leitos da Unidade de Cuidados Intermediários do Estabelecimento de Saúde descritos a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS DESABILITADOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>SãO JOAO DE MERITI</p></td><td><p>HOSPITAL DA MULHER HELONEIDA STUDART</p></td><td><p>6518893</p></td><td><p>ESTADUAL</p></td><td><p>UCI</p></td><td><p>28.01 - CUIDADOS INTERMEDIÁRIOS</p></td><td><p>29</p></td><td><p>0</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS DESABILITADOS | TOTAL DE Nº LEITOS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330000 | SãO JOAO DE MERITI | HOSPITAL DA MULHER HELONEIDA STUDART | 6518893 | ESTADUAL | UCI | 28.01 - CUIDADOS INTERMEDIÁRIOS | 29 | 0 |
 
 Art 2º Ficam habilitados leitos da Unidade de Cuidado Intermediário Neonatal Convencional (UCINCo) e leitos da Unidade de Cuidado Intermediário Neonatal Canguru (UCINCa) dos Estabelecimentos de Saúde descritos a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>TIPO</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>Nº DE LEITOS NOVOS</p></td><td><p>TOTAL DE Nº LEITOS</p></td><td><p>VALOR ANUAL (LEITOS NOVOS)</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>SÃO JOÃO DE MERITI</p></td><td><p>HOSPITAL DA MULHER HELONEIDA STUDART</p></td><td><p>6518893</p></td><td><p>ESTADUAL</p></td><td><p>101229</p></td><td><p>UCINCo</p></td><td><p>28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO)</p></td><td><p>29</p></td><td><p>29</p></td><td><p>1.524.240,00</p></td></tr><tr><td><p>SP</p></td><td><p>353060</p></td><td><p>MOGI DAS CRUZES</p></td><td><p>HOSPITAL NOSSA SENHORA APARECIDA</p></td><td><p>2080052</p></td><td><p>MUNICIPAL</p></td><td><p>100236</p></td><td><p>UCINCa</p></td><td><p>28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA)</p></td><td><p>2</p></td><td><p>2</p></td><td><p>98.550,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>31</p></td><td><p>31</p></td><td><p>1.622.790,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | TIPO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | Nº DE LEITOS NOVOS | TOTAL DE Nº LEITOS | VALOR ANUAL (LEITOS NOVOS) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330000 | SÃO JOÃO DE MERITI | HOSPITAL DA MULHER HELONEIDA STUDART | 6518893 | ESTADUAL | 101229 | UCINCo | 28.02 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CONVENCIONAL (UCINCO) | 29 | 29 | 1.524.240,00 |
+| SP | 353060 | MOGI DAS CRUZES | HOSPITAL NOSSA SENHORA APARECIDA | 2080052 | MUNICIPAL | 100236 | UCINCa | 28.03 - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL CANGURU (UCINCA) | 2 | 2 | 98.550,00 |
+| TOTAL | 31 | 31 | 1.622.790,00 |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** Fica determinado que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção Especializada à Saúde/MS e, no caso de descumprimento dos requisitos estabelecidos no Título IV, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017, terão suspensos os efeitos de seu cadastramento.
 

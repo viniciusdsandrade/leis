@@ -47,4 +47,6 @@ GILBERTO OCCHI
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Custeio</p></td><td><p>Nº de Profissionais Médicos 24h</p></td><td><p>CÓD</p></td><td><p>NUP SEI</p></td><td><p>Valor repassado anualmente</p><p>R$</p></td><td><p>Gestão</p></td><td><p>Proposta</p></td></tr><tr><td><p>MG</p></td><td><p>Lavras</p></td><td><p>313820</p></td><td><p>2112140</p></td><td><p>Opção V</p></td><td><p>6 (seis)</p></td><td><p>82.05</p></td><td><p>25000.113374/2018-52</p></td><td><p>2.100.000,00</p></td><td><p>Municipal</p></td><td><p>15128</p></td></tr></table>
+| UF | Município | IBGE | CNES | Custeio | Nº de Profissionais Médicos 24h | CÓD | NUP SEI | Valor repassado anualmente<br>R$ | Gestão | Proposta |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Lavras | 313820 | 2112140 | Opção V | 6 (seis) | 82.05 | 25000.113374/2018-52 | 2.100.000,00 | Municipal | 15128 |

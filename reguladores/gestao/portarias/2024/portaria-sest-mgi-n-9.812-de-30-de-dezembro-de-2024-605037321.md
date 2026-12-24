@@ -39,4 +39,30 @@ ELISA VIEIRA LEONEL
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>EMPRESAS ESTATAIS FEDERAIS DISPENSADAS DE MANIFESTAÇÃO PRÉVIA DA SEST CONFORME ART. 5º DA RESOLUÇÃO CGPAR 52/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AUTORIDADE PORTUÁRIA DE SANTOS S.A. - APS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BANCO DA AMAZÔNIA S/A - BASA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BANCO DO BRASIL S/A - BB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BANCO DO NORDESTE DO BRASIL S/A - BNB</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL - BNDES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPANHIA DAS DOCAS DO ESTADO DA BAHIA - CODEBA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPANHIA DOCAS DO CEARÁ - CDC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>COMPANHIA DOCAS DO PARÁ - CDP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA SOCIAL - DATAPREV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>EMPRESA BRASILEIRA DE HEMODERIVADOS - HEMOBRÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>FINANCIADORA DE ESTUDOS E PROJETOS - FINEP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PETRÓLEO BRASILEIRO S/A - PETROBRAS</p></td>     </tr>    </tbody>   </table>
+EMPRESAS ESTATAIS FEDERAIS DISPENSADAS DE MANIFESTAÇÃO PRÉVIA DA SEST CONFORME ART. 5º DA RESOLUÇÃO CGPAR 52/2024
+
+EMPRESA
+
+AUTORIDADE PORTUÁRIA DE SANTOS S.A. - APS
+
+BANCO DA AMAZÔNIA S/A - BASA
+
+BANCO DO BRASIL S/A - BB
+
+BANCO DO NORDESTE DO BRASIL S/A - BNB
+
+BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL - BNDES
+
+COMPANHIA DAS DOCAS DO ESTADO DA BAHIA - CODEBA
+
+COMPANHIA DOCAS DO CEARÁ - CDC
+
+COMPANHIA DOCAS DO PARÁ - CDP
+
+EMPRESA DE TECNOLOGIA E INFORMAÇÕES DA PREVIDÊNCIA SOCIAL - DATAPREV
+
+EMPRESA BRASILEIRA DE HEMODERIVADOS - HEMOBRÁS
+
+FINANCIADORA DE ESTUDOS E PROJETOS - FINEP
+
+PETRÓLEO BRASILEIRO S/A - PETROBRAS

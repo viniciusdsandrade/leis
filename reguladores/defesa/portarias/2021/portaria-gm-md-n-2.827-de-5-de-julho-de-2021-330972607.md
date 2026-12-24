@@ -27,21 +27,31 @@ O MINISTRO DE ESTADO DA DEFESA, no uso das atribuições que lhe confere o incis
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO N o </p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000173/2014-20</p></td>      <td rowspan="1" colspan="1"><p>SANTOS LAB COMÉRCIO E INDÚS-TRIA AEROESPACIAL LTDA</p></td>      <td rowspan="1" colspan="1"><p>08.884.097/0001-54</p></td>      <td rowspan="1" colspan="1"><p>Santos Lab Comércio e Indústria Aeroespacial Ltda</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000302/2014-80</p></td>      <td rowspan="1" colspan="1"><p>QUEIROZ GALVÃO DEFESA</p></td>      <td rowspan="1" colspan="1"><p>13.259.186/0001-40</p></td>      <td rowspan="1" colspan="1"><p>Queiroz Galvão Tecnologia em Defesa e Segurança S.A.</p></td>     </tr>    </tbody>   </table>
+| PROCESSO N o | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- |
+| 60314.000173/2014-20 | SANTOS LAB COMÉRCIO E INDÚS-TRIA AEROESPACIAL LTDA | 08.884.097/0001-54 | Santos Lab Comércio e Indústria Aeroespacial Ltda |
+| 60314.000302/2014-80 | QUEIROZ GALVÃO DEFESA | 13.259.186/0001-40 | Queiroz Galvão Tecnologia em Defesa e Segurança S.A. |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000049/2021-93</p></td>      <td rowspan="1" colspan="1"><p>SANTOS LAB PARTICIPAÇÕES COMÉRCIO E INDÚSTRIA AEROESPACIAL S/A</p></td>      <td rowspan="1" colspan="1"><p>08.884.097/0001-54</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000049/2021-93</p></td>      <td rowspan="1" colspan="1"><p>QUEIROZ GALVÃO TECNOLOGIA EM DEFESA E SEGURANÇA LTDA</p></td>      <td rowspan="1" colspan="1"><p>13.259.186/0001-40</p></td>     </tr>    </tbody>   </table>
+| PROCESSO Nº | NOME EMPRESARIAL | CNPJ |
+| --- | --- | --- |
+| 60314.000049/2021-93 | SANTOS LAB PARTICIPAÇÕES COMÉRCIO E INDÚSTRIA AEROESPACIAL S/A | 08.884.097/0001-54 |
+| 60314.000049/2021-93 | QUEIROZ GALVÃO TECNOLOGIA EM DEFESA E SEGURANÇA LTDA | 13.259.186/0001-40 |
 
 Art. 2oAlterar a Portaria nº 90/GM-MD, de 11 de janeiro de 2018, publicada no Diário Oficial da União nº 11, seção 1, página 20, de 16 de janeiro de 2018, conforme tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO N o </p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000331/2017-94</p></td>      <td rowspan="1" colspan="1"><p>PIQL Brasil</p></td>      <td rowspan="1" colspan="1"><p>10.920.037/0001-91</p></td>      <td rowspan="1" colspan="1"><p>PIQL Brasil Preservação Digital LTDA - ME</p></td>     </tr>    </tbody>   </table>
+| PROCESSO N o | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- |
+| 60314.000331/2017-94 | PIQL Brasil | 10.920.037/0001-91 | PIQL Brasil Preservação Digital LTDA - ME |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>NOME EMPRESARIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60314.000049/2021-93</p></td>      <td rowspan="1" colspan="1"><p>01ZEROUM PRESERVAÇÃO DIGITAL LTDA</p></td>      <td rowspan="1" colspan="1"><p>10.920.037/0001-91</p></td>     </tr>    </tbody>   </table>
+| PROCESSO Nº | NOME EMPRESARIAL | CNPJ |
+| --- | --- | --- |
+| 60314.000049/2021-93 | 01ZEROUM PRESERVAÇÃO DIGITAL LTDA | 10.920.037/0001-91 |
 
 Art 3º Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4768/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4768/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4768"
-sha256_texto: "2ea94a42c091f46e1314a33671fc9495912f1179538d38fe000086c561569c07"
+sha256_texto: "ca64e79ee4b13093909b5f1727afb40b6d916e073abdd2af47802b8d9c445561"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 46, de 20 de setembro de 2001
@@ -29,4 +29,18 @@ JORGE ANTONIO DEHER RACHID
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>Nome do veículo: Besta</p>    </td>   </tr>   <tr>    <td>    <p>Versão: 12 P GS</p>    </td>   </tr>   <tr>    <td>    <p>Capacidade de transporte: 12 (doze) pessoas sentadas,    incluindo o motorista</p>    </td>   </tr>   <tr>    <td>    <p>Tipo de Ignição: por compressão a diesel</p>    </td>   </tr>   <tr>    <td>    <p>Cilindradas: 2.665cm³</p>    </td>   </tr>   <tr>    <td>    <p>Marca: Kia</p>    </td>   </tr>   <tr>    <td>    <p>Fabricante: Kia</p>    </td>   </tr>   <tr>    <td>    <p>Ano/modelo: 2001/2002 e 2002/2002</p>    </td>   </tr>  </table>
+Nome do veículo: Besta
+
+Versão: 12 P GS
+
+Capacidade de transporte: 12 (doze) pessoas sentadas, incluindo o motorista
+
+Tipo de Ignição: por compressão a diesel
+
+Cilindradas: 2.665cm³
+
+Marca: Kia
+
+Fabricante: Kia
+
+Ano/modelo: 2001/2002 e 2002/2002

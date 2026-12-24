@@ -33,7 +33,10 @@ COTAS TARIFÁRIAS DE IMPORTAÇÃO
 
 CL - Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 87, de 9 de setembro de 2020, publicada no D.O.U. de 10 de setembro de 2020:
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td><td rowspan="1" colspan="1"><p>QUANTIDADE</p></td><td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td></tr><tr><td rowspan="1" colspan="1"><p>1006.10.92</p></td><td rowspan="1" colspan="1"><p>Não parboilizado</p></td><td rowspan="1" colspan="1"><p>0%</p></td><td rowspan="1" colspan="1"><p>400.000 toneladas</p></td><td rowspan="1" colspan="1"><p>11/09/2020 a 31/12/2020</p></td></tr><tr><td rowspan="1" colspan="1"><p>1006.30.21</p></td><td rowspan="1" colspan="1"><p>Polido ou brunido</p></td><td rowspan="1" colspan="1"><p>0%</p></td><td rowspan="1" colspan="1"></td><td rowspan="1" colspan="1"></td></tr></table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | QUANTIDADE | VIGÊNCIA |
+| --- | --- | --- | --- | --- |
+| 1006.10.92 | Não parboilizado | 0% | 400.000 toneladas | 11/09/2020 a 31/12/2020 |
+| 1006.30.21 | Polido ou brunido | 0% |  |  |
 
 a) o exame dos pedidos de LI será realizado por ordem de registro no SISCOMEX;
 

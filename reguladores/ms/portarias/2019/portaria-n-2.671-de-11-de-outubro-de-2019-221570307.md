@@ -33,7 +33,9 @@ Considerando o Parecer Técnico nº 68/2019-SEI, da Coordenação-Geral de Urgê
 
 **Art. 1º** Fica revogada, por descumprimento de prazo, a habilitação da Unidade de Pronto Atendimento - UPA 24h, Ampliada, Porte I, do Município de Goiânia (GO), proposta nº 37623.352000/1120-06, constante no Anexo da Portaria nº 1.397/GM/MS, de 4 de julho de 2012, publicada no Diário Oficial da União nº 129, de 5 de julho de 2012, Seção 1, página 60, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa UPA 24h</p></td><td><p>Categoria</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de Habilitação</p></td><td><p>Valor da Proposta</p></td><td><p>Recursos Repassado</p></td></tr><tr><td><p>520870</p></td><td><p>GO</p></td><td><p>Goiânia</p></td><td><p>2012 PAC2</p></td><td><p>Ampliada - Porte I</p></td><td><p>37623.352000/1120-06</p></td><td><p>25000.111721/2012-17</p></td><td><p>Portaria Nº 1.397/GM/MS, de 4 de julho de 2012 (anexo)</p></td><td><p>R$ 112.200,00</p></td><td><p>R$ 112.200,00</p></td></tr></table>
+| IBGE | UF | Município | Programa UPA 24h | Categoria | Proposta | NUP-SEI | Portaria de Habilitação | Valor da Proposta | Recursos Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 520870 | GO | Goiânia | 2012 PAC2 | Ampliada - Porte I | 37623.352000/1120-06 | 25000.111721/2012-17 | Portaria Nº 1.397/GM/MS, de 4 de julho de 2012 (anexo) | R$ 112.200,00 | R$ 112.200,00 |
 
 **Art. 2º** A Secretaria de Atenção Especializada à Saúde adotará os procedimentos junto ao Fundo Municipal de Saúde de Goiânia (GO), para a imediata devolução dos recursos financeiros repassados, acrescidos da correção monetária prevista em lei, caso ainda não devolvidos, e a baixa nos sistemas de controle de repasse fundo a fundo do Ministério da Saúde.
 

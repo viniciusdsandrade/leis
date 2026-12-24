@@ -37,4 +37,12 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>MS</p></td><td><p>5006002</p></td><td><p>Nova Alvorada do Sul</p></td></tr><tr><td><p>MS</p></td><td><p>5007935</p></td><td><p>Sonora</p></td></tr><tr><td><p>PB</p></td><td><p>2504405</p></td><td><p>Conceição</p></td></tr><tr><td><p>RJ</p></td><td><p>3304557</p></td><td><p>Rio de Janeiro</p></td></tr><tr><td><p>RJ</p></td><td><p>3306305</p></td><td><p>Volta Redonda</p></td></tr><tr><td><p>SC</p></td><td><p>4209003</p></td><td><p>Joaçaba</p></td></tr><tr><td><p>SE</p></td><td><p>2804508</p></td><td><p>Nossa Senhora da Glória</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| MS | 5006002 | Nova Alvorada do Sul |
+| MS | 5007935 | Sonora |
+| PB | 2504405 | Conceição |
+| RJ | 3304557 | Rio de Janeiro |
+| RJ | 3306305 | Volta Redonda |
+| SC | 4209003 | Joaçaba |
+| SE | 2804508 | Nossa Senhora da Glória |

@@ -23,7 +23,9 @@ O Presidente Substituto do CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TE
 
 **Art. 2º** As atividades de coleta de dados científicos estão autorizadas para pesquisadora estrangeira:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="1"><p>INSTITUIÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Micha Jam</p></td>      <td rowspan="1" colspan="1"><p>Canadense</p></td>      <td rowspan="1" colspan="1"><p>Université de Montréal, Canadá</p></td>     </tr>    </tbody>   </table>
+| NOME | NACIONALIDADE | INSTITUIÇÃO |
+| --- | --- | --- |
+| Micha Jam | Canadense | Université de Montréal, Canadá |
 
 **Art. 3º** As atividades de coleta com finalidade científica têm autorização da Fundação Nacional do Índio (FUNAI) e Carta de aprovação do projeto pela Jupaú Associação do Povo Indígena Uru-Eu-Wau-Wau, para a localidade da Terra Indígena Uru-Eu-Wau-Wau (aldeia Alto Jaru, 623, 621, Jamari e Alto Jamari), nos municípios Jaru e Governador Jorge Teixeira, em Rondônia.
 

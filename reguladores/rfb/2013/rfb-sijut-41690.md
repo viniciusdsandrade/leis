@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41690/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41690/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41690"
-sha256_texto: "3f73bd6f7c5147a5f75a2b5cb5464ef46ebfe86a1ac997bb68cfd2d45dd84566"
+sha256_texto: "41eefc399fc739995d1d271ee78985576e492b43c2580d713079ac87d59926db"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 6, de 2 de maio de 2013
@@ -39,4 +39,7 @@ WILSON KAZUMI NAKAYAMA
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO (letra) </p>    </td>   </tr>   <tr>    <td>    <p>56.188.741/0001-00 </p>    </td>    <td>    <p>TERRA CANELA (BATIDAS A BASE DE AGUARDENTE DE CANA)</p>    </td>    <td>    <p>De 671ml até 1000ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>K </p>    </td>   </tr>   <tr>    <td>    <p>62.166.848/0005-76 </p>    </td>    <td>    <p>SMIRNOFF CRANBERRY </p>    </td>    <td>    <p>De 376ml até 670ml </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 56.188.741/0001-00 | TERRA CANELA (BATIDAS A BASE DE AGUARDENTE DE CANA) | De 671ml até 1000ml | 2208.90.00 | K |
+| 62.166.848/0005-76 | SMIRNOFF CRANBERRY | De 376ml até 670ml | 2208.90.00 | L |

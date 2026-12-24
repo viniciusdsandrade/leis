@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72237/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72237/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72237"
-sha256_texto: "472102057bf785ea169bd7c1db9a53e6bacd2c49087268e2b2f4b77fb50af2c0"
+sha256_texto: "9c39713f17097aaf69ee1b80ec0adb2329848328e68a258df69292e39dc6437e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 53, de 9 de março de 2016
@@ -27,7 +27,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE NOVA IGUACU/RJ, usando de suas atribu
 
 a
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>Wagner  			da Silva Sampaio      035.226.157-94   			</p>  		</td>  		<td>  			<p>Wallace  			Luiz da Fonseca    040.077.747-90</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Gerson  			Pietro Junior               			035.016.497-54   			</p>  		</td>  		<td>  			<p>Alexander  			da Silva Nunes   035.016.297-29</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Edvan  			Ferreira da Silva          			039.076.177-03   			</p>  		</td>  		<td>  			<p>Marcelo  			Rocha da Silva     035.016.197-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Jefferson  			Souza Gomes          			040.765.467-41</p>  		</td>  		<td>  			<p>Antonio  			Carlos de Lemos   046.325.117-22</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Regina  			Aparecida Silva          			046.325.097-44   			</p>  		</td>  		<td>  			<p>Fernando  			Fernandes Silva  039.959.447-79</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Ademir  			Ferreira da Silva        			040.765.227-29   			</p>  		</td>  		<td>  			<p>Paulo  			Cezar Rodrigues       046.325.707-37</p>  		</td>  	</tr>  </table>
+| Wagner da Silva Sampaio 035.226.157-94 | Wallace Luiz da Fonseca 040.077.747-90 |
+| --- | --- |
+| Gerson Pietro Junior 035.016.497-54 | Alexander da Silva Nunes 035.016.297-29 |
+| Edvan Ferreira da Silva 039.076.177-03 | Marcelo Rocha da Silva 035.016.197-66 |
+| Jefferson Souza Gomes 040.765.467-41 | Antonio Carlos de Lemos 046.325.117-22 |
+| Regina Aparecida Silva 046.325.097-44 | Fernando Fernandes Silva 039.959.447-79 |
+| Ademir Ferreira da Silva 040.765.227-29 | Paulo Cezar Rodrigues 046.325.707-37 |
 
 **Art. 2º** – Este ADE entra em vigor na data de sua publicação.
 

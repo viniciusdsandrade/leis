@@ -35,7 +35,9 @@ CORAÇÃO: 24.11
 
 ALAGOAS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 03 99 AL 05</p></td></tr><tr><td><p>II - membro: Maria Mônica de Farias Costa, cirurgiã cardiovascular, CRM 3061.</p></td></tr></table>
+I - Nº do SNT 1 03 99 AL 05
+
+II - membro: Maria Mônica de Farias Costa, cirurgiã cardiovascular, CRM 3061.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,4 +35,42 @@ MAURO RODRIGUES DE SOUZA
 
 Distribuição dos recursos referente ao saldo orçamentário da ação orçamentária 20JT, exercício de 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Ente</p></td>      <td rowspan="1" colspan="1"><p>Valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Amazonas</p></td>      <td rowspan="1" colspan="1"><p>R$ 17.491,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Bahia</p></td>      <td rowspan="1" colspan="1"><p>R$ 129.988,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Ceara</p></td>      <td rowspan="1" colspan="1"><p>R$ 129.264,60</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Distrito Federal</p></td>      <td rowspan="1" colspan="1"><p>R$ 47.397,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Goiás</p></td>      <td rowspan="1" colspan="1"><p>R$ 112.564,72</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Maranhão</p></td>      <td rowspan="1" colspan="1"><p>R$ 26.393,02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Mato Grosso</p></td>      <td rowspan="1" colspan="1"><p>R$ 73.745,83</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Mato Grosso do Sul</p></td>      <td rowspan="1" colspan="1"><p>R$ 60.938,41</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Minas Gerais</p></td>      <td rowspan="1" colspan="1"><p>R$ 287.588,08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Paraná</p></td>      <td rowspan="1" colspan="1"><p>R$ 327.368,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Pernambuco</p></td>      <td rowspan="1" colspan="1"><p>R$ 67.601,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 92.150,55</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Rio Grande do Norte</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.558,51</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>R$ 223.093,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Roraima</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.862,49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - São Paulo</p></td>      <td rowspan="1" colspan="1"><p>R$ 634.930,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Sergipe</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.366,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Estadual - Tocantins</p></td>      <td rowspan="1" colspan="1"><p>R$ 20.778,59</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Arapiraca</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.696,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Belo Horizonte</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.998,94</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Campina Grande</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.192,22</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Campinas</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.383,33</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Campo Grande</p></td>      <td rowspan="1" colspan="1"><p>R$ 14.733,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Goiânia</p></td>      <td rowspan="1" colspan="1"><p>R$ 6.163,62</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Itaboraí</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.844,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Jaboatão dos Guararapes</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.766,25</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Manaus</p></td>      <td rowspan="1" colspan="1"><p>R$ 13.588,48</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Mauá</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.935,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Ponta Grossa</p></td>      <td rowspan="1" colspan="1"><p>R$ 16.795,97</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Rio de Janeiro</p></td>      <td rowspan="1" colspan="1"><p>R$ 15.762,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Santo André</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.589,19</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - São Bernardo do Campo</p></td>      <td rowspan="1" colspan="1"><p>R$ 9.084,35</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - São Carlos</p></td>      <td rowspan="1" colspan="1"><p>R$ 4.285,93</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - São Paulo</p></td>      <td rowspan="1" colspan="1"><p>R$ 80.192,68</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Sorocaba</p></td>      <td rowspan="1" colspan="1"><p>R$ 8.957,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sine Municipal - Uberaba</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.805,78</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.510.858,93</p></td>     </tr>    </tbody>   </table>
+| Ente | Valor |
+| --- | --- |
+| Sine Estadual - Amazonas | R$ 17.491,59 |
+| Sine Estadual - Bahia | R$ 129.988,27 |
+| Sine Estadual - Ceara | R$ 129.264,60 |
+| Sine Estadual - Distrito Federal | R$ 47.397,40 |
+| Sine Estadual - Goiás | R$ 112.564,72 |
+| Sine Estadual - Maranhão | R$ 26.393,02 |
+| Sine Estadual - Mato Grosso | R$ 73.745,83 |
+| Sine Estadual - Mato Grosso do Sul | R$ 60.938,41 |
+| Sine Estadual - Minas Gerais | R$ 287.588,08 |
+| Sine Estadual - Paraná | R$ 327.368,33 |
+| Sine Estadual - Pernambuco | R$ 67.601,50 |
+| Sine Estadual - Rio de Janeiro | R$ 92.150,55 |
+| Sine Estadual - Rio Grande do Norte | R$ 20.558,51 |
+| Sine Estadual - Rio Grande do Sul | R$ 223.093,18 |
+| Sine Estadual - Roraima | R$ 4.862,49 |
+| Sine Estadual - São Paulo | R$ 634.930,78 |
+| Sine Estadual - Sergipe | R$ 7.366,88 |
+| Sine Estadual - Tocantins | R$ 20.778,59 |
+| Sine Municipal - Arapiraca | R$ 3.696,23 |
+| Sine Municipal - Belo Horizonte | R$ 4.998,94 |
+| Sine Municipal - Campina Grande | R$ 6.192,22 |
+| Sine Municipal - Campinas | R$ 6.383,33 |
+| Sine Municipal - Campo Grande | R$ 14.733,20 |
+| Sine Municipal - Goiânia | R$ 6.163,62 |
+| Sine Municipal - Itaboraí | R$ 2.844,35 |
+| Sine Municipal - Jaboatão dos Guararapes | R$ 16.766,25 |
+| Sine Municipal - Manaus | R$ 13.588,48 |
+| Sine Municipal - Mauá | R$ 7.935,50 |
+| Sine Municipal - Ponta Grossa | R$ 16.795,97 |
+| Sine Municipal - Rio de Janeiro | R$ 15.762,30 |
+| Sine Municipal - Santo André | R$ 2.589,19 |
+| Sine Municipal - São Bernardo do Campo | R$ 9.084,35 |
+| Sine Municipal - São Carlos | R$ 4.285,93 |
+| Sine Municipal - São Paulo | R$ 80.192,68 |
+| Sine Municipal - Sorocaba | R$ 8.957,88 |
+| Sine Municipal - Uberaba | R$ 5.805,78 |
+| TOTAL | R$ 2.510.858,93 |

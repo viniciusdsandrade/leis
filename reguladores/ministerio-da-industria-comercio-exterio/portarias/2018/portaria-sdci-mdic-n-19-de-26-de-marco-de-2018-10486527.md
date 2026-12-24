@@ -23,7 +23,10 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Flextronics International Tecnologia Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o n°74.404.229/0005-51, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p><strong>PRODUTO</strong></p></td><td><p><strong>MODELOS</strong></p></td></tr><tr><td><p>Aparelho emissor com receptor incorporado, digital, de frequência superior ou igual a 15 GHz.</p></td><td><p>XMC-3 23G B; XMC-3 18G C; XMC-3 23G A.</p></td></tr><tr><td><p>Aparelho emissor com receptor incorporado, digital, de frequência inferior a 15 GHz.</p></td><td><p>XMC-3 8G C; XMC-3 8G B; XMC-3 7G C; XMC-3 7G B; XMC-3 7G A; XMC-3 8G A.</p></td></tr></table>
+| **PRODUTO** | **MODELOS** |
+| --- | --- |
+| Aparelho emissor com receptor incorporado, digital, de frequência superior ou igual a 15 GHz. | XMC-3 23G B; XMC-3 18G C; XMC-3 23G A. |
+| Aparelho emissor com receptor incorporado, digital, de frequência inferior a 15 GHz. | XMC-3 8G C; XMC-3 8G B; XMC-3 7G C; XMC-3 7G B; XMC-3 7G A; XMC-3 8G A. |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

@@ -35,12 +35,27 @@ AYRTON GALICIANI MARTINELLO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>153038</p></td><td><p>Projeto Cultural Circulação DENTROFORA</p></td><td><p>CIDA Cultural - EIRELI</p></td><td><p>Quatro apresentações (duas por cidade) do espetáculo DENTROFORA.</p></td><td><p>223.630,00</p></td></tr><tr><td><p>182519</p></td><td><p>Dia das Boas Ações - 4ª Edição</p></td><td><p>Maloca Produções Artísticas EIRELI</p></td><td><p>Realizar a programação cultural do evento, contemplando: dança, circo, teatro, contação de histórias, entre outros.</p></td><td><p>606.000,00</p></td></tr><tr><td><p>185184</p></td><td><p>Plano Anual de Manutenção 2019</p></td><td><p>Sociedade Dramático Musical Carlos Gomes</p></td><td><p>Manutenção da estrutura do Teatro Carlos Gomes de Blumenau,SC.</p></td><td><p>296.388,89</p></td></tr><tr><td><p>177143</p></td><td><p>Anima Mundi 2018</p></td><td><p>Instituto de Des. Estudo e Int. pela Animação-IDEIA</p></td><td><p>Contempla ao realização da 26ª edição do Festival Anima Mundi 2018, o Anima Escola, além das mostras e oficinas itinerantes.</p></td><td><p>1.000.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 153038 | Projeto Cultural Circulação DENTROFORA | CIDA Cultural - EIRELI | Quatro apresentações (duas por cidade) do espetáculo DENTROFORA. | 223.630,00 |
+| 182519 | Dia das Boas Ações - 4ª Edição | Maloca Produções Artísticas EIRELI | Realizar a programação cultural do evento, contemplando: dança, circo, teatro, contação de histórias, entre outros. | 606.000,00 |
+| 185184 | Plano Anual de Manutenção 2019 | Sociedade Dramático Musical Carlos Gomes | Manutenção da estrutura do Teatro Carlos Gomes de Blumenau,SC. | 296.388,89 |
+| 177143 | Anima Mundi 2018 | Instituto de Des. Estudo e Int. pela Animação-IDEIA | Contempla ao realização da 26ª edição do Festival Anima Mundi 2018, o Anima Escola, além das mostras e oficinas itinerantes. | 1.000.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO (R$)</p></td></tr><tr><td><p>160005</p></td><td><p>Insones</p></td><td><p>Erika Mader Produções Artísticas LTDA</p></td><td><p>32 apresentações do espetáculo teatral na cidade do Rio de Janeiro.</p></td><td><p>200.000,00</p></td></tr><tr><td><p>185205</p></td><td><p>Festival ASSAD 2019</p></td><td><p>Clac Artes e Cultura LTDA - ME</p></td><td><p>Apresentações musicais, oficinas e master classes em salas de aula de uma escola de música.</p></td><td><p>193.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO (R$) |
+| --- | --- | --- | --- | --- |
+| 160005 | Insones | Erika Mader Produções Artísticas LTDA | 32 apresentações do espetáculo teatral na cidade do Rio de Janeiro. | 200.000,00 |
+| 185205 | Festival ASSAD 2019 | Clac Artes e Cultura LTDA - ME | Apresentações musicais, oficinas e master classes em salas de aula de uma escola de música. | 193.000,00 |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC (R$)</p></td></tr><tr><td><p>036070</p></td><td><p>Fazendo História 3</p></td><td><p>Sabrina Ribeiro Molina</p></td><td><p>Atividades de leitura para crianças assistidas por abrigos.</p></td><td><p>259.560,00</p></td><td><p>28.781,97</p></td></tr><tr><td><p>133147</p></td><td><p>Feira dos municípios 2013 - 6ª edição</p></td><td><p>F G da silva - Promoções e Publicidade</p></td><td><p>Importante vitrine da cultura e dos produtos das cidades piauienses</p></td><td><p>844.112,80</p></td><td><p>1.075.917,57</p></td></tr><tr><td><p>153291</p></td><td><p>Os Meninos Verdes de Cora Coralina</p></td><td><p>Voar Arte para Infância e Juventude</p></td><td><p>4 apresentações e uma oficina de 8 horas em 02 cidades.</p></td><td><p>114.020,00</p></td><td><p>6.799,61</p></td></tr><tr><td><p>053990</p></td><td><p>Clássicos em Concerto</p></td><td><p>Supereventos Equipamentos e Produções Ltda.</p></td><td><p>Promover uma programação cultural para o público do RS.</p></td><td><p>636.810,28</p></td><td><p>69.439,33</p></td></tr><tr><td><p>1310696</p></td><td><p>Mult Cine Itinerante</p></td><td><p>Multiplicando Talentos</p></td><td><p>Exibição de filmes do Acervo da Programadora Brasil em 15 cidades de SC</p></td><td><p>409.970,00</p></td><td><p>12.628,90</p></td></tr><tr><td><p>140707</p></td><td><p>Turnê Elis - A Musical</p></td><td><p>Aventura Entretenimento Ltda.</p></td><td><p>26 apresentações do musical em 9 cidades brasileiras.</p></td><td><p>3.505.000,00</p></td><td><p>13.702,10</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC (R$) |
+| --- | --- | --- | --- | --- | --- |
+| 036070 | Fazendo História 3 | Sabrina Ribeiro Molina | Atividades de leitura para crianças assistidas por abrigos. | 259.560,00 | 28.781,97 |
+| 133147 | Feira dos municípios 2013 - 6ª edição | F G da silva - Promoções e Publicidade | Importante vitrine da cultura e dos produtos das cidades piauienses | 844.112,80 | 1.075.917,57 |
+| 153291 | Os Meninos Verdes de Cora Coralina | Voar Arte para Infância e Juventude | 4 apresentações e uma oficina de 8 horas em 02 cidades. | 114.020,00 | 6.799,61 |
+| 053990 | Clássicos em Concerto | Supereventos Equipamentos e Produções Ltda. | Promover uma programação cultural para o público do RS. | 636.810,28 | 69.439,33 |
+| 1310696 | Mult Cine Itinerante | Multiplicando Talentos | Exibição de filmes do Acervo da Programadora Brasil em 15 cidades de SC | 409.970,00 | 12.628,90 |
+| 140707 | Turnê Elis - A Musical | Aventura Entretenimento Ltda. | 26 apresentações do musical em 9 cidades brasileiras. | 3.505.000,00 | 13.702,10 |

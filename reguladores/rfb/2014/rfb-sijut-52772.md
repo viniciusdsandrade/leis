@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52772/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52772/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52772"
-sha256_texto: "33242664c0181689ae6ee3a42c2db9f9d5765655fb242f60e372dc9e149692ac"
+sha256_texto: "b564f1ddf050c55f0d4cafa4b270da301b2e3d99bbce3fe4373b7564280b3b2b"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 270, de 22 de maio de 2014
@@ -25,7 +25,14 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despachos decisórios exarados nos processos administrativos a seguir indicados.
 
-<table>   <tr>    <td>    <p>CNPJ</p>    </td>    <td>    <p>NOME EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>00.777.148/0001-37</p>    </td>    <td>    <p>MARI SUL LTDA - ME</p>    </td>    <td>    <p>16152-720.095/2014-91</p>    </td>   </tr>   <tr>    <td>    <p>43.216.654/0001-60</p>    </td>    <td>    <p>DOLAR EMPREENDIMENTOS,    PARTICIPACOES E SERVICOS LTDA. - ME</p>    </td>    <td>    <p>16152-720.096/2014-36</p>    </td>   </tr>   <tr>    <td>    <p>66.054.040/0001-24</p>    </td>    <td>    <p>C.A.L.C. SERVICOS LTDA -    ME</p>    </td>    <td>    <p>16152-720.097/2014-81</p>    </td>   </tr>   <tr>    <td>    <p>43.944.180/0001-72</p>    </td>    <td>    <p>LADANI ASSISTENCIA    TECNICA DE MAQUINAS LTDA</p>    </td>    <td>    <p>16152-720.098/2014-25</p>    </td>   </tr>   <tr>    <td>    <p>58.569.732/0001-87</p>    </td>    <td>    <p>G.T.G.-ENGENHARIA E    CONSTRUCOES LTDA. - ME</p>    </td>    <td>    <p>16152-720.099/2014-70</p>    </td>   </tr>   <tr>    <td>    <p>85.138.055/0001-15</p>    </td>    <td>    <p>NBS SHOPPING CENTERS LTDA</p>    </td>    <td>    <p>16152-720.100/2014-66</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 00.777.148/0001-37 | MARI SUL LTDA - ME | 16152-720.095/2014-91 |
+| 43.216.654/0001-60 | DOLAR EMPREENDIMENTOS, PARTICIPACOES E SERVICOS LTDA. - ME | 16152-720.096/2014-36 |
+| 66.054.040/0001-24 | C.A.L.C. SERVICOS LTDA - ME | 16152-720.097/2014-81 |
+| 43.944.180/0001-72 | LADANI ASSISTENCIA TECNICA DE MAQUINAS LTDA | 16152-720.098/2014-25 |
+| 58.569.732/0001-87 | G.T.G.-ENGENHARIA E CONSTRUCOES LTDA. - ME | 16152-720.099/2014-70 |
+| 85.138.055/0001-15 | NBS SHOPPING CENTERS LTDA | 16152-720.100/2014-66 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -35,11 +35,15 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica desabilitada como Unidade de Assistência de Alta Complexidade em Nefrologia, código 15.01, o estabelecimento de saúde a seguir descrito:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF/GESTÃO</p></td></tr><tr><td><p>03.814.719/0001-54</p></td><td><p>2240688</p></td><td><p>NEFRON PRATENSE /NOVA PRATA/RS/MUNICIPAL</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF/GESTÃO |
+| --- | --- | --- |
+| 03.814.719/0001-54 | 2240688 | NEFRON PRATENSE /NOVA PRATA/RS/MUNICIPAL |
 
 **Art. 2º** Fica habilitado como Unidade de Assistência de Alta Complexidade em Nefrologia com hemodiálise e diálise peritoneal, códigos 15.04 e 15.05, o estabelecimento de saúde a seguir descrito:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>91.616.805/0001-10</p></td><td><p>2241161</p></td><td><p>HOSPITAL SAO JOAO BATISTA/NOVA PRATA/RS/MUNICIPAL</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 91.616.805/0001-10 | 2241161 | HOSPITAL SAO JOAO BATISTA/NOVA PRATA/RS/MUNICIPAL |
 
 **Art. 3º** A habilitação não acarretará impacto financeiro para o Ministério da Saúde.
 

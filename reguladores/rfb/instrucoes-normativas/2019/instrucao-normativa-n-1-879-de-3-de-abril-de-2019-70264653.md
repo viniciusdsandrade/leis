@@ -175,7 +175,8 @@ CLÁUSULA DÉCIMA QUINTA - As eventuais dúvidas e controvérsias oriundas deste
 
 CLÁUSULA DÉCIMA SEXTA - Caso haja anterior Convênio entre a RFB e o Conveniado para delegação das atribuições de fiscalização, inclusive a de lançamento de créditos tributários, e de cobrança do ITR, o referido Convênio fica automaticamente revogado com a entrada em vigor do presente Convênio.
 
-<table><tr><td><p>Assinatura digital</p><p>Subsecretário-Geral da Receita Federal do Brasil</p></td><td><p>Assinatura digital</p><p>Prefeito(a) do Município ..................../.....</p></td></tr></table>
+| Assinatura digital<br>Subsecretário-Geral da Receita Federal do Brasil | Assinatura digital<br>Prefeito(a) do Município ..................../..... |
+| --- | --- |
 
 ## ANEXO II — CONVÊNIO PARA DELEGAÇÃO DAS ATRIBUIÇÕES DE FISCALIZAÇÃO E COBRANÇA
 
@@ -289,4 +290,5 @@ CLÁUSULA DÉCIMA QUINTA - As eventuais dúvidas e controvérsias oriundas deste
 
 CLÁUSULA DÉCIMA SEXTA - Caso haja anterior Convênio entre a RFB e o Conveniado para delegação das atribuições de fiscalização, inclusive a de lançamento de créditos tributários, e de cobrança do ITR, o referido Convênio fica automaticamente revogado com a entrada em vigor do presente Convênio.
 
-<table><tr><td><p>Assinatura digital</p><p>Subsecretário-Geral da Receita Federal do Brasil</p></td><td><p>Assinatura digital</p><p>Representante Legal do Distrito Federal</p></td></tr></table>
+| Assinatura digital<br>Subsecretário-Geral da Receita Federal do Brasil | Assinatura digital<br>Representante Legal do Distrito Federal |
+| --- | --- |

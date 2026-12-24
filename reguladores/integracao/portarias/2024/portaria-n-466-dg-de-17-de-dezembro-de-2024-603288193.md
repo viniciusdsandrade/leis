@@ -31,7 +31,10 @@ ANEXO I VALOR DA TARIFA D'ÁGUA (PARCELA K2)
 
 Departamento Nacional de Obras Contra as Secas - DNOCS PLANO OPERATIVO ANUAL 2024/2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="1"><p>Tarifa dágua K2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>R$ 35.01/ha/Mês</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-PI</p></td>      <td rowspan="1" colspan="1"><p>TABULEIROS LITORÂNEOS DO PIAUÍ</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| Coordenadoria | Projeto de Irrigação | Tarifa dágua K2 |
+| --- | --- | --- |
+|  |  | R$ 35.01/ha/Mês |
+| CEST-PI | TABULEIROS LITORÂNEOS DO PIAUÍ |  |
 
 ANEXO II PREVISÃO DE ARRECADAÇÃO DA TARIFA K2
 
@@ -39,6 +42,11 @@ Departamento Nacional de Obras Contra as Secas - DNOCS
 
 PLANO OPERATIVO ANUAL 2024/2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenadoria</p></td>      <td rowspan="1" colspan="1"><p>Projeto de Irrigação</p></td>      <td rowspan="1" colspan="3"><p>Arrecadação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Com K2.2 (R$)</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CEST-PI</p></td>      <td rowspan="1" colspan="1"><p>Tabuleiros Litorâneos do Piau</p></td>      <td rowspan="1" colspan="3"><p>825.571,82 825.571,82</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Coordenadoria</td><td>Projeto de Irrigação</td><td colspan="3">Arrecadação</td></tr>
+<tr><td></td><td></td><td></td><td>Com K2.2 (R$)</td><td>Total (R$)</td></tr>
+<tr><td>CEST-PI</td><td>Tabuleiros Litorâneos do Piau</td><td colspan="3">825.571,82 825.571,82</td></tr>
+</table>
 
 Assina: Fernando Marcondes de Araújo Leão, Diretor Geral do DNOCS.

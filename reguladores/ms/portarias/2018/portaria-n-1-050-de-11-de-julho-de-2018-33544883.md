@@ -23,11 +23,15 @@ O Secretário de Atenção à Saúde, no uso de suas atribuições, resolve:
 
 **Art. 1º** Fica incluída, no anexo da Portaria nº 1357/SAS/MS, de 2 de dezembro de 2013, publicada no Diário Oficial da União nº 235, de 4 de dezembro de 2013, Seção 1, página 39-40, a seguinte habilitação:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Código da Habilitação</p></td><td><p>Tipo</p></td><td><p>Modalidade</p></td></tr><tr><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>9335560</p></td><td><p>CER III Campo Limpo</p></td><td><p>22.08, 22.09 e 22.10</p></td><td><p>CER III</p></td><td><p>Auditiva, Física e Intelectual</p></td></tr></table>
+| UF | Município | CNES | Estabelecimento | Código da Habilitação | Tipo | Modalidade |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | São Paulo | 9335560 | CER III Campo Limpo | 22.08, 22.09 e 22.10 | CER III | Auditiva, Física e Intelectual |
 
 **Art. 2º** Fica excluída, do Anexo da Portaria 1357/SAS/MS, de 2 de dezembro de 2013, que habilita Centros Especializados em Reabilitação (CER), a seguinte habilitação:
 
-<table><tr></tr><tr><td><p><strong>U</strong>F</p></td><td><p>Município</p></td><td><p>CNES</p></td><td><p>Estabelecimento</p></td><td><p>Código da Habilitação</p></td><td><p>Tipo</p></td><td><p>Modalidade</p></td></tr><tr><td><p>SP</p></td><td><p>São Paulo</p></td><td><p>2787571</p></td><td><p>Jardim Marcelo</p></td><td><p>22.08, 22.09 e 22.10</p></td><td><p>CER III</p></td><td><p>Auditiva, Física e Intelectual</p></td></tr></table>
+| **U**F | Município | CNES | Estabelecimento | Código da Habilitação | Tipo | Modalidade |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | São Paulo | 2787571 | Jardim Marcelo | 22.08, 22.09 e 22.10 | CER III | Auditiva, Física e Intelectual |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

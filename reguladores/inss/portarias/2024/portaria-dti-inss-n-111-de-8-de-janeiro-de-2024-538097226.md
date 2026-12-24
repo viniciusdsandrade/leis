@@ -23,7 +23,15 @@ O DIRETOR DE TECNOLOGIA DA INFORMAÇÃO DO INSTITUTO NACIONAL DO SEGURO SOCIAL -
 
 **Art. 1º** Definir o cronograma para o uso obrigatório de VPN nos acessos ao Sistema SABI (Sistema de Administração de Benefícios por Incapacidade), conforme coronograma a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Regionais/UF</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>15/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SRSUL</p></td>      <td rowspan="1" colspan="1"><p>17/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SRSE II</p></td>      <td rowspan="1" colspan="1"><p>22/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SRSE III</p></td>      <td rowspan="1" colspan="1"><p>24/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SRNCO</p></td>      <td rowspan="1" colspan="1"><p>29/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SRNE</p></td>      <td rowspan="1" colspan="1"><p>31/01/2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SRSE I</p></td>      <td rowspan="1" colspan="1"><p>02/02/2024</p></td>     </tr>    </tbody>   </table>
+| Regionais/UF | Data |
+| --- | --- |
+| DF | 15/01/2024 |
+| SRSUL | 17/01/2024 |
+| SRSE II | 22/01/2024 |
+| SRSE III | 24/01/2024 |
+| SRNCO | 29/01/2024 |
+| SRNE | 31/01/2024 |
+| SRSE I | 02/02/2024 |
 
 **Art. 2º** Será obrigatório o uso de VPN, em âmbito nacional, a partir do dia 2 de fevereiro de 2024.
 

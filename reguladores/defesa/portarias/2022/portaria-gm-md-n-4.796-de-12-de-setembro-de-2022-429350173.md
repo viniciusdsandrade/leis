@@ -25,21 +25,29 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>PED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/04/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000302/2014-80</p></td>      <td rowspan="1" colspan="1"><p>Desenvolvimento de Sistema C4ISR</p></td>      <td rowspan="1" colspan="1"><p>Desenvolvimento de Sistemas de Comando, Controle, Comunicações, Vigilância, Inteligência - OAS Defesa</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | NOMENCLATURA | PED |
+| --- | --- | --- | --- |
+| 29/04/2014 | 60314.000302/2014-80 | Desenvolvimento de Sistema C4ISR | Desenvolvimento de Sistemas de Comando, Controle, Comunicações, Vigilância, Inteligência - OAS Defesa |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO Nº</p></td>      <td rowspan="1" colspan="1"><p>NOMENCLATURA</p></td>      <td rowspan="1" colspan="1"><p>PED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/04/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000302/2014-80</p></td>      <td rowspan="1" colspan="1"><p>Desenvolvimento de Sistema C4ISR</p></td>      <td rowspan="1" colspan="1"><p>Desenvolvimento de Sistemas de Comando, Controle, Comunicações, Vigilância, Inteligência.</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO Nº | NOMENCLATURA | PED |
+| --- | --- | --- | --- |
+| 29/04/2014 | 60314.000302/2014-80 | Desenvolvimento de Sistema C4ISR | Desenvolvimento de Sistemas de Comando, Controle, Comunicações, Vigilância, Inteligência. |
 
 **Art. 2º** Alterar a Portaria nº 1.346/MD, de 28 de maio de 2014, publicada no Diário Oficial da União nº 102, de 30 de maio de 2014, seção 1, páginas 61 e 62, conforme tabelas abaixo:
 
 Onde se lê:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO N°</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/04/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000302/2014-80</p></td>      <td rowspan="1" colspan="1"><p>OAS DEFESA</p></td>      <td rowspan="1" colspan="1"><p>15.806.518/0001-94</p></td>      <td rowspan="1" colspan="1"><p>OAS Defesa S.A.</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO N° | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 29/04/2014 | 60314.000302/2014-80 | OAS DEFESA | 15.806.518/0001-94 | OAS Defesa S.A. |
 
 Leia-se:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>PROCESSO N°</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29/04/2014</p></td>      <td rowspan="1" colspan="1"><p>60314.000302/2014-80</p></td>      <td rowspan="1" colspan="1"><p>INVICTA DEFESA</p></td>      <td rowspan="1" colspan="1"><p>15.806.518/0001-94</p></td>      <td rowspan="1" colspan="1"><p>INVICTA DEFESA S.A</p></td>     </tr>    </tbody>   </table>
+| DATA | PROCESSO N° | EMPRESA | CNPJ | RAZÃO SOCIAL |
+| --- | --- | --- | --- | --- |
+| 29/04/2014 | 60314.000302/2014-80 | INVICTA DEFESA | 15.806.518/0001-94 | INVICTA DEFESA S.A |
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

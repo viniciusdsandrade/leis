@@ -39,7 +39,15 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 2 12 16 PR 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - denominação: Hospital Regional de Caridade Nossa Senhora Aparecida / Sociedade Beneficente São Camilo</p></td></tr><tr><td rowspan="1" colspan="1"><p>II - CNPJ: 60.975.737/0062-73</p></td></tr><tr><td rowspan="1" colspan="1"><p>III - CNES: 2568349</p></td></tr><tr><td rowspan="1" colspan="1"><p>IV - endereço: BR 476 KM 3, S/N, Bairro: São Joaquim, União da Vitória/PR, CEP: 84.605-250.</p></td></tr></table>
+Nº do SNT: 2 12 16 PR 03
+
+I - denominação: Hospital Regional de Caridade Nossa Senhora Aparecida / Sociedade Beneficente São Camilo
+
+II - CNPJ: 60.975.737/0062-73
+
+III - CNES: 2568349
+
+IV - endereço: BR 476 KM 3, S/N, Bairro: São Joaquim, União da Vitória/PR, CEP: 84.605-250.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar transplante de tecido músculo esquelético à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,9 @@ TECIDO MÚSCULO ESQUELÉTICO: 24.22
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 12 16 PR 03</p></td></tr><tr><td rowspan="1" colspan="1"><p>I - responsável técnico: Rafael Borghi Mortati, ortopedista e traumatologista, CRM 23596 - PR.</p></td></tr></table>
+Nº do SNT: 1 12 16 PR 03
+
+I - responsável técnico: Rafael Borghi Mortati, ortopedista e traumatologista, CRM 23596 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

@@ -45,4 +45,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ES</p></td>      <td rowspan="1" colspan="1"><p>320530</p></td>      <td rowspan="1" colspan="1"><p>VITÓRIA</p></td>      <td rowspan="1" colspan="1"><p>0039462</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>CEREST - CENTRO DE REFERENCIA MUNICIPAL EM SAUDE DO TRABALHADOR</p></td>      <td rowspan="1" colspan="1"><p>82.39 - CEREST MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>360.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | CÓDIGO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ES | 320530 | VITÓRIA | 0039462 | MUNICIPAL | CEREST - CENTRO DE REFERENCIA MUNICIPAL EM SAUDE DO TRABALHADOR | 82.39 - CEREST MUNICIPAL | 360.000,00 |

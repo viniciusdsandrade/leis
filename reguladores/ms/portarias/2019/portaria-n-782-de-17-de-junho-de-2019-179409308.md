@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 13 BA 01</p></td></tr><tr><td><p>II - membro: Jefferson Olmedo Torres, oftalmologista, CRM 7648.</p></td></tr></table>
+I - Nº do SNT 1 11 13 BA 01
+
+II - membro: Jefferson Olmedo Torres, oftalmologista, CRM 7648.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.913/SAS/MS, de 10 de dezembro de 2018, publicada no Diário Oficial da União nº 240, de 14 de dezembro de 2018, Seção 1, página 57 o membro a seguir:
 
@@ -43,7 +45,9 @@ CÓRNEA: 24.07
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 13 RJ 14</p></td></tr><tr><td><p>II - membro: Carlota de Andrade Santos Lopes da Costa, cirurgiã geral, CRM 5201073826.</p></td></tr></table>
+I - Nº do SNT 1 01 13 RJ 14
+
+II - membro: Carlota de Andrade Santos Lopes da Costa, cirurgiã geral, CRM 5201073826.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada pela Portaria nº 637 SAS/MS, de 28 de maio de 2019, publicada no Diário Oficial da União nº 104, de 31 de maio de 2019, Seção 1, páginas 62,63,64 os membros a seguir:
 
@@ -51,7 +55,13 @@ CÓRNEA: 24.07
 
 GOIANIA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 15 GO 01</p></td></tr><tr><td><p>II - membro: João Carlos Alves Ferreira, oftalmologista, CRM 8309;</p></td></tr><tr><td><p>III- membro: Ruberpaulo Amaral de Menezes, oftalmologista, CRM 10280;</p></td></tr><tr><td><p>IV- membro: Márcia Cristina de Toledo, oftalmologista, CRM 7144.</p></td></tr></table>
+I - Nº do SNT 1 11 15 GO 01
+
+II - membro: João Carlos Alves Ferreira, oftalmologista, CRM 8309;
+
+III- membro: Ruberpaulo Amaral de Menezes, oftalmologista, CRM 10280;
+
+IV- membro: Márcia Cristina de Toledo, oftalmologista, CRM 7144.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

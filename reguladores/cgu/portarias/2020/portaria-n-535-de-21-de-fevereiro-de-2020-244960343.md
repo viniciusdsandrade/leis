@@ -27,4 +27,65 @@ ANEXO À Portaria Nº 535/2020
 
 RESULTADO DO SORTEIO QUE SELECIONOU 60 UNIDADES MUNICIPAIS DO PROGRAMA DE FISCALIZAÇÃO EM ENTES FEDERATIVOS - 7º CICLO
 
-<table><tr></tr><tr><td><p>Nº Sorteado na Ordem de Seleção</p></td><td><p>UF</p></td><td><p>Município</p></td><td><p>População</p></td></tr><tr><td><p>10</p></td><td><p>AP</p></td><td><p>Pracuúba</p></td><td><p>5.120</p></td></tr><tr><td><p>12</p></td><td><p>RR</p></td><td><p>São Luiz</p></td><td><p>7.986</p></td></tr><tr><td><p>16</p></td><td><p>AC</p></td><td><p>Rodrigues Alves</p></td><td><p>18.930</p></td></tr><tr><td><p>10</p></td><td><p>RO</p></td><td><p>Campo Novo de Rondônia</p></td><td><p>14.139</p></td></tr><tr><td><p>3</p></td><td><p>AM</p></td><td><p>Anamã</p></td><td><p>13.614</p></td></tr><tr><td><p>27</p></td><td><p>AM</p></td><td><p>Itamarati</p></td><td><p>7.851</p></td></tr><tr><td><p>59</p></td><td><p>SE</p></td><td><p>Santa Rosa de Lima</p></td><td><p>3.913</p></td></tr><tr><td><p>12</p></td><td><p>SE</p></td><td><p>Carmópolis</p></td><td><p>16.634</p></td></tr><tr><td><p>33</p></td><td><p>ES</p></td><td><p>Itaguaçu</p></td><td><p>14.066</p></td></tr><tr><td><p>43</p></td><td><p>ES</p></td><td><p>Marataízes</p></td><td><p>38.499</p></td></tr><tr><td><p>18</p></td><td><p>MS</p></td><td><p>Caracol</p></td><td><p>6.116</p></td></tr><tr><td><p>47</p></td><td><p>MS</p></td><td><p>Miranda</p></td><td><p>28.013</p></td></tr><tr><td><p>22</p></td><td><p>RJ</p></td><td><p>Guapimirim</p></td><td><p>60.517</p></td></tr><tr><td><p>35</p></td><td><p>RJ</p></td><td><p>Mangaratiba</p></td><td><p>44.468</p></td></tr><tr><td><p>68</p></td><td><p>AL</p></td><td><p>Passo de Camaragibe</p></td><td><p>15.245</p></td></tr><tr><td><p>70</p></td><td><p>AL</p></td><td><p>Penedo</p></td><td><p>63.683</p></td></tr><tr><td><p>48</p></td><td><p>PA</p></td><td><p>Igarapé-Miri</p></td><td><p>62.698</p></td></tr><tr><td><p>73</p></td><td><p>PA</p></td><td><p>Nova Timboteua</p></td><td><p>15.363</p></td></tr><tr><td><p>125</p></td><td><p>PA</p></td><td><p>Tomé-Açu</p></td><td><p>63.447</p></td></tr><tr><td><p>120</p></td><td><p>MT</p></td><td><p>São Pedro da Cipa</p></td><td><p>4.727</p></td></tr><tr><td><p>26</p></td><td><p>TO</p></td><td><p>Brejinho de Nazaré</p></td><td><p>5.497</p></td></tr><tr><td><p>56</p></td><td><p>RN</p></td><td><p>Janduís</p></td><td><p>5.268</p></td></tr><tr><td><p>12</p></td><td><p>RN</p></td><td><p>Arês</p></td><td><p>14.306</p></td></tr><tr><td><p>4</p></td><td><p>RN</p></td><td><p>Água Nova</p></td><td><p>3.252</p></td></tr><tr><td><p>15</p></td><td><p>CE</p></td><td><p>Ararendá</p></td><td><p>10.935</p></td></tr><tr><td><p>44</p></td><td><p>CE</p></td><td><p>Chaval</p></td><td><p>13.069</p></td></tr><tr><td><p>10</p></td><td><p>CE</p></td><td><p>Antonina do Norte</p></td><td><p>7.353</p></td></tr><tr><td><p>16</p></td><td><p>PE</p></td><td><p>Belém do São Francisco</p></td><td><p>20.729</p></td></tr><tr><td><p>142</p></td><td><p>PE</p></td><td><p>São João</p></td><td><p>22.793</p></td></tr><tr><td><p>9</p></td><td><p>PE</p></td><td><p>Altinho</p></td><td><p>22.972</p></td></tr><tr><td><p>98</p></td><td><p>MA</p></td><td><p>Lago do Junco</p></td><td><p>10.840</p></td></tr><tr><td><p>10</p></td><td><p>MA</p></td><td><p>Amapá do Maranhão</p></td><td><p>6.962</p></td></tr><tr><td><p>16</p></td><td><p>MA</p></td><td><p>Arari</p></td><td><p>29.848</p></td></tr><tr><td><p>171</p></td><td><p>PB</p></td><td><p>Santo André</p></td><td><p>2.521</p></td></tr><tr><td><p>43</p></td><td><p>PB</p></td><td><p>Cacimbas</p></td><td><p>7.173</p></td></tr><tr><td><p>80</p></td><td><p>PI</p></td><td><p>Fartura do Piauí</p></td><td><p>5.307</p></td></tr><tr><td><p>47</p></td><td><p>PI</p></td><td><p>Campo Maior</p></td><td><p>46.833</p></td></tr><tr><td><p>86</p></td><td><p>GO</p></td><td><p>Firminópolis</p></td><td><p>13.292</p></td></tr><tr><td><p>158</p></td><td><p>GO</p></td><td><p>Nova Crixás</p></td><td><p>12.869</p></td></tr><tr><td><p>57</p></td><td><p>GO</p></td><td><p>Castelândia</p></td><td><p>3.435</p></td></tr><tr><td><p>221</p></td><td><p>SC</p></td><td><p>Saltinho</p></td><td><p>3.781</p></td></tr><tr><td><p>110</p></td><td><p>SC</p></td><td><p>Imaruí</p></td><td><p>10.135</p></td></tr><tr><td><p>16</p></td><td><p>SC</p></td><td><p>Apiúna</p></td><td><p>10.743</p></td></tr><tr><td><p>362</p></td><td><p>PR</p></td><td><p>Sulina</p></td><td><p>2.981</p></td></tr><tr><td><p>343</p></td><td><p>PR</p></td><td><p>São José da Boa Vista</p></td><td><p>6.206</p></td></tr><tr><td><p>251</p></td><td><p>PR</p></td><td><p>Paranavaí</p></td><td><p>88.374</p></td></tr><tr><td><p>69</p></td><td><p>BA</p></td><td><p>Campo Alegre de Lourdes</p></td><td><p>28.798</p></td></tr><tr><td><p>113</p></td><td><p>BA</p></td><td><p>Curaçá</p></td><td><p>34.700</p></td></tr><tr><td><p>326</p></td><td><p>BA</p></td><td><p>Rodelas</p></td><td><p>9.331</p></td></tr><tr><td><p>92</p></td><td><p>RS</p></td><td><p>Casca</p></td><td><p>9.031</p></td></tr><tr><td><p>140</p></td><td><p>RS</p></td><td><p>Encruzilhada do Sul</p></td><td><p>25.877</p></td></tr><tr><td><p>233</p></td><td><p>RS</p></td><td><p>Lindolfo Collor</p></td><td><p>6.054</p></td></tr><tr><td><p>411</p></td><td><p>SP</p></td><td><p>Pirajuí</p></td><td><p>25.492</p></td></tr><tr><td><p>513</p></td><td><p>SP</p></td><td><p>São Caetano do Sul</p></td><td><p>161.127</p></td></tr><tr><td><p>332</p></td><td><p>SP</p></td><td><p>Monte Azul Paulista</p></td><td><p>19.008</p></td></tr><tr><td><p>768</p></td><td><p>MG</p></td><td><p>Serra Azul de Minas</p></td><td><p>4.293</p></td></tr><tr><td><p>178</p></td><td><p>MG</p></td><td><p>Claraval</p></td><td><p>4.843</p></td></tr><tr><td><p>534</p></td><td><p>MG</p></td><td><p>Pains</p></td><td><p>8.283</p></td></tr><tr><td><p>593</p></td><td><p>MG</p></td><td><p>Poço Fundo</p></td><td><p>16.791</p></td></tr><tr><td><p>505</p></td><td><p>MG</p></td><td><p>Ninheira</p></td><td><p>10.295</p></td></tr></table>
+| Nº Sorteado na Ordem de Seleção | UF | Município | População |
+| --- | --- | --- | --- |
+| 10 | AP | Pracuúba | 5.120 |
+| 12 | RR | São Luiz | 7.986 |
+| 16 | AC | Rodrigues Alves | 18.930 |
+| 10 | RO | Campo Novo de Rondônia | 14.139 |
+| 3 | AM | Anamã | 13.614 |
+| 27 | AM | Itamarati | 7.851 |
+| 59 | SE | Santa Rosa de Lima | 3.913 |
+| 12 | SE | Carmópolis | 16.634 |
+| 33 | ES | Itaguaçu | 14.066 |
+| 43 | ES | Marataízes | 38.499 |
+| 18 | MS | Caracol | 6.116 |
+| 47 | MS | Miranda | 28.013 |
+| 22 | RJ | Guapimirim | 60.517 |
+| 35 | RJ | Mangaratiba | 44.468 |
+| 68 | AL | Passo de Camaragibe | 15.245 |
+| 70 | AL | Penedo | 63.683 |
+| 48 | PA | Igarapé-Miri | 62.698 |
+| 73 | PA | Nova Timboteua | 15.363 |
+| 125 | PA | Tomé-Açu | 63.447 |
+| 120 | MT | São Pedro da Cipa | 4.727 |
+| 26 | TO | Brejinho de Nazaré | 5.497 |
+| 56 | RN | Janduís | 5.268 |
+| 12 | RN | Arês | 14.306 |
+| 4 | RN | Água Nova | 3.252 |
+| 15 | CE | Ararendá | 10.935 |
+| 44 | CE | Chaval | 13.069 |
+| 10 | CE | Antonina do Norte | 7.353 |
+| 16 | PE | Belém do São Francisco | 20.729 |
+| 142 | PE | São João | 22.793 |
+| 9 | PE | Altinho | 22.972 |
+| 98 | MA | Lago do Junco | 10.840 |
+| 10 | MA | Amapá do Maranhão | 6.962 |
+| 16 | MA | Arari | 29.848 |
+| 171 | PB | Santo André | 2.521 |
+| 43 | PB | Cacimbas | 7.173 |
+| 80 | PI | Fartura do Piauí | 5.307 |
+| 47 | PI | Campo Maior | 46.833 |
+| 86 | GO | Firminópolis | 13.292 |
+| 158 | GO | Nova Crixás | 12.869 |
+| 57 | GO | Castelândia | 3.435 |
+| 221 | SC | Saltinho | 3.781 |
+| 110 | SC | Imaruí | 10.135 |
+| 16 | SC | Apiúna | 10.743 |
+| 362 | PR | Sulina | 2.981 |
+| 343 | PR | São José da Boa Vista | 6.206 |
+| 251 | PR | Paranavaí | 88.374 |
+| 69 | BA | Campo Alegre de Lourdes | 28.798 |
+| 113 | BA | Curaçá | 34.700 |
+| 326 | BA | Rodelas | 9.331 |
+| 92 | RS | Casca | 9.031 |
+| 140 | RS | Encruzilhada do Sul | 25.877 |
+| 233 | RS | Lindolfo Collor | 6.054 |
+| 411 | SP | Pirajuí | 25.492 |
+| 513 | SP | São Caetano do Sul | 161.127 |
+| 332 | SP | Monte Azul Paulista | 19.008 |
+| 768 | MG | Serra Azul de Minas | 4.293 |
+| 178 | MG | Claraval | 4.843 |
+| 534 | MG | Pains | 8.283 |
+| 593 | MG | Poço Fundo | 16.791 |
+| 505 | MG | Ninheira | 10.295 |

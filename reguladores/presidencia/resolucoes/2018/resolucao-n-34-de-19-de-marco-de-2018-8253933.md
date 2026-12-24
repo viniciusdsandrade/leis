@@ -69,4 +69,6 @@ Secretário Especial do Programa de Parcerias de Investimentos da Secretaria-Ger
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RODOVIA FEDERAL</p></td><td><p>TRECHOS RODOVIÁRIOS</p></td><td><p>EXTENSÃO (KM)</p></td></tr><tr><td><p>BR-364/365/GO/MG</p></td><td><p>No trecho entre o entroncamento com a BR-060(A)(Jataí) e a Divisa MG/GO; entre a Divisa MG/GO e o Entroncamento com a BR-153; entre o Entroncamento com a BR-153 e o Entroncamento com a LMG-749 (Contorno Oeste de Uberlândia).</p></td><td><p>437</p></td></tr></table>
+| RODOVIA FEDERAL | TRECHOS RODOVIÁRIOS | EXTENSÃO (KM) |
+| --- | --- | --- |
+| BR-364/365/GO/MG | No trecho entre o entroncamento com a BR-060(A)(Jataí) e a Divisa MG/GO; entre a Divisa MG/GO e o Entroncamento com a BR-153; entre o Entroncamento com a BR-153 e o Entroncamento com a LMG-749 (Contorno Oeste de Uberlândia). | 437 |

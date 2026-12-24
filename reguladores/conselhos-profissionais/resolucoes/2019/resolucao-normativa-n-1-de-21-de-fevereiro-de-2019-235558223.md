@@ -79,12 +79,53 @@ IDENTIFICAÇÃO DO PROJETO
 
 PROGRAMAÇÃO DO EVENTO
 
-<table><tr></tr><tr><td><p>Data</p></td><td><p>Horário</p></td><td><p>Atividade</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+| Data | Horário | Atividade |
+| --- | --- | --- |
 
 ORÇAMENTO
 
-<table><tr></tr><tr><td><p>Especificação</p></td><td><p>Valor</p></td></tr><tr><td><p>1. Abertura Oficial</p></td><td></td></tr><tr><td><p>1.1 Coffe Break/ Confraternização</p></td><td></td></tr><tr><td><p>2. Conferencistas / Palestrantes</p></td><td></td></tr><tr><td><p>2.1 Honorários</p></td><td></td></tr><tr><td><p>2.2 Passagens Aéreas</p></td><td></td></tr><tr><td><p>2.3 Hospedagem</p></td><td></td></tr><tr><td><p>2.4 Alimentação</p></td><td></td></tr><tr><td><p>2.5 Transfer</p></td><td></td></tr><tr><td><p>3. Local</p></td><td></td></tr><tr><td><p>3.1 Locação do Espaço</p></td><td></td></tr><tr><td><p>3.2 Identificação Visual do Espaço</p></td><td></td></tr><tr><td><p>3.3 Equipamentos de Som</p></td><td></td></tr><tr><td><p>3.4 Aluguel de Computador</p></td><td></td></tr><tr><td><p>3.5 Aluguel de Data Show</p></td><td></td></tr><tr><td><p>3.6 Coffee Break</p></td><td></td></tr><tr><td><p>4. Material Gráfico e Promocional</p></td><td></td></tr><tr><td><p>4.1 Criação Gráfica</p></td><td></td></tr><tr><td><p>4.2 Cartazes e Folders</p></td><td></td></tr><tr><td><p>4.3 Crachás</p></td><td></td></tr><tr><td><p>4.4 Certificados</p></td><td></td></tr><tr><td><p>4.5 Folhas de Ofício</p></td><td></td></tr><tr><td><p>4.6 Faixa de Mesa</p></td><td></td></tr><tr><td><p>4.7 Pastas</p></td><td></td></tr><tr><td><p>4.8 Canetas</p></td><td></td></tr><tr><td><p>5. Divulgação</p></td><td></td></tr><tr><td><p>5.1 Publicação em Jornais, Rádios, Outdoor</p></td><td></td></tr><tr><td><p>5.2 Mala Direta</p></td><td></td></tr><tr><td><p>6. Equipe de Trabalho</p></td><td></td></tr><tr><td><p>6.1 Mestre de Cerimônia</p></td><td></td></tr><tr><td><p>6.2 Operador de Mesa de Som</p></td><td></td></tr><tr><td><p>6.3 Recepcionistas</p></td><td></td></tr><tr><td><p>6.4 Secretaria</p></td><td></td></tr><tr><td><p>6.5 Assessoria de Relações Públicas e Imprensa</p></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td></tr></table>
+| Especificação | Valor |
+| --- | --- |
+| 1. Abertura Oficial |  |
+| 1.1 Coffe Break/ Confraternização |  |
+| 2. Conferencistas / Palestrantes |  |
+| 2.1 Honorários |  |
+| 2.2 Passagens Aéreas |  |
+| 2.3 Hospedagem |  |
+| 2.4 Alimentação |  |
+| 2.5 Transfer |  |
+| 3. Local |  |
+| 3.1 Locação do Espaço |  |
+| 3.2 Identificação Visual do Espaço |  |
+| 3.3 Equipamentos de Som |  |
+| 3.4 Aluguel de Computador |  |
+| 3.5 Aluguel de Data Show |  |
+| 3.6 Coffee Break |  |
+| 4. Material Gráfico e Promocional |  |
+| 4.1 Criação Gráfica |  |
+| 4.2 Cartazes e Folders |  |
+| 4.3 Crachás |  |
+| 4.4 Certificados |  |
+| 4.5 Folhas de Ofício |  |
+| 4.6 Faixa de Mesa |  |
+| 4.7 Pastas |  |
+| 4.8 Canetas |  |
+| 5. Divulgação |  |
+| 5.1 Publicação em Jornais, Rádios, Outdoor |  |
+| 5.2 Mala Direta |  |
+| 6. Equipe de Trabalho |  |
+| 6.1 Mestre de Cerimônia |  |
+| 6.2 Operador de Mesa de Som |  |
+| 6.3 Recepcionistas |  |
+| 6.4 Secretaria |  |
+| 6.5 Assessoria de Relações Públicas e Imprensa |  |
+| TOTAL |  |
 
 FONTES DE CUSTEIO
 
-<table><tr></tr><tr><td><p>Fonte</p></td><td><p>Valor</p></td></tr><tr><td><p>Recursos Orçamentários Próprios</p></td><td></td></tr><tr><td><p>Taxa de Inscrição</p></td><td></td></tr><tr><td><p>Cota de Patrocínio</p></td><td></td></tr><tr><td><p>TOTAL</p></td><td></td></tr></table>
+| Fonte | Valor |
+| --- | --- |
+| Recursos Orçamentários Próprios |  |
+| Taxa de Inscrição |  |
+| Cota de Patrocínio |  |
+| TOTAL |  |

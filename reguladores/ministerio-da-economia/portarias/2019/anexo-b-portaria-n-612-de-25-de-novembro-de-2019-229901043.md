@@ -21,356 +21,852 @@ ATUALIZAÇÃO DO VALOR GLOBAL DOS PROGRAMAS DO PPA 2016-2019
 
 PROGRAMA: 2012 - Fortalecimento e Dinamização da Agricultura Familiar
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>8.102.858</p>  			<p>7.612.273</p>  			<p>490.585</p> 			</td> 			<td> 			<p>6.003.363</p>  			<p>5.362.282</p>  			<p>641.080</p> 			</td> 			<td> 			<p>4.181.689</p>  			<p>3.550.521</p>  			<p>631.168</p> 			</td> 			<td> 			<p>4.622.442</p>  			<p>4.204.266</p>  			<p>418.176</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>23.742.054</p> 			</td> 			<td> 			<p>19.725.370</p> 			</td> 			<td> 			<p>18.121.650</p> 			</td> 			<td> 			<p>18.682.332</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>23.742.054</p> 			</td> 			<td> 			<p>19.725.370</p> 			</td> 			<td> 			<p>18.121.650</p> 			</td> 			<td> 			<p>18.682.332</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>23.742.054</p> 			</td> 			<td> 			<p>19.725.370</p> 			</td> 			<td> 			<p>18.121.650</p> 			</td> 			<td> 			<p>18.682.332</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>31.844.912</p> 			</td> 			<td> 			<p>25.728.733</p> 			</td> 			<td> 			<p>22.303.339</p> 			</td> 			<td> 			<p>23.304.775</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>103.181.758</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 8.102.858<br>7.612.273<br>490.585 | 6.003.363<br>5.362.282<br>641.080 | 4.181.689<br>3.550.521<br>631.168 | 4.622.442<br>4.204.266<br>418.176 |
+| Recursos Extraorçamentários | 23.742.054 | 19.725.370 | 18.121.650 | 18.682.332 |
+| Crédito e Demais Fontes | 23.742.054 | 19.725.370 | 18.121.650 | 18.682.332 |
+| Outras Fontes | 23.742.054 | 19.725.370 | 18.121.650 | 18.682.332 |
+| Valores Globais | 31.844.912 | 25.728.733 | 22.303.339 | 23.304.775 |
+|  | 103.181.758 |  |  |  |
 
 PROGRAMA: 2015 - Fortalecimento do Sistema Único de Saúde (SUS)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>97.428.158</p>  			<p>91.723.611</p>  			<p>5.704.548</p> 			</td> 			<td> 			<p>104.448.727</p>  			<p>97.567.633</p>  			<p>6.881.095</p> 			</td> 			<td> 			<p>105.874.034</p>  			<p>101.462.114</p>  			<p>4.411.920</p> 			</td> 			<td> 			<p>108.187.993</p>  			<p>104.502.498</p>  			<p>3.685.495</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>159.067</p> 			</td> 			<td> 			<p>230.305</p> 			</td> 			<td> 			<p>322.311</p> 			</td> 			<td> 			<p>482.319</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>8.367.418</p> 			</td> 			<td> 			<p>8.552.544</p> 			</td> 			<td> 			<p>10.585.583</p> 			</td> 			<td> 			<p>11.319.837</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>950.000</p> 			</td> 			<td> 			<p>785.000</p> 			</td> 			<td> 			<p>700.000</p> 			</td> 			<td> 			<p>700.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>7.417.418</p> 			</td> 			<td> 			<p>7.767.544</p> 			</td> 			<td> 			<p>9.885.583</p> 			</td> 			<td> 			<p>10.619.837</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>950.000</p> 			</td> 			<td> 			<p>785.000</p> 			</td> 			<td> 			<p>700.000</p> 			</td> 			<td> 			<p>700.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>105.954.643</p> 			</td> 			<td> 			<p>113.231.576</p> 			</td> 			<td> 			<p>116.781.927</p> 			</td> 			<td> 			<p>119.990.148</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>455.958.29</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 97.428.158<br>91.723.611<br>5.704.548 | 104.448.727<br>97.567.633<br>6.881.095 | 105.874.034<br>101.462.114<br>4.411.920 | 108.187.993<br>104.502.498<br>3.685.495 |
+| Orçamento de Investimentos das Empresas Estatais | 159.067 | 230.305 | 322.311 | 482.319 |
+| Recursos Extraorçamentários | 8.367.418 | 8.552.544 | 10.585.583 | 11.319.837 |
+| Crédito e Demais Fontes | 950.000 | 785.000 | 700.000 | 700.000 |
+| Gastos Tributários | 7.417.418 | 7.767.544 | 9.885.583 | 10.619.837 |
+| Outras Fontes | 950.000 | 785.000 | 700.000 | 700.000 |
+| Valores Globais | 105.954.643 | 113.231.576 | 116.781.927 | 119.990.148 |
+|  | 455.958.29 |  |  |  |
 
 PROGRAMA: 2016 - Políticas para as Mulheres: Promoção da Igualdade e Enfrentamento à Violência
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>116.480</p>  			<p>101.031</p>  			<p>15.449</p> 			</td> 			<td> 			<p>93.714</p>  			<p>64.139</p>  			<p>29.575</p> 			</td> 			<td> 			<p>47.875</p>  			<p>40.527</p>  			<p>7.348</p> 			</td> 			<td> 			<p>48.228</p>  			<p>32.722</p>  			<p>15.506</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>116.480</p> 			</td> 			<td> 			<p>93.714</p> 			</td> 			<td> 			<p>47.875</p> 			</td> 			<td> 			<p>48.228</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>306.297</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 116.480<br>101.031<br>15.449 | 93.714<br>64.139<br>29.575 | 47.875<br>40.527<br>7.348 | 48.228<br>32.722<br>15.506 |
+| Valores Globais | 116.480 | 93.714 | 47.875 | 48.228 |
+|  | 306.297 |  |  |  |
 
 PROGRAMA: 2017 - Aviação Civil
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>363.971</p>  			<p>151.162</p>  			<p>212.809</p> 			</td> 			<td> 			<p>259.072</p>  			<p>89.084</p>  			<p>169.989</p> 			</td> 			<td> 			<p>302.545</p>  			<p>97.267</p>  			<p>205.278</p> 			</td> 			<td> 			<p>373.237</p>  			<p>96.200</p>  			<p>277.037</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>834.743</p> 			</td> 			<td> 			<p>923.413</p> 			</td> 			<td> 			<p>822.683</p> 			</td> 			<td> 			<p>540.260</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>2.590.371</p> 			</td> 			<td> 			<p>1.892.434</p> 			</td> 			<td> 			<p>2.621.783</p> 			</td> 			<td> 			<p>3.304.951</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>1.835.687</p> 			</td> 			<td> 			<p>1.201.000</p> 			</td> 			<td> 			<p>1.821.669</p> 			</td> 			<td> 			<p>2.464.720</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>754.684</p> 			</td> 			<td> 			<p>691.434</p> 			</td> 			<td> 			<p>800.113</p> 			</td> 			<td> 			<p>840.231</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>1.835.687</p> 			</td> 			<td> 			<p>1.201.000</p> 			</td> 			<td> 			<p>1.821.669</p> 			</td> 			<td> 			<p>2.464.720</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>3.789.084</p> 			</td> 			<td> 			<p>3.074.920</p> 			</td> 			<td> 			<p>3.747.011</p> 			</td> 			<td> 			<p>4.218.448</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>14.829.463</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 363.971<br>151.162<br>212.809 | 259.072<br>89.084<br>169.989 | 302.545<br>97.267<br>205.278 | 373.237<br>96.200<br>277.037 |
+| Orçamento de Investimentos das Empresas Estatais | 834.743 | 923.413 | 822.683 | 540.260 |
+| Recursos Extraorçamentários | 2.590.371 | 1.892.434 | 2.621.783 | 3.304.951 |
+| Crédito e Demais Fontes | 1.835.687 | 1.201.000 | 1.821.669 | 2.464.720 |
+| Gastos Tributários | 754.684 | 691.434 | 800.113 | 840.231 |
+| Outras Fontes | 1.835.687 | 1.201.000 | 1.821.669 | 2.464.720 |
+| Valores Globais | 3.789.084 | 3.074.920 | 3.747.011 | 4.218.448 |
+|  | 14.829.463 |  |  |  |
 
 PROGRAMA: 2019 - Inclusão social por meio do Bolsa Família, do Cadastro Único e da articulação de políticas sociais
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>28.285.992</p>  			<p>28.280.405</p>  			<p>5.588</p> 			</td> 			<td> 			<p>28.488.232</p>  			<p>28.485.352</p>  			<p>2.880</p> 			</td> 			<td> 			<p>29.974.727</p>  			<p>29.972.205</p>  			<p>2.522</p> 			</td> 			<td> 			<p>30.084.690</p>  			<p>30.081.070</p>  			<p>3.620</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>28.285.992</p> 			</td> 			<td> 			<p>28.488.232</p> 			</td> 			<td> 			<p>29.974.727</p> 			</td> 			<td> 			<p>30.084.690</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>116.833.642</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 28.285.992<br>28.280.405<br>5.588 | 28.488.232<br>28.485.352<br>2.880 | 29.974.727<br>29.972.205<br>2.522 | 30.084.690<br>30.081.070<br>3.620 |
+| Valores Globais | 28.285.992 | 28.488.232 | 29.974.727 | 30.084.690 |
+|  | 116.833.642 |  |  |  |
 
 PROGRAMA: 2021 - Ciência, Tecnologia e Inovação
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>3.110.161</p>  			<p>2.676.833</p>  			<p>433.328</p> 			</td> 			<td> 			<p>3.346.020</p>  			<p>2.830.409</p>  			<p>515.612</p> 			</td> 			<td> 			<p>2.839.188</p>  			<p>2.559.906</p>  			<p>279.282</p> 			</td> 			<td> 			<p>2.620.396</p>  			<p>2.284.243</p>  			<p>336.153</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>17.325.419</p> 			</td> 			<td> 			<p>13.343.459</p> 			</td> 			<td> 			<p>14.491.801</p> 			</td> 			<td> 			<p>15.879.396</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>8.372.000</p> 			</td> 			<td> 			<p>3.867.000</p> 			</td> 			<td> 			<p>3.850.000</p> 			</td> 			<td> 			<p>4.190.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>8.953.419</p> 			</td> 			<td> 			<p>9.476.459</p> 			</td> 			<td> 			<p>10.641.801</p> 			</td> 			<td> 			<p>11.689.396</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>8.372.000</p> 			</td> 			<td> 			<p>3.867.000</p> 			</td> 			<td> 			<p>3.850.000</p> 			</td> 			<td> 			<p>4.190.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>20.435.580</p> 			</td> 			<td> 			<p>16.689.479</p> 			</td> 			<td> 			<p>17.330.990</p> 			</td> 			<td> 			<p>18.499.792</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>72.955.841</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 3.110.161<br>2.676.833<br>433.328 | 3.346.020<br>2.830.409<br>515.612 | 2.839.188<br>2.559.906<br>279.282 | 2.620.396<br>2.284.243<br>336.153 |
+| Recursos Extraorçamentários | 17.325.419 | 13.343.459 | 14.491.801 | 15.879.396 |
+| Crédito e Demais Fontes | 8.372.000 | 3.867.000 | 3.850.000 | 4.190.000 |
+| Gastos Tributários | 8.953.419 | 9.476.459 | 10.641.801 | 11.689.396 |
+| Outras Fontes | 8.372.000 | 3.867.000 | 3.850.000 | 4.190.000 |
+| Valores Globais | 20.435.580 | 16.689.479 | 17.330.990 | 18.499.792 |
+|  | 72.955.841 |  |  |  |
 
 PROGRAMA: 2022 - Combustíveis
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>138.249</p>  			<p>134.199</p>  			<p>4.050</p> 			</td> 			<td> 			<p>97.314</p>  			<p>95.794</p>  			<p>1.520</p> 			</td> 			<td> 			<p>76.664</p>  			<p>73.693</p>  			<p>2.971</p> 			</td> 			<td> 			<p>60.809</p>  			<p>59.539</p>  			<p>1.270</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>7.071.606</p> 			</td> 			<td> 			<p>6.435.140</p> 			</td> 			<td> 			<p>6.171.418</p> 			</td> 			<td> 			<p>9.302.961</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>3.743.132</p> 			</td> 			<td> 			<p>2.426.851</p> 			</td> 			<td> 			<p>1.646.866</p> 			</td> 			<td> 			<p>2.105.133</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>2.144.956</p> 			</td> 			<td> 			<p>2.362.595</p> 			</td> 			<td> 			<p>1.578.449</p> 			</td> 			<td> 			<p>2.031.635</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>1.598.176</p> 			</td> 			<td> 			<p>64.255</p> 			</td> 			<td> 			<p>68.417</p> 			</td> 			<td> 			<p>73.498</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>2.144.956</p> 			</td> 			<td> 			<p>2.362.595</p> 			</td> 			<td> 			<p>1.578.449</p> 			</td> 			<td> 			<p>2.031.635</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>10.952.988</p> 			</td> 			<td> 			<p>8.959.305</p> 			</td> 			<td> 			<p>7.894.948</p> 			</td> 			<td> 			<p>11.468.904</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>39.276.144</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 138.249<br>134.199<br>4.050 | 97.314<br>95.794<br>1.520 | 76.664<br>73.693<br>2.971 | 60.809<br>59.539<br>1.270 |
+| Orçamento de Investimentos das Empresas Estatais | 7.071.606 | 6.435.140 | 6.171.418 | 9.302.961 |
+| Recursos Extraorçamentários | 3.743.132 | 2.426.851 | 1.646.866 | 2.105.133 |
+| Crédito e Demais Fontes | 2.144.956 | 2.362.595 | 1.578.449 | 2.031.635 |
+| Gastos Tributários | 1.598.176 | 64.255 | 68.417 | 73.498 |
+| Outras Fontes | 2.144.956 | 2.362.595 | 1.578.449 | 2.031.635 |
+| Valores Globais | 10.952.988 | 8.959.305 | 7.894.948 | 11.468.904 |
+|  | 39.276.144 |  |  |  |
 
 PROGRAMA: 2024 - Comércio Exterior
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.962.198</p>  			<p>768.976</p>  			<p>2.193.222</p> 			</td> 			<td> 			<p>3.382.289</p>  			<p>873.609</p>  			<p>2.508.680</p> 			</td> 			<td> 			<p>5.144.770</p>  			<p>3.067.788</p>  			<p>2.076.982</p> 			</td> 			<td> 			<p>5.284.559</p>  			<p>3.174.609</p>  			<p>2.109.950</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>16.470.241</p> 			</td> 			<td> 			<p>5.060.623</p> 			</td> 			<td> 			<p>5.734.593</p> 			</td> 			<td> 			<p>7.519.967</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>16.439.000</p> 			</td> 			<td> 			<p>5.032.000</p> 			</td> 			<td> 			<p>5.701.200</p> 			</td> 			<td> 			<p>7.484.900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>31.241</p> 			</td> 			<td> 			<p>28.623</p> 			</td> 			<td> 			<p>33.393</p> 			</td> 			<td> 			<p>35.067</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>16.439.000</p> 			</td> 			<td> 			<p>5.032.000</p> 			</td> 			<td> 			<p>5.701.200</p> 			</td> 			<td> 			<p>7.484.900</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>19.432.439</p> 			</td> 			<td> 			<p>8.442.911</p> 			</td> 			<td> 			<p>10.879.363</p> 			</td> 			<td> 			<p>12.804.526</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>51.559.240</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.962.198<br>768.976<br>2.193.222 | 3.382.289<br>873.609<br>2.508.680 | 5.144.770<br>3.067.788<br>2.076.982 | 5.284.559<br>3.174.609<br>2.109.950 |
+| Recursos Extraorçamentários | 16.470.241 | 5.060.623 | 5.734.593 | 7.519.967 |
+| Crédito e Demais Fontes | 16.439.000 | 5.032.000 | 5.701.200 | 7.484.900 |
+| Gastos Tributários | 31.241 | 28.623 | 33.393 | 35.067 |
+| Outras Fontes | 16.439.000 | 5.032.000 | 5.701.200 | 7.484.900 |
+| Valores Globais | 19.432.439 | 8.442.911 | 10.879.363 | 12.804.526 |
+|  | 51.559.240 |  |  |  |
 
 PROGRAMA: 2025 - Comunicações para o Desenvolvimento, a Inclusão e a Democracia
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>482.094</p>  			<p>243.806</p>  			<p>238.288</p> 			</td> 			<td> 			<p>400.221</p>  			<p>158.993</p>  			<p>241.229</p> 			</td> 			<td> 			<p>394.912</p>  			<p>148.482</p>  			<p>246.430</p> 			</td> 			<td> 			<p>560.944</p>  			<p>158.147</p>  			<p>402.796</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>865.714</p> 			</td> 			<td> 			<p>672.200</p> 			</td> 			<td> 			<p>549.000</p> 			</td> 			<td> 			<p>1.085.336</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>1.576.621</p> 			</td> 			<td> 			<p>1.768.763</p> 			</td> 			<td> 			<p>346.794</p> 			</td> 			<td> 			<p>350.270</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>452.366</p> 			</td> 			<td> 			<p>1.725.000</p> 			</td> 			<td> 			<p>300.000</p> 			</td> 			<td> 			<p>300.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>1.124.255</p> 			</td> 			<td> 			<p>43.763</p> 			</td> 			<td> 			<p>46.794</p> 			</td> 			<td> 			<p>50.270</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>452.366</p> 			</td> 			<td> 			<p>1.725.000</p> 			</td> 			<td> 			<p>300.000</p> 			</td> 			<td> 			<p>300.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.924.429</p> 			</td> 			<td> 			<p>2.841.184</p> 			</td> 			<td> 			<p>1.290.706</p> 			</td> 			<td> 			<p>1.996.550</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>9.052.869</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 482.094<br>243.806<br>238.288 | 400.221<br>158.993<br>241.229 | 394.912<br>148.482<br>246.430 | 560.944<br>158.147<br>402.796 |
+| Orçamento de Investimentos das Empresas Estatais | 865.714 | 672.200 | 549.000 | 1.085.336 |
+| Recursos Extraorçamentários | 1.576.621 | 1.768.763 | 346.794 | 350.270 |
+| Crédito e Demais Fontes | 452.366 | 1.725.000 | 300.000 | 300.000 |
+| Gastos Tributários | 1.124.255 | 43.763 | 46.794 | 50.270 |
+| Outras Fontes | 452.366 | 1.725.000 | 300.000 | 300.000 |
+| Valores Globais | 2.924.429 | 2.841.184 | 1.290.706 | 1.996.550 |
+|  | 9.052.869 |  |  |  |
 
 PROGRAMA: 2027 - Cultura: dimensão essencial do Desenvolvimento
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.504.576</p>  			<p>495.143</p>  			<p>1.009.433</p> 			</td> 			<td> 			<p>1.363.842</p>  			<p>415.008</p>  			<p>948.834</p> 			</td> 			<td> 			<p>1.275.756</p>  			<p>343.417</p>  			<p>932.339</p> 			</td> 			<td> 			<p>1.261.658</p>  			<p>334.293</p>  			<p>927.365</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>2.053.439</p> 			</td> 			<td> 			<p>2.094.785</p> 			</td> 			<td> 			<p>2.711.619</p> 			</td> 			<td> 			<p>2.908.600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>2.053.439</p> 			</td> 			<td> 			<p>2.094.785</p> 			</td> 			<td> 			<p>2.711.619</p> 			</td> 			<td> 			<p>2.908.600</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>3.558.015</p> 			</td> 			<td> 			<p>3.458.627</p> 			</td> 			<td> 			<p>3.987.375</p> 			</td> 			<td> 			<p>4.170.258</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>15.174.275</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.504.576<br>495.143<br>1.009.433 | 1.363.842<br>415.008<br>948.834 | 1.275.756<br>343.417<br>932.339 | 1.261.658<br>334.293<br>927.365 |
+| Recursos Extraorçamentários | 2.053.439 | 2.094.785 | 2.711.619 | 2.908.600 |
+| Gastos Tributários | 2.053.439 | 2.094.785 | 2.711.619 | 2.908.600 |
+| Valores Globais | 3.558.015 | 3.458.627 | 3.987.375 | 4.170.258 |
+|  | 15.174.275 |  |  |  |
 
 PROGRAMA: 2028 - Defesa Agropecuária
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>234.966</p>  			<p>186.032</p>  			<p>48.934</p> 			</td> 			<td> 			<p>178.789</p>  			<p>162.253</p>  			<p>16.535</p> 			</td> 			<td> 			<p>193.450</p>  			<p>159.743</p>  			<p>33.706</p> 			</td> 			<td> 			<p>249.325</p>  			<p>196.400</p>  			<p>52.925</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>234.966</p> 			</td> 			<td> 			<p>178.789</p> 			</td> 			<td> 			<p>193.450</p> 			</td> 			<td> 			<p>249.325</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>856.529</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 234.966<br>186.032<br>48.934 | 178.789<br>162.253<br>16.535 | 193.450<br>159.743<br>33.706 | 249.325<br>196.400<br>52.925 |
+| Valores Globais | 234.966 | 178.789 | 193.450 | 249.325 |
+|  | 856.529 |  |  |  |
 
 PROGRAMA: 2029 - Desenvolvimento Regional e Territorial
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>5.549.055</p>  			<p>69.282</p>  			<p>5.479.772</p> 			</td> 			<td> 			<p>6.488.828</p>  			<p>62.194</p>  			<p>6.426.633</p> 			</td> 			<td> 			<p>2.688.151</p>  			<p>49.824</p>  			<p>2.638.326</p> 			</td> 			<td> 			<p>2.409.388</p>  			<p>75.254</p>  			<p>2.334.134</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>47.351.719</p> 			</td> 			<td> 			<p>46.210.848</p> 			</td> 			<td> 			<p>46.900.666</p> 			</td> 			<td> 			<p>48.124.840</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>19.560.852</p> 			</td> 			<td> 			<p>16.878.091</p> 			</td> 			<td> 			<p>18.561.341</p> 			</td> 			<td> 			<p>17.014.181</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>27.790.867</p> 			</td> 			<td> 			<p>29.332.758</p> 			</td> 			<td> 			<p>28.339.326</p> 			</td> 			<td> 			<p>31.110.659</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>19.560.852</p> 			</td> 			<td> 			<p>16.878.091</p> 			</td> 			<td> 			<p>18.561.341</p> 			</td> 			<td> 			<p>17.014.181</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>52.900.774</p> 			</td> 			<td> 			<p>52.699.676</p> 			</td> 			<td> 			<p>49.588.817</p> 			</td> 			<td> 			<p>50.534.228</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>205.723.495</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 5.549.055<br>69.282<br>5.479.772 | 6.488.828<br>62.194<br>6.426.633 | 2.688.151<br>49.824<br>2.638.326 | 2.409.388<br>75.254<br>2.334.134 |
+| Recursos Extraorçamentários | 47.351.719 | 46.210.848 | 46.900.666 | 48.124.840 |
+| Crédito e Demais Fontes | 19.560.852 | 16.878.091 | 18.561.341 | 17.014.181 |
+| Gastos Tributários | 27.790.867 | 29.332.758 | 28.339.326 | 31.110.659 |
+| Outras Fontes | 19.560.852 | 16.878.091 | 18.561.341 | 17.014.181 |
+| Valores Globais | 52.900.774 | 52.699.676 | 49.588.817 | 50.534.228 |
+|  | 205.723.495 |  |  |  |
 
 PROGRAMA: 2033 - Energia Elétrica
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>882.552</p>  			<p>861.822</p>  			<p>20.730</p> 			</td> 			<td> 			<p>983.154</p>  			<p>977.671</p>  			<p>5.484</p> 			</td> 			<td> 			<p>975.028</p>  			<p>966.247</p>  			<p>8.781</p> 			</td> 			<td> 			<p>1.047.315</p>  			<p>1.042.500</p>  			<p>4.816</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>6.475.865</p> 			</td> 			<td> 			<p>6.054.290</p> 			</td> 			<td> 			<p>7.745.132</p> 			</td> 			<td> 			<p>5.256.428</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>41.163.445</p> 			</td> 			<td> 			<p>29.268.390</p> 			</td> 			<td> 			<p>22.068.617</p> 			</td> 			<td> 			<p>23.868.113</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>37.697.751</p> 			</td> 			<td> 			<p>25.638.429</p> 			</td> 			<td> 			<p>19.081.307</p> 			</td> 			<td> 			<p>20.650.854</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>3.465.694</p> 			</td> 			<td> 			<p>3.629.961</p> 			</td> 			<td> 			<p>2.987.309</p> 			</td> 			<td> 			<p>3.217.259</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>37.697.751</p> 			</td> 			<td> 			<p>25.638.429</p> 			</td> 			<td> 			<p>19.081.307</p> 			</td> 			<td> 			<p>20.650.854</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>48.521.862</p> 			</td> 			<td> 			<p>36.305.835</p> 			</td> 			<td> 			<p>30.788.776</p> 			</td> 			<td> 			<p>30.171.856</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>145.788.329</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 882.552<br>861.822<br>20.730 | 983.154<br>977.671<br>5.484 | 975.028<br>966.247<br>8.781 | 1.047.315<br>1.042.500<br>4.816 |
+| Orçamento de Investimentos das Empresas Estatais | 6.475.865 | 6.054.290 | 7.745.132 | 5.256.428 |
+| Recursos Extraorçamentários | 41.163.445 | 29.268.390 | 22.068.617 | 23.868.113 |
+| Crédito e Demais Fontes | 37.697.751 | 25.638.429 | 19.081.307 | 20.650.854 |
+| Gastos Tributários | 3.465.694 | 3.629.961 | 2.987.309 | 3.217.259 |
+| Outras Fontes | 37.697.751 | 25.638.429 | 19.081.307 | 20.650.854 |
+| Valores Globais | 48.521.862 | 36.305.835 | 30.788.776 | 30.171.856 |
+|  | 145.788.329 |  |  |  |
 
 PROGRAMA: 2034 - Promoção da Igualdade Racial e Superação do Racismo
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>39.609</p>  			<p>28.047</p>  			<p>11.562</p> 			</td> 			<td> 			<p>20.454</p>  			<p>15.423</p>  			<p>5.031</p> 			</td> 			<td> 			<p>32.343</p>  			<p>14.600</p>  			<p>17.743</p> 			</td> 			<td> 			<p>15.208</p>  			<p>10.300</p>  			<p>4.908</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>39.609</p> 			</td> 			<td> 			<p>20.454</p> 			</td> 			<td> 			<p>32.343</p> 			</td> 			<td> 			<p>15.208</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>107.614</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 39.609<br>28.047<br>11.562 | 20.454<br>15.423<br>5.031 | 32.343<br>14.600<br>17.743 | 15.208<br>10.300<br>4.908 |
+| Valores Globais | 39.609 | 20.454 | 32.343 | 15.208 |
+|  | 107.614 |  |  |  |
 
 PROGRAMA: 2035 - Esporte, Cidadania e Desenvolvimento
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.470.886</p>  			<p>460.328</p>  			<p>1.010.559</p> 			</td> 			<td> 			<p>1.327.854</p>  			<p>430.019</p>  			<p>897.835</p> 			</td> 			<td> 			<p>1.104.090</p>  			<p>309.545</p>  			<p>794.545</p> 			</td> 			<td> 			<p>765.519</p>  			<p>389.075</p>  			<p>376.444</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>2.691.249</p> 			</td> 			<td> 			<p>450.873</p> 			</td> 			<td> 			<p>207.253</p> 			</td> 			<td> 			<p>222.647</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>2.691.249</p> 			</td> 			<td> 			<p>450.873</p> 			</td> 			<td> 			<p>207.253</p> 			</td> 			<td> 			<p>222.647</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>4.162.135</p> 			</td> 			<td> 			<p>1.778.727</p> 			</td> 			<td> 			<p>1.311.343</p> 			</td> 			<td> 			<p>988.165</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>8.240.370</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.470.886<br>460.328<br>1.010.559 | 1.327.854<br>430.019<br>897.835 | 1.104.090<br>309.545<br>794.545 | 765.519<br>389.075<br>376.444 |
+| Recursos Extraorçamentários | 2.691.249 | 450.873 | 207.253 | 222.647 |
+| Gastos Tributários | 2.691.249 | 450.873 | 207.253 | 222.647 |
+| Valores Globais | 4.162.135 | 1.778.727 | 1.311.343 | 988.165 |
+|  | 8.240.370 |  |  |  |
 
 PROGRAMA: 2037 - Consolidação do Sistema Único de Assistência Social (SUAS)
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>50.645.353</p>  			<p>50.528.721</p>  			<p>116.632</p> 			</td> 			<td> 			<p>55.910.840</p>  			<p>55.732.943</p>  			<p>177.896</p> 			</td> 			<td> 			<p>57.510.669</p>  			<p>57.244.667</p>  			<p>266.002</p> 			</td> 			<td> 			<p>61.571.254</p>  			<p>61.418.011</p>  			<p>153.243</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>4.021.638</p> 			</td> 			<td> 			<p>4.211.472</p> 			</td> 			<td> 			<p>3.825.826</p> 			</td> 			<td> 			<p>4.109.990</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>4.021.638</p> 			</td> 			<td> 			<p>4.211.472</p> 			</td> 			<td> 			<p>3.825.826</p> 			</td> 			<td> 			<p>4.109.990</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>54.666.991</p> 			</td> 			<td> 			<p>60.122.311</p> 			</td> 			<td> 			<p>61.336.495</p> 			</td> 			<td> 			<p>65.681.245</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>241.807.042</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 50.645.353<br>50.528.721<br>116.632 | 55.910.840<br>55.732.943<br>177.896 | 57.510.669<br>57.244.667<br>266.002 | 61.571.254<br>61.418.011<br>153.243 |
+| Recursos Extraorçamentários | 4.021.638 | 4.211.472 | 3.825.826 | 4.109.990 |
+| Gastos Tributários | 4.021.638 | 4.211.472 | 3.825.826 | 4.109.990 |
+| Valores Globais | 54.666.991 | 60.122.311 | 61.336.495 | 65.681.245 |
+|  | 241.807.042 |  |  |  |
 
 PROGRAMA: 2038 - Democracia e Aperfeiçoamento da Gestão Pública
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.097.801</p>  			<p>681.364</p>  			<p>416.437</p> 			</td> 			<td> 			<p>1.543.650</p>  			<p>1.207.179</p>  			<p>336.471</p> 			</td> 			<td> 			<p>1.001.620</p>  			<p>936.791</p>  			<p>64.828</p> 			</td> 			<td> 			<p>762.650</p>  			<p>562.689</p>  			<p>199.961</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.097.801</p> 			</td> 			<td> 			<p>1.543.650</p> 			</td> 			<td> 			<p>1.001.620</p> 			</td> 			<td> 			<p>762.650</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>4.405.720</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.097.801<br>681.364<br>416.437 | 1.543.650<br>1.207.179<br>336.471 | 1.001.620<br>936.791<br>64.828 | 762.650<br>562.689<br>199.961 |
+| Valores Globais | 1.097.801 | 1.543.650 | 1.001.620 | 762.650 |
+|  | 4.405.720 |  |  |  |
 
 PROGRAMA: 2039 - Gestão da Política Econômica, Garantia da Estabilidade do Sistema Financeiro Nacional e Melhoria do Ambiente de Negócios
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>512.270</p>  			<p>339.146</p>  			<p>173.124</p> 			</td> 			<td> 			<p>486.412</p>  			<p>318.261</p>  			<p>168.150</p> 			</td> 			<td> 			<p>437.153</p>  			<p>314.771</p>  			<p>122.382</p> 			</td> 			<td> 			<p>430.233</p>  			<p>340.597</p>  			<p>89.636</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>512.270</p> 			</td> 			<td> 			<p>486.412</p> 			</td> 			<td> 			<p>437.153</p> 			</td> 			<td> 			<p>430.233</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>1.866.068</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 512.270<br>339.146<br>173.124 | 486.412<br>318.261<br>168.150 | 437.153<br>314.771<br>122.382 | 430.233<br>340.597<br>89.636 |
+| Valores Globais | 512.270 | 486.412 | 437.153 | 430.233 |
+|  | 1.866.068 |  |  |  |
 
 PROGRAMA: 2040 - Gestão de Riscos e de Desastres
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.801.409</p>  			<p>1.009.669</p>  			<p>791.739</p> 			</td> 			<td> 			<p>2.072.388</p>  			<p>1.274.844</p>  			<p>797.544</p> 			</td> 			<td> 			<p>1.777.347</p>  			<p>792.685</p>  			<p>984.661</p> 			</td> 			<td> 			<p>1.103.448</p>  			<p>867.254</p>  			<p>236.194</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>1.408.281</p> 			</td> 			<td> 			<p>565.099</p> 			</td> 			<td> 			<p>281.557</p> 			</td> 			<td> 			<p>62.765</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>1.408.281</p> 			</td> 			<td> 			<p>565.099</p> 			</td> 			<td> 			<p>281.557</p> 			</td> 			<td> 			<p>62.765</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>1.408.281</p> 			</td> 			<td> 			<p>565.099</p> 			</td> 			<td> 			<p>281.557</p> 			</td> 			<td> 			<p>62.765</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>3.209.689</p> 			</td> 			<td> 			<p>2.637.486</p> 			</td> 			<td> 			<p>2.058.903</p> 			</td> 			<td> 			<p>1.166.213</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>9.072.292</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.801.409<br>1.009.669<br>791.739 | 2.072.388<br>1.274.844<br>797.544 | 1.777.347<br>792.685<br>984.661 | 1.103.448<br>867.254<br>236.194 |
+| Recursos Extraorçamentários | 1.408.281 | 565.099 | 281.557 | 62.765 |
+| Crédito e Demais Fontes | 1.408.281 | 565.099 | 281.557 | 62.765 |
+| Outras Fontes | 1.408.281 | 565.099 | 281.557 | 62.765 |
+| Valores Globais | 3.209.689 | 2.637.486 | 2.058.903 | 1.166.213 |
+|  | 9.072.292 |  |  |  |
 
 PROGRAMA: 2041 - Geologia, Mineração e Transformação Mineral
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>52.536</p>  			<p>47.441</p>  			<p>5.095</p> 			</td> 			<td> 			<p>48.319</p>  			<p>44.222</p>  			<p>4.097</p> 			</td> 			<td> 			<p>54.644</p>  			<p>44.196</p>  			<p>10.448</p> 			</td> 			<td> 			<p>51.765</p>  			<p>43.821</p>  			<p>7.944</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>52.536</p> 			</td> 			<td> 			<p>48.319</p> 			</td> 			<td> 			<p>54.644</p> 			</td> 			<td> 			<p>51.765</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>207.265</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 52.536<br>47.441<br>5.095 | 48.319<br>44.222<br>4.097 | 54.644<br>44.196<br>10.448 | 51.765<br>43.821<br>7.944 |
+| Valores Globais | 52.536 | 48.319 | 54.644 | 51.765 |
+|  | 207.265 |  |  |  |
 
 PROGRAMA: 2042 - Pesquisa e Inovações para a Agropecuária
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>400.862</p>  			<p>350.986</p>  			<p>49.876</p> 			</td> 			<td> 			<p>354.721</p>  			<p>309.696</p>  			<p>45.025</p> 			</td> 			<td> 			<p>313.050</p>  			<p>283.633</p>  			<p>29.418</p> 			</td> 			<td> 			<p>368.040</p>  			<p>292.545</p>  			<p>75.496</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>129.500</p> 			</td> 			<td> 			<p>515.500</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>129.500</p> 			</td> 			<td> 			<p>515.500</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>129.500</p> 			</td> 			<td> 			<p>515.500</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>530.362</p> 			</td> 			<td> 			<p>870.221</p> 			</td> 			<td> 			<p>313.050</p> 			</td> 			<td> 			<p>368.040</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.081.673</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 400.862<br>350.986<br>49.876 | 354.721<br>309.696<br>45.025 | 313.050<br>283.633<br>29.418 | 368.040<br>292.545<br>75.496 |
+| Recursos Extraorçamentários | 129.500 | 515.500 | 0 | 0 |
+| Crédito e Demais Fontes | 129.500 | 515.500 | 0 | 0 |
+| Outras Fontes | 129.500 | 515.500 | 0 | 0 |
+| Valores Globais | 530.362 | 870.221 | 313.050 | 368.040 |
+|  | 2.081.673 |  |  |  |
 
 PROGRAMA: 2044 - Promoção dos Direitos da Juventude
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>22.273</p>  			<p>21.607</p>  			<p>666</p> 			</td> 			<td> 			<p>40.444</p>  			<p>34.819</p>  			<p>5.625</p> 			</td> 			<td> 			<p>22.834</p>  			<p>21.860</p>  			<p>974</p> 			</td> 			<td> 			<p>18.563</p>  			<p>18.031</p>  			<p>532</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>22.273</p> 			</td> 			<td> 			<p>40.444</p> 			</td> 			<td> 			<p>22.834</p> 			</td> 			<td> 			<p>18.563</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>104.114</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 22.273<br>21.607<br>666 | 40.444<br>34.819<br>5.625 | 22.834<br>21.860<br>974 | 18.563<br>18.031<br>532 |
+| Valores Globais | 22.273 | 40.444 | 22.834 | 18.563 |
+|  | 104.114 |  |  |  |
 
 PROGRAMA: 2046 - Oceanos, Zona Costeira e Antártica
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>148.974</p>  			<p>32.894</p>  			<p>116.080</p> 			</td> 			<td> 			<p>42.665</p>  			<p>15.741</p>  			<p>26.924</p> 			</td> 			<td> 			<p>64.748</p>  			<p>22.563</p>  			<p>42.185</p> 			</td> 			<td> 			<p>50.312</p>  			<p>23.121</p>  			<p>27.191</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>148.974</p> 			</td> 			<td> 			<p>42.665</p> 			</td> 			<td> 			<p>64.748</p> 			</td> 			<td> 			<p>50.312</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>306.699</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 148.974<br>32.894<br>116.080 | 42.665<br>15.741<br>26.924 | 64.748<br>22.563<br>42.185 | 50.312<br>23.121<br>27.191 |
+| Valores Globais | 148.974 | 42.665 | 64.748 | 50.312 |
+|  | 306.699 |  |  |  |
 
 PROGRAMA: 2047 - Simplificação da Vida da Empresa e do Cidadão: Bem Mais Simples Brasil
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>74.733</p>  			<p>59.724</p>  			<p>15.009</p> 			</td> 			<td> 			<p>34.977</p>  			<p>28.322</p>  			<p>6.656</p> 			</td> 			<td> 			<p>23.971</p>  			<p>20.629</p>  			<p>3.342</p> 			</td> 			<td> 			<p>41.276</p>  			<p>28.107</p>  			<p>13.170</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>4.425.210</p> 			</td> 			<td> 			<p>2.867.018</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>4.425.210</p> 			</td> 			<td> 			<p>2.867.018</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>4.425.210</p> 			</td> 			<td> 			<p>2.867.018</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>4.499.943</p> 			</td> 			<td> 			<p>2.901.996</p> 			</td> 			<td> 			<p>23.971</p> 			</td> 			<td> 			<p>41.276</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>7.467.186</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 74.733<br>59.724<br>15.009 | 34.977<br>28.322<br>6.656 | 23.971<br>20.629<br>3.342 | 41.276<br>28.107<br>13.170 |
+| Recursos Extraorçamentários | 4.425.210 | 2.867.018 | 0 | 0 |
+| Crédito e Demais Fontes | 4.425.210 | 2.867.018 | 0 | 0 |
+| Outras Fontes | 4.425.210 | 2.867.018 | 0 | 0 |
+| Valores Globais | 4.499.943 | 2.901.996 | 23.971 | 41.276 |
+|  | 7.467.186 |  |  |  |
 
 PROGRAMA: 2048 - Mobilidade Urbana e Trânsito
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>998.411</p>  			<p>209.290</p>  			<p>789.120</p> 			</td> 			<td> 			<p>985.033</p>  			<p>152.780</p>  			<p>832.253</p> 			</td> 			<td> 			<p>719.308</p>  			<p>103.187</p>  			<p>616.121</p> 			</td> 			<td> 			<p>453.671</p>  			<p>101.282</p>  			<p>352.389</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>20.517.123</p> 			</td> 			<td> 			<p>15.523.406</p> 			</td> 			<td> 			<p>9.706.200</p> 			</td> 			<td> 			<p>9.701.160</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>18.961.645</p> 			</td> 			<td> 			<p>13.894.504</p> 			</td> 			<td> 			<p>7.906.745</p> 			</td> 			<td> 			<p>7.768.050</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>1.555.478</p> 			</td> 			<td> 			<p>1.628.902</p> 			</td> 			<td> 			<p>1.799.455</p> 			</td> 			<td> 			<p>1.933.110</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>18.961.645</p> 			</td> 			<td> 			<p>13.894.504</p> 			</td> 			<td> 			<p>7.906.745</p> 			</td> 			<td> 			<p>7.768.050</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>21.515.534</p> 			</td> 			<td> 			<p>16.508.439</p> 			</td> 			<td> 			<p>10.425.508</p> 			</td> 			<td> 			<p>10.154.831</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>58.604.313</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 998.411<br>209.290<br>789.120 | 985.033<br>152.780<br>832.253 | 719.308<br>103.187<br>616.121 | 453.671<br>101.282<br>352.389 |
+| Recursos Extraorçamentários | 20.517.123 | 15.523.406 | 9.706.200 | 9.701.160 |
+| Crédito e Demais Fontes | 18.961.645 | 13.894.504 | 7.906.745 | 7.768.050 |
+| Gastos Tributários | 1.555.478 | 1.628.902 | 1.799.455 | 1.933.110 |
+| Outras Fontes | 18.961.645 | 13.894.504 | 7.906.745 | 7.768.050 |
+| Valores Globais | 21.515.534 | 16.508.439 | 10.425.508 | 10.154.831 |
+|  | 58.604.313 |  |  |  |
 
 PROGRAMA: 2049 - Moradia Digna
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>7.095.490</p>  			<p>2.446.866</p>  			<p>4.648.623</p> 			</td> 			<td> 			<p>3.776.154</p>  			<p>1.528.281</p>  			<p>2.247.873</p> 			</td> 			<td> 			<p>4.754.493</p>  			<p>2.063.112</p>  			<p>2.691.381</p> 			</td> 			<td> 			<p>4.456.233</p>  			<p>1.529.473</p>  			<p>2.926.761</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>139.742.288</p> 			</td> 			<td> 			<p>139.908.151</p> 			</td> 			<td> 			<p>116.395.586</p> 			</td> 			<td> 			<p>146.388.186</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>137.310.000</p> 			</td> 			<td> 			<p>137.460.000</p> 			</td> 			<td> 			<p>114.400.000</p> 			</td> 			<td> 			<p>144.700.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>2.432.288</p> 			</td> 			<td> 			<p>2.448.151</p> 			</td> 			<td> 			<p>1.995.586</p> 			</td> 			<td> 			<p>1.688.186</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>137.310.000</p> 			</td> 			<td> 			<p>137.460.000</p> 			</td> 			<td> 			<p>114.400.000</p> 			</td> 			<td> 			<p>144.700.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>146.837.778</p> 			</td> 			<td> 			<p>143.684.305</p> 			</td> 			<td> 			<p>121.150.079</p> 			</td> 			<td> 			<p>150.844.420</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>562.516.582</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 7.095.490<br>2.446.866<br>4.648.623 | 3.776.154<br>1.528.281<br>2.247.873 | 4.754.493<br>2.063.112<br>2.691.381 | 4.456.233<br>1.529.473<br>2.926.761 |
+| Recursos Extraorçamentários | 139.742.288 | 139.908.151 | 116.395.586 | 146.388.186 |
+| Crédito e Demais Fontes | 137.310.000 | 137.460.000 | 114.400.000 | 144.700.000 |
+| Gastos Tributários | 2.432.288 | 2.448.151 | 1.995.586 | 1.688.186 |
+| Outras Fontes | 137.310.000 | 137.460.000 | 114.400.000 | 144.700.000 |
+| Valores Globais | 146.837.778 | 143.684.305 | 121.150.079 | 150.844.420 |
+|  | 562.516.582 |  |  |  |
 
 PROGRAMA: 2050 - Mudança do Clima
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>473.947</p>  			<p>87.013</p>  			<p>386.933</p> 			</td> 			<td> 			<p>112.948</p>  			<p>63.526</p>  			<p>49.422</p> 			</td> 			<td> 			<p>458.080</p>  			<p>57.251</p>  			<p>400.829</p> 			</td> 			<td> 			<p>436.528</p>  			<p>81.327</p>  			<p>355.200</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>201.151</p> 			</td> 			<td> 			<p>266.397</p> 			</td> 			<td> 			<p>337.670</p> 			</td> 			<td> 			<p>330.727</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>201.151</p> 			</td> 			<td> 			<p>266.397</p> 			</td> 			<td> 			<p>337.670</p> 			</td> 			<td> 			<p>330.727</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>201.151</p> 			</td> 			<td> 			<p>266.397</p> 			</td> 			<td> 			<p>337.670</p> 			</td> 			<td> 			<p>330.727</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>675.098</p> 			</td> 			<td> 			<p>379.345</p> 			</td> 			<td> 			<p>795.750</p> 			</td> 			<td> 			<p>767.254</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.617.447</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 473.947<br>87.013<br>386.933 | 112.948<br>63.526<br>49.422 | 458.080<br>57.251<br>400.829 | 436.528<br>81.327<br>355.200 |
+| Recursos Extraorçamentários | 201.151 | 266.397 | 337.670 | 330.727 |
+| Crédito e Demais Fontes | 201.151 | 266.397 | 337.670 | 330.727 |
+| Outras Fontes | 201.151 | 266.397 | 337.670 | 330.727 |
+| Valores Globais | 675.098 | 379.345 | 795.750 | 767.254 |
+|  | 2.617.447 |  |  |  |
 
 PROGRAMA: 2052 - Pesca e Aquicultura
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>88.884</p>  			<p>57.691</p>  			<p>31.194</p> 			</td> 			<td> 			<p>40.248</p>  			<p>34.399</p>  			<p>5.848</p> 			</td> 			<td> 			<p>56.743</p>  			<p>45.167</p>  			<p>11.576</p> 			</td> 			<td> 			<p>42.691</p>  			<p>36.403</p>  			<p>6.288</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>88.884</p> 			</td> 			<td> 			<p>40.248</p> 			</td> 			<td> 			<p>56.743</p> 			</td> 			<td> 			<p>42.691</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>228.566</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 88.884<br>57.691<br>31.194 | 40.248<br>34.399<br>5.848 | 56.743<br>45.167<br>11.576 | 42.691<br>36.403<br>6.288 |
+| Valores Globais | 88.884 | 40.248 | 56.743 | 42.691 |
+|  | 228.566 |  |  |  |
 
 PROGRAMA: 2053 - Petróleo e Gás
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>112.266</p>  			<p>88.169</p>  			<p>24.097</p> 			</td> 			<td> 			<p>80.053</p>  			<p>61.251</p>  			<p>18.802</p> 			</td> 			<td> 			<p>66.236</p>  			<p>40.861</p>  			<p>25.375</p> 			</td> 			<td> 			<p>50.983</p>  			<p>40.277</p>  			<p>10.705</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>52.814.994</p> 			</td> 			<td> 			<p>62.737.626</p> 			</td> 			<td> 			<p>106.226.059</p> 			</td> 			<td> 			<p>93.063.223</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>4.895.574</p> 			</td> 			<td> 			<p>8.437.729</p> 			</td> 			<td> 			<p>1.912.013</p> 			</td> 			<td> 			<p>373.246</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>4.086.582</p> 			</td> 			<td> 			<p>7.787.213</p> 			</td> 			<td> 			<p>1.845.549</p> 			</td> 			<td> 			<p>301.846</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>808.992</p> 			</td> 			<td> 			<p>650.516</p> 			</td> 			<td> 			<p>66.464</p> 			</td> 			<td> 			<p>71.400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>4.086.582</p> 			</td> 			<td> 			<p>7.787.213</p> 			</td> 			<td> 			<p>1.845.549</p> 			</td> 			<td> 			<p>301.846</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>57.822.834</p> 			</td> 			<td> 			<p>71.255.408</p> 			</td> 			<td> 			<p>108.204.308</p> 			</td> 			<td> 			<p>93.487.452</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>330.770.002</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 112.266<br>88.169<br>24.097 | 80.053<br>61.251<br>18.802 | 66.236<br>40.861<br>25.375 | 50.983<br>40.277<br>10.705 |
+| Orçamento de Investimentos das Empresas Estatais | 52.814.994 | 62.737.626 | 106.226.059 | 93.063.223 |
+| Recursos Extraorçamentários | 4.895.574 | 8.437.729 | 1.912.013 | 373.246 |
+| Crédito e Demais Fontes | 4.086.582 | 7.787.213 | 1.845.549 | 301.846 |
+| Gastos Tributários | 808.992 | 650.516 | 66.464 | 71.400 |
+| Outras Fontes | 4.086.582 | 7.787.213 | 1.845.549 | 301.846 |
+| Valores Globais | 57.822.834 | 71.255.408 | 108.204.308 | 93.487.452 |
+|  | 330.770.002 |  |  |  |
 
 PROGRAMA: 2054 - Planejamento Urbano
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.028.254</p>  			<p>18.937</p>  			<p>2.009.317</p> 			</td> 			<td> 			<p>2.934.760</p>  			<p>18.927</p>  			<p>2.915.833</p> 			</td> 			<td> 			<p>2.206.564</p>  			<p>3.834</p>  			<p>2.202.730</p> 			</td> 			<td> 			<p>1.626.100</p>  			<p>28.816</p>  			<p>1.597.285</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>501.000</p> 			</td> 			<td> 			<p>501.566</p> 			</td> 			<td> 			<p>500.000</p> 			</td> 			<td> 			<p>500.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>501.000</p> 			</td> 			<td> 			<p>501.566</p> 			</td> 			<td> 			<p>500.000</p> 			</td> 			<td> 			<p>500.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>501.000</p> 			</td> 			<td> 			<p>501.566</p> 			</td> 			<td> 			<p>500.000</p> 			</td> 			<td> 			<p>500.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.529.254</p> 			</td> 			<td> 			<p>3.436.326</p> 			</td> 			<td> 			<p>2.706.564</p> 			</td> 			<td> 			<p>2.126.100</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>10.798.245</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.028.254<br>18.937<br>2.009.317 | 2.934.760<br>18.927<br>2.915.833 | 2.206.564<br>3.834<br>2.202.730 | 1.626.100<br>28.816<br>1.597.285 |
+| Recursos Extraorçamentários | 501.000 | 501.566 | 500.000 | 500.000 |
+| Crédito e Demais Fontes | 501.000 | 501.566 | 500.000 | 500.000 |
+| Outras Fontes | 501.000 | 501.566 | 500.000 | 500.000 |
+| Valores Globais | 2.529.254 | 3.436.326 | 2.706.564 | 2.126.100 |
+|  | 10.798.245 |  |  |  |
 
 PROGRAMA: 2056 - Política Espacial
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>176.016</p>  			<p>72.506</p>  			<p>103.510</p> 			</td> 			<td> 			<p>152.784</p>  			<p>30.789</p>  			<p>121.995</p> 			</td> 			<td> 			<p>145.459</p>  			<p>55.073</p>  			<p>90.385</p> 			</td> 			<td> 			<p>144.534</p>  			<p>78.190</p>  			<p>66.344</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>176.016</p> 			</td> 			<td> 			<p>152.784</p> 			</td> 			<td> 			<p>145.459</p> 			</td> 			<td> 			<p>144.534</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>618.792</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 176.016<br>72.506<br>103.510 | 152.784<br>30.789<br>121.995 | 145.459<br>55.073<br>90.385 | 144.534<br>78.190<br>66.344 |
+| Valores Globais | 176.016 | 152.784 | 145.459 | 144.534 |
+|  | 618.792 |  |  |  |
 
 PROGRAMA: 2058 - Defesa Nacional
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>11.733.590</p>  			<p>4.702.105</p>  			<p>7.031.485</p> 			</td> 			<td> 			<p>13.321.141</p>  			<p>4.881.700</p>  			<p>8.439.441</p> 			</td> 			<td> 			<p>13.182.917</p>  			<p>5.095.889</p>  			<p>8.087.028</p> 			</td> 			<td> 			<p>11.486.085</p>  			<p>5.276.537</p>  			<p>6.209.549</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>405.090</p> 			</td> 			<td> 			<p>98.163</p> 			</td> 			<td> 			<p>552.577</p> 			</td> 			<td> 			<p>574.968</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>340.000</p> 			</td> 			<td> 			<p>30.000</p> 			</td> 			<td> 			<p>480.000</p> 			</td> 			<td> 			<p>497.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>65.090</p> 			</td> 			<td> 			<p>68.163</p> 			</td> 			<td> 			<p>72.577</p> 			</td> 			<td> 			<p>77.968</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>340.000</p> 			</td> 			<td> 			<p>30.000</p> 			</td> 			<td> 			<p>480.000</p> 			</td> 			<td> 			<p>497.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>12.138.680</p> 			</td> 			<td> 			<p>13.419.304</p> 			</td> 			<td> 			<p>13.735.494</p> 			</td> 			<td> 			<p>12.061.053</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>51.354.531</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 11.733.590<br>4.702.105<br>7.031.485 | 13.321.141<br>4.881.700<br>8.439.441 | 13.182.917<br>5.095.889<br>8.087.028 | 11.486.085<br>5.276.537<br>6.209.549 |
+| Recursos Extraorçamentários | 405.090 | 98.163 | 552.577 | 574.968 |
+| Crédito e Demais Fontes | 340.000 | 30.000 | 480.000 | 497.000 |
+| Gastos Tributários | 65.090 | 68.163 | 72.577 | 77.968 |
+| Outras Fontes | 340.000 | 30.000 | 480.000 | 497.000 |
+| Valores Globais | 12.138.680 | 13.419.304 | 13.735.494 | 12.061.053 |
+|  | 51.354.531 |  |  |  |
 
 PROGRAMA: 2059 - Política Nuclear
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>891.814</p>  			<p>780.033</p>  			<p>111.781</p> 			</td> 			<td> 			<p>934.577</p>  			<p>796.246</p>  			<p>138.330</p> 			</td> 			<td> 			<p>569.013</p>  			<p>492.661</p>  			<p>76.352</p> 			</td> 			<td> 			<p>596.355</p>  			<p>475.411</p>  			<p>120.944</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>12.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>12.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>12.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>891.814</p> 			</td> 			<td> 			<p>934.577</p> 			</td> 			<td> 			<p>581.013</p> 			</td> 			<td> 			<p>596.355</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>3.003.758</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 891.814<br>780.033<br>111.781 | 934.577<br>796.246<br>138.330 | 569.013<br>492.661<br>76.352 | 596.355<br>475.411<br>120.944 |
+| Recursos Extraorçamentários | 0 | 0 | 12.000 | 0 |
+| Crédito e Demais Fontes | 0 | 0 | 12.000 | 0 |
+| Outras Fontes | 0 | 0 | 12.000 | 0 |
+| Valores Globais | 891.814 | 934.577 | 581.013 | 596.355 |
+|  | 3.003.758 |  |  |  |
 
 PROGRAMA: 2061 - Previdência Social
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>500.791.313</p>  			<p>500.734.388</p>  			<p>56.925</p> 			</td> 			<td> 			<p>549.814.161</p>  			<p>549.768.636</p>  			<p>45.525</p> 			</td> 			<td> 			<p>577.691.366</p>  			<p>577.657.452</p>  			<p>33.914</p> 			</td> 			<td> 			<p>624.950.450</p>  			<p>624.890.162</p>  			<p>60.288</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>13.985.333</p> 			</td> 			<td> 			<p>14.593.261</p> 			</td> 			<td> 			<p>16.527.478</p> 			</td> 			<td> 			<p>17.241.763</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>13.985.333</p> 			</td> 			<td> 			<p>14.593.261</p> 			</td> 			<td> 			<p>16.527.478</p> 			</td> 			<td> 			<p>17.241.763</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>514.776.646</p> 			</td> 			<td> 			<p>564.407.422</p> 			</td> 			<td> 			<p>594.218.845</p> 			</td> 			<td> 			<p>642.192.213</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.315.595.126</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 500.791.313<br>500.734.388<br>56.925 | 549.814.161<br>549.768.636<br>45.525 | 577.691.366<br>577.657.452<br>33.914 | 624.950.450<br>624.890.162<br>60.288 |
+| Recursos Extraorçamentários | 13.985.333 | 14.593.261 | 16.527.478 | 17.241.763 |
+| Gastos Tributários | 13.985.333 | 14.593.261 | 16.527.478 | 17.241.763 |
+| Valores Globais | 514.776.646 | 564.407.422 | 594.218.845 | 642.192.213 |
+|  | 2.315.595.126 |  |  |  |
 
 PROGRAMA: 2062 - Promoção, Proteção e Defesa dos Direitos Humanos de Crianças e Adolescentes
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>71.931</p>  			<p>21.434</p>  			<p>50.497</p> 			</td> 			<td> 			<p>62.438</p>  			<p>19.198</p>  			<p>43.241</p> 			</td> 			<td> 			<p>200.762</p>  			<p>73.434</p>  			<p>127.328</p> 			</td> 			<td> 			<p>59.699</p>  			<p>33.832</p>  			<p>25.867</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>327.513</p> 			</td> 			<td> 			<p>342.211</p> 			</td> 			<td> 			<p>331.004</p> 			</td> 			<td> 			<p>356.497</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>327.513</p> 			</td> 			<td> 			<p>342.211</p> 			</td> 			<td> 			<p>331.004</p> 			</td> 			<td> 			<p>356.497</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>399.444</p> 			</td> 			<td> 			<p>404.650</p> 			</td> 			<td> 			<p>531.766</p> 			</td> 			<td> 			<p>416.196</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>1.752.055</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 71.931<br>21.434<br>50.497 | 62.438<br>19.198<br>43.241 | 200.762<br>73.434<br>127.328 | 59.699<br>33.832<br>25.867 |
+| Recursos Extraorçamentários | 327.513 | 342.211 | 331.004 | 356.497 |
+| Gastos Tributários | 327.513 | 342.211 | 331.004 | 356.497 |
+| Valores Globais | 399.444 | 404.650 | 531.766 | 416.196 |
+|  | 1.752.055 |  |  |  |
 
 PROGRAMA: 2063 - Promoção e Defesa dos Direitos de Pessoas com Deficiência
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>12.418</p>  			<p>10.972</p>  			<p>1.446</p> 			</td> 			<td> 			<p>16.620</p>  			<p>15.370</p>  			<p>1.250</p> 			</td> 			<td> 			<p>12.899</p>  			<p>11.960</p>  			<p>938</p> 			</td> 			<td> 			<p>17.130</p>  			<p>15.160</p>  			<p>1.970</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>542.432</p> 			</td> 			<td> 			<p>574.705</p> 			</td> 			<td> 			<p>717.492</p> 			</td> 			<td> 			<p>770.625</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>6.500</p> 			</td> 			<td> 			<p>6.500</p> 			</td> 			<td> 			<p>7.500</p> 			</td> 			<td> 			<p>8.500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>535.932</p> 			</td> 			<td> 			<p>568.205</p> 			</td> 			<td> 			<p>709.992</p> 			</td> 			<td> 			<p>762.125</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>6.500</p> 			</td> 			<td> 			<p>6.500</p> 			</td> 			<td> 			<p>7.500</p> 			</td> 			<td> 			<p>8.500</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>554.850</p> 			</td> 			<td> 			<p>591.324</p> 			</td> 			<td> 			<p>730.391</p> 			</td> 			<td> 			<p>787.755</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.664.320</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 12.418<br>10.972<br>1.446 | 16.620<br>15.370<br>1.250 | 12.899<br>11.960<br>938 | 17.130<br>15.160<br>1.970 |
+| Recursos Extraorçamentários | 542.432 | 574.705 | 717.492 | 770.625 |
+| Crédito e Demais Fontes | 6.500 | 6.500 | 7.500 | 8.500 |
+| Gastos Tributários | 535.932 | 568.205 | 709.992 | 762.125 |
+| Outras Fontes | 6.500 | 6.500 | 7.500 | 8.500 |
+| Valores Globais | 554.850 | 591.324 | 730.391 | 787.755 |
+|  | 2.664.320 |  |  |  |
 
 PROGRAMA: 2064 - Promoção e Defesa dos Direitos Humanos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>78.921</p>  			<p>73.567</p>  			<p>5.353</p> 			</td> 			<td> 			<p>87.334</p>  			<p>85.085</p>  			<p>2.249</p> 			</td> 			<td> 			<p>81.820</p>  			<p>74.703</p>  			<p>7.116</p> 			</td> 			<td> 			<p>74.180</p>  			<p>69.190</p>  			<p>4.990</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>82.135</p> 			</td> 			<td> 			<p>85.972</p> 			</td> 			<td> 			<p>178.769</p> 			</td> 			<td> 			<p>192.128</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>82.135</p> 			</td> 			<td> 			<p>85.972</p> 			</td> 			<td> 			<p>178.769</p> 			</td> 			<td> 			<p>192.128</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>161.055</p> 			</td> 			<td> 			<p>173.306</p> 			</td> 			<td> 			<p>260.588</p> 			</td> 			<td> 			<p>266.308</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>861.258</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 78.921<br>73.567<br>5.353 | 87.334<br>85.085<br>2.249 | 81.820<br>74.703<br>7.116 | 74.180<br>69.190<br>4.990 |
+| Recursos Extraorçamentários | 82.135 | 85.972 | 178.769 | 192.128 |
+| Gastos Tributários | 82.135 | 85.972 | 178.769 | 192.128 |
+| Valores Globais | 161.055 | 173.306 | 260.588 | 266.308 |
+|  | 861.258 |  |  |  |
 
 PROGRAMA: 2065 - Proteção e Promoção dos Direitos dos Povos Indígenas
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.534.491</p>  			<p>1.428.563</p>  			<p>105.928</p> 			</td> 			<td> 			<p>1.832.362</p>  			<p>1.751.415</p>  			<p>80.947</p> 			</td> 			<td> 			<p>1.648.143</p>  			<p>1.514.343</p>  			<p>133.800</p> 			</td> 			<td> 			<p>1.486.710</p>  			<p>1.405.246</p>  			<p>81.464</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>31.530</p> 			</td> 			<td> 			<p>37.922</p> 			</td> 			<td> 			<p>22.383</p> 			</td> 			<td> 			<p>19.231</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>31.530</p> 			</td> 			<td> 			<p>37.922</p> 			</td> 			<td> 			<p>22.383</p> 			</td> 			<td> 			<p>19.231</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>31.530</p> 			</td> 			<td> 			<p>37.922</p> 			</td> 			<td> 			<p>22.383</p> 			</td> 			<td> 			<p>19.231</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.566.021</p> 			</td> 			<td> 			<p>1.870.284</p> 			</td> 			<td> 			<p>1.670.526</p> 			</td> 			<td> 			<p>1.505.941</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>6.612.773</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.534.491<br>1.428.563<br>105.928 | 1.832.362<br>1.751.415<br>80.947 | 1.648.143<br>1.514.343<br>133.800 | 1.486.710<br>1.405.246<br>81.464 |
+| Recursos Extraorçamentários | 31.530 | 37.922 | 22.383 | 19.231 |
+| Crédito e Demais Fontes | 31.530 | 37.922 | 22.383 | 19.231 |
+| Outras Fontes | 31.530 | 37.922 | 22.383 | 19.231 |
+| Valores Globais | 1.566.021 | 1.870.284 | 1.670.526 | 1.505.941 |
+|  | 6.612.773 |  |  |  |
 
 PROGRAMA: 2066 - Reforma Agrária e Governança Fundiária
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.847.417</p>  			<p>139.615</p>  			<p>1.707.802</p> 			</td> 			<td> 			<p>1.244.293</p>  			<p>161.148</p>  			<p>1.083.146</p> 			</td> 			<td> 			<p>1.007.249</p>  			<p>172.526</p>  			<p>834.724</p> 			</td> 			<td> 			<p>762.040</p>  			<p>92.687</p>  			<p>669.353</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>15.000</p> 			</td> 			<td> 			<p>7.500</p> 			</td> 			<td> 			<p>5.000</p> 			</td> 			<td> 			<p>10.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>15.000</p> 			</td> 			<td> 			<p>7.500</p> 			</td> 			<td> 			<p>5.000</p> 			</td> 			<td> 			<p>10.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>15.000</p> 			</td> 			<td> 			<p>7.500</p> 			</td> 			<td> 			<p>5.000</p> 			</td> 			<td> 			<p>10.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.862.417</p> 			</td> 			<td> 			<p>1.251.793</p> 			</td> 			<td> 			<p>1.012.249</p> 			</td> 			<td> 			<p>772.040</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>4.898.500</p>  			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.847.417<br>139.615<br>1.707.802 | 1.244.293<br>161.148<br>1.083.146 | 1.007.249<br>172.526<br>834.724 | 762.040<br>92.687<br>669.353 |
+| Recursos Extraorçamentários | 15.000 | 7.500 | 5.000 | 10.000 |
+| Crédito e Demais Fontes | 15.000 | 7.500 | 5.000 | 10.000 |
+| Outras Fontes | 15.000 | 7.500 | 5.000 | 10.000 |
+| Valores Globais | 1.862.417 | 1.251.793 | 1.012.249 | 772.040 |
+|  | 4.898.500 |  |  |  |
 
 PROGRAMA: 2068 - Saneamento Básico
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.447.565</p>  			<p>67.685</p>  			<p>1.379.880</p> 			</td> 			<td> 			<p>2.006.217</p>  			<p>55.430</p>  			<p>1.950.787</p> 			</td> 			<td> 			<p>1.595.290</p>  			<p>28.183</p>  			<p>1.567.107</p> 			</td> 			<td> 			<p>981.066</p>  			<p>26.005</p>  			<p>955.061</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>7.415.969</p> 			</td> 			<td> 			<p>8.364.684</p> 			</td> 			<td> 			<p>6.759.578</p> 			</td> 			<td> 			<p>7.200.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>7.415.969</p> 			</td> 			<td> 			<p>8.364.684</p> 			</td> 			<td> 			<p>6.759.578</p> 			</td> 			<td> 			<p>7.200.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>7.415.969</p> 			</td> 			<td> 			<p>8.364.684</p> 			</td> 			<td> 			<p>6.759.578</p> 			</td> 			<td> 			<p>7.200.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>8.863.534</p> 			</td> 			<td> 			<p>10.370.900</p> 			</td> 			<td> 			<p>8.354.868</p> 			</td> 			<td> 			<p>8.181.066</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>35.770.369</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.447.565<br>67.685<br>1.379.880 | 2.006.217<br>55.430<br>1.950.787 | 1.595.290<br>28.183<br>1.567.107 | 981.066<br>26.005<br>955.061 |
+| Recursos Extraorçamentários | 7.415.969 | 8.364.684 | 6.759.578 | 7.200.000 |
+| Crédito e Demais Fontes | 7.415.969 | 8.364.684 | 6.759.578 | 7.200.000 |
+| Outras Fontes | 7.415.969 | 8.364.684 | 6.759.578 | 7.200.000 |
+| Valores Globais | 8.863.534 | 10.370.900 | 8.354.868 | 8.181.066 |
+|  | 35.770.369 |  |  |  |
 
 PROGRAMA: 2069 - Segurança Alimentar e Nutricional
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>878.156</p>  			<p>596.678</p>  			<p>281.478</p> 			</td> 			<td> 			<p>649.564</p>  			<p>436.300</p>  			<p>213.264</p> 			</td> 			<td> 			<p>619.905</p>  			<p>403.482</p>  			<p>216.423</p> 			</td> 			<td> 			<p>487.742</p>  			<p>425.555</p>  			<p>62.187</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>878.156</p> 			</td> 			<td> 			<p>649.564</p> 			</td> 			<td> 			<p>619.905</p> 			</td> 			<td> 			<p>487.742</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.635.367</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 878.156<br>596.678<br>281.478 | 649.564<br>436.300<br>213.264 | 619.905<br>403.482<br>216.423 | 487.742<br>425.555<br>62.187 |
+| Valores Globais | 878.156 | 649.564 | 619.905 | 487.742 |
+|  | 2.635.367 |  |  |  |
 
 PROGRAMA: 2071 - Promoção do Trabalho Decente e Economia Solidária
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>56.830.779</p>  			<p>56.770.184</p>  			<p>60.595</p> 			</td> 			<td> 			<p>60.408.305</p>  			<p>60.382.516</p>  			<p>25.789</p> 			</td> 			<td> 			<p>56.340.086</p>  			<p>56.310.011</p>  			<p>30.075</p> 			</td> 			<td> 			<p>60.204.917</p>  			<p>60.183.522</p>  			<p>21.394</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>19.545.579</p> 			</td> 			<td> 			<p>17.097.832</p> 			</td> 			<td> 			<p>19.035.614</p> 			</td> 			<td> 			<p>20.612.635</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>12.466.346</p> 			</td> 			<td> 			<p>9.737.531</p> 			</td> 			<td> 			<p>10.372.158</p> 			</td> 			<td> 			<p>11.233.497</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>7.079.234</p> 			</td> 			<td> 			<p>7.360.300</p> 			</td> 			<td> 			<p>8.663.456</p> 			</td> 			<td> 			<p>9.379.138</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>12.466.346</p> 			</td> 			<td> 			<p>9.737.531</p> 			</td> 			<td> 			<p>10.372.158</p> 			</td> 			<td> 			<p>11.233.497</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>76.376.358</p> 			</td> 			<td> 			<p>77.506.136</p> 			</td> 			<td> 			<p>75.375.700</p> 			</td> 			<td> 			<p>80.817.552</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>310.075.746</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 56.830.779<br>56.770.184<br>60.595 | 60.408.305<br>60.382.516<br>25.789 | 56.340.086<br>56.310.011<br>30.075 | 60.204.917<br>60.183.522<br>21.394 |
+| Recursos Extraorçamentários | 19.545.579 | 17.097.832 | 19.035.614 | 20.612.635 |
+| Crédito e Demais Fontes | 12.466.346 | 9.737.531 | 10.372.158 | 11.233.497 |
+| Gastos Tributários | 7.079.234 | 7.360.300 | 8.663.456 | 9.379.138 |
+| Outras Fontes | 12.466.346 | 9.737.531 | 10.372.158 | 11.233.497 |
+| Valores Globais | 76.376.358 | 77.506.136 | 75.375.700 | 80.817.552 |
+|  | 310.075.746 |  |  |  |
 
 PROGRAMA: 2076 - Desenvolvimento e Promoção do Turismo
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>968.811</p>  			<p>226.934</p>  			<p>741.878</p> 			</td> 			<td> 			<p>905.035</p>  			<p>172.288</p>  			<p>732.747</p> 			</td> 			<td> 			<p>1.383.030</p>  			<p>136.351</p>  			<p>1.246.680</p> 			</td> 			<td> 			<p>928.333</p>  			<p>218.784</p>  			<p>709.548</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>247.486</p> 			</td> 			<td> 			<p>363.088</p> 			</td> 			<td> 			<p>417.617</p> 			</td> 			<td> 			<p>487.400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>247.486</p> 			</td> 			<td> 			<p>363.088</p> 			</td> 			<td> 			<p>417.617</p> 			</td> 			<td> 			<p>487.400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>247.486</p> 			</td> 			<td> 			<p>363.088</p> 			</td> 			<td> 			<p>417.617</p> 			</td> 			<td> 			<p>487.400</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.216.297</p> 			</td> 			<td> 			<p>1.268.123</p> 			</td> 			<td> 			<p>1.800.647</p> 			</td> 			<td> 			<p>1.415.733</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>5.700.801</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 968.811<br>226.934<br>741.878 | 905.035<br>172.288<br>732.747 | 1.383.030<br>136.351<br>1.246.680 | 928.333<br>218.784<br>709.548 |
+| Recursos Extraorçamentários | 247.486 | 363.088 | 417.617 | 487.400 |
+| Crédito e Demais Fontes | 247.486 | 363.088 | 417.617 | 487.400 |
+| Outras Fontes | 247.486 | 363.088 | 417.617 | 487.400 |
+| Valores Globais | 1.216.297 | 1.268.123 | 1.800.647 | 1.415.733 |
+|  | 5.700.801 |  |  |  |
 
 PROGRAMA: 2077 - Agropecuária Sustentável
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>16.600.123</p>  			<p>8.295.305</p>  			<p>8.304.818</p> 			</td> 			<td> 			<p>15.534.252</p>  			<p>7.666.315</p>  			<p>7.867.936</p> 			</td> 			<td> 			<p>15.343.824</p>  			<p>7.614.771</p>  			<p>7.729.053</p> 			</td> 			<td> 			<p>15.832.377</p>  			<p>8.615.120</p>  			<p>7.217.257</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>194.284.711</p> 			</td> 			<td> 			<p>202.252.251</p> 			</td> 			<td> 			<p>212.400.574</p> 			</td> 			<td> 			<p>222.021.833</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>187.000.000</p> 			</td> 			<td> 			<p>195.415.000</p> 			</td> 			<td> 			<p>204.205.675</p> 			</td> 			<td> 			<p>213.398.065</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>7.284.711</p> 			</td> 			<td> 			<p>6.837.251</p> 			</td> 			<td> 			<p>8.194.899</p> 			</td> 			<td> 			<p>8.623.768</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>187.000.000</p> 			</td> 			<td> 			<p>195.415.000</p> 			</td> 			<td> 			<p>204.205.675</p> 			</td> 			<td> 			<p>213.398.065</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>210.884.834</p> 			</td> 			<td> 			<p>217.786.503</p> 			</td> 			<td> 			<p>227.744.398</p> 			</td> 			<td> 			<p>237.854.211</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>894.269.945</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 16.600.123<br>8.295.305<br>8.304.818 | 15.534.252<br>7.666.315<br>7.867.936 | 15.343.824<br>7.614.771<br>7.729.053 | 15.832.377<br>8.615.120<br>7.217.257 |
+| Recursos Extraorçamentários | 194.284.711 | 202.252.251 | 212.400.574 | 222.021.833 |
+| Crédito e Demais Fontes | 187.000.000 | 195.415.000 | 204.205.675 | 213.398.065 |
+| Gastos Tributários | 7.284.711 | 6.837.251 | 8.194.899 | 8.623.768 |
+| Outras Fontes | 187.000.000 | 195.415.000 | 204.205.675 | 213.398.065 |
+| Valores Globais | 210.884.834 | 217.786.503 | 227.744.398 | 237.854.211 |
+|  | 894.269.945 |  |  |  |
 
 PROGRAMA: 2078 - Conservação e Uso Sustentável da Biodiversidade
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>363.704</p>  			<p>342.233</p>  			<p>21.471</p> 			</td> 			<td> 			<p>402.677</p>  			<p>321.729</p>  			<p>80.948</p> 			</td> 			<td> 			<p>267.687</p>  			<p>218.544</p>  			<p>49.143</p> 			</td> 			<td> 			<p>289.349</p>  			<p>238.517</p>  			<p>50.832</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>371.895</p> 			</td> 			<td> 			<p>255.804</p> 			</td> 			<td> 			<p>320.549</p> 			</td> 			<td> 			<p>332.679</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>371.895</p> 			</td> 			<td> 			<p>255.804</p> 			</td> 			<td> 			<p>320.549</p> 			</td> 			<td> 			<p>332.679</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>371.895</p> 			</td> 			<td> 			<p>255.804</p> 			</td> 			<td> 			<p>320.549</p> 			</td> 			<td> 			<p>332.679</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>735.599</p> 			</td> 			<td> 			<p>658.482</p> 			</td> 			<td> 			<p>588.236</p> 			</td> 			<td> 			<p>622.027</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.604.344</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 363.704<br>342.233<br>21.471 | 402.677<br>321.729<br>80.948 | 267.687<br>218.544<br>49.143 | 289.349<br>238.517<br>50.832 |
+| Recursos Extraorçamentários | 371.895 | 255.804 | 320.549 | 332.679 |
+| Crédito e Demais Fontes | 371.895 | 255.804 | 320.549 | 332.679 |
+| Outras Fontes | 371.895 | 255.804 | 320.549 | 332.679 |
+| Valores Globais | 735.599 | 658.482 | 588.236 | 622.027 |
+|  | 2.604.344 |  |  |  |
 
 PROGRAMA: 2079 - Desenvolvimento da Indústria, Comércio e Serviços
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>574.280</p>  			<p>529.167</p>  			<p>45.113</p> 			</td> 			<td> 			<p>494.025</p>  			<p>464.248</p>  			<p>29.777</p> 			</td> 			<td> 			<p>413.516</p>  			<p>396.509</p>  			<p>17.007</p> 			</td> 			<td> 			<p>401.101</p>  			<p>387.103</p>  			<p>13.999</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>49.704.215</p> 			</td> 			<td> 			<p>35.572.540</p> 			</td> 			<td> 			<p>14.105.362</p> 			</td> 			<td> 			<p>16.981.958</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>45.420.000</p> 			</td> 			<td> 			<p>31.285.000</p> 			</td> 			<td> 			<p>8.974.300</p> 			</td> 			<td> 			<p>11.478.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>4.284.215</p> 			</td> 			<td> 			<p>4.287.540</p> 			</td> 			<td> 			<p>5.131.062</p> 			</td> 			<td> 			<p>5.503.958</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>45.420.000</p> 			</td> 			<td> 			<p>31.285.000</p> 			</td> 			<td> 			<p>8.974.300</p> 			</td> 			<td> 			<p>11.478.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>50.278.495</p> 			</td> 			<td> 			<p>36.066.565</p> 			</td> 			<td> 			<p>14.518.878</p> 			</td> 			<td> 			<p>17.383.059</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>118.246.997</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 574.280<br>529.167<br>45.113 | 494.025<br>464.248<br>29.777 | 413.516<br>396.509<br>17.007 | 401.101<br>387.103<br>13.999 |
+| Recursos Extraorçamentários | 49.704.215 | 35.572.540 | 14.105.362 | 16.981.958 |
+| Crédito e Demais Fontes | 45.420.000 | 31.285.000 | 8.974.300 | 11.478.000 |
+| Gastos Tributários | 4.284.215 | 4.287.540 | 5.131.062 | 5.503.958 |
+| Outras Fontes | 45.420.000 | 31.285.000 | 8.974.300 | 11.478.000 |
+| Valores Globais | 50.278.495 | 36.066.565 | 14.518.878 | 17.383.059 |
+|  | 118.246.997 |  |  |  |
 
 PROGRAMA: 2080 - Educação de qualidade para todos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>47.659.245</p>  			<p>41.423.035</p>  			<p>6.236.210</p> 			</td> 			<td> 			<p>46.036.332</p>  			<p>40.037.210</p>  			<p>5.999.122</p> 			</td> 			<td> 			<p>42.756.205</p>  			<p>38.545.794</p>  			<p>4.210.411</p> 			</td> 			<td> 			<p>46.069.854</p>  			<p>41.896.389</p>  			<p>4.173.464</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>1.619.145</p> 			</td> 			<td> 			<p>1.515.152</p> 			</td> 			<td> 			<p>2.173.542</p> 			</td> 			<td> 			<p>2.496.928</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>344.175</p> 			</td> 			<td> 			<p>180.000</p> 			</td> 			<td> 			<p>120.000</p> 			</td> 			<td> 			<p>300.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>1.274.970</p> 			</td> 			<td> 			<p>1.335.152</p> 			</td> 			<td> 			<p>2.053.542</p> 			</td> 			<td> 			<p>2.196.928</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>344.175</p> 			</td> 			<td> 			<p>180.000</p> 			</td> 			<td> 			<p>120.000</p> 			</td> 			<td> 			<p>300.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>49.278.390</p> 			</td> 			<td> 			<p>47.551.484</p> 			</td> 			<td> 			<p>44.929.747</p> 			</td> 			<td> 			<p>48.566.782</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>190.326.403</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 47.659.245<br>41.423.035<br>6.236.210 | 46.036.332<br>40.037.210<br>5.999.122 | 42.756.205<br>38.545.794<br>4.210.411 | 46.069.854<br>41.896.389<br>4.173.464 |
+| Recursos Extraorçamentários | 1.619.145 | 1.515.152 | 2.173.542 | 2.496.928 |
+| Crédito e Demais Fontes | 344.175 | 180.000 | 120.000 | 300.000 |
+| Gastos Tributários | 1.274.970 | 1.335.152 | 2.053.542 | 2.196.928 |
+| Outras Fontes | 344.175 | 180.000 | 120.000 | 300.000 |
+| Valores Globais | 49.278.390 | 47.551.484 | 44.929.747 | 48.566.782 |
+|  | 190.326.403 |  |  |  |
 
 PROGRAMA: 2081 - Justiça, Cidadania e Segurança Pública
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>4.839.480</p>  			<p>2.331.263</p>  			<p>2.508.217</p> 			</td> 			<td> 			<p>3.725.041</p>  			<p>1.637.865</p>  			<p>2.087.177</p> 			</td> 			<td> 			<p>4.603.797</p>  			<p>1.937.997</p>  			<p>2.665.800</p> 			</td> 			<td> 			<p>3.719.962</p>  			<p>1.882.262</p>  			<p>1.837.700</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>245.000</p> 			</td> 			<td> 			<p>160.000</p> 			</td> 			<td> 			<p>9.000</p> 			</td> 			<td> 			<p>130.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>245.000</p> 			</td> 			<td> 			<p>160.000</p> 			</td> 			<td> 			<p>9.000</p> 			</td> 			<td> 			<p>130.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>245.000</p> 			</td> 			<td> 			<p>160.000</p> 			</td> 			<td> 			<p>9.000</p> 			</td> 			<td> 			<p>130.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>5.084.480</p> 			</td> 			<td> 			<p>3.885.041</p> 			</td> 			<td> 			<p>4.612.797</p> 			</td> 			<td> 			<p>3.849.962</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>17.432.280</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 4.839.480<br>2.331.263<br>2.508.217 | 3.725.041<br>1.637.865<br>2.087.177 | 4.603.797<br>1.937.997<br>2.665.800 | 3.719.962<br>1.882.262<br>1.837.700 |
+| Recursos Extraorçamentários | 245.000 | 160.000 | 9.000 | 130.000 |
+| Crédito e Demais Fontes | 245.000 | 160.000 | 9.000 | 130.000 |
+| Outras Fontes | 245.000 | 160.000 | 9.000 | 130.000 |
+| Valores Globais | 5.084.480 | 3.885.041 | 4.612.797 | 3.849.962 |
+|  | 17.432.280 |  |  |  |
 
 PROGRAMA: 2082 - Política Externa
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.129.852</p>  			<p>1.089.036</p>  			<p>40.816</p> 			</td> 			<td> 			<p>841.153</p>  			<p>816.352</p>  			<p>24.801</p> 			</td> 			<td> 			<p>1.002.076</p>  			<p>946.780</p>  			<p>55.296</p> 			</td> 			<td> 			<p>1.043.011</p>  			<p>988.157</p>  			<p>54.854</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.129.852</p> 			</td> 			<td> 			<p>841.153</p> 			</td> 			<td> 			<p>1.002.076</p> 			</td> 			<td> 			<p>1.043.011</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>4.016.092</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.129.852<br>1.089.036<br>40.816 | 841.153<br>816.352<br>24.801 | 1.002.076<br>946.780<br>55.296 | 1.043.011<br>988.157<br>54.854 |
+| Valores Globais | 1.129.852 | 841.153 | 1.002.076 | 1.043.011 |
+|  | 4.016.092 |  |  |  |
 
 PROGRAMA: 2083 - Qualidade Ambiental
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>137.497</p>  			<p>123.339</p>  			<p>14.158</p> 			</td> 			<td> 			<p>148.925</p>  			<p>112.431</p>  			<p>36.494</p> 			</td> 			<td> 			<p>116.129</p>  			<p>104.745</p>  			<p>11.384</p> 			</td> 			<td> 			<p>144.259</p>  			<p>136.027</p>  			<p>8.232</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>3.253</p> 			</td> 			<td> 			<p>5.995</p> 			</td> 			<td> 			<p>8.705</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>3.253</p> 			</td> 			<td> 			<p>5.995</p> 			</td> 			<td> 			<p>8.705</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>3.253</p> 			</td> 			<td> 			<p>5.995</p> 			</td> 			<td> 			<p>8.705</p> 			</td> 			<td> 			<p>3.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>140.751</p> 			</td> 			<td> 			<p>154.920</p> 			</td> 			<td> 			<p>124.834</p> 			</td> 			<td> 			<p>147.259</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>567.764</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 137.497<br>123.339<br>14.158 | 148.925<br>112.431<br>36.494 | 116.129<br>104.745<br>11.384 | 144.259<br>136.027<br>8.232 |
+| Recursos Extraorçamentários | 3.253 | 5.995 | 8.705 | 3.000 |
+| Crédito e Demais Fontes | 3.253 | 5.995 | 8.705 | 3.000 |
+| Outras Fontes | 3.253 | 5.995 | 8.705 | 3.000 |
+| Valores Globais | 140.751 | 154.920 | 124.834 | 147.259 |
+|  | 567.764 |  |  |  |
 
 PROGRAMA: 2084 - Recursos Hídricos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>3.713.597</p>  			<p>275.750</p>  			<p>3.437.848</p> 			</td> 			<td> 			<p>2.320.280</p>  			<p>340.446</p>  			<p>1.979.835</p> 			</td> 			<td> 			<p>2.355.638</p>  			<p>351.327</p>  			<p>2.004.310</p> 			</td> 			<td> 			<p>1.860.781</p>  			<p>373.454</p>  			<p>1.487.327</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>5.500</p> 			</td> 			<td> 			<p>5.570</p> 			</td> 			<td> 			<p>6.956</p> 			</td> 			<td> 			<p>1.840</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>5.500</p> 			</td> 			<td> 			<p>5.570</p> 			</td> 			<td> 			<p>6.956</p> 			</td> 			<td> 			<p>1.840</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>5.500</p> 			</td> 			<td> 			<p>5.570</p> 			</td> 			<td> 			<p>6.956</p> 			</td> 			<td> 			<p>1.840</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>3.719.097</p> 			</td> 			<td> 			<p>2.325.850</p> 			</td> 			<td> 			<p>2.362.594</p> 			</td> 			<td> 			<p>1.862.621</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>10.270.162</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 3.713.597<br>275.750<br>3.437.848 | 2.320.280<br>340.446<br>1.979.835 | 2.355.638<br>351.327<br>2.004.310 | 1.860.781<br>373.454<br>1.487.327 |
+| Recursos Extraorçamentários | 5.500 | 5.570 | 6.956 | 1.840 |
+| Crédito e Demais Fontes | 5.500 | 5.570 | 6.956 | 1.840 |
+| Outras Fontes | 5.500 | 5.570 | 6.956 | 1.840 |
+| Valores Globais | 3.719.097 | 2.325.850 | 2.362.594 | 1.862.621 |
+|  | 10.270.162 |  |  |  |
 
 PROGRAMA: 2085 - Redução do impacto social do álcool e outras drogas: Prevenção, Cuidado e Reinserção Social
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>116.716</p>  			<p>105.413</p>  			<p>11.302</p> 			</td> 			<td> 			<p>131.812</p>  			<p>116.794</p>  			<p>15.018</p> 			</td> 			<td> 			<p>159.672</p>  			<p>147.538</p>  			<p>12.135</p> 			</td> 			<td> 			<p>134.290</p>  			<p>126.290</p>  			<p>8.000</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>116.716</p> 			</td> 			<td> 			<p>131.812</p> 			</td> 			<td> 			<p>159.672</p> 			</td> 			<td> 			<p>134.290</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>542.490</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 116.716<br>105.413<br>11.302 | 131.812<br>116.794<br>15.018 | 159.672<br>147.538<br>12.135 | 134.290<br>126.290<br>8.000 |
+| Valores Globais | 116.716 | 131.812 | 159.672 | 134.290 |
+|  | 542.490 |  |  |  |
 
 PROGRAMA: 2086 - Transporte Aquaviário
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>5.482.377</p>  			<p>137.291</p>  			<p>5.345.086</p> 			</td> 			<td> 			<p>5.331.515</p>  			<p>181.136</p>  			<p>5.150.380</p> 			</td> 			<td> 			<p>4.466.137</p>  			<p>203.783</p>  			<p>4.262.354</p> 			</td> 			<td> 			<p>6.079.771</p>  			<p>235.062</p>  			<p>5.844.709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>729.042</p> 			</td> 			<td> 			<p>624.880</p> 			</td> 			<td> 			<p>522.106</p> 			</td> 			<td> 			<p>404.450</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>1.356.000</p> 			</td> 			<td> 			<p>202.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>1.356.000</p> 			</td> 			<td> 			<p>202.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>1.356.000</p> 			</td> 			<td> 			<p>202.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>7.567.419</p> 			</td> 			<td> 			<p>6.158.395</p> 			</td> 			<td> 			<p>4.988.243</p> 			</td> 			<td> 			<p>6.484.221</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>25.198.278</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 5.482.377<br>137.291<br>5.345.086 | 5.331.515<br>181.136<br>5.150.380 | 4.466.137<br>203.783<br>4.262.354 | 6.079.771<br>235.062<br>5.844.709 |
+| Orçamento de Investimentos das Empresas Estatais | 729.042 | 624.880 | 522.106 | 404.450 |
+| Recursos Extraorçamentários | 1.356.000 | 202.000 | 0 | 0 |
+| Crédito e Demais Fontes | 1.356.000 | 202.000 | 0 | 0 |
+| Outras Fontes | 1.356.000 | 202.000 | 0 | 0 |
+| Valores Globais | 7.567.419 | 6.158.395 | 4.988.243 | 6.484.221 |
+|  | 25.198.278 |  |  |  |
 
 PROGRAMA: 2087 - Transporte Terrestre
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>8.238.121</p>  			<p>473.895</p>  			<p>7.764.226</p> 			</td> 			<td> 			<p>9.401.586</p>  			<p>444.793</p>  			<p>8.956.792</p> 			</td> 			<td> 			<p>7.798.574</p>  			<p>403.903</p>  			<p>7.394.671</p> 			</td> 			<td> 			<p>7.748.586</p>  			<p>548.969</p>  			<p>7.199.618</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Recursos Extraorçamentários</p> 			</td> 			<td> 			<p>6.192.779</p> 			</td> 			<td> 			<p>4.553.499</p> 			</td> 			<td> 			<p>380.651</p> 			</td> 			<td> 			<p>408.924</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Crédito e Demais Fontes</p> 			</td> 			<td> 			<p>5.851.394</p> 			</td> 			<td> 			<p>4.196.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gastos Tributários</p> 			</td> 			<td> 			<p>341.384</p> 			</td> 			<td> 			<p>357.499</p> 			</td> 			<td> 			<p>380.651</p> 			</td> 			<td> 			<p>408.924</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Outras Fontes</p> 			</td> 			<td> 			<p>5.851.394</p> 			</td> 			<td> 			<p>4.196.000</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>0</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>14.430.900</p> 			</td> 			<td> 			<p>13.955.084</p> 			</td> 			<td> 			<p>8.179.225</p> 			</td> 			<td> 			<p>8.157.510</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>44.722.719</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 8.238.121<br>473.895<br>7.764.226 | 9.401.586<br>444.793<br>8.956.792 | 7.798.574<br>403.903<br>7.394.671 | 7.748.586<br>548.969<br>7.199.618 |
+| Recursos Extraorçamentários | 6.192.779 | 4.553.499 | 380.651 | 408.924 |
+| Crédito e Demais Fontes | 5.851.394 | 4.196.000 | 0 | 0 |
+| Gastos Tributários | 341.384 | 357.499 | 380.651 | 408.924 |
+| Outras Fontes | 5.851.394 | 4.196.000 | 0 | 0 |
+| Valores Globais | 14.430.900 | 13.955.084 | 8.179.225 | 8.157.510 |
+|  | 44.722.719 |  |  |  |
 
 PROGRAMA: 0089 - Previdência de Inativos e Pensionistas da União
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p> 			</td> 			<td> 			<p>87.585.776</p>  			<p>87.585.776</p> 			</td> 			<td> 			<p>98.051.299</p>  			<p>98.051.299</p> 			</td> 			<td> 			<p>101.568.048</p>  			<p>101.568.048</p> 			</td> 			<td> 			<p>102.156.230</p>  			<p>102.156.230</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>87.585.776</p> 			</td> 			<td> 			<p>98.051.299</p> 			</td> 			<td> 			<p>101.568.048</p> 			</td> 			<td> 			<p>102.156.230</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>389.361.354</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes | 87.585.776<br>87.585.776 | 98.051.299<br>98.051.299 | 101.568.048<br>101.568.048 | 102.156.230<br>102.156.230 |
+| Valores Globais | 87.585.776 | 98.051.299 | 101.568.048 | 102.156.230 |
+|  | 389.361.354 |  |  |  |
 
 PROGRAMA: 0550 - Controle Externo
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.287.224</p>  			<p>1.195.576</p>  			<p>91.648</p> 			</td> 			<td> 			<p>1.397.518</p>  			<p>1.335.911</p>  			<p>61.607</p> 			</td> 			<td> 			<p>1.444.892</p>  			<p>1.407.020</p>  			<p>37.873</p> 			</td> 			<td> 			<p>1.503.737</p>  			<p>1.480.785</p>  			<p>22.951</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.287.224</p> 			</td> 			<td> 			<p>1.397.518</p> 			</td> 			<td> 			<p>1.444.892</p> 			</td> 			<td> 			<p>1.503.737</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>5.633.371</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.287.224<br>1.195.576<br>91.648 | 1.397.518<br>1.335.911<br>61.607 | 1.444.892<br>1.407.020<br>37.873 | 1.503.737<br>1.480.785<br>22.951 |
+| Valores Globais | 1.287.224 | 1.397.518 | 1.444.892 | 1.503.737 |
+|  | 5.633.371 |  |  |  |
 
 PROGRAMA: 0551 - Atuação Legislativa do Senado Federal
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.246.541</p>  			<p>2.215.199</p>  			<p>31.343</p> 			</td> 			<td> 			<p>2.329.930</p>  			<p>2.286.180</p>  			<p>43.750</p> 			</td> 			<td> 			<p>2.367.043</p>  			<p>2.325.629</p>  			<p>41.414</p> 			</td> 			<td> 			<p>2.413.261</p>  			<p>2.379.439</p>  			<p>33.822</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.246.541</p> 			</td> 			<td> 			<p>2.329.930</p> 			</td> 			<td> 			<p>2.367.043</p> 			</td> 			<td> 			<p>2.413.261</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>9.356.776</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.246.541<br>2.215.199<br>31.343 | 2.329.930<br>2.286.180<br>43.750 | 2.367.043<br>2.325.629<br>41.414 | 2.413.261<br>2.379.439<br>33.822 |
+| Valores Globais | 2.246.541 | 2.329.930 | 2.367.043 | 2.413.261 |
+|  | 9.356.776 |  |  |  |
 
 PROGRAMA: 0553 - Atuação Legislativa da Câmara dos Deputados
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>3.764.304</p>  			<p>3.715.888</p>  			<p>48.416</p> 			</td> 			<td> 			<p>4.206.384</p>  			<p>4.077.788</p>  			<p>128.596</p> 			</td> 			<td> 			<p>4.136.957</p>  			<p>4.019.673</p>  			<p>117.283</p> 			</td> 			<td> 			<p>4.370.469</p>  			<p>4.214.781</p>  			<p>155.688</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>3.764.304</p> 			</td> 			<td> 			<p>4.206.384</p> 			</td> 			<td> 			<p>4.136.957</p> 			</td> 			<td> 			<p>4.370.469</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>16.478.113</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 3.764.304<br>3.715.888<br>48.416 | 4.206.384<br>4.077.788<br>128.596 | 4.136.957<br>4.019.673<br>117.283 | 4.370.469<br>4.214.781<br>155.688 |
+| Valores Globais | 3.764.304 | 4.206.384 | 4.136.957 | 4.370.469 |
+|  | 16.478.113 |  |  |  |
 
 PROGRAMA: 0565 - Prestação Jurisdicional do Supremo Tribunal Federal
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>442.660</p>  			<p>436.394</p>  			<p>6.266</p> 			</td> 			<td> 			<p>542.032</p>  			<p>507.085</p>  			<p>34.947</p> 			</td> 			<td> 			<p>564.866</p>  			<p>518.714</p>  			<p>46.152</p> 			</td> 			<td> 			<p>578.074</p>  			<p>539.494</p>  			<p>38.581</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>442.660</p> 			</td> 			<td> 			<p>542.032</p> 			</td> 			<td> 			<p>564.866</p> 			</td> 			<td> 			<p>578.074</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.127.633</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 442.660<br>436.394<br>6.266 | 542.032<br>507.085<br>34.947 | 564.866<br>518.714<br>46.152 | 578.074<br>539.494<br>38.581 |
+| Valores Globais | 442.660 | 542.032 | 564.866 | 578.074 |
+|  | 2.127.633 |  |  |  |
 
 PROGRAMA: 0566 - Prestação Jurisdicional Militar
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>280.703</p>  			<p>278.102</p>  			<p>2.601</p> 			</td> 			<td> 			<p>326.723</p>  			<p>318.824</p>  			<p>7.899</p> 			</td> 			<td> 			<p>336.355</p>  			<p>322.918</p>  			<p>13.437</p> 			</td> 			<td> 			<p>354.542</p>  			<p>348.844</p>  			<p>5.698</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>280.703</p> 			</td> 			<td> 			<p>326.723</p> 			</td> 			<td> 			<p>336.355</p> 			</td> 			<td> 			<p>354.542</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>1.298.323</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 280.703<br>278.102<br>2.601 | 326.723<br>318.824<br>7.899 | 336.355<br>322.918<br>13.437 | 354.542<br>348.844<br>5.698 |
+| Valores Globais | 280.703 | 326.723 | 336.355 | 354.542 |
+|  | 1.298.323 |  |  |  |
 
 PROGRAMA: 0567 - Prestação Jurisdicional no Distrito Federal
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.061.913</p>  			<p>2.021.756</p>  			<p>40.157</p> 			</td> 			<td> 			<p>2.279.281</p>  			<p>2.167.378</p>  			<p>111.903</p> 			</td> 			<td> 			<p>2.321.993</p>  			<p>2.288.280</p>  			<p>33.712</p> 			</td> 			<td> 			<p>2.411.012</p>  			<p>2.403.425</p>  			<p>7.587</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.061.913</p> 			</td> 			<td> 			<p>2.279.281</p> 			</td> 			<td> 			<p>2.321.993</p> 			</td> 			<td> 			<p>2.411.012</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>9.074.198</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.061.913<br>2.021.756<br>40.157 | 2.279.281<br>2.167.378<br>111.903 | 2.321.993<br>2.288.280<br>33.712 | 2.411.012<br>2.403.425<br>7.587 |
+| Valores Globais | 2.061.913 | 2.279.281 | 2.321.993 | 2.411.012 |
+|  | 9.074.198 |  |  |  |
 
 PROGRAMA: 0568 - Prestação Jurisdicional no Superior Tribunal de Justiça
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>999.577</p>  			<p>978.706</p>  			<p>20.871</p> 			</td> 			<td> 			<p>1.083.854</p>  			<p>1.048.000</p>  			<p>35.854</p> 			</td> 			<td> 			<p>1.164.864</p>  			<p>1.132.173</p>  			<p>32.691</p> 			</td> 			<td> 			<p>1.214.340</p>  			<p>1.201.681</p>  			<p>12.659</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>999.577</p> 			</td> 			<td> 			<p>1.083.854</p> 			</td> 			<td> 			<p>1.164.864</p> 			</td> 			<td> 			<p>1.214.340</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>4.462.634</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 999.577<br>978.706<br>20.871 | 1.083.854<br>1.048.000<br>35.854 | 1.164.864<br>1.132.173<br>32.691 | 1.214.340<br>1.201.681<br>12.659 |
+| Valores Globais | 999.577 | 1.083.854 | 1.164.864 | 1.214.340 |
+|  | 4.462.634 |  |  |  |
 
 PROGRAMA: 0569 - Prestação Jurisdicional na Justiça Federal
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>9.179.195</p>  			<p>9.008.880</p>  			<p>170.316</p> 			</td> 			<td> 			<p>10.225.883</p>  			<p>9.700.548</p>  			<p>525.335</p> 			</td> 			<td> 			<p>10.429.539</p>  			<p>10.095.598</p>  			<p>333.941</p> 			</td> 			<td> 			<p>10.051.612</p>  			<p>9.893.380</p>  			<p>158.232</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>9.179.195</p> 			</td> 			<td> 			<p>10.225.883</p> 			</td> 			<td> 			<p>10.429.539</p> 			</td> 			<td> 			<p>10.051.612</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>39.886.230</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 9.179.195<br>9.008.880<br>170.316 | 10.225.883<br>9.700.548<br>525.335 | 10.429.539<br>10.095.598<br>333.941 | 10.051.612<br>9.893.380<br>158.232 |
+| Valores Globais | 9.179.195 | 10.225.883 | 10.429.539 | 10.051.612 |
+|  | 39.886.230 |  |  |  |
 
 PROGRAMA: 0570 - Gestão do Processo Eleitoral
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>5.646.405</p>  			<p>5.471.195</p>  			<p>175.211</p> 			</td> 			<td> 			<p>5.998.106</p>  			<p>5.442.477</p>  			<p>555.629</p> 			</td> 			<td> 			<p>7.042.834</p>  			<p>6.500.411</p>  			<p>542.423</p> 			</td> 			<td> 			<p>6.302.044</p>  			<p>5.989.167</p>  			<p>312.878</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>5.646.405</p> 			</td> 			<td> 			<p>5.998.106</p> 			</td> 			<td> 			<p>7.042.834</p> 			</td> 			<td> 			<p>6.302.044</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>24.989.390</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 5.646.405<br>5.471.195<br>175.211 | 5.998.106<br>5.442.477<br>555.629 | 7.042.834<br>6.500.411<br>542.423 | 6.302.044<br>5.989.167<br>312.878 |
+| Valores Globais | 5.646.405 | 5.998.106 | 7.042.834 | 6.302.044 |
+|  | 24.989.390 |  |  |  |
 
 PROGRAMA: 0571 - Prestação Jurisdicional Trabalhista
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>13.974.644</p>  			<p>13.736.838</p>  			<p>237.806</p> 			</td> 			<td> 			<p>15.429.598</p>  			<p>14.638.808</p>  			<p>790.789</p> 			</td> 			<td> 			<p>15.991.018</p>  			<p>15.167.657</p>  			<p>823.362</p> 			</td> 			<td> 			<p>15.934.618</p>  			<p>15.354.311</p>  			<p>580.308</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>13.974.644</p> 			</td> 			<td> 			<p>15.429.598</p> 			</td> 			<td> 			<p>15.991.018</p> 			</td> 			<td> 			<p>15.934.618</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>61.329.878</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 13.974.644<br>13.736.838<br>237.806 | 15.429.598<br>14.638.808<br>790.789 | 15.991.018<br>15.167.657<br>823.362 | 15.934.618<br>15.354.311<br>580.308 |
+| Valores Globais | 13.974.644 | 15.429.598 | 15.991.018 | 15.934.618 |
+|  | 61.329.878 |  |  |  |
 
 PROGRAMA: 0581 - Defesa da Ordem Jurídica
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>5.226.506</p>  			<p>5.045.765</p>  			<p>180.742</p> 			</td> 			<td> 			<p>5.877.514</p>  			<p>5.601.595</p>  			<p>275.919</p> 			</td> 			<td> 			<p>6.005.932</p>  			<p>5.860.115</p>  			<p>145.816</p> 			</td> 			<td> 			<p>5.992.659</p>  			<p>5.955.417</p>  			<p>37.242</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>5.226.506</p> 			</td> 			<td> 			<p>5.877.514</p> 			</td> 			<td> 			<p>6.005.932</p> 			</td> 			<td> 			<p>5.992.659</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>23.102.611</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 5.226.506<br>5.045.765<br>180.742 | 5.877.514<br>5.601.595<br>275.919 | 6.005.932<br>5.860.115<br>145.816 | 5.992.659<br>5.955.417<br>37.242 |
+| Valores Globais | 5.226.506 | 5.877.514 | 6.005.932 | 5.992.659 |
+|  | 23.102.611 |  |  |  |
 
 PROGRAMA: 0781 - Programa de Gestão e Manutenção de Infraestrutura de Instituições Financeiras Oficiais Federais
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>2.085.347</p> 			</td> 			<td> 			<p>1.990.816</p> 			</td> 			<td> 			<p>2.655.992</p> 			</td> 			<td> 			<p>2.393.709</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.085.347</p> 			</td> 			<td> 			<p>1.990.816</p> 			</td> 			<td> 			<p>2.655.992</p> 			</td> 			<td> 			<p>2.393.709</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>9.125.864</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamento de Investimentos das Empresas Estatais | 2.085.347 | 1.990.816 | 2.655.992 | 2.393.709 |
+| Valores Globais | 2.085.347 | 1.990.816 | 2.655.992 | 2.393.709 |
+|  | 9.125.864 |  |  |  |
 
 PROGRAMA: 0807 - Programa de Gestão e Manutenção de Infraestrutura de Empresas Estatais Federais
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>5.088.499</p> 			</td> 			<td> 			<p>5.657.384</p> 			</td> 			<td> 			<p>6.381.340</p> 			</td> 			<td> 			<p>7.378.452</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>5.088.499</p> 			</td> 			<td> 			<p>5.657.384</p> 			</td> 			<td> 			<p>6.381.340</p> 			</td> 			<td> 			<p>7.378.452</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>24.505.675</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamento de Investimentos das Empresas Estatais | 5.088.499 | 5.657.384 | 6.381.340 | 7.378.452 |
+| Valores Globais | 5.088.499 | 5.657.384 | 6.381.340 | 7.378.452 |
+|  | 24.505.675 |  |  |  |
 
 PROGRAMA: 1389 - Controle da Atuação Administrativa e Financeira no Poder Judiciário
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>202.271</p>  			<p>146.760</p>  			<p>55.511</p> 			</td> 			<td> 			<p>222.274</p>  			<p>177.112</p>  			<p>45.162</p> 			</td> 			<td> 			<p>220.635</p>  			<p>183.132</p>  			<p>37.503</p> 			</td> 			<td> 			<p>230.389</p>  			<p>192.984</p>  			<p>37.405</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>202.271</p> 			</td> 			<td> 			<p>222.274</p> 			</td> 			<td> 			<p>220.635</p> 			</td> 			<td> 			<p>230.389</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>875.569</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 202.271<br>146.760<br>55.511 | 222.274<br>177.112<br>45.162 | 220.635<br>183.132<br>37.503 | 230.389<br>192.984<br>37.405 |
+| Valores Globais | 202.271 | 222.274 | 220.635 | 230.389 |
+|  | 875.569 |  |  |  |
 
 PROGRAMA: 2100 - Aprimoramento do Ministério Público
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>76.502</p>  			<p>72.848</p>  			<p>3.653</p> 			</td> 			<td> 			<p>90.830</p>  			<p>86.584</p>  			<p>4.246</p> 			</td> 			<td> 			<p>93.109</p>  			<p>87.998</p>  			<p>5.111</p> 			</td> 			<td> 			<p>96.466</p>  			<p>92.716</p>  			<p>3.750</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>76.502</p> 			</td> 			<td> 			<p>90.830</p> 			</td> 			<td> 			<p>93.109</p> 			</td> 			<td> 			<p>96.466</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>356.907</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 76.502<br>72.848<br>3.653 | 90.830<br>86.584<br>4.246 | 93.109<br>87.998<br>5.111 | 96.466<br>92.716<br>3.750 |
+| Valores Globais | 76.502 | 90.830 | 93.109 | 96.466 |
+|  | 356.907 |  |  |  |
 
 PROGRAMA: 2101 - Programa de Gestão e Manutenção da Presidência da República
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.740.903</p>  			<p>2.707.436</p>  			<p>33.467</p> 			</td> 			<td> 			<p>2.459.010</p>  			<p>2.375.101</p>  			<p>83.909</p> 			</td> 			<td> 			<p>2.623.676</p>  			<p>2.530.284</p>  			<p>93.392</p> 			</td> 			<td> 			<p>1.397.264</p>  			<p>1.342.400</p>  			<p>54.863</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.740.903</p> 			</td> 			<td> 			<p>2.459.010</p> 			</td> 			<td> 			<p>2.623.676</p> 			</td> 			<td> 			<p>1.397.264</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>9.220.852</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.740.903<br>2.707.436<br>33.467 | 2.459.010<br>2.375.101<br>83.909 | 2.623.676<br>2.530.284<br>93.392 | 1.397.264<br>1.342.400<br>54.863 |
+| Valores Globais | 2.740.903 | 2.459.010 | 2.623.676 | 1.397.264 |
+|  | 9.220.852 |  |  |  |
 
 PROGRAMA: 2105 - Programa de Gestão e Manutenção do Ministério da Agricultura, Pecuária e Abastecimento
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>5.983.684</p>  			<p>5.971.166</p>  			<p>12.517</p> 			</td> 			<td> 			<p>6.244.557</p>  			<p>6.230.899</p>  			<p>13.659</p> 			</td> 			<td> 			<p>6.577.051</p>  			<p>6.543.684</p>  			<p>33.367</p> 			</td> 			<td> 			<p>7.454.872</p>  			<p>7.423.065</p>  			<p>31.807</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>5.983.684</p> 			</td> 			<td> 			<p>6.244.557</p> 			</td> 			<td> 			<p>6.577.051</p> 			</td> 			<td> 			<p>7.454.872</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>26.260.164</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 5.983.684<br>5.971.166<br>12.517 | 6.244.557<br>6.230.899<br>13.659 | 6.577.051<br>6.543.684<br>33.367 | 7.454.872<br>7.423.065<br>31.807 |
+| Valores Globais | 5.983.684 | 6.244.557 | 6.577.051 | 7.454.872 |
+|  | 26.260.164 |  |  |  |
 
 PROGRAMA: 2106 - Programa de Gestão e Manutenção do Ministério da Ciência, Tecnologia, Inovações e Comunicações
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.377.410</p>  			<p>2.362.567</p>  			<p>14.844</p> 			</td> 			<td> 			<p>3.146.959</p>  			<p>3.081.915</p>  			<p>65.045</p> 			</td> 			<td> 			<p>3.205.369</p>  			<p>3.131.099</p>  			<p>74.271</p> 			</td> 			<td> 			<p>2.406.651</p>  			<p>2.348.322</p>  			<p>58.329</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.377.410</p> 			</td> 			<td> 			<p>3.146.959</p> 			</td> 			<td> 			<p>3.205.369</p> 			</td> 			<td> 			<p>2.406.651</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>11.136.389</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.377.410<br>2.362.567<br>14.844 | 3.146.959<br>3.081.915<br>65.045 | 3.205.369<br>3.131.099<br>74.271 | 2.406.651<br>2.348.322<br>58.329 |
+| Valores Globais | 2.377.410 | 3.146.959 | 3.205.369 | 2.406.651 |
+|  | 11.136.389 |  |  |  |
 
 PROGRAMA: 2108 - Programa de Gestão e Manutenção do Ministério da Defesa
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>51.003.032</p>  			<p>50.702.480</p>  			<p>300.553</p> 			</td> 			<td> 			<p>55.969.465</p>  			<p>55.513.121</p>  			<p>456.344</p> 			</td> 			<td> 			<p>60.445.040</p>  			<p>60.027.141</p>  			<p>417.899</p> 			</td> 			<td> 			<p>60.587.117</p>  			<p>60.216.309</p>  			<p>370.807</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>51.003.032</p> 			</td> 			<td> 			<p>55.969.465</p> 			</td> 			<td> 			<p>60.445.040</p> 			</td> 			<td> 			<p>60.587.117</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>228.004.654</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 51.003.032<br>50.702.480<br>300.553 | 55.969.465<br>55.513.121<br>456.344 | 60.445.040<br>60.027.141<br>417.899 | 60.587.117<br>60.216.309<br>370.807 |
+| Valores Globais | 51.003.032 | 55.969.465 | 60.445.040 | 60.587.117 |
+|  | 228.004.654 |  |  |  |
 
 PROGRAMA: 2109 - Programa de Gestão e Manutenção do Ministério da Educação
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>43.420.671</p>  			<p>43.304.655</p>  			<p>116.016</p> 			</td> 			<td> 			<p>49.150.499</p>  			<p>49.008.798</p>  			<p>141.701</p> 			</td> 			<td> 			<p>52.712.784</p>  			<p>52.591.393</p>  			<p>121.391</p> 			</td> 			<td> 			<p>57.748.975</p>  			<p>57.671.411</p>  			<p>77.564</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>43.420.671</p> 			</td> 			<td> 			<p>49.150.499</p> 			</td> 			<td> 			<p>52.712.784</p> 			</td> 			<td> 			<p>57.748.975</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>203.032.928</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 43.420.671<br>43.304.655<br>116.016 | 49.150.499<br>49.008.798<br>141.701 | 52.712.784<br>52.591.393<br>121.391 | 57.748.975<br>57.671.411<br>77.564 |
+| Valores Globais | 43.420.671 | 49.150.499 | 52.712.784 | 57.748.975 |
+|  | 203.032.928 |  |  |  |
 
 PROGRAMA: 2110 - Programa de Gestão e Manutenção do Ministério da Economia
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>13.461.559</p>  			<p>13.010.789</p>  			<p>450.770</p> 			</td> 			<td> 			<p>14.829.879</p>  			<p>14.252.876</p>  			<p>577.002</p> 			</td> 			<td> 			<p>16.271.189</p>  			<p>15.840.287</p>  			<p>430.902</p> 			</td> 			<td> 			<p>31.951.769</p>  			<p>31.518.404</p>  			<p>433.365</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>13.461.559</p> 			</td> 			<td> 			<p>14.829.879</p> 			</td> 			<td> 			<p>16.271.189</p> 			</td> 			<td> 			<p>31.951.769</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>76.514.396</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 13.461.559<br>13.010.789<br>450.770 | 14.829.879<br>14.252.876<br>577.002 | 16.271.189<br>15.840.287<br>430.902 | 31.951.769<br>31.518.404<br>433.365 |
+| Valores Globais | 13.461.559 | 14.829.879 | 16.271.189 | 31.951.769 |
+|  | 76.514.396 |  |  |  |
 
 PROGRAMA: 2111 - Programa de Gestão e Manutenção do Ministério do Desenvolvimento Regional
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>987.877</p>  			<p>965.720</p>  			<p>22.156</p> 			</td> 			<td> 			<p>1.163.212</p>  			<p>1.138.387</p>  			<p>24.824</p> 			</td> 			<td> 			<p>1.154.985</p>  			<p>1.138.580</p>  			<p>16.405</p> 			</td> 			<td> 			<p>2.711.623</p>  			<p>2.660.694</p>  			<p>50.929</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>987.877</p> 			</td> 			<td> 			<p>1.163.212</p> 			</td> 			<td> 			<p>1.154.985</p> 			</td> 			<td> 			<p>2.711.623</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>6.017.697</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 987.877<br>965.720<br>22.156 | 1.163.212<br>1.138.387<br>24.824 | 1.154.985<br>1.138.580<br>16.405 | 2.711.623<br>2.660.694<br>50.929 |
+| Valores Globais | 987.877 | 1.163.212 | 1.154.985 | 2.711.623 |
+|  | 6.017.697 |  |  |  |
 
 PROGRAMA: 2112 - Programa de Gestão e Manutenção do Ministério da Justiça e Segurança Pública
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>7.024.518</p>  			<p>6.938.083</p>  			<p>86.435</p> 			</td> 			<td> 			<p>8.180.783</p>  			<p>8.068.277</p>  			<p>112.506</p> 			</td> 			<td> 			<p>8.356.630</p>  			<p>8.232.640</p>  			<p>123.990</p> 			</td> 			<td> 			<p>8.173.239</p>  			<p>8.088.466</p>  			<p>84.773</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>7.024.518</p> 			</td> 			<td> 			<p>8.180.783</p> 			</td> 			<td> 			<p>8.356.630</p> 			</td> 			<td> 			<p>8.173.239</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>31.735.169</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 7.024.518<br>6.938.083<br>86.435 | 8.180.783<br>8.068.277<br>112.506 | 8.356.630<br>8.232.640<br>123.990 | 8.173.239<br>8.088.466<br>84.773 |
+| Valores Globais | 7.024.518 | 8.180.783 | 8.356.630 | 8.173.239 |
+|  | 31.735.169 |  |  |  |
 
 PROGRAMA: 2115 - Programa de Gestão e Manutenção do Ministério da Saúde
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>12.239.726</p>  			<p>12.187.027</p>  			<p>52.699</p> 			</td> 			<td> 			<p>12.592.135</p>  			<p>12.534.752</p>  			<p>57.383</p> 			</td> 			<td> 			<p>12.490.228</p>  			<p>12.430.278</p>  			<p>59.951</p> 			</td> 			<td> 			<p>12.320.196</p>  			<p>12.245.651</p>  			<p>74.545</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>12.239.726</p> 			</td> 			<td> 			<p>12.592.135</p> 			</td> 			<td> 			<p>12.490.228</p> 			</td> 			<td> 			<p>12.320.196</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>49.642.285</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 12.239.726<br>12.187.027<br>52.699 | 12.592.135<br>12.534.752<br>57.383 | 12.490.228<br>12.430.278<br>59.951 | 12.320.196<br>12.245.651<br>74.545 |
+| Valores Globais | 12.239.726 | 12.592.135 | 12.490.228 | 12.320.196 |
+|  | 49.642.285 |  |  |  |
 
 PROGRAMA: 2118 - Programa de Gestão e Manutenção do Ministério das Relações Exteriores
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.102.863</p>  			<p>2.083.386</p>  			<p>19.478</p> 			</td> 			<td> 			<p>2.005.632</p>  			<p>1.982.732</p>  			<p>22.900</p> 			</td> 			<td> 			<p>2.286.654</p>  			<p>2.265.039</p>  			<p>21.614</p> 			</td> 			<td> 			<p>2.265.036</p>  			<p>2.232.429</p>  			<p>32.608</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.102.863</p> 			</td> 			<td> 			<p>2.005.632</p> 			</td> 			<td> 			<p>2.286.654</p> 			</td> 			<td> 			<p>2.265.036</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>8.660.185</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.102.863<br>2.083.386<br>19.478 | 2.005.632<br>1.982.732<br>22.900 | 2.286.654<br>2.265.039<br>21.614 | 2.265.036<br>2.232.429<br>32.608 |
+| Valores Globais | 2.102.863 | 2.005.632 | 2.286.654 | 2.265.036 |
+|  | 8.660.185 |  |  |  |
 
 PROGRAMA: 2119 - Programa de Gestão e Manutenção do Ministério de Minas e Energia
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.545.502</p>  			<p>1.497.836</p>  			<p>47.666</p> 			</td> 			<td> 			<p>1.614.910</p>  			<p>1.575.115</p>  			<p>39.795</p> 			</td> 			<td> 			<p>1.678.100</p>  			<p>1.626.753</p>  			<p>51.347</p> 			</td> 			<td> 			<p>2.631.526</p>  			<p>2.573.692</p>  			<p>57.834</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamento de Investimentos das Empresas Estatais</p> 			</td> 			<td> 			<p>77.265</p> 			</td> 			<td> 			<p>44.174</p> 			</td> 			<td> 			<p>68.921</p> 			</td> 			<td> 			<p>107.581</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.622.767</p> 			</td> 			<td> 			<p>1.659.083</p> 			</td> 			<td> 			<p>1.747.021</p> 			</td> 			<td> 			<p>2.739.107</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>7.767.979</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.545.502<br>1.497.836<br>47.666 | 1.614.910<br>1.575.115<br>39.795 | 1.678.100<br>1.626.753<br>51.347 | 2.631.526<br>2.573.692<br>57.834 |
+| Orçamento de Investimentos das Empresas Estatais | 77.265 | 44.174 | 68.921 | 107.581 |
+| Valores Globais | 1.622.767 | 1.659.083 | 1.747.021 | 2.739.107 |
+|  | 7.767.979 |  |  |  |
 
 PROGRAMA: 2122 - Programa de Gestão e Manutenção do Ministério da Cidadania
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>208.299</p>  			<p>203.283</p>  			<p>5.016</p> 			</td> 			<td> 			<p>6.715.553</p>  			<p>6.705.713</p>  			<p>9.840</p> 			</td> 			<td> 			<p>6.712.905</p>  			<p>6.704.660</p>  			<p>8.246</p> 			</td> 			<td> 			<p>1.312.964</p>  			<p>1.285.442</p>  			<p>27.522</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>208.299</p> 			</td> 			<td> 			<p>6.715.553</p> 			</td> 			<td> 			<p>6.712.905</p> 			</td> 			<td> 			<p>1.312.964</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>14.949.722</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 208.299<br>203.283<br>5.016 | 6.715.553<br>6.705.713<br>9.840 | 6.712.905<br>6.704.660<br>8.246 | 1.312.964<br>1.285.442<br>27.522 |
+| Valores Globais | 208.299 | 6.715.553 | 6.712.905 | 1.312.964 |
+|  | 14.949.722 |  |  |  |
 
 PROGRAMA: 2124 - Programa de Gestão e Manutenção do Ministério do Meio Ambiente
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>1.555.155</p>  			<p>1.537.145</p>  			<p>18.009</p> 			</td> 			<td> 			<p>1.623.400</p>  			<p>1.592.074</p>  			<p>31.326</p> 			</td> 			<td> 			<p>1.631.155</p>  			<p>1.582.172</p>  			<p>48.983</p> 			</td> 			<td> 			<p>1.460.852</p>  			<p>1.423.103</p>  			<p>37.750</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>1.555.155</p> 			</td> 			<td> 			<p>1.623.400</p> 			</td> 			<td> 			<p>1.631.155</p> 			</td> 			<td> 			<p>1.460.852</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>6.270.561</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 1.555.155<br>1.537.145<br>18.009 | 1.623.400<br>1.592.074<br>31.326 | 1.631.155<br>1.582.172<br>48.983 | 1.460.852<br>1.423.103<br>37.750 |
+| Valores Globais | 1.555.155 | 1.623.400 | 1.631.155 | 1.460.852 |
+|  | 6.270.561 |  |  |  |
 
 PROGRAMA: 2126 - Programa de Gestão e Manutenção do Ministério da Infraestrutura
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.457.674</p>  			<p>1.992.003</p>  			<p>465.671</p> 			</td> 			<td> 			<p>3.548.956</p>  			<p>3.164.987</p>  			<p>383.969</p> 			</td> 			<td> 			<p>3.274.597</p>  			<p>2.920.321</p>  			<p>354.275</p> 			</td> 			<td> 			<p>3.035.116</p>  			<p>2.810.375</p>  			<p>224.741</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.457.674</p> 			</td> 			<td> 			<p>3.548.956</p> 			</td> 			<td> 			<p>3.274.597</p> 			</td> 			<td> 			<p>3.035.116</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>12.316.343</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.457.674<br>1.992.003<br>465.671 | 3.548.956<br>3.164.987<br>383.969 | 3.274.597<br>2.920.321<br>354.275 | 3.035.116<br>2.810.375<br>224.741 |
+| Valores Globais | 2.457.674 | 3.548.956 | 3.274.597 | 3.035.116 |
+|  | 12.316.343 |  |  |  |
 
 PROGRAMA: 2128 - Programa de Gestão e Manutenção do Ministério do Turismo
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>115.292</p>  			<p>114.159</p>  			<p>1.133</p> 			</td> 			<td> 			<p>124.341</p>  			<p>119.113</p>  			<p>5.228</p> 			</td> 			<td> 			<p>125.752</p>  			<p>124.157</p>  			<p>1.596</p> 			</td> 			<td> 			<p>132.884</p>  			<p>124.855</p>  			<p>8.029</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>115.292</p> 			</td> 			<td> 			<p>124.341</p> 			</td> 			<td> 			<p>125.752</p> 			</td> 			<td> 			<p>132.884</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>498.269</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 115.292<br>114.159<br>1.133 | 124.341<br>119.113<br>5.228 | 125.752<br>124.157<br>1.596 | 132.884<br>124.855<br>8.029 |
+| Valores Globais | 115.292 | 124.341 | 125.752 | 132.884 |
+|  | 498.269 |  |  |  |
 
 PROGRAMA: 2129 - Prestação de Assistência Jurídica Gratuita pela Defensoria Pública da União
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>498.019</p>  			<p>482.444</p>  			<p>15.575</p> 			</td> 			<td> 			<p>591.878</p>  			<p>577.166</p>  			<p>14.712</p> 			</td> 			<td> 			<p>583.030</p>  			<p>569.457</p>  			<p>13.574</p> 			</td> 			<td> 			<p>568.899</p>  			<p>559.479</p>  			<p>9.420</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>498.019</p> 			</td> 			<td> 			<p>591.878</p> 			</td> 			<td> 			<p>583.030</p> 			</td> 			<td> 			<p>568.899</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.241.826</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 498.019<br>482.444<br>15.575 | 591.878<br>577.166<br>14.712 | 583.030<br>569.457<br>13.574 | 568.899<br>559.479<br>9.420 |
+| Valores Globais | 498.019 | 591.878 | 583.030 | 568.899 |
+|  | 2.241.826 |  |  |  |
 
 PROGRAMA: 2130 - Programa de Gestão e Manutenção da Advocacia-Geral da União
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p>2.517.383</p>  			<p>2.512.764</p>  			<p>4.619</p> 			</td> 			<td> 			<p>3.021.191</p>  			<p>3.013.770</p>  			<p>7.422</p> 			</td> 			<td> 			<p>3.256.460</p>  			<p>3.240.544</p>  			<p>15.916</p> 			</td> 			<td> 			<p>3.133.096</p>  			<p>3.124.996</p>  			<p>8.100</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p>2.517.383</p> 			</td> 			<td> 			<p>3.021.191</p> 			</td> 			<td> 			<p>3.256.460</p> 			</td> 			<td> 			<p>3.133.096</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>11.928.130</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital | 2.517.383<br>2.512.764<br>4.619 | 3.021.191<br>3.013.770<br>7.422 | 3.256.460<br>3.240.544<br>15.916 | 3.133.096<br>3.124.996<br>8.100 |
+| Valores Globais | 2.517.383 | 3.021.191 | 3.256.460 | 3.133.096 |
+|  | 11.928.130 |  |  |  |
 
 PROGRAMA: 2133 - Programa de Gestão e Manutenção da Controladoria-Geral da União
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>764.863</p>  			<p>760.463</p>  			<p>4.400</p> 			</td> 			<td> 			<p>787.704</p>  			<p>783.004</p>  			<p>4.700</p> 			</td> 			<td> 			<p>777.230</p>  			<p>768.290</p>  			<p>8.940</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>764.863</p> 			</td> 			<td> 			<p>787.704</p> 			</td> 			<td> 			<p>777.230</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>2.329.797</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital |  | 764.863<br>760.463<br>4.400 | 787.704<br>783.004<br>4.700 | 777.230<br>768.290<br>8.940 |
+| Valores Globais |  | 764.863 | 787.704 | 777.230 |
+|  | 2.329.797 |  |  |  |
 
 PROGRAMA: 2134 - Programa de Gestão e Manutenção do Ministério da Mulher, da Família e dos Direitos Humanos
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Esfera</p> 			</td> 			<td> 			<p>Valor 2016 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2017 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2018 (mil R$)</p> 			</td> 			<td> 			<p>Valor 2019 (mil R$)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Orçamentos Fiscal e da Seguridade Social</p>  			<p>Despesas Correntes</p>  			<p>Despesas de Capital</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>106.978</p>  			<p>96.987</p>  			<p>9.991</p> 			</td> 			<td> 			<p>502.709</p>  			<p>488.999</p>  			<p>13.710</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p>  			<p>Valores Globais</p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 			<td> 			<p>106.978</p> 			</td> 			<td> 			<p>502.709</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>609.687</p> 			</td> 		</tr> 	</tbody> </table>
+| Esfera | Valor 2016 (mil R$) | Valor 2017 (mil R$) | Valor 2018 (mil R$) | Valor 2019 (mil R$) |
+| --- | --- | --- | --- | --- |
+| Orçamentos Fiscal e da Seguridade Social<br>Despesas Correntes<br>Despesas de Capital |  |  | 106.978<br>96.987<br>9.991 | 502.709<br>488.999<br>13.710 |
+| Valores Globais |  |  | 106.978 | 502.709 |
+|  | 609.687 |  |  |  |

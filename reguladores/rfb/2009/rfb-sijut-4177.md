@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4177/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4177/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4177"
-sha256_texto: "24fcb5b8d3c84187e6bbb477a353e93a8f67272b748c828a735e49e8155c1cae"
+sha256_texto: "a284dd13892f4d6bd18071a61dec8da317a82d9809ceb98a4b34b1e42079bbc9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cosit nº 25, de 18 de agosto de 2009
@@ -31,6 +31,12 @@ Julho/2009
 
 Código Moeda Cotação Compra R$ Cotação Venda R$ 220 Dólar dos Estados Unidos 1,87180 1,87260 978 Euro 2,67010 2,67145 425 Franco Suíço 1,75311 1,75436 470 Iene Japonês 0,019771 0,019783 540 Libra Esterlina 3,12767 3,12977
 
-<table>   <tr>    <td>    <p>Código</p>    </td>    <td>    <p>Moeda</p>    </td>    <td>    <p>Cotação Compra R$</p>    </td>    <td>    <p>Cotação Venda R$</p>    </td>   </tr>   <tr>    <td>    <p>220</p>    </td>    <td>    <p>Dólar dos Estados Unidos</p>    </td>    <td>    <p>1,87180</p>    </td>    <td>    <p>1,87260</p>    </td>   </tr>   <tr>    <td>    <p>978</p>    </td>    <td>    <p>Euro</p>    </td>    <td>    <p>2,67010</p>    </td>    <td>    <p>2,67145</p>    </td>   </tr>   <tr>    <td>    <p>425</p>    </td>    <td>    <p>Franco Suíço</p>    </td>    <td>    <p>1,75311</p>    </td>    <td>    <p>1,75436</p>    </td>   </tr>   <tr>    <td>    <p>470</p>    </td>    <td>    <p>Iene Japonês</p>    </td>    <td>    <p>0,019771</p>    </td>    <td>    <p>0,019783</p>    </td>   </tr>   <tr>    <td>    <p>540</p>    </td>    <td>    <p>Libra Esterlina</p>    </td>    <td>    <p>3,12767</p>    </td>    <td>    <p>3,12977</p>    </td>   </tr>  </table>
+| Código | Moeda | Cotação Compra R$ | Cotação Venda R$ |
+| --- | --- | --- | --- |
+| 220 | Dólar dos Estados Unidos | 1,87180 | 1,87260 |
+| 978 | Euro | 2,67010 | 2,67145 |
+| 425 | Franco Suíço | 1,75311 | 1,75436 |
+| 470 | Iene Japonês | 0,019771 | 0,019783 |
+| 540 | Libra Esterlina | 3,12767 | 3,12977 |
 
 CLÁUDIA LÚCIA PIMENTEL MARTINS DA SILVA

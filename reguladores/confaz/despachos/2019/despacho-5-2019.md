@@ -27,10 +27,14 @@ I - Não constatado “não conformidade”:
 
 a) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>SHX Informática Ltda</p> <p>Rua Alameda Rogério Pinto Ferraz,640, Jardim Primavera Araraquara/SP</p> <p>CEP: 14.802-406</p> </td> <td> <p>71.827.349/0001-40</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0792018</p> <p>Nome: GIX</p> <p>Versão: 2.276</p> <p>Código MD5: C243D62B24A7308F1F43A60D2A0CF09A</p> <p>*PDV.JAR</p> <p>Data do término da análise: 21/12/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SHX Informática Ltda<br>Rua Alameda Rogério Pinto Ferraz,640, Jardim Primavera Araraquara/SP<br>CEP: 14.802-406 | 71.827.349/0001-40 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0792018<br>Nome: GIX<br>Versão: 2.276<br>Código MD5: C243D62B24A7308F1F43A60D2A0CF09A<br>\*PDV.JAR<br>Data do término da análise: 21/12/2018 |
 
 b) Fundação Visconde de Cairu - FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Metasis Informatica e Sistemas Ltda</p> <p>Rua Fiorindo Pires,15, Alvorada  Videira/SC</p> <p>CEP:89.560-000</p> </td> <td> <p>11.553.296/0001-94</p> <p></p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0132018</p> <p>Nome: METASIS</p> <p>Versão: 6.0</p> <p>Código MD5: ff9544391a9b18a36b934c732a73d30e Caixa</p> <p>Data do término da análise: 21/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Metasis Informatica e Sistemas Ltda<br>Rua Fiorindo Pires,15, Alvorada Videira/SC<br>CEP:89.560-000 | 11.553.296/0001-94 | Laudo de Análise Funcional PAF-ECF registrado sob o número: FVC0132018<br>Nome: METASIS<br>Versão: 6.0<br>Código MD5: ff9544391a9b18a36b934c732a73d30e Caixa<br>Data do término da análise: 21/08/2018 |
 
 BRUNO PESSANHA NEGRIS

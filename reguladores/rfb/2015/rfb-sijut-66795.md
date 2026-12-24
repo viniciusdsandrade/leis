@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66795/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66795/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66795"
-sha256_texto: "4e339f1659ecd6a2df08d6ae426400c00c3202a7184ce1eff09b3081fc9bd15a"
+sha256_texto: "e48be1943b74aa5b9c1b5853fde70fc97ac816809eecd56db7e6bd9c73c63bd9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 18, de 4 de agosto de 2015
@@ -27,7 +27,13 @@ Art.1º.- O estabelecimento da empresa AGUARDENTE GUARACIABA LTDA, CNPJ 16.871.6
 
 Art. 2º.- O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>RECIPIENTES(  			em ml)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>A  			BRASILEIRA</p>  		</td>  		<td>  			<p>700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUARACIABA  			(Tonéis de Jequitibá)</p>  		</td>  		<td>  			<p>350,  			600 e 970</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUARACIABA  			DRINK (Armazenada em Tonéis de Jequitibá)</p>  		</td>  		<td>  			<p>700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GUARACIABA  			PREMIUM (Umburana)</p>  		</td>  		<td>  			<p>700</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MISS  			WHITE (Jequitibá)</p>  		</td>  		<td>  			<p>700</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | RECIPIENTES( em ml) |
+| --- | --- |
+| A BRASILEIRA | 700 |
+| GUARACIABA (Tonéis de Jequitibá) | 350, 600 e 970 |
+| GUARACIABA DRINK (Armazenada em Tonéis de Jequitibá) | 700 |
+| GUARACIABA PREMIUM (Umburana) | 700 |
+| MISS WHITE (Jequitibá) | 700 |
 
 **Art. 3º** – A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial.
 

@@ -25,7 +25,9 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 43ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>UNIVERSAL IMPORTAÇÃO EXPORTAÇÃO E COMÉRCIO LIMITADA</p></td>      <td rowspan="1" colspan="1"><p>33.739.848/0001-96</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | UNIVERSAL IMPORTAÇÃO EXPORTAÇÃO E COMÉRCIO LIMITADA | 33.739.848/0001-96 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

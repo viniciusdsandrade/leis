@@ -39,7 +39,15 @@ RIM: 24.08
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 2 01 20 DF 05</p></td></tr><tr><td><p>I - denominação: Soc. Beneficente de Senhoras Hospital Sírio Libanês/Unidade Brasília IV</p></td></tr><tr><td><p>II - CNPJ: 61.590.410/0012-87</p></td></tr><tr><td><p>III - CNES: 9748202</p></td></tr><tr><td><p>IV - endereço: Quadra SGAS 613, S/N, Bairro: Asa Sul, Brasília/DF, CEP: 70.200-730.</p></td></tr></table>
+Nº do SNT: 2 01 20 DF 05
+
+I - denominação: Soc. Beneficente de Senhoras Hospital Sírio Libanês/Unidade Brasília IV
+
+II - CNPJ: 61.590.410/0012-87
+
+III - CNES: 9748202
+
+IV - endereço: Quadra SGAS 613, S/N, Bairro: Asa Sul, Brasília/DF, CEP: 70.200-730.
 
 **Art. 2°** Fica concedida autorização para realizar retirada e transplante de rim à equipe de saúde a seguir identificada:
 
@@ -47,7 +55,19 @@ RIM: 24.08
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Nº do SNT: 1 01 20 DF 05</p></td></tr><tr><td><p>I - responsável técnico: Flávio Henrique Frederico Guimarães, urologista, CRM 8114;</p></td></tr><tr><td><p>II - membro: Germano Adelino Gallo, urologista, CRM 17287;</p></td></tr><tr><td><p>III - membro: Pedro Paulo de Carvalho, urologista, CRM 16378;</p></td></tr><tr><td><p>IV - membro: Pedro Rincon Cintra da Cruz, urologista, CRM 15035;</p></td></tr><tr><td><p>V - membro: Carlos Hirokatsu Watanabe Silva, urologista, CRM 15726;</p></td></tr><tr><td><p>VI - membro: André Luiz Guimarães Câmara, cirurgião vascular, CRM 13355;</p></td></tr></table>
+Nº do SNT: 1 01 20 DF 05
+
+I - responsável técnico: Flávio Henrique Frederico Guimarães, urologista, CRM 8114;
+
+II - membro: Germano Adelino Gallo, urologista, CRM 17287;
+
+III - membro: Pedro Paulo de Carvalho, urologista, CRM 16378;
+
+IV - membro: Pedro Rincon Cintra da Cruz, urologista, CRM 15035;
+
+V - membro: Carlos Hirokatsu Watanabe Silva, urologista, CRM 15726;
+
+VI - membro: André Luiz Guimarães Câmara, cirurgião vascular, CRM 13355;
 
 **Art. 3º** As autorizações concedidas por meio desta Portaria - para equipe especializada e estabelecimento de saúde - terão validade de quatro anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

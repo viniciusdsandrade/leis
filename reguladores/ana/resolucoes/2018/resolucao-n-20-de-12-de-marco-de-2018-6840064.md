@@ -25,7 +25,13 @@ A DIRETORA-PRESIDENTE DA AGÊNCIA NACIONAL DE ÁGUAS-ANA, no uso da atribuição
 
 Preços Unitários de Cobrança pelo Uso de Recursos Hídricos de Domínio da União, Exercício de 2018
 
-<table><tr></tr><tr><td><p>Tipo de uso</p></td><td><p>Unidade</p></td><td><p>Bacias Hidrográficas</p></td></tr><tr><td></td><td></td><td><p>Rio Paraíba do Sul</p></td><td><p>dos Rios PCJ</p></td><td><p>Rio São Francisco</p></td><td><p>Rio Doce</p></td><td><p>Rio Paranaíba (1)</p></td><td><p>Rio Verde Grande (2)</p></td></tr><tr><td><p>Captação de água bruta</p></td><td><p>R$/m3</p></td><td><p>0,0112</p></td><td><p>0,0130</p></td><td><p>0,0103</p></td><td><p>0,0308</p></td><td><p>0,0152</p></td><td><p>0,0101</p></td></tr><tr><td><p>Consumo de água bruta</p></td><td><p>R$/m3</p></td><td><p>0,0224</p></td><td><p>0,0262</p></td><td><p>0,0205</p></td><td><p>-</p></td><td><p>-</p></td><td><p>0,0202</p></td></tr><tr><td><p>Lançamento de efluentes</p></td><td><p>R$/kg de DBO</p></td><td><p>0,0784</p></td><td><p>0,1308</p></td><td><p>0,0719</p></td><td><p>0,1643</p></td><td><p>0,0709</p></td><td><p>0,0708</p></td></tr><tr><td><p>Transposição de bacia</p></td><td><p>R$/m3</p></td><td><p>-</p></td><td><p>0,0196</p></td><td><p>-</p></td><td><p>0,0411</p></td><td><p>-</p></td><td><p>-</p></td></tr></table>
+| Tipo de uso | Unidade | Bacias Hidrográficas |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | Rio Paraíba do Sul | dos Rios PCJ | Rio São Francisco | Rio Doce | Rio Paranaíba (1) | Rio Verde Grande (2) |
+| Captação de água bruta | R$/m3 | 0,0112 | 0,0130 | 0,0103 | 0,0308 | 0,0152 | 0,0101 |
+| Consumo de água bruta | R$/m3 | 0,0224 | 0,0262 | 0,0205 | - | - | 0,0202 |
+| Lançamento de efluentes | R$/kg de DBO | 0,0784 | 0,1308 | 0,0719 | 0,1643 | 0,0709 | 0,0708 |
+| Transposição de bacia | R$/m3 | - | 0,0196 | - | 0,0411 | - | - |
 
 (1) Dado o início da cobrança na bacia hidrográfica do rio Paranaíba ter ocorrido em mar/17, considerou-se a variação do IPCA/IBGE de mar/17 a out/17 (1,24%).
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27618/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27618/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27618"
-sha256_texto: "cf04fb9ccab33270128f2948886e63ba2998a517b61c51cce6c1d35772a3b268"
+sha256_texto: "c19dc0578e7655e329edfaa3e4915bdb2570289eca8f8af720fbf195c93a7cd4"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 415, de 16 de dezembro de 2005
@@ -27,7 +27,9 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso de suas atribuições, resolve:
 
 UF Onde se lê Leia-se RJ Alfândega do Porto de Sepetiba Alfândega do Porto de Itaguaí
 
-<table>   <tbody><tr>     <td>    <p> UF</p>      </td>    <td>    <p>Onde se    lê</p>      </td>    <td>     <p>Leia-se</p>      </td>    </tr>   <tr>    <td>    <p>RJ</p>      </td>    <td>     <p>Alfândega    do Porto de Sepetiba</p>      </td>    <td>    <p>Alfândega    do Porto de Itaguaí</p>           </td>    </tr>   </tbody></table>
+| UF | Onde se lê | Leia-se |
+| --- | --- | --- |
+| RJ | Alfândega do Porto de Sepetiba | Alfândega do Porto de Itaguaí |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

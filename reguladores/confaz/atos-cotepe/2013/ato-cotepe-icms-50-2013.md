@@ -33,6 +33,96 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td></td> <td> <p>NOME</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>01</p> </td> <td> <p>MATCH SERVICES AG</p> </td> <td> <p>10.672.347/0001-34</p> </td> </tr><tr><td> <p>02</p> </td> <td> <p>MATCH HOSPITALITY AG</p> </td> <td> <p>14.624.463/0001-39</p> </td> </tr><tr><td> <p>03</p> </td> <td> <p>SA GL EVENTS SERVICES</p> </td> <td> <p>Identificação Fiscal 378932354</p> </td> </tr><tr><td> <p>04</p> </td> <td> <p>FEDERAZIONE ITALIANA GIUOCO CALCIO - F.I.G.C</p> </td> <td> <p>18.211.781/0001-29</p> </td> </tr><tr><td> <p>05</p> </td> <td> <p>SA GL EVENTS SERVICES</p> </td> <td> <p>18.199.510/0001-03</p> </td> </tr><tr><td> <p>06</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0150-62</p> </td> </tr><tr><td> <p>07</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0153-05</p> </td> </tr><tr><td> <p>08</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0144-14</p> </td> </tr><tr><td> <p>09</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0163-87</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0142-52</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>14 BRASIL TELECOM S.A.</p> </td> <td> <p>05.423.963/0148-48</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>HBS 2014 LTD. - LEI nº 12.350/2010</p> </td> <td> <p>18.200.310/0001-1</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>INFRONT HOSPITALITY MANAGEMENT AG - LEI Nº 12.350/2010</p> </td> <td> <p>15.711.299/0001-60</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>ASOCIACION URUGUAYA DE FUTBOL - LEI Nº 12.350/2010</p> </td> <td> <p>18.440.355/0001-67</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 15, pelo Ato COTEPE/ICMS 03/14, efeitos a partir de 06.03.14.</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Media Produccion</p> </td> <td> <p>18.984.574/0001-07</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 16, pelo Ato COTEPE/ICMS 03/14, efeitos a partir de 06.03.14.</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>FIFA TICKETING AG</p> </td> <td> <p>15.577.714/0001-34</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 17, pelo Ato COTEPE/ICMS 16/14, efeitos a partir de 11.04.14.</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>JAPAN FOOTBALL ASSOCIATION</p> </td> <td> <p>19.940.382/0001-61</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 18, pelo Ato COTEPE/ICMS 16/14, efeitos a partir de 11.04.14.</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>DEUTSCHER FUBBALL-BUND E.V.</p> </td> <td> <p>19.924.538/0001-10</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 19, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>FOOTBALL FEDERATION AUSTRALIA LIMITED</p> </td> <td> <p>19.887.789/0001-72</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 20, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>UNITED STATES SOCCER FEDERATION INC.</p> </td> <td> <p>19.933.590/0001-33</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 21, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>REAL FEDERACION ESPAÑOLA DE FÚTBOL</p> </td> <td> <p>19.914.543/0001-42</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 22, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>KOREA FOOTBALL ASSOCIATION</p> </td> <td> <p>19.967.654/0001-17</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 23, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>UNIVISION COMMUNICATIONS INC.</p> </td> <td> <p>19.943.198/0001-75</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 24, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>SWISS FOOTBALL ASSOCIATION</p> </td> <td> <p>19.959.837/0001-90</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 25, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>ROYAL NETHERLANDS FOOTBALL ASSOCIATION</p> </td> <td> <p>19.990.547/0001-00</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 26, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>FEDERAÇÃO PORTUGUESA DE FUTEBOL</p> </td> <td> <p>19.967.903/0001-74</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 27, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>INFRONT HOSPITALITY MANAGEMENT AG</p> </td> <td> <p>15.711.299/0001-60</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 28, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>AGGREKO INTERNATIONAL PROJECTS LIMITED</p> </td> <td> <p>19.969.281/0001-13</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 29, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>ESPN PRODUCTIONS INC.</p> </td> <td> <p>19.997.802/0001-84</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 30, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>DUFRY SOUTH AMERICA INVESTMENTS S.A.</p> </td> <td> <p>19.978.027/0001-81</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 31, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>FEDERACIÓN COSTARRICENSE DE FÚTBOL</p> </td> <td> <p>19.968.147/0001-06</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 32, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>THE FOOTBAL ASSOCIATION LIMITED</p> </td> <td> <p>20.010.983/0001-54</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 33, pelo Ato COTEPE/ICMS 21/14, efeitos a partir de 25/05/14</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>HBS 2014 AG</p> </td> <td> <p>13.496.148/0001-00</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 34, pelo Ato COTEPE/ICMS 23/14, efeitos a partir de 04/06/14</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>CONTINENTAL REIFEN DEUTSCHLAND GMBH</p> </td> <td> <p>19.941.040/0001-66</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 35, pelo Ato COTEPE/ICMS 23/14, efeitos a partir de 04/06/14</p> </td> </tr><tr><td> <p>35</p> </td> <td> <p>HELLENIC FOOTBALL FEDERATION</p> </td> <td> <p>20.009.779/0001-13</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 36, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</p> </td> </tr><tr><td> <p>36</p> </td> <td> <p>TAITTINGER CCVC</p> </td> <td> <p>19.978.357/0001-77</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 37, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</p> </td> </tr><tr><td> <p>37</p> </td> <td> <p>FIFA TRAVEL GMBH</p> </td> <td> <p>18.039.858/0001-25</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 38, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</p> </td> </tr><tr><td> <p>38</p> </td> <td> <p>ALL RUSSIAN PUBLIC ORGANIZATION – FOOTBALL UNION OF RUSSIA</p> </td> <td> <p>20.069.071/0001-58</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 39, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</p> </td> </tr><tr><td> <p>39</p> </td> <td> <p>PODIUM GLOBAL SPORTS LOGISTICS S.A.</p> </td> <td> <p>14.853.880/0001-53</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 40, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</p> </td> </tr><tr><td> <p>40</p> </td> <td> <p>FEDERACION MEXICANA DE FUTBOL ASOCIACION, A.C.</p> </td> <td> <p>20.256.888/0001-35</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 41, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</p> </td> </tr><tr><td> <p>41</p> </td> <td> <p>UNION ROYALE BELGE DES SOCIÉTÉS DE FOOTBALL</p> </td> <td> <p>20.078.715/0001-74</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 42, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</p> </td> </tr><tr><td> <p>42</p> </td> <td> <p>FOOTBALL FEDERATION OF BOSNIA AND HERZEGOVINA</p> </td> <td> <p>19.958.455/0001-42</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 43, pelo Ato COTEPE/ICMS 27/14, efeitos a partir de 25/06/14</p> </td> </tr><tr><td> <p>43</p> </td> <td> <p>FEDERATION CAMEROUNAISE DE FOOTBALL (FECAFOTT)</p> </td> <td> <p>20.352.592/0001-18</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 44, pelo Ato COTEPE/ICMS 27/14, efeitos a partir de 25/06/14</p> </td> </tr><tr><td> <p>44</p> </td> <td> <p>C.S.M PROJETOS ORGANIZAÇÃO DE EVENTOS SPE LTDA</p> </td> <td> <p>18.546.933/0001-44</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 45, pelo Ato COTEPE/ICMS 27/14, efeitos a partir de 25/06/14</p> </td> </tr><tr><td> <p>45</p> </td> <td> <p>FEDERACION NACIONAL AUTONOMA DE FUTBOL DE HONDURAS - FENAFUTH</p> </td> <td> <p>20.350.287/0001-97</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 46, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</p> </td> </tr><tr><td> <p>46</p> </td> <td> <p>ESPN PRODUCTIONS INC.</p> </td> <td> <p>19.977.802/0001-84</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 47, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</p> </td> </tr><tr><td> <p>47</p> </td> <td> <p>FEDERATION FRANCAISE DE FOOTBALL</p> </td> <td> <p>20.421.956/0001-74</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 48, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</p> </td> </tr><tr><td> <p>48</p> </td> <td> <p>CROATIAN FOOTBALL FEDERATION</p> </td> <td> <p>20.048.612/0001-61</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 49, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</p> </td> </tr><tr><td> <p>49</p> </td> <td> <p>ZDF ZWEITES DEUTSCHES FERNSEHEN</p> </td> <td> <p>20.409.259/0001-06</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 50, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</p> </td> </tr><tr><td> <p>50</p> </td> <td> <p>INFRONT HOSPITALITY MANAGEMENT AG</p> </td> <td> <p>17.938.843/0001-36</p> </td> </tr><tr><td colspan="3"> <p>Acrescido o item 51, pelo Ato COTEPE/ICMS 42/14, efeitos a partir de 05.08.14</p> </td> </tr><tr><td> <p>51</p> </td> <td> <p>WAIVER LOGÍSTICA BRASIL LTDA</p> </td> <td> <p>08.726.359/0001-52</p> </td> </tr></tbody></table>
+<table>
+<tr><td></td><td>NOME</td><td>CNPJ</td></tr>
+<tr><td>01</td><td>MATCH SERVICES AG</td><td>10.672.347/0001-34</td></tr>
+<tr><td>02</td><td>MATCH HOSPITALITY AG</td><td>14.624.463/0001-39</td></tr>
+<tr><td>03</td><td>SA GL EVENTS SERVICES</td><td>Identificação Fiscal 378932354</td></tr>
+<tr><td>04</td><td>FEDERAZIONE ITALIANA GIUOCO CALCIO - F.I.G.C</td><td>18.211.781/0001-29</td></tr>
+<tr><td>05</td><td>SA GL EVENTS SERVICES</td><td>18.199.510/0001-03</td></tr>
+<tr><td>06</td><td>14 BRASIL TELECOM S.A.</td><td>05.423.963/0150-62</td></tr>
+<tr><td>07</td><td>14 BRASIL TELECOM S.A.</td><td>05.423.963/0153-05</td></tr>
+<tr><td>08</td><td>14 BRASIL TELECOM S.A.</td><td>05.423.963/0144-14</td></tr>
+<tr><td>09</td><td>14 BRASIL TELECOM S.A.</td><td>05.423.963/0163-87</td></tr>
+<tr><td>10</td><td>14 BRASIL TELECOM S.A.</td><td>05.423.963/0142-52</td></tr>
+<tr><td>11</td><td>14 BRASIL TELECOM S.A.</td><td>05.423.963/0148-48</td></tr>
+<tr><td>12</td><td>HBS 2014 LTD. - LEI nº 12.350/2010</td><td>18.200.310/0001-1</td></tr>
+<tr><td>13</td><td>INFRONT HOSPITALITY MANAGEMENT AG - LEI Nº 12.350/2010</td><td>15.711.299/0001-60</td></tr>
+<tr><td>14</td><td>ASOCIACION URUGUAYA DE FUTBOL - LEI Nº 12.350/2010</td><td>18.440.355/0001-67</td></tr>
+<tr><td colspan="3">Acrescido o item 15, pelo Ato COTEPE/ICMS 03/14, efeitos a partir de 06.03.14.</td></tr>
+<tr><td>15</td><td>Media Produccion</td><td>18.984.574/0001-07</td></tr>
+<tr><td colspan="3">Acrescido o item 16, pelo Ato COTEPE/ICMS 03/14, efeitos a partir de 06.03.14.</td></tr>
+<tr><td>16</td><td>FIFA TICKETING AG</td><td>15.577.714/0001-34</td></tr>
+<tr><td colspan="3">Acrescido o item 17, pelo Ato COTEPE/ICMS 16/14, efeitos a partir de 11.04.14.</td></tr>
+<tr><td>17</td><td>JAPAN FOOTBALL ASSOCIATION</td><td>19.940.382/0001-61</td></tr>
+<tr><td colspan="3">Acrescido o item 18, pelo Ato COTEPE/ICMS 16/14, efeitos a partir de 11.04.14.</td></tr>
+<tr><td>18</td><td>DEUTSCHER FUBBALL-BUND E.V.</td><td>19.924.538/0001-10</td></tr>
+<tr><td colspan="3">Acrescido o item 19, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>19</td><td>FOOTBALL FEDERATION AUSTRALIA LIMITED</td><td>19.887.789/0001-72</td></tr>
+<tr><td colspan="3">Acrescido o item 20, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>20</td><td>UNITED STATES SOCCER FEDERATION INC.</td><td>19.933.590/0001-33</td></tr>
+<tr><td colspan="3">Acrescido o item 21, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>21</td><td>REAL FEDERACION ESPAÑOLA DE FÚTBOL</td><td>19.914.543/0001-42</td></tr>
+<tr><td colspan="3">Acrescido o item 22, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>22</td><td>KOREA FOOTBALL ASSOCIATION</td><td>19.967.654/0001-17</td></tr>
+<tr><td colspan="3">Acrescido o item 23, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>23</td><td>UNIVISION COMMUNICATIONS INC.</td><td>19.943.198/0001-75</td></tr>
+<tr><td colspan="3">Acrescido o item 24, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>24</td><td>SWISS FOOTBALL ASSOCIATION</td><td>19.959.837/0001-90</td></tr>
+<tr><td colspan="3">Acrescido o item 25, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>25</td><td>ROYAL NETHERLANDS FOOTBALL ASSOCIATION</td><td>19.990.547/0001-00</td></tr>
+<tr><td colspan="3">Acrescido o item 26, pelo Ato COTEPE/ICMS 17/14, efeitos a partir de 23.04.14.</td></tr>
+<tr><td>26</td><td>FEDERAÇÃO PORTUGUESA DE FUTEBOL</td><td>19.967.903/0001-74</td></tr>
+<tr><td colspan="3">Acrescido o item 27, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</td></tr>
+<tr><td>27</td><td>INFRONT HOSPITALITY MANAGEMENT AG</td><td>15.711.299/0001-60</td></tr>
+<tr><td colspan="3">Acrescido o item 28, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</td></tr>
+<tr><td>28</td><td>AGGREKO INTERNATIONAL PROJECTS LIMITED</td><td>19.969.281/0001-13</td></tr>
+<tr><td colspan="3">Acrescido o item 29, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</td></tr>
+<tr><td>29</td><td>ESPN PRODUCTIONS INC.</td><td>19.997.802/0001-84</td></tr>
+<tr><td colspan="3">Acrescido o item 30, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</td></tr>
+<tr><td>30</td><td>DUFRY SOUTH AMERICA INVESTMENTS S.A.</td><td>19.978.027/0001-81</td></tr>
+<tr><td colspan="3">Acrescido o item 31, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</td></tr>
+<tr><td>31</td><td>FEDERACIÓN COSTARRICENSE DE FÚTBOL</td><td>19.968.147/0001-06</td></tr>
+<tr><td colspan="3">Acrescido o item 32, pelo Ato COTEPE/ICMS 20/14, efeitos a partir de 07.05.14.</td></tr>
+<tr><td>32</td><td>THE FOOTBAL ASSOCIATION LIMITED</td><td>20.010.983/0001-54</td></tr>
+<tr><td colspan="3">Acrescido o item 33, pelo Ato COTEPE/ICMS 21/14, efeitos a partir de 25/05/14</td></tr>
+<tr><td>33</td><td>HBS 2014 AG</td><td>13.496.148/0001-00</td></tr>
+<tr><td colspan="3">Acrescido o item 34, pelo Ato COTEPE/ICMS 23/14, efeitos a partir de 04/06/14</td></tr>
+<tr><td>34</td><td>CONTINENTAL REIFEN DEUTSCHLAND GMBH</td><td>19.941.040/0001-66</td></tr>
+<tr><td colspan="3">Acrescido o item 35, pelo Ato COTEPE/ICMS 23/14, efeitos a partir de 04/06/14</td></tr>
+<tr><td>35</td><td>HELLENIC FOOTBALL FEDERATION</td><td>20.009.779/0001-13</td></tr>
+<tr><td colspan="3">Acrescido o item 36, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</td></tr>
+<tr><td>36</td><td>TAITTINGER CCVC</td><td>19.978.357/0001-77</td></tr>
+<tr><td colspan="3">Acrescido o item 37, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</td></tr>
+<tr><td>37</td><td>FIFA TRAVEL GMBH</td><td>18.039.858/0001-25</td></tr>
+<tr><td colspan="3">Acrescido o item 38, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</td></tr>
+<tr><td>38</td><td>ALL RUSSIAN PUBLIC ORGANIZATION – FOOTBALL UNION OF RUSSIA</td><td>20.069.071/0001-58</td></tr>
+<tr><td colspan="3">Acrescido o item 39, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</td></tr>
+<tr><td>39</td><td>PODIUM GLOBAL SPORTS LOGISTICS S.A.</td><td>14.853.880/0001-53</td></tr>
+<tr><td colspan="3">Acrescido o item 40, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</td></tr>
+<tr><td>40</td><td>FEDERACION MEXICANA DE FUTBOL ASOCIACION, A.C.</td><td>20.256.888/0001-35</td></tr>
+<tr><td colspan="3">Acrescido o item 41, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</td></tr>
+<tr><td>41</td><td>UNION ROYALE BELGE DES SOCIÉTÉS DE FOOTBALL</td><td>20.078.715/0001-74</td></tr>
+<tr><td colspan="3">Acrescido o item 42, pelo Ato COTEPE/ICMS 24/14, efeitos a partir de 16/06/14</td></tr>
+<tr><td>42</td><td>FOOTBALL FEDERATION OF BOSNIA AND HERZEGOVINA</td><td>19.958.455/0001-42</td></tr>
+<tr><td colspan="3">Acrescido o item 43, pelo Ato COTEPE/ICMS 27/14, efeitos a partir de 25/06/14</td></tr>
+<tr><td>43</td><td>FEDERATION CAMEROUNAISE DE FOOTBALL (FECAFOTT)</td><td>20.352.592/0001-18</td></tr>
+<tr><td colspan="3">Acrescido o item 44, pelo Ato COTEPE/ICMS 27/14, efeitos a partir de 25/06/14</td></tr>
+<tr><td>44</td><td>C.S.M PROJETOS ORGANIZAÇÃO DE EVENTOS SPE LTDA</td><td>18.546.933/0001-44</td></tr>
+<tr><td colspan="3">Acrescido o item 45, pelo Ato COTEPE/ICMS 27/14, efeitos a partir de 25/06/14</td></tr>
+<tr><td>45</td><td>FEDERACION NACIONAL AUTONOMA DE FUTBOL DE HONDURAS - FENAFUTH</td><td>20.350.287/0001-97</td></tr>
+<tr><td colspan="3">Acrescido o item 46, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</td></tr>
+<tr><td>46</td><td>ESPN PRODUCTIONS INC.</td><td>19.977.802/0001-84</td></tr>
+<tr><td colspan="3">Acrescido o item 47, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</td></tr>
+<tr><td>47</td><td>FEDERATION FRANCAISE DE FOOTBALL</td><td>20.421.956/0001-74</td></tr>
+<tr><td colspan="3">Acrescido o item 48, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</td></tr>
+<tr><td>48</td><td>CROATIAN FOOTBALL FEDERATION</td><td>20.048.612/0001-61</td></tr>
+<tr><td colspan="3">Acrescido o item 49, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</td></tr>
+<tr><td>49</td><td>ZDF ZWEITES DEUTSCHES FERNSEHEN</td><td>20.409.259/0001-06</td></tr>
+<tr><td colspan="3">Acrescido o item 50, pelo Ato COTEPE/ICMS 28/14, efeitos a partir de 16/07/14</td></tr>
+<tr><td>50</td><td>INFRONT HOSPITALITY MANAGEMENT AG</td><td>17.938.843/0001-36</td></tr>
+<tr><td colspan="3">Acrescido o item 51, pelo Ato COTEPE/ICMS 42/14, efeitos a partir de 05.08.14</td></tr>
+<tr><td>51</td><td>WAIVER LOGÍSTICA BRASIL LTDA</td><td>08.726.359/0001-52</td></tr>
+</table>
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

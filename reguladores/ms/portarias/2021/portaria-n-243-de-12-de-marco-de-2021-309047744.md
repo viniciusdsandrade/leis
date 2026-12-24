@@ -45,7 +45,15 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 17 PR 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Associação Hospitalar de Proteção a Infância Dr. Raul Carneiro / Hospital Infantil Pequeno Príncipe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 76.591.569/0001-30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0015563</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Desembargador Motta, nº 1.070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 17 PR 02
+
+I - denominação: Associação Hospitalar de Proteção a Infância Dr. Raul Carneiro / Hospital Infantil Pequeno Príncipe
+
+II - CNPJ: 76.591.569/0001-30
+
+III - CNES: 0015563
+
+IV - endereço: Rua Desembargador Motta, nº 1.070, Bairro: Água Verde, Curitiba/PR, CEP: 80.250-060.
 
 **Art. 2º** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, alogênico aparentado e não aparentado à equipe de saúde a seguir identificada:
 
@@ -57,7 +65,21 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 17 PR 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Carmem Maria Sales Bonfim, hematologista e hemoterapeuta, CRM 11616 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Cilmara Cristina Kuwahara Dumke, cancerologista pediátrica, CRM 23300 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fernanda Moreira de Lara Benini, cancerologista, 28873 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Gisele Loth, hematologista e hemoterapeuta pediátrica, CRM 21578 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Polliany Roberta Dorini Pelegrina, hematologista e hemoterapeuta pediátrica, CRM 39671 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Adriana Mello Rodrigues, hematologista e hemoterapeuta pediátrica, CRM 32718 - PR;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Carolina Martins de Almeida Peixoto, cancerologista pediátrica, CRM 22521 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 17 PR 01
+
+I - responsável técnico: Carmem Maria Sales Bonfim, hematologista e hemoterapeuta, CRM 11616 - PR;
+
+II - membro: Cilmara Cristina Kuwahara Dumke, cancerologista pediátrica, CRM 23300 - PR;
+
+III - membro: Fernanda Moreira de Lara Benini, cancerologista, 28873 - PR;
+
+IV - membro: Gisele Loth, hematologista e hemoterapeuta pediátrica, CRM 21578 - PR;
+
+V - membro: Polliany Roberta Dorini Pelegrina, hematologista e hemoterapeuta pediátrica, CRM 39671 - PR;
+
+VI - membro: Adriana Mello Rodrigues, hematologista e hemoterapeuta pediátrica, CRM 32718 - PR;
+
+VII - membro: Carolina Martins de Almeida Peixoto, cancerologista pediátrica, CRM 22521 - PR.
 
 **Art. 3º** As renovações de autorizações concedidas por meio desta Portaria - ao estabelecimento e equipe de saúde especializada - terão validade de três anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

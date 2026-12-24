@@ -31,4 +31,6 @@ ANEXO ÚNICO
 
 MARANHÃO
 
-<table><tr></tr><tr><td><p>Atos</p></td><td><p>Número</p></td><td><p>Ementa ou assunto</p></td><td><p>Dispositivo específico</p></td><td><p>Publicação doe</p></td><td><p>Termo inicial</p></td><td><p>Observações</p></td></tr><tr><td><p>Decreto</p></td><td><p>20.232</p></td><td><p>Dispõe sobre a redução de base de cálculo nas operações internas com veículos automotores novos que especifica.</p></td><td><p>X</p></td><td><p>20.01.04</p></td><td><p>20.01.04</p></td><td></td></tr></table>
+| Atos | Número | Ementa ou assunto | Dispositivo específico | Publicação doe | Termo inicial | Observações |
+| --- | --- | --- | --- | --- | --- | --- |
+| Decreto | 20.232 | Dispõe sobre a redução de base de cálculo nas operações internas com veículos automotores novos que especifica. | X | 20.01.04 | 20.01.04 |  |

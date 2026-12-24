@@ -23,7 +23,9 @@ A Comissão Especial de Recursos do Programa de Garantia da Atividade Agropecuá
 
 **Art. 1º** Dar provimento ao pedido revisão, por unanimidade na votação, ao recurso abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Proc</p></td>      <td rowspan="1" colspan="1"><p>Mutuário</p></td>      <td rowspan="1" colspan="1"><p>Ref. Bac</p></td>      <td rowspan="1" colspan="1"><p>Proagro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>21066.014046/2021-54</p></td>      <td rowspan="1" colspan="1"><p>Arnildo Fucilini</p></td>      <td rowspan="1" colspan="1"><p>20210190007</p></td>      <td rowspan="1" colspan="1"><p>Mais</p></td>     </tr>    </tbody>   </table>
+| Item | Proc | Mutuário | Ref. Bac | Proagro |
+| --- | --- | --- | --- | --- |
+| 1 | 21066.014046/2021-54 | Arnildo Fucilini | 20210190007 | Mais |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

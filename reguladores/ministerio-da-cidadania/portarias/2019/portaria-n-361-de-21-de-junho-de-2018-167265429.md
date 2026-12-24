@@ -29,4 +29,6 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PRONAC</p></td><td><p>PROJETO</p></td><td><p>PROPONENTE</p></td><td><p>RESUMO DO PROJETO</p></td><td><p>VALOR CAPTADO</p></td><td><p>VALOR A SER RESTITUÍDO AO FNC</p></td></tr><tr><td><p>13-2154</p></td><td><p>Museu do Trabalho e dos Trabalhadores</p></td><td><p>Base Sete Projetos Culturais Ltda.</p></td><td><p>Desenvolvimento e implantação do Museu do Trabalho e dos Trabalhadores, com cerca de 4.500m2, em espaço em construção na cidade de São Bernardo do Campo/SP.</p></td><td><p>R$ 3.600.000,00</p></td><td><p>R$ 3.600.000,00</p></td></tr></table>
+| PRONAC | PROJETO | PROPONENTE | RESUMO DO PROJETO | VALOR CAPTADO | VALOR A SER RESTITUÍDO AO FNC |
+| --- | --- | --- | --- | --- | --- |
+| 13-2154 | Museu do Trabalho e dos Trabalhadores | Base Sete Projetos Culturais Ltda. | Desenvolvimento e implantação do Museu do Trabalho e dos Trabalhadores, com cerca de 4.500m2, em espaço em construção na cidade de São Bernardo do Campo/SP. | R$ 3.600.000,00 | R$ 3.600.000,00 |

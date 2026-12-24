@@ -37,7 +37,9 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE</p></td><td><p>CNPJ: 10.564.953/0001-36</p><p>CNES: 0000809</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE | CNPJ: 10.564.953/0001-36<br>CNES: 0000809 |
 
 **Art. 2º** Fica recadastrado o estabelecimento de saúde abaixo relacionado, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -45,7 +47,9 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 PERNAMBUCO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td></tr><tr><td><p>Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE</p></td><td><p>CNPJ: 10.564.953/0001-36</p><p>CNES: 0000809</p></td></tr></table>
+| RAZÃO SOCIAL |  |
+| --- | --- |
+| Fundação de Hematologia e Hemoterapia de Pernambuco - HEMOPE | CNPJ: 10.564.953/0001-36<br>CNES: 0000809 |
 
 **Art. 3º** A renovação de autorização e o recadastramento concedido por meio desta Portaria terá validade de um ano, renováveis por períodos iguais e sucessivos.
 

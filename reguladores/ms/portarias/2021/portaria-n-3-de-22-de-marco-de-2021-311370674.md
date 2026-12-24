@@ -29,21 +29,38 @@ Considerando o constante dos autos do processo nº 25000.041190/2021-89, resolve
 
 H. B. Saúde S.A. - ANS nº 35024-9
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simone Casteluci</p></td>      <td rowspan="1" colspan="1"><p>228.370.858-39</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 146748</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cassia Fernanda Estofolete</p></td>      <td rowspan="1" colspan="1"><p>354.080.218-58</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 151067</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ana Carolina de Freitas Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>322.166.058-83</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 146949</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Claudemir Marcos Machado</p></td>      <td rowspan="1" colspan="1"><p>320.866.398-64</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 168041</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Simone Casteluci | 228.370.858-39 | CRM - SP 146748 |
+| Cassia Fernanda Estofolete | 354.080.218-58 | CRM - SP 151067 |
+| Ana Carolina de Freitas Rodrigues | 322.166.058-83 | CRM - SP 146949 |
+| Claudemir Marcos Machado | 320.866.398-64 | CRM - SP 168041 |
 
 Garantia de Saúde Ltda. - ANS 34.306-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>José Krauthamer</p></td>      <td rowspan="1" colspan="1"><p>037.255.024-04</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 17830</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Daniela Antunes Krauthamer</p></td>      <td rowspan="1" colspan="1"><p>310.512.668-66</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 134820</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Waldisa Ricardo da Silva Marçal</p></td>      <td rowspan="1" colspan="1"><p>191.889.193-15</p></td>      <td rowspan="1" colspan="1"><p>COREN - SP 221573</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| José Krauthamer | 037.255.024-04 | CRM - SP 17830 |
+| Daniela Antunes Krauthamer | 310.512.668-66 | CRM - SP 134820 |
+| Waldisa Ricardo da Silva Marçal | 191.889.193-15 | COREN - SP 221573 |
 
 Ameplan Assistência Médica Planejada Ltda. - ANS 39.473-4
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>REGISTRO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Marcelo da Silva Ruiz</p></td>      <td rowspan="1" colspan="1"><p>103.093.988-86</p></td>      <td rowspan="1" colspan="1"><p>CRM - SP 66447</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF | REGISTRO |
+| --- | --- | --- |
+| Marcelo da Silva Ruiz | 103.093.988-86 | CRM - SP 66447 |
 
 **Art. 2º** - Descadastrar os profissionais de saúde, da atribuição de auditor da Operadora de Planos e Seguros de Saúde abaixo relacionados:
 
 Unimed-Rio Cooperativa de Trabalho Médico do Rio de Janeiro Ltda. - ANS 39.332-1
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Frederico Araújo de Lucena</p></td>      <td rowspan="1" colspan="1"><p>338.635.474-20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Helmer Cardoso de Mattos</p></td>      <td rowspan="1" colspan="1"><p>890.614.977-87</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Solange Couto Luiz</p></td>      <td rowspan="1" colspan="1"><p>008.509.327-00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Susana elena Paes de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>233.943.404-10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Simone Leal de Almeida Salles</p></td>      <td rowspan="1" colspan="1"><p>046.369.117-25</p></td>     </tr>    </tbody>   </table>
+| NOME | CPF |
+| --- | --- |
+| Frederico Araújo de Lucena | 338.635.474-20 |
+| Helmer Cardoso de Mattos | 890.614.977-87 |
+| Solange Couto Luiz | 008.509.327-00 |
+| Susana elena Paes de Oliveira | 233.943.404-10 |
+| Simone Leal de Almeida Salles | 046.369.117-25 |
 
 **Art. 3º** - Esta portaria entra em vigor na data de sua publicação.
 

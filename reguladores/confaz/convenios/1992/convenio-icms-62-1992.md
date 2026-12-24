@@ -44,7 +44,17 @@ Ficam os Estados e o Distrito Federal autorizados a conceder isenção do ICMS n
 
 MERCADORIA CÓDIGO NBM/SH
 
-<table><tr><td>            <p>     Máquina para cortar rocha com água a alta pressão	    </p>   </td>   <td>            <p>     8464.10.9900    </p>   </td>  </tr><tr><td>            <p>     Máquina automática seqüenciada para flamear, apicoar e jatear peças de granito    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Máquina automática copladora para produção, acabamento e execução de furos e bordas não retas de pias, lavatórios, mesas e afins de granito 	    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Lixadeira pneumática de lixa diamantada 	    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Equipamento para abertura de rocha granítica por perfuração térmica 	    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Encunhador hidráulico para abrir rocha granítica e mármore 	    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Almofadas expansoras pneumáticas para abrir cortes em rocha 	    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Equipamento a fio diamantado para corte de rocha em pedreira	    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Máquina para acionamento do fio diamantado para corte de rocha 	    </p>   </td>   <td>            <p>     8464.90.9900    </p>   </td>  </tr><tr><td>            <p>     Motoserras para abertura de mármore em pedreiras 	    </p>   </td>   <td>            <p>     8508.20.9900    </p>   </td>  </tr></table>
+| Máquina para cortar rocha com água a alta pressão | 8464.10.9900 |
+| --- | --- |
+| Máquina automática seqüenciada para flamear, apicoar e jatear peças de granito | 8464.90.9900 |
+| Máquina automática copladora para produção, acabamento e execução de furos e bordas não retas de pias, lavatórios, mesas e afins de granito | 8464.90.9900 |
+| Lixadeira pneumática de lixa diamantada | 8464.90.9900 |
+| Equipamento para abertura de rocha granítica por perfuração térmica | 8464.90.9900 |
+| Encunhador hidráulico para abrir rocha granítica e mármore | 8464.90.9900 |
+| Almofadas expansoras pneumáticas para abrir cortes em rocha | 8464.90.9900 |
+| Equipamento a fio diamantado para corte de rocha em pedreira | 8464.90.9900 |
+| Máquina para acionamento do fio diamantado para corte de rocha | 8464.90.9900 |
+| Motoserras para abertura de mármore em pedreiras | 8508.20.9900 |
 
 O Conv. ICMS 135/92, com efeito a partir de 05.01.93, excluí da relação constante na cláusula primeira, os produtos classificados nos códigos da NBM/SH.
 

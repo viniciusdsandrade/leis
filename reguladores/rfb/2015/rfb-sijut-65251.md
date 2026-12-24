@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65251/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65251/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65251"
-sha256_texto: "bb7b5c44eecda6e447637775e537a7d056bdec23cd307f5abcd3eb943d4b4a9e"
+sha256_texto: "748a5a5bcea1198adc5800b2f693591f52f4c02d91b9343d7b335ac5e9397e89"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 119, de 12 de junho de 2015
@@ -25,7 +25,18 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal – REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art. 5º da Lei no 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado nos processos administrativos a seguir indicados.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DT.  			EFEITO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>57.512.576/0001-55</p>  		</td>  		<td>  			<p>EMPRESA  			AUTO ONIBUS CIRCULAR HUMAITA LTDA</p>  		</td>  		<td>  			<p>16152-720191/2015-11</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>48.751.895/0001-22</p>  		</td>  		<td>  			<p>ESCOLA  			INFANTIL PEIXINHO VERMELHO LTDA - EPP</p>  		</td>  		<td>  			<p>16152-720192/2015-65</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>67.817.015/0001-18</p>  		</td>  		<td>  			<p>C.M.O  			CONSTRUCOES E ENGENHARIA LTDA - ME</p>  		</td>  		<td>  			<p>16152-720193/2015-18</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>64.016.926/0001-58</p>  		</td>  		<td>  			<p>NOVAES  			E PUPO ADVOGADOS ASSOCIADOS S/C LTDA – ME</p>  		</td>  		<td>  			<p>16152-720194/2015-54</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>62.212.642/0001-01</p>  		</td>  		<td>  			<p>ELIDAN  			MOTOS TRANSPORTES LTDA - ME</p>  		</td>  		<td>  			<p>16152-720195/2015-07</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>01.116.453/0001-40</p>  		</td>  		<td>  			<p>RONALDO  			MAZARA - ME</p>  		</td>  		<td>  			<p>16152-720196/2015-43</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.076.551/0001-60</p>  		</td>  		<td>  			<p>MOTTAP  			INDUSTRIA E COMERCIO LTDA - EPP</p>  		</td>  		<td>  			<p>16152-720197/2015-98</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>72.714.736/0001-32</p>  		</td>  		<td>  			<p>REVED  			ROLAMENTOS E RETENTORES LTDA - ME</p>  		</td>  		<td>  			<p>16152-720198/2015-32</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>50.623.529/0001-30</p>  		</td>  		<td>  			<p>COML  			DEPOSITO 500 LTDA - ME</p>  		</td>  		<td>  			<p>16152-720199/2015-87</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>60.191.590/0001-09</p>  		</td>  		<td>  			<p>MAZHAR  			HADDAD &amp; CIA LTDA - ME</p>  		</td>  		<td>  			<p>16152-720202/2015-62</p>  		</td>  		<td>  			<p>01/07/2015</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 57.512.576/0001-55 | EMPRESA AUTO ONIBUS CIRCULAR HUMAITA LTDA | 16152-720191/2015-11 | 01/07/2015 |
+| 48.751.895/0001-22 | ESCOLA INFANTIL PEIXINHO VERMELHO LTDA - EPP | 16152-720192/2015-65 | 01/07/2015 |
+| 67.817.015/0001-18 | C.M.O CONSTRUCOES E ENGENHARIA LTDA - ME | 16152-720193/2015-18 | 01/07/2015 |
+| 64.016.926/0001-58 | NOVAES E PUPO ADVOGADOS ASSOCIADOS S/C LTDA – ME | 16152-720194/2015-54 | 01/07/2015 |
+| 62.212.642/0001-01 | ELIDAN MOTOS TRANSPORTES LTDA - ME | 16152-720195/2015-07 | 01/07/2015 |
+| 01.116.453/0001-40 | RONALDO MAZARA - ME | 16152-720196/2015-43 | 01/07/2015 |
+| 60.076.551/0001-60 | MOTTAP INDUSTRIA E COMERCIO LTDA - EPP | 16152-720197/2015-98 | 01/07/2015 |
+| 72.714.736/0001-32 | REVED ROLAMENTOS E RETENTORES LTDA - ME | 16152-720198/2015-32 | 01/07/2015 |
+| 50.623.529/0001-30 | COML DEPOSITO 500 LTDA - ME | 16152-720199/2015-87 | 01/07/2015 |
+| 60.191.590/0001-09 | MAZHAR HADDAD &amp; CIA LTDA - ME | 16152-720202/2015-62 | 01/07/2015 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

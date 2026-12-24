@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55682/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55682/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55682"
-sha256_texto: "212a2fbf10ab0ae94eb3a567454b737ffedd75acd64db9a3e183cb66a63420bd"
+sha256_texto: "44dd09cc55a9512c80312320be65d6803f3be82356c7f58a8d3c55355a9de678"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BRE nº 31, de 29 de agosto de 2014
@@ -25,7 +25,9 @@ O Chefe do Serviço de Controle e Acompanhamento Tributário da Delegacia da Rec
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica - CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 27, II, “a”, da Instrução Normativa RFB nº 1.470, de 2014:
 
-<table>  									<col>  									<col>  									<col>  									<tr>  										<td>  											<p>Empresa:</p>  										</td>  										<td>  											<p>CNPJ  											nº:</p>  										</td>  										<td>  											<p>Processo</p>  										</td>  									</tr>  									<tr>  										<td>  											<p> S.M.  											Terraplenagem Ltda. - EPP   											</p>  										</td>  										<td>  											<p>07.829.451/0001-85  											  											</p>  										</td>  										<td>  											<p>13896.720.706/2011-67  											   											</p>  										</td>  									</tr>  								</table>
+| Empresa: | CNPJ nº: | Processo |
+| --- | --- | --- |
+| S.M. Terraplenagem Ltda. - EPP | 07.829.451/0001-85 | 13896.720.706/2011-67 |
 
 **Art. 2º** A baixa cadastral tem efeitos a partir de 01/01/2008.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20786/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20786/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20786"
-sha256_texto: "1f6978228f4ac4e837ecc7f9dcd68c6b1f0d18327bd3a46ddf0c8ee8e32277c2"
+sha256_texto: "2923dc42bbb4aa4bfec105087f7596278078f8767ec59b8a234565b8c898c7d7"
 baixado_em: "2026-10-21"
 ---
 # Portaria Coana nº 9, de 11 de abril de 2005
@@ -47,7 +47,22 @@ Permitido o acesso via internet (HOD): Não
 
 1.4 - Resumo das transações: Todas as transações do Sistema RADAR, conforme relacionadas abaixo, bem como novas transações desenvolvidas pelo Serpro para esse sistema.
 
-<table>  	<tr>  		<td>  			<p>TRANSAÇÃO</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONFICHA</p>  		</td>  		<td>  			<p>Consulta  			Fichário: permite a consulta das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PESFICHA</p>  		</td>  		<td>  			<p>Pesquisar fichas:  			permite a pesquisa seletiva de fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CADFICHA</p>  		</td>  		<td>  			<p>Cadastramento de  			fichas: permite o cadastramento das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALTFICHA</p>  		</td>  		<td>  			<p>Alterar fichas:  			permite a alteração das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANFICHA</p>  		</td>  		<td>  			<p>Cancelamento de  			fichas: permite o cancelamento das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DOSSIE</p>  		</td>  		<td>  			<p>Apresenta Dossiê:  			permite a apresentação do Dossiê.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FICHARIO</p>  		</td>  		<td>  			<p>Fichário  			de intervenientes: permite a consulta do fichário de  			intervenientes.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GERENCIAL</p>  		</td>  		<td>  			<p>Gerencial fichas:  			permite a consulta de informações gerenciais.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CATEGORIZA</p>  		</td>  		<td>  			<p>Categorizar  			intervenientes: permite a categorização de  			intervenientes.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GER-FICHA</p>  		</td>  		<td>  			<p>Gerencial fichas:  			permite a consulta aos totais de fichas (Ativas/Canceladas) por  			RF, Unidade e Dt_registro</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-INF-FIS</p>  		</td>  		<td>  			<p>Permite o acesso  			ao dossiê da PF ou PJ exibindo os dados da seção  			"Informações Fiscais"</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-CON-ARV</p>  		</td>  		<td>  			<p>Consulta a árvore  			de relacionamentos de uma pessoa física ou jurídica.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-CON-QRR</p>  		</td>  		<td>  			<p>Consulta o quadro  			resumo de relacionamentos de uma pessoa física ou jurídica.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT_  			ARV_ ARQ</p>  		</td>  		<td>  			<p>Consulta a árvore  			de relacionamentos em arquivo</p>  		</td>  	</tr>  </table>
+| TRANSAÇÃO | DESCRIÇÃO |
+| --- | --- |
+| CONFICHA | Consulta Fichário: permite a consulta das fichas. |
+| PESFICHA | Pesquisar fichas: permite a pesquisa seletiva de fichas. |
+| CADFICHA | Cadastramento de fichas: permite o cadastramento das fichas. |
+| ALTFICHA | Alterar fichas: permite a alteração das fichas. |
+| CANFICHA | Cancelamento de fichas: permite o cancelamento das fichas. |
+| DOSSIE | Apresenta Dossiê: permite a apresentação do Dossiê. |
+| FICHARIO | Fichário de intervenientes: permite a consulta do fichário de intervenientes. |
+| GERENCIAL | Gerencial fichas: permite a consulta de informações gerenciais. |
+| CATEGORIZA | Categorizar intervenientes: permite a categorização de intervenientes. |
+| GER-FICHA | Gerencial fichas: permite a consulta aos totais de fichas (Ativas/Canceladas) por RF, Unidade e Dt\_registro |
+| CT-INF-FIS | Permite o acesso ao dossiê da PF ou PJ exibindo os dados da seção "Informações Fiscais" |
+| CT-CON-ARV | Consulta a árvore de relacionamentos de uma pessoa física ou jurídica. |
+| CT-CON-QRR | Consulta o quadro resumo de relacionamentos de uma pessoa física ou jurídica. |
+| CT\_ ARV\_ ARQ | Consulta a árvore de relacionamentos em arquivo |
 
 2 - Perfil: SUPERVISOR-HO
 
@@ -59,7 +74,20 @@ Permitido o acesso via internet (HOD): Não
 
 2.4 - Resumo das transações: Todas as transações do sistema RADAR, exceto o Gerencial e a Categorização, bem como novas transações desenvolvidas pelo Serpro para esse sistema.
 
-<table>  	<tr>  		<td>  			<p>TRANSAÇÃO</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONFICHA</p>  		</td>  		<td>  			<p>Consulta  			Fichário: permite a consulta das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PESFICHA</p>  		</td>  		<td>  			<p>Pesquisar fichas:  			permite a pesquisa seletiva de fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CADFICHA</p>  		</td>  		<td>  			<p>Cadastramento de  			fichas: permite o cadastramento das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALTFICHA</p>  		</td>  		<td>  			<p>Alterar fichas:  			permite a alteração das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CANFICHA</p>  		</td>  		<td>  			<p>Cancelamento de  			fichas: permite o cancelamento das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DOSSIE</p>  		</td>  		<td>  			<p>Apresenta Dossiê:  			permite a apresentação do Dossiê.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FICHARIO</p>  		</td>  		<td>  			<p>Fichário  			de intervenientes: permite a consulta do fichário de  			intervenientes</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GER-FICHA</p>  		</td>  		<td>  			<p>Gerencial fichas:  			permite a consulta aos totais de fichas (Ativas/Canceladas) por  			RF, Unidade e Dt_registro</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-INF-FIS</p>  		</td>  		<td>  			<p>Permite o acesso  			ao dossiê da PF ou PJ exibindo os dados da seção  			"Informações Fiscais"</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-CON-ARV</p>  		</td>  		<td>  			<p>Consulta a árvore  			de relacionamentos de uma pessoa física ou jurídica.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-CON-QRR</p>  		</td>  		<td>  			<p>Consulta o quadro  			resumo de relacionamentos de uma pessoa física ou jurídica.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT_ARV_ARQ</p>  		</td>  		<td>  			<p>Consulta a árvore  			de relacionamentos em arquivo</p>  		</td>  	</tr>  </table>
+| TRANSAÇÃO | DESCRIÇÃO |
+| --- | --- |
+| CONFICHA | Consulta Fichário: permite a consulta das fichas. |
+| PESFICHA | Pesquisar fichas: permite a pesquisa seletiva de fichas. |
+| CADFICHA | Cadastramento de fichas: permite o cadastramento das fichas. |
+| ALTFICHA | Alterar fichas: permite a alteração das fichas. |
+| CANFICHA | Cancelamento de fichas: permite o cancelamento das fichas. |
+| DOSSIE | Apresenta Dossiê: permite a apresentação do Dossiê. |
+| FICHARIO | Fichário de intervenientes: permite a consulta do fichário de intervenientes |
+| GER-FICHA | Gerencial fichas: permite a consulta aos totais de fichas (Ativas/Canceladas) por RF, Unidade e Dt\_registro |
+| CT-INF-FIS | Permite o acesso ao dossiê da PF ou PJ exibindo os dados da seção "Informações Fiscais" |
+| CT-CON-ARV | Consulta a árvore de relacionamentos de uma pessoa física ou jurídica. |
+| CT-CON-QRR | Consulta o quadro resumo de relacionamentos de uma pessoa física ou jurídica. |
+| CT\_ARV\_ARQ | Consulta a árvore de relacionamentos em arquivo |
 
 3 - Perfil: AFRF/TRF-HO
 
@@ -71,7 +99,19 @@ Permitido o acesso via internet (HOD): Não
 
 3.4 - Resumo das transações: Cadastrar, alterar, pesquisar e consultar fichas, consultar o fichário de intervenientes e apresentar dossiê do contribuinte, bem como novas transações desenvolvidas pelo Serpro para esse sistema.
 
-<table>  	<tr>  		<td>  			<p>TRANSAÇÃO</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONFICHA</p>  		</td>  		<td>  			<p>Consulta  			Fichário: permite a consulta das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PESFICHA</p>  		</td>  		<td>  			<p>Pesquisar fichas:  			permite a pesquisa seletiva de fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CADFICHA</p>  		</td>  		<td>  			<p>Cadastramento de  			fichas: permite o cadastramento das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALTFICHA</p>  		</td>  		<td>  			<p>Alterar fichas:  			permite a alteração das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DOSSIE</p>  		</td>  		<td>  			<p>Apresenta Dossiê:  			permite a apresentação do Dossiê.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FICHARIO</p>  		</td>  		<td>  			<p>Fichário  			de intervenientes: permite a consulta do fichário de  			intervenientes.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GER-FICHA</p>  		</td>  		<td>  			<p>Gerencial fichas:  			permite a consulta aos totais de fichas (Ativas/Canceladas) por  			RF, Unidade e Dt_registro</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-INF-FIS</p>  		</td>  		<td>  			<p>Permite o acesso  			ao dossiê da PF ou PJ exibindo os dados da seção  			"Informações Fiscais"</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-CON-ARV</p>  		</td>  		<td>  			<p>Consulta a árvore  			de relacionamentos de uma pessoa física ou jurídica.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT-CON-QRR</p>  		</td>  		<td>  			<p>Consulta o quadro  			resumo de relacionamentos de uma pessoa física ou jurídica.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CT_ARV_ARQ</p>  		</td>  		<td>  			<p>Consulta a árvore  			de relacionamentos em arquivo</p>  		</td>  	</tr>  </table>
+| TRANSAÇÃO | DESCRIÇÃO |
+| --- | --- |
+| CONFICHA | Consulta Fichário: permite a consulta das fichas. |
+| PESFICHA | Pesquisar fichas: permite a pesquisa seletiva de fichas. |
+| CADFICHA | Cadastramento de fichas: permite o cadastramento das fichas. |
+| ALTFICHA | Alterar fichas: permite a alteração das fichas. |
+| DOSSIE | Apresenta Dossiê: permite a apresentação do Dossiê. |
+| FICHARIO | Fichário de intervenientes: permite a consulta do fichário de intervenientes. |
+| GER-FICHA | Gerencial fichas: permite a consulta aos totais de fichas (Ativas/Canceladas) por RF, Unidade e Dt\_registro |
+| CT-INF-FIS | Permite o acesso ao dossiê da PF ou PJ exibindo os dados da seção "Informações Fiscais" |
+| CT-CON-ARV | Consulta a árvore de relacionamentos de uma pessoa física ou jurídica. |
+| CT-CON-QRR | Consulta o quadro resumo de relacionamentos de uma pessoa física ou jurídica. |
+| CT\_ARV\_ARQ | Consulta a árvore de relacionamentos em arquivo |
 
 4 - Perfil: CON\_FISICA
 
@@ -83,7 +123,15 @@ Permitido o acesso via internet (HOD): Não
 
 4.4 - Resumo das transações: Cadastrar, alterar, pesquisar e consultar fichas, consultar o fichário de intervenientes e apresentar o dossiê do contribuinte PF ou PJ exibindo todas as seções, exceto a seção "Informações Fiscais" , além de novas transações desenvolvidas pelo Serpro para esse sistema,
 
-<table>  	<tr>  		<td>  			<p>TRANSAÇÃO</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONFICHA</p>  		</td>  		<td>  			<p>Consulta  			Fichário: permite a consulta das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>PESFICHA</p>  		</td>  		<td>  			<p>Pesquisar fichas:  			permite a pesquisa seletiva de fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CADFICHA</p>  		</td>  		<td>  			<p>Cadastramento de  			fichas: permite o cadastramento das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ALTFICHA</p>  		</td>  		<td>  			<p>Alterar fichas:  			permite a alteração das fichas.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DOSSIE</p>  		</td>  		<td>  			<p>Apresenta Dossiê:  			permite a apresentação do Dossiê.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FICHARIO</p>  		</td>  		<td>  			<p>Fichário  			de intervenientes: permite a consulta do fichário de  			intervenientes.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>GER-FICHA</p>  		</td>  		<td>  			<p>Gerencial fichas:  			permite a consulta aos totais de fichas (Ativas/Canceladas) por  			RF, Unidade e Dt_registro</p>  		</td>  	</tr>  </table>
+| TRANSAÇÃO | DESCRIÇÃO |
+| --- | --- |
+| CONFICHA | Consulta Fichário: permite a consulta das fichas. |
+| PESFICHA | Pesquisar fichas: permite a pesquisa seletiva de fichas. |
+| CADFICHA | Cadastramento de fichas: permite o cadastramento das fichas. |
+| ALTFICHA | Alterar fichas: permite a alteração das fichas. |
+| DOSSIE | Apresenta Dossiê: permite a apresentação do Dossiê. |
+| FICHARIO | Fichário de intervenientes: permite a consulta do fichário de intervenientes. |
+| GER-FICHA | Gerencial fichas: permite a consulta aos totais de fichas (Ativas/Canceladas) por RF, Unidade e Dt\_registro |
 
 5 - Perfil: CON\_FICHA
 
@@ -95,4 +143,6 @@ Permitido o acesso via internet (HOD): Não
 
 5.4 - Resumo das transações: Consultar fichas dos intervenientes.
 
-<table>  	<tr>  		<td>  			<p>TRANSAÇÃO</p>  		</td>  		<td>  			<p>DESCRIÇÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONFICHA</p>  		</td>  		<td>  			<p>Consulta  			Fichário: permite a consulta das fichas.</p>  		</td>  	</tr>  </table>
+| TRANSAÇÃO | DESCRIÇÃO |
+| --- | --- |
+| CONFICHA | Consulta Fichário: permite a consulta das fichas. |

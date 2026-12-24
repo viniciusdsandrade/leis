@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69195/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69195/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69195"
-sha256_texto: "237b0124c59a6ed185a749bde09d34a0f1d453744e3302e1ba4f049b8874d92d"
+sha256_texto: "802b4a1acdd271d16e18aa2d9c9b15575a63a44045165fb3bee3e3ab5692a729"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NIU nº 111, de 6 de novembro de 2015
@@ -27,7 +27,11 @@ Art. 1~~º~~ - Incluir no Registro de Ajudante de Despachante Aduaneiro, as segu
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p> NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>148.241.347-73</p>  		</td>  		<td>  			<p>AURELIO  			MIGUEL LOPES DA SILVA</p>  		</td>  		<td>  			<p> 10735.722940/2014-26</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>128.342.657-98</p>  		</td>  		<td>  			<p> EDSON  			BISPO DE JESUS   			</p>  		</td>  		<td>  			<p>10735.721875/2015-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>153.937.157-30  			  			</p>  		</td>  		<td>  			<p>RAFAELA  			CORREA OLIVEIRA SANTOS</p>  		</td>  		<td>  			<p> 10735.720455/2015-07</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 148.241.347-73 | AURELIO MIGUEL LOPES DA SILVA | 10735.722940/2014-26 |
+| 128.342.657-98 | EDSON BISPO DE JESUS | 10735.721875/2015-01 |
+| 153.937.157-30 | RAFAELA CORREA OLIVEIRA SANTOS | 10735.720455/2015-07 |
 
 Art. 2~~º~~ - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

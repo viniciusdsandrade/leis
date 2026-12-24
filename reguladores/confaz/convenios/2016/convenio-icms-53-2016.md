@@ -43,7 +43,16 @@ II - os itens 35.0, 44.0, 45.0, 62.0, 64.0, 69.0, 127.0 e 129.0 do Anexo II:
 
 “
 
-<table><tbody><tr><td> <p>35.0</p> </td> <td> <p>01.035.00</p> </td> <td> <p>8413.91.90<br> 8414.90.10<br> 8414.90.3<br> 8414.90.39</p> </td> <td> <p>Partes das bombas, compressores e turbocompressores dos CEST 01.032.00, 01.033.00 e 01.034.00</p> </td> <td> <p> </p> </td> </tr><tr><td> <p>44.0</p> </td> <td> <p>01.044.00</p> </td> <td> <p>8431.10.10</p> </td> <td colspan="2"> <p>Partes para macacos do CEST 01.043.00</p> </td> </tr><tr><td> <p>45.0</p> </td> <td> <p>01.045.00</p> </td> <td> <p>8431.49.2</p> </td> <td colspan="2"> <p>Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias</p> </td> </tr><tr><td> <p>62.0</p> </td> <td> <p>01.062.00</p> </td> <td> <p>8527.21.90</p> </td> <td colspan="2"> <p>Outros aparelhos receptores de radiodifusão que funcionem com fonte externa de energia, dos tipos utilizados exclusivamente em veículos automotores</p> </td> </tr><tr><td> <p>64.0</p> </td> <td> <p>01.064.00</p> </td> <td> <p>8534.00</p> </td> <td colspan="2"> <p>Circuitos impressos</p> </td> </tr><tr><td> <p>69.0</p> </td> <td> <p>01.069.00</p> </td> <td> <p>8538</p> </td> <td colspan="2"> <p>Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos CEST 01.065.00, 01.066.00, 01.067.00 e 01.068.00</p> </td> </tr><tr><td> <p>127.0</p> </td> <td> <p>01.127.00</p> </td> <td> <p>8716.90</p> </td> <td colspan="2"> <p>Peças para reboques e semi-reboques, exceto os itens classificados no CEST 01.077.00</p> </td> </tr><tr><td> <p>999.0</p> </td> <td> <p>01.999.00</p> </td> <td> <p> </p> </td> <td colspan="2"> <p>Outras peças, partes e acessórios para veículos automotores não relacionados nos demais itens deste anexo</p> </td> </tr></tbody></table>
+<table>
+<tr><td>35.0</td><td>01.035.00</td><td>8413.91.90<br>8414.90.10<br>8414.90.3<br>8414.90.39</td><td>Partes das bombas, compressores e turbocompressores dos CEST 01.032.00, 01.033.00 e 01.034.00</td><td></td></tr>
+<tr><td>44.0</td><td>01.044.00</td><td>8431.10.10</td><td colspan="2">Partes para macacos do CEST 01.043.00</td></tr>
+<tr><td>45.0</td><td>01.045.00</td><td>8431.49.2</td><td colspan="2">Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias</td></tr>
+<tr><td>62.0</td><td>01.062.00</td><td>8527.21.90</td><td colspan="2">Outros aparelhos receptores de radiodifusão que funcionem com fonte externa de energia, dos tipos utilizados exclusivamente em veículos automotores</td></tr>
+<tr><td>64.0</td><td>01.064.00</td><td>8534.00</td><td colspan="2">Circuitos impressos</td></tr>
+<tr><td>69.0</td><td>01.069.00</td><td>8538</td><td colspan="2">Partes reconhecíveis como exclusivas ou principalmente destinados aos aparelhos dos CEST 01.065.00, 01.066.00, 01.067.00 e 01.068.00</td></tr>
+<tr><td>127.0</td><td>01.127.00</td><td>8716.90</td><td colspan="2">Peças para reboques e semi-reboques, exceto os itens classificados no CEST 01.077.00</td></tr>
+<tr><td>999.0</td><td>01.999.00</td><td></td><td colspan="2">Outras peças, partes e acessórios para veículos automotores não relacionados nos demais itens deste anexo</td></tr>
+</table>
 
 “;
 
@@ -51,7 +60,8 @@ III - o item 25.0 do Anexo III:
 
 “
 
-<table><tbody><tr><td> <p>999.0</p> </td> <td> <p>02.999.00</p> </td> <td> <p>2205<br> 2206<br> 2207<br> 2208</p> </td> <td> <p>Outras bebidas alcoólicas não especificadas nos itens anteriores</p> </td> </tr></tbody></table>
+| 999.0 | 02.999.00 | 2205<br>2206<br>2207<br>2208 | Outras bebidas alcoólicas não especificadas nos itens anteriores |
+| --- | --- | --- | --- |
 
 “;
 
@@ -59,7 +69,12 @@ IV - os itens 7.0, 13.0, 14.0, 15.0 e 16.0 do Anexo IV:
 
 “
 
-<table><tbody><tr><td> <p>7.0</p> </td> <td> <p>03.007.00</p> </td> <td> <p>2202.10.00</p> </td> <td> <p>Águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>03.013.00</p> </td> <td> <p>2106.90</p> <p>2202.90.00</p> </td> <td> <p>Bebidas energéticas em embalagem com capacidade inferior a 600ml</p> </td> </tr><tr><td> <p>14.0</p> </td> <td> <p>03.014.00</p> </td> <td> <p>2106.90</p> <p>2202.90.00</p> </td> <td> <p>Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml</p> </td> </tr><tr><td> <p>15.0</p> </td> <td> <p>03.015.00</p> </td> <td> <p>2106.90</p> <p>2202.90.00</p> </td> <td> <p>Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade inferior a 600ml</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>03.016.00</p> </td> <td> <p>2106.90</p> <p>2202.90.00</p> </td> <td> <p>Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade igual ou superior a 600ml</p> </td> </tr></tbody></table>
+| 7.0 | 03.007.00 | 2202.10.00 | Águas minerais, potáveis ou naturais, gasosas ou não, inclusive gaseificadas ou aromatizadas artificialmente, exceto os refrescos e refrigerantes |
+| --- | --- | --- | --- |
+| 13.0 | 03.013.00 | 2106.90<br>2202.90.00 | Bebidas energéticas em embalagem com capacidade inferior a 600ml |
+| 14.0 | 03.014.00 | 2106.90<br>2202.90.00 | Bebidas energéticas em embalagem com capacidade igual ou superior a 600ml |
+| 15.0 | 03.015.00 | 2106.90<br>2202.90.00 | Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade inferior a 600ml |
+| 16.0 | 03.016.00 | 2106.90<br>2202.90.00 | Bebidas hidroeletrolíticas (isotônicas) em embalagem com capacidade igual ou superior a 600ml |
 
 “;
 
@@ -67,7 +82,12 @@ V - os itens 7.0, 11.0, 13.0, 16.0 e 17.0 do Anexo IX:
 
 “
 
-<table><tbody><tr><td> <p>7.0</p> </td> <td> <p>08.007.00</p> </td> <td> <p>8202</p> </td> <td> <p>Serras manuais e outras folhas de serras (incluídas as fresas-serras e as folhas não dentadas para serrar), exceto as classificadas nos CEST 08.005.00 e 08.006.00</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>08.011.00</p> </td> <td> <p>8206.00.00</p> </td> <td> <p>Ferramentas de pelo menos duas das posições 8202 a 8205, acondicionadas em sortidos para venda a retalho  </p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>08.013.00</p> </td> <td> <p>8207</p> </td> <td> <p>Outras ferramentas intercambiáveis para ferramentas manuais, mesmo mecânicas, ou para máquinas-ferramentas (por exemplo, de embutir, estampar, puncionar, furar, tornear, aparafusar), incluídas as fieiras de estiragem ou de extrusão, para metais, e as ferramentas de perfuração ou de sondagem, exceto forma ou gabarito de produtos em epoxy<strong>, </strong>exceto as classificadas no CEST 08.012.00  </p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>08.016.00</p> </td> <td> <p>8209.00</p> </td> <td> <p>Outras plaquetas, varetas, pontas e objetos semelhantes para ferramentas, não montados, de ceramais ("cermets"), exceto as classificadas no CEST 08.015.00 </p> </td> </tr><tr><td> <p>17.0</p> </td> <td> <p>08.017.00</p> </td> <td> <p>8211</p> </td> <td> <p>Facas de lâmina cortante ou serrilhada, incluídas as podadeiras de lâmina móvel, e suas lâmicas, exceto as de uso doméstico</p> </td> </tr></tbody></table>
+| 7.0 | 08.007.00 | 8202 | Serras manuais e outras folhas de serras (incluídas as fresas-serras e as folhas não dentadas para serrar), exceto as classificadas nos CEST 08.005.00 e 08.006.00 |
+| --- | --- | --- | --- |
+| 11.0 | 08.011.00 | 8206.00.00 | Ferramentas de pelo menos duas das posições 8202 a 8205, acondicionadas em sortidos para venda a retalho |
+| 13.0 | 08.013.00 | 8207 | Outras ferramentas intercambiáveis para ferramentas manuais, mesmo mecânicas, ou para máquinas-ferramentas (por exemplo, de embutir, estampar, puncionar, furar, tornear, aparafusar), incluídas as fieiras de estiragem ou de extrusão, para metais, e as ferramentas de perfuração ou de sondagem, exceto forma ou gabarito de produtos em epoxy**,** exceto as classificadas no CEST 08.012.00 |
+| 16.0 | 08.016.00 | 8209.00 | Outras plaquetas, varetas, pontas e objetos semelhantes para ferramentas, não montados, de ceramais ("cermets"), exceto as classificadas no CEST 08.015.00 |
+| 17.0 | 08.017.00 | 8211 | Facas de lâmina cortante ou serrilhada, incluídas as podadeiras de lâmina móvel, e suas lâmicas, exceto as de uso doméstico |
 
 “;
 
@@ -75,7 +95,12 @@ VI - os itens 12.0, 17.0, 45.0, 51.0 e 59.0 do Anexo XI:
 
 “
 
-<table><tbody><tr><td> <p>12.0</p> </td> <td> <p>10.012.00</p> </td> <td> <p>3921</p> </td> <td> <p>Chapas, laminados plásticos em bobina, para uso na construção, exceto os descritos nos CEST 10.010.00 e 10.011.00</p> </td> </tr><tr><td> <p>17.0</p> </td> <td> <p>10.017.00</p> </td> <td> <p>3925.10.00<br> 3925.90</p> </td> <td> <p>Artefatos para apetrechamento de construções, de plásticos, não especificados nem compreendidos em outras posições, incluindo persianas, sancas, molduras, apliques e rosetas, caixilhos de polietileno e outros plásticos, exceto os descritos nos CEST 10.015.00 e 10.016.00</p> </td> </tr><tr><td> <p>45.0</p> </td> <td> <p>10.045.00</p> </td> <td> <p>7217.20.10</p> </td> <td> <p>Outros fios de ferro ou aço, não ligados, galvanizados com um teor de carbono superior ou igual a 0,6%, em peso</p> </td> </tr><tr><td> <p>51.0</p> </td> <td> <p>10.051.00</p> </td> <td> <p>7310</p> </td> <td> <p>Caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro fundido, ferro ou aço; próprias para a construção</p> </td> </tr><tr><td> <p>59.0</p> </td> <td> <p>10.059.00</p> </td> <td> <p>7323</p> </td> <td> <p>Palha de ferro ou aço, exceto os de uso doméstico classificados na posição NCM 7323.10.00</p> </td> </tr></tbody></table>
+| 12.0 | 10.012.00 | 3921 | Chapas, laminados plásticos em bobina, para uso na construção, exceto os descritos nos CEST 10.010.00 e 10.011.00 |
+| --- | --- | --- | --- |
+| 17.0 | 10.017.00 | 3925.10.00<br>3925.90 | Artefatos para apetrechamento de construções, de plásticos, não especificados nem compreendidos em outras posições, incluindo persianas, sancas, molduras, apliques e rosetas, caixilhos de polietileno e outros plásticos, exceto os descritos nos CEST 10.015.00 e 10.016.00 |
+| 45.0 | 10.045.00 | 7217.20.10 | Outros fios de ferro ou aço, não ligados, galvanizados com um teor de carbono superior ou igual a 0,6%, em peso |
+| 51.0 | 10.051.00 | 7310 | Caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro fundido, ferro ou aço; próprias para a construção |
+| 59.0 | 10.059.00 | 7323 | Palha de ferro ou aço, exceto os de uso doméstico classificados na posição NCM 7323.10.00 |
 
 “;
 
@@ -83,7 +108,9 @@ VII - os itens 1.0 e 7.0 do Anexo XII:
 
 “
 
-<table><tbody><tr><td> <p>1.0</p> </td> <td> <p>11.001.00</p> </td> <td> <p>2828.90.11<br> 2828.90.19<br> 3206.41.00</p> <p>3402.20.00<br> 3808.94.19</p> </td> <td> <p>Água sanitária, branqueador e outros alvejantes</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>11.007.00</p> </td> <td> <p>3402</p> </td> <td> <p>Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto os produtos descritos nos CEST 11.004.00, 11.005.00 e 11.006.00; em embalagem de conteúdo inferior ou igual a 50 litros ou 50 kg</p> </td> </tr></tbody></table>
+| 1.0 | 11.001.00 | 2828.90.11<br>2828.90.19<br>3206.41.00<br>3402.20.00<br>3808.94.19 | Água sanitária, branqueador e outros alvejantes |
+| --- | --- | --- | --- |
+| 7.0 | 11.007.00 | 3402 | Outros agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluídas as preparações auxiliares para lavagem) e preparações para limpeza (inclusive multiuso e limpadores), mesmo contendo sabão, exceto os produtos descritos nos CEST 11.004.00, 11.005.00 e 11.006.00; em embalagem de conteúdo inferior ou igual a 50 litros ou 50 kg |
 
 “;
 
@@ -91,7 +118,10 @@ VIII - os itens 10.0, 10.1 e 11.0 do Anexo XIV:
 
 “
 
-<table><tbody><tr><td> <p>10.0</p> </td> <td> <p>13.010.00</p> </td> <td> <p>3005.10.10</p> </td> <td> <p>Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva</p> </td> </tr><tr><td> <p>10.1</p> </td> <td> <p>13.010.01</p> </td> <td> <p>3005.10.10</p> </td> <td> <p>Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>13.011.00</p> </td> <td> <p>3005</p> </td> <td> <p>Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra</p> </td> </tr></tbody></table>
+| 10.0 | 13.010.00 | 3005.10.10 | Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Positiva |
+| --- | --- | --- | --- |
+| 10.1 | 13.010.01 | 3005.10.10 | Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas - Lista Negativa |
+| 11.0 | 13.011.00 | 3005 | Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas - Lista Neutra |
 
 “;
 
@@ -101,7 +131,21 @@ IX - o Anexo XV:
 
 PAPÉIS, PLÁSTICOS, PRODUTOS CERÂMICOS E VIDROS
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.0</p> </td> <td> <p>14.001.00</p> </td> <td> <p>7013</p> </td> <td> <p>Objetos de vidro para serviço de mesa ou de cozinha</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>14.002.00</p> </td> <td> <p>7013.37.00</p> </td> <td> <p>Outros copos, exceto de vitrocerâmica</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>14.003.00</p> </td> <td> <p>7013.42.90</p> </td> <td> <p>Objetos para serviço de mesa (exceto copos) ou de cozinha, exceto de vitrocerâmica</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>14.004.00</p> </td> <td> <p>3919<br> 3920<br> 3921</p> </td> <td> <p>Lonas plásticas, exceto as para uso na construção</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>14.005.00</p> </td> <td> <p>3924</p> </td> <td> <p>Artefatos de higiene/toucador de plástico, exceto os para uso na construção</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>14.006.00</p> </td> <td> <p>3924.10.00</p> </td> <td> <p>Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, inclusive os descartáveis</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>14.007.00</p> </td> <td> <p>6911.10.10</p> </td> <td> <p>Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - estojos</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>14.008.00</p> </td> <td> <p>6911.10.90</p> </td> <td> <p>Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - avulsos</p> </td> </tr><tr><td> <p>9.0</p> </td> <td> <p>14.009.00</p> </td> <td> <p>6912.00.00</p> </td> <td> <p>Artigos para serviço de mesa ou de cozinha, de cerâmica</p> </td> </tr><tr><td> <p>10.0</p> </td> <td> <p>14.010.00</p> </td> <td> <p>6912.00.00</p> </td> <td> <p>Velas para filtros</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>14.011.00</p> </td> <td> <p>4823.20.9</p> </td> <td> <p>Filtros descartáveis para coar café ou chá</p> </td> </tr><tr><td> <p>12.0</p> </td> <td> <p>14.012.00</p> </td> <td> <p>4823.6</p> </td> <td> <p>Bandejas, travessas, pratos, xícaras ou chávenas, taças, copos e artigos semelhantes, de papel ou cartão</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>14.013.00</p> </td> <td> <p>4813.10.00</p> </td> <td> <p>Papel para cigarro</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1.0 | 14.001.00 | 7013 | Objetos de vidro para serviço de mesa ou de cozinha |
+| 2.0 | 14.002.00 | 7013.37.00 | Outros copos, exceto de vitrocerâmica |
+| 3.0 | 14.003.00 | 7013.42.90 | Objetos para serviço de mesa (exceto copos) ou de cozinha, exceto de vitrocerâmica |
+| 4.0 | 14.004.00 | 3919<br>3920<br>3921 | Lonas plásticas, exceto as para uso na construção |
+| 5.0 | 14.005.00 | 3924 | Artefatos de higiene/toucador de plástico, exceto os para uso na construção |
+| 6.0 | 14.006.00 | 3924.10.00 | Serviços de mesa e outros utensílios de mesa ou de cozinha, de plástico, inclusive os descartáveis |
+| 7.0 | 14.007.00 | 6911.10.10 | Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - estojos |
+| 8.0 | 14.008.00 | 6911.10.90 | Artigos para serviço de mesa ou de cozinha, de porcelana, inclusive os descartáveis - avulsos |
+| 9.0 | 14.009.00 | 6912.00.00 | Artigos para serviço de mesa ou de cozinha, de cerâmica |
+| 10.0 | 14.010.00 | 6912.00.00 | Velas para filtros |
+| 11.0 | 14.011.00 | 4823.20.9 | Filtros descartáveis para coar café ou chá |
+| 12.0 | 14.012.00 | 4823.6 | Bandejas, travessas, pratos, xícaras ou chávenas, taças, copos e artigos semelhantes, de papel ou cartão |
+| 13.0 | 14.013.00 | 4813.10.00 | Papel para cigarro |
 
 “.
 
@@ -109,7 +153,10 @@ X - os itens 4.0, 7.0 e 8.0 do Anexo XVII:
 
 “
 
-<table><tbody><tr><td> <p>4.0</p> </td> <td> <p>16.004.00</p> </td> <td> <p>4011</p> </td> <td> <p>Outros tipos de pneus novos, exceto os itens classificados no CEST 16.005.00</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>16.007.00</p> </td> <td> <p>4012.90</p> </td> <td> <p>Protetores de borracha, exceto os itens classificados no CEST 16.007.01</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>16.008.00</p> </td> <td> <p>4013</p> </td> <td> <p>Câmaras de ar de borracha, exceto os itens classificados no CEST 16.009.00</p> </td> </tr></tbody></table>
+| 4.0 | 16.004.00 | 4011 | Outros tipos de pneus novos, exceto os itens classificados no CEST 16.005.00 |
+| --- | --- | --- | --- |
+| 7.0 | 16.007.00 | 4012.90 | Protetores de borracha, exceto os itens classificados no CEST 16.007.01 |
+| 8.0 | 16.008.00 | 4013 | Câmaras de ar de borracha, exceto os itens classificados no CEST 16.009.00 |
 
 “;
 
@@ -117,7 +164,27 @@ XI - os itens 5.0, 24.0, 26.0, 27.0, 27.1, 44.0, 44.1, 46.0, 49.0, 53.0, 54.0, 5
 
 “
 
-<table><tbody><tr><td> <p>5.0</p> </td> <td> <p>17.005.00</p> </td> <td> <p>1704.90.10</p> </td> <td> <p>Ovos de páscoa de chocolate branco</p> </td> </tr><tr><td> <p>24.0</p> </td> <td> <p>17.024.00</p> </td> <td> <p>0406</p> </td> <td> <p>Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03 e 17.024.04</p> </td> </tr><tr><td> <p>26.0</p> </td> <td> <p>17.026.00</p> </td> <td> <p>1517.10.00</p> </td> <td> <p>Margarina e creme vegetal, em recipiente de conteúdo inferior ou igual a 500 g, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g</p> </td> </tr><tr><td> <p>27.0</p> </td> <td> <p>17.027.00</p> </td> <td> <p>1517.10.00</p> </td> <td> <p>Margarina e creme vegetal, em recipiente de conteúdo superior a 500 g e inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a   10 g</p> </td> </tr><tr><td> <p>27.1</p> </td> <td> <p>17.027.01</p> </td> <td> <p>1517.10.00</p> </td> <td> <p>Margarina e creme vegetal, em recipiente de conteúdo superior a de 1 kg</p> </td> </tr><tr><td> <p>44.0</p> </td> <td> <p>17.044.00</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo, em embalagem inferior ou igual a 1 kg</p> </td> </tr><tr><td> <p>44.1</p> </td> <td> <p>17.044.01</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo, em embalagem superior a 1kg e inferior a 5 kg</p> </td> </tr><tr><td> <p>46.0</p> </td> <td> <p>17.046.00</p> </td> <td> <p>1901.20.00<br> 1901.90.90</p> </td> <td> <p>Misturas e preparações para bolos e pães, em embalagem inferior ou igual a 25 Kg</p> </td> </tr><tr><td> <p>49.0</p> </td> <td> <p>17.049.00</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo</p> </td> </tr><tr><td> <p>53.0</p> </td> <td> <p>17.053.00</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas derivados de farinha de trigo; (exceto dos tipos "cream cracker", "água e sal", "maisena", "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial)</p> </td> </tr><tr><td> <p>54.0</p> </td> <td> <p>17.054.00</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas não derivados de farinha de trigo; (exceto dos tipos "cream cracker", "água e sal", "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial)</p> </td> </tr><tr><td> <p>56.0</p> </td> <td> <p>17.056.00</p> </td> <td> <p>1905.90.20</p> </td> <td> <p>Biscoitos e bolachas derivados de farinha de trigo dos tipos "cream cracker" e "água e sal"</p> </td> </tr><tr><td> <p>57.0</p> </td> <td> <p>17.057.00</p> </td> <td> <p>1905.32.00</p> </td> <td> <p>“Waffles” e “wafers” - sem cobertura</p> </td> </tr><tr><td> <p>58.0</p> </td> <td> <p>17.058.00</p> </td> <td> <p>1905.32.00</p> </td> <td> <p>“Waffles” e “wafers”- com cobertura</p> </td> </tr><tr><td> <p>59.0</p> </td> <td> <p>17.059.00</p> </td> <td> <p>1905.40.00</p> </td> <td> <p>Torradas, pão torrado e produtos semelhantes torrados </p> </td> </tr><tr><td> <p>67.0</p> </td> <td> <p>17.067.00</p> </td> <td> <p>1509</p> </td> <td> <p>Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 20 mililitros</p> </td> </tr><tr><td> <p>67.1</p> </td> <td> <p>17.067.01</p> </td> <td> <p>1509</p> </td> <td> <p>Azeites de oliva, em recipientes com capacidade igual ou superior a 2 litros e inferior ou igual a 5 litros</p> </td> </tr><tr><td> <p>83.0</p> </td> <td> <p>17.083.00</p> </td> <td> <p>0210.20.00<br> 0210.99.00<br> 1502</p> </td> <td> <p>Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação</p> </td> </tr><tr><td> <p>84.0</p> </td> <td> <p>17.084.00</p> </td> <td> <p>0201<br> 0202</p> <p>0204</p> <p>0206</p> </td> <td> <p>Carne de gado bovino, ovino e bufalino e demais produtos comestíveis resultantes da matança desse gado frescos, refrigerados ou congelados</p> </td> </tr><tr><td> <p>87.0</p> </td> <td> <p>17.087.00</p> </td> <td> <p>0207<br> 0209<br> 0210.99.00<br> 1501</p> </td> <td> <p>Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves</p> <p> </p> </td> </tr></tbody></table>
+| 5.0 | 17.005.00 | 1704.90.10 | Ovos de páscoa de chocolate branco |
+| --- | --- | --- | --- |
+| 24.0 | 17.024.00 | 0406 | Queijos, exceto os dos CEST 17.024.01, 17.024.02, 17.024.03 e 17.024.04 |
+| 26.0 | 17.026.00 | 1517.10.00 | Margarina e creme vegetal, em recipiente de conteúdo inferior ou igual a 500 g, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g |
+| 27.0 | 17.027.00 | 1517.10.00 | Margarina e creme vegetal, em recipiente de conteúdo superior a 500 g e inferior ou igual a 1 kg, exceto as embalagens individuais de conteúdo inferior ou igual a 10 g |
+| 27.1 | 17.027.01 | 1517.10.00 | Margarina e creme vegetal, em recipiente de conteúdo superior a de 1 kg |
+| 44.0 | 17.044.00 | 1101.00.10 | Farinha de trigo, em embalagem inferior ou igual a 1 kg |
+| 44.1 | 17.044.01 | 1101.00.10 | Farinha de trigo, em embalagem superior a 1kg e inferior a 5 kg |
+| 46.0 | 17.046.00 | 1901.20.00<br>1901.90.90 | Misturas e preparações para bolos e pães, em embalagem inferior ou igual a 25 Kg |
+| 49.0 | 17.049.00 | 1902.1 | Massas alimentícias do tipo comum, não cozidas, nem recheadas, nem preparadas de outro modo |
+| 53.0 | 17.053.00 | 1905.31.00 | Biscoitos e bolachas derivados de farinha de trigo; (exceto dos tipos "cream cracker", "água e sal", "maisena", "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial) |
+| 54.0 | 17.054.00 | 1905.31.00 | Biscoitos e bolachas não derivados de farinha de trigo; (exceto dos tipos "cream cracker", "água e sal", "maisena" e "maria" e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial) |
+| 56.0 | 17.056.00 | 1905.90.20 | Biscoitos e bolachas derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" |
+| 57.0 | 17.057.00 | 1905.32.00 | “Waffles” e “wafers” - sem cobertura |
+| 58.0 | 17.058.00 | 1905.32.00 | “Waffles” e “wafers”- com cobertura |
+| 59.0 | 17.059.00 | 1905.40.00 | Torradas, pão torrado e produtos semelhantes torrados |
+| 67.0 | 17.067.00 | 1509 | Azeites de oliva, em recipientes com capacidade inferior a 2 litros, exceto as embalagens individuais de conteúdo inferior ou igual a 20 mililitros |
+| 67.1 | 17.067.01 | 1509 | Azeites de oliva, em recipientes com capacidade igual ou superior a 2 litros e inferior ou igual a 5 litros |
+| 83.0 | 17.083.00 | 0210.20.00<br>0210.99.00<br>1502 | Carne de gado bovino, ovino e bufalino e produtos comestíveis resultantes da matança desse gado submetidos à salga, secagem ou desidratação |
+| 84.0 | 17.084.00 | 0201<br>0202<br>0204<br>0206 | Carne de gado bovino, ovino e bufalino e demais produtos comestíveis resultantes da matança desse gado frescos, refrigerados ou congelados |
+| 87.0 | 17.087.00 | 0207<br>0209<br>0210.99.00<br>1501 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de aves |
 
 “;
 
@@ -125,7 +192,8 @@ XII - o item 32.0 do Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>32.0</p> </td> <td> <p>20.032.00</p> </td> <td> <p>3307.90.00</p> </td> <td> <p>Outros produtos de perfumaria preparados</p> </td> </tr></tbody></table>
+| 32.0 | 20.032.00 | 3307.90.00 | Outros produtos de perfumaria preparados |
+| --- | --- | --- | --- |
 
 “;
 
@@ -133,7 +201,16 @@ XIII - os itens 10.0, 14.0, 51.0, 53.0, 55.0, 67.0, 73.0, 98.0 e 122.0 do Anexo 
 
 “
 
-<table><tbody><tr><td> <p>10.0</p> </td> <td> <p>21.010.00</p> </td> <td> <p>8418.99.00</p> </td> <td> <p>Partes dos refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros descritos nos CEST 21.002.00, 21.003.00, 21.004.00, 21.005.00, 21.006.00, 21.007.00, 21.008.00, 21.009.00 e 21.013.00</p> </td> </tr><tr><td> <p>14.0</p> </td> <td> <p>21.014.00</p> </td> <td> <p>8421.9</p> </td> <td> <p>Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos CEST 21.011.00, 21.012.00 e 21.098.00</p> </td> </tr><tr><td> <p>51.0</p> </td> <td> <p>21.051.00</p> </td> <td> <p>8516.90.00</p> </td> <td> <p>Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00</p> </td> </tr><tr><td> <p>53.0</p> </td> <td> <p>21.053.00</p> </td> <td> <p>8517.12.3</p> </td> <td> <p>Telefones para redes celulares, exceto por satélite, os de uso automotivo e os classificados no CEST 21.053.01</p> </td> </tr><tr><td> <p>55.0</p> </td> <td> <p>21.055.00</p> </td> <td> <p>8517.18.91</p> </td> <td> <p>Outros aparelhos telefônicos não combinados com outros aparelhos</p> </td> </tr><tr><td> <p>67.0</p> </td> <td> <p>21.067.00</p> </td> <td> <p>8528.49.29<br> 8528.59.20<br> 8528.69</p> </td> <td> <p>Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos</p> </td> </tr><tr><td> <p>73.0</p> </td> <td> <p>21.073.00</p> </td> <td> <p>8528.7</p> </td> <td> <p>Outros aparelhos receptores de televisão não relacionados nos CEST 21.069.00, 21.070.00, 21.071.00 e 21.072.00</p> </td> </tr><tr><td> <p>98.0</p> </td> <td> <p>21.098.00</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados), exceto os itens classificados no CEST 21.098.01</p> </td> </tr><tr><td> <p>122.0</p> </td> <td> <p>21.122.00</p> </td> <td> <p>9405</p> </td> <td> <p>Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições, com exceção dos itens classificados nos CEST 21.123.00, 21.124,00 e 21.125.00</p> </td> </tr></tbody></table>
+| 10.0 | 21.010.00 | 8418.99.00 | Partes dos refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros descritos nos CEST 21.002.00, 21.003.00, 21.004.00, 21.005.00, 21.006.00, 21.007.00, 21.008.00, 21.009.00 e 21.013.00 |
+| --- | --- | --- | --- |
+| 14.0 | 21.014.00 | 8421.9 | Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos CEST 21.011.00, 21.012.00 e 21.098.00 |
+| 51.0 | 21.051.00 | 8516.90.00 | Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos CEST 21.043.00, 21.044.00, 21.045.00, 21.046.00, 21.047.00, 21.048.00, 21.049.00 e 21.050.00 |
+| 53.0 | 21.053.00 | 8517.12.3 | Telefones para redes celulares, exceto por satélite, os de uso automotivo e os classificados no CEST 21.053.01 |
+| 55.0 | 21.055.00 | 8517.18.91 | Outros aparelhos telefônicos não combinados com outros aparelhos |
+| 67.0 | 21.067.00 | 8528.49.29<br>8528.59.20<br>8528.69 | Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos |
+| 73.0 | 21.073.00 | 8528.7 | Outros aparelhos receptores de televisão não relacionados nos CEST 21.069.00, 21.070.00, 21.071.00 e 21.072.00 |
+| 98.0 | 21.098.00 | 8421.21.00 | Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados), exceto os itens classificados no CEST 21.098.01 |
+| 122.0 | 21.122.00 | 9405 | Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições, com exceção dos itens classificados nos CEST 21.123.00, 21.124,00 e 21.125.00 |
 
 “;
 
@@ -143,7 +220,78 @@ XIV - o Anexo XXIX:
 
 VENDA DE MERCADORIAS PELO SISTEMA PORTA A PORTA
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>CEST</p> </td> <td> <p>NCM/SH</p> </td> <td> <p>DESCRIÇÃO</p> </td> </tr><tr><td> <p>1.0</p> </td> <td> <p>28.001.00</p> </td> <td> <p>3303.00.10</p> </td> <td> <p>Perfumes (extratos)</p> </td> </tr><tr><td> <p>2.0</p> </td> <td> <p>28.002.00</p> </td> <td> <p>3303.00.20</p> </td> <td> <p>Águas-de-colônia</p> </td> </tr><tr><td> <p>3.0</p> </td> <td> <p>28.003.00</p> </td> <td> <p>3304.10.00</p> </td> <td> <p>Produtos de maquiagem para os lábios</p> </td> </tr><tr><td> <p>4.0</p> </td> <td> <p>28.004.00</p> </td> <td> <p>3304.20.10</p> </td> <td> <p>Sombra, delineador, lápis para sobrancelhas e rímel</p> </td> </tr><tr><td> <p>5.0</p> </td> <td> <p>28.005.00</p> </td> <td> <p>3304.20.90</p> </td> <td> <p>Outros produtos de maquiagem para os olhos</p> </td> </tr><tr><td> <p>6.0</p> </td> <td> <p>28.006.00</p> </td> <td> <p>3304.30.00</p> </td> <td> <p>Preparações para manicuros e pedicuros</p> </td> </tr><tr><td> <p>7.0</p> </td> <td> <p>28.007.00</p> </td> <td> <p>3304.91.00</p> </td> <td> <p>Pós para maquiagem, incluindo os compactos</p> </td> </tr><tr><td> <p>8.0</p> </td> <td> <p>28.008.00</p> </td> <td> <p>3304.99.10</p> </td> <td> <p>Cremes de beleza, cremes nutritivos e loções tônicas</p> </td> </tr><tr><td> <p>9.0</p> </td> <td> <p>28.009.00</p> </td> <td> <p>3304.99.90</p> </td> <td> <p>Outros produtos de beleza ou de maquiagem preparados e preparações para conservação ou cuidados da pele, exceto as preparações antisolares e os bronzeadores</p> </td> </tr><tr><td> <p>10.0</p> </td> <td> <p>28.010.00</p> </td> <td> <p>3304.99.90</p> </td> <td> <p>Preparações antisolares e os bronzeadores</p> </td> </tr><tr><td> <p>11.0</p> </td> <td> <p>28.011.00</p> </td> <td> <p>3305.10.00</p> </td> <td> <p>Xampus para o cabelo</p> </td> </tr><tr><td> <p>12.0</p> </td> <td> <p>28.012.00</p> </td> <td> <p>3305.20.00</p> </td> <td> <p>Preparações para ondulação ou alisamento, permanentes, dos cabelos</p> </td> </tr><tr><td> <p>13.0</p> </td> <td> <p>28.013.00</p> </td> <td> <p>3305.90.00</p> </td> <td> <p>Outras preparações capilares</p> </td> </tr><tr><td> <p>14.0</p> </td> <td> <p>28.014.00</p> </td> <td> <p>3305.90.00</p> </td> <td> <p>Tintura para o cabelo</p> </td> </tr><tr><td> <p>15.0</p> </td> <td> <p>28.015.00</p> </td> <td> <p>3307.10.00</p> </td> <td> <p>Preparações para barbear (antes, durante ou após)</p> </td> </tr><tr><td> <p>16.0</p> </td> <td> <p>28.016.00</p> </td> <td> <p>3307.20.10</p> </td> <td> <p>Desodorantes corporais e antiperspirantes, líquidos</p> </td> </tr><tr><td> <p>17.0</p> </td> <td> <p>28.017.00</p> </td> <td> <p>3307.20.90</p> </td> <td> <p>Outros desodorantes corporais e antiperspirantes</p> </td> </tr><tr><td> <p>18.0</p> </td> <td> <p>28.018.00</p> </td> <td> <p>3307.90.00</p> </td> <td> <p>Outros produtos de perfumaria ou de toucador preparados</p> </td> </tr><tr><td> <p>19.0</p> </td> <td> <p>28.019.00</p> </td> <td> <p>3307.90.00</p> </td> <td> <p>Outras preparações cosméticas</p> </td> </tr><tr><td> <p>20.0</p> </td> <td> <p>28.020.00</p> </td> <td> <p>3401.11.90</p> </td> <td> <p>Sabões de toucador, em barras, pedaços ou figuras moldadas</p> </td> </tr><tr><td> <p>21.0</p> </td> <td> <p>28.021.00</p> </td> <td> <p>3401.19.00</p> </td> <td> <p>Outros sabões, produtos e preparações orgânicos tensoativos, inclusive papel, pastas (<em>ouates</em>), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes</p> </td> </tr><tr><td> <p>22.0</p> </td> <td> <p>28.022.00</p> </td> <td> <p>3401.20.10</p> </td> <td> <p>Sabões de toucador sob outras formas</p> </td> </tr><tr><td> <p>23.0</p> </td> <td> <p>28.023.00</p> </td> <td> <p>3401.30.00</p> </td> <td> <p>Produtos e preparações orgânicos tensoativos para lavagem da pele, em forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão</p> </td> </tr><tr><td> <p>24.0</p> </td> <td> <p>28.024.00</p> </td> <td> <p>4818.20.00</p> </td> <td> <p>Lenços de papel, incluindo os de desmaquiar</p> </td> </tr><tr><td> <p>24.1</p> </td> <td> <p>28.024.01</p> </td> <td> <p>4818.20.00</p> </td> <td> <p>Toalhas de mão</p> </td> </tr><tr><td> <p>25.0</p> </td> <td> <p>28.025.00</p> </td> <td> <p>8214.10.00</p> </td> <td> <p>Apontadores de lápis para maquiagem</p> </td> </tr><tr><td> <p>25.1</p> </td> <td> <p>28.025.01</p> </td> <td> <p>8214.10.00</p> </td> <td> <p>Espátulas, abre-cartas e raspadeiras</p> </td> </tr><tr><td> <p>25.2</p> </td> <td> <p>28.025.02</p> </td> <td> <p>8214.10.00</p> </td> <td> <p>Lâminas de espátulas, de abre-cartas, de raspadeiras e de apontadores de lápis</p> </td> </tr><tr><td> <p>26.0</p> </td> <td> <p>28.026.00</p> </td> <td> <p>8214.20.00</p> </td> <td> <p>Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluindo as limas para unhas)</p> </td> </tr><tr><td> <p>27.0</p> </td> <td> <p>28.027.00</p> </td> <td> <p>9603.29.00</p> </td> <td> <p>Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas</p> </td> </tr><tr><td> <p>27.1</p> </td> <td> <p>28.027.01</p> </td> <td> <p>9603.29.00</p> </td> <td> <p>Vassouras e escovas, mesmo constituindo partes de máquinas, de aparelhos ou de veículos, vassouras mecânicas de uso manual não motorizadas, pincéis e espanadores; cabeças preparadas para escovas, pincéis e artigos semelhantes; bonecas e rolos para pintura; rodos de borracha ou de matérias flexíveis semelhantes, outros</p> </td> </tr><tr><td> <p>28.0</p> </td> <td> <p>28.028.00</p> </td> <td> <p>9603.30.00</p> </td> <td> <p>Pincéis para aplicação de produtos cosméticos</p> </td> </tr><tr><td> <p>28.1</p> </td> <td> <p>28.028.01</p> </td> <td> <p>9603.30.00</p> </td> <td> <p>Pincéis e escovas, para artistas e pincéis de escrever</p> </td> </tr><tr><td> <p>29.0</p> </td> <td> <p>28.029.00</p> </td> <td> <p>9616.10.00</p> </td> <td> <p>Vaporizadores de toucador, suas armações e cabeças de armações</p> </td> </tr><tr><td> <p>30.0</p> </td> <td> <p>28.030.00</p> </td> <td> <p>9616.20.00</p> </td> <td> <p>Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador</p> </td> </tr><tr><td> <p>31.0</p> </td> <td> <p>28.031.00</p> </td> <td> <p>4202.1</p> </td> <td> <p>Malas e maletas de toucador</p> </td> </tr><tr><td> <p>32.0</p> </td> <td> <p>28.032.00</p> </td> <td> <p>9615</p> </td> <td> <p>Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (“pinceguiches”), onduladores, bobs (rolos) e artefatos semelhantes para penteados, e suas partes</p> </td> </tr><tr><td> <p>33.0</p> </td> <td> <p>28.033.00</p> </td> <td> <p>3923.30.00<br> 3924.90.00<br> 3924.10.00<br> 4014.90.90  7010.20.00</p> </td> <td> <p>Mamadeiras</p> </td> </tr><tr><td> <p>34.0</p> </td> <td> <p>28.034.00</p> </td> <td> <p>4014.90.90</p> </td> <td> <p>Chupetas e bicos para mamadeiras e para chupetas</p> </td> </tr><tr><td> <p>35.0</p> </td> <td> <p>28.035.00</p> </td> <td> <p>1211.90.90</p> </td> <td> <p>Outras plantas e partes, para perfumaria, medicina e semelhantes</p> </td> </tr><tr><td> <p>36.0</p> </td> <td> <p>28.036.00</p> </td> <td> <p>3926.20.00</p> </td> <td> <p>Vestuário e seus acessórios, de plásticos, inclusive luvas</p> </td> </tr><tr><td> <p>37.0</p> </td> <td> <p>28.037.00</p> </td> <td> <p>3926.40.00</p> </td> <td> <p>Estatuetas e outros objetos de ornamentação, de plásticos</p> </td> </tr><tr><td> <p>38.0</p> </td> <td> <p>28.038.00</p> </td> <td> <p>3926.90.90</p> </td> <td> <p>Outras obras de plásticos</p> </td> </tr><tr><td> <p>39.0</p> </td> <td> <p>28.039.00</p> </td> <td> <p>4202.22.10</p> </td> <td> <p>Bolsas de folhas de plástico</p> </td> </tr><tr><td> <p>40.0</p> </td> <td> <p>28.040.00</p> </td> <td> <p>4202.22.20</p> </td> <td> <p>Bolsas de matérias têxteis</p> </td> </tr><tr><td> <p>41.0</p> </td> <td> <p>28.041.00</p> </td> <td> <p>4202.29.00</p> </td> <td> <p>Bolsas de outras matérias</p> </td> </tr><tr><td> <p>42.0</p> </td> <td> <p>28.042.00</p> </td> <td> <p>4202.39.00</p> </td> <td> <p>Artigos de bolsos/bolsas, de outras matérias</p> </td> </tr><tr><td> <p>43.0</p> </td> <td> <p>28.043.00</p> </td> <td> <p>4202.92.00</p> </td> <td> <p>Outros artefatos, de folhas de plásticos ou matérias têxteis</p> </td> </tr><tr><td> <p>44.0</p> </td> <td> <p>28.044.00</p> </td> <td> <p>4202.99.00</p> </td> <td> <p>Outros artefatos, de outras matérias</p> </td> </tr><tr><td> <p>45.0</p> </td> <td> <p>28.045.00</p> </td> <td> <p>4819.20.00</p> </td> <td> <p>Caixas e cartonagens, dobráveis, de papel/cartão, não ondulados</p> </td> </tr><tr><td> <p>46.0</p> </td> <td> <p>28.046.00</p> </td> <td> <p>4819.40.00</p> </td> <td> <p>Outros sacos, bolsas e cartuchos, de papel ou cartão</p> </td> </tr><tr><td> <p>47.0</p> </td> <td> <p>28.047.00</p> </td> <td> <p>4821.10.00</p> </td> <td> <p>Etiquetas de papel ou cartão, impressas</p> </td> </tr><tr><td> <p>48.0</p> </td> <td> <p>28.048.00</p> </td> <td> <p>4911.10.90</p> </td> <td> <p>Outros impressos publicitários, catálogos comerciais e semelhantes</p> </td> </tr><tr><td> <p>49.0</p> </td> <td> <p>28.049.00</p> </td> <td> <p>6115.99.00</p> </td> <td> <p>Outras meias de malha de outras matérias têxteis</p> </td> </tr><tr><td> <p>50.0</p> </td> <td> <p>28.050.00</p> </td> <td> <p>6217.10.00</p> </td> <td> <p>Outros acessórios confeccionados, de vestuário</p> </td> </tr><tr><td> <p>51.0</p> </td> <td> <p>28.051.00</p> </td> <td> <p>6302.60.00</p> </td> <td> <p>Roupas de toucador/cozinha, de tecidos atoalhados de algodão</p> </td> </tr><tr><td> <p>52.0</p> </td> <td> <p>28.052.00</p> </td> <td> <p>6307.90.90</p> </td> <td> <p>Outros artefatos têxteis confeccionados</p> </td> </tr><tr><td> <p>53.0</p> </td> <td> <p>28.053.00</p> </td> <td> <p>6506.99.00</p> </td> <td> <p>Chapéus e outros artefatos de outras matérias, exceto de malha</p> </td> </tr><tr><td> <p>54.0</p> </td> <td> <p>28.054.00</p> </td> <td> <p>9505.90.00</p> </td> <td> <p>Artigos para outras festas, carnaval ou outros divertimentos</p> </td> </tr><tr><td> <p>55.0</p> </td> <td> <p>28.055.00</p> </td> <td> <p>Capítulo 33</p> </td> <td> <p>Produtos destinados à higiene bucal</p> </td> </tr><tr><td> <p>56.0</p> </td> <td> <p>28.056.00</p> </td> <td> <p>Capítulos 33 e 34</p> </td> <td> <p>Outros produtos cosméticos e de higiene pessoal não relacionados em outros itens deste anexo</p> </td> </tr><tr><td> <p>57.0</p> </td> <td> <p>28.057.00</p> </td> <td> <p>Capítulos 14, 39, 40, 44, 48, 63, 64, 65, 67, 70, 82, 90 e 96</p> </td> <td> <p>Outros artigos destinados a cuidados pessoais não relacionados em outros itens deste anexo</p> </td> </tr><tr><td> <p>58.0</p> </td> <td> <p>28.058.00</p> </td> <td> <p>Capítulos 39, 42, 48, 52, 61, 71, 83, 90 e 91</p> </td> <td> <p>Acessórios (por exemplo, bijuterias, relógios, óculos de sol, bolsas, mochilas, frasqueiras, carteiras, porta-cartões, porta-documentos, porta-celulares e embalagens presenteáveis (por exemplo, caixinhas de papel), entre outros itens assemelhados)</p> </td> </tr><tr><td> <p>59.0</p> </td> <td> <p>28.059.00</p> </td> <td> <p>Capítulos  61, 62 e 64</p> </td> <td> <p>Vestuário e seus acessórios; calçados, polainas e artefatos semelhantes, e suas partes</p> </td> </tr><tr><td> <p>60.0</p> </td> <td> <p>28.060.00</p> </td> <td> <p>Capítulos 42, 52, 55, 58, 63 e 65</p> </td> <td> <p>Outros artigos de vestuário em geral, exceto os relacionados no item anterior</p> </td> </tr><tr><td> <p>61.0</p> </td> <td> <p>28.061.00</p> </td> <td> <p>Capítulos 39, 40, 52, 56, 62, 63, 66, 69, 70, 73, 76, 82, 83, 84, 91, 94 e 96</p> </td> <td> <p>Artigos de casa</p> </td> </tr><tr><td> <p>62.0</p> </td> <td> <p>28.062.00</p> </td> <td> <p>Capítulos 13 e 15 a 23</p> </td> <td> <p>Produtos das indústrias alimentares e bebidas</p> </td> </tr><tr><td> <p>63.0</p> </td> <td> <p>28.063.00</p> </td> <td> <p>Capítulos 22, 27, 28, 29, 33, 34, 35, 38, 39, 63, 68, 73, 84, 85 e 96</p> </td> <td> <p>Produtos de limpeza e conservação doméstica</p> </td> </tr><tr><td> <p>64.0</p> </td> <td> <p>28.064.00</p> </td> <td> <p>Capítulos 39, 49, 95, 96</p> </td> <td> <p>Artigos infantis</p> </td> </tr><tr><td> <p>999.0</p> </td> <td> <p>28.999.00</p> </td> <td> <p> </p> </td> <td> <p>Outros produtos comercializados pelo sistema de marketing direto porta-a-porta a consumidor final não relacionados em outros itens deste anexo</p> </td> </tr></tbody></table>
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| --- | --- | --- | --- |
+| 1.0 | 28.001.00 | 3303.00.10 | Perfumes (extratos) |
+| 2.0 | 28.002.00 | 3303.00.20 | Águas-de-colônia |
+| 3.0 | 28.003.00 | 3304.10.00 | Produtos de maquiagem para os lábios |
+| 4.0 | 28.004.00 | 3304.20.10 | Sombra, delineador, lápis para sobrancelhas e rímel |
+| 5.0 | 28.005.00 | 3304.20.90 | Outros produtos de maquiagem para os olhos |
+| 6.0 | 28.006.00 | 3304.30.00 | Preparações para manicuros e pedicuros |
+| 7.0 | 28.007.00 | 3304.91.00 | Pós para maquiagem, incluindo os compactos |
+| 8.0 | 28.008.00 | 3304.99.10 | Cremes de beleza, cremes nutritivos e loções tônicas |
+| 9.0 | 28.009.00 | 3304.99.90 | Outros produtos de beleza ou de maquiagem preparados e preparações para conservação ou cuidados da pele, exceto as preparações antisolares e os bronzeadores |
+| 10.0 | 28.010.00 | 3304.99.90 | Preparações antisolares e os bronzeadores |
+| 11.0 | 28.011.00 | 3305.10.00 | Xampus para o cabelo |
+| 12.0 | 28.012.00 | 3305.20.00 | Preparações para ondulação ou alisamento, permanentes, dos cabelos |
+| 13.0 | 28.013.00 | 3305.90.00 | Outras preparações capilares |
+| 14.0 | 28.014.00 | 3305.90.00 | Tintura para o cabelo |
+| 15.0 | 28.015.00 | 3307.10.00 | Preparações para barbear (antes, durante ou após) |
+| 16.0 | 28.016.00 | 3307.20.10 | Desodorantes corporais e antiperspirantes, líquidos |
+| 17.0 | 28.017.00 | 3307.20.90 | Outros desodorantes corporais e antiperspirantes |
+| 18.0 | 28.018.00 | 3307.90.00 | Outros produtos de perfumaria ou de toucador preparados |
+| 19.0 | 28.019.00 | 3307.90.00 | Outras preparações cosméticas |
+| 20.0 | 28.020.00 | 3401.11.90 | Sabões de toucador, em barras, pedaços ou figuras moldadas |
+| 21.0 | 28.021.00 | 3401.19.00 | Outros sabões, produtos e preparações orgânicos tensoativos, inclusive papel, pastas (*ouates*), feltros e falsos tecidos, impregnados, revestidos ou recobertos de sabão ou de detergentes |
+| 22.0 | 28.022.00 | 3401.20.10 | Sabões de toucador sob outras formas |
+| 23.0 | 28.023.00 | 3401.30.00 | Produtos e preparações orgânicos tensoativos para lavagem da pele, em forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão |
+| 24.0 | 28.024.00 | 4818.20.00 | Lenços de papel, incluindo os de desmaquiar |
+| 24.1 | 28.024.01 | 4818.20.00 | Toalhas de mão |
+| 25.0 | 28.025.00 | 8214.10.00 | Apontadores de lápis para maquiagem |
+| 25.1 | 28.025.01 | 8214.10.00 | Espátulas, abre-cartas e raspadeiras |
+| 25.2 | 28.025.02 | 8214.10.00 | Lâminas de espátulas, de abre-cartas, de raspadeiras e de apontadores de lápis |
+| 26.0 | 28.026.00 | 8214.20.00 | Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluindo as limas para unhas) |
+| 27.0 | 28.027.00 | 9603.29.00 | Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas |
+| 27.1 | 28.027.01 | 9603.29.00 | Vassouras e escovas, mesmo constituindo partes de máquinas, de aparelhos ou de veículos, vassouras mecânicas de uso manual não motorizadas, pincéis e espanadores; cabeças preparadas para escovas, pincéis e artigos semelhantes; bonecas e rolos para pintura; rodos de borracha ou de matérias flexíveis semelhantes, outros |
+| 28.0 | 28.028.00 | 9603.30.00 | Pincéis para aplicação de produtos cosméticos |
+| 28.1 | 28.028.01 | 9603.30.00 | Pincéis e escovas, para artistas e pincéis de escrever |
+| 29.0 | 28.029.00 | 9616.10.00 | Vaporizadores de toucador, suas armações e cabeças de armações |
+| 30.0 | 28.030.00 | 9616.20.00 | Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador |
+| 31.0 | 28.031.00 | 4202.1 | Malas e maletas de toucador |
+| 32.0 | 28.032.00 | 9615 | Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (“pinceguiches”), onduladores, bobs (rolos) e artefatos semelhantes para penteados, e suas partes |
+| 33.0 | 28.033.00 | 3923.30.00<br>3924.90.00<br>3924.10.00<br>4014.90.90 7010.20.00 | Mamadeiras |
+| 34.0 | 28.034.00 | 4014.90.90 | Chupetas e bicos para mamadeiras e para chupetas |
+| 35.0 | 28.035.00 | 1211.90.90 | Outras plantas e partes, para perfumaria, medicina e semelhantes |
+| 36.0 | 28.036.00 | 3926.20.00 | Vestuário e seus acessórios, de plásticos, inclusive luvas |
+| 37.0 | 28.037.00 | 3926.40.00 | Estatuetas e outros objetos de ornamentação, de plásticos |
+| 38.0 | 28.038.00 | 3926.90.90 | Outras obras de plásticos |
+| 39.0 | 28.039.00 | 4202.22.10 | Bolsas de folhas de plástico |
+| 40.0 | 28.040.00 | 4202.22.20 | Bolsas de matérias têxteis |
+| 41.0 | 28.041.00 | 4202.29.00 | Bolsas de outras matérias |
+| 42.0 | 28.042.00 | 4202.39.00 | Artigos de bolsos/bolsas, de outras matérias |
+| 43.0 | 28.043.00 | 4202.92.00 | Outros artefatos, de folhas de plásticos ou matérias têxteis |
+| 44.0 | 28.044.00 | 4202.99.00 | Outros artefatos, de outras matérias |
+| 45.0 | 28.045.00 | 4819.20.00 | Caixas e cartonagens, dobráveis, de papel/cartão, não ondulados |
+| 46.0 | 28.046.00 | 4819.40.00 | Outros sacos, bolsas e cartuchos, de papel ou cartão |
+| 47.0 | 28.047.00 | 4821.10.00 | Etiquetas de papel ou cartão, impressas |
+| 48.0 | 28.048.00 | 4911.10.90 | Outros impressos publicitários, catálogos comerciais e semelhantes |
+| 49.0 | 28.049.00 | 6115.99.00 | Outras meias de malha de outras matérias têxteis |
+| 50.0 | 28.050.00 | 6217.10.00 | Outros acessórios confeccionados, de vestuário |
+| 51.0 | 28.051.00 | 6302.60.00 | Roupas de toucador/cozinha, de tecidos atoalhados de algodão |
+| 52.0 | 28.052.00 | 6307.90.90 | Outros artefatos têxteis confeccionados |
+| 53.0 | 28.053.00 | 6506.99.00 | Chapéus e outros artefatos de outras matérias, exceto de malha |
+| 54.0 | 28.054.00 | 9505.90.00 | Artigos para outras festas, carnaval ou outros divertimentos |
+| 55.0 | 28.055.00 | Capítulo 33 | Produtos destinados à higiene bucal |
+| 56.0 | 28.056.00 | Capítulos 33 e 34 | Outros produtos cosméticos e de higiene pessoal não relacionados em outros itens deste anexo |
+| 57.0 | 28.057.00 | Capítulos 14, 39, 40, 44, 48, 63, 64, 65, 67, 70, 82, 90 e 96 | Outros artigos destinados a cuidados pessoais não relacionados em outros itens deste anexo |
+| 58.0 | 28.058.00 | Capítulos 39, 42, 48, 52, 61, 71, 83, 90 e 91 | Acessórios (por exemplo, bijuterias, relógios, óculos de sol, bolsas, mochilas, frasqueiras, carteiras, porta-cartões, porta-documentos, porta-celulares e embalagens presenteáveis (por exemplo, caixinhas de papel), entre outros itens assemelhados) |
+| 59.0 | 28.059.00 | Capítulos 61, 62 e 64 | Vestuário e seus acessórios; calçados, polainas e artefatos semelhantes, e suas partes |
+| 60.0 | 28.060.00 | Capítulos 42, 52, 55, 58, 63 e 65 | Outros artigos de vestuário em geral, exceto os relacionados no item anterior |
+| 61.0 | 28.061.00 | Capítulos 39, 40, 52, 56, 62, 63, 66, 69, 70, 73, 76, 82, 83, 84, 91, 94 e 96 | Artigos de casa |
+| 62.0 | 28.062.00 | Capítulos 13 e 15 a 23 | Produtos das indústrias alimentares e bebidas |
+| 63.0 | 28.063.00 | Capítulos 22, 27, 28, 29, 33, 34, 35, 38, 39, 63, 68, 73, 84, 85 e 96 | Produtos de limpeza e conservação doméstica |
+| 64.0 | 28.064.00 | Capítulos 39, 49, 95, 96 | Artigos infantis |
+| 999.0 | 28.999.00 |  | Outros produtos comercializados pelo sistema de marketing direto porta-a-porta a consumidor final não relacionados em outros itens deste anexo |
 
 “.
 
@@ -153,7 +301,9 @@ I - os itens 45.1 e 62.1 ao Anexo II:
 
 “
 
-<table><tbody><tr><td> <p>45.1</p> </td> <td> <p>01.045.01</p> </td> <td> <p>8433.90.90</p> </td> <td> <p>Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias</p> </td> </tr><tr><td> <p>62.1</p> </td> <td> <p>01.062.01</p> </td> <td> <p>8521.90.90</p> </td> <td> <p>Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos, dos tipos utilizados exclusivamente em veículos automotores</p> </td> </tr></tbody></table>
+| 45.1 | 01.045.01 | 8433.90.90 | Partes reconhecíveis como exclusiva ou principalmente destinadas às máquinas agrícolas ou rodoviárias |
+| --- | --- | --- | --- |
+| 62.1 | 01.062.01 | 8521.90.90 | Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos, dos tipos utilizados exclusivamente em veículos automotores |
 
 ”;
 
@@ -161,7 +311,10 @@ II - o itens 45.1, 59.1 e 80.0 ao Anexo XI:
 
 “
 
-<table><tbody><tr><td> <p>45.1</p> </td> <td> <p>10.045.01</p> </td> <td> <p>7217.20.90</p> </td> <td> <p>Outros fios de ferro ou aço, não ligados, galvanizados</p> </td> </tr><tr><td> <p>59.1</p> </td> <td> <p>10.059.01</p> </td> <td> <p>7323</p> </td> <td> <p>Esponjas, esfregões, luvas e artefatos semelhantes para limpeza, polimento e usos semelhantes, de ferro ou aço, exceto os de uso doméstico classificados na posição NCM 7323.10.00</p> </td> </tr><tr><td> <p>80.0</p> </td> <td> <p>10.080.00</p> </td> <td> <p>7009</p> </td> <td> <p>Espelhos de vidro, mesmo emoldurados, exceto os de uso automotivo</p> </td> </tr></tbody></table>
+| 45.1 | 10.045.01 | 7217.20.90 | Outros fios de ferro ou aço, não ligados, galvanizados |
+| --- | --- | --- | --- |
+| 59.1 | 10.059.01 | 7323 | Esponjas, esfregões, luvas e artefatos semelhantes para limpeza, polimento e usos semelhantes, de ferro ou aço, exceto os de uso doméstico classificados na posição NCM 7323.10.00 |
+| 80.0 | 10.080.00 | 7009 | Espelhos de vidro, mesmo emoldurados, exceto os de uso automotivo |
 
 “;
 
@@ -169,7 +322,8 @@ III - o item 12.0 ao Anexo XII:
 
 “
 
-<table><tbody><tr><td> <p>12.0</p> </td> <td> <p>11.012.00</p> </td> <td> <p>3923.2</p> </td> <td> <p>Sacos de lixo de conteúdo igual ou inferior a 100 litros</p> </td> </tr></tbody></table>
+| 12.0 | 11.012.00 | 3923.2 | Sacos de lixo de conteúdo igual ou inferior a 100 litros |
+| --- | --- | --- | --- |
 
 “;
 
@@ -177,7 +331,40 @@ IV - os itens 5.1, 6.1, 24.1, 24.2, 24.3, 24.4, 25.2, 44.2, 44.3, 44.4, 44.5, 44
 
 “
 
-<table><tbody><tr><td> <p>5.1</p> </td> <td> <p>17.005.01</p> </td> <td> <p>1806.90.00</p> </td> <td> <p>Ovos de páscoa de chocolate</p> </td> </tr><tr><td> <p>6.1</p> </td> <td> <p>17.006.01</p> </td> <td> <p>1806.10.00</p> </td> <td> <p>Cacau em pó, com adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg</p> </td> </tr><tr><td> <p>24.1</p> </td> <td> <p>17.024.01</p> </td> <td> <p>0406.10.10</p> </td> <td> <p>Queijo muçarela</p> </td> </tr><tr><td> <p>24.2</p> </td> <td> <p>17. 024.02</p> </td> <td> <p>0406.10.90</p> </td> <td> <p>Queijo minas frescal</p> </td> </tr><tr><td> <p>24.3</p> </td> <td> <p>17. 024.03</p> </td> <td> <p>0406.10.90</p> </td> <td> <p>Queijo ricota</p> </td> </tr><tr><td> <p>24.4</p> </td> <td> <p>17. 024.04</p> </td> <td> <p>0406.10.90</p> </td> <td> <p>Queijo <em>petit suisse</em></p> </td> </tr><tr><td> <p>25.2</p> </td> <td> <p>17.025.02</p> </td> <td> <p>0405.90.90</p> </td> <td> <p>Manteiga de garrafa</p> </td> </tr><tr><td> <p>44.2</p> </td> <td> <p>17.044.02</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo especial, em embalagem igual a 5 kg</p> </td> </tr><tr><td> <p>44.3</p> </td> <td> <p>17.044.03</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo especial, em embalagem superior a 5 kg e inferior ou igual a 25 Kg</p> </td> </tr><tr><td> <p>44.4</p> </td> <td> <p>17.044.04</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo especial, em embalagem superior a 25 kg e inferior ou igual a 50 Kg</p> </td> </tr><tr><td> <p>44.5</p> </td> <td> <p>17.044.05</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo comum, em embalagem igual a 5 kg</p> </td> </tr><tr><td> <p>44.6</p> </td> <td> <p>17.044.06</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo comum, em embalagem superior a 5 kg e inferior ou igual a 25 Kg</p> </td> </tr><tr><td> <p>44.7</p> </td> <td> <p>17.044.07</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo comum, em embalagem superior a 25 kg e inferior ou igual a 50 Kg</p> </td> </tr><tr><td> <p>44.8</p> </td> <td> <p>17.044.08</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo doméstica especial, em embalagem superior e igual a 5 Kg e inferior e igual a 10 Kg</p> </td> </tr><tr><td> <p>44.9</p> </td> <td> <p>17.044.09</p> </td> <td> <p>1101.00.10</p> </td> <td> <p>Farinha de trigo doméstica com fermento, em embalagem superior e igual a 5 Kg e inferior e igual a 10 kg</p> </td> </tr><tr><td> <p>46.1</p> </td> <td> <p>17.046.01</p> </td> <td> <p>1901.20.00<br> 1901.90.90</p> </td> <td> <p>Misturas e preparações para bolos e pães, em embalagem superior a 25 Kg e inferior ou igual a 50 Kg</p> </td> </tr><tr><td> <p>49.1</p> </td> <td> <p>17.049.01</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo</p> </td> </tr><tr><td> <p>49.2</p> </td> <td> <p>17.049.02</p> </td> <td> <p>1902.1</p> </td> <td> <p>Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo</p> </td> </tr><tr><td> <p>53.1</p> </td> <td> <p>17.053.01</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas derivados de farinha de trigo dos tipos “maisena” e “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial. Exceto o CEST 17.053.02 </p> </td> </tr><tr><td> <p>53.2</p> </td> <td> <p>17.053.02</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" </p> </td> </tr><tr><td> <p>54.1</p> </td> <td> <p>17.054.01</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas não derivados de farinha de trigo dos tipos “maisena” e “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial. Exceto o CEST 17.054.02 </p> </td> </tr><tr><td> <p>54.2</p> </td> <td> <p>17.054.02</p> </td> <td> <p>1905.31.00</p> </td> <td> <p>Biscoitos e bolachas não derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" </p> </td> </tr><tr><td> <p>56.1</p> </td> <td> <p>17.056.01</p> </td> <td> <p>1905.90.20</p> </td> <td> <p>Biscoitos e bolachas não derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" </p> </td> </tr><tr><td> <p>56.2</p> </td> <td> <p>17.056.02</p> </td> <td> <p>1905.90.20</p> </td> <td> <p>Outras bolachas, exceto casquinhas para sorvete e os biscoitos e bolachas relacionados nos CEST 17.056.00 e 17.056.01</p> </td> </tr><tr><td> <p>87.1</p> </td> <td> <p>17.087.01</p> </td> <td> <p>0203<br> 0206<br> 0209<br> 0210.1<br> 0210.99.00<br> 1501</p> </td> <td> <p>Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de suínos</p> </td> </tr><tr><td> <p>96.2</p> </td> <td> <p>17.096.02</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado em grãos, em embalagens de conteúdo inferior ou igual a 2 kg</p> </td> </tr><tr><td> <p>96.3</p> </td> <td> <p>17.096.03</p> </td> <td> <p>0901</p> </td> <td> <p>Café torrado em grãos, em embalagens de conteúdo superior a 2 kg</p> </td> </tr><tr><td> <p>110.0</p> </td> <td> <p>17.110.00</p> </td> <td> <p>2202.10.00</p> </td> <td> <p>Refrescos e outras bebidas prontas para beber à base de chá e mate</p> </td> </tr><tr><td> <p>111.0</p> </td> <td> <p>17.111.00</p> </td> <td> <p>2202.10.00</p> </td> <td> <p>Refrescos e outras bebidas não alcoólicas, exceto os refrigerantes e as demais bebidas nos CEST 03.007.00 e 17.110.00</p> </td> </tr><tr><td> <p>112.0</p> </td> <td> <p>17.112.00</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos</p> </td> </tr><tr><td> <p>113.0</p> </td> <td> <p>17.113.00</p> </td> <td> <p>2101.20<br> 2202.90.00</p> </td> <td> <p>Bebidas prontas à base de mate ou chá</p> </td> </tr><tr><td> <p>114.0</p> </td> <td> <p>17.114.00</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Bebidas prontas à base de café</p> </td> </tr><tr><td> <p>115.0</p> </td> <td> <p>17.115.00</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas</p> </td> </tr></tbody></table>
+| 5.1 | 17.005.01 | 1806.90.00 | Ovos de páscoa de chocolate |
+| --- | --- | --- | --- |
+| 6.1 | 17.006.01 | 1806.10.00 | Cacau em pó, com adição de açúcar ou de outros edulcorantes, em embalagens de conteúdo inferior ou igual a 1 kg |
+| 24.1 | 17.024.01 | 0406.10.10 | Queijo muçarela |
+| 24.2 | 17. 024.02 | 0406.10.90 | Queijo minas frescal |
+| 24.3 | 17. 024.03 | 0406.10.90 | Queijo ricota |
+| 24.4 | 17. 024.04 | 0406.10.90 | Queijo *petit suisse* |
+| 25.2 | 17.025.02 | 0405.90.90 | Manteiga de garrafa |
+| 44.2 | 17.044.02 | 1101.00.10 | Farinha de trigo especial, em embalagem igual a 5 kg |
+| 44.3 | 17.044.03 | 1101.00.10 | Farinha de trigo especial, em embalagem superior a 5 kg e inferior ou igual a 25 Kg |
+| 44.4 | 17.044.04 | 1101.00.10 | Farinha de trigo especial, em embalagem superior a 25 kg e inferior ou igual a 50 Kg |
+| 44.5 | 17.044.05 | 1101.00.10 | Farinha de trigo comum, em embalagem igual a 5 kg |
+| 44.6 | 17.044.06 | 1101.00.10 | Farinha de trigo comum, em embalagem superior a 5 kg e inferior ou igual a 25 Kg |
+| 44.7 | 17.044.07 | 1101.00.10 | Farinha de trigo comum, em embalagem superior a 25 kg e inferior ou igual a 50 Kg |
+| 44.8 | 17.044.08 | 1101.00.10 | Farinha de trigo doméstica especial, em embalagem superior e igual a 5 Kg e inferior e igual a 10 Kg |
+| 44.9 | 17.044.09 | 1101.00.10 | Farinha de trigo doméstica com fermento, em embalagem superior e igual a 5 Kg e inferior e igual a 10 kg |
+| 46.1 | 17.046.01 | 1901.20.00<br>1901.90.90 | Misturas e preparações para bolos e pães, em embalagem superior a 25 Kg e inferior ou igual a 50 Kg |
+| 49.1 | 17.049.01 | 1902.1 | Massas alimentícias do tipo sêmola, não cozidas, nem recheadas, nem preparadas de outro modo |
+| 49.2 | 17.049.02 | 1902.1 | Massas alimentícias do tipo granoduro, não cozidas, nem recheadas, nem preparadas de outro modo |
+| 53.1 | 17.053.01 | 1905.31.00 | Biscoitos e bolachas derivados de farinha de trigo dos tipos “maisena” e “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial. Exceto o CEST 17.053.02 |
+| 53.2 | 17.053.02 | 1905.31.00 | Biscoitos e bolachas derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" |
+| 54.1 | 17.054.01 | 1905.31.00 | Biscoitos e bolachas não derivados de farinha de trigo dos tipos “maisena” e “maria” e outros de consumo popular que não sejam adicionados de cacau, nem recheados, cobertos ou amanteigados, independentemente de sua denominação comercial. Exceto o CEST 17.054.02 |
+| 54.2 | 17.054.02 | 1905.31.00 | Biscoitos e bolachas não derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" |
+| 56.1 | 17.056.01 | 1905.90.20 | Biscoitos e bolachas não derivados de farinha de trigo dos tipos "cream cracker" e "água e sal" |
+| 56.2 | 17.056.02 | 1905.90.20 | Outras bolachas, exceto casquinhas para sorvete e os biscoitos e bolachas relacionados nos CEST 17.056.00 e 17.056.01 |
+| 87.1 | 17.087.01 | 0203<br>0206<br>0209<br>0210.1<br>0210.99.00<br>1501 | Carnes e demais produtos comestíveis frescos, resfriados, congelados, salgados, em salmoura, simplesmente temperados, secos ou defumados, resultantes do abate de suínos |
+| 96.2 | 17.096.02 | 0901 | Café torrado em grãos, em embalagens de conteúdo inferior ou igual a 2 kg |
+| 96.3 | 17.096.03 | 0901 | Café torrado em grãos, em embalagens de conteúdo superior a 2 kg |
+| 110.0 | 17.110.00 | 2202.10.00 | Refrescos e outras bebidas prontas para beber à base de chá e mate |
+| 111.0 | 17.111.00 | 2202.10.00 | Refrescos e outras bebidas não alcoólicas, exceto os refrigerantes e as demais bebidas nos CEST 03.007.00 e 17.110.00 |
+| 112.0 | 17.112.00 | 2202.90.00 | Néctares de frutas e outras bebidas não alcoólicas prontas para beber, exceto isotônicos e energéticos |
+| 113.0 | 17.113.00 | 2101.20<br>2202.90.00 | Bebidas prontas à base de mate ou chá |
+| 114.0 | 17.114.00 | 2202.90.00 | Bebidas prontas à base de café |
+| 115.0 | 17.115.00 | 2202.90.00 | Bebidas alimentares prontas à base de soja, leite ou cacau, inclusive os produtos denominados bebidas lácteas |
 
 “;
 
@@ -185,7 +372,8 @@ V - o item 5.1 ao Anexo XX:
 
 “
 
-<table><tbody><tr><td> <p>5.1</p> </td> <td> <p>19.005.01</p> </td> <td> <p>4202.1</p> <p>4202.9</p> </td> <td> <p>Baús, malas e maletas para viagem</p> </td> </tr></tbody></table>
+| 5.1 | 19.005.01 | 4202.1<br>4202.9 | Baús, malas e maletas para viagem |
+| --- | --- | --- | --- |
 
 ”;
 
@@ -193,7 +381,8 @@ VI - o item 32.1 ao Anexo XXI:
 
 “
 
-<table><tbody><tr><td> <p>32.1</p> </td> <td> <p>20.032.01</p> </td> <td> <p>3307.90.00</p> </td> <td> <p>Outros produtos de toucador preparados</p> </td> </tr></tbody></table>
+| 32.1 | 20.032.01 | 3307.90.00 | Outros produtos de toucador preparados |
+| --- | --- | --- | --- |
 
 “;
 
@@ -201,7 +390,15 @@ VII - os itens 53.1, 55.1, 67.1, 98.1, 123.0 ao 126.0 ao Anexo XXII:
 
 “
 
-<table><tbody><tr><td> <p>53.1</p> </td> <td> <p>21.053.01</p> </td> <td> <p>8517.12.31</p> </td> <td> <p>Telefones para redes celulares portáteis, exceto por satélite </p> </td> </tr><tr><td> <p>55.1</p> </td> <td> <p>21.055.01</p> </td> <td> <p>8517.18.99</p> </td> <td> <p>Outros aparelhos telefônicos</p> </td> </tr><tr><td> <p>67.1</p> </td> <td> <p>21.067.01</p> </td> <td> <p>8528.61.00</p> </td> <td> <p>Projetores dos tipos exclusiva ou principalmente utilizados num sistema automático para processamento de dados da posição 84.71</p> </td> </tr><tr><td> <p>98.1</p> </td> <td> <p>21.098.01</p> </td> <td> <p>8421.21.00</p> </td> <td> <p>Outros aparelhos elétricos para filtrar ou depurar água</p> </td> </tr><tr><td> <p>123.0</p> </td> <td> <p>21.123.00</p> </td> <td> <p>9405.10</p> <p>9405.9</p> </td> <td> <p>Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública, e suas partes</p> </td> </tr><tr><td> <p>124.0</p> </td> <td> <p>21.124.00</p> </td> <td> <p>9405.20.00</p> <p>9405.9</p> </td> <td> <p>Abajures de cabeceiras, de escritório e lampadários de interior, elétricos e suas partes</p> </td> </tr><tr><td> <p>125.0</p> </td> <td> <p>21.125.00</p> </td> <td> <p>9405.40</p> <p>9405.9</p> </td> <td> <p>Outros aparelhos elétricos de iluminação e suas partes</p> </td> </tr><tr><td> <p>126.0</p> </td> <td> <p>21.126.00</p> </td> <td> <p>8542.31.90</p> </td> <td> <p>Microprocessador</p> </td> </tr></tbody></table>
+| 53.1 | 21.053.01 | 8517.12.31 | Telefones para redes celulares portáteis, exceto por satélite |
+| --- | --- | --- | --- |
+| 55.1 | 21.055.01 | 8517.18.99 | Outros aparelhos telefônicos |
+| 67.1 | 21.067.01 | 8528.61.00 | Projetores dos tipos exclusiva ou principalmente utilizados num sistema automático para processamento de dados da posição 84.71 |
+| 98.1 | 21.098.01 | 8421.21.00 | Outros aparelhos elétricos para filtrar ou depurar água |
+| 123.0 | 21.123.00 | 9405.10<br>9405.9 | Lustres e outros aparelhos elétricos de iluminação, próprios para serem suspensos ou fixados no teto ou na parede, exceto os dos tipos utilizados na iluminação pública, e suas partes |
+| 124.0 | 21.124.00 | 9405.20.00<br>9405.9 | Abajures de cabeceiras, de escritório e lampadários de interior, elétricos e suas partes |
+| 125.0 | 21.125.00 | 9405.40<br>9405.9 | Outros aparelhos elétricos de iluminação e suas partes |
+| 126.0 | 21.126.00 | 8542.31.90 | Microprocessador |
 
 “;
 
@@ -209,7 +406,8 @@ VIII - o item 3.0 ao Anexo XXV:
 
 “
 
-<table><tbody><tr><td> <p>3.0</p> </td> <td> <p>24.003.00</p> </td> <td> <p>3204</p> <p>3205.00.00</p> <p>3206</p> <p>32.12</p> </td> <td> <p>Corantes para aplicação em bases, tintas e vernizes</p> <p> </p> </td> </tr></tbody></table>
+| 3.0 | 24.003.00 | 3204<br>3205.00.00<br>3206<br>32.12 | Corantes para aplicação em bases, tintas e vernizes |
+| --- | --- | --- | --- |
 
 “.
 
@@ -255,7 +453,8 @@ No item 112.0 do item IV do Convênio ICMS 53/16, de 8 de julho de 2016, republi
 
 “...
 
-<table><tbody><tr><td> <p>112.0</p> </td> <td> <p>17.112.0</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Néctares...</p> </td> </tr></tbody></table>
+| 112.0 | 17.112.0 | 2202.90.00 | Néctares... |
+| --- | --- | --- | --- |
 
 ...”
 
@@ -263,6 +462,7 @@ No item 112.0 do item IV do Convênio ICMS 53/16, de 8 de julho de 2016, republi
 
 “...
 
-<table><tbody><tr><td> <p>112.0</p> </td> <td> <p>17.112.00</p> </td> <td> <p>2202.90.00</p> </td> <td> <p>Néctares...</p> </td> </tr></tbody></table>
+| 112.0 | 17.112.00 | 2202.90.00 | Néctares... |
+| --- | --- | --- | --- |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

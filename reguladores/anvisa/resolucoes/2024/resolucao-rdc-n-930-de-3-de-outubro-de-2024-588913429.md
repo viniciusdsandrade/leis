@@ -27,13 +27,163 @@ A DIRETORIA COLEGIADA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso da 
 
 I - inclusão das seguintes monografias de uso interno:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Insumo</p></td>      <td rowspan="1" colspan="1"><p>Potência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Abies nigra</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Acidum aceticum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Acidum benzoicum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Acidum fluoricum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Acidum lacticum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Acidum muriaticum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Acidum nitricum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Acidum phosphoricum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9</p></td>      <td rowspan="1" colspan="1"><p>Acidum picricum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Acidum sulphuricum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Agaricus muscarius</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Agnus castus</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Agraphis nutans</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Aloe socotrina</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Ambra grisea</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Ammonium carbonicum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Ammonium muriaticum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Anacardium occidentale</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Argentum metallicum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Arsenicum iodatum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Asafoetida</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Aspidosperma</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Aurum metallicum</p></td>      <td rowspan="1" colspan="1"><p>12 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Baptisia tinctoria</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Baryta acetica</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Baryta iodata</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Bellis perennis</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Bismuthum subnitricum</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Blatta orientalis</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Cactus grandiflorus</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Caladium seguinum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Calcarea iodata</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Calcarea sulphurica</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Camphora</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>Capsicum annuum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36</p></td>      <td rowspan="1" colspan="1"><p>Caulophyllum</p></td>      <td rowspan="1" colspan="1"><p>5CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37</p></td>      <td rowspan="1" colspan="1"><p>Chimaphila umbellata</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38</p></td>      <td rowspan="1" colspan="1"><p>Chininum sulphuricum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39</p></td>      <td rowspan="1" colspan="1"><p>Chionanthus virginica</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40</p></td>      <td rowspan="1" colspan="1"><p>Cholesterinum</p></td>      <td rowspan="1" colspan="1"><p>12 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>Cicuta virosa</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>42</p></td>      <td rowspan="1" colspan="1"><p>Cina</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>Cinnabaris</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44</p></td>      <td rowspan="1" colspan="1"><p>Clematis erecta</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>Clematis vitalba</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>46</p></td>      <td rowspan="1" colspan="1"><p>Coccus cacti</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>Colchicum autumnale</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>48</p></td>      <td rowspan="1" colspan="1"><p>Collinsonia canadensis</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>49</p></td>      <td rowspan="1" colspan="1"><p>Condurango</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>50</p></td>      <td rowspan="1" colspan="1"><p>Copaiva officinalis</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>51</p></td>      <td rowspan="1" colspan="1"><p>Crataegus</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52</p></td>      <td rowspan="1" colspan="1"><p>Crocus sativus</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53</p></td>      <td rowspan="1" colspan="1"><p>Crotalus horridus</p></td>      <td rowspan="1" colspan="1"><p>12 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54</p></td>      <td rowspan="1" colspan="1"><p>Croton tiglium</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55</p></td>      <td rowspan="1" colspan="1"><p>Cuprum metallicum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>56</p></td>      <td rowspan="1" colspan="1"><p>Cyclamen europaeum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>57</p></td>      <td rowspan="1" colspan="1"><p>Dioscorea villosa</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>58</p></td>      <td rowspan="1" colspan="1"><p>Dolichos pruriens</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>59</p></td>      <td rowspan="1" colspan="1"><p>Equisetum hyemale</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60</p></td>      <td rowspan="1" colspan="1"><p>Eucalyptus globulus</p></td>      <td rowspan="1" colspan="1"><p>3 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>Euphrasia</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>62</p></td>      <td rowspan="1" colspan="1"><p>Folliculinum</p></td>      <td rowspan="1" colspan="1"><p>12 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63</p></td>      <td rowspan="1" colspan="1"><p>Fucus vesiculosus</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>64</p></td>      <td rowspan="1" colspan="1"><p>Ginkgo biloba</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>65</p></td>      <td rowspan="1" colspan="1"><p>Gnaphalium polycephalum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>66</p></td>      <td rowspan="1" colspan="1"><p>Gossypium herbaceum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>Grindelia robusta</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>Guaiacum officinale</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>69</p></td>      <td rowspan="1" colspan="1"><p>Helonias dioica</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>    </tbody>   </table>
+|  | Insumo | Potência |
+| --- | --- | --- |
+| 1 | Abies nigra | 6 CH |
+| 2 | Acidum aceticum | 6 CH |
+| 3 | Acidum benzoicum | 6 CH |
+| 4 | Acidum fluoricum | 6 CH |
+| 5 | Acidum lacticum | 6 CH |
+| 6 | Acidum muriaticum | 6 CH |
+| 7 | Acidum nitricum | 6 CH |
+| 8 | Acidum phosphoricum | 6 CH |
+| 9 | Acidum picricum | 6 CH |
+| 10 | Acidum sulphuricum | 6 CH |
+| 11 | Agaricus muscarius | 6 CH |
+| 12 | Agnus castus | 6 CH |
+| 13 | Agraphis nutans | 5 CH |
+| 14 | Aloe socotrina | 5 CH |
+| 15 | Ambra grisea | 6 CH |
+| 16 | Ammonium carbonicum | 6 CH |
+| 17 | Ammonium muriaticum | 6 CH |
+| 18 | Anacardium occidentale | 6 CH |
+| 19 | Argentum metallicum | 6 CH |
+| 20 | Arsenicum iodatum | 6 CH |
+| 21 | Asafoetida | 6 CH |
+| 22 | Aspidosperma | 3CH |
+| 23 | Aurum metallicum | 12 CH |
+| 24 | Baptisia tinctoria | 5 CH |
+| 25 | Baryta acetica | 6 CH |
+| 26 | Baryta iodata | 6 CH |
+| 27 | Bellis perennis | 5 CH |
+| 28 | Bismuthum subnitricum | 6CH |
+| 29 | Blatta orientalis | 6 CH |
+| 30 | Cactus grandiflorus | 5 CH |
+| 31 | Caladium seguinum | 6 CH |
+| 32 | Calcarea iodata | 6 CH |
+| 33 | Calcarea sulphurica | 6 CH |
+| 34 | Camphora | 6 CH |
+| 35 | Capsicum annuum | 6 CH |
+| 36 | Caulophyllum | 5CH |
+| 37 | Chimaphila umbellata | 6 CH |
+| 38 | Chininum sulphuricum | 6 CH |
+| 39 | Chionanthus virginica | 6 CH |
+| 40 | Cholesterinum | 12 CH |
+| 41 | Cicuta virosa | 6 CH |
+| 42 | Cina | 6 CH |
+| 43 | Cinnabaris | 6 CH |
+| 44 | Clematis erecta | 6 CH |
+| 45 | Clematis vitalba | 6 CH |
+| 46 | Coccus cacti | 6 CH |
+| 47 | Colchicum autumnale | 6 CH |
+| 48 | Collinsonia canadensis | 5 CH |
+| 49 | Condurango | 5 CH |
+| 50 | Copaiva officinalis | 5 CH |
+| 51 | Crataegus | 3CH |
+| 52 | Crocus sativus | 6 CH |
+| 53 | Crotalus horridus | 12 CH |
+| 54 | Croton tiglium | 6 CH |
+| 55 | Cuprum metallicum | 6 CH |
+| 56 | Cyclamen europaeum | 6 CH |
+| 57 | Dioscorea villosa | 6 CH |
+| 58 | Dolichos pruriens | 6 CH |
+| 59 | Equisetum hyemale | 5 CH |
+| 60 | Eucalyptus globulus | 3 CH |
+| 61 | Euphrasia | 6 CH |
+| 62 | Folliculinum | 12 CH |
+| 63 | Fucus vesiculosus | 3CH |
+| 64 | Ginkgo biloba | 5 CH |
+| 65 | Gnaphalium polycephalum | 6 CH |
+| 66 | Gossypium herbaceum | 6 CH |
+| 67 | Grindelia robusta | 6 CH |
+| 68 | Guaiacum officinale | 6CH |
+| 69 | Helonias dioica | 6 CH |
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>70</p></td>      <td rowspan="1" colspan="1"><p>Histaminum</p></td>      <td rowspan="1" colspan="1"><p>30 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>71</p></td>      <td rowspan="1" colspan="1"><p>Hydrocotyle asiatica</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>72</p></td>      <td rowspan="1" colspan="1"><p>Hyoscyamus niger</p></td>      <td rowspan="1" colspan="1"><p>12 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>73</p></td>      <td rowspan="1" colspan="1"><p>Influenzinum</p></td>      <td rowspan="1" colspan="1"><p>15 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>74</p></td>      <td rowspan="1" colspan="1"><p>Iodum</p></td>      <td rowspan="1" colspan="1"><p>15 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>75</p></td>      <td rowspan="1" colspan="1"><p>Kali bromatum</p></td>      <td rowspan="1" colspan="1"><p>9 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>76</p></td>      <td rowspan="1" colspan="1"><p>Kali carbonicum</p></td>      <td rowspan="1" colspan="1"><p>15 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>77</p></td>      <td rowspan="1" colspan="1"><p>Kali chloricum</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>78</p></td>      <td rowspan="1" colspan="1"><p>Kali iodatum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>79</p></td>      <td rowspan="1" colspan="1"><p>Kali muriaticum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>80</p></td>      <td rowspan="1" colspan="1"><p>Kali sulphuricum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81</p></td>      <td rowspan="1" colspan="1"><p>Kreosotum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>82</p></td>      <td rowspan="1" colspan="1"><p>Leptandra virginica</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83</p></td>      <td rowspan="1" colspan="1"><p>Lilium tigrinum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>84</p></td>      <td rowspan="1" colspan="1"><p>Luffa operculata</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>85</p></td>      <td rowspan="1" colspan="1"><p>Magnesia carbonica</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>86</p></td>      <td rowspan="1" colspan="1"><p>Magnesia muriatica</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>87</p></td>      <td rowspan="1" colspan="1"><p>Manganum aceticum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>88</p></td>      <td rowspan="1" colspan="1"><p>Mentha piperita</p></td>      <td rowspan="1" colspan="1"><p>3 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>89</p></td>      <td rowspan="1" colspan="1"><p>Mercurius corrosivus</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>90</p></td>      <td rowspan="1" colspan="1"><p>Mercurius dulcis</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>91</p></td>      <td rowspan="1" colspan="1"><p>Mercurius iodatus flavus</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>92</p></td>      <td rowspan="1" colspan="1"><p>Mercurius iodatus ruber</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>93</p></td>      <td rowspan="1" colspan="1"><p>Mezereum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>94</p></td>      <td rowspan="1" colspan="1"><p>Guaco</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>95</p></td>      <td rowspan="1" colspan="1"><p>Natrum carbonicum</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>96</p></td>      <td rowspan="1" colspan="1"><p>Natrum phosphoricum</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>97</p></td>      <td rowspan="1" colspan="1"><p>Natrum sulfuricum</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>98</p></td>      <td rowspan="1" colspan="1"><p>Nux moschata</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>99</p></td>      <td rowspan="1" colspan="1"><p>Pareira brava</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>100</p></td>      <td rowspan="1" colspan="1"><p>Paullinia sorbilis</p></td>      <td rowspan="1" colspan="1"><p>5CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>101</p></td>      <td rowspan="1" colspan="1"><p>Peumus boldus</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>102</p></td>      <td rowspan="1" colspan="1"><p>Piper methysticum</p></td>      <td rowspan="1" colspan="1"><p>5CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>103</p></td>      <td rowspan="1" colspan="1"><p>Platinum metallicum</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>104</p></td>      <td rowspan="1" colspan="1"><p>Plumbum metallicum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>105</p></td>      <td rowspan="1" colspan="1"><p>Polygonum punctatum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>106</p></td>      <td rowspan="1" colspan="1"><p>Primula veris</p></td>      <td rowspan="1" colspan="1"><p>5CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>107</p></td>      <td rowspan="1" colspan="1"><p>Quercus glandium spiritus</p></td>      <td rowspan="1" colspan="1"><p>5CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>108</p></td>      <td rowspan="1" colspan="1"><p>Ranunculus bulbosus</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>109</p></td>      <td rowspan="1" colspan="1"><p>Raphanus sativus</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>110</p></td>      <td rowspan="1" colspan="1"><p>Ratanhia</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>111</p></td>      <td rowspan="1" colspan="1"><p>Rauwolfia serpentina</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>112</p></td>      <td rowspan="1" colspan="1"><p>Rhamnus purshiana</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>113</p></td>      <td rowspan="1" colspan="1"><p>Rheum officinale</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>114</p></td>      <td rowspan="1" colspan="1"><p>Ricinus communis</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>115</p></td>      <td rowspan="1" colspan="1"><p>Sabal serrulata</p></td>      <td rowspan="1" colspan="1"><p>4 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>116</p></td>      <td rowspan="1" colspan="1"><p>Sabina</p></td>      <td rowspan="1" colspan="1"><p>5CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>117</p></td>      <td rowspan="1" colspan="1"><p><em>Salvia officinalis</em>L</p></td>      <td rowspan="1" colspan="1"><p>TM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>118</p></td>      <td rowspan="1" colspan="1"><p>Sarsaparilla</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>119</p></td>      <td rowspan="1" colspan="1"><p>Secale cornutum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>120</p></td>      <td rowspan="1" colspan="1"><p>Selenium</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>121</p></td>      <td rowspan="1" colspan="1"><p>Senecio aureus</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>122</p></td>      <td rowspan="1" colspan="1"><p>Senna</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>123</p></td>      <td rowspan="1" colspan="1"><p>Solidago virgaurea</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>124</p></td>      <td rowspan="1" colspan="1"><p>Spigelia anthelmia</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>125</p></td>      <td rowspan="1" colspan="1"><p>Sterculia acuminata</p></td>      <td rowspan="1" colspan="1"><p>TM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>126</p></td>      <td rowspan="1" colspan="1"><p>Stramonium</p></td>      <td rowspan="1" colspan="1"><p>12 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>127</p></td>      <td rowspan="1" colspan="1"><p>Sulphur iodatum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>128</p></td>      <td rowspan="1" colspan="1"><p>Eugenia jambosa</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>129</p></td>      <td rowspan="1" colspan="1"><p>Tabacum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>130</p></td>      <td rowspan="1" colspan="1"><p>Taraxacum officinale</p></td>      <td rowspan="1" colspan="1"><p>3 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>131</p></td>      <td rowspan="1" colspan="1"><p>Terebinthina</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>132</p></td>      <td rowspan="1" colspan="1"><p>Thyroidinum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>133</p></td>      <td rowspan="1" colspan="1"><p>Urtica urens</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>134</p></td>      <td rowspan="1" colspan="1"><p>Uva ursi</p></td>      <td rowspan="1" colspan="1"><p>3 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>135</p></td>      <td rowspan="1" colspan="1"><p>Verbascum thapsus</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>136</p></td>      <td rowspan="1" colspan="1"><p>Verbena officinalis L.</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>137</p></td>      <td rowspan="1" colspan="1"><p>Viburnum opulus</p></td>      <td rowspan="1" colspan="1"><p>5 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>138</p></td>      <td rowspan="1" colspan="1"><p>Viola odorata</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>139</p></td>      <td rowspan="1" colspan="1"><p>Viscum album</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>140</p></td>      <td rowspan="1" colspan="1"><p>Zingiber officinale</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>    </tbody>   </table>
+| 70 | Histaminum | 30 CH |
+| --- | --- | --- |
+| 71 | Hydrocotyle asiatica | 5 CH |
+| 72 | Hyoscyamus niger | 12 CH |
+| 73 | Influenzinum | 15 CH |
+| 74 | Iodum | 15 CH |
+| 75 | Kali bromatum | 9 CH |
+| 76 | Kali carbonicum | 15 CH |
+| 77 | Kali chloricum | 5 CH |
+| 78 | Kali iodatum | 6 CH |
+| 79 | Kali muriaticum | 6 CH |
+| 80 | Kali sulphuricum | 6 CH |
+| 81 | Kreosotum | 6 CH |
+| 82 | Leptandra virginica | 6 CH |
+| 83 | Lilium tigrinum | 6 CH |
+| 84 | Luffa operculata | 6 CH |
+| 85 | Magnesia carbonica | 6 CH |
+| 86 | Magnesia muriatica | 6 CH |
+| 87 | Manganum aceticum | 6 CH |
+| 88 | Mentha piperita | 3 CH |
+| 89 | Mercurius corrosivus | 6CH |
+| 90 | Mercurius dulcis | 6CH |
+| 91 | Mercurius iodatus flavus | 6 CH |
+| 92 | Mercurius iodatus ruber | 6CH |
+| 93 | Mezereum | 6 CH |
+| 94 | Guaco | 6CH |
+| 95 | Natrum carbonicum | 6CH |
+| 96 | Natrum phosphoricum | 6CH |
+| 97 | Natrum sulfuricum | 6CH |
+| 98 | Nux moschata | 6CH |
+| 99 | Pareira brava | 3CH |
+| 100 | Paullinia sorbilis | 5CH |
+| 101 | Peumus boldus | 3CH |
+| 102 | Piper methysticum | 5CH |
+| 103 | Platinum metallicum | 6CH |
+| 104 | Plumbum metallicum | 6 CH |
+| 105 | Polygonum punctatum | 6 CH |
+| 106 | Primula veris | 5CH |
+| 107 | Quercus glandium spiritus | 5CH |
+| 108 | Ranunculus bulbosus | 6CH |
+| 109 | Raphanus sativus | 6CH |
+| 110 | Ratanhia | 6CH |
+| 111 | Rauwolfia serpentina | 5 CH |
+| 112 | Rhamnus purshiana | 3CH |
+| 113 | Rheum officinale | 6 CH |
+| 114 | Ricinus communis | 6CH |
+| 115 | Sabal serrulata | 4 CH |
+| 116 | Sabina | 5CH |
+| 117 | *Salvia officinalis*L | TM |
+| 118 | Sarsaparilla | 5 CH |
+| 119 | Secale cornutum | 6 CH |
+| 120 | Selenium | 6 CH |
+| 121 | Senecio aureus | 5 CH |
+| 122 | Senna | 6CH |
+| 123 | Solidago virgaurea | 5 CH |
+| 124 | Spigelia anthelmia | 6 CH |
+| 125 | Sterculia acuminata | TM |
+| 126 | Stramonium | 12 CH |
+| 127 | Sulphur iodatum | 6 CH |
+| 128 | Eugenia jambosa | 6 CH |
+| 129 | Tabacum | 6 CH |
+| 130 | Taraxacum officinale | 3 CH |
+| 131 | Terebinthina | 6 CH |
+| 132 | Thyroidinum | 6 CH |
+| 133 | Urtica urens | 5 CH |
+| 134 | Uva ursi | 3 CH |
+| 135 | Verbascum thapsus | 6 CH |
+| 136 | Verbena officinalis L. | 5 CH |
+| 137 | Viburnum opulus | 5 CH |
+| 138 | Viola odorata | 6 CH |
+| 139 | Viscum album | 6 CH |
+| 140 | Zingiber officinale | 6 CH |
 
 II - inclusão do Capítulo de uso externo, com 8 monografias:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Insumo</p></td>      <td rowspan="1" colspan="1"><p>Potência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Capsicum annuum</p></td>      <td rowspan="1" colspan="1"><p>6 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Cineraria maritima</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Clematis vitalba</p></td>      <td rowspan="1" colspan="1"><p>TM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>Collinsonia canadensis</p></td>      <td rowspan="1" colspan="1"><p>TM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Euphrasia</p></td>      <td rowspan="1" colspan="1"><p>3CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6</p></td>      <td rowspan="1" colspan="1"><p>Hydrocotyle asiatica</p></td>      <td rowspan="1" colspan="1"><p>3 CH</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7</p></td>      <td rowspan="1" colspan="1"><p>Polygonum punctatum</p></td>      <td rowspan="1" colspan="1"><p>TM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8</p></td>      <td rowspan="1" colspan="1"><p>Ranunculus bulbosus</p></td>      <td rowspan="1" colspan="1"><p>6CH</p></td>     </tr>    </tbody>   </table>
+|  | Insumo | Potência |
+| --- | --- | --- |
+| 1 | Capsicum annuum | 6 CH |
+| 2 | Cineraria maritima | 3CH |
+| 3 | Clematis vitalba | TM |
+| 4 | Collinsonia canadensis | TM |
+| 5 | Euphrasia | 3CH |
+| 6 | Hydrocotyle asiatica | 3 CH |
+| 7 | Polygonum punctatum | TM |
+| 8 | Ranunculus bulbosus | 6CH |
 
 **Art. 3º** A publicação do Formulário Homeopático da Farmacopeia Brasileira, 3ª edição, se dará por meio eletrônico, no sítio eletrônico da Anvisa.
 

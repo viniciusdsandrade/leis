@@ -47,4 +47,6 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>IBGE</p></td><td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td><td rowspan="1" colspan="1"><p>CNES</p></td><td rowspan="1" colspan="1"><p>GESTÃO</p></td><td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td><td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td><td rowspan="1" colspan="1"><p>AMAZÔNIA LEGAL</p></td><td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td rowspan="1" colspan="1"><p>VALOR ANUAL</p><p>R$</p></td></tr><tr><td rowspan="1" colspan="1"><p>PB</p></td><td rowspan="1" colspan="1"><p>251720</p></td><td rowspan="1" colspan="1"><p>VIEIRÓPOLIS</p></td><td rowspan="1" colspan="1"><p>0056693</p></td><td rowspan="1" colspan="1"><p>MUNICIPAL</p></td><td rowspan="1" colspan="1"><p>124374</p></td><td rowspan="1" colspan="1"><p>USB</p></td><td rowspan="1" colspan="1"><p>NÃO</p></td><td rowspan="1" colspan="1"><p>82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192</p></td><td rowspan="1" colspan="1"><p>157.500,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | AMAZÔNIA LEGAL | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL<br>R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | 251720 | VIEIRÓPOLIS | 0056693 | MUNICIPAL | 124374 | USB | NÃO | 82.50 - UNIDADE MÓVEL DE ATENDIMENTO PRÉ-HOSPITALAR USB 192 | 157.500,00 |

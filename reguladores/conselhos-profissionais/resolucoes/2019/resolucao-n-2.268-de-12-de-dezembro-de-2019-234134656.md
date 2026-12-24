@@ -39,115 +39,208 @@ Tesoureiro
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO ACRE
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>2.245.095,74</p></td><td><p>Despesas correntes</p></td><td><p>2.215.095,74</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>30.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>2.245.095,74</p></td><td><p>Total</p></td><td><p>2.245.095,74</p></td></tr></table>
+| Receitas correntes | 2.245.095,74 | Despesas correntes | 2.215.095,74 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 30.000,00 |
+| Total | 2.245.095,74 | Total | 2.245.095,74 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE ALAGOAS
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>5.296.273,10</p></td><td><p>Despesas correntes</p></td><td><p>5.298.273,10</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>600.000,00</p></td><td><p>Despesas de capital</p></td><td><p>598.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>5.896.273,10</p></td><td><p>Total</p></td><td><p>5.896.273,10</p></td></tr></table>
+| Receitas correntes | 5.296.273,10 | Despesas correntes | 5.298.273,10 |
+| --- | --- | --- | --- |
+| Receitas de capital | 600.000,00 | Despesas de capital | 598.000,00 |
+| Total | 5.896.273,10 | Total | 5.896.273,10 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO AMAZONAS
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>5.752.277,00</p></td><td><p>Despesas correntes</p></td><td><p>5.735.177,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>17.100,00</p></td></tr><tr><td><p>Total</p></td><td><p>5.752.277,00</p></td><td><p>Total</p></td><td><p>5.752.277,00</p></td></tr></table>
+| Receitas correntes | 5.752.277,00 | Despesas correntes | 5.735.177,00 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 17.100,00 |
+| Total | 5.752.277,00 | Total | 5.752.277,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO AMAPÁ
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>2.540.857,00</p></td><td><p>Despesas correntes</p></td><td><p>2.580.857,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>4.262.840,00</p></td><td><p>Despesas de capital</p></td><td><p>4.222.840,00</p></td></tr><tr><td><p>Total</p></td><td><p>6.803.697,00</p></td><td><p>Total</p></td><td><p>6.803.697,00</p></td></tr></table>
+| Receitas correntes | 2.540.857,00 | Despesas correntes | 2.580.857,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 4.262.840,00 | Despesas de capital | 4.222.840,00 |
+| Total | 6.803.697,00 | Total | 6.803.697,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DA BAHIA
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>29.380.755,00</p></td><td><p>Despesas correntes</p></td><td><p>29.330.755,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>9.220.748,00</p></td><td><p>Despesas de capital</p></td><td><p>9.220.748,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td><p>50.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>38.601.503,00</p></td><td><p>Total</p></td><td><p>38.601.503,00</p></td></tr></table>
+| Receitas correntes | 29.380.755,00 | Despesas correntes | 29.330.755,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 9.220.748,00 | Despesas de capital | 9.220.748,00 |
+|  |  | Reserva de Contingência | 50.000,00 |
+| Total | 38.601.503,00 | Total | 38.601.503,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO CEARÁ
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>21.075.870,00</p></td><td><p>Despesas correntes</p></td><td><p>19.998.610,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>1.650.000,00</p></td><td><p>Despesas de capital</p></td><td><p>2.500.000,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td><p>227.260,00</p></td></tr><tr><td><p>Total</p></td><td><p>22.725.870,00</p></td><td><p>Total</p></td><td><p>22.725.870,00</p></td></tr></table>
+| Receitas correntes | 21.075.870,00 | Despesas correntes | 19.998.610,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 1.650.000,00 | Despesas de capital | 2.500.000,00 |
+|  |  | Reserva de Contingência | 227.260,00 |
+| Total | 22.725.870,00 | Total | 22.725.870,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO DISTRITO FEDERAL
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>17.426.000,00</p></td><td><p>Despesas correntes</p></td><td><p>17.426.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>2.650.000,00</p></td><td><p>Despesas de capital</p></td><td><p>2.650.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>20.076.000,00</p></td><td><p>Total</p></td><td><p>20.076.000,00</p></td></tr></table>
+| Receitas correntes | 17.426.000,00 | Despesas correntes | 17.426.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 2.650.000,00 | Despesas de capital | 2.650.000,00 |
+| Total | 20.076.000,00 | Total | 20.076.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESPÍRITO SANTO
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>13.724.025,00</p></td><td><p>Despesas correntes</p></td><td><p>13.609.025,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>115.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>13.724.025,00</p></td><td><p>Total</p></td><td><p>13.724.025,00</p></td></tr></table>
+| Receitas correntes | 13.724.025,00 | Despesas correntes | 13.609.025,00 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 115.000,00 |
+| Total | 13.724.025,00 | Total | 13.724.025,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE GOIÁS
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>19.699.436,44</p></td><td><p>Despesas correntes</p></td><td><p>19.243.784,94</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>455.651,50</p></td></tr><tr><td><p>Total</p></td><td><p>19.699.436,44</p></td><td><p>Total</p></td><td><p>19.699.436,44</p></td></tr></table>
+| Receitas correntes | 19.699.436,44 | Despesas correntes | 19.243.784,94 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 455.651,50 |
+| Total | 19.699.436,44 | Total | 19.699.436,44 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MATO GROSSO
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>8.810.832,50</p></td><td><p>Despesas correntes</p></td><td><p>8.427.832,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>100.000,00</p></td><td><p>Despesas de capital</p></td><td><p>383.000,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td><p>100.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>8.910.832,50</p></td><td><p>Total</p></td><td><p>8.910.832,50</p></td></tr></table>
+| Receitas correntes | 8.810.832,50 | Despesas correntes | 8.427.832,50 |
+| --- | --- | --- | --- |
+| Receitas de capital | 100.000,00 | Despesas de capital | 383.000,00 |
+|  |  | Reserva de Contingência | 100.000,00 |
+| Total | 8.910.832,50 | Total | 8.910.832,50 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MATO GROSSO DO SUL
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>7.970.000,00</p></td><td><p>Despesas correntes</p></td><td><p>6.892.089,24</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>30.000,00</p></td><td><p>Despesas de capital</p></td><td><p>83.000,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td><p>1.024.910,76</p></td></tr><tr><td><p>Total</p></td><td><p>8.000.000,00</p></td><td><p>Total</p></td><td><p>8.000.000,00</p></td></tr></table>
+| Receitas correntes | 7.970.000,00 | Despesas correntes | 6.892.089,24 |
+| --- | --- | --- | --- |
+| Receitas de capital | 30.000,00 | Despesas de capital | 83.000,00 |
+|  |  | Reserva de Contingência | 1.024.910,76 |
+| Total | 8.000.000,00 | Total | 8.000.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE MINAS GERAIS
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>55.000.000,00</p></td><td><p>Despesas correntes</p></td><td><p>53.108.257,24</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>1.891.742,76</p></td></tr><tr><td><p>Total</p></td><td><p>55.000.000,00</p></td><td><p>Total</p></td><td><p>55.000.000,00</p></td></tr></table>
+| Receitas correntes | 55.000.000,00 | Despesas correntes | 53.108.257,24 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 1.891.742,76 |
+| Total | 55.000.000,00 | Total | 55.000.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO MARANHÃO
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>9.261.800,00</p></td><td><p>Despesas correntes</p></td><td><p>9.096.800,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>3.750.000,00</p></td><td><p>Despesas de capital</p></td><td><p>3.915.000,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td></td></tr><tr><td><p>Total</p></td><td><p>13.011.800,00</p></td><td><p>Total</p></td><td><p>13.011.800,00</p></td></tr></table>
+| Receitas correntes | 9.261.800,00 | Despesas correntes | 9.096.800,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 3.750.000,00 | Despesas de capital | 3.915.000,00 |
+|  |  | Reserva de Contingência |  |
+| Total | 13.011.800,00 | Total | 13.011.800,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PARÁ
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>11.732.000,00</p></td><td><p>Despesas correntes</p></td><td><p>11.149.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>164.000,00</p></td><td><p>Despesas de capital</p></td><td><p>547.000,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td><p>200.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>11.896.000,00</p></td><td><p>Total</p></td><td><p>11.896.000,00</p></td></tr></table>
+| Receitas correntes | 11.732.000,00 | Despesas correntes | 11.149.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 164.000,00 | Despesas de capital | 547.000,00 |
+|  |  | Reserva de Contingência | 200.000,00 |
+| Total | 11.896.000,00 | Total | 11.896.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DA PARAÍBA
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>6.883.035,00</p></td><td><p>Despesas correntes</p></td><td><p>6.567.385,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>15.000,00</p></td><td><p>Despesas de capital</p></td><td><p>330.650,00</p></td></tr><tr><td><p>Total</p></td><td><p>6.898.035,00</p></td><td><p>Total</p></td><td><p>6.898.035,00</p></td></tr></table>
+| Receitas correntes | 6.883.035,00 | Despesas correntes | 6.567.385,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 15.000,00 | Despesas de capital | 330.650,00 |
+| Total | 6.898.035,00 | Total | 6.898.035,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE PERNAMBUCO
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>20.800.000,00</p></td><td><p>Despesas correntes</p></td><td><p>20.800.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>4.000.000,00</p></td><td><p>Despesas de capital</p></td><td><p>4.000.000,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td></td></tr><tr><td><p>Total</p></td><td><p>24.800.000,00</p></td><td><p>Total</p></td><td><p>24.800.000,00</p></td></tr></table>
+| Receitas correntes | 20.800.000,00 | Despesas correntes | 20.800.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 4.000.000,00 | Despesas de capital | 4.000.000,00 |
+|  |  | Reserva de Contingência |  |
+| Total | 24.800.000,00 | Total | 24.800.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PARANÁ
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>34.100.368,54</p></td><td><p>Despesas correntes</p></td><td><p>35.892.074,17</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>3.824.205,63</p></td><td><p>Despesas de capital</p></td><td><p>2.032.500,00</p></td></tr><tr><td><p>Total</p></td><td><p>37.924.574,17</p></td><td><p>Total</p></td><td><p>37.924.574,17</p></td></tr></table>
+| Receitas correntes | 34.100.368,54 | Despesas correntes | 35.892.074,17 |
+| --- | --- | --- | --- |
+| Receitas de capital | 3.824.205,63 | Despesas de capital | 2.032.500,00 |
+| Total | 37.924.574,17 | Total | 37.924.574,17 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO PIAUÍ
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>6.331.002,50</p></td><td><p>Despesas correntes</p></td><td><p>5.871.002,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>460.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>6.331.002,50</p></td><td><p>Total</p></td><td><p>6.331.002,50</p></td></tr></table>
+| Receitas correntes | 6.331.002,50 | Despesas correntes | 5.871.002,50 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 460.000,00 |
+| Total | 6.331.002,50 | Total | 6.331.002,50 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>70.092.730,00</p></td><td><p>Despesas correntes</p></td><td><p>68.610.986,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>800.000,00</p></td><td><p>Despesas de capital</p></td><td><p>2.281.744,00</p></td></tr><tr><td><p>Total</p></td><td><p>70.892.730,00</p></td><td><p>Total</p></td><td><p>70.892.730,00</p></td></tr></table>
+| Receitas correntes | 70.092.730,00 | Despesas correntes | 68.610.986,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 800.000,00 | Despesas de capital | 2.281.744,00 |
+| Total | 70.892.730,00 | Total | 70.892.730,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RIO GRANDE DO NORTE
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>7.956.500,00</p></td><td><p>Despesas correntes</p></td><td><p>7.829.500,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>20.500,00</p></td><td><p>Despesas de capital</p></td><td><p>147.500,00</p></td></tr><tr><td><p>Total</p></td><td><p>7.977.000,00</p></td><td><p>Total</p></td><td><p>7.977.000,00</p></td></tr></table>
+| Receitas correntes | 7.956.500,00 | Despesas correntes | 7.829.500,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 20.500,00 | Despesas de capital | 147.500,00 |
+| Total | 7.977.000,00 | Total | 7.977.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE RONDÔNIA
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>5.097.418,73</p></td><td><p>Despesas correntes</p></td><td><p>4.907.778,86</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>892.230,44</p></td><td><p>Despesas de capital</p></td><td><p>1.081.870,31</p></td></tr><tr><td><p>Total</p></td><td><p>5.989.649,17</p></td><td><p>Total</p></td><td><p>5.989.649,17</p></td></tr></table>
+| Receitas correntes | 5.097.418,73 | Despesas correntes | 4.907.778,86 |
+| --- | --- | --- | --- |
+| Receitas de capital | 892.230,44 | Despesas de capital | 1.081.870,31 |
+| Total | 5.989.649,17 | Total | 5.989.649,17 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE RORAIMA
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>2.698.459,96</p></td><td><p>Despesas correntes</p></td><td><p>2.608.302,30</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>50.000,00</p></td><td><p>Despesas de capital</p></td><td><p>135.000,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de Contingência</p></td><td><p>5.157,66</p></td></tr><tr><td><p>Total</p></td><td><p>2.748.459,96</p></td><td><p>Total</p></td><td><p>2.748.459,96</p></td></tr></table>
+| Receitas correntes | 2.698.459,96 | Despesas correntes | 2.608.302,30 |
+| --- | --- | --- | --- |
+| Receitas de capital | 50.000,00 | Despesas de capital | 135.000,00 |
+|  |  | Reserva de Contingência | 5.157,66 |
+| Total | 2.748.459,96 | Total | 2.748.459,96 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>40.080.500,00</p></td><td><p>Despesas correntes</p></td><td><p>37.265.500,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>3.000.000,00</p></td><td><p>Despesas de capital</p></td><td><p>5.815.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>43.080.500,00</p></td><td><p>Total</p></td><td><p>43.080.500,00</p></td></tr></table>
+| Receitas correntes | 40.080.500,00 | Despesas correntes | 37.265.500,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 3.000.000,00 | Despesas de capital | 5.815.000,00 |
+| Total | 43.080.500,00 | Total | 43.080.500,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SANTA CATARINA
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>22.484.588,50</p></td><td><p>Despesas correntes</p></td><td><p>22.131.088,50</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>353.500,00</p></td></tr><tr><td><p>Total</p></td><td><p>22.484.588,50</p></td><td><p>Total</p></td><td><p>22.484.588,50</p></td></tr></table>
+| Receitas correntes | 22.484.588,50 | Despesas correntes | 22.131.088,50 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 353.500,00 |
+| Total | 22.484.588,50 | Total | 22.484.588,50 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SÃO PAULO
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>191.364.000,00</p></td><td><p>Despesas correntes</p></td><td><p>166.960.000,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>436.000,00</p></td><td><p>Despesas de capital</p></td><td><p>5.309.190,00</p></td></tr><tr><td></td><td></td><td><p>Reserva de</p><p>Contingência</p></td><td><p>19.530.810,00</p></td></tr><tr><td><p>Total</p></td><td><p>191.800.000,00</p></td><td><p>Total</p></td><td><p>191.800.000,00</p></td></tr></table>
+| Receitas correntes | 191.364.000,00 | Despesas correntes | 166.960.000,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 436.000,00 | Despesas de capital | 5.309.190,00 |
+|  |  | Reserva de<br>Contingência | 19.530.810,00 |
+| Total | 191.800.000,00 | Total | 191.800.000,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DE SERGIPE
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>6.172.110,00</p></td><td><p>Despesas correntes</p></td><td><p>5.617.110,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>90.000,00</p></td><td><p>Despesas de capital</p></td><td><p>645.000,00</p></td></tr><tr><td><p>Total</p></td><td><p>6.262.110,00</p></td><td><p>Total</p></td><td><p>6.262.110,00</p></td></tr></table>
+| Receitas correntes | 6.172.110,00 | Despesas correntes | 5.617.110,00 |
+| --- | --- | --- | --- |
+| Receitas de capital | 90.000,00 | Despesas de capital | 645.000,00 |
+| Total | 6.262.110,00 | Total | 6.262.110,00 |
 
 CONSELHO REGIONAL DE MEDICINA DO ESTADO DO TOCANTINS
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>4.850.065,42</p></td><td><p>Despesas correntes</p></td><td><p>4.831.065,42</p></td></tr><tr><td><p>Receitas de capital</p></td><td><p>589.200,00</p></td><td><p>Despesas de capital</p></td><td><p>608.200,00</p></td></tr><tr><td><p>Total</p></td><td><p>5.439.265,42</p></td><td><p>Total</p></td><td><p>5.439.265,42</p></td></tr></table>
+| Receitas correntes | 4.850.065,42 | Despesas correntes | 4.831.065,42 |
+| --- | --- | --- | --- |
+| Receitas de capital | 589.200,00 | Despesas de capital | 608.200,00 |
+| Total | 5.439.265,42 | Total | 5.439.265,42 |
 
 CONSELHO FEDERAL DE MEDICINA
 
-<table><tr></tr><tr><td><p>Receitas correntes</p></td><td><p>183.677.725,00</p></td><td><p>Despesas correntes</p></td><td><p>170.245.025,00</p></td></tr><tr><td><p>Receitas de capital</p></td><td></td><td><p>Despesas de capital</p></td><td><p>13.432.700,00</p></td></tr><tr><td><p>Total</p></td><td><p>183.677.725,00</p></td><td><p>Total</p></td><td><p>183.677.725,00</p></td></tr></table>
+| Receitas correntes | 183.677.725,00 | Despesas correntes | 170.245.025,00 |
+| --- | --- | --- | --- |
+| Receitas de capital |  | Despesas de capital | 13.432.700,00 |
+| Total | 183.677.725,00 | Total | 183.677.725,00 |
 
 MAURO LUIZ DE BRITTO RIBEIRO
 

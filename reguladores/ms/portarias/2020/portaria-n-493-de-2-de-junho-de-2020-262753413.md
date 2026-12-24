@@ -43,4 +43,20 @@ LUIZ OTAVIO FRANCO DUARTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Procedimento:</p></td><td><p>03.01.01.029-3 - ATENDIMENTO DE ADOLESCENTES EM CUMPRIMENTO DE MEDIDAS SOCIOEDUCATIVAS</p></td></tr><tr><td><p>Descrição</p></td><td><p>AVALIAÇÃO DO ESTADO GERAL DE SAÚDE DO(A) ADOLESCENTE EM ATENDIMENTO SOCIOEDUCATIVO, INCLUINDO TAMBÉM AVALIAÇÃO DO CRESCIMENTO E DESENVOLVIMENTO, SOLICITAÇÃO DE EXAMES DE ROTINA, TESTES RÁPIDOS PARA</p></td></tr><tr><td></td><td><p>INFECÇÕES SEXUALMENTE TRANSMISSÍVEIS E GRAVIDEZ, ATUALIZAÇÃO DO CARTÃO DE VACINAS (CONFORME CALENDÁRIO NACIONAL DE VACINAÇÃO), ORIENTAÇÕES SOBRE MÉTODOS CONTRACEPTIVOS, GRAVIDEZ, PARTO, PÓS PARTO E PUERPÉRIO,</p></td></tr><tr><td></td><td><p>AMAMENTAÇÃO, ATENÇÃO À SAÚDE MENTAL, POR MEIO DE CONSULTA DE ENFERMAGEM, CONSULTA MÉDICA, CONSULTA ODONTOLÓGICA, CONSULTA COM PROFISSIONAL DE SAÚDE MENTAL).</p></td></tr><tr><td><p>Instrumento de Registro</p></td><td><p>02- BPA/Individualizado</p><p>10 - eSUS- APS</p></td></tr><tr><td><p>Modalidade de Atendimento</p></td><td><p>01- Ambulatorial</p><p></p></td></tr><tr><td><p>Complexidade</p></td><td><p>Atenção Básica</p></td></tr><tr><td><p>Tipo de Financiamento</p></td><td><p>Atenção Básica (PAB)</p></td></tr><tr><td><p>Sexo</p></td><td><p>Ambos</p></td></tr><tr><td><p>Idade mínima</p></td><td><p>12 anos</p></td></tr><tr><td><p>Idade máxima</p></td><td><p>20 Anos</p></td></tr><tr><td><p>Valor do Serviço Ambulatorial (SA)</p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>Valor Ambulatorial</p><p>Total</p><p></p></td><td><p>R$ 0,00</p></td></tr><tr><td><p>CBO</p></td><td><p>2231F9, 223208, 223212, 223236, 223248, 223272, 223288, 223293, 223505, 223545, 223550, 223555, 223560, 223565, 225105, 225124, 225125, 225130, 225133, 2225139, 225142, 25154, 225170, 225195, 225250, 251510</p></td></tr><tr><td><p>Atributo Complementar</p></td><td><p>009- Exige Cartão Nacional do SUS</p></td></tr><tr><td><p>Renases</p></td><td><p>004 - Atendimento Clínico na Atenção Primária</p></td></tr></table>
+| Procedimento: | 03.01.01.029-3 - ATENDIMENTO DE ADOLESCENTES EM CUMPRIMENTO DE MEDIDAS SOCIOEDUCATIVAS |
+| --- | --- |
+| Descrição | AVALIAÇÃO DO ESTADO GERAL DE SAÚDE DO(A) ADOLESCENTE EM ATENDIMENTO SOCIOEDUCATIVO, INCLUINDO TAMBÉM AVALIAÇÃO DO CRESCIMENTO E DESENVOLVIMENTO, SOLICITAÇÃO DE EXAMES DE ROTINA, TESTES RÁPIDOS PARA |
+|  | INFECÇÕES SEXUALMENTE TRANSMISSÍVEIS E GRAVIDEZ, ATUALIZAÇÃO DO CARTÃO DE VACINAS (CONFORME CALENDÁRIO NACIONAL DE VACINAÇÃO), ORIENTAÇÕES SOBRE MÉTODOS CONTRACEPTIVOS, GRAVIDEZ, PARTO, PÓS PARTO E PUERPÉRIO, |
+|  | AMAMENTAÇÃO, ATENÇÃO À SAÚDE MENTAL, POR MEIO DE CONSULTA DE ENFERMAGEM, CONSULTA MÉDICA, CONSULTA ODONTOLÓGICA, CONSULTA COM PROFISSIONAL DE SAÚDE MENTAL). |
+| Instrumento de Registro | 02- BPA/Individualizado<br>10 - eSUS- APS |
+| Modalidade de Atendimento | 01- Ambulatorial |
+| Complexidade | Atenção Básica |
+| Tipo de Financiamento | Atenção Básica (PAB) |
+| Sexo | Ambos |
+| Idade mínima | 12 anos |
+| Idade máxima | 20 Anos |
+| Valor do Serviço Ambulatorial (SA) | R$ 0,00 |
+| Valor Ambulatorial<br>Total | R$ 0,00 |
+| CBO | 2231F9, 223208, 223212, 223236, 223248, 223272, 223288, 223293, 223505, 223545, 223550, 223555, 223560, 223565, 225105, 225124, 225125, 225130, 225133, 2225139, 225142, 25154, 225170, 225195, 225250, 251510 |
+| Atributo Complementar | 009- Exige Cartão Nacional do SUS |
+| Renases | 004 - Atendimento Clínico na Atenção Primária |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143625
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143625/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143625"
-sha256_texto: "94d5301db015d2d1bbb4f87ed1d77765684322c128e474ef8d2b24b38144961e"
+sha256_texto: "f3a5fd5e7e9e93914c6170d85e6aead833c63348adb88fe17c5fc3dd9f8c8a4b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CST nº 184, de 20 de outubro de 1989
@@ -25,7 +25,15 @@ O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO-SUBSTITUTO, no uso de suas atribuiçõe
 
 DECLARA que o valor do BTN Fiscal, no período de 17 a 23 de outubro de 1989, é o seguinte:
 
-<table>   <tr>    <td>    <p>DIA</p>    </td>    <td>    <p>VALOR (NCz$)</p>    </td>   </tr>   <tr>    <td>    <p>17.10.89</p>    </td>    <td>    <p>4,2469</p>    </td>   </tr>   <tr>    <td>    <p>18.10.89</p>    </td>    <td>    <p>4,3091</p>    </td>   </tr>   <tr>    <td>    <p>19.10.89</p>    </td>    <td>    <p>4,3723</p>    </td>   </tr>   <tr>    <td>    <p>20.10.89</p>    </td>    <td>    <p>4,4363</p>    </td>   </tr>   <tr>    <td>    <p>21.10.89</p>    </td>    <td>    <p>4,5014</p>    </td>   </tr>   <tr>    <td>    <p>22.10.89</p>    </td>    <td>    <p>4,5014</p>    </td>   </tr>   <tr>    <td>    <p>23.10.89</p>    </td>    <td>    <p>4,5014</p>    </td>   </tr>  </table>
+| DIA | VALOR (NCz$) |
+| --- | --- |
+| 17.10.89 | 4,2469 |
+| 18.10.89 | 4,3091 |
+| 19.10.89 | 4,3723 |
+| 20.10.89 | 4,4363 |
+| 21.10.89 | 4,5014 |
+| 22.10.89 | 4,5014 |
+| 23.10.89 | 4,5014 |
 
 PAULO BALTAZAR CARNEIRO
 

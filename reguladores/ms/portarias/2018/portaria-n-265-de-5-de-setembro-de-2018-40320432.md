@@ -29,4 +29,6 @@ CLAUDIA BRANDÃO GONÇALVES SILVA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.192095/2016-85</p></td><td><p>RUBY TORRES REYES</p></td><td><p>2901626</p></td><td><p>BA</p></td><td><p>CURAÇÁ/BA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.192095/2016-85 | RUBY TORRES REYES | 2901626 | BA | CURAÇÁ/BA |

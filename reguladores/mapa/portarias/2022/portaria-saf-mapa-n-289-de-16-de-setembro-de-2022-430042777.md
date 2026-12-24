@@ -41,4 +41,6 @@ Relação dos Municípios Folha Setembro 2022
 
 (Safra 2020/2021)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>Pilão Arcado</p></td>      <td rowspan="1" colspan="1"><p>2924405</p></td>     </tr>    </tbody>   </table>
+| UF | Município | IBGE |
+| --- | --- | --- |
+| BA | Pilão Arcado | 2924405 |

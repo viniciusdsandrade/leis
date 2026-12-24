@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52423/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52423/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52423"
-sha256_texto: "6b0fe2800517a7cf00db2532b1f31fee4f004cea24a15fd5771c843c5732a03d"
+sha256_texto: "3d2f3eaeabea69da8cfeffa5b8e01313e482b12026336cdcbd7a0692cf13b163"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Defis/SPO nº 154, de 5 de maio de 2014
@@ -25,7 +25,9 @@ A DELEGADA - ADJUNTA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE FISCA
 
 **Art. 1º** Baixar de ofício a inscrição no Cadastro Nacional da Pessoa Jurídica – CNPJ da pessoa jurídica abaixo relacionada, com fulcro no artigo 46 da Instrução Normativa RFB nº 1.183, de 2011:
 
-<table>   <tr>    <td>    <p>Empresa:</p>    </td>    <td>    <p>CNPJ nº:</p>    </td>    <td>    <p>Processo:</p>    </td>   </tr>   <tr>    <td>    <p>DISTRIBUIDORA PINHEIRÃO PEÇAS AUTOMOTIVAS LTDA. EPP</p>    </td>    <td>    <p>56.936.214/0001-29</p>    </td>    <td>    <p>19515.720242/2014-55</p>    </td>   </tr>  </table>
+| Empresa: | CNPJ nº: | Processo: |
+| --- | --- | --- |
+| DISTRIBUIDORA PINHEIRÃO PEÇAS AUTOMOTIVAS LTDA. EPP | 56.936.214/0001-29 | 19515.720242/2014-55 |
 
 **Art. 2º** A presente declaração de baixa baseia-se na falta de regularização cadastral, para a qual a contribuinte foi intimada, conforme o Edital de Intimação nº 13, de 26 de fevereiro de 2014, publicado no DOU nº 46, de 10 de março de 2014, pág. 123, Seção 3, constatando-se, assim, a inexistência de fato da mencionada pessoa jurídica, de acordo com os registros contidos no processo administrativo acima mencionado.
 

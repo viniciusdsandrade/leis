@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65206/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65206/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65206"
-sha256_texto: "092c9f71cf057fd1d51f1e02267c6e3a9d7901167f4becbdd14f30e47d62b5a6"
+sha256_texto: "54d75c97703febf827f6972d55ab575737a178e9c64cd6d634633c2b922d65ff"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/GUA nº 29, de 16 de junho de 2015
@@ -45,4 +45,11 @@ Relação dos CNPJ das pessoas jurídicas excluídas – Lote de exclusão: 12
 
 Nota Normas: Este ato foi originalmente publicado sem a ementa.
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>03.840.036/0001-71</p>  		</td>  		<td>  			<p>PROTELAB-COMÉRCIO  			DE EQUIPAMENTOS DE PROTEÇÃO LTDA -EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>43.623.792/0001-63</p>  		</td>  		<td>  			<p>GTEX  			BRASIL INDÚSTRIA E COMÉRCIO S.A</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>49.094.782/0001-64</p>  		</td>  		<td>  			<p>ESTRIGUARU  			INDÚSTRIA E COMÉRCIO LTDA -EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>65.793.192/0001-86</p>  		</td>  		<td>  			<p>A.  			CABINE MATERIAIS ELÉTRICOS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>67.465.658/0001-40</p>  		</td>  		<td>  			<p>LÂMINA  			ESPUMA BENEFICIADORA DE PAPEL, ESPUMA E PLÁSTICOS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>74.265.034/0001-44</p>  		</td>  		<td>  			<p>REAÇÃO  			QUÍMICA COMERCIAL LTDA -ME</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME |
+| --- | --- |
+| 03.840.036/0001-71 | PROTELAB-COMÉRCIO DE EQUIPAMENTOS DE PROTEÇÃO LTDA -EPP |
+| 43.623.792/0001-63 | GTEX BRASIL INDÚSTRIA E COMÉRCIO S.A |
+| 49.094.782/0001-64 | ESTRIGUARU INDÚSTRIA E COMÉRCIO LTDA -EPP |
+| 65.793.192/0001-86 | A. CABINE MATERIAIS ELÉTRICOS LTDA |
+| 67.465.658/0001-40 | LÂMINA ESPUMA BENEFICIADORA DE PAPEL, ESPUMA E PLÁSTICOS |
+| 74.265.034/0001-44 | REAÇÃO QUÍMICA COMERCIAL LTDA -ME |

@@ -31,13 +31,17 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia, o estabelecimento a seguir descrito.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/ MUNICÍPIO / UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓD. DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL SÃO RAFAEL/ SALVADOR/BA</p></td>      <td rowspan="1" colspan="1"><p>0003808</p></td>      <td rowspan="1" colspan="1"><p>27.372.066/0001-69</p></td>      <td rowspan="1" colspan="1"><p>Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia.</p></td>      <td rowspan="1" colspan="1"><p>25.01</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/ MUNICÍPIO / UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓD. DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| HOSPITAL SÃO RAFAEL/ SALVADOR/BA | 0003808 | 27.372.066/0001-69 | Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia. | 25.01 |
 
 **Art. 2º** Fica excluído o código de habilitação 25.01 - Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia do Hospital São Rafael.
 
 **Art. 3º** Fica habilitado como Unidade de Assistência de Alta Complexidade em Traumatologia e Ortopedia, o estabelecimento a seguir descrito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL / MUNICÍPIO/ UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓD. DE HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HOSPITAL MUNICIPAL DE SALVADOR HMS</p></td>      <td rowspan="1" colspan="1"><p>9443665</p></td>      <td rowspan="1" colspan="1"><p>13.927.801/0005-72</p></td>      <td rowspan="1" colspan="1"><p>Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia.</p></td>      <td rowspan="1" colspan="1"><p>25.01</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL / MUNICÍPIO/ UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓD. DE HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| HOSPITAL MUNICIPAL DE SALVADOR HMS | 9443665 | 13.927.801/0005-72 | Unidades de Assistência de Alta Complexidade em Traumatologia e Ortopedia. | 25.01 |
 
 **Art. 4°** O custeio da habilitação constante do art. 3º dar-se-á por meio de remanejamento de recursos do Teto de média e Alta Complexidade do Estado da Bahia.
 

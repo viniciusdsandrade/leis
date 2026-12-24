@@ -25,7 +25,11 @@ O MINISTRO DE ESTADO DA DEFESA, no uso da atribuição que lhe confere o art. 87
 
 44ª Reunião Deliberativa da Comissão Mista da Indústria de Defesa
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº DE ORDEM</p></td>      <td rowspan="1" colspan="1"><p>ED</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1.</p></td>      <td rowspan="1" colspan="1"><p>ANSCHUETZ DO BRASIL SISTEMAS MARÍTIMOS LTDA.</p></td>      <td rowspan="1" colspan="1"><p>15.867.253/0001-34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2.</p></td>      <td rowspan="1" colspan="1"><p>HENSOLDT DO BRASIL SEGURANÇA E DEFESA ELETRÔNICA E ÓPTICA LTDA.</p></td>      <td rowspan="1" colspan="1"><p>17.424.963/0001-15</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3.</p></td>      <td rowspan="1" colspan="1"><p>TELESPAZIO BRASIL S/A.</p></td>      <td rowspan="1" colspan="1"><p>02.214.014/0001-33</p></td>     </tr>    </tbody>   </table>
+| Nº DE ORDEM | ED | CNPJ |
+| --- | --- | --- |
+| 1. | ANSCHUETZ DO BRASIL SISTEMAS MARÍTIMOS LTDA. | 15.867.253/0001-34 |
+| 2. | HENSOLDT DO BRASIL SEGURANÇA E DEFESA ELETRÔNICA E ÓPTICA LTDA. | 17.424.963/0001-15 |
+| 3. | TELESPAZIO BRASIL S/A. | 02.214.014/0001-33 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,7 +27,10 @@ O Pró-reitor Adjunto de Gestão de Pessoas no exercício da Pró-reitoria de Ge
 
 1.1.1 - Seleção nº 85: Departamento de Odontologia - Processo nº 23071.938162/2024-60 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>RAFAEL ALMEIDA ROCHA</p></td>      <td rowspan="1" colspan="1"><p>8,75</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>DENIS TALIS REIS</p></td>      <td rowspan="1" colspan="1"><p>7,02</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | RAFAEL ALMEIDA ROCHA | 8,75 |
+| 2º | DENIS TALIS REIS | 7,02 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

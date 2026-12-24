@@ -31,8 +31,24 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 99 SP 44</p></td></tr><tr><td><p>II - denominação: Hospital das Clínicas da UNICAMP de Campinas - Universidade Estadual de Campinas</p></td></tr><tr><td><p>III - CNPJ: 46.068.425/0001-33</p></td></tr><tr><td><p>IV - CNES: 2079798</p></td></tr><tr><td><p>V - endereço: Rua Vital Brasil, nº 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.</p></td></tr></table>
+I - Nº do SNT: 2 01 99 SP 44
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 01 00 SP 04</p></td></tr><tr><td><p>II - denominação: Santa Casa Hospital Dr. Aristóteles Oliveira Martins Presidente Prudente - Santa Casa de Misericórdia de Presidente Prudente</p></td></tr><tr><td><p>III - CNPJ: 55.344.337/0001-08</p></td></tr><tr><td><p>IV - CNES: 2080532</p></td></tr><tr><td><p>V - endereço: Rua Venceslau Braz, nº 05, Bairro: Vila Euclides, Presidente Prudente/SP, CEP: 19.014-240.</p></td></tr></table>
+II - denominação: Hospital das Clínicas da UNICAMP de Campinas - Universidade Estadual de Campinas
+
+III - CNPJ: 46.068.425/0001-33
+
+IV - CNES: 2079798
+
+V - endereço: Rua Vital Brasil, nº 251, Bairro: Barão Geraldo, Campinas/SP, CEP: 13.024-500.
+
+I - Nº do SNT: 2 01 00 SP 04
+
+II - denominação: Santa Casa Hospital Dr. Aristóteles Oliveira Martins Presidente Prudente - Santa Casa de Misericórdia de Presidente Prudente
+
+III - CNPJ: 55.344.337/0001-08
+
+IV - CNES: 2080532
+
+V - endereço: Rua Venceslau Braz, nº 05, Bairro: Vila Euclides, Presidente Prudente/SP, CEP: 19.014-240.
 
 FRANCISCO DE ASSIS FIGUEIREDO

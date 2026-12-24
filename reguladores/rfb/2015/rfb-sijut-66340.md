@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66340/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66340/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66340"
-sha256_texto: "8c76b6b94409b63fcfa36e3debe60967e82fc03bea56f8749e8f9c1c07f305f2"
+sha256_texto: "3d15a37e377ccaa336eb88d3747db8be7058077709be4dc1419450534aec283a"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 71, de 15 de julho de 2015
@@ -25,6 +25,8 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso da
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, com efeitos a partir de 20/03/2015, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MERCADO  			E DISTRIBUIDORA NENE LTDA - ME</p>  		</td>  		<td>  			<p>22.106.708/0001-64</p>  		</td>  		<td>  			<p>11089.720034/2015-01</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| MERCADO E DISTRIBUIDORA NENE LTDA - ME | 22.106.708/0001-64 | 11089.720034/2015-01 |
 
 EDAIR RIBEIRO DA SILVA

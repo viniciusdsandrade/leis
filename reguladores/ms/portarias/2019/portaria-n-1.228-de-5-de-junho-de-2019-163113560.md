@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Código de incentivo</p></td><td><p>NUP - SEI</p></td><td><p>Valor do anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>PR</p></td><td><p>Cambé</p></td><td><p>410370</p></td><td><p>7326823</p></td><td><p>77716</p></td><td><p>Opção V</p></td><td><p>82.02</p></td><td><p>25000.022451/2014-32</p></td><td><p>R$ 1.500.000,00</p></td><td><p>Municipa</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Código de incentivo | NUP - SEI | Valor do anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PR | Cambé | 410370 | 7326823 | 77716 | Opção V | 82.02 | 25000.022451/2014-32 | R$ 1.500.000,00 | Municipa |

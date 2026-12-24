@@ -69,7 +69,18 @@ III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou pe
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>       CÓDIGO NCM      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>    </tr><tr><td>      <p>       30.02      </p>     </td>     <td>      <p>       Anti-soro, outras frações do sangue, produtos    imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para    medicina humana; outros, exceto para medicina veterinária      </p>     </td>    </tr><tr><td>      <p>       30.03      </p>     </td>     <td>      <p>       Medicamentos, exceto para uso veterinário      </p>     </td>    </tr><tr><td>      <p>       30.04      </p>     </td>     <td>      <p>       Medicamentos, exceto para uso veterinário      </p>     </td>    </tr><tr><td>      <p>       30.05      </p>     </td>     <td>      <p>       Pastas (“ouates”), gazes, ataduras e artigos    análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou    recobertos de substâncias famacêuticas ou acondicionados para venda a retalho    para usos medicinais, cirúrgicos ou dentários      </p>     </td>    </tr><tr><td>      <p>       3006.60      </p>     </td>     <td>      <p>       Preparações químicas contraceptivas à base de    hormônios, de outros produtos da posição 2937 ou de espermicidas      </p>     </td>    </tr><tr><td>      <p>       29.36      </p>     </td>     <td>      <p>       Provitaminas e vitaminas      </p>     </td>    </tr><tr><td>      <p>       9018.31      </p>     </td>     <td>      <p>       Seringas, mesmo com agulhas      </p>     </td>    </tr><tr><td>      <p>       9018.32.1      </p>     </td>     <td>      <p>       Agulhas para seringas      </p>     </td>    </tr><tr><td>      <p>       3926.90 ou      </p>      <p>       9018.90.99      </p>     </td>     <td>      <p>       Contraceptivos (dispositivos intra-uterinos - DIU)      </p>     </td>    </tr><tr><td>      <p>       4015.11.00      </p>      <p>       4015.19.00      </p>     </td>     <td>      <p>       Luvas cirúrgicas e luvas de procedimento      </p>     </td>    </tr></table>
+| CÓDIGO NCM | DESCRIÇÃO |
+| --- | --- |
+| 30.02 | Anti-soro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica; vacinas para medicina humana; outros, exceto para medicina veterinária |
+| 30.03 | Medicamentos, exceto para uso veterinário |
+| 30.04 | Medicamentos, exceto para uso veterinário |
+| 30.05 | Pastas (“ouates”), gazes, ataduras e artigos análogos (por exemplo, pensos, esparadrapos, sinapismos), impregnados ou recobertos de substâncias famacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários |
+| 3006.60 | Preparações químicas contraceptivas à base de hormônios, de outros produtos da posição 2937 ou de espermicidas |
+| 29.36 | Provitaminas e vitaminas |
+| 9018.31 | Seringas, mesmo com agulhas |
+| 9018.32.1 | Agulhas para seringas |
+| 3926.90 ou<br>9018.90.99 | Contraceptivos (dispositivos intra-uterinos - DIU) |
+| 4015.11.00<br>4015.19.00 | Luvas cirúrgicas e luvas de procedimento |
 
 **Cláusula quarta** Ficam estendidas ao Distrito Federal as disposições do Protocolo ICMS 37/09.
 

@@ -27,7 +27,10 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10/08, que relaciona as empresas pr
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      104     </p>    </td>    <td>     <p>      HOJE SISTEMAS DE INFORMÁTICA LTDA.     </p>    </td>    <td>     <p>      São Paulo – SP     </p>    </td>    <td>     <p>             SP    (STFC Local, LDN, LDI)       </p><p></p>               </td>   </tr><tr><td>     <p>             105       </p><p></p>               </td>    <td>     <p>      AMIGO TELECOMUNICAÇÕES LTDA     </p>    </td>    <td>     <p>      Vitória – ES                         </p>    </td>    <td>     <p>      Todo o território nacional (STFC Local, LDN, LDI)             </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 104 | HOJE SISTEMAS DE INFORMÁTICA LTDA. | São Paulo – SP | SP (STFC Local, LDN, LDI) |
+| 105 | AMIGO TELECOMUNICAÇÕES LTDA | Vitória – ES | Todo o território nacional (STFC Local, LDN, LDI) |
 
 ”;
 
@@ -35,7 +38,10 @@ Altera o Anexo Único do Ato Cotepe ICMS nº 10/08, que relaciona as empresas pr
 
 “
 
-<table><tr><td>     <p>      Item     </p>    </td>    <td>     <p>      Empresa     </p>    </td>    <td>     <p>      Sede     </p>    </td>    <td>     <p>      Área de Atuação     </p>    </td>   </tr><tr><td>     <p>      04     </p>    </td>    <td>     <p>      ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA     </p>    </td>    <td>     <p>      Santana de Parnaíba - SP     </p>    </td>    <td>     <p>      SP (SFTC local, LDN e LDI)     </p>    </td>   </tr><tr><td>     <p>             101       </p><p></p>               </td>    <td>     <p>             Alotelecom S/A       </p><p></p>               </td>    <td>     <p>      Rio de Janeiro – RJ             </p><p></p>               </td>    <td>     <p>      Municípios relacionados no Ato Anatel nº 12.386 de    23/10/2000, Ato Anatel nº 13.866                          de    18/12/2000, Ato Anatel nº 13.872 de 18/12/2000, Ato Anatel nº 13.880 de    18/12/2000, Ato Anatel nº 16.097 de 4/4/2001, Ato Anatel nº                          16.101de                           4/4/2001, Ato Anatel nº 16.105 de 4/4/2001, Ato Anatel nº 18.547 de    29/8/2001, Ato Anatel nº 20.150 de 19/10/2001 e Ato Anatel nº 20.154 de    19/10/2001.             (STFC Local,    LDN, LDI)       </p><p></p>               </td>   </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 04 | ALPHA NOBILIS CONSULTORIA E SERVIÇOS LTDA | Santana de Parnaíba - SP | SP (SFTC local, LDN e LDI) |
+| 101 | Alotelecom S/A | Rio de Janeiro – RJ | Municípios relacionados no Ato Anatel nº 12.386 de 23/10/2000, Ato Anatel nº 13.866 de 18/12/2000, Ato Anatel nº 13.872 de 18/12/2000, Ato Anatel nº 13.880 de 18/12/2000, Ato Anatel nº 16.097 de 4/4/2001, Ato Anatel nº 16.101de 4/4/2001, Ato Anatel nº 16.105 de 4/4/2001, Ato Anatel nº 18.547 de 29/8/2001, Ato Anatel nº 20.150 de 19/10/2001 e Ato Anatel nº 20.154 de 19/10/2001. (STFC Local, LDN, LDI) |
 
 ”.
 

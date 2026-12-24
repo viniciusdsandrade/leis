@@ -31,4 +31,24 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>RAZÃO SOCIAL</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>AÇÃO TRANSPORTES E TURISMO LTDA</p></td><td><p>35.0766</p></td><td><p>02.198.980/0001-04</p></td></tr><tr><td><p>AGÊNCIA CANYON DO SÃO FRANCISCO VIAGENS E TURISMO LTDA</p></td><td><p>29.7063</p></td><td><p>07.898.336/0001-62</p></td></tr><tr><td><p>AGÊNCIA DE VIAGENS REALTUR LTDA</p></td><td><p>32.2148</p></td><td><p>39.642.566/0001-52</p></td></tr><tr><td><p>BUTIATUR - EXPRESSO DE VIAGENS LTDA.</p></td><td><p>43.2918</p></td><td><p>02.238.124/0001-35</p></td></tr><tr><td><p>DJC VIAGENS E TURISMO LTDA</p></td><td><p>24.9005</p></td><td><p>20.871.444/0001-00</p></td></tr><tr><td><p>FROES TRANSPORTES E TURISMO LTDA</p></td><td><p>32.8238</p></td><td><p>10.416.483/0001-63</p></td></tr><tr><td><p>GOSENHEIMER &amp; CIA LTDA - ME</p></td><td><p>42.7298</p></td><td><p>06.927.169/0001-78</p></td></tr><tr><td><p>JOZITUR TURISMO AGÊNCIA DE VIAGENS LTDA</p></td><td><p>41.7985</p></td><td><p>04.571.573/0001-26</p></td></tr><tr><td><p>MAGALHÃES TRANSPORTES E TURISMO LTDA - ME</p></td><td><p>35.2569</p></td><td><p>03.542.825/0001-26</p></td></tr><tr><td><p>MÁRCIO AGÊNCIA DE VIAGENS E TURISMO LTDA</p></td><td><p>42.9210</p></td><td><p>23.414.807/0001-76</p></td></tr><tr><td><p>OLINTO SILVEIRA DA SILVA &amp; CIA LTDA ME</p></td><td><p>43.9119</p></td><td><p>06.265.439/0001-22</p></td></tr><tr><td><p>REAL SUL TRANSPORTES E TURISMO LTDA- EPP</p></td><td><p>53.1704</p></td><td><p>26.484.154/0001-90</p></td></tr><tr><td><p>REIS E REIS TURISMO LTDA - ME</p></td><td><p>31.9146</p></td><td><p>21.405.158/0001-11</p></td></tr><tr><td><p>SAIRATUR AGÊNCIA DE VIAGENS E TURISMO LTDA</p></td><td><p>43.0639</p></td><td><p>02.021.100/0001-20</p></td></tr><tr><td><p>TRANSITA TUR LTDA - ME</p></td><td><p>28.7950</p></td><td><p>10.977.531/0001-92</p></td></tr><tr><td><p>TRANSPORTES S&amp;Q LTDA</p></td><td><p>43.4396</p></td><td><p>01.477.791/0001-08</p></td></tr><tr><td><p>VALGATUR AGÊNCIA DE VIAGENS E TURISMO LTDA - ME</p></td><td><p>42.6134</p></td><td><p>04.041.348/0001-88</p></td></tr><tr><td><p>VITÓRIA TUR TRANSPORTES E TURISMO LTDA - ME</p></td><td><p>33.3131</p></td><td><p>03.020.789/0001-30</p></td></tr><tr><td><p>VIVIAN RG 2007 LOCAÇÃO DE TRANSPORTE E TURISMO LTDA</p></td><td><p>33.5482</p></td><td><p>08.612.553/0001-07</p></td></tr></table>
+| RAZÃO SOCIAL | TAF | CNPJ |
+| --- | --- | --- |
+| AÇÃO TRANSPORTES E TURISMO LTDA | 35.0766 | 02.198.980/0001-04 |
+| AGÊNCIA CANYON DO SÃO FRANCISCO VIAGENS E TURISMO LTDA | 29.7063 | 07.898.336/0001-62 |
+| AGÊNCIA DE VIAGENS REALTUR LTDA | 32.2148 | 39.642.566/0001-52 |
+| BUTIATUR - EXPRESSO DE VIAGENS LTDA. | 43.2918 | 02.238.124/0001-35 |
+| DJC VIAGENS E TURISMO LTDA | 24.9005 | 20.871.444/0001-00 |
+| FROES TRANSPORTES E TURISMO LTDA | 32.8238 | 10.416.483/0001-63 |
+| GOSENHEIMER &amp; CIA LTDA - ME | 42.7298 | 06.927.169/0001-78 |
+| JOZITUR TURISMO AGÊNCIA DE VIAGENS LTDA | 41.7985 | 04.571.573/0001-26 |
+| MAGALHÃES TRANSPORTES E TURISMO LTDA - ME | 35.2569 | 03.542.825/0001-26 |
+| MÁRCIO AGÊNCIA DE VIAGENS E TURISMO LTDA | 42.9210 | 23.414.807/0001-76 |
+| OLINTO SILVEIRA DA SILVA &amp; CIA LTDA ME | 43.9119 | 06.265.439/0001-22 |
+| REAL SUL TRANSPORTES E TURISMO LTDA- EPP | 53.1704 | 26.484.154/0001-90 |
+| REIS E REIS TURISMO LTDA - ME | 31.9146 | 21.405.158/0001-11 |
+| SAIRATUR AGÊNCIA DE VIAGENS E TURISMO LTDA | 43.0639 | 02.021.100/0001-20 |
+| TRANSITA TUR LTDA - ME | 28.7950 | 10.977.531/0001-92 |
+| TRANSPORTES S&amp;Q LTDA | 43.4396 | 01.477.791/0001-08 |
+| VALGATUR AGÊNCIA DE VIAGENS E TURISMO LTDA - ME | 42.6134 | 04.041.348/0001-88 |
+| VITÓRIA TUR TRANSPORTES E TURISMO LTDA - ME | 33.3131 | 03.020.789/0001-30 |
+| VIVIAN RG 2007 LOCAÇÃO DE TRANSPORTE E TURISMO LTDA | 33.5482 | 08.612.553/0001-07 |

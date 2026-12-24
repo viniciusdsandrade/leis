@@ -27,7 +27,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de São
 
 **Art. 1º** Fica acrescido o item 346 à "Relação de contribuintes beneficiados" do Ato COTEPE/ICMS 23/18, de 27 de março de 2018, no campo referente ao Estado de São Paulo, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>346</p></td><td><p>SP</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>26203671000143</p></td><td><p>118466475119</p></td><td><p>TEREOS COMMODITIES DO BRASIL S.A.</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 346 | SP | SIM | SIM | 26203671000143 | 118466475119 | TEREOS COMMODITIES DO BRASIL S.A. |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

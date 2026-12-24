@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67511/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67511/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67511"
-sha256_texto: "a0d9a07c90101e8428df92e252bc5559de06a692931a4a19d0cb949ae82c035f"
+sha256_texto: "d958ad93240259ce14523f1be6f68fb5fff51759e8b546f4916ab9731e91a11f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 6, de 1º de setembro de 2015
@@ -27,7 +27,9 @@ A Inspetora-Chefe da Inspetoria da Receita Federal do Brasil em Curitiba/PR, nos
 
 **Artigo 2º.** Declarar ineficazes, em termos tributários, os documentos emitidos pela pessoa jurídica a partir da data informada.
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>INTERESSADO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>DATA  			DA INAPTIDÃO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>MCO  			IMPORTADORA E EXPORTADORA LTDA - ME</p>  		</td>  		<td>  			<p>07.869.817/0001-40</p>  		</td>  		<td>  			<p>15165.721248/2014-14</p>  		</td>  		<td>  			<p>01/01/2012</p>  		</td>  	</tr>  </table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| MCO IMPORTADORA E EXPORTADORA LTDA - ME | 07.869.817/0001-40 | 15165.721248/2014-14 | 01/01/2012 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ
 

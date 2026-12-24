@@ -23,11 +23,15 @@ A SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 Onde se lê ANIMAIS E AVES SILVESTRES:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>864 - SP</p></td><td><p>Guilherme Teixeira Zanellato</p></td><td><p>35.590</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 864 - SP | Guilherme Teixeira Zanellato | 35.590 |
 
 Leia-se EGRESSOS DE EVENTOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV-SP nº</p></td></tr><tr><td><p>864 - SP</p></td><td><p>Guilherme Teixeira Zanellato</p></td><td><p>35.590</p></td></tr></table>
+| Número | Médico Veterinário | CRMV-SP nº |
+| --- | --- | --- |
+| 864 - SP | Guilherme Teixeira Zanellato | 35.590 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2021 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

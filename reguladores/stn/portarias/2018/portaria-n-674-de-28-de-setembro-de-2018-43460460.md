@@ -23,11 +23,36 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 R$ 1,00
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>ESTADOS</p> 			</td> 			<td> 			<p>RLR 12 MESES</p> 			</td> 			<td> 			<p>RLR MÉDIA MENSAL (1/12 AVOS)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AMAPÁ</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>AMAZONAS</p> 			</td> 			<td> 			<p>12.334.848.619,20</p> 			</td> 			<td> 			<p>1.027.904.051,60</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BAHIA</p> 			</td> 			<td> 			<p>29.302.501.655,64</p> 			</td> 			<td> 			<p>2.441.875.137,97</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>DISTRITO FEDERAL</p> 			</td> 			<td> 			<p>17.532.928.266,48</p> 			</td> 			<td> 			<p>1.461.077.355,54</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>MARANHÃO</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RIO GRANDE DO NORTE</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>RORAIMA</p> 			</td> 			<td> 			<p>2.880.621.778,92</p> 			</td> 			<td> 			<p>240.051.814,91</p> 			</td> 		</tr> 	</tbody> </table>
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| AMAPÁ | Faltam Dados | Faltam Dados |
+| AMAZONAS | 12.334.848.619,20 | 1.027.904.051,60 |
+| BAHIA | 29.302.501.655,64 | 2.441.875.137,97 |
+| DISTRITO FEDERAL | 17.532.928.266,48 | 1.461.077.355,54 |
+| MARANHÃO | Faltam Dados | Faltam Dados |
+| RIO GRANDE DO NORTE | Faltam Dados | Faltam Dados |
+| RORAIMA | 2.880.621.778,92 | 240.051.814,91 |
 
 R$ 1,00
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>MUNICÍPIOS</p> 			</td> 			<td> 			<p>RLR 12 MESES</p> 			</td> 			<td> 			<p>RLR MÉDIA MENSAL (1/12 AVOS)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Apucarana/PR</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Bauru/SP</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Blumenau/SC</p> 			</td> 			<td> 			<p>701.010.735,24</p> 			</td> 			<td> 			<p>58.417.561,27</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Campina Grande/PB</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Coelho Neto/MA</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cristalina/GO</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Diadema/SP</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Guarapuava/PR</p> 			</td> 			<td> 			<p>283.109.340,00</p> 			</td> 			<td> 			<p>23.592.445,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Juazeiro/BA</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Maringá/PR</p> 			</td> 			<td> 			<p>1.069.984.077,96</p> 			</td> 			<td> 			<p>89.165.339,83</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Porto Seguro/BA</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Rio de Janeiro/RJ</p> 			</td> 			<td> 			<p>16.187.358.674,28</p> 			</td> 			<td> 			<p>1.348.946.556,19</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>São Carlos/SP</p> 			</td> 			<td> 			<p>539.359.532,76</p> 			</td> 			<td> 			<p>44.946.627,73</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>São Paulo/SP</p> 			</td> 			<td> 			<p>44.439.145.872,96</p> 			</td> 			<td> 			<p>3.703.262.156,08</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Umuarama/PR</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 			<td> 			<p>Faltam Dados</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valinhos/SP</p> 			</td> 			<td> 			<p>380.870.651,40</p> 			</td> 			<td> 			<p>31.739.220,95</p> 			</td> 		</tr> 	</tbody> </table>
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| Apucarana/PR | Faltam Dados | Faltam Dados |
+| Bauru/SP | Faltam Dados | Faltam Dados |
+| Blumenau/SC | 701.010.735,24 | 58.417.561,27 |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | 283.109.340,00 | 23.592.445,00 |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | 1.069.984.077,96 | 89.165.339,83 |
+| Porto Seguro/BA | Faltam Dados | Faltam Dados |
+| Rio de Janeiro/RJ | 16.187.358.674,28 | 1.348.946.556,19 |
+| São Carlos/SP | 539.359.532,76 | 44.946.627,73 |
+| São Paulo/SP | 44.439.145.872,96 | 3.703.262.156,08 |
+| Umuarama/PR | Faltam Dados | Faltam Dados |
+| Valinhos/SP | 380.870.651,40 | 31.739.220,95 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 693, de 20 de dezembro de 2010, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -37,7 +62,9 @@ R$ 1,00
 
 R$ 1,00
 
-<table> 	<tbody> 		<tr> 				 		</tr><tr> 			<td> 			<p>ESTADOS</p> 			</td> 			<td> 			<p>RLR 12 MESES</p> 			</td> 			<td> 			<p>RLR MÉDIA MENSAL (1/12 AVOS)</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>BAHIA</p> 			</td> 			<td> 			<p>28.499.010.258,96</p> 			</td> 			<td> 			<p>2.374.917.521,58</p> 			</td> 		</tr> 	</tbody> </table>
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL (1/12 AVOS) |
+| --- | --- | --- |
+| BAHIA | 28.499.010.258,96 | 2.374.917.521,58 |
 
 **Art. 3º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

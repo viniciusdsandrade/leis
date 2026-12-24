@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/64515/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/64515/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "64515"
-sha256_texto: "ac9ade8861f1c502de4040c702ce79557621cd634d41f475a42bc217170b2e3a"
+sha256_texto: "5377e3484af3acc9cc00fc54edd2e007cee99631d6b061a5c151bacb04644282"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 53, de 22 de maio de 2015
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>WIBRA  			SOCIEDAD ANONIMA</p>  		</td>  		<td>  			<p>05.640.435/0001-14</p>  		</td>  		<td>  			<p>10980.726120/2013-21</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| WIBRA SOCIEDAD ANONIMA | 05.640.435/0001-14 | 10980.726120/2013-21 |
 
 ARTHUR CEZAR ROCHA CAZELLA

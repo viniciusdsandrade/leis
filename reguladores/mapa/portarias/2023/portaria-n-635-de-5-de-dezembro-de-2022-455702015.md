@@ -23,11 +23,16 @@ O SUPERINTENDENTE FEDERAL DE AGRICULTURA, PECUÁRIA E ABASTECIMENTO NO ESTADO DE
 
 AVES E OVOS FÉRTEIS:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1241 - SP</p></td>      <td rowspan="1" colspan="1"><p>Heitor Fuzaro Bonadio</p></td>      <td rowspan="1" colspan="1"><p>54.265</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/17225 - Orlândia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1242 - SP</p></td>      <td rowspan="1" colspan="1"><p>Mariane Delarole</p></td>      <td rowspan="1" colspan="1"><p>56.112</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/17166 - Itapetininga</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 1241 - SP | Heitor Fuzaro Bonadio | 54.265 | SAA-PRC-2022/17225 - Orlândia |
+| 1242 - SP | Mariane Delarole | 56.112 | SAA-PRC-2022/17166 - Itapetininga |
 
 ANIMAIS E AVES SILVESTRES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Médico Veterinário</p></td>      <td rowspan="1" colspan="1"><p>CRMV-SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº da CDA - Regional</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1243 - SP</p></td>      <td rowspan="1" colspan="1"><p>André Luiz Mota da Costa</p></td>      <td rowspan="1" colspan="1"><p>11.662</p></td>      <td rowspan="1" colspan="1"><p>SAA-PRC-2022/16829 - Sorocaba</p></td>     </tr>    </tbody>   </table>
+| Número | Médico Veterinário | CRMV-SP nº | Nº da CDA - Regional |
+| --- | --- | --- | --- |
+| 1243 - SP | André Luiz Mota da Costa | 11.662 | SAA-PRC-2022/16829 - Sorocaba |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2023 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

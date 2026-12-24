@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/74050/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/74050/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "74050"
-sha256_texto: "0513930bf2715967eb4c8efc852526dc3464e7ade7cc2ddac73c4af9a9d8d0f6"
+sha256_texto: "ad4420219d15bf37236315e10329bcf8c1bd4e3965c1d3527aeeb05d2ed9a928"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CAP nº 2, de 19 de maio de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM CAPANEMA-PR, no uso das atribui
 
 A
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nome</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>Processo</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>LEANDRO  			DO NASCIMENTO LECCA</p>  		</td>  		<td>  			<p>047.715.179-59</p>  		</td>  		<td>  			<p>10935.721467/2016-75</p>  		</td>  	</tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEANDRO DO NASCIMENTO LECCA | 047.715.179-59 | 10935.721467/2016-75 |
 
 **Art. 2º** - O número de registro do ajudante de despachante aduaneiro corresponderá ao mesmo número do seu Cadastro de Pessoas Físicas (CPF) na Receita Federal do Brasil, conforme prescreve o art. 9º da Instrução Normativa RFB nº 1.273, de 06 de junho de 2012.
 

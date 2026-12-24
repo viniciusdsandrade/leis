@@ -33,4 +33,16 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgãos</p></td><td><p>Despesas Discricionárias</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Demais</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>20000</p></td><td><p>Presidência da República</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>247.800</p></td><td><p>247.800</p></td></tr><tr><td><p>22000</p></td><td><p>Ministério da Agricultura, Pecuária e Abastecimento</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>50.000</p></td><td><p>50.000</p></td></tr><tr><td><p>32000</p></td><td><p>Ministério de Minas e Energia</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>93.180</p></td><td><p>93.180</p></td></tr><tr><td><p>35000</p></td><td><p>Ministério das Relações Exteriores</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>118.000</p></td><td><p>118.000</p></td></tr><tr><td><p>39000</p></td><td><p>Ministério da Infraestrutura</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>52.181</p></td><td><p>52.181</p></td></tr><tr><td><p>44000</p></td><td><p>Ministério do Meio Ambiente</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>8.432</p></td><td><p>8.432</p></td></tr><tr><td><p>53000</p></td><td><p>Ministério do Desenvolvimento Regional</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>63.363</p></td><td><p>63.363</p></td></tr><tr><td><p>63000</p></td><td><p>Advocacia-Geral da União</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>75.520</p></td><td><p>75.520</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>708.476</p></td><td><p>708.476</p></td></tr></table>
+| Órgãos | Despesas Discricionárias |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Demais | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 20000 | Presidência da República | 0 | 0 | 0 | 247.800 | 247.800 |
+| 22000 | Ministério da Agricultura, Pecuária e Abastecimento | 0 | 0 | 0 | 50.000 | 50.000 |
+| 32000 | Ministério de Minas e Energia | 0 | 0 | 0 | 93.180 | 93.180 |
+| 35000 | Ministério das Relações Exteriores | 0 | 0 | 0 | 118.000 | 118.000 |
+| 39000 | Ministério da Infraestrutura | 0 | 0 | 0 | 52.181 | 52.181 |
+| 44000 | Ministério do Meio Ambiente | 0 | 0 | 0 | 8.432 | 8.432 |
+| 53000 | Ministério do Desenvolvimento Regional | 0 | 0 | 0 | 63.363 | 63.363 |
+| 63000 | Advocacia-Geral da União | 0 | 0 | 0 | 75.520 | 75.520 |
+|  | TOTAL | 0 | 0 | 0 | 708.476 | 708.476 |

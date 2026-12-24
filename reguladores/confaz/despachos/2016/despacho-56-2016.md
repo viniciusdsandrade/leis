@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Faculdades Integradas Espírito-Santenses – FAESA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>POWER SOFT INFORMÁTICA LTDA ME</p> <p> </p> </td> <td> <p>01.195.419/0001-09</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: FAE0052016, nome: AF700</p> <p>,versão: 1.03 , códigoMD5:A1C098EC13CA610B0F2B7CE3D7EE2A86</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| POWER SOFT INFORMÁTICA LTDA ME | 01.195.419/0001-09 | Laudo de Análise Funcional PAF-ECF número: FAE0052016, nome: AF700<br>,versão: 1.03 , códigoMD5:A1C098EC13CA610B0F2B7CE3D7EE2A86 |
 
 2\. Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>RJ CONSULTORES E INFORMÁTICA LTDA</p> </td> <td> <p>00.073.778/0001-20</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0402016R1, nome: SRVP</p> <p>,versão: 7.8.4, códigoMD5: B1941E4E33AB26E2D553744D21AFCBBD * SRVP_PV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| RJ CONSULTORES E INFORMÁTICA LTDA | 00.073.778/0001-20 | Laudo de Análise Funcional PAF-ECF número: POL0402016R1, nome: SRVP<br>,versão: 7.8.4, códigoMD5: B1941E4E33AB26E2D553744D21AFCBBD \* SRVP\_PV |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40161/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40161/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40161"
-sha256_texto: "8d609a72026db25c22c7067a5c79a2ceee50f57de49384aed59daf57b1d675af"
+sha256_texto: "a94820a83a825e17e779183d25cac430bcf8db64e9ecff076d239a4d0c22db34"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/STS nº 12, de 9 de janeiro de 2013
@@ -25,6 +25,8 @@ O Auditor Fiscal da Receita Federal do Brasil RENATO CESAR LEITE - Siapecad 2538
 
 **Art. 1º** Baixada a inscrição no CNPJ a seguir identificada, por ser a pessoa jurídica considerada inexistente de fato, nos termos do inciso II, alínea “a” do artigo 27 da Instrução Normativa RFB nº 1.183, de 19 de agosto de 2011, pela constatação de que a mesma não dispõem de patrimônio e capacidade operacional necessários à realização de seu objeto, conforme apurado no processo administrativo nº 10845.725457/2012-94.
 
-<table>   <tr>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>TRANSKL - TRANSPORTE E    LOCAÇÃO DE EQUIPAMENTOS LTDA - ME</p>    </td>   </tr>   <tr>    <td>    <p>C.N.P.J. </p>    </td>    <td>    <p>11.961.764/0001-60 </p>    </td>   </tr>  </table>
+| NOME EMPRESARIAL | TRANSKL - TRANSPORTE E LOCAÇÃO DE EQUIPAMENTOS LTDA - ME |
+| --- | --- |
+| C.N.P.J. | 11.961.764/0001-60 |
 
 RENATO CESAR LEITE

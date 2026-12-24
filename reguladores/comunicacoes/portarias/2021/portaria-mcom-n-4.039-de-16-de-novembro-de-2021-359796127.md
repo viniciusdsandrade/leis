@@ -21,6 +21,8 @@ O SECRETÁRIO DE RADIODIFUSÃO DO MINISTÉRIO DAS COMUNICAÇÕES, no uso de suas
 
 **Art. 1º** O Anexo I da Portaria MCOM Nº 2.350, de 6 de abril de 2021, passa a vigorar com o acréscimo de autorização para a dispensa do horário de transmissão do Programa Oficial de Informações dos Poderes da República (A Voz do Brasil), no dia 17 de novembro de 2021, nacionalmente, em decorrência da realização dos sucessivos jogos de futebol, conforme indicado na tabela abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Evento</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>      <td rowspan="1" colspan="1"><p>Modalidade</p></td>      <td rowspan="1" colspan="1"><p>Abrangência</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Jogos sucessivos de futebol de equipes brasileiras em campeonatos nacionais</p></td>      <td rowspan="1" colspan="1"><p>17/11/2021</p></td>      <td rowspan="1" colspan="1"><p>Dispensa</p></td>      <td rowspan="1" colspan="1"><p>Nacional</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Evento | Data | Modalidade | Abrangência | Município | UF |
+| --- | --- | --- | --- | --- | --- |
+| Jogos sucessivos de futebol de equipes brasileiras em campeonatos nacionais | 17/11/2021 | Dispensa | Nacional | - | - |
 
 Maximiliano Salvadori Martinhão

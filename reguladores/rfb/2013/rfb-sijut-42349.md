@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42349/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42349/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42349"
-sha256_texto: "c534e436f4c00a85cb0a29b343a54edce0c49bfebc723cb49ff6af3efe4426b8"
+sha256_texto: "d87739bfe942cad6804a8a31a2f7bf9b8610e710efcabe77f8be312d49fc1e57"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/BAU nº 21, de 27 de maio de 2013
@@ -41,4 +41,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>01.878.304/0001-19 </p>    </td>    <td>    <p>52.937.794/0001-18 </p>    </td>   </tr>  </table>
+| 01.878.304/0001-19 | 52.937.794/0001-18 |
+| --- | --- |

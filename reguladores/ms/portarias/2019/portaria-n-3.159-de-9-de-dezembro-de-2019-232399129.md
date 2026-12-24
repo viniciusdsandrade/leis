@@ -47,4 +47,7 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>TIPO CEO</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>130420</p></td><td><p>AM</p></td><td><p>TEFÉ</p></td><td><p>3964671</p></td><td><p>2</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>230440</p></td><td><p>CE</p></td><td><p>FORTALEZA</p></td><td><p>2651416</p></td><td><p>3</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | TIPO CEO | GESTÃO |
+| --- | --- | --- | --- | --- | --- |
+| 130420 | AM | TEFÉ | 3964671 | 2 | MUNICIPAL |
+| 230440 | CE | FORTALEZA | 2651416 | 3 | MUNICIPAL |

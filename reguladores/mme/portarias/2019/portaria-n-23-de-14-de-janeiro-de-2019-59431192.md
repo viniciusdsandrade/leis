@@ -119,14 +119,43 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Paulo Alexandre Coelho Abranches</p></td><td><p>CPF: 063.234.517-94</p></td></tr><tr><td><p>Responsável técnico: Thyago Felipe da Silva</p></td><td><p>CPF: 010.790.843-39</p></td></tr><tr><td><p>Contador: Uipiquer Gomes dos Santos</p></td><td><p>CPF: 110.910.958-09</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>110.338.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>19.184.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.779.000,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>132.301.000,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>101.842.000,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>19.107.000,00</p></td></tr><tr><td><p>Outros</p></td><td><p>2.779.000,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>123.728.000,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Paulo Alexandre Coelho Abranches | CPF: 063.234.517-94 |
+| Responsável técnico: Thyago Felipe da Silva | CPF: 010.790.843-39 |
+| Contador: Uipiquer Gomes dos Santos | CPF: 110.910.958-09 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 110.338.000,00 |
+| Serviços | 19.184.000,00 |
+| Outros | 2.779.000,00 |
+| Total (1) | 132.301.000,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 101.842.000,00 |
+| Serviços | 19.107.000,00 |
+| Outros | 2.779.000,00 |
+| Total (2) | 123.728.000,00 |
+| Período de execução do projeto: De 1º de janeiro de 2023 a 1º de janeiro de 2024. |  |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011</p></td></tr><tr><td><p>Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada)</p></td></tr><tr><td><p>Razão Social</p><p>EDF EN do Brasil Participações Ltda.</p><p>Ventos de São Januário Energias Renováveis S.A.</p></td><td><p>CNPJ</p><p>21.812.954/0001-79</p><p>13.312.571/0001-03</p></td><td><p>Participação</p><p>99,99 %</p><p>0,01 %</p></td></tr></table>
+| Informações do Projeto para Aprovação como Prioritário, para Fins do Disposto no art. 2º da Lei nº 12.431/2011 |  |  |
+| --- | --- | --- |
+| Relação dos Acionistas da Empresa Titular do Projeto (Cia. Fechada) |  |  |
+| Razão Social<br>EDF EN do Brasil Participações Ltda.<br>Ventos de São Januário Energias Renováveis S.A. | CNPJ<br>21.812.954/0001-79<br>13.312.571/0001-03 | Participação<br>99,99 %<br>0,01 % |
 
 ## ANEXO III
 
-<table><tr></tr><tr><td><p>Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de São Januário 06</p></td></tr><tr><td><p>Aerogerador</p></td><td><p>Coordenadas UTM</p></td></tr><tr><td></td><td><p>E (m)</p></td><td><p>N (m)</p></td></tr><tr><td><p>1</p></td><td><p>340.050</p></td><td><p>8.847.471</p></td></tr><tr><td><p>2</p></td><td><p>340.077</p></td><td><p>8.847.188</p></td></tr><tr><td><p>3</p></td><td><p>340.039</p></td><td><p>8.846.934</p></td></tr><tr><td><p>4</p></td><td><p>340.001</p></td><td><p>8.846.680</p></td></tr><tr><td><p>5</p></td><td><p>339.960</p></td><td><p>8.846.417</p></td></tr><tr><td><p>6</p></td><td><p>339.949</p></td><td><p>8.846.135</p></td></tr><tr><td><p>7</p></td><td><p>340.043</p></td><td><p>8.845.782</p></td></tr></table>
+| Coordenadas Planimétricas da Localização das Unidades Geradoras da EOL Ventos de São Januário 06 |  |  |
+| --- | --- | --- |
+| Aerogerador | Coordenadas UTM |  |
+|  | E (m) | N (m) |
+| 1 | 340.050 | 8.847.471 |
+| 2 | 340.077 | 8.847.188 |
+| 3 | 340.039 | 8.846.934 |
+| 4 | 340.001 | 8.846.680 |
+| 5 | 339.960 | 8.846.417 |
+| 6 | 339.949 | 8.846.135 |
+| 7 | 340.043 | 8.845.782 |
 
 Fuso/Datum:24S/SIRGAS2000.

@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa Multilaser Industrial Ltda., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no59.717.553/0006-17, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguinte produto e respectivos modelos:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELOS</p></td></tr><tr><td><p>Central de alarme, baseada em técnica digital, com interface para conexão de dispositivos e sensores</p></td><td><p>GS0249; GS0250; GS0251; GS0252; GS0253; GS0254; GS0284; GS0285; GS0286; GS0287; GS0288; GS0289; GS0290; GS0291; GS0292; GS0293; GS0294; GS0295.</p></td></tr></table>
+| PRODUTO | MODELOS |
+| --- | --- |
+| Central de alarme, baseada em técnica digital, com interface para conexão de dispositivos e sensores | GS0249; GS0250; GS0251; GS0252; GS0253; GS0254; GS0284; GS0285; GS0286; GS0287; GS0288; GS0289; GS0290; GS0291; GS0292; GS0293; GS0294; GS0295. |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

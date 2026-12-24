@@ -27,7 +27,14 @@ CONSIDERANDO a decisão tomada pelo XVIII Plenário, em sua 55ª Reunião Plená
 
 I - CONSELHO REGIONAL DE PSICOLOGIA - 3ª REGIÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas Correntes</p></td>      <td rowspan="1" colspan="1"><p>8.155.024,27</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes</p></td>      <td rowspan="1" colspan="1"><p>7.896.792,74</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de Capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital</p></td>      <td rowspan="1" colspan="1"><p>258.231,53</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Total</p></td>      <td rowspan="1" colspan="1"><p>8.155.024,27</p></td>      <td rowspan="1" colspan="1"><p>Despesa Total</p></td>      <td rowspan="1" colspan="1"><p>8.155.024,27</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Crédito Adicional por Fonte ( Superávit Financeiro )</p></td>      <td rowspan="1" colspan="1"><p>1.120.986,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p><strong>Orçamento Bruto</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>9.276.010,57</strong></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Receitas Correntes</td><td>8.155.024,27</td><td>Despesas Correntes</td><td>7.896.792,74</td></tr>
+<tr><td>Receitas de Capital</td><td>0,00</td><td>Despesas de Capital</td><td>258.231,53</td></tr>
+<tr><td>Receita Total</td><td>8.155.024,27</td><td>Despesa Total</td><td>8.155.024,27</td></tr>
+<tr><td colspan="3">Crédito Adicional por Fonte ( Superávit Financeiro )</td><td>1.120.986,30</td></tr>
+<tr><td colspan="3"><strong>Orçamento Bruto</strong></td><td><strong>9.276.010,57</strong></td></tr>
+</table>
 
 **Art. 2º** Esta Resolução entra em vigor no dia 1º de janeiro de 2022.
 

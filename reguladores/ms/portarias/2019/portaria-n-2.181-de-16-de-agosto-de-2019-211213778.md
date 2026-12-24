@@ -47,4 +47,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS EMAD</p></td><td><p>Nº PROPOSTA SAIPS EMAP</p></td><td><p>Nº DE EMAD 1</p></td><td><p>Nº DE EMAD 2</p></td><td><p>Nº DE EMAP</p></td><td><p>VALOR CUSTEIO R$ ANO EMAD 1</p></td><td><p>VALOR CUSTEIO R$ ANO EMAD 2</p></td><td><p>VALOR CUSTEIO R$ ANO EMAP</p></td><td><p>VALOR CUSTEIO R$ ANO TOTAL</p></td></tr><tr><td><p>241440</p></td><td><p>RN</p></td><td><p>TOUROS</p></td><td><p>MUNICIPAL</p></td><td><p>10.631</p></td><td><p>10.632</p></td><td><p>0</p></td><td><p>1</p></td><td><p>1</p></td><td><p>R$ 0,00</p></td><td><p>R$ 408.000,00</p></td><td><p>R$ 72.000,00</p></td><td><p>R$ 480.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | GESTÃO | Nº PROPOSTA SAIPS EMAD | Nº PROPOSTA SAIPS EMAP | Nº DE EMAD 1 | Nº DE EMAD 2 | Nº DE EMAP | VALOR CUSTEIO R$ ANO EMAD 1 | VALOR CUSTEIO R$ ANO EMAD 2 | VALOR CUSTEIO R$ ANO EMAP | VALOR CUSTEIO R$ ANO TOTAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 241440 | RN | TOUROS | MUNICIPAL | 10.631 | 10.632 | 0 | 1 | 1 | R$ 0,00 | R$ 408.000,00 | R$ 72.000,00 | R$ 480.000,00 |

@@ -25,11 +25,15 @@ O SECRETÁRIO DE ATENÇÃO PRIMÁRIA À SAÚDE, no uso da atribuição que lhe c
 
 Excluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.142150/2023-15</p></td>      <td rowspan="1" colspan="1"><p>XXX.273.621-XX</p></td>      <td rowspan="1" colspan="1"><p>HIGOR RODRIGUES DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>1505964</p></td>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>JURUTI</p></td>      <td rowspan="1" colspan="1"><p>04/12/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | DSEI | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.142150/2023-15 | XXX.273.621-XX | HIGOR RODRIGUES DE LIMA | 1505964 | PA | JURUTI | 04/12/2023 |
 
 Incluir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>DSEI</p></td>      <td rowspan="1" colspan="1"><p>Início das atividades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.142150/2023-15</p></td>      <td rowspan="1" colspan="1"><p>XXX.273.621-XX</p></td>      <td rowspan="1" colspan="1"><p>HIGOR RODRIGUES DE LIMA</p></td>      <td rowspan="1" colspan="1"><p>5305603</p></td>      <td rowspan="1" colspan="1"><p>DF</p></td>      <td rowspan="1" colspan="1"><p>BRASÍLIA</p></td>      <td rowspan="1" colspan="1"><p>05/08/2024</p></td>     </tr>    </tbody>   </table>
+| PROCESSO | CPF | NOME | RMS | UF | DSEI | Início das atividades |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.142150/2023-15 | XXX.273.621-XX | HIGOR RODRIGUES DE LIMA | 5305603 | DF | BRASÍLIA | 05/08/2024 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

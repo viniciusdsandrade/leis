@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42621/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42621/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42621"
-sha256_texto: "a81e1f958220f6ccc2d7e99bf45a894d2843bd685a96b055a41e23ce647fb03e"
+sha256_texto: "def1c614eea9aca6271d73a53cb88de09eca0a9bb8ea8c21b27053d00b51a065"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/AJU nº 30, de 4 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM ARACAJU/SE, tendo em vista a competê
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5º, inciso II, da Lei nº 9.964, de 10 de abril de 2000 - inadimplência, por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo REFIS, inclusive os com vencimento após 29 de fevereiro de 2000, a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 02 de maio de 2013, conforme proposta de exclusão do Procurador-Chefe da Procuradoria da Fazenda Nacional em Sergipe nos autos do processo administrativo a seguir indicado:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>04.090.312/0001-94 </p>    </td>    <td>    <p>J J ALMEIDA LTDA </p>    </td>    <td>    <p>10510.721717/2013-15 </p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 04.090.312/0001-94 | J J ALMEIDA LTDA | 10510.721717/2013-15 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

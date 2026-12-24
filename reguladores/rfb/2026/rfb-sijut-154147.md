@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154147
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154147/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154147"
-sha256_texto: "4c2109974b55c8f85bd18175fea067a705ab1a54d107bb4ff7c8c10cc4a8e6a1"
+sha256_texto: "2d551fece1dd66210b3a41ea074d45d30097da307cfae89aacf58e81891bb7f2"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo ALF/STS nº 51, de 19 de outubro de 2026
@@ -27,25 +27,39 @@ O CHEFE-SUBSTITUTO DA SEÇÃO DE CONTROLE DE INTERVENIENTES, CARGA E TRÂNSITO A
 
 Art. 1º
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">NOME</td><td colspan="1" rowspan="1">CPF</td><td colspan="1" rowspan="1">PROCESSO</td></tr><tr><td colspan="1" rowspan="1">JEFFERSON COSTA DE SOUZA</td><td colspan="1" rowspan="1">XXX.334.248-XX</td><td colspan="1" rowspan="1">13032.576877/2026-99</td></tr><tr><td colspan="1" rowspan="1">LARISSA BEATRIZ DE MELO ALVES BATISTA</td><td colspan="1" rowspan="1">XXX.318.838-XX</td><td colspan="1" rowspan="1">13032.553078/2026-44</td></tr><tr><td colspan="1" rowspan="1">LUCAS CICERO CARVALHO MARCELINO</td><td colspan="1" rowspan="1">XXX.404.158-XX</td><td colspan="1" rowspan="1">13032.522107/2026-26</td></tr><tr><td colspan="1" rowspan="1">MARIANA MASSOCA</td><td colspan="1" rowspan="1">XXX.657.548-XX</td><td colspan="1" rowspan="1">13032.538736/2026-78</td></tr><tr><td colspan="1" rowspan="1">MURILO SILVA</td><td colspan="1" rowspan="1">XXX.722.308-XX</td><td colspan="1" rowspan="1">13032.506092/2026-59</td></tr><tr><td colspan="1" rowspan="1">NATALIA RODRIGUES PANDOLFELLI</td><td colspan="1" rowspan="1">XXX.015.938-XX</td><td colspan="1" rowspan="1">13032.521221/2026-39</td></tr><tr><td colspan="1" rowspan="1">NATHALIA FERREIRA RODRIGUES DA SILVA</td><td colspan="1" rowspan="1">XXX.369.068-XX</td><td colspan="1" rowspan="1">13032.622351/2026-98</td></tr></table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JEFFERSON COSTA DE SOUZA | XXX.334.248-XX | 13032.576877/2026-99 |
+| LARISSA BEATRIZ DE MELO ALVES BATISTA | XXX.318.838-XX | 13032.553078/2026-44 |
+| LUCAS CICERO CARVALHO MARCELINO | XXX.404.158-XX | 13032.522107/2026-26 |
+| MARIANA MASSOCA | XXX.657.548-XX | 13032.538736/2026-78 |
+| MURILO SILVA | XXX.722.308-XX | 13032.506092/2026-59 |
+| NATALIA RODRIGUES PANDOLFELLI | XXX.015.938-XX | 13032.521221/2026-39 |
+| NATHALIA FERREIRA RODRIGUES DA SILVA | XXX.369.068-XX | 13032.622351/2026-98 |
 
 **Art. 2º** Canceladas no Registro de Ajudantes de Despachantes Aduaneiros, em razão de inclusão no Registro de Despachantes Aduaneiros, as seguintes inscrições:
 
 Art. 2º
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">NOME</td><td colspan="1" rowspan="1">CPF</td><td colspan="1" rowspan="1">PROCESSO</td></tr><tr><td colspan="1" rowspan="1">REYNALDO FIGUEIREDO DE OLIVEIRA</td><td colspan="1" rowspan="1">XXX.748.168-XX</td><td colspan="1" rowspan="1">13032.602330/2026-56</td></tr></table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| REYNALDO FIGUEIREDO DE OLIVEIRA | XXX.748.168-XX | 13032.602330/2026-56 |
 
 **Art. 3º** Inscritos no Registro de Despachantes Aduaneiros, nos termos da Instrução Normativa RFB nº 1.209/2011:
 
 Art. 3º
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">NOME</td><td colspan="1" rowspan="1">CPF</td><td colspan="1" rowspan="1">PROCESSO</td></tr><tr><td colspan="1" rowspan="1">REYNALDO FIGUEIREDO DE OLIVEIRA</td><td colspan="1" rowspan="1">XXX.748.168-XX</td><td colspan="1" rowspan="1">13032.602330/2026-56</td></tr></table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| REYNALDO FIGUEIREDO DE OLIVEIRA | XXX.748.168-XX | 13032.602330/2026-56 |
 
 **Art. 4º** Cancelada no Registro de Despachantes Aduaneiros, a pedido, as seguintes inscrições:
 
 Art. 4º
 
-<table><tr></tr><tr><td colspan="1" rowspan="1">NOME</td><td colspan="1" rowspan="1">CPF</td><td colspan="1" rowspan="1">PROCESSO</td></tr><tr><td colspan="1" rowspan="1">JOSE LUIS MAIA DA COSTA</td><td colspan="1" rowspan="1">XXX.898.618-XX</td><td colspan="1" rowspan="1">13032.634074/2026-66</td></tr></table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| JOSE LUIS MAIA DA COSTA | XXX.898.618-XX | 13032.634074/2026-66 |
 
 **Art. 5º** Os Despachantes Aduaneiros e Ajudantes de Despachantes Aduaneiros inscritos por este Ato Declaratório Executivo deverão inserir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior - Sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Despachantes Aduaneiros e Ajudantes de Despachantes Aduaneiros, respectivamente, de acordo com o ADE-COANA n°16, de 08/06/2012, e alterações.
 

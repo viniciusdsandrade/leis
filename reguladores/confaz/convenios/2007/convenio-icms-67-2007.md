@@ -35,7 +35,9 @@ O item 122 do Anexo Único do Convênio ICMS 126/98 , de 11 de dezembro de 1998,
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     122    </p>   </td>   <td>            <p>     Golden Line Telecom Ltda    </p>   </td>   <td>            <p>     Rio de Janeiro - RJ    </p>   </td>   <td>            <p>     RJ e SP (STFC Local, LDN e LDI)    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 122 | Golden Line Telecom Ltda | Rio de Janeiro - RJ | RJ e SP (STFC Local, LDN e LDI) |
 
 ".
 
@@ -45,7 +47,11 @@ O Anexo Único do Convênio ICMS 126/98 fica acrescido dos itens 124 a 126, com 
 
 "
 
-<table><tr><td>            <p>     Item    </p>   </td>   <td>            <p>     Empresa    </p>   </td>   <td>            <p>     Sede    </p>   </td>   <td>            <p>     Área de Atuação    </p>   </td>  </tr><tr><td>            <p>     124    </p>   </td>   <td>            <p>     Ostara Telecomunicações Ltda    </p>   </td>   <td>            <p>     São Paulo-SP    </p>   </td>   <td>            <p>     Todo território nacional (STFC local, LDN e LDI)    </p>   </td>  </tr><tr><td>            <p>     125    </p>   </td>   <td>            <p>     Mundivox Telecomunicações Ltda    </p>   </td>   <td>            <p>     Rio de Janeiro-RJ    </p>   </td>   <td>            <p>     Rio de Janeiro- STFC local    </p>   </td>  </tr><tr><td>            <p>     126    </p>   </td>   <td>            <p>     SDW Tecnologia e Telecomunicações Ltda    </p>   </td>   <td>            <p>     Belo Horizonte-MG    </p>   </td>   <td>            <p>     RJ,MG,ES,BA,SE,AL,PE,PB,RN,CE,PI,MA,PA,AP,AM,RO,DF,RS,SC,PR,MS,MT,GO,TO,RR,AC,SP-STFC local, LDN e LDI    </p>   </td>  </tr></table>
+| Item | Empresa | Sede | Área de Atuação |
+| --- | --- | --- | --- |
+| 124 | Ostara Telecomunicações Ltda | São Paulo-SP | Todo território nacional (STFC local, LDN e LDI) |
+| 125 | Mundivox Telecomunicações Ltda | Rio de Janeiro-RJ | Rio de Janeiro- STFC local |
+| 126 | SDW Tecnologia e Telecomunicações Ltda | Belo Horizonte-MG | RJ,MG,ES,BA,SE,AL,PE,PB,RN,CE,PI,MA,PA,AP,AM,RO,DF,RS,SC,PR,MS,MT,GO,TO,RR,AC,SP-STFC local, LDN e LDI |
 
 ".
 

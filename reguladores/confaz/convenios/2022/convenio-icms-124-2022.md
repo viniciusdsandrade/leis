@@ -35,7 +35,9 @@ CONVÊNIO
 
 **Cláusula terceira** A linha referente ao Estado do Rio de Janeiro fica acrescida ao Anexo Único do Convênio ICMS nº 123/22 com a seguinte redação:
 
-<table><tbody><tr><td> <p>UF</p> <p> </p> </td> <td> <p>RELAÇÃO PROPORCIONAL</p> <p> </p> </td> </tr><tr><td> <p>RJ</p> </td> <td> <p>70,97%</p> </td> </tr></tbody></table>
+| UF | RELAÇÃO PROPORCIONAL |
+| --- | --- |
+| RJ | 70,97% |
 
 ”.
 

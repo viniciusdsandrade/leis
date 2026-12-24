@@ -21,7 +21,9 @@ O SUPERINTENDENTE DE INFRAESTRUTURA AEROPORTUÁRIA SUBSTITUTO, no uso da atribui
 
 **Art. 1º** Alterar o Anexo da Portaria nº 908/SIA, de 13 de abril de 2016, que define as aeronaves críticas e as respectivas frequências semanais de operação para aeródromos civis públicos brasileiros, para excluir o Aeroporto de São Gabriel da Cachoeira (código CIAD: AM0003), localizado em São Gabriel da Cachoeira (AM), com as seguintes informações:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Nome</p></td><td><p>Município</p></td><td><p>UF</p></td><td><p>Aeronave crítica</p></td><td><p>Tipo de aproximação</p></td><td><p>Frequência semanal</p></td></tr><tr><td><p>SBUA</p></td><td><p>São Gabriel da Cachoeira</p></td><td><p>São Gabriel da Cachoeira</p></td><td><p>AM</p></td><td><p>2C</p></td><td><p>NPA</p></td><td><p>4</p></td></tr></table>
+| Código | Nome | Município | UF | Aeronave crítica | Tipo de aproximação | Frequência semanal |
+| --- | --- | --- | --- | --- | --- | --- |
+| SBUA | São Gabriel da Cachoeira | São Gabriel da Cachoeira | AM | 2C | NPA | 4 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação.
 

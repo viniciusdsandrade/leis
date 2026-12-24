@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52950/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52950/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52950"
-sha256_texto: "c79eea469c286e3e232157a452fbda65bbf816ab851614cb110d5b04e9df74f1"
+sha256_texto: "bb7facd1160022ca8af6c18a3274b6b04dcd1fbbc5a5aba511794f01f636920e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 23, de 2 de junho de 2014
@@ -25,7 +25,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL DE SALVADOR, no uso das atribuições qu
 
 – Inaptidão das empresas abaixo relacionadas, em razão de a pessoa jurídica não ter sido localizada no endereço no CNPJ:
 
-<table>  					<col>  					<col>  					<col>  					<tr>  						<td>  							<p>CNPJ</p>  						</td>  						<td>  							<p>RAZÃO  							SOCIAL</p>  						</td>  						<td>  							<p>PROCESSO</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>03.956.245/0001-85</p>  						</td>  						<td>  							<p>FREITAS  							COMÉRCIO DE CARTÕES INDUTIVOS LTDA</p>  						</td>  						<td>  							<p>10580.724675/2014-21</p>  						</td>  					</tr>  					<tr>  						<td>  							<p>02.152.333/0001-61</p>  						</td>  						<td>  							<p>PRO-INSP  							INSPEÇÕES TÉCNICAS E MONTAGENS  							INDUSTRIAIS LTDA</p>  						</td>  						<td>  							<p>10580.724305/2014-94</p>  						</td>  					</tr>  				</table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO |
+| --- | --- | --- |
+| 03.956.245/0001-85 | FREITAS COMÉRCIO DE CARTÕES INDUTIVOS LTDA | 10580.724675/2014-21 |
+| 02.152.333/0001-61 | PRO-INSP INSPEÇÕES TÉCNICAS E MONTAGENS INDUSTRIAIS LTDA | 10580.724305/2014-94 |
 
 RAIMUNDO PIRES DE SANTANA FILHO
 

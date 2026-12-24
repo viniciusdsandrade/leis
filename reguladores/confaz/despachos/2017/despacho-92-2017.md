@@ -27,22 +27,34 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Chart Consultores em informática Ltda</p> </td> <td> <p> </p> <p>42.767.525/0001-05</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0742017, nome: Cupom Chart, versão: 17.05.08, código MD5:</p> <p>5CF8D38C1A6AEBF2BABF9DB384920F26</p> <p>* WFLMENU0</p> </td> </tr><tr><td> <p> </p> <p>NL Informatica Ltda</p> </td> <td> <p> </p> <p>90.774.654/0001-65</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0772017, nome: NL-GV, versão: 12.12, código MD5:</p> <p>7FB7D14017079F1834F4E659EC8EEEF8 *START-NLPDV</p> </td> </tr><tr><td> <p> </p> <p>NL Informatica Ltda</p> </td> <td> <p> </p> <p>90.774.654/0001-65</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: POL0762017, nome: NL-GV, versão: 12.13, código MD5:</p> <p>5BD44E64D05BC09E6110080986CACB56 *START-NLPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Chart Consultores em informática Ltda | 42.767.525/0001-05 | Laudo de Análise Funcional PAF-ECF número: POL0742017, nome: Cupom Chart, versão: 17.05.08, código MD5:<br>5CF8D38C1A6AEBF2BABF9DB384920F26<br>\* WFLMENU0 |
+| NL Informatica Ltda | 90.774.654/0001-65 | Laudo de Análise Funcional PAF-ECF número: POL0772017, nome: NL-GV, versão: 12.12, código MD5:<br>7FB7D14017079F1834F4E659EC8EEEF8 \*START-NLPDV |
+| NL Informatica Ltda | 90.774.654/0001-65 | Laudo de Análise Funcional PAF-ECF número: POL0762017, nome: NL-GV, versão: 12.13, código MD5:<br>5BD44E64D05BC09E6110080986CACB56 \*START-NLPDV |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Partner Sistemas de Informação Ltda</p> <p> </p> </td> <td> <p> </p> <p>00.829.816/0001-22</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número PRS0052017, nome: VERSA PAF, versão:2.9.0, código MD5:</p> <p>a1f3dc02856de2e66af9c368e89eba85</p> <p>*VERSA PDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Partner Sistemas de Informação Ltda | 00.829.816/0001-22 | Laudo de Análise Funcional PAF-ECF número PRS0052017, nome: VERSA PAF, versão:2.9.0, código MD5:<br>a1f3dc02856de2e66af9c368e89eba85<br>\*VERSA PDV |
 
 3\. Fundação Universitária do Desenvolvimento do Oeste - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Flextotal Sistemas Ltda Me</p> </td> <td> <p> </p> <p>08.930.074/0001-39</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número UNO2582017, nome: PDVFlex, versão: 2.2.0.0, código MD5:</p> <p>C55879ED5E41CD5D960E1D324D83CE11</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Flextotal Sistemas Ltda Me | 08.930.074/0001-39 | Laudo de Análise Funcional PAF-ECF número UNO2582017, nome: PDVFlex, versão: 2.2.0.0, código MD5:<br>C55879ED5E41CD5D960E1D324D83CE11 |
 
 4\. Universidade Federal de Goiás - UFG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>SMP SISTEMAS LTDA</p> </td> <td> <p> </p> <p>11.422.814/0001-30</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UFG0072017, nome: SMPPDV, versão:4.1, código MD5:</p> <p>7127bc813912a080790cfa82eda928f4</p> <p>*SMPPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SMP SISTEMAS LTDA | 11.422.814/0001-30 | Laudo de Análise Funcional PAF-ECF número: UFG0072017, nome: SMPPDV, versão:4.1, código MD5:<br>7127bc813912a080790cfa82eda928f4<br>\*SMPPDV |
 
 5\. Pontifícia Universidade Católica de São Paulo - PSP
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>        ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>LINX SISTEMAS E CONSULTORIA LTDA</p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: PSP0082017, nome: LINX POSTOS POS PAF, versão: 1.0.0.53, código MD5:</p> <p>40DC158C8808BDDFCDE3D0372CA25690</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| LINX SISTEMAS E CONSULTORIA LTDA | 54.517.628/0001-98 | Laudo de Análise Funcional PAF-ECF número: PSP0082017, nome: LINX POSTOS POS PAF, versão: 1.0.0.53, código MD5:<br>40DC158C8808BDDFCDE3D0372CA25690 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

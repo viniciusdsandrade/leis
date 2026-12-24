@@ -23,7 +23,141 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de SECA, COBRADE: 1.4.1.2.0 a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>1</p></td><td><p>Acari</p></td></tr><tr><td><p>2</p></td><td><p>Açu</p></td></tr><tr><td><p>3</p></td><td><p>Afonso Bezerra</p></td></tr><tr><td><p>4</p></td><td><p>Água Nova</p></td></tr><tr><td><p>5</p></td><td><p>Alexandria</p></td></tr><tr><td><p>6</p></td><td><p>Almino Afonso</p></td></tr><tr><td><p>7</p></td><td><p>Alto do Rodrigues</p></td></tr><tr><td><p>8</p></td><td><p>Angicos</p></td></tr><tr><td><p>9</p></td><td><p>Antônio Martins</p></td></tr><tr><td><p>10</p></td><td><p>Apodi</p></td></tr><tr><td><p>11</p></td><td><p>Areia Branca</p></td></tr><tr><td><p>12</p></td><td><p>Baraúna</p></td></tr><tr><td><p>13</p></td><td><p>Barcelona</p></td></tr><tr><td><p>14</p></td><td><p>Bento Fernandes</p></td></tr><tr><td><p>15</p></td><td><p>Boa Saúde</p></td></tr><tr><td><p>16</p></td><td><p>Bodó</p></td></tr><tr><td><p>17</p></td><td><p>Bom Jesus</p></td></tr><tr><td><p>18</p></td><td><p>Caiçara do Norte</p></td></tr><tr><td><p>19</p></td><td><p>Caiçara do Rio do Vento</p></td></tr><tr><td><p>20</p></td><td><p>Caicó</p></td></tr><tr><td><p>21</p></td><td><p>Campo Grande</p></td></tr><tr><td><p>22</p></td><td><p>Campo Redondo</p></td></tr><tr><td><p>23</p></td><td><p>Caraúbas</p></td></tr><tr><td><p>24</p></td><td><p>Carnaúba dos Dantas</p></td></tr><tr><td><p>25</p></td><td><p>Carnaubais</p></td></tr><tr><td><p>26</p></td><td><p>Cerro Corá</p></td></tr><tr><td><p>27</p></td><td><p>Coronel Ezequiel</p></td></tr><tr><td><p>28</p></td><td><p>Coronel João Pessoa</p></td></tr><tr><td><p>29</p></td><td><p>Cruzeta</p></td></tr><tr><td><p>30</p></td><td><p>Currais Novos</p></td></tr><tr><td><p>31</p></td><td><p>Doutor Severiano</p></td></tr><tr><td><p>32</p></td><td><p>Encanto</p></td></tr><tr><td><p>33</p></td><td><p>Equador</p></td></tr><tr><td><p>34</p></td><td><p>Felipe Guerra</p></td></tr><tr><td><p>35</p></td><td><p>Fernando Pedroza</p></td></tr><tr><td><p>36</p></td><td><p>Florânia</p></td></tr><tr><td><p>37</p></td><td><p>Francisco Dantas</p></td></tr><tr><td><p>38</p></td><td><p>Frutuoso Gomes</p></td></tr><tr><td><p>39</p></td><td><p>Galinhos</p></td></tr><tr><td><p>40</p></td><td><p>Governador Dix-Sept Rosado</p></td></tr><tr><td><p>41</p></td><td><p>Grossos</p></td></tr><tr><td><p>42</p></td><td><p>Guamaré</p></td></tr><tr><td><p>43</p></td><td><p>Ipanguaçu</p></td></tr><tr><td><p>44</p></td><td><p>Ipueira</p></td></tr><tr><td><p>45</p></td><td><p>Itajá</p></td></tr><tr><td><p>46</p></td><td><p>Itaú</p></td></tr><tr><td><p>47</p></td><td><p>Jaçanã</p></td></tr><tr><td><p>48</p></td><td><p>Jandaíra</p></td></tr><tr><td><p>49</p></td><td><p>Janduís</p></td></tr><tr><td><p>50</p></td><td><p>Japi</p></td></tr><tr><td><p>51</p></td><td><p>Jardim de Angicos</p></td></tr><tr><td><p>52</p></td><td><p>Jardim de Piranhas</p></td></tr><tr><td><p>53</p></td><td><p>Jardim do Seridó</p></td></tr><tr><td><p>54</p></td><td><p>João Câmara</p></td></tr><tr><td><p>55</p></td><td><p>João Dias</p></td></tr><tr><td><p>56</p></td><td><p>José da Penha</p></td></tr><tr><td><p>57</p></td><td><p>Jucurutu</p></td></tr><tr><td><p>58</p></td><td><p>Lagoa D`Anta</p></td></tr><tr><td><p>59</p></td><td><p>Lagoa de Pedras</p></td></tr><tr><td><p>60</p></td><td><p>Lagoa de Velhos</p></td></tr><tr><td><p>61</p></td><td><p>Lagoa Nova</p></td></tr><tr><td><p>62</p></td><td><p>Lajes</p></td></tr><tr><td><p>63</p></td><td><p>Lajes Pintadas</p></td></tr><tr><td><p>64</p></td><td><p>Lucrécia</p></td></tr><tr><td><p>65</p></td><td><p>Luís Gomes</p></td></tr><tr><td><p>66</p></td><td><p>Macau</p></td></tr><tr><td><p>67</p></td><td><p>Major Sales</p></td></tr><tr><td><p>68</p></td><td><p>Marcelino Vieira</p></td></tr><tr><td><p>69</p></td><td><p>Martins</p></td></tr><tr><td><p>70</p></td><td><p>Messias Targino</p></td></tr><tr><td><p>71</p></td><td><p>Monte das Gameleiras</p></td></tr><tr><td><p>72</p></td><td><p>Mossoró</p></td></tr><tr><td><p>73</p></td><td><p>Nova Cruz</p></td></tr><tr><td><p>74</p></td><td><p>Olho-D`Água do Borges</p></td></tr><tr><td><p>75</p></td><td><p>Ouro Branco</p></td></tr><tr><td><p>76</p></td><td><p>Paraná</p></td></tr><tr><td><p>77</p></td><td><p>Paraú</p></td></tr><tr><td><p>78</p></td><td><p>Parazinho</p></td></tr><tr><td><p>79</p></td><td><p>Parelhas</p></td></tr><tr><td><p>80</p></td><td><p>Passa e Fica</p></td></tr><tr><td><p>81</p></td><td><p>Patu</p></td></tr><tr><td><p>82</p></td><td><p>Pau dos Ferros</p></td></tr><tr><td><p>83</p></td><td><p>Pedra Grande</p></td></tr><tr><td><p>84</p></td><td><p>Pedra Preta</p></td></tr><tr><td><p>85</p></td><td><p>Pedro Avelino</p></td></tr><tr><td><p>86</p></td><td><p>Pilões</p></td></tr><tr><td><p>87</p></td><td><p>Portalegre</p></td></tr><tr><td><p>88</p></td><td><p>Porto do Mangue</p></td></tr><tr><td><p>89</p></td><td><p>Rafael Fernandes</p></td></tr><tr><td><p>90</p></td><td><p>Rafael Godeiro</p></td></tr><tr><td><p>91</p></td><td><p>Riacho da Cruz</p></td></tr><tr><td><p>92</p></td><td><p>Riacho de Santana</p></td></tr><tr><td><p>93</p></td><td><p>Riachuelo</p></td></tr><tr><td><p>94</p></td><td><p>Rodolfo Fernandes</p></td></tr><tr><td><p>95</p></td><td><p>Ruy Barbosa</p></td></tr><tr><td><p>96</p></td><td><p>Santa Cruz</p></td></tr><tr><td><p>97</p></td><td><p>Santa Maria</p></td></tr><tr><td><p>98</p></td><td><p>Santana do Matos</p></td></tr><tr><td><p>99</p></td><td><p>Santana do Seridó</p></td></tr><tr><td><p>100</p></td><td><p>Santo Antônio</p></td></tr><tr><td><p>101</p></td><td><p>São Bento do Norte</p></td></tr><tr><td><p>102</p></td><td><p>São Bento do Trairí</p></td></tr><tr><td><p>103</p></td><td><p>São Fernando</p></td></tr><tr><td><p>104</p></td><td><p>São Francisco do Oeste</p></td></tr><tr><td><p>105</p></td><td><p>São João do Sabugi</p></td></tr><tr><td><p>106</p></td><td><p>São José do Campestre</p></td></tr><tr><td><p>107</p></td><td><p>São José do Seridó</p></td></tr><tr><td><p>108</p></td><td><p>São Miguel</p></td></tr><tr><td><p>109</p></td><td><p>São Paulo do Potengi</p></td></tr><tr><td><p>110</p></td><td><p>São Pedro</p></td></tr><tr><td><p>111</p></td><td><p>São Rafael</p></td></tr><tr><td><p>112</p></td><td><p>São Tomé</p></td></tr><tr><td><p>113</p></td><td><p>São Vicente</p></td></tr><tr><td><p>114</p></td><td><p>Senador Elói de Souza</p></td></tr><tr><td><p>115</p></td><td><p>Serra Caiada</p></td></tr><tr><td><p>116</p></td><td><p>Serra de São Bento</p></td></tr><tr><td><p>117</p></td><td><p>Serra do Mel</p></td></tr><tr><td><p>118</p></td><td><p>Serra Negra do Norte</p></td></tr><tr><td><p>119</p></td><td><p>Serrinha</p></td></tr><tr><td><p>120</p></td><td><p>Serrinha dos Pintos</p></td></tr><tr><td><p>121</p></td><td><p>Severiano Melo</p></td></tr><tr><td><p>122</p></td><td><p>Sítio Novo</p></td></tr><tr><td><p>123</p></td><td><p>Taboleiro Grande</p></td></tr><tr><td><p>124</p></td><td><p>Tangará</p></td></tr><tr><td><p>125</p></td><td><p>Tenente Ananias</p></td></tr><tr><td><p>126</p></td><td><p>Tenente Laurentino Cruz</p></td></tr><tr><td><p>127</p></td><td><p>Tibau</p></td></tr><tr><td><p>128</p></td><td><p>Timbaúba dos Batistas</p></td></tr><tr><td><p>129</p></td><td><p>Triunfo Potiguar</p></td></tr><tr><td><p>130</p></td><td><p>Umarizal</p></td></tr><tr><td><p>131</p></td><td><p>Upanema</p></td></tr><tr><td><p>132</p></td><td><p>Venha-Ver</p></td></tr><tr><td><p>133</p></td><td><p>Viçosa</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Acari |
+| 2 | Açu |
+| 3 | Afonso Bezerra |
+| 4 | Água Nova |
+| 5 | Alexandria |
+| 6 | Almino Afonso |
+| 7 | Alto do Rodrigues |
+| 8 | Angicos |
+| 9 | Antônio Martins |
+| 10 | Apodi |
+| 11 | Areia Branca |
+| 12 | Baraúna |
+| 13 | Barcelona |
+| 14 | Bento Fernandes |
+| 15 | Boa Saúde |
+| 16 | Bodó |
+| 17 | Bom Jesus |
+| 18 | Caiçara do Norte |
+| 19 | Caiçara do Rio do Vento |
+| 20 | Caicó |
+| 21 | Campo Grande |
+| 22 | Campo Redondo |
+| 23 | Caraúbas |
+| 24 | Carnaúba dos Dantas |
+| 25 | Carnaubais |
+| 26 | Cerro Corá |
+| 27 | Coronel Ezequiel |
+| 28 | Coronel João Pessoa |
+| 29 | Cruzeta |
+| 30 | Currais Novos |
+| 31 | Doutor Severiano |
+| 32 | Encanto |
+| 33 | Equador |
+| 34 | Felipe Guerra |
+| 35 | Fernando Pedroza |
+| 36 | Florânia |
+| 37 | Francisco Dantas |
+| 38 | Frutuoso Gomes |
+| 39 | Galinhos |
+| 40 | Governador Dix-Sept Rosado |
+| 41 | Grossos |
+| 42 | Guamaré |
+| 43 | Ipanguaçu |
+| 44 | Ipueira |
+| 45 | Itajá |
+| 46 | Itaú |
+| 47 | Jaçanã |
+| 48 | Jandaíra |
+| 49 | Janduís |
+| 50 | Japi |
+| 51 | Jardim de Angicos |
+| 52 | Jardim de Piranhas |
+| 53 | Jardim do Seridó |
+| 54 | João Câmara |
+| 55 | João Dias |
+| 56 | José da Penha |
+| 57 | Jucurutu |
+| 58 | Lagoa D\`Anta |
+| 59 | Lagoa de Pedras |
+| 60 | Lagoa de Velhos |
+| 61 | Lagoa Nova |
+| 62 | Lajes |
+| 63 | Lajes Pintadas |
+| 64 | Lucrécia |
+| 65 | Luís Gomes |
+| 66 | Macau |
+| 67 | Major Sales |
+| 68 | Marcelino Vieira |
+| 69 | Martins |
+| 70 | Messias Targino |
+| 71 | Monte das Gameleiras |
+| 72 | Mossoró |
+| 73 | Nova Cruz |
+| 74 | Olho-D\`Água do Borges |
+| 75 | Ouro Branco |
+| 76 | Paraná |
+| 77 | Paraú |
+| 78 | Parazinho |
+| 79 | Parelhas |
+| 80 | Passa e Fica |
+| 81 | Patu |
+| 82 | Pau dos Ferros |
+| 83 | Pedra Grande |
+| 84 | Pedra Preta |
+| 85 | Pedro Avelino |
+| 86 | Pilões |
+| 87 | Portalegre |
+| 88 | Porto do Mangue |
+| 89 | Rafael Fernandes |
+| 90 | Rafael Godeiro |
+| 91 | Riacho da Cruz |
+| 92 | Riacho de Santana |
+| 93 | Riachuelo |
+| 94 | Rodolfo Fernandes |
+| 95 | Ruy Barbosa |
+| 96 | Santa Cruz |
+| 97 | Santa Maria |
+| 98 | Santana do Matos |
+| 99 | Santana do Seridó |
+| 100 | Santo Antônio |
+| 101 | São Bento do Norte |
+| 102 | São Bento do Trairí |
+| 103 | São Fernando |
+| 104 | São Francisco do Oeste |
+| 105 | São João do Sabugi |
+| 106 | São José do Campestre |
+| 107 | São José do Seridó |
+| 108 | São Miguel |
+| 109 | São Paulo do Potengi |
+| 110 | São Pedro |
+| 111 | São Rafael |
+| 112 | São Tomé |
+| 113 | São Vicente |
+| 114 | Senador Elói de Souza |
+| 115 | Serra Caiada |
+| 116 | Serra de São Bento |
+| 117 | Serra do Mel |
+| 118 | Serra Negra do Norte |
+| 119 | Serrinha |
+| 120 | Serrinha dos Pintos |
+| 121 | Severiano Melo |
+| 122 | Sítio Novo |
+| 123 | Taboleiro Grande |
+| 124 | Tangará |
+| 125 | Tenente Ananias |
+| 126 | Tenente Laurentino Cruz |
+| 127 | Tibau |
+| 128 | Timbaúba dos Batistas |
+| 129 | Triunfo Potiguar |
+| 130 | Umarizal |
+| 131 | Upanema |
+| 132 | Venha-Ver |
+| 133 | Viçosa |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

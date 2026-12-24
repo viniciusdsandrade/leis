@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56932/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56932/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56932"
-sha256_texto: "5afaf522f86f28342666b503054d48a299e1f64b8deec4007d5e831e2072e41c"
+sha256_texto: "602d1a85fe71a26d8a035dd41e52cfc9a61df8324f2f4a42385fadae579d62aa"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 21, de 6 de outubro de 2014
@@ -27,7 +27,15 @@ DECLARA:
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachantes Aduaneiros as seguintes pessoas:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAIANY  			PELISON PIACENTINI</p>  		</td>  		<td>  			<p>026.445.370-02</p>  		</td>  		<td>  			<p>11065.722689/2014-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CINTIA  			TELES PEREIRA</p>  		</td>  		<td>  			<p>815.710.030-53</p>  		</td>  		<td>  			<p>11065.723070/2014-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>NELSON  			JOAO MARCHETTO</p>  		</td>  		<td>  			<p>382.549.800-04</p>  		</td>  		<td>  			<p>11065.723082/2014-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>EVANDRO  			DA SILVA LUZ</p>  		</td>  		<td>  			<p>925.902.170-72</p>  		</td>  		<td>  			<p>11065.723227/2014-01</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>TASSO  			ELLWANGER</p>  		</td>  		<td>  			<p>026.311.240-30</p>  		</td>  		<td>  			<p>11065.723350/2014-13</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RAFAEL  			PEREIRA</p>  		</td>  		<td>  			<p>013.061.320-70</p>  		</td>  		<td>  			<p>11065.723443/2014-48</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>ROGER  			FERNANDO MANFIO</p>  		</td>  		<td>  			<p>823.669.260-49</p>  		</td>  		<td>  			<p>11065.723500/2014-99</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RAIANY PELISON PIACENTINI | 026.445.370-02 | 11065.722689/2014-01 |
+| CINTIA TELES PEREIRA | 815.710.030-53 | 11065.723070/2014-13 |
+| NELSON JOAO MARCHETTO | 382.549.800-04 | 11065.723082/2014-30 |
+| EVANDRO DA SILVA LUZ | 925.902.170-72 | 11065.723227/2014-01 |
+| TASSO ELLWANGER | 026.311.240-30 | 11065.723350/2014-13 |
+| RAFAEL PEREIRA | 013.061.320-70 | 11065.723443/2014-48 |
+| ROGER FERNANDO MANFIO | 823.669.260-49 | 11065.723500/2014-99 |
 
 **Art. 2º** Este Ato Declaratório Executivo terá validade a partir de sua publicação no DOU.
 

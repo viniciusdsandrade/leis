@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51158/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51158/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51158"
-sha256_texto: "b1e2c6d10eb9b26d4924b2404f0d45b621f6f35358b4ec2d819901adf417827f"
+sha256_texto: "28f85eeb4dbdac727442ad5b337daca737466ce04283d055d8a912c8900fa48c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 10, de 27 de março de 2014
@@ -27,7 +27,13 @@ O Chefe da EAC2 da Delegacia da Receita Federal do Brasil em Camaçari/BA, no us
 
 **Art. 2º** - Vincular o presente ADE ao projeto aprovado pela Portaria do Ministério de Minas e Energia (MME) nº 316, de 19/5/11 (DOU de 23/5/11), e ao Contrato de Engenharia, Aquisição e Construção do Parque Eólico EOL SERRA DE SANTANA I, celebrado entre o interessado e a empresa Gestamp Eólica Serra de Santana S/A, CNPJ nº 12.848.401/0001-85, pessoa jurídica habilitada no REIDI, conforme abaixo:
 
-<table>   <tr>    <td>    <p>Identificação do Projeto</p>    </td>    <td>    <p>EOL SERRA SANTANA I</p>    </td>   </tr>   <tr>    <td>    <p>Localização</p>    </td>    <td>    <p>Município de Lagoa Nova/RN</p>    </td>   </tr>   <tr>    <td>    <p>Matrícula CEI</p>    </td>    <td>    <p>51.222.44552/78</p>    </td>   </tr>   <tr>    <td>    <p>Setor da infraestrutura favorecido</p>    </td>    <td>    <p>Energia</p>    </td>   </tr>   <tr>    <td>    <p>Tipo</p>    </td>    <td>    <p>Central Geradora Eólica</p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução</p>    </td>    <td>    <p>Abril/2015</p>    </td>   </tr>  </table>
+| Identificação do Projeto | EOL SERRA SANTANA I |
+| --- | --- |
+| Localização | Município de Lagoa Nova/RN |
+| Matrícula CEI | 51.222.44552/78 |
+| Setor da infraestrutura favorecido | Energia |
+| Tipo | Central Geradora Eólica |
+| Prazo estimado para execução | Abril/2015 |
 
 **Art. 3º** - O prazo para fruição do beneficio extingue-se após decorridos 5 (cinco) anos contados da data da HABILITAÇÃO da pessoa jurídica titular do projeto ou enquanto durar a validade da liminar concedida no Mandado de Segurança n° 0006945-41.2014.4.01.3300, o que ocorrer primeiro.
 

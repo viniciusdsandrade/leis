@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154311
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154311/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154311"
-sha256_texto: "8b1556822c298c560f3024a7346d17ec9075117d25eaf776a4470e72d9595276"
+sha256_texto: "1ba8029622c9e2148c0f2737a202f0cd726c308ca86691bf1ed0972f8467c80d"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 21, de 27 de outubro de 2026
@@ -27,7 +27,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>Descrição    do Produto</p>    </td>    <td>    <p>Marca    Comercial</p>    </td>    <td>    <p>Capacidade</p>    </td>    <td>    <p>Graduação    Alcoólica</p>    </td>    <td>    <p>Unidades    Importadas</p>    </td>   </tr>   <tr>    <td>    <p>CAIXAS    CONTENDO 6 KITS DE UMA GARRAFA DE 750 ML DE UISQUE ESCOCES ORIGINAL, MARCA    GLENMORANGIE, PURO MALTE, COM CARTUCHO, 12 ANOS, GRAU ALCOOLICO 43% E 2 COPOS    DE VIDRO, EM 170 CAIXAS DE PAPELÃO.</p>    </td>    <td>    <p>Glenmorangie</p>    </td>    <td>    <p>750 ml</p>    </td>    <td>    <p>43%</p>    </td>    <td>    <p>170</p>    </td>   </tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- |
+| CAIXAS CONTENDO 6 KITS DE UMA GARRAFA DE 750 ML DE UISQUE ESCOCES ORIGINAL, MARCA GLENMORANGIE, PURO MALTE, COM CARTUCHO, 12 ANOS, GRAU ALCOOLICO 43% E 2 COPOS DE VIDRO, EM 170 CAIXAS DE PAPELÃO. | Glenmorangie | 750 ml | 43% | 170 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -21,7 +21,12 @@ O DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DO CINEMA - ANCINE, no uso das atribui
 
 **Art. 1°** - Divulgar a relação das empresas selecionadas, regularmente inscritas, para concessão do apoio financeiro à participação no evento "Asia Tv Forum", dentro do limite de vagas e dos critérios de elegibilidade dispostos no Anexo I ("Regulamento") da Portaria ANCINE n.º 64 de 09 de janeiro de 2018, conforme abaixo discriminado e obedecendo a ordem de pontuação segundo os critérios expostos no mesmo regulamento:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td colspan="2"> 			<p>AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018 ASIA TV FORUM&lt;</p> 			</td> 		</tr> 		<tr> 			<td colspan="2"> 			<p>RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Kaplow Studio Serviços e Produções Audiovisuais LTDA - Me</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">AÇÃO DE APOIO À PARTICIPAÇÃO BRASILEIRA EM EVENTOS DE MERCADO E RODADAS DE NEGÓCIOS INTERNACIONAIS-2018 ASIA TV FORUM&lt;</td></tr>
+<tr><td colspan="2">RELAÇÃO DAS EMPRESAS SELECIONADAS APTAS PARA CONCESSÃO DO APOIO FINANCEIRO</td></tr>
+<tr><td>1</td><td>Kaplow Studio Serviços e Produções Audiovisuais LTDA - Me</td></tr>
+</table>
 
 **Art. 2°** - Esta Portaria entra em vigor na data de sua publicação.
 

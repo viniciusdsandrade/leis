@@ -27,4 +27,21 @@ FÁBIO FARIA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Localidade</p></td>      <td rowspan="1" colspan="1"><p>Canal</p></td>      <td rowspan="1" colspan="1"><p>Serviço</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arapongas/PR</p></td>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belém/PA</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Boa Vista/RR</p></td>      <td rowspan="1" colspan="1"><p>45</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Caraguatatuba/SP</p></td>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itabuna/MG</p></td>      <td rowspan="1" colspan="1"><p>225</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maceió/AL</p></td>      <td rowspan="1" colspan="1"><p>61</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manaus/AM</p></td>      <td rowspan="1" colspan="1"><p>43</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Montenegro/RS</p></td>      <td rowspan="1" colspan="1"><p>209</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Pinheiro/MA</p></td>      <td rowspan="1" colspan="1"><p>41</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Porto Velho/RO</p></td>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quatro Barras/PR</p></td>      <td rowspan="1" colspan="1"><p>299</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Santarém/PA</p></td>      <td rowspan="1" colspan="1"><p>256</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São João dos Patos/MA</p></td>      <td rowspan="1" colspan="1"><p>246</p></td>      <td rowspan="1" colspan="1"><p>FM</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Luís/MA</p></td>      <td rowspan="1" colspan="1"><p>35</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Timon/MA</p></td>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ubá/MG</p></td>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>GTVD</p></td>     </tr>    </tbody>   </table>
+| Localidade | Canal | Serviço |
+| --- | --- | --- |
+| Arapongas/PR | 16 | GTVD |
+| Belém/PA | 61 | GTVD |
+| Boa Vista/RR | 45 | GTVD |
+| Caraguatatuba/SP | 26 | GTVD |
+| Itabuna/MG | 225 | FM |
+| Maceió/AL | 61 | GTVD |
+| Manaus/AM | 43 | GTVD |
+| Montenegro/RS | 209 | FM |
+| Pinheiro/MA | 41 | GTVD |
+| Porto Velho/RO | 18 | GTVD |
+| Quatro Barras/PR | 299 | FM |
+| Santarém/PA | 256 | FM |
+| São João dos Patos/MA | 246 | FM |
+| São Luís/MA | 35 | GTVD |
+| Timon/MA | 14 | GTVD |
+| Ubá/MG | 28 | GTVD |

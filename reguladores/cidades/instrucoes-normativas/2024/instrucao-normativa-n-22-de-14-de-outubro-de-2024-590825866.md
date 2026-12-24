@@ -31,7 +31,14 @@ DISTRIBUIÇÃO ORÇAMENTO OPERACIONAL
 
 1.1 Por Regiões Geográficas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Região Geográfica</p></td>      <td rowspan="1" colspan="1"><p>Orçamento Oneroso*</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Descontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>3.854.977</p></td>      <td rowspan="1" colspan="1"><p>528.408</p></td>      <td rowspan="1" colspan="1"><p>475.511</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>22.775.519</p></td>      <td rowspan="1" colspan="1"><p>395.511</p></td>      <td rowspan="1" colspan="1"><p>4.274.489</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>62.769.504</p></td>      <td rowspan="1" colspan="1"><p>153.427</p></td>      <td rowspan="1" colspan="1"><p>3.350.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>22.900.000</p></td>      <td rowspan="1" colspan="1"><p>129.141</p></td>      <td rowspan="1" colspan="1"><p>1.400.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>14.000.000</p></td>      <td rowspan="1" colspan="1"><p>93.513</p></td>      <td rowspan="1" colspan="1"><p>1.500.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>126.300.000</p></td>      <td rowspan="1" colspan="1"><p>1.300.000</p></td>      <td rowspan="1" colspan="1"><p>11.000.000</p></td>     </tr>    </tbody>   </table>
+| Região Geográfica | Orçamento Oneroso\* | Pró-Moradia | Descontos |
+| --- | --- | --- | --- |
+| Norte | 3.854.977 | 528.408 | 475.511 |
+| Nordeste | 22.775.519 | 395.511 | 4.274.489 |
+| Sudeste | 62.769.504 | 153.427 | 3.350.000 |
+| Sul | 22.900.000 | 129.141 | 1.400.000 |
+| Centro-Oeste | 14.000.000 | 93.513 | 1.500.000 |
+| TOTAL | 126.300.000 | 1.300.000 | 11.000.000 |
 
 \*Programas: Apoio à Produção de Habitações, Carta de Crédito Individual, Carta de Crédito Associativo e Pró-Cotista.
 

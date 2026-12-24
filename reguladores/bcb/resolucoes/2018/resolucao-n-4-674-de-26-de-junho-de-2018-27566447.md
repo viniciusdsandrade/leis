@@ -71,7 +71,15 @@ b) taxa pós-fixada: composta de parte fixa de até -0,61% a.a (sessenta e um ce
 
 **Art. 3º** Os Fatores de Programa (FP) aplicados na definição das taxas efetivas de juros de que trata esta Resolução são os seguintes:
 
-<table><tr></tr><tr><td><p>Tipo de Operação</p></td><td><p>Faturamento Bruto Anual</p></td><td><p>Fatores de Programa</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Investimentos em Bens de Capital e Demais Investimentos.</p></td><td><p>Até R$16,0 milhões</p></td><td><p>0,2666883</p></td></tr><tr><td></td><td><p>de R$16,0 a R$90 milhões</p></td><td><p>0,3648114</p></td></tr><tr><td></td><td><p>Acima de R$90 milhões</p></td><td><p>0,4604187</p></td></tr><tr><td><p>Operações de Custeio Isolado, Comercialização e Industrialização.</p></td><td><p>Até R$16,0 milhões</p></td><td><p>0,2968795</p></td></tr><tr><td></td><td><p>de R$16,0 a R$90 milhões</p></td><td><p>0,4050680</p></td></tr><tr><td></td><td><p>Acima de R$90 milhões</p></td><td><p>0,5107359</p></td></tr><tr><td><p>Operações florestais destinadas ao financiamento de projetos de conservação e proteção do meio ambiente, recuperação de áreas degradadas ou alteradas, recuperação de vegetação nativa e desenvolvimento de atividades sustentáveis, e no financiamento de projetos para inovação tecnológica nas propriedades rurais e para ampliação, modernização, reforma e construção de novos armazéns.</p></td><td><p>Qualquer valor</p></td><td><p>0,1358608</p></td></tr></table>
+| Tipo de Operação | Faturamento Bruto Anual | Fatores de Programa |
+| --- | --- | --- |
+| Investimentos em Bens de Capital e Demais Investimentos. | Até R$16,0 milhões | 0,2666883 |
+|  | de R$16,0 a R$90 milhões | 0,3648114 |
+|  | Acima de R$90 milhões | 0,4604187 |
+| Operações de Custeio Isolado, Comercialização e Industrialização. | Até R$16,0 milhões | 0,2968795 |
+|  | de R$16,0 a R$90 milhões | 0,4050680 |
+|  | Acima de R$90 milhões | 0,5107359 |
+| Operações florestais destinadas ao financiamento de projetos de conservação e proteção do meio ambiente, recuperação de áreas degradadas ou alteradas, recuperação de vegetação nativa e desenvolvimento de atividades sustentáveis, e no financiamento de projetos para inovação tecnológica nas propriedades rurais e para ampliação, modernização, reforma e construção de novos armazéns. | Qualquer valor | 0,1358608 |
 
 **Art. 4º** O Fator de Ajuste Monetário (FAM) será apurado na forma de que trata o art. 3º da Resolução nº 4.673, de 26 de junho de 2018.
 

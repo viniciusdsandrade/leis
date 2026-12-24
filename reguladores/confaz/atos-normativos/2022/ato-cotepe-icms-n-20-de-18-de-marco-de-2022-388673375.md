@@ -23,11 +23,18 @@ A Comissão Técnica Permanente do ICMS - COTEPE/ICMS, no uso das atribuições 
 
 **Art. 1º** Os itens 11, 67, 68 e 132 do Anexo Único do Ato COTEPE/ICMS nº 13, de 13 de março de 2013, passam a vigorar com as seguintes redações.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>BRFIBRA TELECOMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>73.972.002/0001-16</p></td>      <td rowspan="1" colspan="1"><p>Porto Alegre - RS</p></td>      <td rowspan="1" colspan="1"><p>AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE, SP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>67</p></td>      <td rowspan="1" colspan="1"><p>OI MÓVEL S/A</p></td>      <td rowspan="1" colspan="1"><p>05.423.963/0001-11</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RJ, RR, RS, SC, SE, SP e TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>68</p></td>      <td rowspan="1" colspan="1"><p>OI S/A</p></td>      <td rowspan="1" colspan="1"><p>76.535.764/0001-43</p></td>      <td rowspan="1" colspan="1"><p>RIO DE JANEIRO - RJ</p></td>      <td rowspan="1" colspan="1"><p>AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>132</p></td>      <td rowspan="1" colspan="1"><p>MAXIS TELECOMUNICAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>19.694.566/0001-99</p></td>      <td rowspan="1" colspan="1"><p>Cássia-MG</p></td>      <td rowspan="1" colspan="1"><p>SP</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 11 | BRFIBRA TELECOMUNICAÇÕES LTDA | 73.972.002/0001-16 | Porto Alegre - RS | AM, AP, BA, CE, DF, GO, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE, SP |
+| 67 | OI MÓVEL S/A | 05.423.963/0001-11 | RIO DE JANEIRO - RJ | AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RJ, RR, RS, SC, SE, SP e TO |
+| 68 | OI S/A | 76.535.764/0001-43 | RIO DE JANEIRO - RJ | AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP e TO |
+| 132 | MAXIS TELECOMUNICAÇÕES | 19.694.566/0001-99 | Cássia-MG | SP |
 
 **Art. 2º** O item 157 fica acrescido ao Anexo Único do Ato COTEPE/ICMS nº 13/13 com a seguinte redação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>Razão Social</p></td>      <td rowspan="1" colspan="1"><p>CNPJ - Matriz</p></td>      <td rowspan="1" colspan="1"><p>Sede</p></td>      <td rowspan="1" colspan="1"><p>UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>157</p></td>      <td rowspan="1" colspan="1"><p>TELESPAZIO BRASIL S/A</p></td>      <td rowspan="1" colspan="1"><p>02.214.014/0001-33</p></td>      <td rowspan="1" colspan="1"><p>Rio de Janeiro - RJ</p></td>      <td rowspan="1" colspan="1"><p>RJ</p></td>     </tr>    </tbody>   </table>
+| Item | Razão Social | CNPJ - Matriz | Sede | UF's onde as empresas podem usufruir do Regime Especial - Convênio ICMS 17/2013 |
+| --- | --- | --- | --- | --- |
+| 157 | TELESPAZIO BRASIL S/A | 02.214.014/0001-33 | Rio de Janeiro - RJ | RJ |
 
 **Art. 3º** O item 115 do Anexo Único do Ato COTEPE/ICMS 13/13, fica revogado.
 

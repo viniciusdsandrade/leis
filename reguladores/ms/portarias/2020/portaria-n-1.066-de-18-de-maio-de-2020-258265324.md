@@ -49,4 +49,9 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>DESCRIÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>MAGE</p></td><td><p>6999638</p></td><td><p>MUNICIPAL</p></td><td><p>115919</p></td><td><p>USA</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>116.652,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>MAGE</p></td><td><p>6999646</p></td><td><p>MUNICIPAL</p></td><td><p>121474</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>105.528,00</p></td></tr><tr><td><p>RJ</p></td><td><p>330250</p></td><td><p>MAGE</p></td><td><p>6999557</p></td><td><p>MUNICIPAL</p></td><td><p>121474</p></td><td><p>USB</p></td><td><p>82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA</p></td><td><p>105.528,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p>R$</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | DESCRIÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330250 | MAGE | 6999638 | MUNICIPAL | 115919 | USA | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | 116.652,00 |
+| RJ | 330250 | MAGE | 6999646 | MUNICIPAL | 121474 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | 105.528,00 |
+| RJ | 330250 | MAGE | 6999557 | MUNICIPAL | 121474 | USB | 82.51 - CENTRAL DE REGULAÇÃO DAS URGENCIAS SAMU 192 QUALIFICADA | 105.528,00 |
+| TOTAL | R$ |  |  |  |  |  |  |  |

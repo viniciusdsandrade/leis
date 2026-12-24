@@ -37,7 +37,9 @@ CÓRNEA: 24.07
 
 RIO GRANDE DO SUL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 18 RS 02</p></td></tr><tr><td rowspan="1" colspan="1"><p>VIII - membro: Rodrigo Leivas Lindenmeyer, oftalmologista, CRM 24502 - RS.</p></td></tr></table>
+Nº do SNT: 1 11 18 RS 02
+
+VIII - membro: Rodrigo Leivas Lindenmeyer, oftalmologista, CRM 24502 - RS.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 4° da Portaria nº 1.036/SAES/MS, de 2 de setembro de 2019, publicada no Diário Oficial da União nº 175, de 10 de setembro de 2019, Seção 1, páginas 52 e 53, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA: 24.07
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 19 MG 19</p></td></tr><tr><td rowspan="1" colspan="1"><p>VI - membro: Leonardo Romano Tibúrcio, oftalmologista, CRM 32782 - MG.</p></td></tr></table>
+Nº do SNT: 1 11 19 MG 19
+
+VI - membro: Leonardo Romano Tibúrcio, oftalmologista, CRM 32782 - MG.
 
 **Art. 3º** Fica incluído na equipe de transplante habilitada no art. 10 da Portaria nº 1.675/SAS/MS, de 27 de outubro de 2017, publicada no Diário Oficial da União nº 210, de 1º de novembro de 2017, Seção 1, páginas 58 e 59, o membro a seguir:
 
@@ -53,7 +57,9 @@ CORAÇÃO: 24.11
 
 DISTRITO FEDERAL
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 03 05 DF 08</p></td></tr><tr><td rowspan="1" colspan="1"><p>XIII - membro: Tatiane Sampaio de Souza, cirurgiã cardiovascular, CRM 17934 - DF.</p></td></tr></table>
+Nº do SNT: 1 03 05 DF 08
+
+XIII - membro: Tatiane Sampaio de Souza, cirurgiã cardiovascular, CRM 17934 - DF.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

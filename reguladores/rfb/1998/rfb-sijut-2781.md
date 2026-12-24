@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2781/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2781/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2781"
-sha256_texto: "2666daa36bdcfc07f19c5503dcae7d2e2e04b4b547c6c5301db0226003db2ead"
+sha256_texto: "a08bec1e314d8baa4577db0e87b0e6ca7150bc1805f5cb0003c218e7858f6de3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 136, de 17 de novembro de 1998
@@ -27,6 +27,24 @@ Declara que os valores de ressarcimento dos selos de controle, por milheiro de u
 
 ------------------------------------------------------------------------------------------------ EMPRESA CLASSES VALOR (R$) VIGÊNCIA ------------------------------------------------------------------------------------------------ Alfredo Fantini A 34,34 16 de setembro de 1998 Ind. Com. Ltda A 32,32 1º de dezembro de 1998 ------------------------------------------------------------------------------------------------- Ciamérica Cigarros Ameri- A 34,34 21 de novembro de 1998 cana Ltda. ------------------------------------------------------------------------------------------------- >
 
-<table>    <tbody>      <tr>        <td>          <div>            <div>              <p>------------------------------------------------------------------------------------------------</p>              <p>                   EMPRESA                   CLASSES   VALOR               (R$)                     VIGÊNCIA</p>              <p>------------------------------------------------------------------------------------------------</p>              <p>Alfredo               Fantini                            A                        34,34                    16 de setembro de 1998</p>              <p>Ind.               Com. Ltda                           A                        32,32                    1º de dezembro de 1998</p>              <p>-------------------------------------------------------------------------------------------------</p>              <p>Ciamérica                Ci-</p>              <p>garros                Ameri-                           A                         34,34                    21 de novembro de 1998</p>              <p>cana               Ltda.</p>              <p>-------------------------------------------------------------------------------------------------              </p></div>                      </div>        </td>      </tr>    </tbody>  </table>
+------------------------------------------------------------------------------------------------
+
+EMPRESA CLASSES VALOR (R$) VIGÊNCIA
+
+------------------------------------------------------------------------------------------------
+
+Alfredo Fantini A 34,34 16 de setembro de 1998
+
+Ind. Com. Ltda A 32,32 1º de dezembro de 1998
+
+-------------------------------------------------------------------------------------------------
+
+Ciamérica Ci-
+
+garros Ameri- A 34,34 21 de novembro de 1998
+
+cana Ltda.
+
+-------------------------------------------------------------------------------------------------
 
 EVERARDO MACIEL

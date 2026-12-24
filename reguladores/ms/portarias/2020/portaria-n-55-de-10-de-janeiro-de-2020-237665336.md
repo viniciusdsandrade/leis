@@ -33,7 +33,9 @@ Considerando a documentação apresentada pelo Município de Itaperuna (RJ) em p
 
 **Art. 1º** Fica renovada a qualificação da Unidade de Pronto Atendimento - UPA 24h, do Município de Itaperuna (RJ), conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>330220</p></td><td><p>RJ</p></td><td><p>Itaperuna</p></td><td><p>6855334</p></td><td><p>Municipal</p></td><td><p>68554</p></td><td><p>Opção VIII</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII</p></td><td><p>NÃO</p></td><td><p>3.000.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 330220 | RJ | Itaperuna | 6855334 | Municipal | 68554 | Opção VIII | 82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII | NÃO | 3.000.000,00 |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGURG/DAHU/SAES/MS, conforme § 1º do art. 83, da Portaria de Consolidação nº 3/GM/MS, de 28 de setembro de 2017.
 

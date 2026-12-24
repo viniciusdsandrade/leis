@@ -39,7 +39,10 @@ CONSIDERANDO a deliberação pelo Plenário do Conselho Regional de Educação F
 
 **§ 1º** - O pagamento da anuidade a que se refere este artigo poderá ser efetuado nos seguintes prazos e condições:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto até 31/03/2022</p></td>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto até 30/06/2022</p></td>      <td rowspan="1" colspan="1"><p>Pagamento sem desconto, parcela única, de 01/07 a 30/12</p></td>      <td rowspan="1" colspan="1"><p>Pagamento em 06 parcelas, sem desconto, com início em julho de 2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Desconto de 50%</strong></p></td>      <td rowspan="1" colspan="1"><p>Desconto de 45%</p></td>      <td rowspan="1" colspan="1"><p>Sem desconto</p></td>      <td rowspan="1" colspan="1"><p>Sem desconto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 301,53</p></td>      <td rowspan="1" colspan="1"><p>R$ 331,68</p></td>      <td rowspan="1" colspan="1"><p>R$ 603,07</p></td>      <td rowspan="1" colspan="1"><p>6x R$100,51</p></td>     </tr>    </tbody>   </table>
+| Pagamento à vista com desconto até 31/03/2022 | Pagamento à vista com desconto até 30/06/2022 | Pagamento sem desconto, parcela única, de 01/07 a 30/12 | Pagamento em 06 parcelas, sem desconto, com início em julho de 2022 |
+| --- | --- | --- | --- |
+| **Desconto de 50%** | Desconto de 45% | Sem desconto | Sem desconto |
+| R$ 301,53 | R$ 331,68 | R$ 603,07 | 6x R$100,51 |
 
 I - até 31 de março de 2022, com 50% de desconto, totalizando o valor de R$ 301,53 (trezentos e um reais e cinquenta e três centavos), em parcela única;
 
@@ -65,7 +68,10 @@ IV - em 06 (seis) parcelas mensais, iguais e sucessivas, sem juros e sem multa, 
 
 **§ 1º** À pessoa jurídica será concedido desconto de 70% do valor da anuidade para pagamentos à vista nos meses de janeiro a junho de 2022 e 50% nos meses de julho a novembro, conforme tabela abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto de 70% até 30/06/2022</p></td>      <td rowspan="1" colspan="1"><p>Pagamento à vista com desconto de 50% entre 01/07/2022 até 30/11/2022</p></td>      <td rowspan="1" colspan="1"><p>Pagamento em 05 parcelas com desconto de 50%, entre 01/07/2022 até 30/11/2022</p></td>      <td rowspan="1" colspan="1"><p>Pagamento sem desconto, parcela única, de 01/12 a 30/12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Desconto de 70%</p></td>      <td rowspan="1" colspan="1"><p>Desconto de 50<strong>%</strong></p></td>      <td rowspan="1" colspan="1"><p>Desconto de 50%</p></td>      <td rowspan="1" colspan="1"><p><strong>Sem desconto</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>R$ 447,12</p></td>      <td rowspan="1" colspan="1"><p>R$ 745,20</p></td>      <td rowspan="1" colspan="1"><p>05x R$ 149,04</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.490,40</p></td>     </tr>    </tbody>   </table>
+| Pagamento à vista com desconto de 70% até 30/06/2022 | Pagamento à vista com desconto de 50% entre 01/07/2022 até 30/11/2022 | Pagamento em 05 parcelas com desconto de 50%, entre 01/07/2022 até 30/11/2022 | Pagamento sem desconto, parcela única, de 01/12 a 30/12 |
+| --- | --- | --- | --- |
+| Desconto de 70% | Desconto de 50**%** | Desconto de 50% | **Sem desconto** |
+| R$ 447,12 | R$ 745,20 | 05x R$ 149,04 | R$ 1.490,40 |
 
 **§ 2º** - O pagamento da anuidade da pessoa jurídica poderá ser efetuado com parcelamento sem desconto em até 5 (cinco) parcelas mensais, iguais e sucessivas, sem juros e sem multa, com primeiro vencimento em 01 de julho de 2022.
 

@@ -23,6 +23,12 @@ Prorrogar por até dois meses, a partir de 19 de dezembro de 2019, o prazo para 
 
 Tornar públicos os prazos a que fazem referência os arts. 59 a 63 do Decreto no8.058, de 2013:
 
-<table><tr></tr><tr><td><p>Disposição legal Decreto n o 8.058/2013</p></td><td><p>Prazos</p></td><td><p>Datas previstas</p></td></tr><tr><td><p>Art. 59</p></td><td><p>Encerramento da fase probatória da revisão.</p></td><td><p>30/10/2019</p></td></tr><tr><td><p>Art. 60</p></td><td><p>Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos.</p></td><td><p>19/11/2019</p></td></tr><tr><td><p>Art. 61</p></td><td><p>Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final.</p></td><td><p>19/12/2019</p></td></tr><tr><td><p>Art. 62</p></td><td><p>Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo.</p></td><td><p>08/01/2020</p></td></tr><tr><td><p>Art. 63</p></td><td><p>Expedição, pela SDCOM, do parecer de determinação final.</p></td><td><p>28/01/2020</p></td></tr></table>
+| Disposição legal Decreto n o 8.058/2013 | Prazos | Datas previstas |
+| --- | --- | --- |
+| Art. 59 | Encerramento da fase probatória da revisão. | 30/10/2019 |
+| Art. 60 | Encerramento da fase de manifestação sobre os dados e as informações constantes dos autos. | 19/11/2019 |
+| Art. 61 | Divulgação da nota técnica contendo os fatos essenciais que se encontram em análise e que serão considerados na determinação final. | 19/12/2019 |
+| Art. 62 | Encerramento do prazo para apresentação das manifestações finais pelas partes interessadas e Encerramento da fase de instrução do processo. | 08/01/2020 |
+| Art. 63 | Expedição, pela SDCOM, do parecer de determinação final. | 28/01/2020 |
 
 LUCAS FERRAZ

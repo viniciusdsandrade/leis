@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45907/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45907/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45907"
-sha256_texto: "8e6c8eb98a83e4281b2d85ce99e3ba84a364c92eefe3557dd4db438b94f1a90b"
+sha256_texto: "7f6f1f76731b185a2543411efd8d0b6058e7b96f9bb1353313ee090ea9d83918"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 306, de 9 de setembro de 2013
@@ -25,7 +25,11 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO, no uso das atri
 
 **Art. 1º** Incluídos como Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>Nome </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>Processo </p>    </td>   </tr>   <tr>    <td>    <p>JEAN CARLO DE LIMA SANTOS </p>    </td>    <td>    <p>154.563.837-30 </p>    </td>    <td>    <p>10074.722323/2013-71 </p>    </td>   </tr>   <tr>    <td>    <p>MARCUS VINÍCIUS DA SILVA    FIRMINO </p>    </td>    <td>    <p>128.616.877-54 </p>    </td>    <td>    <p>10074.722351/2013-98 </p>    </td>   </tr>   <tr>    <td>    <p>LORENA SILVA OLIVEIRA </p>    </td>    <td>    <p>140.199.217-09 </p>    </td>    <td>    <p>10074.722275/2013-11 </p>    </td>   </tr>  </table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| JEAN CARLO DE LIMA SANTOS | 154.563.837-30 | 10074.722323/2013-71 |
+| MARCUS VINÍCIUS DA SILVA FIRMINO | 128.616.877-54 | 10074.722351/2013-98 |
+| LORENA SILVA OLIVEIRA | 140.199.217-09 | 10074.722275/2013-11 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

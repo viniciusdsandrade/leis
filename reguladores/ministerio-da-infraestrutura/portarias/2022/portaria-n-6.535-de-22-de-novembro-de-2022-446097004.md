@@ -71,13 +71,36 @@ Diretor-Geral
 
 Quadro 1 - Objeto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Objeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dados:</p></td>     </tr>    </tbody>   </table>
+Objeto:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p></p><p>Tipo (marcar x)</p><p></p><p></p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>EVTEA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Anteprojeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Projeto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Estudos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Revisão de projetos de engenharia em fase de obras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Outros (especificar a seguir):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Edital:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Contrato:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Valor (R$):</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+Dados:
+
+<table>
+<tr></tr>
+<tr><td>Tipo (marcar x)</td><td colspan="2"></td><td>EVTEA</td></tr>
+<tr><td></td><td colspan="2"></td><td>Anteprojeto</td></tr>
+<tr><td></td><td colspan="2"></td><td>Projeto</td></tr>
+<tr><td></td><td colspan="2"></td><td>Estudos</td></tr>
+<tr><td></td><td colspan="2"></td><td>Revisão de projetos de engenharia em fase de obras</td></tr>
+<tr><td></td><td colspan="2"></td><td>Outros (especificar a seguir):</td></tr>
+<tr><td colspan="2">Edital:</td><td colspan="2"></td></tr>
+<tr><td colspan="2">Contrato:</td><td colspan="2"></td></tr>
+<tr><td colspan="2">Valor (R$):</td><td colspan="2"></td></tr>
+</table>
 
 Quadro 2 - Rodovias
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UF:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>BR:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SNV:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Subtrecho:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Km i:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Km f:</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Extensão (km):</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Dados:</td></tr>
+<tr><td>UF:</td><td></td></tr>
+<tr><td>BR:</td><td></td></tr>
+<tr><td>SNV:</td><td></td></tr>
+<tr><td>Subtrecho:</td><td></td></tr>
+<tr><td>Km i:</td><td></td></tr>
+<tr><td>Km f:</td><td></td></tr>
+<tr><td>Extensão (km):</td><td></td></tr>
+</table>
 
 2\. Equipe responsável pela análise:
 
@@ -85,11 +108,25 @@ Quadro 2 - Rodovias
 
 Quadro 3 - Equipe responsável pela análise
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas/Temáticas</p></td>      <td rowspan="1" colspan="1"><p>Responsável pela análise</p></td>      <td rowspan="1" colspan="1"><p>Especialidade</p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 4</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina x</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Disciplinas/Temáticas | Responsável pela análise | Especialidade | Cargo |
+| --- | --- | --- | --- |
+| Disciplina 1 |  |  |  |
+| Disciplina 2 |  |  |  |
+| Disciplina 3 |  |  |  |
+| Disciplina 4 |  |  |  |
+| ... |  |  |  |
+| Disciplina x |  |  |  |
 
 Quadro 4 - Cronograma físico planejado de análise
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas/Temáticas</p></td>      <td rowspan="1" colspan="1"><p>Início Planejado</p></td>      <td rowspan="1" colspan="1"><p>Término Planejado</p></td>      <td rowspan="1" colspan="1"><p>Duração (dias)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 4</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina x</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Disciplinas/Temáticas | Início Planejado | Término Planejado | Duração (dias) |
+| --- | --- | --- | --- |
+| Disciplina 1 |  |  |  |
+| Disciplina 2 |  |  |  |
+| Disciplina 3 |  |  |  |
+| Disciplina 4 |  |  |  |
+| ... |  |  |  |
+| Disciplina x |  |  |  |
 
 3\. Delegações sob responsabilidade da SR:
 
@@ -97,7 +134,11 @@ Quadro 4 - Cronograma físico planejado de análise
 
 Quadro 5 - Demandas atuais de delegação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Empreendimento</p></td>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="1"><p>Analistas envolvidos</p></td>      <td rowspan="1" colspan="1"><p>Término Previsto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Empreendimento | Tipo | Analistas envolvidos | Término Previsto |
+| --- | --- | --- | --- |
+| - |  |  |  |
+| - |  |  |  |
+| - |  |  |  |
 
 4\. Observações:
 
@@ -113,7 +154,8 @@ Superintendência
 
 ## ANEXO II — RELATÓRIO MENSAL DE ACOMPANHAMENTO DAS ATIVIDADES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Mês</p></td>      <td rowspan="1" colspan="1"><p>Ano</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| UF | Mês | Ano |
+| --- | --- | --- |
 
 6\. Identificação do objeto:
 
@@ -121,9 +163,23 @@ Superintendência
 
 Quadro 1 - Objeto
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Objeto:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Dados:</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Objeto:</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">Dados:</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p><p>Tipo</p><p>(marcar x)</p></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Estudos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="2"><p></p></td>      <td rowspan="1" colspan="1"><p>Outros (especificar a seguir):</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Edital:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Contrato:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Valor (R$):</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Portaria de Delegação:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo SEI:</p></td>      <td rowspan="1" colspan="2"><p></p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Tipo<br>(marcar x)</td><td colspan="2"></td><td>Estudos</td></tr>
+<tr><td></td><td colspan="2"></td><td>Outros (especificar a seguir):</td></tr>
+<tr><td colspan="2">Edital:</td><td colspan="2"></td></tr>
+<tr><td colspan="2">Contrato:</td><td colspan="2"></td></tr>
+<tr><td colspan="2">Valor (R$):</td><td colspan="2"></td></tr>
+<tr><td colspan="2">Portaria de Delegação:</td><td colspan="2"></td></tr>
+<tr><td colspan="2">Processo SEI:</td><td colspan="2"></td></tr>
+</table>
 
 7\. Status do projeto:
 
@@ -131,13 +187,27 @@ Quadro 1 - Objeto
 
 Quadro 2 - Movimentação das disciplinas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas/Temáticas</p></td>      <td rowspan="1" colspan="1"><p>Status</p></td>      <td rowspan="1" colspan="1"><p>Analista</p></td>      <td rowspan="1" colspan="1"><p>Data da última movimentação</p></td>      <td rowspan="1" colspan="1"><p>Data de Aprovação</p></td>      <td rowspan="1" colspan="1"><p>Documento de movimentação/aprovação¹</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 4</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina x</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Disciplinas/Temáticas | Status | Analista | Data da última movimentação | Data de Aprovação | Documento de movimentação/aprovação¹ |
+| --- | --- | --- | --- | --- | --- |
+| Disciplina 1 |  |  |  |  |  |
+| Disciplina 2 |  |  |  |  |  |
+| Disciplina 3 |  |  |  |  |  |
+| Disciplina 4 |  |  |  |  |  |
+| ... |  |  |  |  |  |
+| Disciplina x |  |  |  |  |  |
 
 ¹ Anexar o documento no presente processo
 
 Quadro 3 - Cronograma planejado x executado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplinas/Temáticas</p></td>      <td rowspan="1" colspan="1"><p>Início planejado</p></td>      <td rowspan="1" colspan="1"><p>Término planejado</p></td>      <td rowspan="1" colspan="1"><p>Início real</p></td>      <td rowspan="1" colspan="1"><p>Término real</p></td>      <td rowspan="1" colspan="1"><p>Duração real (dias)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 1</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 2</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 3</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina 4</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Disciplina x</p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>    </tbody>   </table>
+| Disciplinas/Temáticas | Início planejado | Término planejado | Início real | Término real | Duração real (dias) |
+| --- | --- | --- | --- | --- | --- |
+| Disciplina 1 |  |  |  |  |  |
+| Disciplina 2 |  |  |  |  |  |
+| Disciplina 3 |  |  |  |  |  |
+| Disciplina 4 |  |  |  |  |  |
+| ... |  |  |  |  |  |
+| Disciplina x |  |  |  |  |  |
 
 8\. Pendências
 
@@ -167,7 +237,13 @@ II - Manifestação de concordância do Coordenador de Engenharia e do Superinte
 
 III - Escopo detalhado da Revisão de Projeto em Fase de Obra (RPFO), contendo o valor da revisão e seu reflexo financeiro (%), obedecendo os limites legais, conforme modelo de planilha abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>Valor de acréscimo a PI</p></td>      <td rowspan="1" colspan="1"><p>Valor de descréscimos a PI</p></td>      <td rowspan="1" colspan="1"><p>Percentual individual de acréscimos (%)</p></td>      <td rowspan="1" colspan="1"><p>Percentual Individual de decréscimos (%)</p></td>      <td rowspan="1" colspan="1"><p>Percentual acumulado de acréscimos (%) - Vide Decisão TCU 215/199-PI</p></td>      <td rowspan="1" colspan="1"><p>Percentual acumulado de decréscimos (%) - não há limite</p></td>      <td rowspan="1" colspan="1"><p>Reflexo financeiro acumulado da RPFO</p></td>      <td rowspan="1" colspan="1"><p>Reflexo financeiro acumulado da RPFO</p></td>      <td rowspan="1" colspan="1"><p>Reflexo percentual da RPFO</p></td>      <td rowspan="1" colspan="1"><p>Reflexo acumulado da RPFO (evolução contratual)</p></td>      <td rowspan="1" colspan="1"><p>PI + RPFO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Valor inicial do contrato</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>R$40.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º RPFO</p></td>      <td rowspan="1" colspan="1"><p>R$2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>R$2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$2.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"><p>5,00%</p></td>      <td rowspan="1" colspan="1"><p>R$42.000.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º RPFO</p></td>      <td rowspan="1" colspan="1"><p>R$1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>-R$500.000,00</p></td>      <td rowspan="1" colspan="1"><p>2,50%</p></td>      <td rowspan="1" colspan="1"><p>-1,25%</p></td>      <td rowspan="1" colspan="1"><p>7,50%</p></td>      <td rowspan="1" colspan="1"><p>-1,25%</p></td>      <td rowspan="1" colspan="1"><p>R$500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$2.500.000,00</p></td>      <td rowspan="1" colspan="1"><p>1,25%</p></td>      <td rowspan="1" colspan="1"><p>6,25%</p></td>      <td rowspan="1" colspan="1"><p>R$42.500.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º RPFO</p></td>      <td rowspan="1" colspan="1"><p>R$4.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>-R$300.000,00</p></td>      <td rowspan="1" colspan="1"><p>10,00%</p></td>      <td rowspan="1" colspan="1"><p>-0,75%</p></td>      <td rowspan="1" colspan="1"><p>17,50%</p></td>      <td rowspan="1" colspan="1"><p>-2,00%</p></td>      <td rowspan="1" colspan="1"><p>R$3.700.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$6.200.000,00</p></td>      <td rowspan="1" colspan="1"><p>9,25%</p></td>      <td rowspan="1" colspan="1"><p>15,50%</p></td>      <td rowspan="1" colspan="1"><p>R$46.200.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º RPFO</p></td>      <td rowspan="1" colspan="1"><p>R$0,00</p></td>      <td rowspan="1" colspan="1"><p>-R$1.200.000,00</p></td>      <td rowspan="1" colspan="1"><p>0,00%</p></td>      <td rowspan="1" colspan="1"><p>-3,00%</p></td>      <td rowspan="1" colspan="1"><p>17,50%</p></td>      <td rowspan="1" colspan="1"><p>-5,00%</p></td>      <td rowspan="1" colspan="1"><p>-R$1.200.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$5.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>-3,00%</p></td>      <td rowspan="1" colspan="1"><p>12,50%</p></td>      <td rowspan="1" colspan="1"><p>R$45.000.000,00</p></td>     </tr>    </tbody>   </table>
+|  | Valor de acréscimo a PI | Valor de descréscimos a PI | Percentual individual de acréscimos (%) | Percentual Individual de decréscimos (%) | Percentual acumulado de acréscimos (%) - Vide Decisão TCU 215/199-PI | Percentual acumulado de decréscimos (%) - não há limite | Reflexo financeiro acumulado da RPFO | Reflexo financeiro acumulado da RPFO | Reflexo percentual da RPFO | Reflexo acumulado da RPFO (evolução contratual) | PI + RPFO |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Valor inicial do contrato | 0 | 0 | 0% | 0% | 0% | 0% | 0 | 0 | 0,00% | 0,00% | R$40.000.000,00 |
+| 1º RPFO | R$2.000.000,00 | 0 | 5,00% | 0,00% | 5,00% | 0,00% | R$2.000.000,00 | R$2.000.000,00 | 5,00% | 5,00% | R$42.000.000,00 |
+| 2º RPFO | R$1.000.000,00 | -R$500.000,00 | 2,50% | -1,25% | 7,50% | -1,25% | R$500.000,00 | R$2.500.000,00 | 1,25% | 6,25% | R$42.500.000,00 |
+| 3º RPFO | R$4.000.000,00 | -R$300.000,00 | 10,00% | -0,75% | 17,50% | -2,00% | R$3.700.000,00 | R$6.200.000,00 | 9,25% | 15,50% | R$46.200.000,00 |
+| 4º RPFO | R$0,00 | -R$1.200.000,00 | 0,00% | -3,00% | 17,50% | -5,00% | -R$1.200.000,00 | R$5.000.000,00 | -3,00% | 12,50% | R$45.000.000,00 |
 
 IV - Declaração de que não haverá compensação entre acréscimos e decréscimos, bem como não serão ultrapassados os limites legais para os acréscimos acumulados até a referida RPFO.
 

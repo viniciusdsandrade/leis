@@ -29,7 +29,10 @@ Nº de Vagas: 01 (uma), sendo esta preferencialmente reservada para pessoas cand
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Natalia Koerich Laureano</p></td>      <td rowspan="1" colspan="1"><p>8,88</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Adriano Emanuel Machado</p></td>      <td rowspan="1" colspan="1"><p>7,68</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Natalia Koerich Laureano | 8,88 |
+| 2º | Adriano Emanuel Machado | 7,68 |
 
 Lista de pessoas candidatas trans:
 

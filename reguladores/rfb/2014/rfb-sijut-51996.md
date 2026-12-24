@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51996/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51996/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51996"
-sha256_texto: "9bd0223c3550e4c31075080bd0095900972617ea6d794ff1df20d80ca9a511d9"
+sha256_texto: "0d3995d0d69bd6f71457b9329576b0d9c61b9c7a7c13511cacd1136d8cec3a02"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/FOZ nº 82, de 16 de abril de 2014
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FOZ DO IGUAÇU/PR tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no inciso II do art.5º, da Lei n° 9.964, de 10 de abril de 2000 – Inadimplência de parcelas REFIS e de contribuições previdenciárias, com efeitos a partir de 01 de maio de 2014, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>NOME    EMPRESARIAL</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>00.447.231/0001-48</p>    </td>    <td>    <p>COMERCIO    DE BEBIDAS DONAUER LTDA - ME</p>    </td>    <td>    <p>10945.720472/2014-80</p>    </td>   </tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 00.447.231/0001-48 | COMERCIO DE BEBIDAS DONAUER LTDA - ME | 10945.720472/2014-80 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

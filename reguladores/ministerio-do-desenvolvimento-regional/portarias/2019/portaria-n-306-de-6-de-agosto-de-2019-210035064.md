@@ -29,8 +29,12 @@ Angelo José de Negreiros Guerra
 
 VALOR DA TARIFA DÁGUA, PARCELA K2, PARA O PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019.
 
-<table><tr></tr><tr><td><p>Coordenadoria</p></td><td><p>Projeto de Irrigação</p></td><td><p>Tarifa d'água K2 - K2.1 (R$/1000m3) - K2.2(R$/hamês)</p></td></tr><tr><td><p>CEST-CE</p><p></p></td><td><p>Araras Norte</p><p></p></td><td><p>43,82</p><p></p></td><td><p>38,57</p><p></p></td></tr></table>
+| Coordenadoria | Projeto de Irrigação | Tarifa d'água K2 - K2.1 (R$/1000m3) - K2.2(R$/hamês) |  |
+| --- | --- | --- | --- |
+| CEST-CE | Araras Norte | 43,82 | 38,57 |
 
 ## ANEXO II — PREVISÃO DE ARRECADAÇÃO DA TARIFA K2 DO PROJETO PÚBLICO DE IRRIGAÇÃO DO DNOCS - PLANO OPERATIVO DE 2019
 
-<table><tr></tr><tr><td><p>Coordenadoria</p></td><td><p>Projeto de Irrigação</p></td><td><p>Arrecadação - Com K2.1 (R$) - Com K2.2 (R$) Total (R$</p></td></tr><tr><td><p>CEST-CE</p><p></p></td><td><p>Araras Norte</p><p></p></td><td><p>1.022.314,45</p><p></p></td><td><p>490.627,87</p><p></p></td><td><p>1.512.942,32</p></td></tr></table>
+| Coordenadoria | Projeto de Irrigação | Arrecadação - Com K2.1 (R$) - Com K2.2 (R$) Total (R$ |  |  |
+| --- | --- | --- | --- | --- |
+| CEST-CE | Araras Norte | 1.022.314,45 | 490.627,87 | 1.512.942,32 |

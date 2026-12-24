@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67483/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67483/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67483"
-sha256_texto: "43bd2ef1bc80a56369ac01b489ff6fdc975830d07843a571a9698bc4e4ea6582"
+sha256_texto: "1d69676a4d750826f601d496276226ae91ff1841fd9bd7b13d02d4cd13397135"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 171, de 28 de agosto de 2015
@@ -25,7 +25,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 1.380 (mil trezentos e oitenta) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sylvestra S.A, localizado em Cartagena, 1188 – Godoy Cruz, Mendoza – Argentina:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto </p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			do recipiente</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Seco Fino Sauvignon Blanc   			</p>  		</td>  		<td>  			<p>Sylvestra</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>12,3%</p>  		</td>  		<td>  			<p>240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Seco Fino Torrontes</p>  		</td>  		<td>  			<p>Sylvestra</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>13,5%</p>  		</td>  		<td>  			<p>540</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Rose Seco Fino Pinot Noir</p>  		</td>  		<td>  			<p>Sylvestra</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>11,6%</p>  		</td>  		<td>  			<p>240</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Malbec   			</p>  		</td>  		<td>  			<p>Sylvestra</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>14,9%</p>  		</td>  		<td>  			<p>360</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade do recipiente | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Seco Fino Sauvignon Blanc | Sylvestra | 750 ml | 2015 | 12,3% | 240 |
+| Vinho Branco Seco Fino Torrontes | Sylvestra | 750 ml | 2015 | 13,5% | 540 |
+| Vinho Rose Seco Fino Pinot Noir | Sylvestra | 750 ml | 2015 | 11,6% | 240 |
+| Vinho Tinto Seco Fino Malbec | Sylvestra | 750 ml | 2014 | 14,9% | 360 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

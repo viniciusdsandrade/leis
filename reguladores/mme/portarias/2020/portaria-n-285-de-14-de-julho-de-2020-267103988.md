@@ -119,7 +119,12 @@ II - 5% (cinco por cento) do investimento estimado para implantação do empreen
 
 III - até 5% (cinco por cento) do investimento estimado para implantação de empreendimento, aplicada de forma progressiva, aumentando à medida que, de acordo com a fiscalização, ocorrerem atrasos injustificados superiores a 60 (sessenta) dias nos marcos do cronograma de implantação do empreendimento indicados no Quadro a seguir, e observado que:
 
-<table><tr></tr><tr><td><p>Marco do cronograma</p></td><td><p>Período de atraso</p></td><td><p>Multa editalícia/contratual</p></td></tr><tr><td></td><td></td><td><p>% do investimento</p></td><td><p>Valor (R$)</p></td></tr><tr><td><p>Início das Obras Civis das Estruturas*</p></td><td><p>&gt; 60 dias</p></td><td><p>1,25%</p></td><td><p>995.733,63</p></td></tr><tr><td><p>Início da Operação Comercial da Última Unidade Geradora</p></td><td></td><td><p>2,5% a 5,0%</p></td><td><p>1.991.467,25 a 3.982.934,50</p></td></tr><tr><td><p>Limite de Cumulação de Multas Editalícias/Contratuais</p></td><td><p>-</p></td><td><p>5,0%</p></td><td><p>3.982.934,50</p></td></tr></table>
+| Marco do cronograma | Período de atraso | Multa editalícia/contratual |  |
+| --- | --- | --- | --- |
+|  |  | % do investimento | Valor (R$) |
+| Início das Obras Civis das Estruturas\* | &gt; 60 dias | 1,25% | 995.733,63 |
+| Início da Operação Comercial da Última Unidade Geradora |  | 2,5% a 5,0% | 1.991.467,25 a 3.982.934,50 |
+| Limite de Cumulação de Multas Editalícias/Contratuais | - | 5,0% | 3.982.934,50 |
 
 \*Não se limita à infraestrutura de canteiro de obras e acessos.
 
@@ -183,4 +188,21 @@ BENTO ALBUQUERQUE
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Vilson Marcos Testa</p></td><td><p>CPF: 303.187.930-91</p></td></tr><tr><td><p>Representante legal: Edson Luiz Baldissera</p></td><td><p>CPF: 635.878.580-04</p></td></tr><tr><td><p>Responsável técnico: Paulo Victor Azevedo Viana</p></td><td><p>CPF: 113.628.346-37</p></td></tr><tr><td><p>Contador: Antonio Martini</p></td><td><p>CPF: 542.972.909-44</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>31.863.480,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>39.829.340,00</p></td></tr><tr><td><p>Outros</p></td><td><p>7.965.870,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>79.658.690,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>28.916.100,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>36.145.130,00</p></td></tr><tr><td><p>Outros</p></td><td><p>7.229.020,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>72.290.250,00</p></td></tr><tr><td><p>Período de execução do projeto: De 1º de abril de 2023 a 1º de dezembro de 2024.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Vilson Marcos Testa | CPF: 303.187.930-91 |
+| Representante legal: Edson Luiz Baldissera | CPF: 635.878.580-04 |
+| Responsável técnico: Paulo Victor Azevedo Viana | CPF: 113.628.346-37 |
+| Contador: Antonio Martini | CPF: 542.972.909-44 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 31.863.480,00 |
+| Serviços | 39.829.340,00 |
+| Outros | 7.965.870,00 |
+| Total (1) | 79.658.690,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 28.916.100,00 |
+| Serviços | 36.145.130,00 |
+| Outros | 7.229.020,00 |
+| Total (2) | 72.290.250,00 |
+| Período de execução do projeto: De 1º de abril de 2023 a 1º de dezembro de 2024. |  |

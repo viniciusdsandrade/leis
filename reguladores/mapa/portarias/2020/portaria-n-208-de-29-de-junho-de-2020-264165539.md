@@ -61,20 +61,187 @@ TEREZA CRISTINA CORREA DA COSTA DIAS
 
 Tabela 1 - Recomendações de uso e dosagens de inseticidas biológicos.
 
-<table><tr></tr><tr><td><p>Princípio Ativo</p></td><td><p>Classe</p></td><td><p>Dose (conídios viáveis/ha)</p></td></tr><tr><td></td><td></td><td><p>Ninfas</p></td><td><p>Adultos</p></td></tr><tr><td><p><em>Beauveria bassiana</em></p></td><td><p>Microbiológico</p></td><td><p>5 x 10 11</p></td><td><p>5 x 10 12</p></td></tr><tr><td><p><em>Metarhizium anisopliae</em></p></td><td><p>Microbiológico</p></td><td><p>5 x 10 12</p></td><td><p>5 x 10 12</p></td></tr></table>
+| Princípio Ativo | Classe | Dose (conídios viáveis/ha) |  |
+| --- | --- | --- | --- |
+|  |  | Ninfas | Adultos |
+| *Beauveria bassiana* | Microbiológico | 5 x 10 11 | 5 x 10 12 |
+| *Metarhizium anisopliae* | Microbiológico | 5 x 10 12 | 5 x 10 12 |
 
 Tabela 2 - Princípios ativos, respectivas dosagens e intervalos de segurança já autorizadas para as culturas e que permitem cumprir com os limites máximos de resíduos estabelecidos.
 
-<table><tr></tr><tr><td><p>Princípio ativo / Cultura</p></td><td><p>Dose máxima autorizada para a cultura (g de i.a./ha)</p></td><td><p>Intervalo de Segurança (dias)</p></td></tr><tr><td><p>Acefato (organofosforado)1.</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Algodão</p></td><td><p>1.125,00</p></td><td><p>21</p></td></tr><tr><td><p>Amendoim</p></td><td><p>750,00</p></td><td><p>14</p></td></tr><tr><td><p>Batata</p></td><td><p>1.125,00</p></td><td><p>21</p></td></tr><tr><td><p>Citros</p></td><td><p>1.125,00</p></td><td><p>21</p></td></tr><tr><td><p>Feijão</p></td><td><p>750,00</p></td><td><p>14</p></td></tr><tr><td><p>Melão</p></td><td><p>187,50</p></td><td><p>14</p></td></tr><tr><td><p>Milho</p></td><td><p>1.164,00</p></td><td><p>35</p></td></tr><tr><td><p>Soja</p></td><td><p>1.125,00</p></td><td><p>21</p></td></tr><tr><td><p>Tomate</p></td><td><p>750,00</p></td><td><p>35</p></td></tr><tr><td><p>Cipermetrina (piretróide).</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Algodão</p></td><td><p>62,50</p></td><td><p>20</p></td></tr><tr><td><p>Arroz</p></td><td><p>15,00</p></td><td><p>10</p></td></tr><tr><td><p>Arroz irrigado</p></td><td><p>15,00</p></td><td><p>10</p></td></tr><tr><td><p>Batata</p></td><td><p>45,00</p></td><td><p>14</p></td></tr><tr><td><p>Café</p></td><td><p>16,25</p></td><td><p>30</p></td></tr><tr><td><p>Cebola</p></td><td><p>30,00</p></td><td><p>5</p></td></tr><tr><td><p>Citros</p></td><td><p>90,00</p></td><td><p>28</p></td></tr><tr><td><p>Feijão</p></td><td><p>30,00</p></td><td><p>14</p></td></tr><tr><td><p>Fumo</p></td><td><p>25,00</p></td><td><p>UNA2</p></td></tr><tr><td><p>Mandioca</p></td><td><p>16,25</p></td><td><p>14</p></td></tr><tr><td><p>Milheto</p></td><td><p>12,50</p></td><td><p>30</p></td></tr><tr><td><p>Milho</p></td><td><p>16,25</p></td><td><p>30</p></td></tr><tr><td><p>Soja</p></td><td><p>50,00</p></td><td><p>30</p></td></tr><tr><td><p>Sorgo</p></td><td><p>12,50</p></td><td><p>30</p></td></tr><tr><td><p>Tomate</p></td><td><p>50,00</p></td><td><p>10</p></td></tr><tr><td><p>Deltametrina (piretróide).</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Abacaxi</p></td><td><p>5,00</p></td><td><p>14</p></td></tr><tr><td><p>Algodão</p></td><td><p>20,00</p></td><td><p>7</p></td></tr><tr><td><p>Alho</p></td><td><p>6,00</p></td><td><p>5</p></td></tr><tr><td><p>Amendoim</p></td><td><p>5,00</p></td><td><p>3</p></td></tr><tr><td><p>Arroz</p></td><td><p>7,50</p></td><td><p>14</p></td></tr><tr><td><p>Batata</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Berinjela</p></td><td><p>10,00</p></td><td><p>3</p></td></tr><tr><td><p>Brócolis, couve, couve-flor e repolho</p></td><td><p>6,00</p></td><td><p>3</p></td></tr><tr><td><p>Cacau</p></td><td><p>6,25</p></td><td><p>30</p></td></tr><tr><td><p>Café</p></td><td><p>15,00</p></td><td><p>15</p></td></tr><tr><td><p>Caju</p></td><td><p>5,00</p></td><td><p>7</p></td></tr><tr><td><p>Cebola</p></td><td><p>6,00</p></td><td><p>2</p></td></tr><tr><td><p>Citros</p></td><td><p>7,00</p></td><td><p>21</p></td></tr><tr><td><p>Eucalipto</p></td><td><p>5,00</p></td><td><p>UNA2</p></td></tr></table>
+| Princípio ativo / Cultura | Dose máxima autorizada para a cultura (g de i.a./ha) | Intervalo de Segurança (dias) |
+| --- | --- | --- |
+| Acefato (organofosforado)1. |  |  |
+| Algodão | 1.125,00 | 21 |
+| Amendoim | 750,00 | 14 |
+| Batata | 1.125,00 | 21 |
+| Citros | 1.125,00 | 21 |
+| Feijão | 750,00 | 14 |
+| Melão | 187,50 | 14 |
+| Milho | 1.164,00 | 35 |
+| Soja | 1.125,00 | 21 |
+| Tomate | 750,00 | 35 |
+| Cipermetrina (piretróide). |  |  |
+| Algodão | 62,50 | 20 |
+| Arroz | 15,00 | 10 |
+| Arroz irrigado | 15,00 | 10 |
+| Batata | 45,00 | 14 |
+| Café | 16,25 | 30 |
+| Cebola | 30,00 | 5 |
+| Citros | 90,00 | 28 |
+| Feijão | 30,00 | 14 |
+| Fumo | 25,00 | UNA2 |
+| Mandioca | 16,25 | 14 |
+| Milheto | 12,50 | 30 |
+| Milho | 16,25 | 30 |
+| Soja | 50,00 | 30 |
+| Sorgo | 12,50 | 30 |
+| Tomate | 50,00 | 10 |
+| Deltametrina (piretróide). |  |  |
+| Abacaxi | 5,00 | 14 |
+| Algodão | 20,00 | 7 |
+| Alho | 6,00 | 5 |
+| Amendoim | 5,00 | 3 |
+| Arroz | 7,50 | 14 |
+| Batata | 20,00 | 1 |
+| Berinjela | 10,00 | 3 |
+| Brócolis, couve, couve-flor e repolho | 6,00 | 3 |
+| Cacau | 6,25 | 30 |
+| Café | 15,00 | 15 |
+| Caju | 5,00 | 7 |
+| Cebola | 6,00 | 2 |
+| Citros | 7,00 | 21 |
+| Eucalipto | 5,00 | UNA2 |
 
-<table><tr></tr><tr><td><p>Feijão</p></td><td><p>30,00</p></td><td><p>14</p></td></tr><tr><td><p>Feijão-vagem</p></td><td><p>7,50</p></td><td><p>1</p></td></tr><tr><td><p>Fumo</p></td><td><p>5,00</p></td><td><p>UNA2</p></td></tr><tr><td><p>Gladíolo</p></td><td><p>6,00</p></td><td><p>UNA2</p></td></tr><tr><td><p>Melão, melancia</p></td><td><p>6,00</p></td><td><p>2</p></td></tr><tr><td><p>Milho</p></td><td><p>30,00</p></td><td><p>1</p></td></tr><tr><td><p>Pastagem</p></td><td><p>10,00</p></td><td><p>3</p></td></tr><tr><td><p>Pepino</p></td><td><p>7,50</p></td><td><p>2</p></td></tr><tr><td><p>Pimentão</p></td><td><p>10,00</p></td><td><p>2</p></td></tr><tr><td><p>Seringueira</p></td><td><p>5,00</p></td><td><p>UNA2</p></td></tr><tr><td><p>Soja</p></td><td><p>10,00</p></td><td><p>14</p></td></tr><tr><td><p>Sorgo</p></td><td><p>5,00</p></td><td><p>6</p></td></tr><tr><td><p>Tomate</p></td><td><p>10,00</p></td><td><p>1</p></td></tr><tr><td><p>Trigo</p></td><td><p>5,00</p></td><td><p>14</p></td></tr><tr><td><p>Diflubenzurom (benzoiluréia).</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Algodão</p></td><td><p>240,00</p></td><td><p>28</p></td></tr><tr><td><p>Amendoim</p></td><td><p>37,50</p></td><td><p>21</p></td></tr><tr><td><p>Arroz</p></td><td><p>240,00</p></td><td><p>70</p></td></tr><tr><td><p>Café</p></td><td><p>96,00</p></td><td><p>28</p></td></tr><tr><td><p>Cana-de-açúcar</p></td><td><p>40,00</p></td><td><p>30</p></td></tr><tr><td><p>Canola</p></td><td><p>19,20</p></td><td><p>21</p></td></tr><tr><td><p>Citros</p></td><td><p>240,00</p></td><td><p>30</p></td></tr><tr><td><p>Ervilha</p></td><td><p>37,50</p></td><td><p>21</p></td></tr><tr><td><p>Feijão-caupi</p></td><td><p>37,50</p></td><td><p>21</p></td></tr><tr><td><p>Fumo</p></td><td><p>187,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Gergelim</p></td><td><p>19,20</p></td><td><p>21</p></td></tr><tr><td><p>Girassol</p></td><td><p>19,20</p></td><td><p>21</p></td></tr><tr><td><p>Grão-de-bico</p></td><td><p>19,20</p></td><td><p>21</p></td></tr><tr><td><p>Lentilha</p></td><td><p>19,20</p></td><td><p>21</p></td></tr><tr><td><p>Linhaça</p></td><td><p>19,20</p></td><td><p>21</p></td></tr><tr><td><p>Milho</p></td><td><p>30,00</p></td><td><p>60</p></td></tr><tr><td><p>Soja</p></td><td><p>80,00</p></td><td><p>21</p></td></tr><tr><td><p>Tomate</p></td><td><p>125,00</p></td><td><p>4</p></td></tr><tr><td><p>Trigo</p></td><td><p>25,00</p></td><td><p>30</p></td></tr><tr><td><p>Lambda-cialotrina (piretróide).</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Abacate</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Abacaxi</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Abóbora</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Abobrinha</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Algodão</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Alho</p></td><td><p>5,00</p></td><td><p>7</p></td></tr><tr><td><p>Alstroeméria</p></td><td><p>7,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Amendoim</p></td><td><p>20,00</p></td><td><p>21</p></td></tr><tr><td><p>Arroz</p></td><td><p>7,50</p></td><td><p>21</p></td></tr><tr><td><p>Atemóia</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Aveia</p></td><td><p>6,25</p></td><td><p>7</p></td></tr><tr><td><p>Batata</p></td><td><p>20,00</p></td><td><p>3</p></td></tr><tr><td><p>Batata-doce</p></td><td><p>5,00</p></td><td><p>3</p></td></tr><tr><td><p>Batata-yacon</p></td><td><p>5,00</p></td><td><p>3</p></td></tr><tr><td><p>Berinjela</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Beterraba</p></td><td><p>5,00</p></td><td><p>3</p></td></tr><tr><td><p>Boca-de-leão</p></td><td><p>5,00</p></td><td><p>UNA2</p></td></tr><tr><td><p>Cacau</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Café</p></td><td><p>5,00</p></td><td><p>1</p></td></tr><tr><td><p>Canola</p></td><td><p>7,50</p></td><td><p>21</p></td></tr><tr><td><p>Cará</p></td><td><p>5,00</p></td><td><p>3</p></td></tr><tr><td><p>Cebola</p></td><td><p>5,00</p></td><td><p>3</p></td></tr><tr><td><p>Centeio</p></td><td><p>6,25</p></td><td><p>15</p></td></tr><tr><td><p>Cevada</p></td><td><p>6,25</p></td><td><p>3</p></td></tr><tr><td><p>Chuchu</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Citros</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Crisantemo</p></td><td><p>7,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Cupuaçu</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Ervilha</p></td><td><p>7,50</p></td><td><p>20</p></td></tr><tr><td><p>Espatifilo</p></td><td><p>7,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Feijão</p></td><td><p>30,00</p></td><td><p>15</p></td></tr><tr><td><p>Feijão-caupi</p></td><td><p>7,50</p></td><td><p>20</p></td></tr><tr><td><p>Fumo</p></td><td><p>5,00</p></td><td><p>UNA2</p></td></tr><tr><td><p>Gengibre</p></td><td><p>5,00</p></td><td><p>3</p></td></tr><tr><td><p>Gerbera</p></td><td><p>7,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Gergelim</p></td><td><p>7,50</p></td><td><p>21</p></td></tr><tr><td><p>Gipsofila</p></td><td><p>7,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Girassol</p></td><td><p>7,50</p></td><td><p>21</p></td></tr><tr><td><p>Grão-de-bico</p></td><td><p>7,50</p></td><td><p>20</p></td></tr><tr><td><p>Guaraná</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Inhame</p></td><td><p>20,00</p></td><td><p>3</p></td></tr><tr><td><p>Jiló</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Kiwi</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Lentilha</p></td><td><p>7,50</p></td><td><p>20</p></td></tr><tr><td><p>Linhaça</p></td><td><p>7,50</p></td><td><p>21</p></td></tr><tr><td><p>Lisianthus</p></td><td><p>7,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Mamão</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Mandioca</p></td><td><p>20,00</p></td><td><p>3</p></td></tr><tr><td><p>Mandioquinha-salsa</p></td><td><p>20,00</p></td><td><p>3</p></td></tr><tr><td><p>Manga</p></td><td><p>20,00</p></td><td><p>5</p></td></tr><tr><td><p>Maracujá</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Maxixe</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Melancia</p></td><td><p>25,00</p></td><td><p>3</p></td></tr></table>
+| Feijão | 30,00 | 14 |
+| --- | --- | --- |
+| Feijão-vagem | 7,50 | 1 |
+| Fumo | 5,00 | UNA2 |
+| Gladíolo | 6,00 | UNA2 |
+| Melão, melancia | 6,00 | 2 |
+| Milho | 30,00 | 1 |
+| Pastagem | 10,00 | 3 |
+| Pepino | 7,50 | 2 |
+| Pimentão | 10,00 | 2 |
+| Seringueira | 5,00 | UNA2 |
+| Soja | 10,00 | 14 |
+| Sorgo | 5,00 | 6 |
+| Tomate | 10,00 | 1 |
+| Trigo | 5,00 | 14 |
+| Diflubenzurom (benzoiluréia). |  |  |
+| Algodão | 240,00 | 28 |
+| Amendoim | 37,50 | 21 |
+| Arroz | 240,00 | 70 |
+| Café | 96,00 | 28 |
+| Cana-de-açúcar | 40,00 | 30 |
+| Canola | 19,20 | 21 |
+| Citros | 240,00 | 30 |
+| Ervilha | 37,50 | 21 |
+| Feijão-caupi | 37,50 | 21 |
+| Fumo | 187,50 | UNA2 |
+| Gergelim | 19,20 | 21 |
+| Girassol | 19,20 | 21 |
+| Grão-de-bico | 19,20 | 21 |
+| Lentilha | 19,20 | 21 |
+| Linhaça | 19,20 | 21 |
+| Milho | 30,00 | 60 |
+| Soja | 80,00 | 21 |
+| Tomate | 125,00 | 4 |
+| Trigo | 25,00 | 30 |
+| Lambda-cialotrina (piretróide). |  |  |
+| Abacate | 20,00 | 10 |
+| Abacaxi | 20,00 | 10 |
+| Abóbora | 20,00 | 1 |
+| Abobrinha | 20,00 | 1 |
+| Algodão | 20,00 | 10 |
+| Alho | 5,00 | 7 |
+| Alstroeméria | 7,50 | UNA2 |
+| Amendoim | 20,00 | 21 |
+| Arroz | 7,50 | 21 |
+| Atemóia | 20,00 | 10 |
+| Aveia | 6,25 | 7 |
+| Batata | 20,00 | 3 |
+| Batata-doce | 5,00 | 3 |
+| Batata-yacon | 5,00 | 3 |
+| Berinjela | 20,00 | 1 |
+| Beterraba | 5,00 | 3 |
+| Boca-de-leão | 5,00 | UNA2 |
+| Cacau | 20,00 | 10 |
+| Café | 5,00 | 1 |
+| Canola | 7,50 | 21 |
+| Cará | 5,00 | 3 |
+| Cebola | 5,00 | 3 |
+| Centeio | 6,25 | 15 |
+| Cevada | 6,25 | 3 |
+| Chuchu | 20,00 | 1 |
+| Citros | 20,00 | 10 |
+| Crisantemo | 7,50 | UNA2 |
+| Cupuaçu | 20,00 | 10 |
+| Ervilha | 7,50 | 20 |
+| Espatifilo | 7,50 | UNA2 |
+| Feijão | 30,00 | 15 |
+| Feijão-caupi | 7,50 | 20 |
+| Fumo | 5,00 | UNA2 |
+| Gengibre | 5,00 | 3 |
+| Gerbera | 7,50 | UNA2 |
+| Gergelim | 7,50 | 21 |
+| Gipsofila | 7,50 | UNA2 |
+| Girassol | 7,50 | 21 |
+| Grão-de-bico | 7,50 | 20 |
+| Guaraná | 20,00 | 10 |
+| Inhame | 20,00 | 3 |
+| Jiló | 20,00 | 1 |
+| Kiwi | 20,00 | 10 |
+| Lentilha | 7,50 | 20 |
+| Linhaça | 7,50 | 21 |
+| Lisianthus | 7,50 | UNA2 |
+| Mamão | 20,00 | 10 |
+| Mandioca | 20,00 | 3 |
+| Mandioquinha-salsa | 20,00 | 3 |
+| Manga | 20,00 | 5 |
+| Maracujá | 20,00 | 10 |
+| Maxixe | 20,00 | 1 |
+| Melancia | 25,00 | 3 |
 
-<table><tr></tr><tr><td><p>Melão</p></td><td><p>25,00</p></td><td><p>3</p></td></tr><tr><td><p>Milho</p></td><td><p>30,00</p></td><td><p>15</p></td></tr><tr><td><p>Nabo</p></td><td><p>20,00</p></td><td><p>3</p></td></tr><tr><td><p>Pepino</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Pimenta</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Pimentão</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Quiabo</p></td><td><p>20,00</p></td><td><p>1</p></td></tr><tr><td><p>Rabanete</p></td><td><p>20,00</p></td><td><p>3</p></td></tr><tr><td><p>Romã</p></td><td><p>20,00</p></td><td><p>10</p></td></tr><tr><td><p>Rosa</p></td><td><p>7,50</p></td><td><p>UNA2</p></td></tr><tr><td><p>Soja</p></td><td><p>20,00</p></td><td><p>20</p></td></tr><tr><td><p>Tomate</p></td><td><p>20,00</p></td><td><p>3</p></td></tr><tr><td><p>Trigo</p></td><td><p>6,25</p></td><td><p>15</p></td></tr><tr><td><p>Triticale</p></td><td><p>6,25</p></td><td><p>15</p></td></tr><tr><td><p>Uva</p></td><td><p>2,50</p></td><td><p>7</p></td></tr><tr><td><p>Malationa (organofosforado).</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Algodão</p></td><td><p>900,00</p></td><td><p>7</p></td></tr><tr><td><p>Citros</p></td><td><p>1.000,00</p></td><td><p>7</p></td></tr><tr><td><p>Couve</p></td><td><p>1.000,00</p></td><td><p>7</p></td></tr><tr><td><p>Feijão</p></td><td><p>1.000,00</p></td><td><p>60</p></td></tr><tr><td><p>Maçã</p></td><td><p>900,00</p></td><td><p>7</p></td></tr><tr><td><p>Pepino</p></td><td><p>900,00</p></td><td><p>3</p></td></tr><tr><td><p>Repolho</p></td><td><p>1.000,00</p></td><td><p>7</p></td></tr><tr><td><p>Tomate</p></td><td><p>1.000,00</p></td><td><p>3</p></td></tr><tr><td><p>Trigo</p></td><td><p>1.200,00</p></td><td><p>60</p></td></tr></table>
+| Melão | 25,00 | 3 |
+| --- | --- | --- |
+| Milho | 30,00 | 15 |
+| Nabo | 20,00 | 3 |
+| Pepino | 20,00 | 1 |
+| Pimenta | 20,00 | 1 |
+| Pimentão | 20,00 | 1 |
+| Quiabo | 20,00 | 1 |
+| Rabanete | 20,00 | 3 |
+| Romã | 20,00 | 10 |
+| Rosa | 7,50 | UNA2 |
+| Soja | 20,00 | 20 |
+| Tomate | 20,00 | 3 |
+| Trigo | 6,25 | 15 |
+| Triticale | 6,25 | 15 |
+| Uva | 2,50 | 7 |
+| Malationa (organofosforado). |  |  |
+| Algodão | 900,00 | 7 |
+| Citros | 1.000,00 | 7 |
+| Couve | 1.000,00 | 7 |
+| Feijão | 1.000,00 | 60 |
+| Maçã | 900,00 | 7 |
+| Pepino | 900,00 | 3 |
+| Repolho | 1.000,00 | 7 |
+| Tomate | 1.000,00 | 3 |
+| Trigo | 1.200,00 | 60 |
 
 1Proibida pulverização costal.2UNA - Uso Não Alimentar.
 
 Tabela 3 - Princípios ativos e dosagens máximas a serem utilizadas nas culturas não contempladas na tabela 2.
 
-<table><tr></tr><tr><td><p>Princípio Ativo</p></td><td><p>Classe</p></td><td><p>Dose (g de i.a./ha)</p></td></tr><tr><td></td><td></td><td><p>Ninfas</p></td><td><p>Adultos</p></td></tr><tr><td><p>Acefato1</p></td><td><p>Organofosforado</p></td><td><p>112 a 130</p></td><td><p>112 a 130</p></td></tr><tr><td><p>Cipermetrina</p></td><td><p>Piretróide</p></td><td><p>62,5</p></td><td><p>62,5</p></td></tr><tr><td><p>Deltametrina</p></td><td><p>Piretróide</p></td><td><p>12,5 a 17,5</p></td><td><p>12,5 a 17,5</p></td></tr><tr><td><p>Diflubenzuron</p></td><td><p>Benzoiluréia</p></td><td><p>30</p></td><td><p>---</p></td></tr><tr><td><p>Lambda-cialotrina</p></td><td><p>Piretróide</p></td><td><p>20</p></td><td><p>20</p></td></tr><tr><td><p>Malationa</p></td><td><p>Organofosforado</p></td><td><p>925</p></td><td><p>925</p></td></tr></table>
+| Princípio Ativo | Classe | Dose (g de i.a./ha) |  |
+| --- | --- | --- | --- |
+|  |  | Ninfas | Adultos |
+| Acefato1 | Organofosforado | 112 a 130 | 112 a 130 |
+| Cipermetrina | Piretróide | 62,5 | 62,5 |
+| Deltametrina | Piretróide | 12,5 a 17,5 | 12,5 a 17,5 |
+| Diflubenzuron | Benzoiluréia | 30 | --- |
+| Lambda-cialotrina | Piretróide | 20 | 20 |
+| Malationa | Organofosforado | 925 | 925 |
 
 1Proibida pulverização costal.

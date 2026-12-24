@@ -43,7 +43,18 @@ O COORDENADOR-GERAL DA REDE NACIONAL DE OUVIDORIAS, Ouvidor-Geral da União, no 
 
 "ANEXO II ETAPAS DO IV CONCURSO NACIONAL DE FOTOGRAFIA CIDADANIA EM FOCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ETAPA</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO/DATA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Lançamento</p></td>      <td rowspan="1" colspan="1"><p>06/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrições</p></td>      <td rowspan="1" colspan="1"><p>06/05/2022 a 20/01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação das inscrições validadas</p></td>      <td rowspan="1" colspan="1"><p>27/01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Prazo para Recurso</p></td>      <td rowspan="1" colspan="1"><p>30/01 e 31/01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Resultado final das inscrições validadas</p></td>      <td rowspan="1" colspan="1"><p>03/02/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação das fotografias pré-selecionadas e abertura da votação popular no<em>hotsite</em></p></td>      <td rowspan="1" colspan="1"><p>10/02/2023 a 16/02/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação das fotografias que participarão do julgamento técnico</p></td>      <td rowspan="1" colspan="1"><p>17/02/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Julgamento Técnico</p></td>      <td rowspan="1" colspan="1"><p>até 23/02/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Divulgação do Resultado final do Concurso</p></td>      <td rowspan="1" colspan="1"><p>24/02/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Premiação</p></td>      <td rowspan="1" colspan="1"><p>Seminário da Rede Nacional de Ouvidorias em data a confirmar</p></td>     </tr>    </tbody>   </table>
+| ETAPA | PERÍODO/DATA |
+| --- | --- |
+| Lançamento | 06/05/2022 |
+| Inscrições | 06/05/2022 a 20/01/2023 |
+| Divulgação das inscrições validadas | 27/01/2023 |
+| Prazo para Recurso | 30/01 e 31/01 |
+| Resultado final das inscrições validadas | 03/02/2023 |
+| Divulgação das fotografias pré-selecionadas e abertura da votação popular no*hotsite* | 10/02/2023 a 16/02/2023 |
+| Divulgação das fotografias que participarão do julgamento técnico | 17/02/2023 |
+| Julgamento Técnico | até 23/02/2023 |
+| Divulgação do Resultado final do Concurso | 24/02/2023 |
+| Premiação | Seminário da Rede Nacional de Ouvidorias em data a confirmar |
 
 " (NR)
 

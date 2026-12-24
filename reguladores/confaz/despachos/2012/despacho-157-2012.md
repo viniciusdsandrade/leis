@@ -27,14 +27,22 @@ baixado_em: 2026-11-28
 
 **1. Escola Politécnica deMinas Gerais – POLIMIG**
 
-<table><tr><td>    <p>           EMPRESA  DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>           Connect  Soft Serviços Ltda ME      </p><p></p>            </td>   <td>    <p>           03.609.246/0001-53      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: POL3062012, nome: Shopcash, versão: 7.0.0.0,  código MD-5: D71D367259BF85EED1106948763BA2EF *caixa70      </p><p></p>            </td>  </tr><tr><td>    <p>           Solusoft  Informática Ltda      </p><p></p>            </td>   <td>    <p>           03.362.995/0001-29      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: POL3332012, nome: SGACUP, versão: 6.06,  código MD-5: 1a2ec92e751074ee94bcccf80dd1d74b * cupom      </p><p></p>            </td>  </tr><tr><td>    <p>           Archanjo  &amp; Máximo Informática Ltda      </p><p></p>            </td>   <td>    <p>           71.175.178/0001-11      </p><p></p>            </td>   <td>    <p>           Laudo  de Análise Funcional de PAF-ECF número: POL3372012, nome: LogPDV, versão: 2013,  código MD-5: EC7B77A9311059154505CEF60E9ADC6E *PDV      </p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Connect Soft Serviços Ltda ME | 03.609.246/0001-53 | Laudo de Análise Funcional de PAF-ECF número: POL3062012, nome: Shopcash, versão: 7.0.0.0, código MD-5: D71D367259BF85EED1106948763BA2EF \*caixa70 |
+| Solusoft Informática Ltda | 03.362.995/0001-29 | Laudo de Análise Funcional de PAF-ECF número: POL3332012, nome: SGACUP, versão: 6.06, código MD-5: 1a2ec92e751074ee94bcccf80dd1d74b \* cupom |
+| Archanjo &amp; Máximo Informática Ltda | 71.175.178/0001-11 | Laudo de Análise Funcional de PAF-ECF número: POL3372012, nome: LogPDV, versão: 2013, código MD-5: EC7B77A9311059154505CEF60E9ADC6E \*PDV |
 
 **2.** Fundação Educacional Serra dos Órgãos – FESO
 
-<table><tr><td>    <p>     <strong>      EMPRESA DESENVOLVEDORA      </strong></p><p></p>            </td>   <td>    <p>     <strong>      CNPJ      </strong></p><p></p>            </td>   <td>    <p>     <strong>      ESPECIFICAÇÕES  DO LAUDO      </strong></p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      MAKW Produtos  e Serviços de Informática Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      11.668.945/0001-00      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de  Análise Funcional de PAF-ECF número FSO0512012, nome: MAKW, versão:     </strong>           3.026      <strong>       , código MD-5:       </strong></p><p></p>                   <p>     <strong>      8b7f64a32191fbf9c7cebb346f3bd0ca      </strong></p><p></p>            </td>  </tr></table>
+| **EMPRESA DESENVOLVEDORA** | **CNPJ** | **ESPECIFICAÇÕES DO LAUDO** |
+| --- | --- | --- |
+| **MAKW Produtos e Serviços de Informática Ltda** | **11.668.945/0001-00** | **Laudo de Análise Funcional de PAF-ECF número FSO0512012, nome: MAKW, versão:** 3.026 **, código MD-5:**<br>**8b7f64a32191fbf9c7cebb346f3bd0ca** |
 
 **3.** CentroUniversitário Filadélfia – UNIFIL
 
-<table><tr><td>    <p>           EMPRESA DESENVOLVEDORA      </p><p></p>            </td>   <td>    <p>           CNPJ      </p><p></p>            </td>   <td>    <p>           ESPECIFICAÇÕES DO LAUDO      </p><p></p>            </td>  </tr><tr><td>    <p>     <strong>      ADF – Informática  e Automação Comercial Ltda      </strong></p><p></p>            </td>   <td>    <p>     <strong>      15.146.535/0001-42      </strong></p><p></p>            </td>   <td>    <p>     <strong>      Laudo de Análise Funcional de PAF-ECF número IFL0402012, nome: SOTIS,  versão: 4.0, código MD-5:      </strong></p><p></p>             <p>     <strong>      909A4F564E2A472B1613EBE00EFC6F68      </strong></p><p></p>            </td>  </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| **ADF – Informática e Automação Comercial Ltda** | **15.146.535/0001-42** | **Laudo de Análise Funcional de PAF-ECF número IFL0402012, nome: SOTIS, versão: 4.0, código MD-5:**<br>**909A4F564E2A472B1613EBE00EFC6F68** |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

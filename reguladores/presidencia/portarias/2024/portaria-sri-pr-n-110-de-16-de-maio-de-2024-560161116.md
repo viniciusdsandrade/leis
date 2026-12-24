@@ -23,7 +23,9 @@ Realocação de Cargo Comissionado Executivo CCE no âmbito da Secretaria de Rel
 
 **Art. 1º** Realocar o cargo de Assessor, código CCE 2.13, da Coordenação-Geral de Assuntos Internacionais e Cooperação do Gabinete da Secretaria-Executiva do Conselho de Desenvolvimento Econômico Social Sustentável da Secretaria de Relações Institucionais da Presidência da República para o Gabinete da Secretaria-Executiva do Conselho de Desenvolvimento Econômico Social Sustentável da Secretaria de Relações Institucionais da Presidência da República.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Unidade administrativade origem</p></td>      <td rowspan="1" colspan="1"><p>Código</p></td>      <td rowspan="1" colspan="1"><p>Categoria</p></td>      <td rowspan="1" colspan="1"><p>Nível</p></td>      <td rowspan="1" colspan="1"><p>Unidade administrativade destino</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Assuntos Internacionais e Cooperação do Gabinete da Secretaria-Executiva do Conselho de Desenvolvimento Econômico Social Sustentável</p></td>      <td rowspan="1" colspan="1"><p>CCE</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Gabinete da Secretaria-Executivado Conselho de Desenvolvimento Econômico Social Sustentável</p></td>     </tr>    </tbody>   </table>
+| Unidade administrativade origem | Código | Categoria | Nível | Unidade administrativade destino |
+| --- | --- | --- | --- | --- |
+| Coordenação-Geral de Assuntos Internacionais e Cooperação do Gabinete da Secretaria-Executiva do Conselho de Desenvolvimento Econômico Social Sustentável | CCE | 2 | 13 | Gabinete da Secretaria-Executivado Conselho de Desenvolvimento Econômico Social Sustentável |
 
 **Art. 2º** O detalhamento do cargo em comissão será refletido nas alterações futuras do decreto de aprovação de estrutura regimental da Secretaria de Relações Institucionais da Presidência da República.
 
@@ -37,4 +39,10 @@ ALTERAÇÕES DO QUADRO DEMONSTRATIVO DOS CARGOS EM COMISSÃOE DAS FUNÇÕES DE C
 
 (Anexo III, alínea "a" do Decreto nº 12.012, de 2 de maio de 2024)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADE</p></td>      <td rowspan="1" colspan="1"><p>CARGO/</p><p>FUNÇÃO/Nº</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CCE/FCE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SECRETARIA-EXECUTIVA DO CONSELHO DE DESENVOLVIMENTO ECONÔMICO SOCIAL SUSTENTÁVEL</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Gabinete</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Assessor</p></td>      <td rowspan="1" colspan="1"><p>CCE 2.13</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Assuntos Internacionais e Cooperação</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>      <td rowspan="1" colspan="1"><p>...............</p></td>     </tr>    </tbody>   </table>
+| UNIDADE | CARGO/<br>FUNÇÃO/Nº | DENOMINAÇÃO CARGO/FUNÇÃO | CCE/FCE |
+| --- | --- | --- | --- |
+| SECRETARIA-EXECUTIVA DO CONSELHO DE DESENVOLVIMENTO ECONÔMICO SOCIAL SUSTENTÁVEL | ............... | ............... | ............... |
+| Gabinete | ............... | ............... | ............... |
+|  | 1 | Assessor | CCE 2.13 |
+| ............... | ............... | ............... | ............... |
+| Coordenação-Geral de Assuntos Internacionais e Cooperação | ............... | ............... | ............... |

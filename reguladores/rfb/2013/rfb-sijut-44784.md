@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44784/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44784/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44784"
-sha256_texto: "60d8c28c5598b81745232553f4e61fd0f6ad0d7f57908e69de3a547bae3d08e6"
+sha256_texto: "6d38229eff637f4b795a1585bf51ebd61dacf65bc6fb3f3fdf4c896fe7206cd9"
 baixado_em: "2026-10-20"
 ---
 # Portaria DRF/PTG nº 45, de 9 de agosto de 2013
@@ -25,7 +25,13 @@ A DELEGACIA DA RECEITA FEDERAL DO BRASIL EM PONTA GROSSA/PR, tendo em vista a co
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5, inciso II da Lei nº 9964, de 10 de abril de 2000, combinado com o art. 15, inciso II do Decreto nº 3.431, de 24 de abril de 2000 e art. 2, inciso II da Resolução CG/REFIS nº 09, de 12 de janeiro de 2001 - inadimplência por três meses consecutivos ou seis alternados, com efeitos a partir de 02 de setembro de 2013, as pessoas jurídicas relacionadas no quadro abaixo, conforme despachos decisórios exarados nos processos administrativos a seguir indicados:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>    <td>    <p>DESPACHO DECISÓRIO </p>    </td>   </tr>   <tr>    <td>    <p>79.547.360/0001-68 </p>    </td>    <td>    <p>10940.721284/2013-38 </p>    </td>    <td>    <p>Maria de Fátima Jencz- mionki ME </p>    </td>    <td>    <p>438/2013 </p>    </td>   </tr>   <tr>    <td>    <p>84.874.676/0001-02 </p>    </td>    <td>    <p>10940.721281/2013-02 </p>    </td>    <td>    <p>Ind. e Com. De Madeiras Walenga LTDA </p>    </td>    <td>    <p>439/2013 </p>    </td>   </tr>   <tr>    <td>    <p>00.456.107/0001-49 </p>    </td>    <td>    <p>10940.721283/2013-93 </p>    </td>    <td>    <p>Refriponta Comercio de Maquinas LTDA</p>    </td>    <td>    <p>440/2013 </p>    </td>   </tr>   <tr>    <td>    <p>77.136.760/0001-55 </p>    </td>    <td>    <p>10940.721282/2013-49 </p>    </td>    <td>    <p>Transp. De Cargas Rod.  Madureira LTDA</p>    </td>    <td>    <p>441/2013 </p>    </td>   </tr>   <tr>    <td>    <p>76.787.845/0001-30 </p>    </td>    <td>    <p>10940.721280/2013-50 </p>    </td>    <td>    <p>Boa Esperança Transportes LTDA-ME </p>    </td>    <td>    <p>442/2013 </p>    </td>   </tr>  </table>
+| CNPJ | PROCESSO | NOME EMPRESARIAL | DESPACHO DECISÓRIO |
+| --- | --- | --- | --- |
+| 79.547.360/0001-68 | 10940.721284/2013-38 | Maria de Fátima Jencz- mionki ME | 438/2013 |
+| 84.874.676/0001-02 | 10940.721281/2013-02 | Ind. e Com. De Madeiras Walenga LTDA | 439/2013 |
+| 00.456.107/0001-49 | 10940.721283/2013-93 | Refriponta Comercio de Maquinas LTDA | 440/2013 |
+| 77.136.760/0001-55 | 10940.721282/2013-49 | Transp. De Cargas Rod. Madureira LTDA | 441/2013 |
+| 76.787.845/0001-30 | 10940.721280/2013-50 | Boa Esperança Transportes LTDA-ME | 442/2013 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

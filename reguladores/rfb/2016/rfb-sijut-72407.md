@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72407/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72407/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72407"
-sha256_texto: "43277926e35a6721f52ffdd058a42332e4a04c70eb27ebc948e19885cb7b6e73"
+sha256_texto: "59eeaa824e2a6bc2143298c7b82889a0e7ef9ac50e01ea1749194fcd34e1b4b2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/POA nº 4, de 18 de março de 2016
@@ -27,7 +27,9 @@ O INSPETOR-CHEFE DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, no uso das atribu
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>827.509.120-91</p>  		</td>  		<td>  			<p>ARIEN  			DA SILVA DIAS MOREIRA</p>  		</td>  		<td>  			<p>10521.720677/2015-27</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO |
+| --- | --- | --- |
+| 827.509.120-91 | ARIEN DA SILVA DIAS MOREIRA | 10521.720677/2015-27 |
 
 **Art. 2º** A Ajudante de Despachante Aduaneiro deverá incluir seus dados cadastrais, mediante utilização de certificado digital, no Cadastro Aduaneiro Informatizado de Intervenientes no Comércio Exterior- sistema CAD-ADUANA, para fins de sua efetivação no Registro Informatizado de Ajudantes de Despachante Aduaneiro, de acordo com a IN RFB nº 1.273, de 06 de junho de 2012 e ADE COANA nº 27, de 17 de setembro de 2013.
 

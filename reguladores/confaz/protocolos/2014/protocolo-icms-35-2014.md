@@ -27,7 +27,9 @@ P R O T O C O L O
 
 **Cláusula primeira** Fica acrescentado o item 44 ao Anexo Único do Protocolo ICMS 135/13 , de 6 de dezembro de 2013:
 
-<table><tr><td>     <p>             ITEM           </p>    </td>            <td>     <p>             CÓDIGO       <br>       NCM/SH           </p>    </td>            <td>     <p>             DESCRIÇÃO           </p>    </td>            <td>     <p>             MVA-ST           </p>    </td>           </tr><tr><td>     <p>             “44       </p><p></p>               </td>    <td>     <p>             4802.56       </p><p></p>               </td>    <td>     <p>      Papel, do tipo utilizado para escrita,    impressão ou outros fins gráficos, em folhas, de peso igual ou superior a    40g/m2 mas não superior a 150g/m2, nas quais um lado não seja superior a 435    mm e o outro a 297 mm, quando não dobradas, excluídos os papéis para    impressão de papel-moeda.             </p><p></p>               </td>    <td>     <p>             37,75”       </p><p></p>               </td>   </tr></table>
+| ITEM | CÓDIGO<br>NCM/SH | DESCRIÇÃO | MVA-ST |
+| --- | --- | --- | --- |
+| “44 | 4802.56 | Papel, do tipo utilizado para escrita, impressão ou outros fins gráficos, em folhas, de peso igual ou superior a 40g/m2 mas não superior a 150g/m2, nas quais um lado não seja superior a 435 mm e o outro a 297 mm, quando não dobradas, excluídos os papéis para impressão de papel-moeda. | 37,75” |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao de sua publicação.
 

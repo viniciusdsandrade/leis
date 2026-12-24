@@ -33,7 +33,42 @@ O **Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ
 
 **MINAS GERAIS**
 
-<table><tbody><tr><td></td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Bourbon Specialty Coffees S/A</p> </td> <td> <p>03.586.538/0001-18</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Bourbon Specialty Coffees S/A</p> </td> <td> <p>03.586.538/0007-03</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Cooperativa Agrícola do Sudeste do Brasil Ltda</p> </td> <td> <p>10.594.754/0001-70</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Cooperativa Agropecuária da Região Sudoeste Mineira e Alta Mogiana Ltda</p> </td> <td> <p>06.878.792/0004-20</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Cooperativa dos Cafeicultores da Zona De Varginha Ltda</p> </td> <td> <p>25.863.341/0001-11</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Cooperativa dos Cafeicultores da Zona de Três Pontas Ltda</p> </td> <td> <p>25.266.685/0008-10</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0001-00</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0004-52</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0005-33</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0012-62</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0014-24</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0016-96</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0033-97</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0043-69</p> </td> </tr><tr><td> <p>15</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0044-40</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0049-54</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0050-98</p> </td> </tr><tr><td> <p>18</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0051-79</p> </td> </tr><tr><td> <p>19</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0065-74</p> </td> </tr><tr><td> <p>20</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0086-07</p> </td> </tr><tr><td> <p>21</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0088-60</p> </td> </tr><tr><td> <p>22</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0092-47</p> </td> </tr><tr><td> <p>23</p> </td> <td> <p>Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE</p> </td> <td> <p>20.770.566/0093-28</p> </td> </tr><tr><td> <p>24</p> </td> <td> <p>EISA- Empresa Interagrícola S/A</p> </td> <td> <p>62.356.878/0012-74</p> </td> </tr><tr><td> <p>25</p> </td> <td> <p>EISA- Empresa Interagrícola S/A</p> </td> <td> <p>62.356.878/0039-94</p> </td> </tr><tr><td> <p>26</p> </td> <td> <p>Exportadora de Café Guaxupé Ltda</p> </td> <td> <p>20.775.003/0001-04</p> </td> </tr><tr><td> <p>27</p> </td> <td> <p>Exportadora de Cafés Carmo de Minas Ltda</p> </td> <td> <p>09.243.971/0001-37</p> </td> </tr><tr><td> <p>28</p> </td> <td> <p>Olam Agrícola Ltda</p> </td> <td> <p>07.028.528/0008-94</p> </td> </tr><tr><td> <p>29</p> </td> <td> <p>Pratapereira Comércio Importação e Exportação de Café Ltda</p> </td> <td> <p>00.544.628/0001-58</p> </td> </tr><tr><td> <p>30</p> </td> <td> <p>Stockler Comercial e Exportadora Ltda</p> </td> <td> <p>61.620.753/0012-47</p> </td> </tr><tr><td> <p>31</p> </td> <td> <p>Terra Forte Exportação e Importação de Café Limitada</p> </td> <td> <p>07.805.743/0004-20</p> </td> </tr><tr><td> <p>32</p> </td> <td> <p>Unicafé Companhia de Comércio Exterior</p> </td> <td> <p>28.154.680/0011-99</p> </td> </tr><tr><td> <p>33</p> </td> <td> <p>Valorização Empresa de Café Ltda</p> </td> <td> <p>01.316.790/0002-62</p> </td> </tr><tr><td> <p>34</p> </td> <td> <p>Volcafé Ltda</p> </td> <td> <p>61.100.772/0002-70</p> </td> </tr></tbody></table>
+|  | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 1 | Bourbon Specialty Coffees S/A | 03.586.538/0001-18 |
+| 2 | Bourbon Specialty Coffees S/A | 03.586.538/0007-03 |
+| 3 | Cooperativa Agrícola do Sudeste do Brasil Ltda | 10.594.754/0001-70 |
+| 4 | Cooperativa Agropecuária da Região Sudoeste Mineira e Alta Mogiana Ltda | 06.878.792/0004-20 |
+| 5 | Cooperativa dos Cafeicultores da Zona De Varginha Ltda | 25.863.341/0001-11 |
+| 6 | Cooperativa dos Cafeicultores da Zona de Três Pontas Ltda | 25.266.685/0008-10 |
+| 7 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0001-00 |
+| 8 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0004-52 |
+| 9 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0005-33 |
+| 10 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0012-62 |
+| 11 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0014-24 |
+| 12 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0016-96 |
+| 13 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0033-97 |
+| 14 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0043-69 |
+| 15 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0044-40 |
+| 16 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0049-54 |
+| 17 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0050-98 |
+| 18 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0051-79 |
+| 19 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0065-74 |
+| 20 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0086-07 |
+| 21 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0088-60 |
+| 22 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0092-47 |
+| 23 | Cooperativa Regional de Cafeicultores em Guaxupé Ltda- COOXUPE | 20.770.566/0093-28 |
+| 24 | EISA- Empresa Interagrícola S/A | 62.356.878/0012-74 |
+| 25 | EISA- Empresa Interagrícola S/A | 62.356.878/0039-94 |
+| 26 | Exportadora de Café Guaxupé Ltda | 20.775.003/0001-04 |
+| 27 | Exportadora de Cafés Carmo de Minas Ltda | 09.243.971/0001-37 |
+| 28 | Olam Agrícola Ltda | 07.028.528/0008-94 |
+| 29 | Pratapereira Comércio Importação e Exportação de Café Ltda | 00.544.628/0001-58 |
+| 30 | Stockler Comercial e Exportadora Ltda | 61.620.753/0012-47 |
+| 31 | Terra Forte Exportação e Importação de Café Limitada | 07.805.743/0004-20 |
+| 32 | Unicafé Companhia de Comércio Exterior | 28.154.680/0011-99 |
+| 33 | Valorização Empresa de Café Ltda | 01.316.790/0002-62 |
+| 34 | Volcafé Ltda | 61.100.772/0002-70 |
 
 **Art. 3º** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

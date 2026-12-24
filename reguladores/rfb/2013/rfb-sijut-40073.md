@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40073/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40073/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40073"
-sha256_texto: "373dbcaa30aba8653ae25fa9e6bc782bb78e7bfda6ee93e9cfa9ec41044cc941"
+sha256_texto: "3f7edac6687e0c25a71243188f0305cd95c067d0c52d826b6d6e55066abe1aa5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/CPS nº 3, de 8 de março de 2013
@@ -23,7 +23,9 @@ baixado_em: "2026-10-21"
 
 A CHEFE DO SERVIÇO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SECAT, no uso das atribuições que lhe são conferidas pela Portaria nº 45/2009 de 03/02/2009 publicada no D.O.U. em 05/02/2009 combinada com a Portaria nº 22 de 21/02/2011 publicada no D.O.U. em 23/02/2011, conforme inciso I do art. 33 da IN RFB nº 1.183 de 19/08/2011, declara NULA pelo motivo de multiplicidade, a inscrição no Cadastro Nacional das Pessoas Jurídicas a pessoa jurídica a seguir mencionada:
 
-<table>   <tr>    <td>    <p>EMPRESA: </p>    </td>    <td>    <p>EMR HOLDINGS INC </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ: </p>    </td>    <td>    <p>05.636.838/0001-90 </p>    </td>   </tr>  </table>
+| EMPRESA: | EMR HOLDINGS INC |
+| --- | --- |
+| CNPJ: | 05.636.838/0001-90 |
 
 E são considerados tributariamente ineficazes (desde 29/04/2003) os documentos emitidos com utilização da inscrição CNPJ acima mencionada (Processo 10830.000482/2006-82).
 

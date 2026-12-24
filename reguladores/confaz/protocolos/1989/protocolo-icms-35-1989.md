@@ -29,7 +29,10 @@ PROTOCOLO
 
 "I - ao montante formado pelo preço praticado pelo remetente nas operações com o comércio varejista, neste preço incluídos o valor do Imposto sobre Produtos Industrializados, o frete e/ou carreto até o estabelecimento varejista e demais despesas debitadas ao destinatário, será adicionada a parcela resultante da aplicação sobre o referido montante, conforme o caso, dos seguintes percentuais:
 
-<table><tr><td>     <p>      ESTADOS DE DESTINAÇÃO ESTADOS DE ORIGEM     </p>    </td>    <td>     <p>      PRÓPRIO ESTADO     </p>    </td>    <td>     <p>      OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO     </p>    </td>    <td>     <p>      OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO-OESTE, INCLUSIVE O    ESPÍRITO SANTO     </p>    </td>   </tr><tr><td>     <p>      ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO     </p>    </td>    <td>     <p>      42,85%     </p>    </td>    <td>     <p>      51,46%     </p>    </td>    <td>     <p>      56,61%     </p>    </td>   </tr><tr><td>     <p>      ESTADOS DO NORDESTE E CENTRO-OESTE, INCLUSIVE O ESPÍRITO    SANTO     </p>    </td>    <td>     <p>      42,85%     </p>    </td>    <td>     <p>      51,46%     </p>    </td>    <td>     <p>      51,46%     </p>    </td>   </tr></table>
+| ESTADOS DE DESTINAÇÃO ESTADOS DE ORIGEM | PRÓPRIO ESTADO | OUTROS ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO | OUTROS ESTADOS DO NORTE, NORDESTE E CENTRO-OESTE, INCLUSIVE O ESPÍRITO SANTO |
+| --- | --- | --- | --- |
+| ESTADOS DO SUL E SUDESTE, EXCETO ESPÍRITO SANTO | 42,85% | 51,46% | 56,61% |
+| ESTADOS DO NORDESTE E CENTRO-OESTE, INCLUSIVE O ESPÍRITO SANTO | 42,85% | 51,46% | 51,46% |
 
 **Cláusula segunda** O imposto retido deverá ser recolhido em agência do Banco Oficial do Estado destinatário, ou, na sua falta, em agência de qualquer Banco indicado pelo Estado, localizada na praça do estabelecimento remetente, em conta especial, a crédito do Governo em cujo território se encontra estabelecido o adquirente dos produtos, até o dia 20 do mês subseqüente ao da saída, por meio de Guia Nacional de Recolhimento de Tributos Estaduais ou, na sua falta, por documento de arrecadação estadual.
 

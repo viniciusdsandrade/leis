@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5272/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5272/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5272"
-sha256_texto: "a746b7ac96baea1b4840f6fe6d7ab1781baffccf3f5c189a7b1f58d96c7cfab8"
+sha256_texto: "2afce83fe11665a83e39cf426584ba52624b0c058bfb68412748f2c2a85007fe"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Sufis nº 76, de 20 de julho de 2009
@@ -27,7 +27,9 @@ O SUBSECRETÁRIO DE FISCALIZAÇÃO DA SECRETARIA DA RECEITA FEDERAL DO BRASIL SU
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência IIIR Rígida Free Spicy Mix 20/05/2009
 
-<table>    <tbody>      <tr>        <td>          <p>Classe           Fiscal                     </p>          <div>          </div>        </td>        <td>          <p>Embalagem                               </p>          <div>          </div>        </td>        <td>          <p>Marca           Comercial                     </p>          <div>          </div>        </td>        <td>          <p>Versão                               </p>          <div>          </div>        </td>        <td>          <p>Vigência                               </p>          <div>          </div>        </td>      </tr>      <tr>        <td>          <p>IIIR                               </p>          <div>          </div>        </td>        <td>          <p>Rígida                               </p>          <div>          </div>        </td>        <td>          <p>Free                               </p>          <div>          </div>        </td>        <td>          <p>Spicy           Mix                     </p>          <div>          </div>        </td>        <td>          <p>20/05/2009                               </p>          <div>          </div>                  </td>      </tr>    </tbody>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| IIIR | Rígida | Free | Spicy Mix | 20/05/2009 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 160, inciso III, do Decreto nº 4.544, de 2002.
 

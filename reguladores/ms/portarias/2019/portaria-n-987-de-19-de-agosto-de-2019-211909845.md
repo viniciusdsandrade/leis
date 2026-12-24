@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 GOIÁS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 08 GO 01</p></td></tr><tr><td><p>II - Fundacao Banco de Olhos de Goias</p></td></tr><tr><td><p>III - CNPJ: 02.600.740/0001-94</p></td></tr><tr><td><p>IV - CNES: 2338386</p></td></tr><tr><td><p>V - Endereço: Rua Couto Magalhães, n° 50, Bairro: Jardim da Luz, Goiania/GO, CEP: 74850-410.</p></td></tr></table>
+I - Nº do SNT 3 51 08 GO 01
+
+II - Fundacao Banco de Olhos de Goias
+
+III - CNPJ: 02.600.740/0001-94
+
+IV - CNES: 2338386
+
+V - Endereço: Rua Couto Magalhães, n° 50, Bairro: Jardim da Luz, Goiania/GO, CEP: 74850-410.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42680/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42680/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42680"
-sha256_texto: "0d2bcaf1705d47469f7f8f8957e992de0bbfd511b4ac2463dbfb079f3487144a"
+sha256_texto: "b74c244a47deb0937506e6f28c64950a0fe56764a7b939bfa0b24d0c4bf4a4ec"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 69, de 6 de junho de 2013
@@ -25,7 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das at
 
 **Art. 1º** - Autorizado o fornecimento de 12.276 (doze mil duzentos e setenta e seis) selos de controle com selagem no exterior, Código 9829-14, Tipo uísque, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>QUANTIDADE CAIXAS</p>    </td>    <td>    <p>QUANTIDADE UNIDADES</p>    </td>    <td>    <p>CARACTERÍSTICA DO PRODUTO</p>    </td>   </tr>   <tr>    <td>    <p>Jack Daniel's</p>    </td>    <td>    <p>1.023</p>    </td>    <td>    <p>12.276</p>    </td>    <td>    <p>Uísque , origem USA, em caixas de 12 garrafas de    1000 ml , graduação alcoólica de 40 GL.</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANTIDADE CAIXAS | QUANTIDADE UNIDADES | CARACTERÍSTICA DO PRODUTO |
+| --- | --- | --- | --- |
+| Jack Daniel's | 1.023 | 12.276 | Uísque , origem USA, em caixas de 12 garrafas de 1000 ml , graduação alcoólica de 40 GL. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

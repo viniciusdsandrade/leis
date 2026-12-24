@@ -21,15 +21,35 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E DOS TERRITÓRIOS, no 
 
 **Art. 1º** Remanejar as funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código CJ</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização CJ)</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização CJ)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>5893</p></td>      <td rowspan="1" colspan="1"><p>FC-05 da Secretaria de Gestão de Pessoas - SEGP</p></td>      <td rowspan="1" colspan="1"><p>FC-05 de Supervisor do Núcleo da Central de Atendimento de Pessoal - NUCEPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6110</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Secretaria de Gestão de Pessoas - SEGP</p></td>      <td rowspan="1" colspan="1"><p>FC-02 do Núcleo da Central de Atendimento de Pessoal - NUCEPE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>5883</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Secretaria de Gestão de Pessoas - SEGP</p></td>      <td rowspan="1" colspan="1"><p>FC-03 de Encarregado do Posto de Análise Documental de Pagamento de Pessoal - PADPAG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>7901</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Coordenadoria de Cadastro e Gestão de Informação de Pessoal - COCAP</p></td>      <td rowspan="1" colspan="1"><p>FC-03 de Encarregado do Posto de Análise Documental de Cadastro de Pessoal - POSDOC</p></td>     </tr>    </tbody>   </table>
+| item | código CJ | origem (nível, descrição e localização CJ) | destino (nível, descrição e localização CJ) |
+| --- | --- | --- | --- |
+| 1 | 5893 | FC-05 da Secretaria de Gestão de Pessoas - SEGP | FC-05 de Supervisor do Núcleo da Central de Atendimento de Pessoal - NUCEPE |
+| 2 | 6110 | FC-02 da Secretaria de Gestão de Pessoas - SEGP | FC-02 do Núcleo da Central de Atendimento de Pessoal - NUCEPE |
+| 3 | 5883 | FC-03 da Secretaria de Gestão de Pessoas - SEGP | FC-03 de Encarregado do Posto de Análise Documental de Pagamento de Pessoal - PADPAG |
+| 4 | 7901 | FC-03 da Coordenadoria de Cadastro e Gestão de Informação de Pessoal - COCAP | FC-03 de Encarregado do Posto de Análise Documental de Cadastro de Pessoal - POSDOC |
 
 **Art. 2º** Agregar os valores das funções comissionadas abaixo relacionadas, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>código FC</p></td>      <td rowspan="1" colspan="1"><p>origem (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>7906</p></td>      <td rowspan="1" colspan="1"><p>FC-03 da Coordenadoria de Pagamento de Pessoal - COPAG</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.549,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>6111</p></td>      <td rowspan="1" colspan="1"><p>FC-04 da Secretaria de Gestão de Pessoas - SEGP</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.179,66</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>s/n</p></td>      <td rowspan="1" colspan="1"><p>saldo originário da Portaria GPR 1430, de 12/06/2024, publicada no DOU de 17/06/2024, Seção 1, fl. 218</p></td>      <td rowspan="1" colspan="1"><p>R$ 90,36</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.819,54</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>código FC</td><td>origem (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>7906</td><td>FC-03 da Coordenadoria de Pagamento de Pessoal - COPAG</td><td>R$ 1.549,52</td></tr>
+<tr><td>2</td><td>6111</td><td>FC-04 da Secretaria de Gestão de Pessoas - SEGP</td><td>R$ 2.179,66</td></tr>
+<tr><td>3</td><td>s/n</td><td>saldo originário da Portaria GPR 1430, de 12/06/2024, publicada no DOU de 17/06/2024, Seção 1, fl. 218</td><td>R$ 90,36</td></tr>
+<tr><td colspan="3">total</td><td>R$ 3.819,54</td></tr>
+</table>
 
 **Art. 3º** Utilizar o valor total especificado no artigo 2º para criação das funções comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>item</p></td>      <td rowspan="1" colspan="1"><p>destino (nível, descrição e localização FC)</p></td>      <td rowspan="1" colspan="1"><p>valor</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Coordenadoria de Cadastro e Gestão de Informação de Pessoal - COCAP</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>FC-02 da Coordenadoria de Pagamento de Pessoal - COPAG</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.331,52</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>FC-01 do Posto de Análise Documental de Cadastro de Pessoal - POSDOC</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.145,14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>total</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.808,18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>saldo</p></td>      <td rowspan="1" colspan="1"><p>R$ 11,36</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>item</td><td>destino (nível, descrição e localização FC)</td><td>valor</td></tr>
+<tr><td>1</td><td>FC-02 da Coordenadoria de Cadastro e Gestão de Informação de Pessoal - COCAP</td><td>R$ 1.331,52</td></tr>
+<tr><td>2</td><td>FC-02 da Coordenadoria de Pagamento de Pessoal - COPAG</td><td>R$ 1.331,52</td></tr>
+<tr><td>3</td><td>FC-01 do Posto de Análise Documental de Cadastro de Pessoal - POSDOC</td><td>R$ 1.145,14</td></tr>
+<tr><td colspan="2">total</td><td>R$ 3.808,18</td></tr>
+<tr><td colspan="2">saldo</td><td>R$ 11,36</td></tr>
+</table>
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

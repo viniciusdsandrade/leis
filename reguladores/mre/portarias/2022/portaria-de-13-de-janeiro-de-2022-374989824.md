@@ -21,6 +21,8 @@ O SECRETÁRIO-GERAL DAS RELAÇÕES EXTERIORES, de acordo com o disposto no art. 
 
 Conceder passaporte diplomático, com base no art. 6º, § 3º, do Decreto nº 5.978, de 04 de dezembro de 2006, a:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>Nome</strong></p></td>      <td rowspan="1" colspan="1"><p>Cargo</p></td>      <td rowspan="1" colspan="1"><p><strong>Missão</strong></p></td>      <td rowspan="1" colspan="1"><p>Órgão</p></td>      <td rowspan="1" colspan="1"><p><strong>Validade do Passaporte</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JOATAN DA SILVA VAZ</p></td>      <td rowspan="1" colspan="1"><p>Major - Gabinete de Segurança Institucional da Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>Oficial de Transporte Aéreo nas Viagens Internacionais</p></td>      <td rowspan="1" colspan="1"><p>Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>30/06/2023</p></td>     </tr>    </tbody>   </table>
+| **Nome** | Cargo | **Missão** | Órgão | **Validade do Passaporte** |
+| --- | --- | --- | --- | --- |
+| JOATAN DA SILVA VAZ | Major - Gabinete de Segurança Institucional da Presidência da República | Oficial de Transporte Aéreo nas Viagens Internacionais | Presidência da República | 30/06/2023 |
 
 FERNANDO SIMAS MAGALHÃES

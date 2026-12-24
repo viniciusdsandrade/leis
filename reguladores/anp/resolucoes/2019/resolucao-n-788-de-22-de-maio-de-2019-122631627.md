@@ -87,7 +87,13 @@ V - à fração de resíduos pesados dos petróleos cujo teor de enxofre seja ma
 
 **§ 5º** .................................................................
 
-<table><tr></tr><tr><td><p>Produto</p></td><td><p>Fatores de conversão (em barris/tonelada)</p></td></tr><tr><td><p>Gasoline 10 ppm Cargoes ou Gasoline 95r 10ppm</p></td><td><p>8,330</p></td></tr><tr><td><p>ULSD 10 ppm Cargoes ou Diesel French 10ppm</p></td><td><p>7,460</p></td></tr><tr><td><p>Gasoil 0.1% Cargoes ou Gasoil Heating Oil French</p></td><td><p>7,460</p></td></tr><tr><td><p>Fuel Oil 1% Cargoes ou Fuel Oil 1%</p></td><td><p>6,450</p></td></tr><tr><td><p>Fuel Oil 3.5% Cargoes ou Pp Fuel Oil 3.5% S</p></td><td><p>6,325</p></td></tr></table>
+| Produto | Fatores de conversão (em barris/tonelada) |
+| --- | --- |
+| Gasoline 10 ppm Cargoes ou Gasoline 95r 10ppm | 8,330 |
+| ULSD 10 ppm Cargoes ou Diesel French 10ppm | 7,460 |
+| Gasoil 0.1% Cargoes ou Gasoil Heating Oil French | 7,460 |
+| Fuel Oil 1% Cargoes ou Fuel Oil 1% | 6,450 |
+| Fuel Oil 3.5% Cargoes ou Pp Fuel Oil 3.5% S | 6,325 |
 
 " (NR)
 
@@ -107,7 +113,14 @@ I...............................................................................
 
 1.2. .....................................................................................................................
 
-<table><tr></tr><tr><td><p>Publicação</p></td><td><p>Cotações</p></td><td><p>Referência</p></td><td><p>Código</p></td></tr><tr><td><p>Argus Crude Oil</p></td><td><p>PPref</p></td><td><p>North Sea Dated</p></td><td><p>PA0001723</p></td></tr><tr><td></td><td><p>Ds</p></td><td><p>North Sea Sulphur De-escalator</p></td><td><p>PA0025866</p></td></tr><tr><td><p>Argus European Products</p></td><td><p>Pl</p></td><td><p>Gasoline 95r 10ppm</p></td><td><p>PA0003081</p></td></tr><tr><td></td><td><p>Pm</p></td><td><p>Diesel French 10ppm</p></td><td><p>PA0000856</p></td></tr><tr><td></td><td><p>Pp</p></td><td><p>Pp Fuel Oil 3.5% S</p></td><td><p>PA0000763</p></td></tr><tr><td><p>Todos os derivados são cotados CIF NWE/prompt</p></td></tr></table>
+| Publicação | Cotações | Referência | Código |
+| --- | --- | --- | --- |
+| Argus Crude Oil | PPref | North Sea Dated | PA0001723 |
+|  | Ds | North Sea Sulphur De-escalator | PA0025866 |
+| Argus European Products | Pl | Gasoline 95r 10ppm | PA0003081 |
+|  | Pm | Diesel French 10ppm | PA0000856 |
+|  | Pp | Pp Fuel Oil 3.5% S | PA0000763 |
+| Todos os derivados são cotados CIF NWE/prompt |  |  |  |
 
 " (NR)
 

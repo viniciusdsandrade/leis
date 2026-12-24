@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/4756/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/4756/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "4756"
-sha256_texto: "531aac9871b5461d1785c77b8d5835e0a07e87038c95f3b36045e5c551fd735f"
+sha256_texto: "ab50a2bd1c6ab62444b18b459d6c885d79030262066223c9eb01fa65983c2462"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo SRF nº 45, de 2 de agosto de 2005
@@ -27,6 +27,16 @@ Artigo único. Os produtos relacionados neste Ato Declaratório Executivo, para 
 
 CNPJ MARCA COMERCIAL CAPACIDADE (mililitros) CÓDIGO TIPI ENQUADRA MENTO (letra) 06374585000196 Caipirinha 7 Canas (Batida) De 671 a 1000 2208.90.00 J 06374585000196 Caninha 7 Canas De 671 a 1000 2208.40.00 H 06374585000196 Cocktail de Amendoim Gutt - Gutt De 671 a 1000 2208.90.00 L 06374585000196 Cocktail de Côco Gutt - Gutt De 671 a 1000 2208.90.00 L 06374585000196 Cocktail de Maracujá Gutt - Gutt De 671 a 1000 2208.90.00 L 06374585000196 Cocktail de Morango Gutt - Gutt De 671 a 1000 2208.90.00 L 06374585000196 Cocktail de Pêssego Gutt - Gutt De 671 a 1000 2208.90.00 L 06374585000196 Cocktail de Vodka 171 (Batida) De 671 a 1000 2208.90.00 J 06374585000196 Coquetel de Aguardente de Cana com Maçã Gutt - Gutt (Batida) De 671 a 1000 2208.90.00 J
 
-<table>   <tbody><tr>     <td>    <p>CNPJ</p>    </td>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>     </td>    <td>    <p>CÓDIGO    TIPI</p>    </td>    <td>    <p>ENQUADRA    MENTO (letra)</p>    </td>    </tr>    <tr>    <td>    <p>06374585000196    </p>    </td>    <td>    <p>Caipirinha    7 Canas (Batida) </p>    </td>    <td>     <p>De 671 a    1000 </p>    </td>    <td>    <p>2208.90.00    </p>    </td>    <td>    <p>J </p>     </td>    </tr>   <tr>    <td>    <p>06374585000196    </p>    </td>    <td>    <p>Caninha 7    Canas </p>     </td>    <td>    <p>De 671 a    1000 </p>    </td>    <td>    <p>2208.40.00    </p>    </td>    <td>     <p>H </p>    </td>    </tr>   <tr>    <td>    <p>06374585000196    </p>    </td>    <td>     <p>Cocktail    de Amendoim Gutt - Gutt </p>    </td>    <td>    <p>De 671 a    1000 </p>    </td>    <td>    <p>2208.90.00    </p>     </td>    <td>    <p>L </p>    </td>    </tr>   <tr>    <td>    <p>06374585000196    </p>     </td>    <td>    <p>Cocktail    de Côco Gutt - Gutt </p>    </td>    <td>    <p>De 671 a    1000 </p>    </td>    <td>     <p>2208.90.00    </p>    </td>    <td>    <p>L </p>    </td>    </tr>   <tr>    <td>     <p>06374585000196    </p>    </td>    <td>    <p>Cocktail    de Maracujá Gutt - Gutt </p>    </td>    <td>    <p>De 671 a    1000 </p>     </td>    <td>    <p>2208.90.00    </p>    </td>    <td>    <p>L </p>    </td>    </tr>    <tr>    <td>    <p>06374585000196    </p>    </td>    <td>    <p>Cocktail    de Morango Gutt - Gutt </p>    </td>    <td>     <p>De 671 a 1000    </p>    </td>    <td>    <p>2208.90.00    </p>    </td>    <td>    <p>L </p>     </td>    </tr>   <tr>    <td>    <p>06374585000196    </p>    </td>    <td>    <p>Cocktail    de Pêssego Gutt - Gutt </p>     </td>    <td>    <p>De 671 a    1000 </p>    </td>    <td>    <p>2208.90.00    </p>    </td>    <td>     <p>L </p>    </td>    </tr>   <tr>    <td>    <p>06374585000196    </p>    </td>    <td>     <p>Cocktail    de Vodka 171 (Batida) </p>    </td>    <td>    <p>De 671 a    1000 </p>    </td>    <td>    <p>2208.90.00    </p>     </td>    <td>    <p>J </p>    </td>    </tr>   <tr>    <td>    <p>06374585000196 </p>     </td>    <td>    <p>Coquetel de Aguardente de    Cana com Maçã Gutt - Gutt (Batida) </p>    </td>    <td>    <p>De 671 a 1000 </p>    </td>    <td>     <p>2208.90.00 </p>    </td>    <td>    <p>J </p>    </td>    </tr>  </tbody></table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRA MENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 06374585000196 | Caipirinha 7 Canas (Batida) | De 671 a 1000 | 2208.90.00 | J |
+| 06374585000196 | Caninha 7 Canas | De 671 a 1000 | 2208.40.00 | H |
+| 06374585000196 | Cocktail de Amendoim Gutt - Gutt | De 671 a 1000 | 2208.90.00 | L |
+| 06374585000196 | Cocktail de Côco Gutt - Gutt | De 671 a 1000 | 2208.90.00 | L |
+| 06374585000196 | Cocktail de Maracujá Gutt - Gutt | De 671 a 1000 | 2208.90.00 | L |
+| 06374585000196 | Cocktail de Morango Gutt - Gutt | De 671 a 1000 | 2208.90.00 | L |
+| 06374585000196 | Cocktail de Pêssego Gutt - Gutt | De 671 a 1000 | 2208.90.00 | L |
+| 06374585000196 | Cocktail de Vodka 171 (Batida) | De 671 a 1000 | 2208.90.00 | J |
+| 06374585000196 | Coquetel de Aguardente de Cana com Maçã Gutt - Gutt (Batida) | De 671 a 1000 | 2208.90.00 | J |
 
 PAULO RICARDO DE SOUZA CARDOSO

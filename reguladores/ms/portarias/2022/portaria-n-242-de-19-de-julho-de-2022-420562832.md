@@ -39,7 +39,17 @@ RETIRADA DE ÓRGÃOS E TECIDOS
 
 RONDÔNIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 71 22 RO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Leonardo Toledo Mota, cirurgião geral, CRM 3793 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Alber Pessoa de Figueiredo, cirurgião geral, CRM 2680 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Alexandre Batista Falqueti, cirurgião geral e urologista, CRM 4240 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Raphaela de Almeida Gazzoli, cirurgiã geral e urologista, CRM 6411 - RO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: José Edson Puerari Benevides, cirurgião geral e urologista, CRM 4177 - RO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 71 22 RO 01
+
+I - responsável técnico: Leonardo Toledo Mota, cirurgião geral, CRM 3793 - RO;
+
+II - membro: Alber Pessoa de Figueiredo, cirurgião geral, CRM 2680 - RO;
+
+III - membro: Alexandre Batista Falqueti, cirurgião geral e urologista, CRM 4240 - RO;
+
+IV - membro: Raphaela de Almeida Gazzoli, cirurgiã geral e urologista, CRM 6411 - RO;
+
+V - membro: José Edson Puerari Benevides, cirurgião geral e urologista, CRM 4177 - RO.
 
 **Art. 2º** Fica concedida autorização para realizar retirada e transplante de fígado à equipe de saúde a seguir identificada:
 
@@ -47,7 +57,23 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 02 22 SP 18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Lucas Souto Nacif, cirurgião do aparelho digestivo e cirurgião geral, CRM 131210 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Evandro de Oliveira Souza, gastroenterologista, CRM 119482 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marisa Rafaela Damasceno Lima, cirurgiã do aparelho digestivo, CRM 171635 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - membro: Amanda Maria da Silva, cirurgiã geral e cirurgiã do aparelho digestivo, CRM 174924 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Michel Ribeiro Fernandes, cirurgião do aparelho digestivo, CRM 220790 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Joao Paulo Costa dos Santos, cirurgião do aparelho digestivo, CRM 171337 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VII - membro: Celso Augusto Martins Parra, anestesiologista, CRM 124912 - SP;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Rogerio Povoa Barbosa, anestesiologista, CRM 108354 - SP.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 02 22 SP 18
+
+I - responsável técnico: Lucas Souto Nacif, cirurgião do aparelho digestivo e cirurgião geral, CRM 131210 - SP;
+
+II - membro: Evandro de Oliveira Souza, gastroenterologista, CRM 119482 - SP;
+
+III - membro: Marisa Rafaela Damasceno Lima, cirurgiã do aparelho digestivo, CRM 171635 - SP;
+
+IV - membro: Amanda Maria da Silva, cirurgiã geral e cirurgiã do aparelho digestivo, CRM 174924 - SP;
+
+V - membro: Michel Ribeiro Fernandes, cirurgião do aparelho digestivo, CRM 220790 - SP;
+
+VI - membro: Joao Paulo Costa dos Santos, cirurgião do aparelho digestivo, CRM 171337 - SP;
+
+VII - membro: Celso Augusto Martins Parra, anestesiologista, CRM 124912 - SP;
+
+VIII - membro: Rogerio Povoa Barbosa, anestesiologista, CRM 108354 - SP.
 
 **Art. 3º** Fica concedida autorização para realizar retirada e transplante de tecido ocular humano às equipes de saúde a seguir identificadas:
 
@@ -55,11 +81,15 @@ CÓRNEA/ESCLERA: 24.07
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 MG 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Thais Tavares Brasil Xavier, oftalmologista, CRM 47960 - MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 MG 05
+
+I - responsável técnico: Thais Tavares Brasil Xavier, oftalmologista, CRM 47960 - MG.
 
 MATO GROSSO DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 22 MS 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Gustavo Souza Goncalves, oftalmologista, CRM 10549 - MS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 22 MS 02
+
+I - responsável técnico: Gustavo Souza Goncalves, oftalmologista, CRM 10549 - MS.
 
 **Art. 4º** As autorizações concedidas por meio desta Portaria - para equipes especializadas - terão validade de dois anos, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

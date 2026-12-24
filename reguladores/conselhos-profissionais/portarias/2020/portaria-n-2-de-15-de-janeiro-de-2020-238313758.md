@@ -29,4 +29,7 @@ RODRIGO MOREIRA CAMPOS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>CARGO</p></td><td><p>REMUNERAÇÃO</p></td><td><p>REAJUSTE</p></td><td><p>VALOR ATUALIZADO REMUNERAÇÃO</p></td></tr><tr><td><p>Assistente Administrativo</p></td><td><p>R$1.800,00</p></td><td><p>R$300,00</p></td><td><p>R$2.100,00</p></td></tr><tr><td><p>Coordenação-Geral</p></td><td><p>R$2.500,00</p></td><td><p>R$500,00</p></td><td><p>R$3.000,00</p></td></tr></table>
+| CARGO | REMUNERAÇÃO | REAJUSTE | VALOR ATUALIZADO REMUNERAÇÃO |
+| --- | --- | --- | --- |
+| Assistente Administrativo | R$1.800,00 | R$300,00 | R$2.100,00 |
+| Coordenação-Geral | R$2.500,00 | R$500,00 | R$3.000,00 |

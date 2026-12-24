@@ -49,4 +49,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO DE CPN</p></td><td><p>Nº DE QUARTOS PPP</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>VALOR CUSTEIO (ANO R$)</p></td></tr><tr><td><p>220840</p></td><td><p>PI</p></td><td><p>PIRIPIRI</p></td><td><p>HOSPITAL REGIONAL CHAGAS RODRIGUES</p></td><td><p>2777746</p></td><td><p>MUNICIPAL</p></td><td><p>INTRA-HOSPITALAR TIPO II</p></td><td><p>3</p></td><td><p>14.18 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA-HOSPITALAR 3PPP</p></td><td><p>480.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | TIPO DE CPN | Nº DE QUARTOS PPP | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR CUSTEIO (ANO R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 220840 | PI | PIRIPIRI | HOSPITAL REGIONAL CHAGAS RODRIGUES | 2777746 | MUNICIPAL | INTRA-HOSPITALAR TIPO II | 3 | 14.18 - UNIDADE DE CENTRO DE PARTO NORMAL INTRA-HOSPITALAR 3PPP | 480.000,00 |

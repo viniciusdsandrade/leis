@@ -23,6 +23,8 @@ Cancelamento de habilitação para exercer a atividade dedistribuição e revend
 
 **Nº 111 - O Secretário Executivo do Conselho Nacional dePolítica Fazendária - CONFAZ** , no uso das atribuições que lhe são conferidaspelo inciso IX, do art. 5º do Regimento desse Conselho, considerando o dispostona cláusula décima sétima do ConvênioICMS 09/09 , de 3 de abril de 2009 e atendendo ao pedido formulado pelasempresas abaixo relacionadas, torna público o cancelamento da habilitação dasmesmas para exercer a atividade de distribuição e revenda de equipamentosEmissores de Cupom Fiscal (ECF):
 
-<table><tr><td>     <p>      DENOMINAÇÃO     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      DESPACHO DE HABILITAÇÃO     </p>    </td>   </tr><tr><td>     <p>      JR COMÉRCIO DE COMPUTADORES E SUPRIMENTOS LTDA     </p>    </td>    <td>     <p>      09.032.779/0001-00     </p>    </td>    <td>     <p>             446/10            , de 26  de agosto de 2010     </p>    </td>   </tr></table>
+| DENOMINAÇÃO | CNPJ | DESPACHO DE HABILITAÇÃO |
+| --- | --- | --- |
+| JR COMÉRCIO DE COMPUTADORES E SUPRIMENTOS LTDA | 09.032.779/0001-00 | 446/10 , de 26 de agosto de 2010 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

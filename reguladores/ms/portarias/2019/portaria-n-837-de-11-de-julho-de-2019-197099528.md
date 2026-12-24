@@ -37,7 +37,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 2 11 02 PR 15</p></td></tr><tr><td><p>II - denominação: Hospital Angelina Caron/ Sociedade Hospitalar Angelina Caron</p></td></tr><tr><td><p>III - CNPJ: 07.088.017/0001-91</p></td></tr><tr><td><p>IV - CNES: 0013633</p></td></tr><tr><td><p>V - endereço: Rodovia do Caqui, nº 1150, Bairro: Aracatuba, Campina Grande do Sul/PR, CEP: 83430-000.</p></td></tr></table>
+I - Nº do SNT 2 11 02 PR 15
+
+II - denominação: Hospital Angelina Caron/ Sociedade Hospitalar Angelina Caron
+
+III - CNPJ: 07.088.017/0001-91
+
+IV - CNES: 0013633
+
+V - endereço: Rodovia do Caqui, nº 1150, Bairro: Aracatuba, Campina Grande do Sul/PR, CEP: 83430-000.
 
 **Art. 2°** Fica concedida renovação da autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -45,7 +53,11 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 02 PR 12</p></td></tr><tr><td><p>II - responsável técnico: Decio Brink, oftalmologista, CRM 10469.</p></td></tr><tr><td><p>III - membro: Priscila Ferreira Cunha, oftalmologista, CRM 41512.</p></td></tr></table>
+I - Nº do SNT: 1 11 02 PR 12
+
+II - responsável técnico: Decio Brink, oftalmologista, CRM 10469.
+
+III - membro: Priscila Ferreira Cunha, oftalmologista, CRM 41512.
 
 **Art. 3°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de três anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

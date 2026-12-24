@@ -25,7 +25,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 2º** A bolsa terá vigência inicial de até 12 (doze) meses, a contar de 02 de março de 2022, admitida 1 (uma) renovação por igual período, não ultrapassando o limite de 24 (vinte e quatro) meses conforme previsto em norma vigente e, condicionada à disponibilidade orçamentária e financeira do Inmetro.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luciano José Flores</p></td>      <td rowspan="1" colspan="1"><p>DCT-3A 100%</p></td>      <td rowspan="1" colspan="1"><p>Presi</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável |
+| --- | --- | --- |
+| Luciano José Flores | DCT-3A 100% | Presi |
 
 **Art. 3º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União.
 

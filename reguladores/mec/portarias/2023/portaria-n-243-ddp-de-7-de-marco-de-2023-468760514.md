@@ -29,7 +29,12 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para candidatos
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Esdras Salgado da Silva</p></td>      <td rowspan="1" colspan="1"><p>9,10</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Vanessa Dummer Marques</p></td>      <td rowspan="1" colspan="1"><p>8,92</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Ravi Motta Stoutz</p></td>      <td rowspan="1" colspan="1"><p>8,45</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Francis Graeff de Oliveira</p></td>      <td rowspan="1" colspan="1"><p>8,36</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Esdras Salgado da Silva | 9,10 |
+| 2º | Vanessa Dummer Marques | 8,92 |
+| 3º | Ravi Motta Stoutz | 8,45 |
+| 4º | Francis Graeff de Oliveira | 8,36 |
 
 Lista de candidatos com deficiência:
 

@@ -39,8 +39,12 @@ RICARDO BARROS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa da UPA 24h</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de habilitação em investimento</p></td><td><p>Valor da</p><p>Proposta</p></td><td><p>Valor</p><p>Repassado</p></td></tr><tr><td><p>SC</p></td><td><p>Concórdia</p></td><td><p>2012 PAC 2</p></td><td><p>nova</p></td><td><p>I</p></td><td><p>83024.257000/1120-02</p></td><td><p>25000.005609/</p><p>2018-33</p></td><td><p>PT 1.344/GM/MS DOU 29/6/2012</p></td><td><p>R$</p><p>1.400.000,00</p></td><td><p>R$</p><p>1.400.000,00</p></td></tr></table>
+| UF | Município | Programa da UPA 24h | Categoria | Porte | Proposta | NUP-SEI | Portaria de habilitação em investimento | Valor da<br>Proposta | Valor<br>Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Concórdia | 2012 PAC 2 | nova | I | 83024.257000/1120-02 | 25000.005609/<br>2018-33 | PT 1.344/GM/MS DOU 29/6/2012 | R$<br>1.400.000,00 | R$<br>1.400.000,00 |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa da UPA 24h</p></td><td><p>Categoria</p></td><td><p>Porte</p></td><td><p>Proposta</p></td><td><p>NUP-SEI</p></td><td><p>Portaria de habilitação equip. material permanente</p></td><td><p>Valor da</p><p>Proposta</p></td><td><p>Valor</p><p>Repassado</p></td></tr><tr><td><p>SC</p></td><td><p>Concórdia</p></td><td><p>2012 PAC 2</p></td><td><p>nova</p></td><td><p>I</p></td><td><p>10455.823000/1150-01 e 10455.823000/1150-03</p></td><td><p>25000.005609/</p><p>2018-33</p></td><td><p>PT 1.953/GM/MS</p><p>DOU 3/12/2015</p></td><td><p>R$</p><p>722.115,00</p></td><td><p>R$</p><p>722.115,00</p></td></tr></table>
+| UF | Município | Programa da UPA 24h | Categoria | Porte | Proposta | NUP-SEI | Portaria de habilitação equip. material permanente | Valor da<br>Proposta | Valor<br>Repassado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Concórdia | 2012 PAC 2 | nova | I | 10455.823000/1150-01 e 10455.823000/1150-03 | 25000.005609/<br>2018-33 | PT 1.953/GM/MS<br>DOU 3/12/2015 | R$<br>722.115,00 | R$<br>722.115,00 |

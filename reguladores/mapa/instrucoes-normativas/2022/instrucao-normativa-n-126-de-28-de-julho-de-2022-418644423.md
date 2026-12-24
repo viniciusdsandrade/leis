@@ -269,7 +269,15 @@ GERALDO JOSÉ DA CÂMARA FERREIRA DE MELO FILHO
 
 ## ANEXO I — MODELO DE REQUERIMENTO DE DOAÇÃO DE ÁREA CONSOLIDADA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MINISTÉRIO DA AGRICULTURA, PECUÁRIA e ABASTECIMENTO</p><p>INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA</p><p>REGULARIZAÇÃO FUNDIÁRIA URBANA NA AMAZÔNIA LEGAL</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>REQUERIMENTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Identificação do Município e seu Representante</p></td>     </tr>    </tbody>   </table>
+MINISTÉRIO DA AGRICULTURA, PECUÁRIA e ABASTECIMENTO
+
+INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA
+
+REGULARIZAÇÃO FUNDIÁRIA URBANA NA AMAZÔNIA LEGAL
+
+REQUERIMENTO
+
+Identificação do Município e seu Representante
 
 Município: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -283,11 +291,11 @@ Endereço: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 Telefones: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ E-mail: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Requer:</p></td>     </tr>    </tbody>   </table>
+Requer:
 
 Doação de área com ocupação urbana.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Dados para solicitação de doação de área com ocupação para fins urbanos consolidada</p></td>     </tr>    </tbody>   </table>
+Dados para solicitação de doação de área com ocupação para fins urbanos consolidada
 
 Localização (bairro/vila): \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Nome da Gleba: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -297,9 +305,15 @@ Número de domicílios: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Densi
 
 Existem acessões e benfeitorias federais? Não \_\_\_\_\_\_ Sim \_\_\_\_\_\_\_ Quantas: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Senhor Presidente do Instituto Nacional de Colonização e Reforma Agrária,</p><p>Eu, representante acima identificado, venho requerer em favor deste município, a doação da área identificada nas peças técnicas anexas, com fundamento na Lei 11.952 de 25 de junho de 2009 e no Decreto 7.341 de 22 de outubro de 2010.</p><p>Nestes termos, peço deferimento.</p><p></p><p>xxxxxx, xx de xxxxx de 20xx</p></td>     </tr>    </tbody>   </table>
+Senhor Presidente do Instituto Nacional de Colonização e Reforma Agrária,
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Documentos anexos (check list)</p></td>     </tr>    </tbody>   </table>
+Eu, representante acima identificado, venho requerer em favor deste município, a doação da área identificada nas peças técnicas anexas, com fundamento na Lei 11.952 de 25 de junho de 2009 e no Decreto 7.341 de 22 de outubro de 2010.
+
+Nestes termos, peço deferimento.
+
+xxxxxx, xx de xxxxx de 20xx
+
+Documentos anexos (check list)
 
 Identificação do representante e do município:
 
@@ -357,7 +371,35 @@ Nº do CREA
 
 ## ANEXO IV — Minuta-padrão de Título de doação
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="7"><p>01 - CARACTERÍSTICAS DO TÍTULO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>ESPÉCIE:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>TÍTULO DE DOAÇÃO, COM ENCARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>N° DO TÍTULO</p></td>      <td rowspan="1" colspan="2"><p>DATA</p></td>      <td rowspan="1" colspan="1"><p>LOCAL DE EMISSÃO</p></td>      <td rowspan="1" colspan="2"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Nº PROCESSO ADMINISTRATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>02 - OUTORGANTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA - INCRA, Autarquia Federal criada pelo Decreto-lei n° 1.110, de 9 de julho de 1970, alterado pela Lei n° 7.231, de 23 de outubro de 1984, CNPJ n° 00.375.972/0001-60, sede e jurisdição em todo território nacional.</p><p>OU</p><p>UNIÃO, POR MEIO DO INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA - INCRA (conferir domínio do imóvel federal)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>03 - MUNICÍPIO OUTORGADO</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>LOCALIDADE</p></td>      <td rowspan="1" colspan="2"><p>LEI DE CRIAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>DATA DE CRIAÇÃO</p></td>      <td rowspan="1" colspan="3"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>REPRESENTANTE DO MUNICÍPIO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>NACIONALIDADE</p></td>      <td rowspan="1" colspan="2"><p>Nº RG/ÓRGÃO EXPEDIDOR</p></td>      <td rowspan="1" colspan="2"><p>DATA DE NASCIMENTO</p></td>      <td rowspan="1" colspan="2"><p>CPF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>NATURALIDADE</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="3"><p>TERMO DE POSSE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>04 - FUNDAMENTAÇÃO LEGAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Lei nº 11.952, de 25 de junho de 2.009; Decreto Nº 7.341 de 22 de Outubro de 2010.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>NÚMERO DO ASSENTIMENTO CDN</p></td>      <td rowspan="1" colspan="1"><p>DATA DA PUBLICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>05 - CARACTERÍSTICAS E CONFRONTAÇÕES DO IMÓVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>IDENTIFICAÇÃO DO IMÓVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MUNICÍPIO DE LOCALIZAÇÃO</p></td>      <td rowspan="1" colspan="3"><p>UF</p></td>      <td rowspan="1" colspan="3"><p>ÁREA DO IMÓVEL (ha)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>ÁREA OUTORGADA POR EXTENSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>CÓDIGO DA PARCELA NO SIGEF:</p></td>      <td rowspan="1" colspan="2"><p>RESPONSÁVEL TÉCNICO</p></td>      <td rowspan="1" colspan="1"><p>ART</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>PLANTA E MEMORIAL DESCRITIVO EM ANEXO INTEGRAM O PRESENTE TÍTULO E DEVERÃO IGUALMENTE, COMPOR O REGISTRO DE IMÓVEL CORRESPONDENTE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>06 - INFORMAÇÃO PARA REGISTRO DO IMÓVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>1) Área de ___________ ha, localizada no município de _______________, estado do _________, destacada da Gleba ___________________ de Propriedade do Incra/União, Comarca de ______________________ com a matrícula/transcrição/registro__________, livro: __________, folha/ficha: _________________.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>07 - VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>VALOR DO HECTARE (VTN)</p></td>      <td rowspan="1" colspan="5"><p>VALOR DO IMÓVEL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>O PRESENTE TÍTULO REGE-SE PELAS CLÁUSULAS E CONDIÇÕES ESPECÍFICADAS NO VERSO.</p><p>* A doação de área, embora com encargo, é isenta de custas e emolumentos pelo município.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>QR CODE</p><p>Documento oficialmente emitido pelo SIGEF Titulação (ou indicar planta e memorial descritivo anexo)</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="7">01 - CARACTERÍSTICAS DO TÍTULO</td></tr>
+<tr><td colspan="7">ESPÉCIE:</td></tr>
+<tr><td colspan="7">TÍTULO DE DOAÇÃO, COM ENCARGO</td></tr>
+<tr><td>N° DO TÍTULO</td><td colspan="2">DATA</td><td>LOCAL DE EMISSÃO</td><td colspan="2">UF</td><td>Nº PROCESSO ADMINISTRATIVO</td></tr>
+<tr><td colspan="7">02 - OUTORGANTE</td></tr>
+<tr><td colspan="7">INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA - INCRA, Autarquia Federal criada pelo Decreto-lei n° 1.110, de 9 de julho de 1970, alterado pela Lei n° 7.231, de 23 de outubro de 1984, CNPJ n° 00.375.972/0001-60, sede e jurisdição em todo território nacional.<br>OU<br>UNIÃO, POR MEIO DO INSTITUTO NACIONAL DE COLONIZAÇÃO E REFORMA AGRÁRIA - INCRA (conferir domínio do imóvel federal)</td></tr>
+<tr><td colspan="6">03 - MUNICÍPIO OUTORGADO</td><td>UF</td></tr>
+<tr><td>LOCALIDADE</td><td colspan="2">LEI DE CRIAÇÃO</td><td>DATA DE CRIAÇÃO</td><td colspan="3">CNPJ</td></tr>
+<tr><td colspan="7">REPRESENTANTE DO MUNICÍPIO</td></tr>
+<tr><td>NACIONALIDADE</td><td colspan="2">Nº RG/ÓRGÃO EXPEDIDOR</td><td colspan="2">DATA DE NASCIMENTO</td><td colspan="2">CPF</td></tr>
+<tr><td colspan="3">NATURALIDADE</td><td>UF</td><td colspan="3">TERMO DE POSSE</td></tr>
+<tr><td colspan="7">04 - FUNDAMENTAÇÃO LEGAL</td></tr>
+<tr><td colspan="7">Lei nº 11.952, de 25 de junho de 2.009; Decreto Nº 7.341 de 22 de Outubro de 2010.</td></tr>
+<tr><td colspan="6">NÚMERO DO ASSENTIMENTO CDN</td><td>DATA DA PUBLICAÇÃO</td></tr>
+<tr><td colspan="7">05 - CARACTERÍSTICAS E CONFRONTAÇÕES DO IMÓVEL</td></tr>
+<tr><td colspan="7">IDENTIFICAÇÃO DO IMÓVEL</td></tr>
+<tr><td>MUNICÍPIO DE LOCALIZAÇÃO</td><td colspan="3">UF</td><td colspan="3">ÁREA DO IMÓVEL (ha)</td></tr>
+<tr><td colspan="7">ÁREA OUTORGADA POR EXTENSO</td></tr>
+<tr><td colspan="4">CÓDIGO DA PARCELA NO SIGEF:</td><td colspan="2">RESPONSÁVEL TÉCNICO</td><td>ART</td></tr>
+<tr><td colspan="7">PLANTA E MEMORIAL DESCRITIVO EM ANEXO INTEGRAM O PRESENTE TÍTULO E DEVERÃO IGUALMENTE, COMPOR O REGISTRO DE IMÓVEL CORRESPONDENTE</td></tr>
+<tr><td colspan="7">06 - INFORMAÇÃO PARA REGISTRO DO IMÓVEL</td></tr>
+<tr><td colspan="7">1) Área de ___________ ha, localizada no município de _______________, estado do _________, destacada da Gleba ___________________ de Propriedade do Incra/União, Comarca de ______________________ com a matrícula/transcrição/registro__________, livro: __________, folha/ficha: _________________.</td></tr>
+<tr><td colspan="7">07 - VALOR</td></tr>
+<tr><td colspan="2">VALOR DO HECTARE (VTN)</td><td colspan="5">VALOR DO IMÓVEL</td></tr>
+<tr><td colspan="7">O PRESENTE TÍTULO REGE-SE PELAS CLÁUSULAS E CONDIÇÕES ESPECÍFICADAS NO VERSO.<br>* A doação de área, embora com encargo, é isenta de custas e emolumentos pelo município.</td></tr>
+<tr><td colspan="7">QR CODE<br>Documento oficialmente emitido pelo SIGEF Titulação (ou indicar planta e memorial descritivo anexo)</td></tr>
+</table>
 
 DAS CLÁUSULAS E CONDIÇÕES
 

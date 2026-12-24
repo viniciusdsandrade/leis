@@ -47,7 +47,12 @@ Considerando que os valores, ora fixados, são a base para a dotação orçament
 
 **Art. 8º** Os valores dos emolumentos a serem arrecadados pelos Conselhos Regionais de Fisioterapia e Terapia Ocupacional e, no que couber, pelo Conselho Federal de Fisioterapia e Terapia Ocupacional, são fixados nesta resolução, observados os seguintes valores, para vigência no exercício do ano de 2020:
 
-<table><tr></tr><tr><td><p>a) Inscrição de pessoa física:</p></td><td><p>R$140,00 (cento e quarenta reais)</p></td></tr><tr><td><p>b) Inscrição de pessoa jurídica:</p></td><td><p>R$252,00 (duzentos e cinquenta e dois reais)</p></td></tr><tr><td><p>c) Expedição e substituição de carteira profissional, inclusive 2ª via:</p></td><td><p>R$140,00 (cento e quarenta reais)</p></td></tr><tr><td><p>d) Expedição e substituição de cédula de identidade, inclusive 2ª via:</p></td><td><p>R$30,00 (trinta reais)</p></td></tr><tr><td><p>e) Certidão, Licença Temporária de Trabalho ou Certificado de Registro:</p></td><td><p>R$83,00 (oitenta e três reais)</p></td></tr></table>
+| a) Inscrição de pessoa física: | R$140,00 (cento e quarenta reais) |
+| --- | --- |
+| b) Inscrição de pessoa jurídica: | R$252,00 (duzentos e cinquenta e dois reais) |
+| c) Expedição e substituição de carteira profissional, inclusive 2ª via: | R$140,00 (cento e quarenta reais) |
+| d) Expedição e substituição de cédula de identidade, inclusive 2ª via: | R$30,00 (trinta reais) |
+| e) Certidão, Licença Temporária de Trabalho ou Certificado de Registro: | R$83,00 (oitenta e três reais) |
 
 **Art. 9º** Os requerimentos de emissão de certidões destinadas à defesa de direitos e esclarecimentos de situações de interesse pessoal dos eventuais profissionais e cidadãos interessados, com a devida comprovação, serão analisados e, em caso de deferimento, as referidas certidões serão emitidas pelo respectivo Conselho Regional de Fisioterapia e Terapia Ocupacional, sem a cobrança de qualquer valor a título de emolumentos.
 

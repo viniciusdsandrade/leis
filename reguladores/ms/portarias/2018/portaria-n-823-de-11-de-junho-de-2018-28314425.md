@@ -37,4 +37,16 @@ Art 3º Esta Portaria entra em vigor na data de sua publicação, com efeitos fi
 
 FRANCISCO DE ASSIS FIGUEIREDO
 
-<table><tr></tr><tr><td><p>ANEXO I - CIB nº 025 De 27/03/2018 - Estado de Alagoas</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE ORIGEM</p></td><td><p>MUNICIPIO/GESTÃO DE ORIGEM</p></td><td><p>IBGE DE DESTINO</p></td><td><p>MUNICIPIO/GESTÃO DE DESTINO</p></td><td><p>VALOR REMANEJADO</p></td></tr><tr><td><p>AL</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>270230</p></td><td><p>CORURIPE</p></td><td><p>R$ 95.502,52</p></td></tr><tr><td></td><td></td><td></td><td><p>270860</p></td><td><p>SÃO JOSE DOS CAMPOS</p></td><td><p>R$ 295.065,57</p></td></tr><tr><td></td><td></td><td></td><td><p>270800</p></td><td><p>SANTANA DO IPANEMA</p></td><td><p>R$ 604.763,19</p></td></tr><tr><td></td><td></td><td></td><td><p>270630</p></td><td><p>PALMEIRA DOS INDIOS</p></td><td><p>R$ 244.394,82</p></td></tr><tr><td><p>ANEXO II - CIB nºs 17; 18 E 19 - De 7/03/2018; CIB nº 23 - De 16/03/2018 Estado de São Paulo.</p></td></tr><tr><td><p>UF</p></td><td><p>IBGE ORIGEM</p></td><td><p>MUNICIPIO/GESTÃO DE ORIGEM</p></td><td><p>IBGE DE DESTINO</p></td><td><p>MUNICIPIO/GESTÃO DE DESTINO</p></td><td><p>VALOR REMANEJADO</p></td></tr><tr><td><p>SP</p></td><td><p>352230</p></td><td><p>ITAPETINGA</p></td><td><p>351020</p></td><td><p>CAPÃO BONITO</p></td><td><p>R$ 7.461,89</p></td></tr><tr><td><p>SP</p></td><td><p>352230</p></td><td><p>ITAPETINGA</p></td><td><p>355020</p></td><td><p>SÃO MIGUEL DO ARCANJO</p></td><td><p>R$ 38.451,61</p></td></tr><tr><td><p>SP</p></td><td><p>355170</p></td><td><p>SERTÃOZINHO</p></td><td><p>351860</p></td><td><p>GUARIBA</p></td><td><p>R$ 7.510,46</p></td></tr><tr><td><p>SP</p></td><td><p>352240</p></td><td><p>ITAPEVA</p></td><td><p>350000</p></td><td><p>GESTÃO ESTUADUAL</p></td><td><p>R$ 223.494,80</p></td></tr></table>
+| ANEXO I - CIB nº 025 De 27/03/2018 - Estado de Alagoas |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| UF | IBGE ORIGEM | MUNICIPIO/GESTÃO DE ORIGEM | IBGE DE DESTINO | MUNICIPIO/GESTÃO DE DESTINO | VALOR REMANEJADO |
+| AL | 270230 | CORURIPE | 270230 | CORURIPE | R$ 95.502,52 |
+|  |  |  | 270860 | SÃO JOSE DOS CAMPOS | R$ 295.065,57 |
+|  |  |  | 270800 | SANTANA DO IPANEMA | R$ 604.763,19 |
+|  |  |  | 270630 | PALMEIRA DOS INDIOS | R$ 244.394,82 |
+| ANEXO II - CIB nºs 17; 18 E 19 - De 7/03/2018; CIB nº 23 - De 16/03/2018 Estado de São Paulo. |  |  |  |  |  |
+| UF | IBGE ORIGEM | MUNICIPIO/GESTÃO DE ORIGEM | IBGE DE DESTINO | MUNICIPIO/GESTÃO DE DESTINO | VALOR REMANEJADO |
+| SP | 352230 | ITAPETINGA | 351020 | CAPÃO BONITO | R$ 7.461,89 |
+| SP | 352230 | ITAPETINGA | 355020 | SÃO MIGUEL DO ARCANJO | R$ 38.451,61 |
+| SP | 355170 | SERTÃOZINHO | 351860 | GUARIBA | R$ 7.510,46 |
+| SP | 352240 | ITAPEVA | 350000 | GESTÃO ESTUADUAL | R$ 223.494,80 |

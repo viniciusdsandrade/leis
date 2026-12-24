@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52094/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52094/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52094"
-sha256_texto: "dd4abfa8c35f07b63facc629d20162470412ca48d75494f3fa341d510fec4b01"
+sha256_texto: "3e44068b692841fe4065df19ac2f1eb01153ea7212ba6c8e4a75c6e38dfc1f01"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RPO nº 16, de 25 de abril de 2014
@@ -23,7 +23,17 @@ baixado_em: "2026-10-20"
 
 O Delegado da Receita Federal do Brasil em Ribeirão Preto-SP, no uso das suas atribuições e tendo em vista o disposto nos artigos 28 a 32 da Lei Complementar nº. 123, de 14 de Dezembro de 2006, e do que consta no Processo Administrativo nº. 15956.720347/2013-83, declara:
 
-<table>   <tr>    <td colspan="3">    <p>IDENTIFICAÇÃO</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>Unidade</p>    </td>    <td>    <p>Número do MFP</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>0810900 DRF RIBEIRÃO PRETO</p>    </td>    <td>    <p>08.1.09.00-2014-00019-6</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>Contribuinte</p>    </td>    <td>    <p>CPF/CNPJ</p>    </td>   </tr>   <tr>    <td colspan="2">    <p>RODRIGUES BARIZZA CONSTRUTORA E INCORPORADORA LTDA –    ME</p>    </td>    <td>    <p>09.318.498/0001-00</p>    </td>   </tr>   <tr>    <td colspan="3">    <p>Logradouro</p>    </td>   </tr>   <tr>    <td colspan="3">    <p>Rua João Penteado nº 2.060 - Conjunto 02</p>    </td>   </tr>   <tr>    <td>    <p>Bairro</p>    </td>    <td>    <p>Cidade</p>    </td>    <td>    <p>CEP</p>    </td>   </tr>   <tr>    <td>    <p>Jardim América</p>    </td>    <td>    <p>Ribeirão Preto / SP</p>    </td>    <td>    <p>14.020-180</p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="3">IDENTIFICAÇÃO</td></tr>
+<tr><td colspan="2">Unidade</td><td>Número do MFP</td></tr>
+<tr><td colspan="2">0810900 DRF RIBEIRÃO PRETO</td><td>08.1.09.00-2014-00019-6</td></tr>
+<tr><td colspan="2">Contribuinte</td><td>CPF/CNPJ</td></tr>
+<tr><td colspan="2">RODRIGUES BARIZZA CONSTRUTORA E INCORPORADORA LTDA – ME</td><td>09.318.498/0001-00</td></tr>
+<tr><td colspan="3">Logradouro</td></tr>
+<tr><td colspan="3">Rua João Penteado nº 2.060 - Conjunto 02</td></tr>
+<tr><td>Bairro</td><td>Cidade</td><td>CEP</td></tr>
+<tr><td>Jardim América</td><td>Ribeirão Preto / SP</td><td>14.020-180</td></tr>
+</table>
 
 1\. A exclusão da empresa RODRIGUES BARIZZA CONSTR.E INCORP.LTDA - ME, CNPJ nº. 09.318.498/0001-00, situada na Rua João Penteado nº 2060, Conjunto 02, Jardim América – Ribeirão Preto (SP), CEP 14.020-180, do Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte – SIMPLES NACIONAL, de que trata a Lei Complementar nº. 123 de 14 de Dezembro de 2006, na condição de Microempresa, tendo em vista ter reiteradamente praticado infrações ao disposto nessa Lei Complementar.
 

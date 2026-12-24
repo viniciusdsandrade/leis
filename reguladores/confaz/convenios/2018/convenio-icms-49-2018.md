@@ -37,4 +37,51 @@ C O N V Ê N I O
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td colspan="2"> <p>SerraPark</p> </td> </tr><tr><td> <p>Nome Cliente</p> </td> <td> <p>CNPJ</p> </td> </tr><tr><td> <p>2S Inovações Tecnologicas S/A</p> </td> <td> <p>08.390.006/0002-05</p> </td> </tr><tr><td> <p>Agis Equipamentos e Servicos de Informatica Ltda</p> </td> <td> <p>68.993.641/0008-02</p> </td> </tr><tr><td> <p>Agis Equipamentos e Servicos de Informatica Ltda</p> </td> <td> <p>68.993.641/0009-85</p> </td> </tr><tr><td> <p>Agora – Solucoes Em Telecomunicacoes Ltda.</p> </td> <td> <p>71.923.304/0006-83</p> </td> </tr><tr><td> <p>Br Brand S/A</p> </td> <td> <p>12.087.851/0001-00</p> </td> </tr><tr><td> <p>Charmant Distribuidora de Cosmeticos Eireli</p> </td> <td> <p>28.067.509/0001-70</p> </td> </tr><tr><td> <p>Davos Comércio de Artigos Médicos, Veterinários</p> </td> <td> <p>21.441.879/0001-87</p> </td> </tr><tr><td> <p>Distrivisa Comércio e Locação e Serviços</p> </td> <td> <p>02.338.962/0003-42</p> </td> </tr><tr><td> <p>E Cosmetic Comercio de Cosmeticos Eireli</p> </td> <td> <p>28.075.684/0001-00</p> </td> </tr><tr><td> <p>Elegancia Distribuidora de Cosmeticos Ltda</p> </td> <td> <p>08.377.511/0007-24</p> </td> </tr><tr><td> <p>Elsons Produtos Alimenticios</p> </td> <td> <p>28.135.184/0001-16</p> </td> </tr><tr><td> <p>Excellence Comercial Ltda</p> </td> <td> <p>01.839.385/0002-29</p> </td> </tr><tr><td> <p>Global Hospitalar Importacao e comercio Ltda - Me</p> </td> <td> <p>12.047.164/0003-15</p> </td> </tr><tr><td> <p>Golden Distribuidora Ltda</p> </td> <td> <p>04.196.935/0008-12</p> </td> </tr><tr><td> <p>Golden Distribuidora Ltda</p> </td> <td> <p>04.196.935/0012-07</p> </td> </tr><tr><td> <p>Hospinova Distribuidora de Produtod Hospitalares Ltda</p> </td> <td> <p>12.499.494/0002-60</p> </td> </tr><tr><td> <p>I T L transportes Ltda Me</p> </td> <td> <p>10.860.282/0001-50</p> </td> </tr><tr><td> <p>it2b Tecnologia e Servicos Ltda</p> </td> <td> <p>04.392.420/0006-26</p> </td> </tr><tr><td> <p>Iniciativa Vertical Comercio Eletronico Ltd</p> </td> <td> <p>26.876.968/0001-70</p> </td> </tr><tr><td> <p>Joy Importação e Comercio Ltda Epp</p> </td> <td> <p>12.861.244/0001-48</p> </td> </tr><tr><td> <p>Navarro Distribuidora de Medicamentos S/A</p> </td> <td> <p>24.415.230/0001-80</p> </td> </tr><tr><td> <p>Oregon Farmaceutica Ltda</p> </td> <td> <p>06.027.816/0001-95</p> </td> </tr><tr><td> <p>Paclimed Distribuidora de Produtos Farmaceuticos Ltda</p> </td> <td> <p>04.007.895/0004-90</p> </td> </tr><tr><td> <p>Rheem do Brasil Com. e Distribuição de Ar Cond. e Aquec.</p> </td> <td> <p>10.755.792/0003-20</p> </td> </tr><tr><td> <p>Roland Brasil Importação, Exportação, Comercio</p> </td> <td> <p>67.070.268/0013-04</p> </td> </tr><tr><td> <p>R3 Tecnologia da Informação e Soluções em Mobilidade</p> </td> <td> <p>18.914.448/0001-86</p> </td> </tr><tr><td> <p>S3 Med Distribuidora de MEdicamentos Ltda</p> </td> <td> <p>09.660.958/0003-45</p> </td> </tr><tr><td> <p>Santa Fe Tranding Imp. e Exp. EIRELI</p> </td> <td> <p>39.790.845/0001-63</p> </td> </tr><tr><td> <p>Sarol Comércio de Cosméticos e Perfumaria Ltda</p> </td> <td> <p>22.087.904/0001-39</p> </td> </tr><tr><td> <p>Sitc Surcolor Int Tranding Imp Exportacao Ltda</p> </td> <td> <p>06.317.771/0002-74</p> </td> </tr><tr><td> <p>Snd Distribuição de Produtos de Informáticas S.A</p> </td> <td> <p>02.101.894/0018-80</p> </td> </tr><tr><td> <p>Snd Distribuição de Produtos de Informáticas S.A</p> </td> <td> <p>02.101.894/0021-85</p> </td> </tr><tr><td> <p>Snd Distribuicao de Produtos de Informáticas S.A</p> </td> <td> <p>02.101.984/0016-18</p> </td> </tr><tr><td> <p>Snd Distribuicao de Produtos de Informáticas S.A</p> </td> <td> <p>02.101.894/0019-60</p> </td> </tr><tr><td> <p>Sunny International Food Comercio de Alimentos Ltda</p> </td> <td> <p>07.104.700/0002-56</p> </td> </tr><tr><td> <p>Tantrix Comercio de Eletronicos Ltda</p> </td> <td> <p>12.037.195/0003-95</p> </td> </tr><tr><td> <p>Tc Instrumentos Musicais Eireli Epp</p> </td> <td> <p>12.929.942/0001-38</p> </td> </tr><tr><td> <p>Tc3 Instrumentos Musicais Eireli Me</p> </td> <td> <p>27.275.673/0001-00</p> </td> </tr><tr><td> <p>Tc4 Instrumentos Musicais Eireli Me</p> </td> <td> <p>27.821.741/0001-90</p> </td> </tr><tr><td> <p>Tech Shop.Com.Br Comercio e Servicos de Informatica Ltda</p> </td> <td> <p>08.351.293/0001.63</p> </td> </tr><tr><td> <p>Teclacenter Intrumentos Musicais Ltda Me</p> </td> <td> <p>10.901.592/0001-76</p> </td> </tr><tr><td> <p>Vexcom Comercio de Equipamentos Ltda EPP.</p> </td> <td> <p>10.977.068/0002-60</p> </td> </tr><tr><td> <p>Venâncio Produtos Farmacêuticos Ltda</p> </td> <td> <p>00.285.753/0013-24</p> </td> </tr><tr><td> <p>Vp Transportes e Logistica Ltda Epp</p> </td> <td> <p>27.772.348/0001-53</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="2">SerraPark</td></tr>
+<tr><td>Nome Cliente</td><td>CNPJ</td></tr>
+<tr><td>2S Inovações Tecnologicas S/A</td><td>08.390.006/0002-05</td></tr>
+<tr><td>Agis Equipamentos e Servicos de Informatica Ltda</td><td>68.993.641/0008-02</td></tr>
+<tr><td>Agis Equipamentos e Servicos de Informatica Ltda</td><td>68.993.641/0009-85</td></tr>
+<tr><td>Agora – Solucoes Em Telecomunicacoes Ltda.</td><td>71.923.304/0006-83</td></tr>
+<tr><td>Br Brand S/A</td><td>12.087.851/0001-00</td></tr>
+<tr><td>Charmant Distribuidora de Cosmeticos Eireli</td><td>28.067.509/0001-70</td></tr>
+<tr><td>Davos Comércio de Artigos Médicos, Veterinários</td><td>21.441.879/0001-87</td></tr>
+<tr><td>Distrivisa Comércio e Locação e Serviços</td><td>02.338.962/0003-42</td></tr>
+<tr><td>E Cosmetic Comercio de Cosmeticos Eireli</td><td>28.075.684/0001-00</td></tr>
+<tr><td>Elegancia Distribuidora de Cosmeticos Ltda</td><td>08.377.511/0007-24</td></tr>
+<tr><td>Elsons Produtos Alimenticios</td><td>28.135.184/0001-16</td></tr>
+<tr><td>Excellence Comercial Ltda</td><td>01.839.385/0002-29</td></tr>
+<tr><td>Global Hospitalar Importacao e comercio Ltda - Me</td><td>12.047.164/0003-15</td></tr>
+<tr><td>Golden Distribuidora Ltda</td><td>04.196.935/0008-12</td></tr>
+<tr><td>Golden Distribuidora Ltda</td><td>04.196.935/0012-07</td></tr>
+<tr><td>Hospinova Distribuidora de Produtod Hospitalares Ltda</td><td>12.499.494/0002-60</td></tr>
+<tr><td>I T L transportes Ltda Me</td><td>10.860.282/0001-50</td></tr>
+<tr><td>it2b Tecnologia e Servicos Ltda</td><td>04.392.420/0006-26</td></tr>
+<tr><td>Iniciativa Vertical Comercio Eletronico Ltd</td><td>26.876.968/0001-70</td></tr>
+<tr><td>Joy Importação e Comercio Ltda Epp</td><td>12.861.244/0001-48</td></tr>
+<tr><td>Navarro Distribuidora de Medicamentos S/A</td><td>24.415.230/0001-80</td></tr>
+<tr><td>Oregon Farmaceutica Ltda</td><td>06.027.816/0001-95</td></tr>
+<tr><td>Paclimed Distribuidora de Produtos Farmaceuticos Ltda</td><td>04.007.895/0004-90</td></tr>
+<tr><td>Rheem do Brasil Com. e Distribuição de Ar Cond. e Aquec.</td><td>10.755.792/0003-20</td></tr>
+<tr><td>Roland Brasil Importação, Exportação, Comercio</td><td>67.070.268/0013-04</td></tr>
+<tr><td>R3 Tecnologia da Informação e Soluções em Mobilidade</td><td>18.914.448/0001-86</td></tr>
+<tr><td>S3 Med Distribuidora de MEdicamentos Ltda</td><td>09.660.958/0003-45</td></tr>
+<tr><td>Santa Fe Tranding Imp. e Exp. EIRELI</td><td>39.790.845/0001-63</td></tr>
+<tr><td>Sarol Comércio de Cosméticos e Perfumaria Ltda</td><td>22.087.904/0001-39</td></tr>
+<tr><td>Sitc Surcolor Int Tranding Imp Exportacao Ltda</td><td>06.317.771/0002-74</td></tr>
+<tr><td>Snd Distribuição de Produtos de Informáticas S.A</td><td>02.101.894/0018-80</td></tr>
+<tr><td>Snd Distribuição de Produtos de Informáticas S.A</td><td>02.101.894/0021-85</td></tr>
+<tr><td>Snd Distribuicao de Produtos de Informáticas S.A</td><td>02.101.984/0016-18</td></tr>
+<tr><td>Snd Distribuicao de Produtos de Informáticas S.A</td><td>02.101.894/0019-60</td></tr>
+<tr><td>Sunny International Food Comercio de Alimentos Ltda</td><td>07.104.700/0002-56</td></tr>
+<tr><td>Tantrix Comercio de Eletronicos Ltda</td><td>12.037.195/0003-95</td></tr>
+<tr><td>Tc Instrumentos Musicais Eireli Epp</td><td>12.929.942/0001-38</td></tr>
+<tr><td>Tc3 Instrumentos Musicais Eireli Me</td><td>27.275.673/0001-00</td></tr>
+<tr><td>Tc4 Instrumentos Musicais Eireli Me</td><td>27.821.741/0001-90</td></tr>
+<tr><td>Tech Shop.Com.Br Comercio e Servicos de Informatica Ltda</td><td>08.351.293/0001.63</td></tr>
+<tr><td>Teclacenter Intrumentos Musicais Ltda Me</td><td>10.901.592/0001-76</td></tr>
+<tr><td>Vexcom Comercio de Equipamentos Ltda EPP.</td><td>10.977.068/0002-60</td></tr>
+<tr><td>Venâncio Produtos Farmacêuticos Ltda</td><td>00.285.753/0013-24</td></tr>
+<tr><td>Vp Transportes e Logistica Ltda Epp</td><td>27.772.348/0001-53</td></tr>
+</table>

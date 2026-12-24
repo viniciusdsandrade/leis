@@ -25,11 +25,15 @@ A Secretária da Diversidade Cultural da Secretaria Especial da Cultura do Minis
 
 REGIÃO CENTRO-OESTE - PESSOAS JURÍDICAS:
 
-<table><tr></tr><tr><td><p>Instituição</p></td><td><p>CNPJ</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Nota Fase de Classificação</p></td><td><p>Situação</p></td></tr><tr><td><p>Instituto Terceiro Setor - ITS</p></td><td><p>02.603.185/0001-54</p></td><td><p>Brasília</p></td><td><p>DF</p></td><td><p>Centro-Oeste</p></td><td><p>60</p></td><td><p>DILIGÊNCIA NÃO ATENDIDA</p></td></tr></table>
+| Instituição | CNPJ | Cidade | UF | Região | Nota Fase de Classificação | Situação |
+| --- | --- | --- | --- | --- | --- | --- |
+| Instituto Terceiro Setor - ITS | 02.603.185/0001-54 | Brasília | DF | Centro-Oeste | 60 | DILIGÊNCIA NÃO ATENDIDA |
 
 REGIÃO SUL - PESSOAS JURÍDICAS:
 
-<table><tr></tr><tr><td><p>Instituição</p></td><td><p>CNPJ</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Nota Fase de Classificação</p></td><td><p>Situação</p></td></tr><tr><td><p>CTG Pealo da Amizade</p></td><td><p>90.322.272/0001-09</p></td><td><p>Pajuçara</p></td><td><p>RS</p></td><td><p>Sul</p></td><td><p>83,5</p></td><td><p>DILIGÊNCIA NÃO ATENDIDA</p></td></tr></table>
+| Instituição | CNPJ | Cidade | UF | Região | Nota Fase de Classificação | Situação |
+| --- | --- | --- | --- | --- | --- | --- |
+| CTG Pealo da Amizade | 90.322.272/0001-09 | Pajuçara | RS | Sul | 83,5 | DILIGÊNCIA NÃO ATENDIDA |
 
 **Art. 2º** Convocar os candidatos suplentes em conformidade com a Portaria nº 12, de 30 de outubro de 2019, publicada no Diário Oficial da União de 31 de outubro de 2019, Seção 1, páginas 12-21, que dispõe sobre a Homologação do Resultado Final do Edital de Seleção Pública nº 1, de 21 de junho de 2019, Culturas Populares - Edição Teixeirinha, publicado no Diário Oficial da União de 24 de junho de 2019, Seção 3, página 5.
 
@@ -49,11 +53,15 @@ REGIÃO SUL - PESSOAS JURÍDICAS:
 
 XIII - REGIÃO NORDESTE - PESSOAS JURÍDICAS SUPLENTES:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Instituição</p></td><td><p>CNPJ</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Nota Fase de Classificação</p></td><td><p>Situação</p></td></tr><tr><td><p>26</p></td><td><p>Associação Comunitária Sócio Cultural de Major Sales/RN</p></td><td><p>07.815.380/0001-61</p></td><td><p>Major Sales</p></td><td><p>RN</p></td><td><p>Nordeste</p></td><td><p>91</p></td><td><p>PREMIADA</p></td></tr></table>
+| Nº | Instituição | CNPJ | Cidade | UF | Região | Nota Fase de Classificação | Situação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 26 | Associação Comunitária Sócio Cultural de Major Sales/RN | 07.815.380/0001-61 | Major Sales | RN | Nordeste | 91 | PREMIADA |
 
 XVIII - REGIÃO SUL - PESSOAS JURÍDICAS SUPLENTES:
 
-<table><tr></tr><tr><td><p>Nº</p></td><td><p>Instituição</p></td><td><p>CNPJ</p></td><td><p>Cidade</p></td><td><p>UF</p></td><td><p>Região</p></td><td><p>Nota Fase de Classificação</p></td><td><p>Situação</p></td></tr><tr><td><p>25</p></td><td><p>Sociedade Cultura e Beneficente União</p></td><td><p>91.340.661/0001-11</p></td><td><p>Santa Cruz do Sul</p></td><td><p>RS</p></td><td><p>Sul</p></td><td><p>68,5</p></td><td><p>PREMIADA</p></td></tr></table>
+| Nº | Instituição | CNPJ | Cidade | UF | Região | Nota Fase de Classificação | Situação |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 25 | Sociedade Cultura e Beneficente União | 91.340.661/0001-11 | Santa Cruz do Sul | RS | Sul | 68,5 | PREMIADA |
 
 **Art. 10º** Esta Portaria entra em vigor na data de sua publicação.
 

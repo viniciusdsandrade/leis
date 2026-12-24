@@ -21,11 +21,22 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de 34.300,00 (trinta e quatro mil e trezentos reais) para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>GRAT. DE NATAL-13º SALÁRIO</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1.01.02.002</p></td>      <td rowspan="1" colspan="1"><p>FGTS</p></td>      <td rowspan="1" colspan="1"><p>3.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.005</p></td>      <td rowspan="1" colspan="1"><p>SERV. TECNOL. DA INFORMAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>3.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.023</p></td>      <td rowspan="1" colspan="1"><p>SEGUROS DE BENS MÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>800,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.032</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE ENERGIA ELÉTRICA</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.037</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INTERNET</p></td>      <td rowspan="1" colspan="1"><p>2.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9.01.01.004</p></td>      <td rowspan="1" colspan="1"><p>DESP. MIÚDAS PRONTO PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>5.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL SUPLEMENTAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>34.300,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.1.01.01.004 | GRAT. DE NATAL-13º SALÁRIO | 5.000,00 |
+| --- | --- | --- |
+| 6.3.1.1.01.02.002 | FGTS | 3.000,00 |
+| 6.3.1.3.02.01.005 | SERV. TECNOL. DA INFORMAÇÃO | 3.500,00 |
+| 6.3.1.3.02.01.023 | SEGUROS DE BENS MÓVEIS | 800,00 |
+| 6.3.1.3.02.01.032 | SERVIÇOS DE ENERGIA ELÉTRICA | 15.000,00 |
+| 6.3.1.3.02.01.037 | SERVIÇOS DE INTERNET | 2.000,00 |
+| 6.3.1.9.01.01.004 | DESP. MIÚDAS PRONTO PAGAMENTO | 5.000,00 |
+|  | **TOTAL SUPLEMENTAÇÃO** | 34.300,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar é proveniente da anulação da seguinte dotação:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.004</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS DE INSTRUTORES</p></td>      <td rowspan="1" colspan="1"><p>9.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.040</p></td>      <td rowspan="1" colspan="1"><p>PUBLICAÇÕES TÉCNICAS</p></td>      <td rowspan="1" colspan="1"><p>25.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p><strong>TOTAL ANULAÇÃO</strong></p></td>      <td rowspan="1" colspan="1"><p>34.300,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.004 | SERVIÇOS DE INSTRUTORES | 9.300,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.040 | PUBLICAÇÕES TÉCNICAS | 25.000,00 |
+|  | **TOTAL ANULAÇÃO** | 34.300,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

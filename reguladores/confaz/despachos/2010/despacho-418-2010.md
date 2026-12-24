@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Instituto de Tecnologia do Paraná - TECPAR
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      SINTEG Sistemas de Informação Ltda     </p>    </td>    <td>     <p>      08.716.959/0001-30     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  TEC0162010, nome: SINTEG.ECF, versão: 1.0, código MD-5:  0459BC6933D16256E6BA0B5CA36D44C9     </p>    </td>   </tr><tr><td>     <p>      Plano Sistemas Ltda     </p>    </td>    <td>     <p>      06.305.740/0001-12     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  TEC0152010, nome: COMÉRCIO EXPRESS, versão: 6.10.02, código MD-5:  4BCA601A8592A1D7456B12C705C1AEE1     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| SINTEG Sistemas de Informação Ltda | 08.716.959/0001-30 | Laudo de Análise Funcional de PAF-ECF número TEC0162010, nome: SINTEG.ECF, versão: 1.0, código MD-5: 0459BC6933D16256E6BA0B5CA36D44C9 |
+| Plano Sistemas Ltda | 06.305.740/0001-12 | Laudo de Análise Funcional de PAF-ECF número TEC0152010, nome: COMÉRCIO EXPRESS, versão: 6.10.02, código MD-5: 4BCA601A8592A1D7456B12C705C1AEE1 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

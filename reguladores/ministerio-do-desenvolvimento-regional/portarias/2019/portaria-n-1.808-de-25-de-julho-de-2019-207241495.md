@@ -37,4 +37,6 @@ JOSE DE CASTRO BARRETO JUNIOR
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Prefeitura Municipal de Contagem-MG</p></td><td><p>1053.234.1311/2017</p></td><td><p>Melhoria do Transporte Público Coletivo com Implantação do Corredor da Avenida Maracanã</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$ 79.292.915,93</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Prefeitura Municipal de Contagem-MG | 1053.234.1311/2017 | Melhoria do Transporte Público Coletivo com Implantação do Corredor da Avenida Maracanã | Caixa Econômica Federal | R$ 79.292.915,93 |

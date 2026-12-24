@@ -39,7 +39,13 @@ NÍVEL A: 24.26
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Leforte Liberdade S A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 21.371.777/0001-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2077507</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Galvão Bueno, nº 257, Bairro: Liberdade, São Paulo/SP, CEP 01.506-000.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Leforte Liberdade S A
+
+II - CNPJ: 21.371.777/0001-32
+
+III - CNES: 2077507
+
+IV - endereço: Rua Galvão Bueno, nº 257, Bairro: Liberdade, São Paulo/SP, CEP 01.506-000.
 
 **Art. 2º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -47,7 +53,13 @@ NÍVEL A: 24.26
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Instituto de Medicina Integral Professor Fernando Figueira - IMIP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 10.988.301/0001-29</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0000434</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua dos Coelhos, nº 300, Bairro: Boa Vista, Recife/PE, CEP: 50.070-555.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Instituto de Medicina Integral Professor Fernando Figueira - IMIP
+
+II - CNPJ: 10.988.301/0001-29
+
+III - CNES: 0000434
+
+IV - endereço: Rua dos Coelhos, nº 300, Bairro: Boa Vista, Recife/PE, CEP: 50.070-555.
 
 **Art. 3º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -55,7 +67,13 @@ NÍVEL A: 24.26
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Empresa Brasileira de Serviços Hospitalares / Hospital das Clínicas da Universidade Federal de Minas Gerais - EBSERH / HCUFMG</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 15.126.437/0015-49</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0027049</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Empresa Brasileira de Serviços Hospitalares / Hospital das Clínicas da Universidade Federal de Minas Gerais - EBSERH / HCUFMG
+
+II - CNPJ: 15.126.437/0015-49
+
+III - CNES: 0027049
+
+IV - endereço: Avenida Alfredo Balena, nº 110, Bairro: Santa Efigênia, Belo Horizonte/MG, CEP: 30.130-100.
 
 **Art. 4º** Fica concedida classificação de acordo com a complexidade tecnológica ao estabelecimento de saúde a seguir identificado:
 
@@ -63,7 +81,13 @@ NÍVEL D: 24.29
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Evangélico de Belo Horizonte / Associação Evangélica Beneficente de Minas Gerais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 17.214.743/0001-67</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 0026808</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Rua Dr. Alipio Goulart, nº 25, Bairro: Serra, Belo Horizonte/MG, CEP 30.220-330.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Hospital Evangélico de Belo Horizonte / Associação Evangélica Beneficente de Minas Gerais
+
+II - CNPJ: 17.214.743/0001-67
+
+III - CNES: 0026808
+
+IV - endereço: Rua Dr. Alipio Goulart, nº 25, Bairro: Serra, Belo Horizonte/MG, CEP 30.220-330.
 
 **Art. 5º** As classificações concedidas aos estabelecimentos de saúde, por meio desta Portaria, terão validade pelo período de dois anos, de acordo com o estabelecido no § 3º do art. 229 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017.
 

@@ -35,7 +35,9 @@ FIGADO 24.09
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 17 PB 03</p></td></tr><tr><td><p>II - membro: Claudio Moura Lacerda de Melo, cirurgião do aparelho digestivo, CRM 11874.</p></td></tr></table>
+I - Nº do SNT 1 02 17 PB 03
+
+II - membro: Claudio Moura Lacerda de Melo, cirurgião do aparelho digestivo, CRM 11874.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada pela Portaria nº 1.351/SAS/MS, de 15 de agosto de 2017, publicada no Diário Oficial da União nº 160, de 21 de agosto de 2017, Seção 1, páginas 36, 37 e 38 o membro a seguir:
 
@@ -43,7 +45,9 @@ TECIDO MUSCULO ESQUELÉTICO: 24.22
 
 MINAS GERAIS
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 12 10 MG 02</p></td></tr><tr><td><p>II - membro: Gustavo Gontijo Domingos, ortopedista e traumatologista, CRM 39899.</p></td></tr></table>
+I - Nº do SNT 1 12 10 MG 02
+
+II - membro: Gustavo Gontijo Domingos, ortopedista e traumatologista, CRM 39899.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

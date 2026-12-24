@@ -21,7 +21,9 @@ Concede redução temporária das alíquotas do Imposto de Importação ao ampar
 
 Anexo Único
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>NCM</strong></p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TEC (%)</p></td>      <td rowspan="1" colspan="1"><p>NOVA ALÍQUOTA (%)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7506.20.00</p></td>      <td rowspan="1" colspan="1"><p>- De ligas de níquel</p></td>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>10,8</p></td>     </tr>    </tbody>   </table>
+| **NCM** | DESCRIÇÃO | TEC (%) | NOVA ALÍQUOTA (%) |
+| --- | --- | --- | --- |
+| 7506.20.00 | - De ligas de níquel | 12 | 10,8 |
 
 MARCELO PACHECO DOS GUARANYS
 

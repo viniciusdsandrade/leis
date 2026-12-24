@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39552/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39552/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39552"
-sha256_texto: "0a5ac90320807167d6700da2cd85f4c4f2414f1783c66fb2d79fba327f888b06"
+sha256_texto: "860691e95d7cd42dc47d5a0e3a6a9d23aeaa79d6a7ba60bab4867273b3f23af0"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JFA nº 1, de 19 de fevereiro de 2013
@@ -27,7 +27,9 @@ O CHEFE DA SEÇÃO DE FISCALIZAÇÃO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL E
 
 **Art. 2º** O estabelecimento supra citado está autorizado a produzir, engarrafar e comercializar o produto abaixo discriminado:
 
-<table>   <tr>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DE RECIPIENTES </p>    </td>   </tr>   <tr>    <td>    <p>SÉCULO XVIII </p>    </td>    <td>    <p>50, 375, 600 e 700 ml </p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | CAPACIDADE DE RECIPIENTES |
+| --- | --- |
+| SÉCULO XVIII | 50, 375, 600 e 700 ml |
 
 **Art. 3º** A presente autorização poderá ser cancelada a qualquer tempo em caso de inobservância, pela beneficiária, de qualquer dos requisitos que condicionaram a concessão do Registro Especial. Este Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União.
 

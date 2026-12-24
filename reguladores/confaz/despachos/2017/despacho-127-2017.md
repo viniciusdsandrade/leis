@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Presence Tecnologia e Aplicativos Ltda</p> </td> <td> <p> </p> <p>64.048.192/0001-99</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL0952017,nome: Presence Store, versão: 9.1.0.0, código MD-5:</p> <p>52BD8A5A16041106FC39B3790F357F6D *PRESENCESTORE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Presence Tecnologia e Aplicativos Ltda | 64.048.192/0001-99 | Laudo de Análise Funcional de PAF-ECF número:POL0952017,nome: Presence Store, versão: 9.1.0.0, código MD-5:<br>52BD8A5A16041106FC39B3790F357F6D \*PRESENCESTORE |
 
 2.UNIVERSIDADE CATÓLICA DOM BOSCO - UDB
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>KANZEN INFORMÁTICA LTDA</p> <p> </p> </td> <td> <p> </p> <p>01.640.989/0001-60</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:UDB0052017,nome: iKaizen, versão: 1.2.05, código MD-5:</p> <p>2F460FE9261FCE99A689E00C677766BD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| KANZEN INFORMÁTICA LTDA | 01.640.989/0001-60 | Laudo de Análise Funcional de PAF-ECF número:UDB0052017,nome: iKaizen, versão: 1.2.05, código MD-5:<br>2F460FE9261FCE99A689E00C677766BD |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

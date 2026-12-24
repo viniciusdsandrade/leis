@@ -37,7 +37,13 @@ CÓRNEA/ESCLERA: 24.07
 
 GOIÁS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 15 GO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Diogo Mafia Vieira, oftalmologista, CRM 13537 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Julio Cesar Daher Arantes, oftalmologista, CRM 12328 - GO;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>X - membro: Guilherme Miranda dos Reis, oftalmologista, CRM 13038 - GO.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 15 GO 01
+
+VIII - membro: Diogo Mafia Vieira, oftalmologista, CRM 13537 - GO;
+
+IX - membro: Julio Cesar Daher Arantes, oftalmologista, CRM 12328 - GO;
+
+X - membro: Guilherme Miranda dos Reis, oftalmologista, CRM 13038 - GO.
 
 **Art. 2º** Ficam incluídos na equipe de transplante habilitada no art. 8º da Portaria nº 1.732/SAS/MS, de 9 de novembro de 2017, publicada no Diário Oficial da União nº 224, de 23 de novembro de 2017, Seção 1, página 64, os membros a seguir:
 
@@ -45,7 +51,11 @@ CÓRNEA/ESCLERA: 24.07
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 99 RS 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VIII - membro: Mariana Thomé Cavalheiro, oftalmologista, CRM 39391 - RS;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IX - membro: Christine Cioba, oftalmologista, CRM 39300 - RS.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 99 RS 05
+
+VIII - membro: Mariana Thomé Cavalheiro, oftalmologista, CRM 39391 - RS;
+
+IX - membro: Christine Cioba, oftalmologista, CRM 39300 - RS.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,9 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td> <p>11</p> </td> <td> <p>Amazonas</p> </td> <td> <p>01/08/2017</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Rio de Janeiro</p> </td> <td> <p>01/10/2017</p> </td> </tr></tbody></table>
+| 11 | Amazonas | 01/08/2017 |
+| --- | --- | --- |
+| 12 | Rio de Janeiro | 01/10/2017 |
 
 ”
 

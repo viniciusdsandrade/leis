@@ -35,7 +35,9 @@ RIM: 24.08
 
 PARAÍBA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 00 PB 02</p></td></tr><tr><td><p>II - membro: Alexandre da Silva Andrade, urologista, CRM 5475.</p></td></tr></table>
+I - Nº do SNT 1 01 00 PB 02
+
+II - membro: Alexandre da Silva Andrade, urologista, CRM 5475.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

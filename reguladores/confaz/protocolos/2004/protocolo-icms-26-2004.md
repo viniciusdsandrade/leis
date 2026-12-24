@@ -94,7 +94,14 @@ Redação original, efeitos até 30.06.13.
 
 **§ 1º** Na hipótese de não haver preço máximo ou sugerido de venda a varejo fixado nos termos do caput desta cláusula, a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, acrescido dos valores correspondentes a frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, adicionado da parcela resultante da aplicação, sobre o referido montante, de um dos percentuais indicados na tabela a seguir apresentada:
 
-<table><tbody><tr><td rowspan="3"> <p>ALÍQUOTAS DOS ESTADOS DE ORIGEM</p> </td> <td colspan="3"> <p>PERCENTUAL DE AGREGAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>ALÍQUOTA INTERNA NA UF DE DESTINO</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>19%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>63,59%</p> </td> <td> <p>65,60%</p> </td> <td> <p>67,63%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>54,80%</p> </td> <td> <p>56,68%</p> </td> <td> <p>58,62%</p> </td> </tr><tr><td> <p>Alíquota interna</p> </td> <td> <p>46%</p> </td> <td> <p>46%</p> </td> <td> <p>46%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">ALÍQUOTAS DOS ESTADOS DE ORIGEM</td><td colspan="3">PERCENTUAL DE AGREGAÇÃO</td></tr>
+<tr><td colspan="3">ALÍQUOTA INTERNA NA UF DE DESTINO</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>63,59%</td><td>65,60%</td><td>67,63%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>54,80%</td><td>56,68%</td><td>58,62%</td></tr>
+<tr><td>Alíquota interna</td><td>46%</td><td>46%</td><td>46%</td></tr>
+</table>
 
 Nova redação dada ao § 2º da cláusula segunda pelo Prot. ICMS 56/13, produzindo efeitos a partir de 01.07.13.
 

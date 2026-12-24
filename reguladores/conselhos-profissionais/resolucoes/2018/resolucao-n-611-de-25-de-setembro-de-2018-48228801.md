@@ -23,7 +23,15 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 **Art. 1°.** Fixar, para o exercício de 2019, os seguintes valores de anuidades das pessoas jurídicas: I - para as microempresas e empresas de pequeno porte; empresários; restaurantes comerciais; restaurantes comerciais de hotéis; empresas que forneçam cestas básicas, desde que não seja esta sua atividade principal; empresas que fabriquem, industrializem, manipulem, importem, distribuam ou comercializem alimentos destinados a consumo humano para fins especiais, desde que essas atividades não sejam preponderantes sobre as demais do seu objeto social; entidades filantrópicas que desenvolvam atividade econômica; e demais pessoas jurídicas enquadradas no regime tributário do SIMPLES: R$ 565,02; II - para as demais pessoas jurídicas não incluídas no inciso I, os valores abaixo conforme a faixa de capital social:
 
-<table><tr></tr><tr><td><p>FAIXAS DO CAPITAL SOCIAL (EM REAIS)</p></td><td><p>VALOR DA ANUIDADE (EM REAIS)</p></td></tr><tr><td><p>Até R$ 50.000,00</p></td><td><p>R$ 763,54</p></td></tr><tr><td><p>De R$ 50.000,01 até R$ 200.000,00</p></td><td><p>R$ 1.527,08</p></td></tr><tr><td><p>De R$ 200.000,01 até R$ 500.000,00</p></td><td><p>R$ 2.290,61</p></td></tr><tr><td><p>De R$ 500.000,01 até R$ 1.000.000.00</p></td><td><p>R$ 3.054,17</p></td></tr><tr><td><p>De R$ 1.000.000,01 até R$ 2.000.000,00</p></td><td><p>R$ 3.817,69</p></td></tr><tr><td><p>De R$ 2.000.000,01 até R$ 10.000.000,00</p></td><td><p>R$ 4.581,24</p></td></tr><tr><td><p>Acima de R$ 10.000.000,00</p></td><td><p>R$ 6.108,32</p></td></tr></table>
+| FAIXAS DO CAPITAL SOCIAL (EM REAIS) | VALOR DA ANUIDADE (EM REAIS) |
+| --- | --- |
+| Até R$ 50.000,00 | R$ 763,54 |
+| De R$ 50.000,01 até R$ 200.000,00 | R$ 1.527,08 |
+| De R$ 200.000,01 até R$ 500.000,00 | R$ 2.290,61 |
+| De R$ 500.000,01 até R$ 1.000.000.00 | R$ 3.054,17 |
+| De R$ 1.000.000,01 até R$ 2.000.000,00 | R$ 3.817,69 |
+| De R$ 2.000.000,01 até R$ 10.000.000,00 | R$ 4.581,24 |
+| Acima de R$ 10.000.000,00 | R$ 6.108,32 |
 
 **§ 1º.** As empresas individuais ou como tal equiparadas, enquadradas em quaisquer das situações previstas no inciso I deste artigo e que tenham por proprietário um nutricionista, pagarão, quando requerido, a anuidade calculada pela metade do valor previsto nesse mesmo inciso I. § 2°. Os Conselhos Regionais de Nutricionistas poderão exigir a apresentação de balanço patrimonial do último exercício já exigível, fixando a anuidade com base no capital social neste indicado, quando o valor do capital social expresso nos atos constitutivos da pessoa jurídica não traduzir expressão monetária atualizada.
 

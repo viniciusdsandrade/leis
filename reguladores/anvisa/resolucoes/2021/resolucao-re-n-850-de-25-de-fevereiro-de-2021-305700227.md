@@ -21,7 +21,9 @@ O Gerente de Laboratórios de Saúde Pública, Substituto, no uso das atribuiç�
 
 **Art. 1º** Indeferir a solicitação de credenciamento, conforme o disposto na Resolução de Diretoria Colegiada - RDC nº 390, de 26 de maio de 2020, do laboratório abaixo relacionado:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Laboratório </p><p></p></td>      <td rowspan="1" colspan="1"><p>Expediente</p><p></p></td>      <td rowspan="1" colspan="1"><p>Endereço </p><p></p></td>      <td rowspan="1" colspan="1"><p>Cidade/UF </p><p></p></td>      <td rowspan="1" colspan="1"><p>CNPJ </p><p></p></td>      <td rowspan="1" colspan="1"><p>Motivação </p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Top Lab Ambiental Ltda.</p><p></p></td>      <td rowspan="1" colspan="1"><p>0480272/21-2</p><p></p></td>      <td rowspan="1" colspan="1"><p>Rua Caetano Ribeiro, 250 - Casa Caiada</p><p></p></td>      <td rowspan="1" colspan="1"><p>Olinda/PE</p><p></p></td>      <td rowspan="1" colspan="1"><p>28.559.206/0001-75</p><p></p></td>      <td rowspan="1" colspan="1"><p>Descumprimento do art. 15, § 2º, da Resolução de Diretoria Colegiada - RDC nº 390/2020.</p><p></p></td>     </tr>    </tbody>   </table>
+| Nome do Laboratório | Expediente | Endereço | Cidade/UF | CNPJ | Motivação |
+| --- | --- | --- | --- | --- | --- |
+| Top Lab Ambiental Ltda. | 0480272/21-2 | Rua Caetano Ribeiro, 250 - Casa Caiada | Olinda/PE | 28.559.206/0001-75 | Descumprimento do art. 15, § 2º, da Resolução de Diretoria Colegiada - RDC nº 390/2020. |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

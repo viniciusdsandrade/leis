@@ -31,6 +31,45 @@ CÉLIA REGINA SOUZA DELGADO
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Calendário Geral de Correições Ordinárias Biénio 2022 e 2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MÊS</p></td>      <td rowspan="1" colspan="1"><p>Unidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Março</p></td>      <td rowspan="1" colspan="1"><p>PR-GO e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-MS e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR1ª REGIÃO*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Abril</p></td>      <td rowspan="1" colspan="1"><p>PR-PB e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-ES e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-MA e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-PI ePRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maio</p></td>      <td rowspan="1" colspan="1"><p>PR-PE e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-SC e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-SP e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR3ª REGIÃO*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR5ª REGIÃO*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Junho</p></td>      <td rowspan="1" colspan="1"><p>PR-AP e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-PA e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-RJ e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR 2ª REGIÃO*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Agosto</p></td>      <td rowspan="1" colspan="1"><p>PR-AL e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-MT e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-PR e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-SE e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PRR 4ª REGIÃO*</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Setembro</p></td>      <td rowspan="1" colspan="1"><p>PR-CE e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-MG e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-RO e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Outubro</p></td>      <td rowspan="1" colspan="1"><p>PR-AC e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-RR e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-RS e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-AM e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Novembro</p></td>      <td rowspan="1" colspan="1"><p>PR-TO e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-BA e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-RN e PRMs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PR-DF</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Dezembro</p></td>      <td rowspan="1" colspan="1"><p>PGR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CCRs</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>PFDC</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Calendário Geral de Correições Ordinárias Biénio 2022 e 2023</td></tr>
+<tr><td>MÊS</td><td>Unidades</td></tr>
+<tr><td>Março</td><td>PR-GO e PRMs</td></tr>
+<tr><td></td><td>PR-MS e PRMs</td></tr>
+<tr><td></td><td>PRR1ª REGIÃO*</td></tr>
+<tr><td>Abril</td><td>PR-PB e PRMs</td></tr>
+<tr><td></td><td>PR-ES e PRMs</td></tr>
+<tr><td></td><td>PR-MA e PRMs</td></tr>
+<tr><td></td><td>PR-PI ePRMs</td></tr>
+<tr><td>Maio</td><td>PR-PE e PRMs</td></tr>
+<tr><td></td><td>PR-SC e PRMs</td></tr>
+<tr><td></td><td>PR-SP e PRMs</td></tr>
+<tr><td></td><td>PRR3ª REGIÃO*</td></tr>
+<tr><td></td><td>PRR5ª REGIÃO*</td></tr>
+<tr><td>Junho</td><td>PR-AP e PRMs</td></tr>
+<tr><td></td><td>PR-PA e PRMs</td></tr>
+<tr><td></td><td>PR-RJ e PRMs</td></tr>
+<tr><td></td><td>PRR 2ª REGIÃO*</td></tr>
+<tr><td>Agosto</td><td>PR-AL e PRMs</td></tr>
+<tr><td></td><td>PR-MT e PRMs</td></tr>
+<tr><td></td><td>PR-PR e PRMs</td></tr>
+<tr><td></td><td>PR-SE e PRMs</td></tr>
+<tr><td></td><td>PRR 4ª REGIÃO*</td></tr>
+<tr><td>Setembro</td><td>PR-CE e PRMs</td></tr>
+<tr><td></td><td>PR-MG e PRMs</td></tr>
+<tr><td></td><td>PR-RO e PRMs</td></tr>
+<tr><td>Outubro</td><td>PR-AC e PRMs</td></tr>
+<tr><td></td><td>PR-RR e PRMs</td></tr>
+<tr><td></td><td>PR-RS e PRMs</td></tr>
+<tr><td></td><td>PR-AM e PRMs</td></tr>
+<tr><td>Novembro</td><td>PR-TO e PRMs</td></tr>
+<tr><td></td><td>PR-BA e PRMs</td></tr>
+<tr><td></td><td>PR-RN e PRMs</td></tr>
+<tr><td></td><td>PR-DF</td></tr>
+<tr><td>Dezembro</td><td>PGR</td></tr>
+<tr><td></td><td>CCRs</td></tr>
+<tr><td></td><td>PFDC</td></tr>
+</table>
 
 \* As Procuradorias Regionais da República (PRRs) são correicionadas a cada 2 (dois) anos. Por essa razão, a avaliação correicional ocorrerá somente no ano de 2023 (art. 12, §1° da Resolução CSMPF n° 100/2009).

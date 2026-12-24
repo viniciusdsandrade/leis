@@ -43,9 +43,19 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 21 20 SP 06</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro / Hospital Alemão Oswaldo Cruz</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 60.726.502/0007-11</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2078597</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: R Vergueiro, nº 17, Bairro: Liberdade, São Paulo/SP. CEP: 01504-000.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 21 20 SP 06
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 20 SP 16</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Philip Bachour, hematologista e hemoterapeuta, CRM 123248-SP.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Unidade Referenciada Oswaldo Cruz Vergueiro / Hospital Alemão Oswaldo Cruz
+
+II - CNPJ: 60.726.502/0007-11
+
+III - CNES: 2078597
+
+IV - endereço: R Vergueiro, nº 17, Bairro: Liberdade, São Paulo/SP. CEP: 01504-000.
+
+Nº do SNT: 1 21 20 SP 16
+
+I - responsável técnico: Philip Bachour, hematologista e hemoterapeuta, CRM 123248-SP.
 
 **Art. 2º** Fica excluído o estabelecimento de saúde autorizado pelo art. 1º e sua respectiva equipe de transplante de córnea e esclera, habilitada pelo art. 5º, ambas da Portaria SAES/MS nº 518, de 22 de junho de 2020, publicada no Diário Oficial da União nº 125, de 2 de junho de 2020, seção 1, página 47:
 
@@ -55,9 +65,19 @@ CÓRNEA/ESCLERA: 24.07
 
 TOCANTINS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 17 TO 02</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Vision Laser Centro de Correção Visual LTDA ME</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 13.351.412/0001-18</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 7024010</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: 504 Sul, Avenida LO 11, Lote 12, Bairro: Plano Diretor Sul, Palmas/TO, CEP: 77.021-670.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 17 TO 02
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 17 TO 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - responsável técnico: Tiago Almeida Gonçalves Vida Bessa, oftalmologista, CRM 2110.</p></td>     </tr>    </tbody>   </table>
+I - denominação: Vision Laser Centro de Correção Visual LTDA ME
+
+II - CNPJ: 13.351.412/0001-18
+
+III - CNES: 7024010
+
+IV - endereço: 504 Sul, Avenida LO 11, Lote 12, Bairro: Plano Diretor Sul, Palmas/TO, CEP: 77.021-670.
+
+Nº do SNT: 1 11 17 TO 01
+
+I - responsável técnico: Tiago Almeida Gonçalves Vida Bessa, oftalmologista, CRM 2110.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

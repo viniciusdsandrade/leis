@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/42608/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/42608/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "42608"
-sha256_texto: "e98737ac7e96aaea8223b48852645ab61f6c3defefce5b50db46fe71e1b8d884"
+sha256_texto: "a4c82cc1aa68e42a30fe1f8368f9d7b6fd7779512129775aca5023c688437471"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/LAG nº 5, de 3 de junho de 2013
@@ -39,4 +39,13 @@ ANEXO ÚNICO
 
 Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE    (mililitros)</p>    </td>    <td>    <p>CÓDIGO</p>    </td>    <td>    <p>ENQUADRAMENTO</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>TIPI</p>    </td>    <td>    <p>(letra)</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20 </p>    </td>    <td>    <p>FELITCHE MOSCATEL </p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.90</p>    </td>    <td>    <p>K</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20 </p>    </td>    <td>    <p>NÚBIO VIVARO (VINHO LICOROSO DE UVA VINIFERA)</p>    </td>    <td>    <p>De 376ml    até 670ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20 </p>    </td>    <td>    <p>BARDOCCO </p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.10</p>    </td>    <td>    <p>H</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20 </p>    </td>    <td>    <p>NOBRESE DEMI SEC (VINHO FINO) </p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>J</p>    </td>   </tr>   <tr>    <td>    <p>01.587.541/0001-20 </p>    </td>    <td>    <p>BARDOCCO </p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2206.00.90</p>    </td>    <td>    <p>I</p>    </td>   </tr>   <tr>    <td>    <p>10.327.131/0001-31 </p>    </td>    <td>    <p>ABREU GARCIA FESTIVIDAD </p>    </td>    <td>    <p>De 671ml    até 1000ml</p>    </td>    <td>    <p>2204.10.10</p>    </td>    <td>    <p>Q</p>    </td>   </tr>   <tr>    <td>    <p>11.314.212/0001-60 </p>    </td>    <td>    <p>VILLAGGIO BASSETTI - FINO) MONTEPIOLI (VINHO </p>    </td>    <td>    <p>De 181ml    até 375ml</p>    </td>    <td>    <p>2204.21.00</p>    </td>    <td>    <p>F</p>    </td>   </tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO | ENQUADRAMENTO |
+| --- | --- | --- | --- | --- |
+|  |  |  | TIPI | (letra) |
+| 01.587.541/0001-20 | FELITCHE MOSCATEL | De 671ml até 1000ml | 2204.10.90 | K |
+| 01.587.541/0001-20 | NÚBIO VIVARO (VINHO LICOROSO DE UVA VINIFERA) | De 376ml até 670ml | 2204.21.00 | J |
+| 01.587.541/0001-20 | BARDOCCO | De 671ml até 1000ml | 2206.00.10 | H |
+| 01.587.541/0001-20 | NOBRESE DEMI SEC (VINHO FINO) | De 671ml até 1000ml | 2204.21.00 | J |
+| 01.587.541/0001-20 | BARDOCCO | De 671ml até 1000ml | 2206.00.90 | I |
+| 10.327.131/0001-31 | ABREU GARCIA FESTIVIDAD | De 671ml até 1000ml | 2204.10.10 | Q |
+| 11.314.212/0001-60 | VILLAGGIO BASSETTI - FINO) MONTEPIOLI (VINHO | De 181ml até 375ml | 2204.21.00 | F |

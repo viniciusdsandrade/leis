@@ -35,7 +35,9 @@ CÓRNEA/ESCLERA: 24.07
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 11 02 SP 191</p></td></tr><tr><td><p>II - membro: Cecília Tobias de Aguiar Moeller Achcar, oftalmologista, CRM 100535.</p></td></tr></table>
+I - Nº do SNT 1 11 02 SP 191
+
+II - membro: Cecília Tobias de Aguiar Moeller Achcar, oftalmologista, CRM 100535.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -29,9 +29,22 @@ Portaria n° 259, de 04 de setembro de 2019, publicada no DOU de 05 de setembro 
 
 Tornar público o resultado da seleção dos artistas para o Projeto Rede Nacional da Música:
 
-<table> 	<tbody> 		<tr> 			<td colspan="6"> 			<p>ESPETÁCULOS - Lista de artistas selecionados</p> 			</td> 		</tr> 		<tr> 			<td colspan="6"> 			<p>Opções / A</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>Titulares</p> 			</td> 			<td> 			<p>Michel Andreas Haeringer</p> 			</td> 			<td> 			<p>Elina Sarkisian</p> 			</td> 			<td> 			<p>Emanuelle de Vito</p> 			</td> 			<td> 			<p>Angela Diel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Fernanda Calixto</p> 			</td> 			<td> 			<p>Paolla Soneguetti</p> 			</td> 			<td> 			<p>Camerata Jovem do Rio de Janeiro</p> 			</td> 			<td> 			<p>Lilian Barreto e Emanuelle Baldini</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p> </p>  			<p>Suplentes</p>  			<p> </p> 			</td> 			<td> 			<p>João Filho</p>  			<p>Tavares</p> 			</td> 			<td> 			<p>Johann Sebastian Rio</p> 			</td> 			<td> 			<p>Sexteto Brahms</p> 			</td> 			<td> 			<p>Aleyson Scopel</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Duo Gis<br> 			Branco</p> 			</td> 			<td> 			<p>Ensemble<br> 			Cepromusic</p> 			</td> 			<td> 			<p>Fernando Portari</p> 			</td> 			<td> 			<p>Grupo Agua de Moringa</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="6">ESPETÁCULOS - Lista de artistas selecionados</td></tr>
+<tr><td colspan="6">Opções / A</td></tr>
+<tr><td rowspan="2">Titulares</td><td>Michel Andreas Haeringer</td><td>Elina Sarkisian</td><td>Emanuelle de Vito</td><td>Angela Diel</td></tr>
+<tr><td>Fernanda Calixto</td><td>Paolla Soneguetti</td><td>Camerata Jovem do Rio de Janeiro</td><td>Lilian Barreto e Emanuelle Baldini</td></tr>
+<tr><td rowspan="2">Suplentes</td><td>João Filho<br>Tavares</td><td>Johann Sebastian Rio</td><td>Sexteto Brahms</td><td>Aleyson Scopel</td></tr>
+<tr><td>Duo Gis<br>Branco</td><td>Ensemble<br>Cepromusic</td><td>Fernando Portari</td><td>Grupo Agua de Moringa</td></tr>
+</table>
 
-<table> 	<tbody> 		<tr> 			<td colspan="5"> 			<p>Opções / B</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p> </p>  			<p>Titulares</p>  			<p> </p> 			</td> 			<td> 			<p>André Mehmari</p> 			</td> 			<td> 			<p>Quinteto Villa Lobos</p> 			</td> 			<td> 			<p>Quarteto Radamés Gnatalli</p> 			</td> 			<td> 			<p>Orquestra de solistas do Rio de Janeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Linda Bustani</p> 			</td> 			<td> 			<p>Top Five da Orquestra de Jovens do Rio de Janeiro</p> 			</td> 			<td> 			<p>Coro São</p>  			<p>Vicente a Capella</p> 			</td> 			<td> 			<p>David Chew e Orquestra de Violoncelos</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p> </p>  			<p>Suplentes</p>  			<p> </p> 			</td> 			<td> 			<p>Fabio Zanon</p> 			</td> 			<td> 			<p>Mariana Baltar</p> 			</td> 			<td> 			<p>Sonia Goulart</p> 			</td> 			<td> 			<p>Galo Preto - Instrumental</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Gabriela Geluda</p> 			</td> 			<td> 			<p>Orquestra de Mulheres do Rio de Janeiro</p> 			</td> 			<td> 			<p>Claudio Jorge</p> 			</td> 			<td> 			<p>Didu Nogueira</p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr><td colspan="5">Opções / B</td></tr>
+<tr><td rowspan="2">Titulares</td><td>André Mehmari</td><td>Quinteto Villa Lobos</td><td>Quarteto Radamés Gnatalli</td><td>Orquestra de solistas do Rio de Janeiro</td></tr>
+<tr><td>Linda Bustani</td><td>Top Five da Orquestra de Jovens do Rio de Janeiro</td><td>Coro São<br>Vicente a Capella</td><td>David Chew e Orquestra de Violoncelos</td></tr>
+<tr><td rowspan="2">Suplentes</td><td>Fabio Zanon</td><td>Mariana Baltar</td><td>Sonia Goulart</td><td>Galo Preto - Instrumental</td></tr>
+<tr><td>Gabriela Geluda</td><td>Orquestra de Mulheres do Rio de Janeiro</td><td>Claudio Jorge</td><td>Didu Nogueira</td></tr>
+</table>
 
 Esta Portaria entra em vigor na data de sua publicação.
 

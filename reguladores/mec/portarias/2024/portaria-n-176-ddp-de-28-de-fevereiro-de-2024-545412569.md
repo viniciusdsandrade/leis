@@ -29,6 +29,11 @@ Nº de Vagas: 01 (uma).
 
 Lista geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Candidato</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luziana Quadros da Rosa</p></td>      <td rowspan="1" colspan="1"><p>9,1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Rangel Machado Simon</p></td>      <td rowspan="1" colspan="1"><p>8,9</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Cláudia Destro dos Santos</p></td>      <td rowspan="1" colspan="1"><p>7,7</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Aline Rodrigues</p></td>      <td rowspan="1" colspan="1"><p>7,6</p></td>     </tr>    </tbody>   </table>
+| Classificação | Candidato | Média final |
+| --- | --- | --- |
+| 1º | Luziana Quadros da Rosa | 9,1 |
+| 2º | Rangel Machado Simon | 8,9 |
+| 3º | Cláudia Destro dos Santos | 7,7 |
+| 4º | Aline Rodrigues | 7,6 |
 
 CARLA CERDOTE DA SILVA

@@ -31,11 +31,24 @@ CONSIDERANDO o parecer favorável da Câmara de Controle Interno do CRCSE de nº
 
 SUPLEMENTA:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>DESPESAS CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>INVESTIMENTOS</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.03.01.006</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos de Processamentos de Dados</p></td>      <td rowspan="1" colspan="1"><p>77.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1.05.01.002</p></td>      <td rowspan="1" colspan="1"><p>Softwares</p></td>      <td rowspan="1" colspan="1"><p>8.400,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>86.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.3.2</td><td>DESPESAS CAPITAL</td><td></td></tr>
+<tr><td>6.3.2.1</td><td>INVESTIMENTOS</td><td></td></tr>
+<tr><td>6.3.2.1.03.01.006</td><td>Equipamentos de Processamentos de Dados</td><td>77.600,00</td></tr>
+<tr><td>6.3.2.1.05.01.002</td><td>Softwares</td><td>8.400,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td>86.000,00</td></tr>
+</table>
 
 **Art. 2°** - Os recursos utilizados para a cobertura do Crédito Adicional Suplementar serão oriundos do Excesso de Arrecadação com o repasse do auxílio financeiro pelo CFC nos termos da Deliberação CAGGE/CFC de nº 044/2024, conforme especificado abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2</p></td>      <td rowspan="1" colspan="1"><p>RECEITA CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.5</p></td>      <td rowspan="1" colspan="1"><p>TRANSFERÊNCIAS DE CAPITAL</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.5.01.01.001</p></td>      <td rowspan="1" colspan="1"><p>Auxílio</p></td>      <td rowspan="1" colspan="1"><p>86.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>86.000,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>6.2.2</td><td>RECEITA CAPITAL</td><td></td></tr>
+<tr><td>6.2.2.5</td><td>TRANSFERÊNCIAS DE CAPITAL</td><td></td></tr>
+<tr><td>6.2.2.5.01.01.001</td><td>Auxílio</td><td>86.000,00</td></tr>
+<tr><td colspan="2">TOTAL</td><td>86.000,00</td></tr>
+</table>
 
 **Art. 3°** - Esta Resolução terá vigência a partir desta data.
 

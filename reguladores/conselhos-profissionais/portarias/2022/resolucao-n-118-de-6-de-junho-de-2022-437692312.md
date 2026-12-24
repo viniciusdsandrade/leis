@@ -37,4 +37,13 @@ Francisco Clineu Queiroz França
 
 CREF5/CE - 2ª Reformulação Orçamentária
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita</p></td>      <td rowspan="1" colspan="1"><p>Situação anterior (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação atual (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas correntes</p></td>      <td rowspan="1" colspan="1"><p>2.926.627,50</p></td>      <td rowspan="1" colspan="1"><p>2.926.627,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receitas de capital</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Previsão Adicional</p></td>      <td rowspan="1" colspan="1"><p>0,00</p></td>      <td rowspan="1" colspan="1"><p>440.372,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total de receitas</p></td>      <td rowspan="1" colspan="1"><p>2.926.627,50</p></td>      <td rowspan="1" colspan="1"><p>3.367.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas</p></td>      <td rowspan="1" colspan="1"><p>Situação anterior (R$)</p></td>      <td rowspan="1" colspan="1"><p>Situação atual (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas correntes</p></td>      <td rowspan="1" colspan="1"><p>2.911.627,50</p></td>      <td rowspan="1" colspan="1"><p>3.354.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Despesas de capital</p></td>      <td rowspan="1" colspan="1"><p>15.000,00</p></td>      <td rowspan="1" colspan="1"><p>13.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total das despesas</p></td>      <td rowspan="1" colspan="1"><p>2.926.627,50</p></td>      <td rowspan="1" colspan="1"><p>3.367.000,00</p></td>     </tr>    </tbody>   </table>
+| Receita | Situação anterior (R$) | Situação atual (R$) |
+| --- | --- | --- |
+| Receitas correntes | 2.926.627,50 | 2.926.627,50 |
+| Receitas de capital | 0,00 | 0,00 |
+| Previsão Adicional | 0,00 | 440.372,50 |
+| Total de receitas | 2.926.627,50 | 3.367.000,00 |
+| Despesas | Situação anterior (R$) | Situação atual (R$) |
+| Despesas correntes | 2.911.627,50 | 3.354.000,00 |
+| Despesas de capital | 15.000,00 | 13.000,00 |
+| Total das despesas | 2.926.627,50 | 3.367.000,00 |

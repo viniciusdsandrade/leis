@@ -27,31 +27,69 @@ Registro ECF n° 055. Registro Inicial do ECF de marca BEMATECH, tipo ECF-IF, mo
 
 1\. IDENTIFICAÇÃO DO FABRICANTE:
 
-<table><tr><td>     <p>      1.1. Razão Social     </p>    </td>    <td>     <p>      1.2. CNPJ     </p>    </td>   </tr><tr><td>     <p>      BEMATECH INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS    ELETRÔNICOS S.A.     </p>    </td>    <td>     <p>      82.373.077/0001-71     </p>    </td>   </tr></table>
+| 1.1. Razão Social | 1.2. CNPJ |
+| --- | --- |
+| BEMATECH INDÚSTRIA E COMÉRCIO DE EQUIPAMENTOS ELETRÔNICOS S.A. | 82.373.077/0001-71 |
 
 2\. IDENTIFICAÇÃO DO EQUIPAMENTO
 
-<table><tr><td colspan="3">     <p>      EQUIPAMENTO     </p>    </td>    <td colspan="3">     <p>      SOFTWARE BÁSICO     </p>    </td>   </tr><tr><td>     <p>      MARCA     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      MODELO     </p>    </td>    <td>     <p>      VERSÃO     </p>    </td>    <td>     <p>      CHECKSUM     </p>    </td>    <td>     <p>      MEMÓRIA     </p>    </td>   </tr><tr><td>     <p>      BEMATECH     </p>    </td>    <td>     <p>      ECF-IF     </p>    </td>    <td>     <p>      MP-6100 TH FI     </p>    </td>    <td>     <p>      01.01.02     </p>    </td>    <td>     <p>      4DE9 hex     </p>    </td>    <td>     <p>      27C4001 ou similar     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="3">EQUIPAMENTO</td><td colspan="3">SOFTWARE BÁSICO</td></tr>
+<tr><td>MARCA</td><td>TIPO</td><td>MODELO</td><td>VERSÃO</td><td>CHECKSUM</td><td>MEMÓRIA</td></tr>
+<tr><td>BEMATECH</td><td>ECF-IF</td><td>MP-6100 TH FI</td><td>01.01.02</td><td>4DE9 hex</td><td>27C4001 ou similar</td></tr>
+</table>
 
 3\. CARACTERISTICA DO EQUIPAMENTO CONFERIDA PELO SOFTWARE BÁSICO:
 
-<table><tr><td>     <p>      ITEM     </p>    </td>    <td>     <p>      CARACTERISTICAS     </p>    </td>    <td>     <p>      SITUAÇÃO     </p>    </td>   </tr><tr><td>     <p>      3.1.     </p>    </td>    <td>     <p>      Cupom Fiscal para registro de prestação de serviço    de transporte de passageiro     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.2.     </p>    </td>    <td>     <p>      Autenticação     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td>     <p>      3.3.     </p>    </td>    <td>     <p>      Impressão de cheque     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr></table>
+| ITEM | CARACTERISTICAS | SITUAÇÃO |
+| --- | --- | --- |
+| 3.1. | Cupom Fiscal para registro de prestação de serviço de transporte de passageiro | Sim |
+| 3.2. | Autenticação | Sim |
+| 3.3. | Impressão de cheque | Sim |
 
 3.4. OPERAÇÃO DE CANCELAMENTO, ACRÉSCIMO E DESCONTO:
 
-<table><tr><td colspan="6">     <p>      CANCELAMENTO     </p>    </td>    <td colspan="4">     <p>      ACRÉSCIMO     </p>    </td>    <td colspan="4">     <p>      DESCONTO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Cupom Emitido     </p>    </td>    <td colspan="2">     <p>      Cupom em Emissão     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>    <td colspan="2">     <p>      Item     </p>    </td>    <td colspan="2">     <p>      Subtotal     </p>    </td>   </tr><tr><td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>    <td>     <p>      ICMS     </p>    </td>    <td>     <p>      ISSQN     </p>    </td>   </tr><tr><td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>    <td>     <p>      Sim     </p>    </td>   </tr><tr><td colspan="2">     <p>      Observação:     </p>    </td>    <td colspan="12">     <p>      Admite desconto e acréscimo em valor ou em    percentual.     </p>    </td>   </tr></table>
+<table>
+<tr><td colspan="6">CANCELAMENTO</td><td colspan="4">ACRÉSCIMO</td><td colspan="4">DESCONTO</td></tr>
+<tr><td colspan="2">Item</td><td colspan="2">Cupom Emitido</td><td colspan="2">Cupom em Emissão</td><td colspan="2">Item</td><td colspan="2">Subtotal</td><td colspan="2">Item</td><td colspan="2">Subtotal</td></tr>
+<tr><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td><td>ICMS</td><td>ISSQN</td></tr>
+<tr><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>
+<tr><td colspan="2">Observação:</td><td colspan="12">Admite desconto e acréscimo em valor ou em percentual.</td></tr>
+</table>
 
 4\. CARACTERISTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
 
-<table><tr><td colspan="5">     <p>      LACRAÇÃO     </p>    </td>   </tr><tr><td colspan="2">     <p>      Quantidade de Lacres: 01     </p>    </td>    <td colspan="3">     <p>      Externo: no centro da parte posterior do ECF.     </p>    </td>   </tr><tr><td colspan="2">     <p>      Quantidade de Lacres: 02     </p>    </td>    <td colspan="3">     <p>      Interno: para lacração do dispositivo do software    básico e do dispositivo da memória de fita detalhe.     </p>    </td>   </tr><tr><td colspan="5">     <p>      PLAQUETA DE IDENTIFICAÇÃO     </p>    </td>   </tr><tr><td>     <p>      Material: Alumínio     </p>    </td>    <td colspan="2">     <p>      Fixação: Rebitada     </p>    </td>    <td colspan="2">     <p>      Local: Parte lateral direita     </p>    </td>   </tr><tr><td colspan="5">     <p>      MECANISMO IMPRESSOR     </p>    </td>   </tr><tr><td>     <p>      Marca: IBM     </p>    </td>    <td colspan="2">     <p>      Modelo: 4610-TI4     </p>    </td>    <td>     <p>      Impressão: térmico e matricial     </p>    </td>    <td>     <p>      Colunas: 48     </p>    </td>   </tr><tr><td colspan="5">     <p>      SENSOR DE PAPEL: Ótico     </p>    </td>   </tr><tr><td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>    <td>    </td>   </tr></table>
+<table>
+<tr><td colspan="5">LACRAÇÃO</td></tr>
+<tr><td colspan="2">Quantidade de Lacres: 01</td><td colspan="3">Externo: no centro da parte posterior do ECF.</td></tr>
+<tr><td colspan="2">Quantidade de Lacres: 02</td><td colspan="3">Interno: para lacração do dispositivo do software básico e do dispositivo da memória de fita detalhe.</td></tr>
+<tr><td colspan="5">PLAQUETA DE IDENTIFICAÇÃO</td></tr>
+<tr><td>Material: Alumínio</td><td colspan="2">Fixação: Rebitada</td><td colspan="2">Local: Parte lateral direita</td></tr>
+<tr><td colspan="5">MECANISMO IMPRESSOR</td></tr>
+<tr><td>Marca: IBM</td><td colspan="2">Modelo: 4610-TI4</td><td>Impressão: térmico e matricial</td><td>Colunas: 48</td></tr>
+<tr><td colspan="5">SENSOR DE PAPEL: Ótico</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 4.1. CONECTORES E JUMPERS DA PCF:
 
-<table><tr><td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      LOCAL     </p>    </td>    <td>     <p>      TIPO     </p>    </td>    <td>     <p>      FUNÇÃO     </p>    </td>   </tr><tr><td>     <p>      conector CN1     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      barra de pinos 1x5     </p>    </td>    <td>     <p>      alimentação para mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      conector CN2     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      não instalado     </p>    </td>    <td>     <p>      expansão de memória (não utilizado)     </p>    </td>   </tr><tr><td>     <p>      conector CN3     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      barra de pinos 2x20     </p>    </td>    <td>     <p>      conexão com a Memória de Fita-detalhe (MFD)     </p>    </td>   </tr><tr><td>     <p>      conector CN4     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      barra de pinos 2x20     </p>    </td>    <td>     <p>      conexão com a Memória Fiscal (MF)     </p>    </td>   </tr><tr><td>     <p>      conector J1     </p>    </td>    <td>     <p>      externo     </p>    </td>    <td>     <p>      DB9-fêmea     </p>    </td>    <td>     <p>      interface serial do fisco     </p>    </td>   </tr><tr><td>     <p>      conector J2     </p>    </td>    <td>     <p>      externo     </p>    </td>    <td>     <p>      DB9-fêmea     </p>    </td>    <td>     <p>      interface serial do aplicativo / usuário     </p>    </td>   </tr><tr><td>     <p>      conector J3     </p>    </td>    <td>     <p>      externo     </p>    </td>    <td>     <p>      conector retangular de 3 pinos     </p>    </td>    <td>     <p>      entrada de alimentação da fonte externa     </p>    </td>   </tr><tr><td>     <p>      conector J18     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      barra de pinos 1x6     </p>    </td>    <td>     <p>      interface serial do mecanismo impressor     </p>    </td>   </tr><tr><td>     <p>      jumper J27     </p>    </td>    <td>     <p>      interno     </p>    </td>    <td>     <p>      barra de pinos 1x3     </p>    </td>    <td>     <p>      ativação do modo de intervenção técnica (pinos 1 e    2 desconectados)     </p>    </td>   </tr></table>
+| IDENTIFICAÇÃO | LOCAL | TIPO | FUNÇÃO |
+| --- | --- | --- | --- |
+| conector CN1 | interno | barra de pinos 1x5 | alimentação para mecanismo impressor |
+| conector CN2 | interno | não instalado | expansão de memória (não utilizado) |
+| conector CN3 | interno | barra de pinos 2x20 | conexão com a Memória de Fita-detalhe (MFD) |
+| conector CN4 | interno | barra de pinos 2x20 | conexão com a Memória Fiscal (MF) |
+| conector J1 | externo | DB9-fêmea | interface serial do fisco |
+| conector J2 | externo | DB9-fêmea | interface serial do aplicativo / usuário |
+| conector J3 | externo | conector retangular de 3 pinos | entrada de alimentação da fonte externa |
+| conector J18 | interno | barra de pinos 1x6 | interface serial do mecanismo impressor |
+| jumper J27 | interno | barra de pinos 1x3 | ativação do modo de intervenção técnica (pinos 1 e 2 desconectados) |
 
 4.2. MEMÓRIA FISCAL:
 
-<table><tr><td>     <p>      TIPO     </p>    </td>    <td>     <p>      IDENTIFICAÇÃO     </p>    </td>    <td>     <p>      CAPACIDADE     </p>    </td>    <td>     <p>      RECEPTÁCULO ADICIONAL     </p>    </td>   </tr><tr><td>     <p>      OTP PROM     </p>    </td>    <td>     <p>      27C4001     </p>    </td>    <td>     <p>      512 Kbytes     </p>    </td>    <td>     <p>      não     </p>    </td>   </tr></table>
+| TIPO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
+| --- | --- | --- | --- |
+| OTP PROM | 27C4001 | 512 Kbytes | não |
 
 4.3. MEMÓRIA DE FITA-DETALHE: possui cartucho removível com capacidade de armazenamento variável de 8MB a 32 MB podendo ser substituído em caso de esgotamento ou dano.
 

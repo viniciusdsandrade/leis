@@ -21,7 +21,9 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Desastre</p></td><td><p>Decreto</p></td><td><p>Data</p></td><td><p>Processo</p></td></tr><tr><td><p>AM</p></td><td><p>Maraã</p></td><td><p>Inundações - 1.2.1.0.0</p></td><td><p>0028</p></td><td><p>15/05/2019</p></td><td><p>59051.007018/2019-06</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| AM | Maraã | Inundações - 1.2.1.0.0 | 0028 | 15/05/2019 | 59051.007018/2019-06 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

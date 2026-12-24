@@ -39,15 +39,27 @@ CÓDIGO: 24.18 - Exames de histocompatibilidade por meio de sorologia e/ou biolo
 
 MARANHÃO
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>Empresa Brasileira de Serviços Hospitalares - EBSERH Hospital Universitário da UFMA</p></td><td rowspan="1" colspan="1"><p>CNPJ: 15.126.437/0004-96</p><p>CNES: 2726653</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Empresa Brasileira de Serviços Hospitalares - EBSERH Hospital Universitário da UFMA</td><td>CNPJ: 15.126.437/0004-96<br>CNES: 2726653</td></tr>
+</table>
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>Associação Paranaense de Cultura APC - Hospital Universitário Cajuru</p></td><td rowspan="1" colspan="1"><p>CNPJ: 76.659.820/0002-32</p><p>CNES: 0015407</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Associação Paranaense de Cultura APC - Hospital Universitário Cajuru</td><td>CNPJ: 76.659.820/0002-32<br>CNES: 0015407</td></tr>
+</table>
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>HC da FMUSP Instituto do Coração Incor São Paulo - Fundação Zerbini</p></td><td rowspan="1" colspan="1"><p>CNPJ: 50.644.053/0001-13</p><p>CNES: 2071568</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>HC da FMUSP Instituto do Coração Incor São Paulo - Fundação Zerbini</td><td>CNPJ: 50.644.053/0001-13<br>CNES: 2071568</td></tr>
+</table>
 
 **Art. 2º** Ficam recadastrados os estabelecimentos de saúde abaixo relacionados, para realização do exame de histocompatibilidade relativo à identificação de doador voluntário de medula óssea - 05.01.01.005-0 - Identificação de doador não aparentado de células-tronco hematopoéticas 1ª fase (por doador tipado).
 
@@ -55,15 +67,27 @@ CÓDIGO: 24.25 - Cadastramento de doadores voluntários de medula óssea e outro
 
 MARANHÃO
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>Empresa Brasileira de Serviços Hospitalares - EBSERH Hospital Universitário da UFMA</p></td><td rowspan="1" colspan="1"><p>CNPJ: 15.126.437/0004-96</p><p>CNES: 2726653</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Empresa Brasileira de Serviços Hospitalares - EBSERH Hospital Universitário da UFMA</td><td>CNPJ: 15.126.437/0004-96<br>CNES: 2726653</td></tr>
+</table>
 
 PARANÁ
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>Associação Paranaense de Cultura APC - Hospital Universitário Cajuru</p></td><td rowspan="1" colspan="1"><p>CNPJ: 76.659.820/0002-32</p><p>CNES: 0015407</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>Associação Paranaense de Cultura APC - Hospital Universitário Cajuru</td><td>CNPJ: 76.659.820/0002-32<br>CNES: 0015407</td></tr>
+</table>
 
 SÃO PAULO
 
-<table><tr></tr><tr><td rowspan="1" colspan="2"><p>RAZÃO SOCIAL</p></td></tr><tr><td rowspan="1" colspan="1"><p>HC da FMUSP Instituto do Coração Incor São Paulo - Fundação Zerbini</p></td><td rowspan="1" colspan="1"><p>CNPJ: 50.644.053/0001-13</p><p>CNES: 2071568</p></td></tr></table>
+<table>
+<tr></tr>
+<tr><td colspan="2">RAZÃO SOCIAL</td></tr>
+<tr><td>HC da FMUSP Instituto do Coração Incor São Paulo - Fundação Zerbini</td><td>CNPJ: 50.644.053/0001-13<br>CNES: 2071568</td></tr>
+</table>
 
 **Art. 3º** As renovações de autorização e os recadastramentos concedidos por meio desta Portaria terão validade de 4 (quatro) anos, renováveis por períodos iguais e sucessivos.
 

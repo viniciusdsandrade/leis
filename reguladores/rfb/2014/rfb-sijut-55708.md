@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55708/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55708/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55708"
-sha256_texto: "cf7a53d97cc7ac42191097ffbf8d06437e6187674b4bfe877704f73a4ddbaede"
+sha256_texto: "a41fb87741706c93442bd239cfcba15139a2198eb58052240d1e2df3684403a1"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PCS nº 18, de 1º de setembro de 2014
@@ -33,4 +33,6 @@ LUIZ GONZAGA VENTURA LEITE JUNIOR
 
 ANEXO ÚNICO
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>MARCA  				COMERCIAL</p>  			</td>  			<td>  				<p>CAPACIDADE  				(mililitros)</p>  			</td>  			<td>  				<p>CÓDIGO  				TIPI</p>  			</td>  			<td>  				<p>ENQUADRAMENTO  				(letra)</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>05.530.909/0001-75</p>  			</td>  			<td>  				<p>CACHAÇA  				DONA BICA</p>  			</td>  			<td>  				<p>De  				376ml até 670ml</p>  			</td>  			<td>  				<p>2208.40.00</p>  			</td>  			<td>  				<p>N</p>  			</td>  		</tr>  	</table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 05.530.909/0001-75 | CACHAÇA DONA BICA | De 376ml até 670ml | 2208.40.00 | N |

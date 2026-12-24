@@ -33,7 +33,9 @@ Considerando a proposta aprovada no SAIPS nº 38635, constante do NUP-SEI nº 25
 
 **Art. 1º** Fica qualificada a Unidade de Pronto Atendimento (UPA 24h Rio do Sul, Opção III, nova), localizada no Município de Rio do Sul (SC), conforme quadro abaixo:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Proposta</p></td><td><p>Custeio</p></td><td><p>Código de incentivo</p></td><td><p>NUP - SEI</p></td><td><p>Valor Anual de Qualificação</p></td><td><p>Gestão</p></td></tr><tr><td><p>SC</p></td><td><p>Rio do Sul</p></td><td><p>421480</p></td><td><p>9070567</p></td><td><p>38635</p></td><td><p>Opção III</p></td><td><p>82.01</p></td><td><p>25000.214200/2018-14</p></td><td><p>R$ 840.000,00</p></td><td><p>Municipal</p></td></tr></table>
+| UF | Município | IBGE | CNES | Proposta | Custeio | Código de incentivo | NUP - SEI | Valor Anual de Qualificação | Gestão |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Rio do Sul | 421480 | 9070567 | 38635 | Opção III | 82.01 | 25000.214200/2018-14 | R$ 840.000,00 | Municipal |
 
 **Parágrafo único.** A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação pela CGUE/DAHU/SAS/MS, conforme § 1º do Inciso V do Art. 83 do Capítulo V da Portaria de Consolidação Nº 3/GM/MS, de 28 de setembro de 2017.
 

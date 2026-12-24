@@ -25,7 +25,13 @@ CONSIDERANDO O constante dos autos do processo nº 23038.014647/2018-24, resolve
 
 **Art. 1º** Estabelecer o calendário de atividades da Diretoria de Avaliação para o ano de 2019.
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>DATA</p></td></tr><tr><td><p>Prazo Final do COLETA - ano base 2018 Envio dos dados pelo coordenador de programa Chancela pela Pró-reitoria</p></td><td><p>22 de fevereiro</p></td></tr><tr><td></td><td><p>01 de março</p></td></tr><tr><td><p>Submissão de Propostas de Cursos Novos (APCN)</p></td><td><p>29 de julho a 27 de setembro</p></td></tr><tr><td><p>Seminário de Meio Termo</p></td><td><p>05 de agosto a 30 de agosto</p></td></tr><tr><td><p>Mudança de Área Básica/Área de Avaliação/Modalidade</p></td><td><p>02 de setembro a 27 de setembro</p></td></tr></table>
+| ATIVIDADE | DATA |
+| --- | --- |
+| Prazo Final do COLETA - ano base 2018 Envio dos dados pelo coordenador de programa Chancela pela Pró-reitoria | 22 de fevereiro |
+|  | 01 de março |
+| Submissão de Propostas de Cursos Novos (APCN) | 29 de julho a 27 de setembro |
+| Seminário de Meio Termo | 05 de agosto a 30 de agosto |
+| Mudança de Área Básica/Área de Avaliação/Modalidade | 02 de setembro a 27 de setembro |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

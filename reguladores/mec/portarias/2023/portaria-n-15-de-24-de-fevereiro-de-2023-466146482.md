@@ -23,39 +23,58 @@ Homologar o resultado final do Processo Seletivo Simplificado Para Contratação
 
 Área: Atendimento Educacional Especializado - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANA LUISA BARBOSA DE CASTRO</p></td>      <td rowspan="1" colspan="1"><p>5,01</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| ANA LUISA BARBOSA DE CASTRO | 5,01 | 1 |
 
 Área: Engenharia de Minas - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RODRIGO LUIS DE SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,33</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| RODRIGO LUIS DE SOUZA | 6,33 | 1 |
 
 Área: Espanhol - 20h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALYNE OASSÉ PAULAFREITAS DE LACERDA</p></td>      <td rowspan="1" colspan="1"><p>8,6</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| ALYNE OASSÉ PAULAFREITAS DE LACERDA | 8,6 | 1 |
 
 Área: Geografia - 20h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>HIURE VILAS BOAS GONÇALVES</p></td>      <td rowspan="1" colspan="1"><p>6,74</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| HIURE VILAS BOAS GONÇALVES | 6,74 | 1 |
 
 Área: Geologia - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CATHERINE VILAS BÔAS PADILHA</p></td>      <td rowspan="1" colspan="1"><p>7,35</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| CATHERINE VILAS BÔAS PADILHA | 7,35 | 1 |
 
 Área: Informática - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DANILO MACHADO ALVES</p></td>      <td rowspan="1" colspan="1"><p>4,5</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| DANILO MACHADO ALVES | 4,5 | 1 |
 
 Área: Informática com especialização - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ANDERSON SILVA DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>5,7</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| ANDERSON SILVA DE OLIVEIRA | 5,7 | 1 |
 
 Área: Matemática - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VANDERLITO BATISTA DA SILVA</p></td>      <td rowspan="1" colspan="1"><p>4,29</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| VANDERLITO BATISTA DA SILVA | 4,29 | 1 |
 
 Área: Sociologia - 40h
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota Final</p></td>      <td rowspan="1" colspan="1"><p>Classificação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>JANRRYER MOTA SANTOS</p></td>      <td rowspan="1" colspan="1"><p>7,6</p></td>      <td rowspan="1" colspan="1"><p>2</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VALDEIR GOMES DE OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>9,37</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>    </tbody>   </table>
+| Nome | Nota Final | Classificação |
+| --- | --- | --- |
+| JANRRYER MOTA SANTOS | 7,6 | 2 |
+| VALDEIR GOMES DE OLIVEIRA | 9,37 | 1 |
 
 Jancarlos Menezes Lapa
 

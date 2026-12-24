@@ -31,7 +31,38 @@ ESTEVES PEDRO COLNAGO JUNIOR
 
 Acréscimo ao Anexo II do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20000 Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>13.602</p></td>      <td rowspan="1" colspan="1"><p>13.602</p></td>      <td rowspan="1" colspan="1"><p>13.602</p></td>      <td rowspan="1" colspan="1"><p>13.602</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22000 Ministério da Agricultura, Pecuária e Abastecimento</p></td>      <td rowspan="1" colspan="1"><p>19.141</p></td>      <td rowspan="1" colspan="1"><p>19.141</p></td>      <td rowspan="1" colspan="1"><p>19.141</p></td>      <td rowspan="1" colspan="1"><p>19.141</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000 Ministério da Economia</p></td>      <td rowspan="1" colspan="1"><p>221</p></td>      <td rowspan="1" colspan="1"><p>221</p></td>      <td rowspan="1" colspan="1"><p>221</p></td>      <td rowspan="1" colspan="1"><p>221</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>111.832</p></td>      <td rowspan="1" colspan="1"><p>111.832</p></td>      <td rowspan="1" colspan="1"><p>111.832</p></td>      <td rowspan="1" colspan="1"><p>111.832</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30211 Conselho Administrativo de Defesa Econômica *</p></td>      <td rowspan="1" colspan="1"><p>980</p></td>      <td rowspan="1" colspan="1"><p>980</p></td>      <td rowspan="1" colspan="1"><p>980</p></td>      <td rowspan="1" colspan="1"><p>980</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32000 Ministério de Minas e Energia</p></td>      <td rowspan="1" colspan="1"><p>26.241</p></td>      <td rowspan="1" colspan="1"><p>26.241</p></td>      <td rowspan="1" colspan="1"><p>26.241</p></td>      <td rowspan="1" colspan="1"><p>26.241</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis **</p></td>      <td rowspan="1" colspan="1"><p>4.590</p></td>      <td rowspan="1" colspan="1"><p>4.590</p></td>      <td rowspan="1" colspan="1"><p>4.590</p></td>      <td rowspan="1" colspan="1"><p>4.590</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32266 Agência Nacional de Energia Elétrica**</p></td>      <td rowspan="1" colspan="1"><p>4.146</p></td>      <td rowspan="1" colspan="1"><p>4.146</p></td>      <td rowspan="1" colspan="1"><p>4.146</p></td>      <td rowspan="1" colspan="1"><p>4.146</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32396 Agência Nacional de Mineração**</p></td>      <td rowspan="1" colspan="1"><p>3.295</p></td>      <td rowspan="1" colspan="1"><p>3.295</p></td>      <td rowspan="1" colspan="1"><p>3.295</p></td>      <td rowspan="1" colspan="1"><p>3.295</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>35000 Ministério das Relações Exteriores</p></td>      <td rowspan="1" colspan="1"><p>80.753</p></td>      <td rowspan="1" colspan="1"><p>80.753</p></td>      <td rowspan="1" colspan="1"><p>80.753</p></td>      <td rowspan="1" colspan="1"><p>80.753</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>36000 Ministério da Saúde</p></td>      <td rowspan="1" colspan="1"><p>185.000</p></td>      <td rowspan="1" colspan="1"><p>185.000</p></td>      <td rowspan="1" colspan="1"><p>185.000</p></td>      <td rowspan="1" colspan="1"><p>185.000</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>37000 Controladoria-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>1.571</p></td>      <td rowspan="1" colspan="1"><p>1.571</p></td>      <td rowspan="1" colspan="1"><p>1.571</p></td>      <td rowspan="1" colspan="1"><p>1.571</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39251 Agência Nacional de Transportes Aquaviários**</p></td>      <td rowspan="1" colspan="1"><p>1.179</p></td>      <td rowspan="1" colspan="1"><p>1.179</p></td>      <td rowspan="1" colspan="1"><p>1.179</p></td>      <td rowspan="1" colspan="1"><p>1.179</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>39254 Agência Nacional de Aviação Civil**</p></td>      <td rowspan="1" colspan="1"><p>3.605</p></td>      <td rowspan="1" colspan="1"><p>3.605</p></td>      <td rowspan="1" colspan="1"><p>3.605</p></td>      <td rowspan="1" colspan="1"><p>3.605</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>40000 Ministério do Trabalho e Previdência</p></td>      <td rowspan="1" colspan="1"><p>3.366</p></td>      <td rowspan="1" colspan="1"><p>3.366</p></td>      <td rowspan="1" colspan="1"><p>3.366</p></td>      <td rowspan="1" colspan="1"><p>3.366</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41000 Ministério das Comunicações</p></td>      <td rowspan="1" colspan="1"><p>48.554</p></td>      <td rowspan="1" colspan="1"><p>48.554</p></td>      <td rowspan="1" colspan="1"><p>48.554</p></td>      <td rowspan="1" colspan="1"><p>48.554</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>41231 Agência Nacional de Telecomunicações**</p></td>      <td rowspan="1" colspan="1"><p>7.214</p></td>      <td rowspan="1" colspan="1"><p>7.214</p></td>      <td rowspan="1" colspan="1"><p>7.214</p></td>      <td rowspan="1" colspan="1"><p>7.214</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>44000 Ministério do Meio Ambiente</p></td>      <td rowspan="1" colspan="1"><p>4.089</p></td>      <td rowspan="1" colspan="1"><p>4.089</p></td>      <td rowspan="1" colspan="1"><p>4.089</p></td>      <td rowspan="1" colspan="1"><p>4.089</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>52000 Ministério da Defesa</p></td>      <td rowspan="1" colspan="1"><p>283.918</p></td>      <td rowspan="1" colspan="1"><p>283.918</p></td>      <td rowspan="1" colspan="1"><p>283.918</p></td>      <td rowspan="1" colspan="1"><p>283.918</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53210 Agência Nacional de Águas**</p></td>      <td rowspan="1" colspan="1"><p>8.259</p></td>      <td rowspan="1" colspan="1"><p>8.259</p></td>      <td rowspan="1" colspan="1"><p>8.259</p></td>      <td rowspan="1" colspan="1"><p>8.259</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54000 Ministério do Turismo</p></td>      <td rowspan="1" colspan="1"><p>52.105</p></td>      <td rowspan="1" colspan="1"><p>52.105</p></td>      <td rowspan="1" colspan="1"><p>52.105</p></td>      <td rowspan="1" colspan="1"><p>52.105</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>54207 Agência Nacional do Cinema**</p></td>      <td rowspan="1" colspan="1"><p>1.611</p></td>      <td rowspan="1" colspan="1"><p>1.611</p></td>      <td rowspan="1" colspan="1"><p>1.611</p></td>      <td rowspan="1" colspan="1"><p>1.611</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>55000 Ministério da Cidadania</p></td>      <td rowspan="1" colspan="1"><p>353.018</p></td>      <td rowspan="1" colspan="1"><p>353.018</p></td>      <td rowspan="1" colspan="1"><p>353.018</p></td>      <td rowspan="1" colspan="1"><p>353.018</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>63000 Advocacia-Geral da União</p></td>      <td rowspan="1" colspan="1"><p>6.871</p></td>      <td rowspan="1" colspan="1"><p>6.871</p></td>      <td rowspan="1" colspan="1"><p>6.871</p></td>      <td rowspan="1" colspan="1"><p>6.871</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>81000 Ministério da Mulher, da Família e dos Direitos Humanos</p></td>      <td rowspan="1" colspan="1"><p>14.599</p></td>      <td rowspan="1" colspan="1"><p>14.599</p></td>      <td rowspan="1" colspan="1"><p>14.599</p></td>      <td rowspan="1" colspan="1"><p>14.599</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>83000 Banco Central do Brasil</p></td>      <td rowspan="1" colspan="1"><p>17.672</p></td>      <td rowspan="1" colspan="1"><p>17.672</p></td>      <td rowspan="1" colspan="1"><p>17.672</p></td>      <td rowspan="1" colspan="1"><p>17.672</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>1.257.432</p></td>      <td rowspan="1" colspan="1"><p>1.257.432</p></td>      <td rowspan="1" colspan="1"><p>1.257.432</p></td>      <td rowspan="1" colspan="1"><p>1.257.432</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>20000 Presidência da República</td><td>13.602</td><td>13.602</td><td>13.602</td><td>13.602</td></tr>
+<tr><td>22000 Ministério da Agricultura, Pecuária e Abastecimento</td><td>19.141</td><td>19.141</td><td>19.141</td><td>19.141</td></tr>
+<tr><td>25000 Ministério da Economia</td><td>221</td><td>221</td><td>221</td><td>221</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>111.832</td><td>111.832</td><td>111.832</td><td>111.832</td></tr>
+<tr><td>30211 Conselho Administrativo de Defesa Econômica *</td><td>980</td><td>980</td><td>980</td><td>980</td></tr>
+<tr><td>32000 Ministério de Minas e Energia</td><td>26.241</td><td>26.241</td><td>26.241</td><td>26.241</td></tr>
+<tr><td>32265 Agência Nacional do Petróleo, Gás Natural e Biocombustíveis **</td><td>4.590</td><td>4.590</td><td>4.590</td><td>4.590</td></tr>
+<tr><td>32266 Agência Nacional de Energia Elétrica**</td><td>4.146</td><td>4.146</td><td>4.146</td><td>4.146</td></tr>
+<tr><td>32396 Agência Nacional de Mineração**</td><td>3.295</td><td>3.295</td><td>3.295</td><td>3.295</td></tr>
+<tr><td>35000 Ministério das Relações Exteriores</td><td>80.753</td><td>80.753</td><td>80.753</td><td>80.753</td></tr>
+<tr><td>36000 Ministério da Saúde</td><td>185.000</td><td>185.000</td><td>185.000</td><td>185.000</td></tr>
+<tr><td>37000 Controladoria-Geral da União</td><td>1.571</td><td>1.571</td><td>1.571</td><td>1.571</td></tr>
+<tr><td>39251 Agência Nacional de Transportes Aquaviários**</td><td>1.179</td><td>1.179</td><td>1.179</td><td>1.179</td></tr>
+<tr><td>39254 Agência Nacional de Aviação Civil**</td><td>3.605</td><td>3.605</td><td>3.605</td><td>3.605</td></tr>
+<tr><td>40000 Ministério do Trabalho e Previdência</td><td>3.366</td><td>3.366</td><td>3.366</td><td>3.366</td></tr>
+<tr><td>41000 Ministério das Comunicações</td><td>48.554</td><td>48.554</td><td>48.554</td><td>48.554</td></tr>
+<tr><td>41231 Agência Nacional de Telecomunicações**</td><td>7.214</td><td>7.214</td><td>7.214</td><td>7.214</td></tr>
+<tr><td>44000 Ministério do Meio Ambiente</td><td>4.089</td><td>4.089</td><td>4.089</td><td>4.089</td></tr>
+<tr><td>52000 Ministério da Defesa</td><td>283.918</td><td>283.918</td><td>283.918</td><td>283.918</td></tr>
+<tr><td>53210 Agência Nacional de Águas**</td><td>8.259</td><td>8.259</td><td>8.259</td><td>8.259</td></tr>
+<tr><td>54000 Ministério do Turismo</td><td>52.105</td><td>52.105</td><td>52.105</td><td>52.105</td></tr>
+<tr><td>54207 Agência Nacional do Cinema**</td><td>1.611</td><td>1.611</td><td>1.611</td><td>1.611</td></tr>
+<tr><td>55000 Ministério da Cidadania</td><td>353.018</td><td>353.018</td><td>353.018</td><td>353.018</td></tr>
+<tr><td>63000 Advocacia-Geral da União</td><td>6.871</td><td>6.871</td><td>6.871</td><td>6.871</td></tr>
+<tr><td>81000 Ministério da Mulher, da Família e dos Direitos Humanos</td><td>14.599</td><td>14.599</td><td>14.599</td><td>14.599</td></tr>
+<tr><td>83000 Banco Central do Brasil</td><td>17.672</td><td>17.672</td><td>17.672</td><td>17.672</td></tr>
+<tr><td>Total</td><td>1.257.432</td><td>1.257.432</td><td>1.257.432</td><td>1.257.432</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -45,7 +76,12 @@ Acréscimo ao Anexo II do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALOR
 
 Redução no Anexo III do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>1.592.605</p></td>      <td rowspan="1" colspan="1"><p>1.592.605</p></td>      <td rowspan="1" colspan="1"><p>1.592.605</p></td>      <td rowspan="1" colspan="1"><p>1.592.605</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>1.592.605</td><td>1.592.605</td><td>1.592.605</td><td>1.592.605</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -55,7 +91,12 @@ Redução no Anexo III do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALOR
 
 Acréscimo ao Anexo III do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30000 Ministério da Justiça e Segurança Pública</p></td>      <td rowspan="1" colspan="1"><p>88.168</p></td>      <td rowspan="1" colspan="1"><p>88.168</p></td>      <td rowspan="1" colspan="1"><p>88.168</p></td>      <td rowspan="1" colspan="1"><p>88.168</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>30000 Ministério da Justiça e Segurança Pública</td><td>88.168</td><td>88.168</td><td>88.168</td><td>88.168</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -65,7 +106,12 @@ Acréscimo ao Anexo III do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALO
 
 Redução no Anexo V do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) (2) - DESPESAS ELENCADAS NAS SEÇÕES I E III DO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021 COM IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 2
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24000 Ministério da Ciência, Tecnologia e Inovações</p></td>      <td rowspan="1" colspan="1"><p>157.395</p></td>      <td rowspan="1" colspan="1"><p>157.395</p></td>      <td rowspan="1" colspan="1"><p>157.395</p></td>      <td rowspan="1" colspan="1"><p>157.395</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>24000 Ministério da Ciência, Tecnologia e Inovações</td><td>157.395</td><td>157.395</td><td>157.395</td><td>157.395</td></tr>
+</table>
 
 1\. Fontes: 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -75,7 +121,12 @@ Redução no Anexo V do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES
 
 Acréscimo ao Anexo X do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORES AUTORIZADOS PARA PAGAMENTO RELATIVOS ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1) - EMENDAS DE RELATOR (IDENTIFICADOR DE RESULTADO PRIMÁRIO RP 9) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>      <td rowspan="1" colspan="1"><p>400.000</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>53000 Ministério do Desenvolvimento Regional</td><td>400.000</td><td>400.000</td><td>400.000</td><td>400.000</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 
@@ -83,6 +134,11 @@ Acréscimo ao Anexo X do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - VALORE
 
 Acréscimo ao Anexo XIV do Decreto Nº 10.961, de 11 de Fevereiro de 2022 - CRONOGRAMA DE PAGAMENTO DAS DESPESAS PRIMÁRIAS OBRIGATÓRIAS SUJEITAS A CONTROLE DE FLUXO, DE QUE TRATA O ANEXO XVIII, DAS FONTES ESPECIFICADAS (1)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p><strong>R$ mil</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>53000 Ministério do Desenvolvimento Regional</p></td>      <td rowspan="1" colspan="1"><p>4.400</p></td>      <td rowspan="1" colspan="1"><p>4.400</p></td>      <td rowspan="1" colspan="1"><p>4.400</p></td>      <td rowspan="1" colspan="1"><p>4.400</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5"><strong>R$ mil</strong></td></tr>
+<tr><td>Órgãos</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>53000 Ministério do Desenvolvimento Regional</td><td>4.400</td><td>4.400</td><td>4.400</td><td>4.400</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.

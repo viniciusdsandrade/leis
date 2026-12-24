@@ -21,23 +21,752 @@ O Secretário Nacional de Futebol e Defesa dos Direitos do Torcedor, no uso de s
 
 Tabela 1: PROPOSTAS APTAS (Entes Públicos da Administração Direta Municipal (Prefeituras):
 
-<table><tr></tr><tr><td><p>RELAÇÃO DAS ENTIDADES APTAS A SEGUNDA FASE DO CERTAME</p></td></tr><tr><td><p>PROPOSTAS REGIÃO CENTRO OESTE</p></td></tr><tr><td><p>PROPOSTA</p></td><td><p>PREFEITURA</p></td><td><p>ESTADO</p></td></tr><tr><td><p>091646/2017</p></td><td><p>PM AMORINOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>092079/2017</p></td><td><p>PM ARAGARÇAS</p></td><td><p>GO</p></td></tr><tr><td><p>092099/2017</p></td><td><p>PM ARAGOIANIA</p></td><td><p>GO</p></td></tr><tr><td><p>092109/2017</p></td><td><p>PM BELA VISTA DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>092133/2017</p></td><td><p>PM BONOPOLIS</p></td><td><p>GO</p></td></tr><tr><td><p>092230/2017</p></td><td><p>PM BURITI ALEGRE</p></td><td><p>GO</p></td></tr><tr><td><p>092297/2017</p></td><td><p>PM BURITINOPÓLIS</p></td><td><p>GO</p></td></tr><tr><td><p>092321/2017</p></td><td><p>PM CACHOEIRA DOURADA</p></td><td><p>GO</p></td></tr><tr><td><p>092306/2017</p></td><td><p>PM CAMPESTRE DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>092315/2017</p></td><td><p>PM CAMPINAÇU</p></td><td><p>GO</p></td></tr><tr><td><p>092334/2017</p></td><td><p>PM CAMPOS BELOS</p></td><td><p>GO</p></td></tr><tr><td><p>092341/2017</p></td><td><p>PM CAMPOS VERDES</p></td><td><p>GO</p></td></tr><tr><td><p>092347/2017</p></td><td><p>PM CEZARINA</p></td><td><p>GO</p></td></tr><tr><td><p>092106/2017</p></td><td><p>PM CIDADE OCIDENTAL</p></td><td><p>GO</p></td></tr><tr><td><p>092369/2017</p></td><td><p>PM CHAPADÃO DO CÉU</p></td><td><p>GO</p></td></tr></table>
+| RELAÇÃO DAS ENTIDADES APTAS A SEGUNDA FASE DO CERTAME |  |  |
+| --- | --- | --- |
+| PROPOSTAS REGIÃO CENTRO OESTE |  |  |
+| PROPOSTA | PREFEITURA | ESTADO |
+| 091646/2017 | PM AMORINOPOLIS | GO |
+| 092079/2017 | PM ARAGARÇAS | GO |
+| 092099/2017 | PM ARAGOIANIA | GO |
+| 092109/2017 | PM BELA VISTA DE GOIAS | GO |
+| 092133/2017 | PM BONOPOLIS | GO |
+| 092230/2017 | PM BURITI ALEGRE | GO |
+| 092297/2017 | PM BURITINOPÓLIS | GO |
+| 092321/2017 | PM CACHOEIRA DOURADA | GO |
+| 092306/2017 | PM CAMPESTRE DE GOIAS | GO |
+| 092315/2017 | PM CAMPINAÇU | GO |
+| 092334/2017 | PM CAMPOS BELOS | GO |
+| 092341/2017 | PM CAMPOS VERDES | GO |
+| 092347/2017 | PM CEZARINA | GO |
+| 092106/2017 | PM CIDADE OCIDENTAL | GO |
+| 092369/2017 | PM CHAPADÃO DO CÉU | GO |
 
-<table><tr></tr><tr><td><p>092396/2017</p></td><td><p>PM CÓRREGO DO OURO</p></td><td><p>GO</p></td></tr><tr><td><p>092367/2017</p></td><td><p>PM FAINA</p></td><td><p>GO</p></td></tr><tr><td><p>092414/2017</p></td><td><p>PM FORMOSA</p></td><td><p>GO </p></td></tr><tr><td><p>092386/2017</p></td><td><p>PM GOIANIRA</p></td><td><p>GO</p></td></tr><tr><td><p>092378/2017</p></td><td><p>PM GOIANOPÓLIS</p></td><td><p>GO</p></td></tr><tr><td><p>092374/2017</p></td><td><p>PM GOUVELÂNDIA </p></td><td><p>GO</p></td></tr><tr><td><p>092394/2017</p></td><td><p>PM GUAPÓ</p></td><td><p>GO</p></td></tr><tr><td><p>092403/2017</p></td><td><p>PM IPORÁ</p></td><td><p>GO</p></td></tr><tr><td><p>092416/2017</p></td><td><p>PM ITARUMÃ</p></td><td><p>GO</p></td></tr><tr><td><p>091265/2017</p></td><td><p>PM JARAGUÁ</p></td><td><p>GO</p></td></tr><tr><td><p>092423/2017</p></td><td><p>PM LEOPOLDO DE BULHÕES</p></td><td><p>GO </p></td></tr><tr><td><p>091421/2017</p></td><td><p>PM LUZIANIA</p></td><td><p>GO</p></td></tr><tr><td><p>092409/2017</p></td><td><p>PM MONTE ALEGRE DE GOIÁS</p></td><td><p>GO</p></td></tr><tr><td><p>092249/2017</p></td><td><p>PM MONTES CLAROS DE GOÍAS</p></td><td><p>GO</p></td></tr><tr><td><p>092404/2017</p></td><td><p>PM MORRO AGUDO DE GOIÁS</p></td><td><p>GO</p></td></tr><tr><td><p>092387/2017</p></td><td><p>PM MUNDO NOVO</p></td><td><p>GO </p></td></tr><tr><td><p>092371/2017</p></td><td><p>PM NOVA CRIXAS</p></td><td><p>GO</p></td></tr><tr><td><p>089085/2017</p></td><td><p>PM NOVO GAMA</p></td><td><p>GO</p></td></tr><tr><td><p>092351/2017</p></td><td><p>PM PARAÚNA</p></td><td><p>GO</p></td></tr><tr><td><p>092327/2017</p></td><td><p>PM PILAR DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>092308/2017</p></td><td><p>PM PIRACANJUBA</p></td><td><p>GO</p></td></tr><tr><td><p>092299/2017</p></td><td><p>PM PORANGATU</p></td><td><p>GO</p></td></tr><tr><td><p>092430/2017</p></td><td><p>PM SÃO FRANCISCO DE GOIÁS</p></td><td><p>GO</p></td></tr><tr><td><p>092168/2017</p></td><td><p>PM SÃO MIGUEL DO PASSA QUATRO</p></td><td><p>GO</p></td></tr><tr><td><p>092257/2017</p></td><td><p>PM SANTA ROSA DE GOIÁS</p></td><td><p>GO</p></td></tr><tr><td><p>092272/2017</p></td><td><p>PM SANTA RITA DO ARAGUAIA</p></td><td><p>GO</p></td></tr><tr><td><p>092191/2017</p></td><td><p>PM SANTO ANTONIO DA BARRA</p></td><td><p>GO</p></td></tr><tr><td><p>092112/2017</p></td><td><p>PM SILVANIA</p></td><td><p>GO</p></td></tr><tr><td><p>092097/2017</p></td><td><p>PM TEREZOPOLIS DE GOIAS</p></td><td><p>GO</p></td></tr><tr><td><p>092293/2017</p></td><td><p>PM TRINDADE</p></td><td><p>GO</p></td></tr><tr><td><p>092090/2017</p></td><td><p>PM VARJÃO</p></td><td><p>GO</p></td></tr><tr><td><p>090449/2017</p></td><td><p>PM ARAL MOREIRA </p></td><td><p>MS</p></td></tr><tr><td><p>091308/2017</p></td><td><p>PM CORONEL SAPUCAIA</p></td><td><p>MS</p></td></tr><tr><td><p>091417/2017</p></td><td><p>PM CHAPADAO DO SUL</p></td><td><p>MS</p></td></tr><tr><td><p>091775/2017</p></td><td><p>PM SAO GABRIEL DO OESTE</p></td><td><p>MS</p></td></tr><tr><td><p>090947/2017</p></td><td><p>PM CANABRAVA DO NORTE</p></td><td><p>MT</p></td></tr><tr><td><p>090232/2017</p></td><td><p>PM CONFRESA </p></td><td><p>MT</p></td></tr><tr><td><p>092081/2017</p></td><td><p>PM CLAUDIA</p></td><td><p>MT</p></td></tr><tr><td><p>090866/2017</p></td><td><p>PM CUIABA</p></td><td><p>MT</p></td></tr><tr><td><p>092491/2017</p></td><td><p>PM SÃO FELIX DO ARAGUAIA</p></td><td><p>MT</p></td></tr><tr><td><p>092195/2017</p></td><td><p>PM SORRISO</p></td><td><p>MT</p></td></tr><tr><td><p>092184/2017</p></td><td><p>PM VERA</p></td><td><p>MT</p></td></tr><tr><td><p>091151/2017</p></td><td><p>PM VILA RICA</p></td><td><p>MT</p></td></tr></table>
+| 092396/2017 | PM CÓRREGO DO OURO | GO |
+| --- | --- | --- |
+| 092367/2017 | PM FAINA | GO |
+| 092414/2017 | PM FORMOSA | GO |
+| 092386/2017 | PM GOIANIRA | GO |
+| 092378/2017 | PM GOIANOPÓLIS | GO |
+| 092374/2017 | PM GOUVELÂNDIA | GO |
+| 092394/2017 | PM GUAPÓ | GO |
+| 092403/2017 | PM IPORÁ | GO |
+| 092416/2017 | PM ITARUMÃ | GO |
+| 091265/2017 | PM JARAGUÁ | GO |
+| 092423/2017 | PM LEOPOLDO DE BULHÕES | GO |
+| 091421/2017 | PM LUZIANIA | GO |
+| 092409/2017 | PM MONTE ALEGRE DE GOIÁS | GO |
+| 092249/2017 | PM MONTES CLAROS DE GOÍAS | GO |
+| 092404/2017 | PM MORRO AGUDO DE GOIÁS | GO |
+| 092387/2017 | PM MUNDO NOVO | GO |
+| 092371/2017 | PM NOVA CRIXAS | GO |
+| 089085/2017 | PM NOVO GAMA | GO |
+| 092351/2017 | PM PARAÚNA | GO |
+| 092327/2017 | PM PILAR DE GOIAS | GO |
+| 092308/2017 | PM PIRACANJUBA | GO |
+| 092299/2017 | PM PORANGATU | GO |
+| 092430/2017 | PM SÃO FRANCISCO DE GOIÁS | GO |
+| 092168/2017 | PM SÃO MIGUEL DO PASSA QUATRO | GO |
+| 092257/2017 | PM SANTA ROSA DE GOIÁS | GO |
+| 092272/2017 | PM SANTA RITA DO ARAGUAIA | GO |
+| 092191/2017 | PM SANTO ANTONIO DA BARRA | GO |
+| 092112/2017 | PM SILVANIA | GO |
+| 092097/2017 | PM TEREZOPOLIS DE GOIAS | GO |
+| 092293/2017 | PM TRINDADE | GO |
+| 092090/2017 | PM VARJÃO | GO |
+| 090449/2017 | PM ARAL MOREIRA | MS |
+| 091308/2017 | PM CORONEL SAPUCAIA | MS |
+| 091417/2017 | PM CHAPADAO DO SUL | MS |
+| 091775/2017 | PM SAO GABRIEL DO OESTE | MS |
+| 090947/2017 | PM CANABRAVA DO NORTE | MT |
+| 090232/2017 | PM CONFRESA | MT |
+| 092081/2017 | PM CLAUDIA | MT |
+| 090866/2017 | PM CUIABA | MT |
+| 092491/2017 | PM SÃO FELIX DO ARAGUAIA | MT |
+| 092195/2017 | PM SORRISO | MT |
+| 092184/2017 | PM VERA | MT |
+| 091151/2017 | PM VILA RICA | MT |
 
-<table><tr></tr><tr><td><p>PROPOSTAS REGIÃO NORDESTE</p></td></tr><tr><td><p>PROPOSTA</p></td><td><p>PREFEITURA</p></td><td><p>ESTADO</p></td></tr><tr><td><p>092245/2017</p></td><td><p>PM ARAPIRACA</p></td><td><p>AL</p></td></tr><tr><td><p>091961/2017</p></td><td><p>PM DOIS RIACHOS</p></td><td><p>AL</p></td></tr><tr><td><p>091996/2017</p></td><td><p>PM JACARÉ DOS HOMENS</p></td><td><p>AL</p></td></tr><tr><td><p>092286/2017</p></td><td><p>PM MACEIO</p></td><td><p>AL</p></td></tr><tr><td><p>092037/2017</p></td><td><p>PM MAJOR IZIDORO</p></td><td><p>AL</p></td></tr><tr><td><p>091978/2017</p></td><td><p>PM OLHO D''AGUA DAS FLORES</p></td><td><p>AL</p></td></tr><tr><td><p>092510/2017</p></td><td><p>PM OLIVENÇA</p></td><td><p>AL</p></td></tr><tr><td><p>091940/2017</p></td><td><p>PM POCO DAS TRINCHEIRAS</p></td><td><p>AL</p></td></tr><tr><td><p>091672/2017</p></td><td><p>PM RIO LARGO</p></td><td><p>AL</p></td></tr><tr><td><p>091985/2017</p></td><td><p>PM SENADOR RUI PALMEIRA</p></td><td><p>AL</p></td></tr><tr><td><p>092443/2017</p></td><td><p>PM AGUÁ FRIA</p></td><td><p>BA</p></td></tr><tr><td><p>092301/2017</p></td><td><p>PM ANGUERA</p></td><td><p>BA</p></td></tr><tr><td><p>092156/2017</p></td><td><p>PM BARREIRAS</p></td><td><p>BA</p></td></tr><tr><td><p>092537/2017</p></td><td><p>PM BIRITINGA</p></td><td><p>BA</p></td></tr><tr><td><p>090652/2017</p></td><td><p>PM BOQUIRA </p></td><td><p>BA</p></td></tr><tr><td><p>091378/2017</p></td><td><p>PM CAMACARI</p></td><td><p>BA</p></td></tr><tr><td><p>091964/2017</p></td><td><p> PM CAMPO FORMOSO</p></td><td><p>BA</p></td></tr><tr><td><p>092528/2017</p></td><td><p>PM CANAVIEIRAS</p></td><td><p>BA</p></td></tr><tr><td><p>090662/2017</p></td><td><p>PM CANDEIAS</p></td><td><p>BA</p></td></tr><tr><td><p>092193/2017</p></td><td><p>PM CARAVELAS</p></td><td><p>BA</p></td></tr><tr><td><p>090451/2017</p></td><td><p>PM CASA NOVA </p></td><td><p>BA</p></td></tr><tr><td><p>092556/2017</p></td><td><p>PM CÍCERO DANTAS</p></td><td><p>BA</p></td></tr><tr><td><p>090914/2017</p></td><td><p>PM CATOLANDIA </p></td><td><p>BA</p></td></tr><tr><td><p>090648/2017</p></td><td><p>PM CATURAMA</p></td><td><p>BA</p></td></tr><tr><td><p>092261/2017</p></td><td><p>PM CORDEIROS</p></td><td><p>BA</p></td></tr><tr><td><p>091830/2017</p></td><td><p>PM CORONEL JOAO SA</p></td><td><p>BA</p></td></tr><tr><td><p>090654/2017</p></td><td><p>PM ENTRE RIOS </p></td><td><p>BA</p></td></tr><tr><td><p>090650/2017</p></td><td><p>PM FLORESTA AZUL </p></td><td><p>BA</p></td></tr><tr><td><p>092236/2017</p></td><td><p>PM IBIPEBA</p></td><td><p>BA</p></td></tr><tr><td><p>092484/2017</p></td><td><p>PM IBIRAPITANGA</p></td><td><p>BA</p></td></tr><tr><td><p>091984/2017</p></td><td><p>PM IGAPORA</p></td><td><p>BA</p></td></tr><tr><td><p>091907/2017</p></td><td><p>PM ITABERABA</p></td><td><p>BA</p></td></tr><tr><td><p>092485/2017</p></td><td><p>PM ITANHEM</p></td><td><p>BA</p></td></tr><tr><td><p>092265/2017</p></td><td><p>PM ITORORÓ</p></td><td><p>BA</p></td></tr><tr><td><p>092505/2017</p></td><td><p>PM JUAZEIRO</p></td><td><p>BA</p></td></tr><tr><td><p>092401/2017</p></td><td><p>PM LUIS EDUARDO MAGALHÃES</p></td><td><p>BA</p></td></tr><tr><td><p>092563/2017</p></td><td><p>PM MARAGOGIPE</p></td><td><p>BA</p></td></tr><tr><td><p>092488/2017</p></td><td><p>PM MIRANGABA</p></td><td><p>BA</p></td></tr><tr><td><p>091968/2017</p></td><td><p>PM MIRANTE</p></td><td><p>BA</p></td></tr><tr><td><p>092535/2017</p></td><td><p>PM MUNDO NOVO</p></td><td><p>BA</p></td></tr><tr><td><p>091895/2017</p></td><td><p>PM NOVA ITARANA</p></td><td><p>BA</p></td></tr><tr><td><p>092495/2017</p></td><td><p>PM PEDRÃO </p></td><td><p>BA</p></td></tr><tr><td><p>092019/2017</p></td><td><p>PM POJUCA</p></td><td><p>BA</p></td></tr><tr><td><p>091680/2017</p></td><td><p>PM PLANALTINO</p></td><td><p>BA</p></td></tr><tr><td><p>091041/2017</p></td><td><p>PM PRADO</p></td><td><p>BA</p></td></tr><tr><td><p>091319/2017</p></td><td><p>PM PRESIDENTE DUTRA</p></td><td><p>BA</p></td></tr><tr><td><p>091534/2017</p></td><td><p>PM QUIXABEIRA</p></td><td><p>BA</p></td></tr><tr><td><p>092514/2017</p></td><td><p>PM RETIROLÂNDIA</p></td><td><p>BA</p></td></tr><tr><td><p>091395/2017</p></td><td><p>PM RIO DO PIRES</p></td><td><p>BA</p></td></tr><tr><td><p>092521/2017</p></td><td><p>PM RIO REAL</p></td><td><p>BA</p></td></tr><tr><td><p>092478/2017</p></td><td><p>PM SÃO DOMINGOS</p></td><td><p>BA</p></td></tr><tr><td><p>092239/2017</p></td><td><p>PM SANTO AMARO</p></td><td><p>BA</p></td></tr><tr><td><p>090655/2017</p></td><td><p>PM SAO GONCALO DOS CAMPOS</p></td><td><p>BA</p></td></tr><tr><td><p>090657/2017</p></td><td><p>PM SAO SEBASTIAO DO PASSE </p></td><td><p>BA</p></td></tr><tr><td><p>092564/2017</p></td><td><p>PM SEBASTIÃO LARANJEIRAS</p></td><td><p>BA</p></td></tr><tr><td><p>088687/2017</p></td><td><p>PM SERRA DO RAMALHO</p></td><td><p>BA</p></td></tr><tr><td><p>092507/2017</p></td><td><p>PM URUCUCA</p></td><td><p>BA</p></td></tr><tr><td><p>092512/2017</p></td><td><p>PM VALENTE</p></td><td><p>BA</p></td></tr><tr><td><p>092506/2017</p></td><td><p>PM XIQUE-XIQUE</p></td><td><p>BA</p></td></tr><tr><td><p>092501/2017</p></td><td><p>PM ABAIARA</p></td><td><p>CE</p></td></tr><tr><td><p>092248/2017</p></td><td><p>PM ACARAPÉ</p></td><td><p>CE</p></td></tr><tr><td><p>092441/2017</p></td><td><p>PM ACARAÚ</p></td><td><p>CE</p></td></tr><tr><td><p>092003/2017</p></td><td><p>PM ACOPIARA</p></td><td><p>CE</p></td></tr><tr><td><p>092270/2017</p></td><td><p>PM AQUIRAZ</p></td><td><p>CE</p></td></tr><tr><td><p>091350/2017</p></td><td><p>PM ALCANTARAS</p></td><td><p>CE</p></td></tr><tr><td><p>092166/2017</p></td><td><p>PM ALTO SANTO</p></td><td><p>CE</p></td></tr><tr><td><p>089387/2017</p></td><td><p>PM ANTONINA DO NORTE </p></td><td><p>CE</p></td></tr><tr><td><p>092197/2017</p></td><td><p>PM ARACATI</p></td><td><p>CE</p></td></tr><tr><td><p>092539/2017</p></td><td><p>PM ARACOIABA</p></td><td><p>CE</p></td></tr><tr><td><p>091133/2017</p></td><td><p>PM ARARIPE</p></td><td><p>CE</p></td></tr><tr><td><p>091834/2017</p></td><td><p>PM ARATUBA</p></td><td><p>CE</p></td></tr><tr><td><p>089614/2017</p></td><td><p>PM ASSARE </p></td><td><p>CE</p></td></tr><tr><td><p>092439/2017</p></td><td><p>PM AURORA</p></td><td><p>CE</p></td></tr><tr><td><p>091886/2017</p></td><td><p>PM BANABUIU</p></td><td><p>CE</p></td></tr><tr><td><p>092014/2017</p></td><td><p>PM BATURITÉ</p></td><td><p>CE</p></td></tr><tr><td><p>092332/2017</p></td><td><p>PM BARROQUINHA</p></td><td><p>CE</p></td></tr><tr><td><p>092534/2017</p></td><td><p>PM BARRO</p></td><td><p>CE</p></td></tr><tr><td><p>091434/2017</p></td><td><p>PM BEBERIBE</p></td><td><p>CE</p></td></tr><tr><td><p>092017/2017</p></td><td><p>PM BREJO SANTO</p></td><td><p>CE</p></td></tr><tr><td><p>092360/2017</p></td><td><p>PM CARIUS</p></td><td><p>CE</p></td></tr><tr><td><p>089547/2017</p></td><td><p>PM CAMPOS SALES </p></td><td><p>CE</p></td></tr><tr><td><p>092476/2017</p></td><td><p>PM CAPISTRANO</p></td><td><p>CE</p></td></tr></table>
+| PROPOSTAS REGIÃO NORDESTE |  |  |
+| --- | --- | --- |
+| PROPOSTA | PREFEITURA | ESTADO |
+| 092245/2017 | PM ARAPIRACA | AL |
+| 091961/2017 | PM DOIS RIACHOS | AL |
+| 091996/2017 | PM JACARÉ DOS HOMENS | AL |
+| 092286/2017 | PM MACEIO | AL |
+| 092037/2017 | PM MAJOR IZIDORO | AL |
+| 091978/2017 | PM OLHO D''AGUA DAS FLORES | AL |
+| 092510/2017 | PM OLIVENÇA | AL |
+| 091940/2017 | PM POCO DAS TRINCHEIRAS | AL |
+| 091672/2017 | PM RIO LARGO | AL |
+| 091985/2017 | PM SENADOR RUI PALMEIRA | AL |
+| 092443/2017 | PM AGUÁ FRIA | BA |
+| 092301/2017 | PM ANGUERA | BA |
+| 092156/2017 | PM BARREIRAS | BA |
+| 092537/2017 | PM BIRITINGA | BA |
+| 090652/2017 | PM BOQUIRA | BA |
+| 091378/2017 | PM CAMACARI | BA |
+| 091964/2017 | PM CAMPO FORMOSO | BA |
+| 092528/2017 | PM CANAVIEIRAS | BA |
+| 090662/2017 | PM CANDEIAS | BA |
+| 092193/2017 | PM CARAVELAS | BA |
+| 090451/2017 | PM CASA NOVA | BA |
+| 092556/2017 | PM CÍCERO DANTAS | BA |
+| 090914/2017 | PM CATOLANDIA | BA |
+| 090648/2017 | PM CATURAMA | BA |
+| 092261/2017 | PM CORDEIROS | BA |
+| 091830/2017 | PM CORONEL JOAO SA | BA |
+| 090654/2017 | PM ENTRE RIOS | BA |
+| 090650/2017 | PM FLORESTA AZUL | BA |
+| 092236/2017 | PM IBIPEBA | BA |
+| 092484/2017 | PM IBIRAPITANGA | BA |
+| 091984/2017 | PM IGAPORA | BA |
+| 091907/2017 | PM ITABERABA | BA |
+| 092485/2017 | PM ITANHEM | BA |
+| 092265/2017 | PM ITORORÓ | BA |
+| 092505/2017 | PM JUAZEIRO | BA |
+| 092401/2017 | PM LUIS EDUARDO MAGALHÃES | BA |
+| 092563/2017 | PM MARAGOGIPE | BA |
+| 092488/2017 | PM MIRANGABA | BA |
+| 091968/2017 | PM MIRANTE | BA |
+| 092535/2017 | PM MUNDO NOVO | BA |
+| 091895/2017 | PM NOVA ITARANA | BA |
+| 092495/2017 | PM PEDRÃO | BA |
+| 092019/2017 | PM POJUCA | BA |
+| 091680/2017 | PM PLANALTINO | BA |
+| 091041/2017 | PM PRADO | BA |
+| 091319/2017 | PM PRESIDENTE DUTRA | BA |
+| 091534/2017 | PM QUIXABEIRA | BA |
+| 092514/2017 | PM RETIROLÂNDIA | BA |
+| 091395/2017 | PM RIO DO PIRES | BA |
+| 092521/2017 | PM RIO REAL | BA |
+| 092478/2017 | PM SÃO DOMINGOS | BA |
+| 092239/2017 | PM SANTO AMARO | BA |
+| 090655/2017 | PM SAO GONCALO DOS CAMPOS | BA |
+| 090657/2017 | PM SAO SEBASTIAO DO PASSE | BA |
+| 092564/2017 | PM SEBASTIÃO LARANJEIRAS | BA |
+| 088687/2017 | PM SERRA DO RAMALHO | BA |
+| 092507/2017 | PM URUCUCA | BA |
+| 092512/2017 | PM VALENTE | BA |
+| 092506/2017 | PM XIQUE-XIQUE | BA |
+| 092501/2017 | PM ABAIARA | CE |
+| 092248/2017 | PM ACARAPÉ | CE |
+| 092441/2017 | PM ACARAÚ | CE |
+| 092003/2017 | PM ACOPIARA | CE |
+| 092270/2017 | PM AQUIRAZ | CE |
+| 091350/2017 | PM ALCANTARAS | CE |
+| 092166/2017 | PM ALTO SANTO | CE |
+| 089387/2017 | PM ANTONINA DO NORTE | CE |
+| 092197/2017 | PM ARACATI | CE |
+| 092539/2017 | PM ARACOIABA | CE |
+| 091133/2017 | PM ARARIPE | CE |
+| 091834/2017 | PM ARATUBA | CE |
+| 089614/2017 | PM ASSARE | CE |
+| 092439/2017 | PM AURORA | CE |
+| 091886/2017 | PM BANABUIU | CE |
+| 092014/2017 | PM BATURITÉ | CE |
+| 092332/2017 | PM BARROQUINHA | CE |
+| 092534/2017 | PM BARRO | CE |
+| 091434/2017 | PM BEBERIBE | CE |
+| 092017/2017 | PM BREJO SANTO | CE |
+| 092360/2017 | PM CARIUS | CE |
+| 089547/2017 | PM CAMPOS SALES | CE |
+| 092476/2017 | PM CAPISTRANO | CE |
 
-<table><tr><td><p> 092554/2017</p></td><td><p>PM CARIRÉ</p></td><td><p>CE</p></td></tr><tr><td><p> 092451/2017</p></td><td><p>PM CARNAUBAL</p></td><td><p>CE</p></td></tr><tr><td><p> 092187/2017</p></td><td><p>PM CARIRIAÇU</p></td><td><p>CE</p></td></tr><tr><td><p> 091233/2017</p></td><td><p>PM CATARINA</p></td><td><p>CE</p></td></tr><tr><td><p> 092163/2017</p></td><td><p>PM CATUNDA</p></td><td><p>CE</p></td></tr><tr><td><p> 090620/2017</p></td><td><p>PM CAUCAIA</p></td><td><p>CE</p></td></tr><tr><td><p> 092254/2017</p></td><td><p>PM CRATO</p></td><td><p>CE</p></td></tr><tr><td><p> 091216/2017</p></td><td><p>PM DEPUTADO IRAPUAN PINHEIRO</p></td><td><p>CE</p></td></tr><tr><td><p> 092465/2017</p></td><td><p>PM EUSÉBIO</p></td><td><p>CE</p></td></tr><tr><td><p> 092010/2017</p></td><td><p>PM FORTIM</p></td><td><p>CE</p></td></tr><tr><td><p> 091206/2017</p></td><td><p>PM GUAIUBA</p></td><td><p>CE</p></td></tr><tr><td><p> 092418/2017</p></td><td><p>PM GUARACIABA DO NORTE</p></td><td><p>CE</p></td></tr><tr><td><p> 091986/2017</p></td><td><p> PM GRACA</p></td><td><p>CE</p></td></tr><tr><td><p> 092005/2017</p></td><td><p>PM GRANJA</p></td><td><p>CE</p></td></tr><tr><td><p> 092389/2017</p></td><td><p>PM GRANJEIRO</p></td><td><p>CE</p></td></tr><tr><td><p> 092398/2017</p></td><td><p>PM GROAIRAS</p></td><td><p>CE</p></td></tr><tr><td><p> 092500/2017</p></td><td><p>PM IBARETAMA</p></td><td><p>CE</p></td></tr><tr><td><p> 091609/2017</p></td><td><p>PM IBIAPINA</p></td><td><p>CE</p></td></tr><tr><td><p> 091599/2017</p></td><td><p>PM IBICUITINGA</p></td><td><p>CE</p></td></tr><tr><td><p> 092548/2017</p></td><td><p>PM ICAPUI</p></td><td><p>CE</p></td></tr><tr><td><p> 091959/2017</p></td><td><p>PM ICÓ</p></td><td><p>CE</p></td></tr><tr><td><p> 092266/2017</p></td><td><p>PM IGUATU</p></td><td><p>CE</p></td></tr><tr><td><p> 092517/2017</p></td><td><p>PM INDEPENDÊNCIA</p></td><td><p>CE</p></td></tr><tr><td><p> 091795/2017</p></td><td><p>PM ITAPAJE</p></td><td><p>CE</p></td></tr><tr><td><p> 091995/2017</p></td><td><p>PM ITAPIPOCA</p></td><td><p>CE</p></td></tr><tr><td><p> 091774/2017</p></td><td><p>PM ITAPIUNA</p></td><td><p>CE</p></td></tr><tr><td><p> 090660/2017</p></td><td><p>PM ITATIRA </p></td><td><p>CE</p></td></tr><tr><td><p> 091807/2017</p></td><td><p>PM JAGUARIBARA</p></td><td><p>CE</p></td></tr><tr><td><p> 092522/2017</p></td><td><p>PM JAGUARETAMA</p></td><td><p>CE</p></td></tr><tr><td><p> 091739/2017</p></td><td><p>PM JARDIM</p></td><td><p>CE</p></td></tr><tr><td><p> 091694/2017</p></td><td><p>PM LIMOEIRO DO NORTE</p></td><td><p>CE</p></td></tr><tr><td><p> 092246/2017</p></td><td><p>PM MARANGUAPE</p></td><td><p>CE</p></td></tr><tr><td><p> 092235/2017</p></td><td><p>PM MARCO</p></td><td><p>CE</p></td></tr><tr><td><p> 092116/2017</p></td><td><p>PM MASSAPE</p></td><td><p>CE</p></td></tr><tr><td><p> 092288/2017</p></td><td><p>PM MIRAÍMA</p></td><td><p>CE</p></td></tr><tr><td><p> 091550/2017</p></td><td><p>PM MISSAO VELHA</p></td><td><p>CE</p></td></tr><tr><td><p> 092422/2017</p></td><td><p>PM MOMBAÇA</p></td><td><p>CE</p></td></tr><tr><td><p> 091361/2017</p></td><td><p>PM MORAUJO</p></td><td><p>CE</p></td></tr><tr><td><p> 092479/2017</p></td><td><p>PM MUCAMBO</p></td><td><p>CE</p></td></tr><tr><td><p> 089159/2017</p></td><td><p>PM NOVA OLINDA</p></td><td><p>CE</p></td></tr><tr><td><p> 091659/2017</p></td><td><p>PM IPAUMIRIM</p></td><td><p>CE</p></td></tr><tr><td><p> 091689/2017</p></td><td><p>PM IPU</p></td><td><p>CE</p></td></tr><tr><td><p> 091884/2017</p></td><td><p>PM OCARA</p></td><td><p>CE</p></td></tr><tr><td><p> 091728/2017</p></td><td><p>PM OROS</p></td><td><p>CE</p></td></tr><tr><td><p> 091674/2017</p></td><td><p>PM PACAJUS</p></td><td><p>CE</p></td></tr><tr><td><p> 091836/2017</p></td><td><p>PM PACATUBA</p></td><td><p>CE</p></td></tr><tr><td><p> 092502/2017</p></td><td><p>PM PACOTI</p></td><td><p>CE</p></td></tr><tr><td><p> 092100/2017</p></td><td><p>PM PALMACIA</p></td><td><p>CE</p></td></tr><tr><td><p> 091592/2017</p></td><td><p>PM PARACURU</p></td><td><p>CE</p></td></tr><tr><td><p> 091055/2017</p></td><td><p>PM PEREIRO</p></td><td><p>CE</p></td></tr><tr><td><p> 092471/2017</p></td><td><p>PM PIQUET CARNEIRO</p></td><td><p>CE</p></td></tr><tr><td><p> 089153/2017</p></td><td><p>PM POTENGI</p></td><td><p>CE</p></td></tr><tr><td><p> 092461/2017</p></td><td><p>PM QUITERIANOPÓLIS</p></td><td><p>CE</p></td></tr><tr><td><p> 091678/2017</p></td><td><p>PM QUIXADA</p></td><td><p>CE</p></td></tr><tr><td><p> 091769/2017</p></td><td><p>PM QUIXERAMOBIM</p></td><td><p>CE</p></td></tr><tr><td><p> 092390/2017</p></td><td><p>PM QUIXERE</p></td><td><p>CE</p></td></tr><tr><td><p> 091999/2017</p></td><td><p>PM REDENÇÃO</p></td><td><p>CE</p></td></tr><tr><td><p> 091761/2017</p></td><td><p>PM SALITRE</p></td><td><p>CE</p></td></tr><tr><td><p> 092350/2017</p></td><td><p>PM SÃO JOÃO DO JAGUARIBE</p></td><td><p>CE</p></td></tr><tr><td><p> 092174/2017</p></td><td><p>PM SÃO LUIS DO CURU</p></td><td><p>CE</p></td></tr><tr><td><p> 092525/2017</p></td><td><p>PM TAUA</p></td><td><p>CE</p></td></tr><tr><td><p> 091372/2017</p></td><td><p>PM TEJUCUOCA</p></td><td><p>CE</p></td></tr><tr><td><p> 092463/2017</p></td><td><p>PM TIANGUÁ</p></td><td><p>CE</p></td></tr><tr><td><p> 091815/2017</p></td><td><p>PM TRAIRI</p></td><td><p>CE</p></td></tr><tr><td><p> 092137/2017</p></td><td><p>PM TURURU</p></td><td><p>CE</p></td></tr><tr><td><p> 092238/2017</p></td><td><p>PM UBAJARA</p></td><td><p>CE</p></td></tr><tr><td><p> 092122/2017</p></td><td><p>PM URUOCA</p></td><td><p>CE</p></td></tr><tr><td><p> 092474/2017</p></td><td><p>PM VARZEA ALEGRE</p></td><td><p>CE</p></td></tr><tr><td><p> 092006/2017</p></td><td><p>PM ALDEIAS ALTAS</p></td><td><p>MA</p></td></tr><tr><td><p> 091449/2017</p></td><td><p>PM AMARANTE DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p> 091825/2017</p></td><td><p>PM BURITI</p></td><td><p>MA</p></td></tr><tr><td><p> 091444/2017</p></td><td><p>PM BURITIRANA</p></td><td><p>MA</p></td></tr><tr><td><p> 091453/2017</p></td><td><p>PM CAMPESTRE DO MARANHAO</p></td><td><p>MA</p></td></tr><tr><td><p> 091456/2017</p></td><td><p>PM CIDELANDIA</p></td><td><p>MA</p></td></tr><tr><td><p> 092400/2017</p></td><td><p>PM CODÓ</p></td><td><p>MA</p></td></tr><tr><td><p> 092311/2017</p></td><td><p>PM ESPERANTINOPÓLIS</p></td><td><p>MA</p></td></tr><tr><td><p> 091569/2017</p></td><td><p>PM FORMOSA DA SERRA NEGRA</p></td><td><p>MA</p></td></tr><tr><td><p> 091458/2017</p></td><td><p>PM JOAO LISBOA</p></td><td><p>MA</p></td></tr><tr><td><p> 091579/2017</p></td><td><p> PM LAJEADO NOVO</p></td><td><p>MA</p></td></tr><tr><td><p> 091461/2017</p></td><td><p>PM MONTES ALTOS</p></td><td><p>MA</p></td></tr><tr><td><p> 091971/2017</p></td><td><p>PM ROSARIO</p></td><td><p>MA</p></td></tr><tr><td><p> 089760/2017</p></td><td><p>PM SAO JOAO DO SOTER </p></td><td><p>MA</p></td></tr><tr><td><p> 091554/2017</p></td><td><p>PM SAO PEDRO DA AGUA BRANCA</p></td><td><p>MA</p></td></tr><tr><td><p> 092018/2017</p></td><td><p>PM SÃO RAIMUNDO DO DOCA BEZERRA</p></td><td><p>MA</p></td></tr><tr><td><p> 091245/2017</p></td><td><p>PM SAO ROBERTO</p></td><td><p>MA</p></td></tr><tr><td><p> 091976/2017</p></td><td><p>PM SENADOR LA ROCQUE</p></td><td><p>MA</p></td></tr><tr><td><p> 091561/2017</p></td><td><p>PM SITIO NOVO</p></td><td><p>MA</p></td></tr><tr><td><p> 089193/2017</p></td><td><p>PM VARGEM GRANDE</p></td><td><p>MA</p></td></tr><tr><td><p> 091526/2017</p></td><td><p>PM AGUIAR</p></td><td><p>PB</p></td></tr><tr><td><p> 092069/2017</p></td><td><p>PM ALAGOINHA</p></td><td><p>PB</p></td></tr><tr><td><p> 092077/2017</p></td><td><p>PM ALCANTIL </p></td><td><p>PB</p></td></tr><tr><td><p> 092201/2017</p></td><td><p>PM ARAÇAGI</p></td><td><p>PB</p></td></tr><tr><td><p> 092384/2017</p></td><td><p>PM ARARA</p></td><td><p>PB</p></td></tr><tr><td><p> 092338/2017</p></td><td><p>PM ARARUNA</p></td><td><p>PB</p></td></tr><tr><td><p> 091692/2017</p></td><td><p>PM AREIA DE BARAUNAS</p></td><td><p>PB</p></td></tr><tr><td><p> 092480/2017</p></td><td><p>PM BARRA DE SANTANA</p></td><td><p>PB</p></td></tr><tr><td><p> 092362/2017</p></td><td><p>PM BARRA DE SANTA ROSA</p></td><td><p>PB</p></td></tr><tr><td><p> 091783/2017</p></td><td><p>PM BAYEUX</p></td><td><p>PB</p></td></tr><tr><td><p> 091653/2017</p></td><td><p>PM BOA VENTURA</p></td><td><p>PB</p></td></tr><tr><td><p> 092361/2017</p></td><td><p>PM BOA VISTA</p></td><td><p>PB</p></td></tr><tr><td><p> 092356/2017</p></td><td><p>PM BOM JESUS</p></td><td><p>PB</p></td></tr><tr><td><p> 091664/2017</p></td><td><p>PM BOM SUCESSO</p></td><td><p>PB</p></td></tr><tr><td><p> 092342/2017</p></td><td><p>PM BONITO DE SANTA FÉ</p></td><td><p>PB</p></td></tr><tr><td><p> 091380/2017</p></td><td><p>PM BREJO DOS SANTOS</p></td><td><p>PB</p></td></tr><tr><td><p> 092385/2017</p></td><td><p>PM CABEDELO</p></td><td><p>PB</p></td></tr><tr><td><p> 091693/2017</p></td><td><p>PM CACIMBA DE AREIA</p></td><td><p>PB</p></td></tr><tr><td><p> 092335/2017</p></td><td><p>PM CAÇIMBA DE DENTRO</p></td><td><p>PB</p></td></tr><tr><td><p> 091695/2017</p></td><td><p>PM CACIMBAS</p></td><td><p>PB</p></td></tr><tr><td><p> 092541/2017</p></td><td><p>PM CAMPINA GRANDE</p></td><td><p>PB</p></td></tr><tr><td><p> 091697/2017</p></td><td><p>PM CATINGUEIRA</p></td><td><p>PB</p></td></tr><tr><td><p> 091699/2017</p></td><td><p>PM CATOLE DO ROCHA</p></td><td><p>PB</p></td></tr><tr><td><p> 092325/2017</p></td><td><p>PM CONCEIÇÃO</p></td><td><p>PB</p></td></tr><tr><td><p> 091529/2017</p></td><td><p>PM CONGO</p></td><td><p>PB</p></td></tr><tr><td><p> 092309/2017</p></td><td><p>PM COXIXOLA</p></td><td><p>PB</p></td></tr><tr><td><p> 092402/2017</p></td><td><p>PM CUITE</p></td><td><p>PB</p></td></tr><tr><td><p> 091702/2017</p></td><td><p>PM EMAS</p></td><td><p>PB</p></td></tr><tr><td><p> 092208/2017</p></td><td><p>PM FAGUNDES</p></td><td><p>PB</p></td></tr><tr><td><p> 091705/2017</p></td><td><p>PM IBIARA</p></td><td><p>PB</p></td></tr><tr><td><p> 091993/2017</p></td><td><p>PM JOÃO PESSOA</p></td><td><p>PB</p></td></tr><tr><td><p> 091707/2017</p></td><td><p>PM JURU</p></td><td><p>PB</p></td></tr><tr><td><p> 091520/2017</p></td><td><p>PM LASTRO</p></td><td><p>PB</p></td></tr><tr><td><p> 091813/2017</p></td><td><p>PM LUCENA</p></td><td><p>PB</p></td></tr><tr><td><p> 091710/2017</p></td><td><p>PM LAGOA</p></td><td><p>PB</p></td></tr><tr><td><p> 091712/2017</p></td><td><p>PM MAE D''AGUA</p></td><td><p>PB</p></td></tr><tr><td><p> 091713/2017</p></td><td><p>PM MALTA</p></td><td><p>PB</p></td></tr><tr><td><p> 092189/2017</p></td><td><p>PM MAMANGUAPE</p></td><td><p>PB</p></td></tr><tr><td><p> 091532/2017</p></td><td><p>PM MANAIRA</p></td><td><p>PB</p></td></tr><tr><td><p> 091495/2017</p></td><td><p>PM MONTEIRO</p></td><td><p>PB</p></td></tr><tr><td><p> 091919/2017</p></td><td><p>PM MARIZOPOLIS</p></td><td><p>PB</p></td></tr><tr><td><p> 092183/2017</p></td><td><p>PM MATINHAS</p></td><td><p>PB</p></td></tr><tr><td><p> 092178/2017</p></td><td><p>PM MONTE HOREBE</p></td><td><p>PB</p></td></tr><tr><td><p> 092167/2017</p></td><td><p>PM NATUBA</p></td><td><p>PB</p></td></tr><tr><td><p> 092530/2017</p></td><td><p>PM PATOS</p></td><td><p>PB</p></td></tr><tr><td><p> 091980/2017</p></td><td><p>PM PAULISTA </p></td><td><p>PB</p></td></tr><tr><td><p> 092160/2017</p></td><td><p>PM PILÕES</p></td><td><p>PB</p></td></tr><tr><td><p> 092153/2017</p></td><td><p>PM REMÍGIO</p></td><td><p>PB</p></td></tr><tr><td><p> 092148/2017</p></td><td><p>PM RIACHO DOS CAVALOS</p></td><td><p>PB</p></td></tr><tr><td><p> 092144/2017</p></td><td><p>PM SALGADO DE SÃO FELIX</p></td><td><p>PB</p></td></tr><tr><td><p> 091730/2017</p></td><td><p>PM SANTA LUZIA</p></td><td><p>PB</p></td></tr><tr><td><p> 091733/2017</p></td><td><p>PM SANTANA DOS GARROTES</p></td><td><p>PB</p></td></tr><tr><td><p> 091732/2017</p></td><td><p>PM SANTANA DE MANGUEIRA</p></td><td><p>PB</p></td></tr><tr><td><p> 092135/2017</p></td><td><p>PM SÃO JOÃO DO RIO DO PEIXE</p></td><td><p>PB</p></td></tr><tr><td><p> 092121/2017</p></td><td><p>PM SÃO JOSÉ DA LAGOA TAPADA</p></td><td><p>PB</p></td></tr><tr><td><p> 091735/2017</p></td><td><p>PM SAO JOSE DO BONFIM</p></td><td><p>PB</p></td></tr><tr><td><p> 092118/2017</p></td><td><p>PM SÃO JOSÉ DOS RAMOS</p></td><td><p>PB</p></td></tr><tr><td><p> 091736/2017</p></td><td><p>PM SAO MAMEDE</p></td><td><p>PB</p></td></tr><tr><td><p> 092492/2017</p></td><td><p>PM SÃO MIGUEL DE TAIPU</p></td><td><p>PB</p></td></tr><tr><td><p> 092110/2017</p></td><td><p>PM SÃO SEBASTIÃO DO UMBUZEIRO</p></td><td><p>PB</p></td></tr><tr><td><p> 092104/2017</p></td><td><p>PM SERRA DA RAIZ</p></td><td><p>PB</p></td></tr><tr><td><p> 091737/2017</p></td><td><p>PM SERRA GRANDE</p></td><td><p>PB</p></td></tr><tr><td><p> 092095/2017</p></td><td><p>PM SERRARIA</p></td><td><p>PB</p></td></tr><tr><td><p> 092280/2017</p></td><td><p>PM SOLEDADE</p></td><td><p>PB</p></td></tr><tr><td><p> 092262/2017</p></td><td><p>PM TACIMA</p></td><td><p>PB</p></td></tr><tr><td><p> 091527/2017</p></td><td><p>PM TEIXEIRA</p></td><td><p>PB</p></td></tr><tr><td><p> 092087/2017</p></td><td><p>PM TENORIO</p></td><td><p>PB</p></td></tr><tr><td><p> 091871/2017</p></td><td><p>PM ZABELE</p></td><td><p>PB</p></td></tr><tr><td><p> 092186/2017</p></td><td><p>PM AGRESTINA</p></td><td><p>PE</p></td></tr><tr><td><p> 092022/2017</p></td><td><p>PM ALTINHO</p></td><td><p>PE</p></td></tr><tr><td><p> 091979/2017</p></td><td><p>PM ARARIPINA</p></td><td><p>PE</p></td></tr><tr><td><p> 091473/2017</p></td><td><p>PM BETANIA</p></td><td><p>PE</p></td></tr><tr><td><p> 092169/2017</p></td><td><p>PM BOM JARDIM</p></td><td><p>PE</p></td></tr><tr><td><p> 092205/2017</p></td><td><p>PM CANHOTINHO</p></td><td><p>PE</p></td></tr><tr><td><p> 090830/2017</p></td><td><p>PM CORTES</p></td><td><p>PE</p></td></tr></table>
+| 092554/2017 | PM CARIRÉ | CE |
+| --- | --- | --- |
+| 092451/2017 | PM CARNAUBAL | CE |
+| 092187/2017 | PM CARIRIAÇU | CE |
+| 091233/2017 | PM CATARINA | CE |
+| 092163/2017 | PM CATUNDA | CE |
+| 090620/2017 | PM CAUCAIA | CE |
+| 092254/2017 | PM CRATO | CE |
+| 091216/2017 | PM DEPUTADO IRAPUAN PINHEIRO | CE |
+| 092465/2017 | PM EUSÉBIO | CE |
+| 092010/2017 | PM FORTIM | CE |
+| 091206/2017 | PM GUAIUBA | CE |
+| 092418/2017 | PM GUARACIABA DO NORTE | CE |
+| 091986/2017 | PM GRACA | CE |
+| 092005/2017 | PM GRANJA | CE |
+| 092389/2017 | PM GRANJEIRO | CE |
+| 092398/2017 | PM GROAIRAS | CE |
+| 092500/2017 | PM IBARETAMA | CE |
+| 091609/2017 | PM IBIAPINA | CE |
+| 091599/2017 | PM IBICUITINGA | CE |
+| 092548/2017 | PM ICAPUI | CE |
+| 091959/2017 | PM ICÓ | CE |
+| 092266/2017 | PM IGUATU | CE |
+| 092517/2017 | PM INDEPENDÊNCIA | CE |
+| 091795/2017 | PM ITAPAJE | CE |
+| 091995/2017 | PM ITAPIPOCA | CE |
+| 091774/2017 | PM ITAPIUNA | CE |
+| 090660/2017 | PM ITATIRA | CE |
+| 091807/2017 | PM JAGUARIBARA | CE |
+| 092522/2017 | PM JAGUARETAMA | CE |
+| 091739/2017 | PM JARDIM | CE |
+| 091694/2017 | PM LIMOEIRO DO NORTE | CE |
+| 092246/2017 | PM MARANGUAPE | CE |
+| 092235/2017 | PM MARCO | CE |
+| 092116/2017 | PM MASSAPE | CE |
+| 092288/2017 | PM MIRAÍMA | CE |
+| 091550/2017 | PM MISSAO VELHA | CE |
+| 092422/2017 | PM MOMBAÇA | CE |
+| 091361/2017 | PM MORAUJO | CE |
+| 092479/2017 | PM MUCAMBO | CE |
+| 089159/2017 | PM NOVA OLINDA | CE |
+| 091659/2017 | PM IPAUMIRIM | CE |
+| 091689/2017 | PM IPU | CE |
+| 091884/2017 | PM OCARA | CE |
+| 091728/2017 | PM OROS | CE |
+| 091674/2017 | PM PACAJUS | CE |
+| 091836/2017 | PM PACATUBA | CE |
+| 092502/2017 | PM PACOTI | CE |
+| 092100/2017 | PM PALMACIA | CE |
+| 091592/2017 | PM PARACURU | CE |
+| 091055/2017 | PM PEREIRO | CE |
+| 092471/2017 | PM PIQUET CARNEIRO | CE |
+| 089153/2017 | PM POTENGI | CE |
+| 092461/2017 | PM QUITERIANOPÓLIS | CE |
+| 091678/2017 | PM QUIXADA | CE |
+| 091769/2017 | PM QUIXERAMOBIM | CE |
+| 092390/2017 | PM QUIXERE | CE |
+| 091999/2017 | PM REDENÇÃO | CE |
+| 091761/2017 | PM SALITRE | CE |
+| 092350/2017 | PM SÃO JOÃO DO JAGUARIBE | CE |
+| 092174/2017 | PM SÃO LUIS DO CURU | CE |
+| 092525/2017 | PM TAUA | CE |
+| 091372/2017 | PM TEJUCUOCA | CE |
+| 092463/2017 | PM TIANGUÁ | CE |
+| 091815/2017 | PM TRAIRI | CE |
+| 092137/2017 | PM TURURU | CE |
+| 092238/2017 | PM UBAJARA | CE |
+| 092122/2017 | PM URUOCA | CE |
+| 092474/2017 | PM VARZEA ALEGRE | CE |
+| 092006/2017 | PM ALDEIAS ALTAS | MA |
+| 091449/2017 | PM AMARANTE DO MARANHAO | MA |
+| 091825/2017 | PM BURITI | MA |
+| 091444/2017 | PM BURITIRANA | MA |
+| 091453/2017 | PM CAMPESTRE DO MARANHAO | MA |
+| 091456/2017 | PM CIDELANDIA | MA |
+| 092400/2017 | PM CODÓ | MA |
+| 092311/2017 | PM ESPERANTINOPÓLIS | MA |
+| 091569/2017 | PM FORMOSA DA SERRA NEGRA | MA |
+| 091458/2017 | PM JOAO LISBOA | MA |
+| 091579/2017 | PM LAJEADO NOVO | MA |
+| 091461/2017 | PM MONTES ALTOS | MA |
+| 091971/2017 | PM ROSARIO | MA |
+| 089760/2017 | PM SAO JOAO DO SOTER | MA |
+| 091554/2017 | PM SAO PEDRO DA AGUA BRANCA | MA |
+| 092018/2017 | PM SÃO RAIMUNDO DO DOCA BEZERRA | MA |
+| 091245/2017 | PM SAO ROBERTO | MA |
+| 091976/2017 | PM SENADOR LA ROCQUE | MA |
+| 091561/2017 | PM SITIO NOVO | MA |
+| 089193/2017 | PM VARGEM GRANDE | MA |
+| 091526/2017 | PM AGUIAR | PB |
+| 092069/2017 | PM ALAGOINHA | PB |
+| 092077/2017 | PM ALCANTIL | PB |
+| 092201/2017 | PM ARAÇAGI | PB |
+| 092384/2017 | PM ARARA | PB |
+| 092338/2017 | PM ARARUNA | PB |
+| 091692/2017 | PM AREIA DE BARAUNAS | PB |
+| 092480/2017 | PM BARRA DE SANTANA | PB |
+| 092362/2017 | PM BARRA DE SANTA ROSA | PB |
+| 091783/2017 | PM BAYEUX | PB |
+| 091653/2017 | PM BOA VENTURA | PB |
+| 092361/2017 | PM BOA VISTA | PB |
+| 092356/2017 | PM BOM JESUS | PB |
+| 091664/2017 | PM BOM SUCESSO | PB |
+| 092342/2017 | PM BONITO DE SANTA FÉ | PB |
+| 091380/2017 | PM BREJO DOS SANTOS | PB |
+| 092385/2017 | PM CABEDELO | PB |
+| 091693/2017 | PM CACIMBA DE AREIA | PB |
+| 092335/2017 | PM CAÇIMBA DE DENTRO | PB |
+| 091695/2017 | PM CACIMBAS | PB |
+| 092541/2017 | PM CAMPINA GRANDE | PB |
+| 091697/2017 | PM CATINGUEIRA | PB |
+| 091699/2017 | PM CATOLE DO ROCHA | PB |
+| 092325/2017 | PM CONCEIÇÃO | PB |
+| 091529/2017 | PM CONGO | PB |
+| 092309/2017 | PM COXIXOLA | PB |
+| 092402/2017 | PM CUITE | PB |
+| 091702/2017 | PM EMAS | PB |
+| 092208/2017 | PM FAGUNDES | PB |
+| 091705/2017 | PM IBIARA | PB |
+| 091993/2017 | PM JOÃO PESSOA | PB |
+| 091707/2017 | PM JURU | PB |
+| 091520/2017 | PM LASTRO | PB |
+| 091813/2017 | PM LUCENA | PB |
+| 091710/2017 | PM LAGOA | PB |
+| 091712/2017 | PM MAE D''AGUA | PB |
+| 091713/2017 | PM MALTA | PB |
+| 092189/2017 | PM MAMANGUAPE | PB |
+| 091532/2017 | PM MANAIRA | PB |
+| 091495/2017 | PM MONTEIRO | PB |
+| 091919/2017 | PM MARIZOPOLIS | PB |
+| 092183/2017 | PM MATINHAS | PB |
+| 092178/2017 | PM MONTE HOREBE | PB |
+| 092167/2017 | PM NATUBA | PB |
+| 092530/2017 | PM PATOS | PB |
+| 091980/2017 | PM PAULISTA | PB |
+| 092160/2017 | PM PILÕES | PB |
+| 092153/2017 | PM REMÍGIO | PB |
+| 092148/2017 | PM RIACHO DOS CAVALOS | PB |
+| 092144/2017 | PM SALGADO DE SÃO FELIX | PB |
+| 091730/2017 | PM SANTA LUZIA | PB |
+| 091733/2017 | PM SANTANA DOS GARROTES | PB |
+| 091732/2017 | PM SANTANA DE MANGUEIRA | PB |
+| 092135/2017 | PM SÃO JOÃO DO RIO DO PEIXE | PB |
+| 092121/2017 | PM SÃO JOSÉ DA LAGOA TAPADA | PB |
+| 091735/2017 | PM SAO JOSE DO BONFIM | PB |
+| 092118/2017 | PM SÃO JOSÉ DOS RAMOS | PB |
+| 091736/2017 | PM SAO MAMEDE | PB |
+| 092492/2017 | PM SÃO MIGUEL DE TAIPU | PB |
+| 092110/2017 | PM SÃO SEBASTIÃO DO UMBUZEIRO | PB |
+| 092104/2017 | PM SERRA DA RAIZ | PB |
+| 091737/2017 | PM SERRA GRANDE | PB |
+| 092095/2017 | PM SERRARIA | PB |
+| 092280/2017 | PM SOLEDADE | PB |
+| 092262/2017 | PM TACIMA | PB |
+| 091527/2017 | PM TEIXEIRA | PB |
+| 092087/2017 | PM TENORIO | PB |
+| 091871/2017 | PM ZABELE | PB |
+| 092186/2017 | PM AGRESTINA | PE |
+| 092022/2017 | PM ALTINHO | PE |
+| 091979/2017 | PM ARARIPINA | PE |
+| 091473/2017 | PM BETANIA | PE |
+| 092169/2017 | PM BOM JARDIM | PE |
+| 092205/2017 | PM CANHOTINHO | PE |
+| 090830/2017 | PM CORTES | PE |
 
-<table><tr><td><p> 091490/2017</p></td><td><p>PM DORMENTES</p></td><td><p>PE</p></td></tr><tr><td><p> 090833/2017</p></td><td><p>PM FERREIROS</p></td><td><p>PE</p></td></tr><tr><td><p> 090574/2017</p></td><td><p>PM FLORES</p></td><td><p>PE</p></td></tr><tr><td><p> 092013/2017</p></td><td><p>PM ITAPISSUMA</p></td><td><p>PE</p></td></tr><tr><td><p> 091880/2017</p></td><td><p>PM JABOATAO DOS GUARARAPES</p></td><td><p>PE</p></td></tr><tr><td><p> 091239/2017</p></td><td><p>PM JATOBA</p></td><td><p>PE</p></td></tr><tr><td><p> 091636/2017</p></td><td><p>PM LAGOA DO ITAENGA</p></td><td><p>PE</p></td></tr><tr><td><p> 091300/2017</p></td><td><p>PM LAGOA GRANDE</p></td><td><p>PE</p></td></tr><tr><td><p> 091756/2017</p></td><td><p>PM LAJEDO</p></td><td><p>PE</p></td></tr><tr><td><p> 091464/2017</p></td><td><p>PM MACHADOS</p></td><td><p>PE</p></td></tr><tr><td><p> 092066/2017</p></td><td><p>PM MANARI</p></td><td><p>PE</p></td></tr><tr><td><p> 092442/2017</p></td><td><p>PM OROCÓ</p></td><td><p>PE</p></td></tr><tr><td><p> 092464/2017</p></td><td><p>PM PETROLINA</p></td><td><p>PE</p></td></tr><tr><td><p> 091364/2017</p></td><td><p>PM RECIFE</p></td><td><p>PE</p></td></tr><tr><td><p> 092291/2017</p></td><td><p>PM SALOÁ</p></td><td><p>PE</p></td></tr><tr><td><p> 090890/2017</p></td><td><p>PM SANTA MARIA DA BOA VISTA</p></td><td><p>PE</p></td></tr><tr><td><p> 092529/2017</p></td><td><p>PM SANHARÓ</p></td><td><p>PE</p></td></tr><tr><td><p> 089472/2017</p></td><td><p>PM SAO JOSE DA COROA GRANDE </p></td><td><p>PE</p></td></tr><tr><td><p> 091236/2017</p></td><td><p>PM TAQUARITINGA DO NORTE </p></td><td><p>PE</p></td></tr><tr><td><p> 092433/2017</p></td><td><p>PM TUPANATINGA</p></td><td><p>PE</p></td></tr><tr><td><p> 090778/2017</p></td><td><p>PM BARRAS</p></td><td><p>PI</p></td></tr><tr><td><p> 091545/2017</p></td><td><p>PM BETANIA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 089282/2017</p></td><td><p>PM BOCAINA</p></td><td><p>PI</p></td></tr><tr><td><p> 091843/2017</p></td><td><p>PM CAMPINAS DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 091571/2017</p></td><td><p>PM CAMPO LARGO DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 090785/2017</p></td><td><p>PM CARAUBAS DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 090777/2017</p></td><td><p>PM COLONIA DO GURGUEIA</p></td><td><p>PI</p></td></tr><tr><td><p> 091607/2017</p></td><td><p>PM COLONIA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 091573/2017</p></td><td><p>PM CORONEL JOSE DIAS</p></td><td><p>PI</p></td></tr><tr><td><p> 090784/2017</p></td><td><p>PM CRISTINO CASTRO</p></td><td><p>PI</p></td></tr><tr><td><p> 091574/2017</p></td><td><p>PM DOM INOCENCIO</p></td><td><p>PI</p></td></tr><tr><td><p> 090787/2017</p></td><td><p>PM FLORIANO</p></td><td><p>PI</p></td></tr><tr><td><p> 089284/2017</p></td><td><p>PM FRANCISCO MACEDO</p></td><td><p>PI</p></td></tr><tr><td><p> 089285/2017</p></td><td><p>PM FRANCISCO SANTOS </p></td><td><p>PI</p></td></tr><tr><td><p> 092002/2017</p></td><td><p>PM GEMINIANO</p></td><td><p>PI</p></td></tr><tr><td><p> 091033/2017</p></td><td><p>PM LUIS CORREIA</p></td><td><p>PI</p></td></tr><tr><td><p> 091616/2017</p></td><td><p>PM MONSENHOR GIL</p></td><td><p>PI</p></td></tr><tr><td><p> 090922/2017</p></td><td><p>PM MURICI DOS PORTELAS</p></td><td><p>PI</p></td></tr><tr><td><p> 091857/2017</p></td><td><p>PM NOVO SANTO ANTONIO</p></td><td><p>PI</p></td></tr><tr><td><p> 090780/2017</p></td><td><p>PM PALMEIRA DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 092258/2017</p></td><td><p>PM PICOS</p></td><td><p>PI</p></td></tr><tr><td><p> 090739/2017</p></td><td><p>PM REDENCAO DO GURGUEIA</p></td><td><p>PI</p></td></tr><tr><td><p> 089292/2017</p></td><td><p>PM SANTO ANTONIO DE LISBOA</p></td><td><p>PI</p></td></tr><tr><td><p> 089290/2017</p></td><td><p>PM SANTA CRUZ DO PIAUI </p></td><td><p>PI</p></td></tr><tr><td><p> 092421/2017</p></td><td><p>PM SÃO JOÃO DA CANABRAVA</p></td><td><p>PI</p></td></tr><tr><td><p> 089293/2017</p></td><td><p>PM SAO JOAO DA VARJOTA</p></td><td><p>PI</p></td></tr><tr><td><p> 091575/2017</p></td><td><p>PM SAO LOURENCO DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 089294/2017</p></td><td><p>PM SAO LUIS DO PIAUI</p></td><td><p>PI</p></td></tr><tr><td><p> 091766/2017</p></td><td><p>PM SEBASTIAO BARROS</p></td><td><p>PI</p></td></tr><tr><td><p> 091415/2017</p></td><td><p>PM TERESINA</p></td><td><p>PI</p></td></tr><tr><td><p> 090735/2017</p></td><td><p>PM URUÇUI</p></td><td><p>PI</p></td></tr><tr><td><p> 092377/2017</p></td><td><p>PM BELÉM DO BREJO DO CRUZ</p></td><td><p>RN</p></td></tr><tr><td><p> 091679/2017</p></td><td><p>PM BOA SAUDE</p></td><td><p>RN</p></td></tr><tr><td><p> 092274/2017</p></td><td><p>PM CARNAUBAIS</p></td><td><p>RN</p></td></tr><tr><td><p> 091812/2017</p></td><td><p>PM CORONEL EZEQUIEL</p></td><td><p>RN</p></td></tr><tr><td><p> 091993/2017</p></td><td><p>PM CORONEL JOÃO PESSOA</p></td><td><p>RN</p></td></tr><tr><td><p> 091094/2017</p></td><td><p>PM EXTREMOZ</p></td><td><p>RN</p></td></tr><tr><td><p> 091484/2017</p></td><td><p>PM FELIPE GUERRA</p></td><td><p>RN</p></td></tr><tr><td><p> 089410/2017</p></td><td><p>PM GOIANINHA</p></td><td><p>RN</p></td></tr><tr><td><p> 092523/2017</p></td><td><p>PM JAÇANÃ</p></td><td><p>RN</p></td></tr><tr><td><p> 091503/2017</p></td><td><p>PM JOSE DA PENHA</p></td><td><p>RN</p></td></tr><tr><td><p> 092159/2017</p></td><td><p>PM LUCRECIA</p></td><td><p>RN</p></td></tr><tr><td><p> 089421/2017</p></td><td><p>PM PASSA E FICA </p></td><td><p>RN</p></td></tr><tr><td><p> 092336/2017</p></td><td><p>PM PAU DOS FERROS</p></td><td><p>RN</p></td></tr><tr><td><p> 091685/2017</p></td><td><p>PM PORTO DO MANGUE</p></td><td><p>RN</p></td></tr><tr><td><p> 091684/2017</p></td><td><p>PM RIACHO DA CRUZ</p></td><td><p>RN</p></td></tr><tr><td><p> 088421/2017</p></td><td><p>PM SANTO ANTONIO</p></td><td><p>RN</p></td></tr><tr><td><p> 092483/2017</p></td><td><p>PM SÃO MIGUEL DO GOSTOSO</p></td><td><p>RN</p></td></tr><tr><td><p> 091686/2017</p></td><td><p>PM SAO MIGUEL</p></td><td><p>RN</p></td></tr><tr><td><p> 088426/2017</p></td><td><p>PM SAO PAULO DO POTENGI </p></td><td><p>RN</p></td></tr><tr><td><p> 090219/2017</p></td><td><p>PM SAO TOME </p></td><td><p>RN</p></td></tr><tr><td><p> 090628/2017</p></td><td><p>PM TIBAU DO SUL</p></td><td><p>RN</p></td></tr><tr><td><p> 091992/2017</p></td><td><p>PM UPANEMA</p></td><td><p>RN</p></td></tr><tr><td><p> 091988/2017</p></td><td><p>PM DE VENHA-VER</p></td><td><p>RN</p></td></tr><tr><td><p> 091168/2017</p></td><td><p>PM ARACAJU</p></td><td><p>SE</p></td></tr><tr><td><p> 091690/2017</p></td><td><p>PM GARARU</p></td><td><p>SE</p></td></tr><tr><td><p> 092101/2017</p></td><td><p>PM LAGARTO</p></td><td><p>SE</p></td></tr><tr><td><p> 091231/2017</p></td><td><p>PM MOITA BONITA</p></td><td><p>SE</p></td></tr><tr><td><p> 090477/2017</p></td><td><p>PM NOSSA SENHORA DAS DORES </p></td><td><p>SE</p></td></tr><tr><td><p> 092255/2017</p></td><td><p>PM NOSSA SENHORA DO SOCORRO</p></td><td><p>SE</p></td></tr></table>
+| 091490/2017 | PM DORMENTES | PE |
+| --- | --- | --- |
+| 090833/2017 | PM FERREIROS | PE |
+| 090574/2017 | PM FLORES | PE |
+| 092013/2017 | PM ITAPISSUMA | PE |
+| 091880/2017 | PM JABOATAO DOS GUARARAPES | PE |
+| 091239/2017 | PM JATOBA | PE |
+| 091636/2017 | PM LAGOA DO ITAENGA | PE |
+| 091300/2017 | PM LAGOA GRANDE | PE |
+| 091756/2017 | PM LAJEDO | PE |
+| 091464/2017 | PM MACHADOS | PE |
+| 092066/2017 | PM MANARI | PE |
+| 092442/2017 | PM OROCÓ | PE |
+| 092464/2017 | PM PETROLINA | PE |
+| 091364/2017 | PM RECIFE | PE |
+| 092291/2017 | PM SALOÁ | PE |
+| 090890/2017 | PM SANTA MARIA DA BOA VISTA | PE |
+| 092529/2017 | PM SANHARÓ | PE |
+| 089472/2017 | PM SAO JOSE DA COROA GRANDE | PE |
+| 091236/2017 | PM TAQUARITINGA DO NORTE | PE |
+| 092433/2017 | PM TUPANATINGA | PE |
+| 090778/2017 | PM BARRAS | PI |
+| 091545/2017 | PM BETANIA DO PIAUI | PI |
+| 089282/2017 | PM BOCAINA | PI |
+| 091843/2017 | PM CAMPINAS DO PIAUI | PI |
+| 091571/2017 | PM CAMPO LARGO DO PIAUI | PI |
+| 090785/2017 | PM CARAUBAS DO PIAUI | PI |
+| 090777/2017 | PM COLONIA DO GURGUEIA | PI |
+| 091607/2017 | PM COLONIA DO PIAUI | PI |
+| 091573/2017 | PM CORONEL JOSE DIAS | PI |
+| 090784/2017 | PM CRISTINO CASTRO | PI |
+| 091574/2017 | PM DOM INOCENCIO | PI |
+| 090787/2017 | PM FLORIANO | PI |
+| 089284/2017 | PM FRANCISCO MACEDO | PI |
+| 089285/2017 | PM FRANCISCO SANTOS | PI |
+| 092002/2017 | PM GEMINIANO | PI |
+| 091033/2017 | PM LUIS CORREIA | PI |
+| 091616/2017 | PM MONSENHOR GIL | PI |
+| 090922/2017 | PM MURICI DOS PORTELAS | PI |
+| 091857/2017 | PM NOVO SANTO ANTONIO | PI |
+| 090780/2017 | PM PALMEIRA DO PIAUI | PI |
+| 092258/2017 | PM PICOS | PI |
+| 090739/2017 | PM REDENCAO DO GURGUEIA | PI |
+| 089292/2017 | PM SANTO ANTONIO DE LISBOA | PI |
+| 089290/2017 | PM SANTA CRUZ DO PIAUI | PI |
+| 092421/2017 | PM SÃO JOÃO DA CANABRAVA | PI |
+| 089293/2017 | PM SAO JOAO DA VARJOTA | PI |
+| 091575/2017 | PM SAO LOURENCO DO PIAUI | PI |
+| 089294/2017 | PM SAO LUIS DO PIAUI | PI |
+| 091766/2017 | PM SEBASTIAO BARROS | PI |
+| 091415/2017 | PM TERESINA | PI |
+| 090735/2017 | PM URUÇUI | PI |
+| 092377/2017 | PM BELÉM DO BREJO DO CRUZ | RN |
+| 091679/2017 | PM BOA SAUDE | RN |
+| 092274/2017 | PM CARNAUBAIS | RN |
+| 091812/2017 | PM CORONEL EZEQUIEL | RN |
+| 091993/2017 | PM CORONEL JOÃO PESSOA | RN |
+| 091094/2017 | PM EXTREMOZ | RN |
+| 091484/2017 | PM FELIPE GUERRA | RN |
+| 089410/2017 | PM GOIANINHA | RN |
+| 092523/2017 | PM JAÇANÃ | RN |
+| 091503/2017 | PM JOSE DA PENHA | RN |
+| 092159/2017 | PM LUCRECIA | RN |
+| 089421/2017 | PM PASSA E FICA | RN |
+| 092336/2017 | PM PAU DOS FERROS | RN |
+| 091685/2017 | PM PORTO DO MANGUE | RN |
+| 091684/2017 | PM RIACHO DA CRUZ | RN |
+| 088421/2017 | PM SANTO ANTONIO | RN |
+| 092483/2017 | PM SÃO MIGUEL DO GOSTOSO | RN |
+| 091686/2017 | PM SAO MIGUEL | RN |
+| 088426/2017 | PM SAO PAULO DO POTENGI | RN |
+| 090219/2017 | PM SAO TOME | RN |
+| 090628/2017 | PM TIBAU DO SUL | RN |
+| 091992/2017 | PM UPANEMA | RN |
+| 091988/2017 | PM DE VENHA-VER | RN |
+| 091168/2017 | PM ARACAJU | SE |
+| 091690/2017 | PM GARARU | SE |
+| 092101/2017 | PM LAGARTO | SE |
+| 091231/2017 | PM MOITA BONITA | SE |
+| 090477/2017 | PM NOSSA SENHORA DAS DORES | SE |
+| 092255/2017 | PM NOSSA SENHORA DO SOCORRO | SE |
 
-<table><tr></tr><tr><td><p> PROPOSTAS REGIÃO NORTE</p></td></tr><tr><td><p> PROPOSTA</p></td><td><p>PREFEITURA</p></td><td><p>ESTADO</p></td></tr><tr><td><p> 092000/2017</p></td><td><p>PM BRASILÉIA</p></td><td><p>AC</p></td></tr><tr><td><p> 092538/2017</p></td><td><p>PM SANTA ISABEL DO RIO NEGRO</p></td><td><p>AM</p></td></tr><tr><td><p> 091512/2017</p></td><td><p>PM MANICORE</p></td><td><p>AM</p></td></tr><tr><td><p> 092125/2017</p></td><td><p>PM BRAGANÇA</p></td><td><p>PA</p></td></tr><tr><td><p> 091801/2017</p></td><td><p>PM DOM ELISEU</p></td><td><p>PA</p></td></tr><tr><td><p> 090886/2017</p></td><td><p>PM GOIANESIA DO PARA</p></td><td><p>PA</p></td></tr><tr><td><p> 092285/2017</p></td><td><p>PM JURUTI</p></td><td><p>PA</p></td></tr><tr><td><p> 091597/2017</p></td><td><p>PM MARABA</p></td><td><p>PA</p></td></tr><tr><td><p> 092151/2017</p></td><td><p>PM MARAPANIM</p></td><td><p>PA</p></td></tr><tr><td><p> 092260/2017</p></td><td><p>PM NOVO REPARTIMENTO</p></td><td><p>PA</p></td></tr><tr><td><p> 091763/2017</p></td><td><p>PM PACAJA</p></td><td><p>PA</p></td></tr><tr><td><p> 090850/2017</p></td><td><p>PM REDENCAO </p></td><td><p>PA</p></td></tr><tr><td><p> 090637/2017</p></td><td><p>PM SANTAREM</p></td><td><p>PA</p></td></tr><tr><td><p> 092552/2017</p></td><td><p>PM TRAIRÃO </p></td><td><p>PA</p></td></tr><tr><td><p> 089413/2017</p></td><td><p>PM CEREJEIRAS </p></td><td><p>RO</p></td></tr><tr><td><p> 091861/2017</p></td><td><p>PM PORTO VELHO</p></td><td><p>RO</p></td></tr><tr><td><p> 091514/2017</p></td><td><p>PM ROLIM DE MOURA</p></td><td><p>RO</p></td></tr><tr><td><p> 092290/2017</p></td><td><p>PM CANTÁ</p></td><td><p>RR</p></td></tr><tr><td><p> 092419/2017</p></td><td><p>PM CARACARAÍ</p></td><td><p>RR</p></td></tr><tr><td><p> 092124/2017</p></td><td><p>PM PALMAS</p></td><td><p>TO</p></td></tr><tr><td><p> 091099/2017</p></td><td><p>PM PORTO NACIONAL</p></td><td><p>TO</p></td></tr><tr><td><p> 091577/2017</p></td><td><p>PM PRAIA NORTE</p></td><td><p>TO</p></td></tr><tr><td><p> PROPOSTAS REGIÃO SUDESTE</p></td></tr><tr><td><p> PROPOSTA</p></td><td><p>PREFEITURA</p></td><td><p>ESTADO</p></td></tr><tr><td><p> 091313/2017</p></td><td><p>PM CARIACICA</p></td><td><p>ES</p></td></tr><tr><td><p> 091990/2017</p></td><td><p>PM SERRA</p></td><td><p>ES</p></td></tr><tr><td><p> 090900/2017</p></td><td><p>PM ABAETE</p></td><td><p>MG</p></td></tr><tr><td><p> 092240/2017</p></td><td><p>PM ABRE CAMPO</p></td><td><p>MG</p></td></tr><tr><td><p> 092073/2017</p></td><td><p>PM ACAIACA</p></td><td><p>MG</p></td></tr><tr><td><p> 091841/2017</p></td><td><p>PM ALEM PARAIBA</p></td><td><p>MG</p></td></tr><tr><td><p> 092557/2017</p></td><td><p>PM ANDRADAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092242/2017</p></td><td><p>PM ANTONIO PRADO DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092330/2017</p></td><td><p>PM ARAPORÃ</p></td><td><p>MG</p></td></tr><tr><td><p> 091972/2017</p></td><td><p>PM ARICANDUVA</p></td><td><p>MG</p></td></tr><tr><td><p> 090995/2017</p></td><td><p>PM ARINOS</p></td><td><p>MG</p></td></tr><tr><td><p> 091567/2017</p></td><td><p>PM ARAUJOS</p></td><td><p>MG</p></td></tr><tr><td><p> 091402/2017</p></td><td><p>PM ARAPONGA</p></td><td><p>MG</p></td></tr><tr><td><p> 091784/2017</p></td><td><p>PM BARAO DE COCAIS</p></td><td><p>MG</p></td></tr><tr><td><p> 092200/2017</p></td><td><p>PM BARROSO</p></td><td><p>MG</p></td></tr><tr><td><p> 091508/2017</p></td><td><p>PM BELO HORIZONTE</p></td><td><p>MG</p></td></tr><tr><td><p> 089409/2017</p></td><td><p>PM BETIM </p></td><td><p>MG</p></td></tr></table>
+| PROPOSTAS REGIÃO NORTE |  |  |
+| --- | --- | --- |
+| PROPOSTA | PREFEITURA | ESTADO |
+| 092000/2017 | PM BRASILÉIA | AC |
+| 092538/2017 | PM SANTA ISABEL DO RIO NEGRO | AM |
+| 091512/2017 | PM MANICORE | AM |
+| 092125/2017 | PM BRAGANÇA | PA |
+| 091801/2017 | PM DOM ELISEU | PA |
+| 090886/2017 | PM GOIANESIA DO PARA | PA |
+| 092285/2017 | PM JURUTI | PA |
+| 091597/2017 | PM MARABA | PA |
+| 092151/2017 | PM MARAPANIM | PA |
+| 092260/2017 | PM NOVO REPARTIMENTO | PA |
+| 091763/2017 | PM PACAJA | PA |
+| 090850/2017 | PM REDENCAO | PA |
+| 090637/2017 | PM SANTAREM | PA |
+| 092552/2017 | PM TRAIRÃO | PA |
+| 089413/2017 | PM CEREJEIRAS | RO |
+| 091861/2017 | PM PORTO VELHO | RO |
+| 091514/2017 | PM ROLIM DE MOURA | RO |
+| 092290/2017 | PM CANTÁ | RR |
+| 092419/2017 | PM CARACARAÍ | RR |
+| 092124/2017 | PM PALMAS | TO |
+| 091099/2017 | PM PORTO NACIONAL | TO |
+| 091577/2017 | PM PRAIA NORTE | TO |
+| PROPOSTAS REGIÃO SUDESTE |  |  |
+| PROPOSTA | PREFEITURA | ESTADO |
+| 091313/2017 | PM CARIACICA | ES |
+| 091990/2017 | PM SERRA | ES |
+| 090900/2017 | PM ABAETE | MG |
+| 092240/2017 | PM ABRE CAMPO | MG |
+| 092073/2017 | PM ACAIACA | MG |
+| 091841/2017 | PM ALEM PARAIBA | MG |
+| 092557/2017 | PM ANDRADAS | MG |
+| 092242/2017 | PM ANTONIO PRADO DE MINAS | MG |
+| 092330/2017 | PM ARAPORÃ | MG |
+| 091972/2017 | PM ARICANDUVA | MG |
+| 090995/2017 | PM ARINOS | MG |
+| 091567/2017 | PM ARAUJOS | MG |
+| 091402/2017 | PM ARAPONGA | MG |
+| 091784/2017 | PM BARAO DE COCAIS | MG |
+| 092200/2017 | PM BARROSO | MG |
+| 091508/2017 | PM BELO HORIZONTE | MG |
+| 089409/2017 | PM BETIM | MG |
 
-<table><tr></tr><tr><td><p> 091500/2017</p></td><td><p>PM BOCAIUVA</p></td><td><p>MG</p></td></tr><tr><td><p> 091560/2017</p></td><td><p>PM BONFIM</p></td><td><p>MG</p></td></tr><tr><td><p> 090604/2017</p></td><td><p>PM BRASOPOLIS</p></td><td><p>MG</p></td></tr><tr><td><p> 092304/2017</p></td><td><p>PM BRUMADINHO</p></td><td><p>MG</p></td></tr><tr><td><p> 091606/2017</p></td><td><p>PM BURITIZEIRO</p></td><td><p>MG</p></td></tr><tr><td><p> 092399/2017</p></td><td><p>PM CAETÉ</p></td><td><p>MG</p></td></tr><tr><td><p> 092194/2017</p></td><td><p>PM CAIANA</p></td><td><p>MG</p></td></tr><tr><td><p> 091551/2017</p></td><td><p>PM CAMPOS GERAIS</p></td><td><p>MG</p></td></tr><tr><td><p> 092181/2017</p></td><td><p>PM CANAÃ</p></td><td><p>MG</p></td></tr><tr><td><p> 089034/2017</p></td><td><p>PM CANTAGALO</p></td><td><p>MG</p></td></tr><tr><td><p> 091854/2017</p></td><td><p>PM CAPELINHA</p></td><td><p>MG</p></td></tr><tr><td><p> 091467/2017</p></td><td><p>PM CAPINOPOLIS</p></td><td><p>MG</p></td></tr><tr><td><p> 092310/2017</p></td><td><p>PM CARMOPOLIS DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p> 091419/2017</p></td><td><p>PM CATAS ALTAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092146/2017</p></td><td><p>PM CENTRAL DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p> 091760/2017</p></td><td><p>PM CLARO DOS POCOES</p></td><td><p>MG</p></td></tr><tr><td><p> 092518/2017</p></td><td><p>PM CODISBURGO</p></td><td><p>MG</p></td></tr><tr><td><p> 091914/2017</p></td><td><p>PM DE COQUEIRAL</p></td><td><p>MG</p></td></tr><tr><td><p> 092038/2017</p></td><td><p>PM DE COIMBRA</p></td><td><p>MG</p></td></tr><tr><td><p> 089393/2017</p></td><td><p>PM CONCEICAO DAS ALAGOAS</p></td><td><p>MG</p></td></tr><tr><td><p> 091941/2017</p></td><td><p>PM CONGONHAS</p></td><td><p>MG</p></td></tr><tr><td><p> 091318/2017</p></td><td><p>PM CONTAGEM</p></td><td><p>MG</p></td></tr><tr><td><p> 092320/2017</p></td><td><p>PM CORAÇÃO DE JESUS</p></td><td><p>MG</p></td></tr><tr><td><p> 091544/2017</p></td><td><p>PM COROACI</p></td><td><p>MG</p></td></tr><tr><td><p> 089384/2017</p></td><td><p>PM CRUCILANDIA</p></td><td><p>MG</p></td></tr><tr><td><p> 092354/2017</p></td><td><p>PM DIVINO DAS LARANJEIRAS</p></td><td><p>MG</p></td></tr><tr><td><p> 091403/2017</p></td><td><p>PM DIOGO DE VASCONCELOS</p></td><td><p>MG</p></td></tr><tr><td><p> 091450/2017</p></td><td><p>PM DOM BOSCO</p></td><td><p>MG</p></td></tr><tr><td><p> 091650/2017</p></td><td><p>PM ESPIRITO SANTO DO DOURADO</p></td><td><p>MG</p></td></tr><tr><td><p> 090954/2017</p></td><td><p>PM ESTRELA DO SUL</p></td><td><p>MG</p></td></tr><tr><td><p> 092298/2017</p></td><td><p>PM EUGENOPÓLIS</p></td><td><p>MG</p></td></tr><tr><td><p> 092062/2017</p></td><td><p>PM EWBANK DA CÂMARA </p></td><td><p>MG</p></td></tr><tr><td><p> 091570/2017</p></td><td><p>PM FORMIGA</p></td><td><p>MG</p></td></tr><tr><td><p> 091414/2017</p></td><td><p>PM FRANCISCOPOLIS</p></td><td><p>MG</p></td></tr><tr><td><p> 088676/2017</p></td><td><p>PM FRANCISCO AS</p></td><td><p>MG</p></td></tr><tr><td><p> 092071/2017</p></td><td><p>PM FRANCISCO DUMONT</p></td><td><p>MG</p></td></tr><tr><td><p> 090340/2017</p></td><td><p>PM GOIABEIRA </p></td><td><p>MG</p></td></tr><tr><td><p> 091405/2017</p></td><td><p>PM GUARACIABA</p></td><td><p>MG</p></td></tr><tr><td><p> 092192/2017</p></td><td><p>PM GUIDOVAL</p></td><td><p>MG</p></td></tr><tr><td><p> 092269/2017</p></td><td><p>PM GUIMARANÊA</p></td><td><p>MG</p></td></tr><tr><td><p> 092364/2017</p></td><td><p>PM IGARAPÉ</p></td><td><p>MG</p></td></tr><tr><td><p> 092108/2017</p></td><td><p>PM ILICINEA</p></td><td><p>MG</p></td></tr><tr><td><p> 092516/2017</p></td><td><p>PM INHAUMA</p></td><td><p>MG</p></td></tr></table>
+| 091500/2017 | PM BOCAIUVA | MG |
+| --- | --- | --- |
+| 091560/2017 | PM BONFIM | MG |
+| 090604/2017 | PM BRASOPOLIS | MG |
+| 092304/2017 | PM BRUMADINHO | MG |
+| 091606/2017 | PM BURITIZEIRO | MG |
+| 092399/2017 | PM CAETÉ | MG |
+| 092194/2017 | PM CAIANA | MG |
+| 091551/2017 | PM CAMPOS GERAIS | MG |
+| 092181/2017 | PM CANAÃ | MG |
+| 089034/2017 | PM CANTAGALO | MG |
+| 091854/2017 | PM CAPELINHA | MG |
+| 091467/2017 | PM CAPINOPOLIS | MG |
+| 092310/2017 | PM CARMOPOLIS DE MINAS | MG |
+| 091419/2017 | PM CATAS ALTAS | MG |
+| 092146/2017 | PM CENTRAL DE MINAS | MG |
+| 091760/2017 | PM CLARO DOS POCOES | MG |
+| 092518/2017 | PM CODISBURGO | MG |
+| 091914/2017 | PM DE COQUEIRAL | MG |
+| 092038/2017 | PM DE COIMBRA | MG |
+| 089393/2017 | PM CONCEICAO DAS ALAGOAS | MG |
+| 091941/2017 | PM CONGONHAS | MG |
+| 091318/2017 | PM CONTAGEM | MG |
+| 092320/2017 | PM CORAÇÃO DE JESUS | MG |
+| 091544/2017 | PM COROACI | MG |
+| 089384/2017 | PM CRUCILANDIA | MG |
+| 092354/2017 | PM DIVINO DAS LARANJEIRAS | MG |
+| 091403/2017 | PM DIOGO DE VASCONCELOS | MG |
+| 091450/2017 | PM DOM BOSCO | MG |
+| 091650/2017 | PM ESPIRITO SANTO DO DOURADO | MG |
+| 090954/2017 | PM ESTRELA DO SUL | MG |
+| 092298/2017 | PM EUGENOPÓLIS | MG |
+| 092062/2017 | PM EWBANK DA CÂMARA | MG |
+| 091570/2017 | PM FORMIGA | MG |
+| 091414/2017 | PM FRANCISCOPOLIS | MG |
+| 088676/2017 | PM FRANCISCO AS | MG |
+| 092071/2017 | PM FRANCISCO DUMONT | MG |
+| 090340/2017 | PM GOIABEIRA | MG |
+| 091405/2017 | PM GUARACIABA | MG |
+| 092192/2017 | PM GUIDOVAL | MG |
+| 092269/2017 | PM GUIMARANÊA | MG |
+| 092364/2017 | PM IGARAPÉ | MG |
+| 092108/2017 | PM ILICINEA | MG |
+| 092516/2017 | PM INHAUMA | MG |
 
-<table><tr></tr><tr><td><p> 090865/2017</p></td><td><p>PM IPATINGA</p></td><td><p>MG</p></td></tr><tr><td><p> 088383/2017</p></td><td><p>PM ITAGUARA</p></td><td><p>MG</p></td></tr><tr><td><p> 092292/2017</p></td><td><p>PM ITAJUBÁ</p></td><td><p>MG</p></td></tr><tr><td><p> 091481/2017</p></td><td><p>PM ITAMBACURI</p></td><td><p>MG</p></td></tr><tr><td><p> 092165/2017</p></td><td><p>PM ITAPEVA</p></td><td><p>MG</p></td></tr><tr><td><p> 091441/2017</p></td><td><p>PM JAGUARACU</p></td><td><p>MG</p></td></tr><tr><td><p> 091947/2017</p></td><td><p>PM JEQUERI</p></td><td><p>MG</p></td></tr><tr><td><p> 091359/2017</p></td><td><p>PM JOANESIA</p></td><td><p>MG</p></td></tr><tr><td><p> 091632/2017</p></td><td><p>PM JOAO PINHEIRO</p></td><td><p>MG</p></td></tr><tr><td><p> 092021/2017</p></td><td><p>PM JUVENÍLIA</p></td><td><p>MG</p></td></tr><tr><td><p> 091617/2017</p></td><td><p>PM LAGAMAR</p></td><td><p>MG</p></td></tr><tr><td><p> 092086/2017</p></td><td><p>PM LAGOA DOURADA</p></td><td><p>MG</p></td></tr><tr><td><p> 092380/2017</p></td><td><p>PM LAGOA GRANDE</p></td><td><p>MG</p></td></tr><tr><td><p> 091624/2017</p></td><td><p>PM LAMBARI</p></td><td><p>MG</p></td></tr><tr><td><p> 091839/2017</p></td><td><p>PM LIMEIRA DO OESTE</p></td><td><p>MG</p></td></tr><tr><td><p> 092372/2017</p></td><td><p>PM MACHADO</p></td><td><p>MG</p></td></tr><tr><td><p> 091696/2017</p></td><td><p>PM MALACACHETA</p></td><td><p>MG</p></td></tr><tr><td><p> 091423/2017</p></td><td><p>PM MARIANA</p></td><td><p>MG</p></td></tr><tr><td><p> 090844/2017</p></td><td><p>PM MATEUS LEME</p></td><td><p>MG</p></td></tr><tr><td><p> 091863/2017</p></td><td><p>PM MINAS NOVAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092253/2017</p></td><td><p>PM MORADA NOVA DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p> 088385/2017</p></td><td><p>PM MURIAE</p></td><td><p>MG</p></td></tr><tr><td><p> 091455/2017</p></td><td><p>PM NATALANDIA</p></td><td><p>MG</p></td></tr><tr><td><p> 091330/2017</p></td><td><p>PM OURO FINO</p></td><td><p>MG</p></td></tr><tr><td><p> 092252/2017</p></td><td><p>PM PAINEIRAS</p></td><td><p>MG</p></td></tr><tr><td><p> 090857/2017</p></td><td><p>PM PAINS </p></td><td><p>MG</p></td></tr><tr><td><p> 092349/2017</p></td><td><p>PM PARACATU</p></td><td><p>MG</p></td></tr><tr><td><p> 091051/2017</p></td><td><p>PM PASSA TEMPO</p></td><td><p>MG</p></td></tr><tr><td><p> 092202/2017</p></td><td><p>PM PEDRA DOURADA</p></td><td><p>MG</p></td></tr><tr><td><p> 092091/2017</p></td><td><p>PM PEDRINOPOLIS</p></td><td><p>MG</p></td></tr><tr><td><p> 092348/2017</p></td><td><p>PM PEDRO DO ANTA</p></td><td><p>MG</p></td></tr><tr><td><p> 089281/2017</p></td><td><p>PM PIRACEMA </p></td><td><p>MG</p></td></tr><tr><td><p> 092468/2017</p></td><td><p>PM PIRANGA</p></td><td><p>MG</p></td></tr><tr><td><p> 091904/2017</p></td><td><p>PM POMPEU</p></td><td><p>MG</p></td></tr><tr><td><p> 091553/2017</p></td><td><p>PM PONTO DOS VOLANTES</p></td><td><p>MG</p></td></tr><tr><td><p> 090944/2017</p></td><td><p>PM POUSO ALEGRE</p></td><td><p>MG</p></td></tr><tr><td><p> 092358/2017</p></td><td><p>PM PRADOS</p></td><td><p>MG</p></td></tr><tr><td><p> 091890/2017</p></td><td><p>PM PRATA</p></td><td><p>MG</p></td></tr><tr><td><p> 092279/2017</p></td><td><p>PM RAPOSOS</p></td><td><p>MG</p></td></tr><tr><td><p> 091293/2017</p></td><td><p>PM RUBELITA</p></td><td><p>MG</p></td></tr><tr><td><p> 091657/2017</p></td><td><p>PM SAO GERALDO DA PIEDADE</p></td><td><p>MG</p><p> </p></td></tr><tr></tr><tr><td><p> 090078/2017</p></td><td><p>PM SAO JOAO DA PONTE </p></td><td><p>MG</p></td></tr><tr><td><p> 092025/2017</p></td><td><p>PM SÃO JOÃO DO MANTENINHA</p></td><td><p>MG</p></td></tr><tr><td><p> 091936/2017</p></td><td><p>PM SAO GONCALO DO PARA</p></td><td><p>MG</p></td></tr><tr><td><p> 090918/2017</p></td><td><p>PM SAO GONCALO DO SAPUCAI </p></td><td><p>MG</p></td></tr><tr><td><p> 091943/2017</p></td><td><p>PM SALTO DA DIVISA</p></td><td><p>MG</p></td></tr><tr><td><p> 092198/2017</p></td><td><p>PM SÃO MIGUEL DO ANTA</p></td><td><p>MG</p></td></tr><tr><td><p> 091915/2017</p></td><td><p>PM SAO PEDRO DO SUACUI</p></td><td><p>MG</p></td></tr><tr><td><p> 091416/2017</p></td><td><p>PM SANTO ANTONIO DO GRAMA</p></td><td><p>MG</p></td></tr><tr><td><p> 092381/2017</p></td><td><p>PM SANTO ANTONIO DO RETIRO</p></td><td><p>MG</p></td></tr><tr><td><p> 092319/2017</p></td><td><p>PM SANTA CRUZ DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092164/2017</p></td><td><p>PM SANTA EFIGÊNIA DE MINAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092294/2017</p></td><td><p>PM SANTA JULIANA</p></td><td><p>MG</p></td></tr><tr><td><p> 091596/2017</p></td><td><p>PM SANTA LUZIA</p></td><td><p>MG</p></td></tr><tr><td><p> 091851/2017</p></td><td><p>PM SENHORA DOS REMEDIOS</p></td><td><p>MG</p></td></tr><tr><td><p> 091502/2017</p></td><td><p>PM SERRANIA</p></td><td><p>MG</p></td></tr><tr><td><p> 092251/2017</p></td><td><p>PM TEIXEIRAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092056/2017</p></td><td><p>PM TEOFILO OTONI</p></td><td><p>MG</p></td></tr><tr><td><p> 092141/2017</p></td><td><p>PM TRÊS PONTAS</p></td><td><p>MG</p></td></tr><tr><td><p> 092408/2017</p></td><td><p>PM TUPACIGUARA</p></td><td><p>MG</p></td></tr><tr><td><p> 091482/2017</p></td><td><p>PM UBERABA</p></td><td><p>MG</p></td></tr><tr><td><p> 091627/2017</p></td><td><p>PM VAZANTE</p></td><td><p>MG</p></td></tr><tr><td><p> 091035/2017</p></td><td><p>PM VICOSA</p></td><td><p>MG</p></td></tr><tr><td><p> 091237/2017</p></td><td><p>PM BOM JESUS DO ITABAPOANA</p></td><td><p>RJ</p></td></tr><tr><td><p> 092446/2017</p></td><td><p>PM CARDOSO MOREIRA</p></td><td><p>RJ</p></td></tr><tr><td><p> 091427/2017</p></td><td><p>PM ITABORAI</p></td><td><p>RJ</p></td></tr><tr><td><p> 091892/2017</p></td><td><p>PM DE ITALVA</p></td><td><p>RJ</p></td></tr><tr><td><p> 088737/2017</p></td><td><p>PM ITATIAIA </p></td><td><p>RJ</p></td></tr><tr><td><p> 089420/2017</p></td><td><p>PM MIGUEL PEREIRA </p></td><td><p>RJ</p></td></tr><tr><td><p> 092172/2017</p></td><td><p>PM PARACAMBI</p></td><td><p>RJ</p></td></tr><tr><td><p> 091946/2017</p></td><td><p>PM DE PATY DO ALFERES</p></td><td><p>RJ</p></td></tr><tr><td><p> 091852/2017</p></td><td><p>PM PETROPOLIS</p></td><td><p>RJ</p></td></tr><tr><td><p> 092119/2017</p></td><td><p>PM PORTO REAL</p></td><td><p>RJ</p></td></tr><tr><td><p> 089418/2017</p></td><td><p>PM QUEIMADOS </p></td><td><p>RJ</p></td></tr><tr><td><p> 090618/2017</p></td><td><p>PM QUISSAMA</p></td><td><p>RJ</p></td></tr><tr><td><p> 091905/2017</p></td><td><p>PM SAO JOAO DE MERITI</p></td><td><p>RJ</p></td></tr><tr><td><p> 091802/2017</p></td><td><p>PM SAQUAREMA</p></td><td><p>RJ</p></td></tr><tr><td><p> 091538/2017</p></td><td><p>PM SAPUCAIA</p></td><td><p>RJ</p></td></tr><tr><td><p> 091069/2017</p></td><td><p>PM TAPEJARA</p></td><td><p>RJ</p></td></tr><tr><td><p> 090100/2017</p></td><td><p>PM VALENCA </p></td><td><p>RJ</p></td></tr><tr><td><p> 091471/2017</p></td><td><p>PM VASSOURAS</p></td><td><p>RJ</p></td></tr><tr><td><p> 091997/2017</p></td><td><p>PM VOLTA REDONDA</p></td><td><p>RJ</p></td></tr><tr><td><p> 090630/2017</p></td><td><p>PM ADAMANTINA</p></td><td><p>SP</p></td></tr><tr><td><p> 092051/2017</p></td><td><p>PM DE ADOLFO</p></td><td><p>SP</p><p> </p></td></tr><tr></tr><tr><td><p> 091855/2017</p></td><td><p>PM ALTINOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p> 090840/2017</p></td><td><p>PM ALVARO DE CARVALHO</p></td><td><p>SP</p></td></tr><tr><td><p> 090854/2017</p></td><td><p>PM ALVINLANDIA </p></td><td><p>SP</p></td></tr><tr><td><p> 091267/2017</p></td><td><p>PM ANHUMAS</p></td><td><p>SP</p></td></tr><tr><td><p> 091284/2017</p></td><td><p>PM ARAÇARIGUAMA</p></td><td><p>SP</p></td></tr><tr><td><p> 090292/2017</p></td><td><p>PM ARAMINA </p></td><td><p>SP</p></td></tr><tr><td><p> 092082/2017</p></td><td><p>PM BARBOSA</p></td><td><p>SP</p></td></tr><tr><td><p> 092052/2017</p></td><td><p>PM DE BAURU</p></td><td><p>SP</p></td></tr><tr><td><p> 092128/2017</p></td><td><p>PM BIRIGUI</p></td><td><p>SP</p></td></tr><tr><td><p> 090867/2017</p></td><td><p>PM BORBOREMA</p></td><td><p>SP</p></td></tr><tr><td><p> 091264/2017</p></td><td><p>PM BORA</p></td><td><p>SP</p></td></tr><tr><td><p> 091118/2017</p></td><td><p>PM CAMPOS NOVOS PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p> 092326/2017</p></td><td><p>PM CAPÃO BONITO</p></td><td><p>SP</p></td></tr><tr><td><p> 091662/2017</p></td><td><p>PM CARAGUATATUBA</p></td><td><p>SP</p></td></tr><tr><td><p> 091312/2017</p></td><td><p>PM CASSIA DOS COQUEIROS</p></td><td><p>SP</p></td></tr><tr><td><p> 090400/2017</p></td><td><p>PM CATANDUVA </p></td><td><p>SP</p></td></tr><tr><td><p> 092282/2017</p></td><td><p>PM CATIGUÁ</p></td><td><p>SP</p></td></tr><tr><td><p> 091816/2017</p></td><td><p>PM CESARIO LANGE</p></td><td><p>SP</p></td></tr><tr><td><p> 091332/2017</p></td><td><p>PM CLEMENTINA</p></td><td><p>SP</p></td></tr><tr><td><p> 092103/2017</p></td><td><p>PM CORDEIROPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p> 091790/2017</p></td><td><p>PM CRAVINHOS</p></td><td><p>SP</p></td></tr><tr><td><p> 088971/2017</p></td><td><p>PM CRISTAIS PAULISTA </p></td><td><p>SP</p></td></tr><tr><td><p> 090971/2017</p></td><td><p>PM ECHAPORA </p></td><td><p>SP</p></td></tr><tr><td><p> 091266/2017</p></td><td><p>PM ESTRELA DO NORTE</p></td><td><p>SP</p></td></tr><tr><td><p> 090975/2017</p></td><td><p>PM FERNÃO</p></td><td><p>SP</p></td></tr><tr><td><p> 090977/2017</p></td><td><p>PM GETULINA</p></td><td><p>SP</p></td></tr><tr><td><p> 090978/2017</p></td><td><p>PM GUAIMBE</p></td><td><p>SP</p></td></tr><tr><td><p> 091103/2017</p></td><td><p>PM GUARANTA</p></td><td><p>SP</p></td></tr><tr><td><p> 092075/2017</p></td><td><p>PM GUARIBA</p></td><td><p>SP</p></td></tr><tr><td><p> 088489/2017</p></td><td><p>PM GUARUJA</p></td><td><p>SP</p></td></tr><tr><td><p> 091105/2017</p></td><td><p>PM HERCULANDIA</p></td><td><p>SP</p></td></tr><tr><td><p> 092085/2017</p></td><td><p>PM INDAIATUBA</p></td><td><p>SP</p></td></tr><tr><td><p> 091796/2017</p></td><td><p>PM INDIANA</p></td><td><p>SP</p></td></tr><tr><td><p> 092047/2017</p></td><td><p>PM IPIGUÁ</p></td><td><p>SP</p></td></tr><tr><td><p> 091757/2017</p></td><td><p>PM ITUVERAVA</p></td><td><p>SP</p></td></tr><tr><td><p> 091794/2017</p></td><td><p>PM JARDINOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p> 092142/2017</p></td><td><p>PM JERIQUARA</p></td><td><p>SP</p></td></tr><tr><td><p> 091614/2017</p></td><td><p>PM LEME</p></td><td><p>SP</p></td></tr><tr><td><p> 092039/2017</p></td><td><p>PM LARANJAL PAULISTA</p></td><td><p>SP</p></td></tr><tr><td><p> 091108/2017</p></td><td><p>PM LUCIANOPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p> 091110/2017</p></td><td><p>PM LUIZIANIA</p></td><td><p>SP</p></td></tr><tr><td><p> 091111/2017</p></td><td><p>PM LUTECIA</p></td><td><p>SP</p></td></tr><tr><td><p> 091413/2017</p></td><td><p>PM MARILIA</p></td><td><p>SP</p></td></tr><tr><td><p> 091263/2017</p></td><td><p>PM MARABA PAULISTA </p></td><td><p>SP</p></td></tr><tr><td><p> 090681/2017</p></td><td><p>PM MENDONCA </p></td><td><p>SP</p></td></tr><tr><td><p> 091977/2017</p></td><td><p>PM MOJI DAS CRUZES</p></td><td><p>SP</p></td></tr><tr><td><p> 091247/2017</p></td><td><p>PM MONTE ALEGRE DO SUL</p></td><td><p>SP</p></td></tr><tr><td><p> 091548/2017</p></td><td><p>PM NOVA GRANADA</p></td><td><p>SP</p></td></tr><tr><td><p> 091112/2017</p></td><td><p>PM OCAUCU </p></td><td><p>SP</p></td></tr><tr><td><p> 091113/2017</p></td><td><p>PM ORIENTE</p></td><td><p>SP</p></td></tr><tr><td><p> 090859/2017</p></td><td><p>PM OSCAR BRESSANE</p></td><td><p>SP</p></td></tr><tr><td><p> 092273/2017</p></td><td><p>PM OURO VERDE</p></td><td><p>SP</p></td></tr><tr><td><p> 089594/2017</p></td><td><p>PM PARAGUACU PAULISTA </p></td><td><p>SP</p></td></tr><tr><td><p> 092405/2017</p></td><td><p>PM PARDINHO </p></td><td><p>SP</p></td></tr><tr><td><p> 092098/2017</p></td><td><p>PM PEDREGULHO</p></td><td><p>SP</p></td></tr><tr><td><p> 091877/2017</p></td><td><p>PM PENAPOLIS</p></td><td><p>SP</p></td></tr><tr><td><p> 092415/2017</p></td><td><p>PM PINDAMONHANGABA</p></td><td><p>SP</p></td></tr><tr><td><p> 091114/2017</p></td><td><p>PM PONGAI</p></td><td><p>SP</p></td></tr><tr><td><p> 092477/2017</p></td><td><p>PM POTIM</p></td><td><p>SP</p></td></tr><tr><td><p> 090762/2017</p></td><td><p>PM PRESIDENTE BERNARDES</p></td><td><p>SP</p></td></tr><tr><td><p> 091271/2017</p></td><td><p>PM RIBEIRAO DOS INDIOS </p></td><td><p>SP</p></td></tr><tr><td><p> 091115/2017</p></td><td><p>PM SALMOURAO</p></td><td><p>SP</p></td></tr><tr><td><p> 091255/2017</p></td><td><p>PM SANTA GERTRUDES</p></td><td><p>SP</p></td></tr><tr><td><p> 092132/2017</p></td><td><p>PM SANTO ANDRÉ</p></td><td><p>SP</p></td></tr><tr><td><p> 090636/2017</p></td><td><p>PM SANTANA DE PARNAIBA</p></td><td><p>SP</p></td></tr><tr><td><p> 092028/2017</p></td><td><p>PM SÃO BENTO DO SAPUCAÍ</p></td><td><p>SP</p></td></tr><tr><td><p> 091093/2017</p></td><td><p>PM SAO BERNARDO DO CAMPO</p></td><td><p>SP</p></td></tr><tr><td><p> 091629/2017</p></td><td><p>PM SAO JOSE DA BELA VISTA</p></td><td><p>SP</p></td></tr><tr><td><p> 091896/2017</p></td><td><p>PM SAO JOSE DO BARREIRO </p></td><td><p>SP</p></td></tr><tr><td><p> 090943/2017</p></td><td><p>PM SAO JOSE DO RIO PRETO</p></td><td><p>SP</p></td></tr><tr><td><p> 092546/2017</p></td><td><p>PM SÃO ROQUE</p></td><td><p>SP</p></td></tr><tr><td><p> 089252/2017</p></td><td><p>PM SAO SEBASTIAO </p></td><td><p>SP</p></td></tr><tr><td><p> 091932/2017</p></td><td><p>PM SERRA AZUL</p></td><td><p>SP</p></td></tr><tr><td><p> 092147/2017</p></td><td><p>PM SERRANA</p></td><td><p>SP</p></td></tr><tr><td><p> 091788/2017</p></td><td><p>PM SETE BARRAS</p></td><td><p>SP</p></td></tr><tr><td><p> 091604/2017</p></td><td><p>PM SOCORRO</p></td><td><p>SP</p></td></tr><tr><td><p> 092048/2017</p></td><td><p>PM SUZANO</p></td><td><p>SP</p></td></tr><tr><td><p> 090509/2017</p></td><td><p>PM TACIBA </p></td><td><p>SP</p></td></tr><tr><td><p> 091058/2017</p></td><td><p>PM TARUMA</p></td><td><p>SP</p></td></tr><tr><td><p> 091116/2017</p></td><td><p>PM UBIRAJARA</p></td><td><p>SP</p></td></tr><tr><td><p> 092353/2017</p></td><td><p>PM UCHOA</p></td><td><p>SP</p></td></tr><tr><td><p> 092264/2017</p></td><td><p>PM VOTORANTIM</p></td><td><p>SP</p></td></tr><tr><td><p> 091117/2017</p></td><td><p>PM VERA CRUZ</p></td><td><p>SP</p></td></tr></table>
+| 090865/2017 | PM IPATINGA | MG |
+| --- | --- | --- |
+| 088383/2017 | PM ITAGUARA | MG |
+| 092292/2017 | PM ITAJUBÁ | MG |
+| 091481/2017 | PM ITAMBACURI | MG |
+| 092165/2017 | PM ITAPEVA | MG |
+| 091441/2017 | PM JAGUARACU | MG |
+| 091947/2017 | PM JEQUERI | MG |
+| 091359/2017 | PM JOANESIA | MG |
+| 091632/2017 | PM JOAO PINHEIRO | MG |
+| 092021/2017 | PM JUVENÍLIA | MG |
+| 091617/2017 | PM LAGAMAR | MG |
+| 092086/2017 | PM LAGOA DOURADA | MG |
+| 092380/2017 | PM LAGOA GRANDE | MG |
+| 091624/2017 | PM LAMBARI | MG |
+| 091839/2017 | PM LIMEIRA DO OESTE | MG |
+| 092372/2017 | PM MACHADO | MG |
+| 091696/2017 | PM MALACACHETA | MG |
+| 091423/2017 | PM MARIANA | MG |
+| 090844/2017 | PM MATEUS LEME | MG |
+| 091863/2017 | PM MINAS NOVAS | MG |
+| 092253/2017 | PM MORADA NOVA DE MINAS | MG |
+| 088385/2017 | PM MURIAE | MG |
+| 091455/2017 | PM NATALANDIA | MG |
+| 091330/2017 | PM OURO FINO | MG |
+| 092252/2017 | PM PAINEIRAS | MG |
+| 090857/2017 | PM PAINS | MG |
+| 092349/2017 | PM PARACATU | MG |
+| 091051/2017 | PM PASSA TEMPO | MG |
+| 092202/2017 | PM PEDRA DOURADA | MG |
+| 092091/2017 | PM PEDRINOPOLIS | MG |
+| 092348/2017 | PM PEDRO DO ANTA | MG |
+| 089281/2017 | PM PIRACEMA | MG |
+| 092468/2017 | PM PIRANGA | MG |
+| 091904/2017 | PM POMPEU | MG |
+| 091553/2017 | PM PONTO DOS VOLANTES | MG |
+| 090944/2017 | PM POUSO ALEGRE | MG |
+| 092358/2017 | PM PRADOS | MG |
+| 091890/2017 | PM PRATA | MG |
+| 092279/2017 | PM RAPOSOS | MG |
+| 091293/2017 | PM RUBELITA | MG |
+| 091657/2017 | PM SAO GERALDO DA PIEDADE | MG |
+| 090078/2017 | PM SAO JOAO DA PONTE | MG |
+| 092025/2017 | PM SÃO JOÃO DO MANTENINHA | MG |
+| 091936/2017 | PM SAO GONCALO DO PARA | MG |
+| 090918/2017 | PM SAO GONCALO DO SAPUCAI | MG |
+| 091943/2017 | PM SALTO DA DIVISA | MG |
+| 092198/2017 | PM SÃO MIGUEL DO ANTA | MG |
+| 091915/2017 | PM SAO PEDRO DO SUACUI | MG |
+| 091416/2017 | PM SANTO ANTONIO DO GRAMA | MG |
+| 092381/2017 | PM SANTO ANTONIO DO RETIRO | MG |
+| 092319/2017 | PM SANTA CRUZ DE MINAS | MG |
+| 092164/2017 | PM SANTA EFIGÊNIA DE MINAS | MG |
+| 092294/2017 | PM SANTA JULIANA | MG |
+| 091596/2017 | PM SANTA LUZIA | MG |
+| 091851/2017 | PM SENHORA DOS REMEDIOS | MG |
+| 091502/2017 | PM SERRANIA | MG |
+| 092251/2017 | PM TEIXEIRAS | MG |
+| 092056/2017 | PM TEOFILO OTONI | MG |
+| 092141/2017 | PM TRÊS PONTAS | MG |
+| 092408/2017 | PM TUPACIGUARA | MG |
+| 091482/2017 | PM UBERABA | MG |
+| 091627/2017 | PM VAZANTE | MG |
+| 091035/2017 | PM VICOSA | MG |
+| 091237/2017 | PM BOM JESUS DO ITABAPOANA | RJ |
+| 092446/2017 | PM CARDOSO MOREIRA | RJ |
+| 091427/2017 | PM ITABORAI | RJ |
+| 091892/2017 | PM DE ITALVA | RJ |
+| 088737/2017 | PM ITATIAIA | RJ |
+| 089420/2017 | PM MIGUEL PEREIRA | RJ |
+| 092172/2017 | PM PARACAMBI | RJ |
+| 091946/2017 | PM DE PATY DO ALFERES | RJ |
+| 091852/2017 | PM PETROPOLIS | RJ |
+| 092119/2017 | PM PORTO REAL | RJ |
+| 089418/2017 | PM QUEIMADOS | RJ |
+| 090618/2017 | PM QUISSAMA | RJ |
+| 091905/2017 | PM SAO JOAO DE MERITI | RJ |
+| 091802/2017 | PM SAQUAREMA | RJ |
+| 091538/2017 | PM SAPUCAIA | RJ |
+| 091069/2017 | PM TAPEJARA | RJ |
+| 090100/2017 | PM VALENCA | RJ |
+| 091471/2017 | PM VASSOURAS | RJ |
+| 091997/2017 | PM VOLTA REDONDA | RJ |
+| 090630/2017 | PM ADAMANTINA | SP |
+| 092051/2017 | PM DE ADOLFO | SP |
+| 091855/2017 | PM ALTINOPOLIS | SP |
+| 090840/2017 | PM ALVARO DE CARVALHO | SP |
+| 090854/2017 | PM ALVINLANDIA | SP |
+| 091267/2017 | PM ANHUMAS | SP |
+| 091284/2017 | PM ARAÇARIGUAMA | SP |
+| 090292/2017 | PM ARAMINA | SP |
+| 092082/2017 | PM BARBOSA | SP |
+| 092052/2017 | PM DE BAURU | SP |
+| 092128/2017 | PM BIRIGUI | SP |
+| 090867/2017 | PM BORBOREMA | SP |
+| 091264/2017 | PM BORA | SP |
+| 091118/2017 | PM CAMPOS NOVOS PAULISTA | SP |
+| 092326/2017 | PM CAPÃO BONITO | SP |
+| 091662/2017 | PM CARAGUATATUBA | SP |
+| 091312/2017 | PM CASSIA DOS COQUEIROS | SP |
+| 090400/2017 | PM CATANDUVA | SP |
+| 092282/2017 | PM CATIGUÁ | SP |
+| 091816/2017 | PM CESARIO LANGE | SP |
+| 091332/2017 | PM CLEMENTINA | SP |
+| 092103/2017 | PM CORDEIROPOLIS | SP |
+| 091790/2017 | PM CRAVINHOS | SP |
+| 088971/2017 | PM CRISTAIS PAULISTA | SP |
+| 090971/2017 | PM ECHAPORA | SP |
+| 091266/2017 | PM ESTRELA DO NORTE | SP |
+| 090975/2017 | PM FERNÃO | SP |
+| 090977/2017 | PM GETULINA | SP |
+| 090978/2017 | PM GUAIMBE | SP |
+| 091103/2017 | PM GUARANTA | SP |
+| 092075/2017 | PM GUARIBA | SP |
+| 088489/2017 | PM GUARUJA | SP |
+| 091105/2017 | PM HERCULANDIA | SP |
+| 092085/2017 | PM INDAIATUBA | SP |
+| 091796/2017 | PM INDIANA | SP |
+| 092047/2017 | PM IPIGUÁ | SP |
+| 091757/2017 | PM ITUVERAVA | SP |
+| 091794/2017 | PM JARDINOPOLIS | SP |
+| 092142/2017 | PM JERIQUARA | SP |
+| 091614/2017 | PM LEME | SP |
+| 092039/2017 | PM LARANJAL PAULISTA | SP |
+| 091108/2017 | PM LUCIANOPOLIS | SP |
+| 091110/2017 | PM LUIZIANIA | SP |
+| 091111/2017 | PM LUTECIA | SP |
+| 091413/2017 | PM MARILIA | SP |
+| 091263/2017 | PM MARABA PAULISTA | SP |
+| 090681/2017 | PM MENDONCA | SP |
+| 091977/2017 | PM MOJI DAS CRUZES | SP |
+| 091247/2017 | PM MONTE ALEGRE DO SUL | SP |
+| 091548/2017 | PM NOVA GRANADA | SP |
+| 091112/2017 | PM OCAUCU | SP |
+| 091113/2017 | PM ORIENTE | SP |
+| 090859/2017 | PM OSCAR BRESSANE | SP |
+| 092273/2017 | PM OURO VERDE | SP |
+| 089594/2017 | PM PARAGUACU PAULISTA | SP |
+| 092405/2017 | PM PARDINHO | SP |
+| 092098/2017 | PM PEDREGULHO | SP |
+| 091877/2017 | PM PENAPOLIS | SP |
+| 092415/2017 | PM PINDAMONHANGABA | SP |
+| 091114/2017 | PM PONGAI | SP |
+| 092477/2017 | PM POTIM | SP |
+| 090762/2017 | PM PRESIDENTE BERNARDES | SP |
+| 091271/2017 | PM RIBEIRAO DOS INDIOS | SP |
+| 091115/2017 | PM SALMOURAO | SP |
+| 091255/2017 | PM SANTA GERTRUDES | SP |
+| 092132/2017 | PM SANTO ANDRÉ | SP |
+| 090636/2017 | PM SANTANA DE PARNAIBA | SP |
+| 092028/2017 | PM SÃO BENTO DO SAPUCAÍ | SP |
+| 091093/2017 | PM SAO BERNARDO DO CAMPO | SP |
+| 091629/2017 | PM SAO JOSE DA BELA VISTA | SP |
+| 091896/2017 | PM SAO JOSE DO BARREIRO | SP |
+| 090943/2017 | PM SAO JOSE DO RIO PRETO | SP |
+| 092546/2017 | PM SÃO ROQUE | SP |
+| 089252/2017 | PM SAO SEBASTIAO | SP |
+| 091932/2017 | PM SERRA AZUL | SP |
+| 092147/2017 | PM SERRANA | SP |
+| 091788/2017 | PM SETE BARRAS | SP |
+| 091604/2017 | PM SOCORRO | SP |
+| 092048/2017 | PM SUZANO | SP |
+| 090509/2017 | PM TACIBA | SP |
+| 091058/2017 | PM TARUMA | SP |
+| 091116/2017 | PM UBIRAJARA | SP |
+| 092353/2017 | PM UCHOA | SP |
+| 092264/2017 | PM VOTORANTIM | SP |
+| 091117/2017 | PM VERA CRUZ | SP |
 
-<table><tr></tr><tr><td><p> PROPOSTAS REGIÃO SUL</p></td></tr><tr><td><p> PROPOSTA</p></td><td><p>PREFEITURA</p></td><td><p>ESTADO</p></td></tr><tr><td><p> 092162/2017</p></td><td><p>PM AMPÉRE</p></td><td><p>PR</p></td></tr><tr><td><p> 091253/2017</p></td><td><p>PM ANDIRA</p></td><td><p>PR</p></td></tr><tr><td><p> 092352/2017</p></td><td><p>PM ALMIRANTE TAMANDARÉ</p></td><td><p>PR</p></td></tr><tr><td><p> 091754/2017</p></td><td><p>PM ARAPONGAS</p></td><td><p>PR</p></td></tr><tr><td><p> 092092/2017</p></td><td><p>PM ARARUNA</p></td><td><p>PR</p></td></tr><tr><td><p> 091479/2017</p></td><td><p>PM BALSA NOVA</p></td><td><p>PR</p></td></tr><tr><td><p> 091217/2017</p></td><td><p>PM BARBOSA FERRAZ</p></td><td><p>PR</p></td></tr><tr><td><p> 089432/2017</p></td><td><p>PM BELA VISTA DO PARAISO </p></td><td><p>PR</p></td></tr><tr><td><p> 092043/2017</p></td><td><p>PM BRASILÂNDIA DO SUL</p></td><td><p>PR</p></td></tr><tr><td><p> 092241/2017</p></td><td><p>PM CAMPO MAGRO</p></td><td><p>PR</p></td></tr><tr><td><p> 092130/20017</p></td><td><p>PM CRUZEIRO DO IGUAÇU</p></td><td><p>PR</p></td></tr><tr><td><p> 092382/2017</p></td><td><p>PM DIAMANTE DO NORTE</p></td><td><p>PR</p></td></tr><tr><td><p> 092428/2017</p></td><td><p>PM FAZENDA DO RIO GRANDE</p></td><td><p>PR</p></td></tr><tr><td><p> 091983/2017</p></td><td><p>PM FLORESTOPOLIS</p></td><td><p>PR</p></td></tr><tr><td><p> 092429/2017</p></td><td><p>PM FOZ DO IGUAÇU</p></td><td><p>PR</p></td></tr><tr><td><p> 088626/2017</p></td><td><p>PM GENERAL CARNEIRO </p></td><td><p>PR</p></td></tr><tr><td><p> 091406/2017</p></td><td><p>PM GOIOXIM</p></td><td><p>PR</p></td></tr><tr><td><p> 091683/2017</p></td><td><p>PM GUAIRACA</p></td><td><p>PR</p></td></tr><tr><td><p> 090043/2017</p></td><td><p>PM IRETAMA </p></td><td><p>PR</p></td></tr><tr><td><p> 091310/2017</p></td><td><p>PM ITAIPULANDIA</p></td><td><p>PR</p></td></tr><tr><td><p> 092012/2017</p></td><td><p>PM ITAPERUÇU</p></td><td><p>PR</p></td></tr><tr><td><p> 092314/2017</p></td><td><p>PM JAPURA</p></td><td><p>PR</p></td></tr><tr><td><p> 092134/2017</p></td><td><p>PM JARDIM ALEGRE</p></td><td><p>PR</p></td></tr><tr><td><p> 092058/2017</p></td><td><p>PM DE KALORÉ</p></td><td><p>PR</p></td></tr><tr><td><p> 092053/2017</p></td><td><p>PM LIDIANOPOLIS</p></td><td><p>PR</p></td></tr><tr><td><p> 090375/2017</p></td><td><p>PM MANDAGUARI </p></td><td><p>PR</p></td></tr><tr><td><p> 091635/2017</p></td><td><p>PM MANOEL RIBAS</p></td><td><p>PR</p></td></tr><tr><td><p> 091781/2017</p></td><td><p>PM MARQUINHO</p></td><td><p>PR</p></td></tr><tr><td><p> 092094/2017</p></td><td><p>PM MARUMBI</p></td><td><p>PR</p></td></tr><tr><td><p> 090984/2017</p></td><td><p>PM MOREIRA SALES</p></td><td><p>PR</p></td></tr><tr><td><p> 091445/2017</p></td><td><p>PM NOVA LONDRINA</p></td><td><p>PR</p></td></tr><tr><td><p> 091951/2017</p></td><td><p>PM NOVA TEBAS</p></td><td><p>PR</p></td></tr><tr><td><p> 091470/2017</p></td><td><p>PM PALMAS</p></td><td><p>PR</p></td></tr><tr><td><p> 089154/2017</p></td><td><p>PM QUARTO CENTENARIO</p></td><td><p>PR</p></td></tr><tr><td><p> 090581/2017</p></td><td><p>PM RIBEIRAO DO PINHAL </p></td><td><p>PR</p></td></tr><tr><td><p> 091581/2017</p></td><td><p>PM SANTA LUCIA</p></td><td><p>PR</p></td></tr><tr><td><p> 092004/2017</p></td><td><p>PM SÃO JOÃO DO IVAI</p></td><td><p>PR</p></td></tr><tr><td><p> 091785/2017</p></td><td><p>PM SAO JORGE DO PATROCINIO</p></td><td><p>PR</p></td></tr><tr><td><p> 089329/2017</p></td><td><p>PM SAO JORGE D''OESTE</p></td><td><p>PR</p></td></tr><tr><td><p> 092533/2017</p></td><td><p>PM SÃO TOMÉ</p></td><td><p>PR</p></td></tr><tr><td><p> 092034/2017</p></td><td><p>PM SERTANEJA</p></td><td><p>PR</p></td></tr><tr><td><p> 091872/2017</p></td><td><p>PM SULINA</p></td><td><p>PR</p></td></tr><tr><td><p> 091647/2017</p></td><td><p>PM VERE</p></td><td><p>PR</p></td></tr><tr><td><p> 091478/2017</p></td><td><p>PM ARROIO DOS RATOS</p></td><td><p>RS</p></td></tr><tr><td><p> 091215/2017</p></td><td><p>PM BARRA DO GUARITA</p></td><td><p>RS</p></td></tr><tr><td><p> 089541/2017</p></td><td><p>PM BARRA DO RIO AZUL </p></td><td><p>RS</p></td></tr><tr><td><p> 091846/2017</p></td><td><p>PM CACAPAVA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p> 091583/2017</p></td><td><p>PM CACHOEIRA DO SUL</p></td><td><p>RS</p></td></tr><tr><td><p> 091842/2017</p></td><td><p>PM CAMPO BOM</p></td><td><p>RS</p></td></tr><tr><td><p> 091241/2017</p></td><td><p>PM CANOAS</p></td><td><p>RS</p></td></tr><tr><td><p> 091296/2017</p></td><td><p>PM CAPELA DE SANTANA</p></td><td><p>RS</p></td></tr><tr><td><p> 091337/2017</p></td><td><p>PM CHARQUEADAS</p></td><td><p>RS</p></td></tr><tr><td><p> 092057/2017</p></td><td><p>PM GUARANI DAS MISSÕES</p></td><td><p>RS</p></td></tr><tr><td><p> 091770/2017</p></td><td><p>PM NOVA BRESCIA</p></td><td><p>RS</p></td></tr><tr><td><p> 092176/2017</p></td><td><p>PM NOVO CABRAIS</p></td><td><p>RS</p></td></tr><tr><td><p> 091903/2017</p></td><td><p>PM PEJUCARA</p></td><td><p>RS</p></td></tr><tr><td><p> 088409/2017</p></td><td><p>PM PELOTAS</p></td><td><p>RS</p></td></tr><tr><td><p> 091780/2017</p></td><td><p>PM ROCA SALES</p></td><td><p>RS</p></td></tr><tr><td><p> 092203/2017</p></td><td><p>PM SANTA ROSA</p></td><td><p>RS</p></td></tr><tr><td><p> 091628/2017</p></td><td><p>PM SANTA VITORIA DO PALMAR</p></td><td><p>RS</p></td></tr><tr><td><p> 091586/2017</p></td><td><p>PM SAO BORJA</p></td><td><p>RS</p></td></tr><tr><td><p> 089275/2017</p></td><td><p>PM SAO FRANCISCO DE PAULA </p></td><td><p>RS</p></td></tr><tr><td><p> 092277/2017</p></td><td><p>PM SÃO GABRIEL</p></td><td><p>RS</p></td></tr><tr><td><p> 091965/2017</p></td><td><p>PM SAO LEOPOLDO</p></td><td><p>RS</p></td></tr><tr><td><p> 092207/2017</p></td><td><p>PM SÃO SEPÉ</p></td><td><p>RS</p></td></tr><tr><td><p> 092096/2017</p></td><td><p>PM TABAI</p></td><td><p>RS</p></td></tr><tr><td><p> 091069/2017</p></td><td><p>PM TAPEJARA</p></td><td><p>RS</p></td></tr><tr><td><p> 092078/2017</p></td><td><p>PM TRIUNFO</p></td><td><p>RS</p></td></tr><tr><td><p> 092140/2017</p></td><td><p>PM URUGUAIANA</p></td><td><p>RS</p></td></tr><tr><td><p> 092435/2017</p></td><td><p>PM VENANCIO AIRES</p></td><td><p>RS</p></td></tr><tr><td><p> 092065/2017</p></td><td><p>PM VIADUTOS </p></td><td><p>RS</p></td></tr><tr><td><p> 091273/2017</p></td><td><p>PM BLUMENAU</p></td><td><p>SC</p></td></tr><tr><td><p> 092216/2017</p></td><td><p>PM CAMPOS NOVOS</p></td><td><p>SC</p></td></tr><tr><td><p> 091119/2017 </p></td><td><p>PM GUARAMIRIM</p></td><td><p>SC</p></td></tr><tr><td><p> 091316/2017</p></td><td><p>PM IBIRAMA</p></td><td><p>SC</p></td></tr><tr><td><p> 088409/2017</p></td><td><p>PM IRATI </p></td><td><p>SC</p></td></tr><tr><td><p> 092363/2017</p></td><td><p>PM ITAJAÍ</p></td><td><p>SC</p></td></tr><tr><td><p> 091259/2017</p></td><td><p>PM ITAPOA</p></td><td><p>SC</p></td></tr><tr><td><p> 091821/2017</p></td><td><p>PM JOINVILLE</p></td><td><p>SC</p></td></tr><tr><td><p> 091272/2017</p></td><td><p>PM LEBON REGIS</p></td><td><p>SC</p></td></tr><tr><td><p> 091828/2017</p></td><td><p>PM MARAVILHA</p></td><td><p>SC</p></td></tr><tr><td><p> 092551/2017</p></td><td><p>PM PAULO LOPES</p></td><td><p>SC</p></td></tr><tr><td><p> 091558/2017</p></td><td><p>PM PESCARIA BRAVA</p></td><td><p>SC</p></td></tr><tr><td><p> 092105/2017</p></td><td><p>PM RIO DO SUL</p></td><td><p>SC</p></td></tr><tr><td><p> 089522/2017</p></td><td><p>PM SALTINHO </p></td><td><p>SC</p></td></tr><tr><td><p> 091397/2017</p></td><td><p>PM XANXERE</p></td><td><p>SC</p></td></tr></table>
+| PROPOSTAS REGIÃO SUL |  |  |
+| --- | --- | --- |
+| PROPOSTA | PREFEITURA | ESTADO |
+| 092162/2017 | PM AMPÉRE | PR |
+| 091253/2017 | PM ANDIRA | PR |
+| 092352/2017 | PM ALMIRANTE TAMANDARÉ | PR |
+| 091754/2017 | PM ARAPONGAS | PR |
+| 092092/2017 | PM ARARUNA | PR |
+| 091479/2017 | PM BALSA NOVA | PR |
+| 091217/2017 | PM BARBOSA FERRAZ | PR |
+| 089432/2017 | PM BELA VISTA DO PARAISO | PR |
+| 092043/2017 | PM BRASILÂNDIA DO SUL | PR |
+| 092241/2017 | PM CAMPO MAGRO | PR |
+| 092130/20017 | PM CRUZEIRO DO IGUAÇU | PR |
+| 092382/2017 | PM DIAMANTE DO NORTE | PR |
+| 092428/2017 | PM FAZENDA DO RIO GRANDE | PR |
+| 091983/2017 | PM FLORESTOPOLIS | PR |
+| 092429/2017 | PM FOZ DO IGUAÇU | PR |
+| 088626/2017 | PM GENERAL CARNEIRO | PR |
+| 091406/2017 | PM GOIOXIM | PR |
+| 091683/2017 | PM GUAIRACA | PR |
+| 090043/2017 | PM IRETAMA | PR |
+| 091310/2017 | PM ITAIPULANDIA | PR |
+| 092012/2017 | PM ITAPERUÇU | PR |
+| 092314/2017 | PM JAPURA | PR |
+| 092134/2017 | PM JARDIM ALEGRE | PR |
+| 092058/2017 | PM DE KALORÉ | PR |
+| 092053/2017 | PM LIDIANOPOLIS | PR |
+| 090375/2017 | PM MANDAGUARI | PR |
+| 091635/2017 | PM MANOEL RIBAS | PR |
+| 091781/2017 | PM MARQUINHO | PR |
+| 092094/2017 | PM MARUMBI | PR |
+| 090984/2017 | PM MOREIRA SALES | PR |
+| 091445/2017 | PM NOVA LONDRINA | PR |
+| 091951/2017 | PM NOVA TEBAS | PR |
+| 091470/2017 | PM PALMAS | PR |
+| 089154/2017 | PM QUARTO CENTENARIO | PR |
+| 090581/2017 | PM RIBEIRAO DO PINHAL | PR |
+| 091581/2017 | PM SANTA LUCIA | PR |
+| 092004/2017 | PM SÃO JOÃO DO IVAI | PR |
+| 091785/2017 | PM SAO JORGE DO PATROCINIO | PR |
+| 089329/2017 | PM SAO JORGE D''OESTE | PR |
+| 092533/2017 | PM SÃO TOMÉ | PR |
+| 092034/2017 | PM SERTANEJA | PR |
+| 091872/2017 | PM SULINA | PR |
+| 091647/2017 | PM VERE | PR |
+| 091478/2017 | PM ARROIO DOS RATOS | RS |
+| 091215/2017 | PM BARRA DO GUARITA | RS |
+| 089541/2017 | PM BARRA DO RIO AZUL | RS |
+| 091846/2017 | PM CACAPAVA DO SUL | RS |
+| 091583/2017 | PM CACHOEIRA DO SUL | RS |
+| 091842/2017 | PM CAMPO BOM | RS |
+| 091241/2017 | PM CANOAS | RS |
+| 091296/2017 | PM CAPELA DE SANTANA | RS |
+| 091337/2017 | PM CHARQUEADAS | RS |
+| 092057/2017 | PM GUARANI DAS MISSÕES | RS |
+| 091770/2017 | PM NOVA BRESCIA | RS |
+| 092176/2017 | PM NOVO CABRAIS | RS |
+| 091903/2017 | PM PEJUCARA | RS |
+| 088409/2017 | PM PELOTAS | RS |
+| 091780/2017 | PM ROCA SALES | RS |
+| 092203/2017 | PM SANTA ROSA | RS |
+| 091628/2017 | PM SANTA VITORIA DO PALMAR | RS |
+| 091586/2017 | PM SAO BORJA | RS |
+| 089275/2017 | PM SAO FRANCISCO DE PAULA | RS |
+| 092277/2017 | PM SÃO GABRIEL | RS |
+| 091965/2017 | PM SAO LEOPOLDO | RS |
+| 092207/2017 | PM SÃO SEPÉ | RS |
+| 092096/2017 | PM TABAI | RS |
+| 091069/2017 | PM TAPEJARA | RS |
+| 092078/2017 | PM TRIUNFO | RS |
+| 092140/2017 | PM URUGUAIANA | RS |
+| 092435/2017 | PM VENANCIO AIRES | RS |
+| 092065/2017 | PM VIADUTOS | RS |
+| 091273/2017 | PM BLUMENAU | SC |
+| 092216/2017 | PM CAMPOS NOVOS | SC |
+| 091119/2017 | PM GUARAMIRIM | SC |
+| 091316/2017 | PM IBIRAMA | SC |
+| 088409/2017 | PM IRATI | SC |
+| 092363/2017 | PM ITAJAÍ | SC |
+| 091259/2017 | PM ITAPOA | SC |
+| 091821/2017 | PM JOINVILLE | SC |
+| 091272/2017 | PM LEBON REGIS | SC |
+| 091828/2017 | PM MARAVILHA | SC |
+| 092551/2017 | PM PAULO LOPES | SC |
+| 091558/2017 | PM PESCARIA BRAVA | SC |
+| 092105/2017 | PM RIO DO SUL | SC |
+| 089522/2017 | PM SALTINHO | SC |
+| 091397/2017 | PM XANXERE | SC |
 
 **Art. 2º** Considerando o término do prazo recursal apenas os proponentes relacionados acima estão aptos para a segunda fase do certame, ou seja, as demais propostas cadastradas e não relacionadas estão automaticamente desclassificadas.
 

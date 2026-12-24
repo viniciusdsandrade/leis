@@ -33,7 +33,14 @@ Descontos para financiamentos a pessoas físicas
 
 (R$ mil)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>Pró-Moradia</p></td>      <td rowspan="1" colspan="1"><p>Carta de Crédito Individual</p></td>      <td rowspan="1" colspan="1"><p>Carta de Crédito Associativo</p></td>      <td rowspan="1" colspan="1"><p>Apoio à Produção</p></td>      <td rowspan="1" colspan="1"><p>Pró-Cotista</p></td>      <td rowspan="1" colspan="1"><p>Descontos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>132.682</p></td>      <td rowspan="1" colspan="1"><p>770.300</p></td>      <td rowspan="1" colspan="1"><p>12.871</p></td>      <td rowspan="1" colspan="1"><p>1.362.166</p></td>      <td rowspan="1" colspan="1"><p>15.180</p></td>      <td rowspan="1" colspan="1"><p>670.100</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nordeste</p></td>      <td rowspan="1" colspan="1"><p>385.620</p></td>      <td rowspan="1" colspan="1"><p>5.064.764</p></td>      <td rowspan="1" colspan="1"><p>44.180</p></td>      <td rowspan="1" colspan="1"><p>6.922.050</p></td>      <td rowspan="1" colspan="1"><p>52.670</p></td>      <td rowspan="1" colspan="1"><p>2.033.102</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sudeste</p></td>      <td rowspan="1" colspan="1"><p>259.530</p></td>      <td rowspan="1" colspan="1"><p>6.895.000</p></td>      <td rowspan="1" colspan="1"><p>72.400</p></td>      <td rowspan="1" colspan="1"><p>22.057.134</p></td>      <td rowspan="1" colspan="1"><p>122.100</p></td>      <td rowspan="1" colspan="1"><p>3.679.500</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sul</p></td>      <td rowspan="1" colspan="1"><p>112.675</p></td>      <td rowspan="1" colspan="1"><p>3.912.300</p></td>      <td rowspan="1" colspan="1"><p>15.560</p></td>      <td rowspan="1" colspan="1"><p>5.101.625</p></td>      <td rowspan="1" colspan="1"><p>70.840</p></td>      <td rowspan="1" colspan="1"><p>1.196.555</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Centro-Oeste</p></td>      <td rowspan="1" colspan="1"><p>109.493</p></td>      <td rowspan="1" colspan="1"><p>2.689.211</p></td>      <td rowspan="1" colspan="1"><p>54.989</p></td>      <td rowspan="1" colspan="1"><p>3.225.450</p></td>      <td rowspan="1" colspan="1"><p>39.210</p></td>      <td rowspan="1" colspan="1"><p>920.743</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>1.000.000</p></td>      <td rowspan="1" colspan="1"><p>19.331.575</p></td>      <td rowspan="1" colspan="1"><p>200.000</p></td>      <td rowspan="1" colspan="1"><p>38.668.425</p></td>      <td rowspan="1" colspan="1"><p>300.000</p></td>      <td rowspan="1" colspan="1"><p>8.500.000</p></td>     </tr>    </tbody>   </table>
+| REGIÃO | Pró-Moradia | Carta de Crédito Individual | Carta de Crédito Associativo | Apoio à Produção | Pró-Cotista | Descontos |
+| --- | --- | --- | --- | --- | --- | --- |
+| Norte | 132.682 | 770.300 | 12.871 | 1.362.166 | 15.180 | 670.100 |
+| Nordeste | 385.620 | 5.064.764 | 44.180 | 6.922.050 | 52.670 | 2.033.102 |
+| Sudeste | 259.530 | 6.895.000 | 72.400 | 22.057.134 | 122.100 | 3.679.500 |
+| Sul | 112.675 | 3.912.300 | 15.560 | 5.101.625 | 70.840 | 1.196.555 |
+| Centro-Oeste | 109.493 | 2.689.211 | 54.989 | 3.225.450 | 39.210 | 920.743 |
+| TOTAL | 1.000.000 | 19.331.575 | 200.000 | 38.668.425 | 300.000 | 8.500.000 |
 
 Observação:
 
@@ -47,7 +54,10 @@ Unidades Habitacionais - UH produzidas/Famílias Atendidas e Postos de Emprego g
 
 (quantidade)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>METAS FÍSICAS (1)</p></td>      <td rowspan="1" colspan="1"><p>PRÓ-MORADIA</p></td>      <td rowspan="1" colspan="1"><p>CARTA DE CRÉDITO INDIVIDUAL</p></td>      <td rowspan="1" colspan="1"><p>CARTA DE CRÉDITO ASSOCIATIVO</p></td>      <td rowspan="1" colspan="1"><p>APOIO À PRODUÇÃO DE HABITAÇÕES</p></td>      <td rowspan="1" colspan="1"><p>PRÓ-COTISTA</p></td>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>UH produzidas/ Famílias Atendidas (2)</p></td>      <td rowspan="1" colspan="1"><p>25.000</p></td>      <td rowspan="1" colspan="1"><p>180.262</p></td>      <td rowspan="1" colspan="1"><p>3.196</p></td>      <td rowspan="1" colspan="1"><p>339.128</p></td>      <td rowspan="1" colspan="1"><p>1.780</p></td>      <td rowspan="1" colspan="1"><p>549.366</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Postos de emprego gerados</p></td>      <td rowspan="1" colspan="1"><p>23.100</p></td>      <td rowspan="1" colspan="1"><p>446.559</p></td>      <td rowspan="1" colspan="1"><p>4.620</p></td>      <td rowspan="1" colspan="1"><p>893.241</p></td>      <td rowspan="1" colspan="1"><p>6.930</p></td>      <td rowspan="1" colspan="1"><p>1.374.450</p></td>     </tr>    </tbody>   </table>
+| METAS FÍSICAS (1) | PRÓ-MORADIA | CARTA DE CRÉDITO INDIVIDUAL | CARTA DE CRÉDITO ASSOCIATIVO | APOIO À PRODUÇÃO DE HABITAÇÕES | PRÓ-COTISTA | TOTAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| UH produzidas/ Famílias Atendidas (2) | 25.000 | 180.262 | 3.196 | 339.128 | 1.780 | 549.366 |
+| Postos de emprego gerados | 23.100 | 446.559 | 4.620 | 893.241 | 6.930 | 1.374.450 |
 
 ...................................................." (NR).
 

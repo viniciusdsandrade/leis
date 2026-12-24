@@ -25,6 +25,8 @@ Publica os Laudos de Análise Funcional - PAF - ECF Nºs.
 
 1\. Fundação Instituto Nacional de Telecomunicações -FINATEL
 
-<table><tr><td>     <p>      EMPRESA DESENVOLVEDORA     </p>    </td>    <td>     <p>      CNPJ     </p>    </td>    <td>     <p>      ESPECIFICAÇÕES DO LAUDO     </p>    </td>   </tr><tr><td>     <p>      New Update Sistemas de Informática ltda                         </p>    </td>    <td>     <p>      09.203.932/0001-06     </p>    </td>    <td>     <p>      Laudo de Análise Funcional de PAF-ECF número  INA0532011, nome: NewPos, versão: 3.6.2, código MD-5: 091675dc214b8c04809de874a5c7b8f6     </p>    </td>   </tr></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| New Update Sistemas de Informática ltda | 09.203.932/0001-06 | Laudo de Análise Funcional de PAF-ECF número INA0532011, nome: NewPos, versão: 3.6.2, código MD-5: 091675dc214b8c04809de874a5c7b8f6 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

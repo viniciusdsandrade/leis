@@ -37,7 +37,9 @@ RIM: 24.08
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 15 RJ 38</p></td></tr><tr><td><p>XIII - membro: Ademir Amil de Oliveira, cirurgião geral, CRM 5200882577.</p></td></tr></table>
+Nº do SNT 1 01 15 RJ 38
+
+XIII - membro: Ademir Amil de Oliveira, cirurgião geral, CRM 5200882577.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 9º da Portaria nº 675/SAS/MS, de 21 de maio de 2018, publicada no Diário Oficial da União nº 104, de 1º de junho de 2018, Seção 1, páginas 86 e 87, o membro a seguir:
 
@@ -45,7 +47,9 @@ FÍGADO: 24.09
 
 RIO DE JANEIRO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 02 99 RJ 26</p></td></tr><tr><td><p>XIII - membro: Ademir Amil de Oliveira, cirurgião geral, CRM 5200882577.</p></td></tr></table>
+Nº do SNT 1 02 99 RJ 26
+
+XIII - membro: Ademir Amil de Oliveira, cirurgião geral, CRM 5200882577.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -31,7 +31,9 @@ I - o item 124 ao Anexo I:
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>124</p></td>      <td rowspan="1" colspan="1"><p>BRASCOF LTDA</p></td>      <td rowspan="1" colspan="1"><p>54.628.906/0001-84</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 124 | BRASCOF LTDA | 54.628.906/0001-84 |
 
 ";
 
@@ -41,7 +43,9 @@ II - o item 47 ao Anexo II
 
 ESPÍRITO SANTO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>47</p></td>      <td rowspan="1" colspan="1"><p>AROMA COFFEE COM. IMP. E EXP. DE CAFÉ LTDA</p></td>      <td rowspan="1" colspan="1"><p>18.405.047/0001-09</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 47 | AROMA COFFEE COM. IMP. E EXP. DE CAFÉ LTDA | 18.405.047/0001-09 |
 
 ".
 

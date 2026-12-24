@@ -37,4 +37,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>TIPO DE CEO</p></td><td><p>PORTARIA DE CREDENCIAMENTO</p></td></tr><tr><td><p>292900</p></td><td><p>BA</p></td><td><p>SÃO FÉLIX</p></td><td><p>3830446</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO II PARA I</p></td><td><p>Portaria nº 1.992/GM/MS, de 25 de agosto de 2006</p></td></tr><tr><td><p>315700</p></td><td><p>MG</p></td><td><p>SALINAS</p></td><td><p>2184850</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO II PARA I</p></td><td><p>Portaria nº 118/GM/MS, de 19 de janeiro de 2006</p></td></tr><tr><td><p>352480</p></td><td><p>SP</p></td><td><p>JALES</p></td><td><p>2716240</p></td><td><p>MUNICIPAL</p></td><td><p>ALTERAÇÃO DE TIPO III PARA II</p></td><td><p>Portaria nº 2.478/GM/MS, de 13 de outubro de 2006</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | TIPO DE CEO | PORTARIA DE CREDENCIAMENTO |
+| --- | --- | --- | --- | --- | --- | --- |
+| 292900 | BA | SÃO FÉLIX | 3830446 | MUNICIPAL | ALTERAÇÃO DE TIPO II PARA I | Portaria nº 1.992/GM/MS, de 25 de agosto de 2006 |
+| 315700 | MG | SALINAS | 2184850 | MUNICIPAL | ALTERAÇÃO DE TIPO II PARA I | Portaria nº 118/GM/MS, de 19 de janeiro de 2006 |
+| 352480 | SP | JALES | 2716240 | MUNICIPAL | ALTERAÇÃO DE TIPO III PARA II | Portaria nº 2.478/GM/MS, de 13 de outubro de 2006 |

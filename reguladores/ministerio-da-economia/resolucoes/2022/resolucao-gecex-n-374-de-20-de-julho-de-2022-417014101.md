@@ -27,7 +27,10 @@ O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 ANEXO ÚNICO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p><p></p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8705.10.10</p><p></p></td>      <td rowspan="1" colspan="1"><p>-</p><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8705.10.10</p><p></p></td>      <td rowspan="1" colspan="1"><p>001</p><p></p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 8705.10.10 | - |
+| 8705.10.10 | 001 |
 
 **Art. 3º** Esta Resolução entra em vigor no dia 1º de agosto de 2022.
 

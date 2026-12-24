@@ -71,7 +71,37 @@ UF: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ MÊS/ANO:\_\_\_
 
 Valores em R$
 
-<table><tbody><tr><td colspan="3"> <p> ARRECADAÇÃO DO ICMS </p><p></p>  </td> </tr><tr><td colspan="3"> <p> 1. SETORES </p><p></p>  </td> </tr><tr><td colspan="2"> <p> 1.1. Primário </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> 1.2. Secundário </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> 1.3. Terciário </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 1.3.1. Comércio Atacadista </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 1.3.2. Comércio Varejista </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 1.3.3. Serviços de Transporte </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 1.3.4. Serviços de Comunicação </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 1.3.5. Outros </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="3"> <p> 2. ARRECADAÇÃO ESPECÍFICA </p><p></p>  </td> </tr><tr><td colspan="2"> <p> 2.1. Energia Elétrica </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 2.1.1. Setor Secundário </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 2.1.2. Setor Terciário </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> 2.2. Petróleo, Combustíveis e  Lubrificantes  </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 2.2.1. Setor Secundário </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td> <p> 2.2.2. Setor Terciário </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> 2.3. Dívida Ativa </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> 2.4. Outras Fontes de Receitas </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> TOTAL DA ARRECADAÇÃO DO ICMS </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="3"> <p> </p><p>   </p>  </td> </tr><tr><td colspan="3"> <p> ARRECADAÇÃO DE OUTROS TRIBUTOS </p><p></p>  </td> </tr><tr><td colspan="2"> <p> IPVA </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> ITCD </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> TAXAS </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> OUTROS </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> TOTAL DA ARRECADAÇÃO DE OUTROS TRIBUTOS </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr><tr><td colspan="3"> <p> </p><p>   </p>  </td> </tr><tr><td colspan="2"> <p> TOTAL GERAL DA RECEITA TRIBUTÁRIA </p><p></p>  </td> <td> <p> </p><p>   </p>  </td> </tr></tbody></table>
+<table>
+<tr><td colspan="3">ARRECADAÇÃO DO ICMS</td></tr>
+<tr><td colspan="3">1. SETORES</td></tr>
+<tr><td colspan="2">1.1. Primário</td><td></td></tr>
+<tr><td colspan="2">1.2. Secundário</td><td></td></tr>
+<tr><td colspan="2">1.3. Terciário</td><td></td></tr>
+<tr><td>1.3.1. Comércio Atacadista</td><td></td><td></td></tr>
+<tr><td>1.3.2. Comércio Varejista</td><td></td><td></td></tr>
+<tr><td>1.3.3. Serviços de Transporte</td><td></td><td></td></tr>
+<tr><td>1.3.4. Serviços de Comunicação</td><td></td><td></td></tr>
+<tr><td>1.3.5. Outros</td><td></td><td></td></tr>
+<tr><td colspan="3">2. ARRECADAÇÃO ESPECÍFICA</td></tr>
+<tr><td colspan="2">2.1. Energia Elétrica</td><td></td></tr>
+<tr><td>2.1.1. Setor Secundário</td><td></td><td></td></tr>
+<tr><td>2.1.2. Setor Terciário</td><td></td><td></td></tr>
+<tr><td colspan="2">2.2. Petróleo, Combustíveis e Lubrificantes</td><td></td></tr>
+<tr><td>2.2.1. Setor Secundário</td><td></td><td></td></tr>
+<tr><td>2.2.2. Setor Terciário</td><td></td><td></td></tr>
+<tr><td colspan="2">2.3. Dívida Ativa</td><td></td></tr>
+<tr><td colspan="2">2.4. Outras Fontes de Receitas</td><td></td></tr>
+<tr><td colspan="2">TOTAL DA ARRECADAÇÃO DO ICMS</td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="3">ARRECADAÇÃO DE OUTROS TRIBUTOS</td></tr>
+<tr><td colspan="2">IPVA</td><td></td></tr>
+<tr><td colspan="2">ITCD</td><td></td></tr>
+<tr><td colspan="2">TAXAS</td><td></td></tr>
+<tr><td colspan="2">OUTROS</td><td></td></tr>
+<tr><td colspan="2">TOTAL DA ARRECADAÇÃO DE OUTROS TRIBUTOS</td><td></td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td colspan="2">TOTAL GERAL DA RECEITA TRIBUTÁRIA</td><td></td></tr>
+</table>
 
 Observação: Não preencher a área sombreada
 

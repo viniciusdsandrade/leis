@@ -41,4 +41,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Programa</p><p>da UPA</p></td><td><p>Categoria</p></td><td><p>Proposta</p></td><td><p>SIPAR</p></td><td><p>Portaria de habilitação em investimento</p></td><td><p>Portaria que Altera o Porte da</p><p>UPA 24h a ser revogada</p></td></tr><tr><td><p>SC</p></td><td><p>Florianópolis</p></td><td><p>PAC2</p></td><td><p>Nova</p></td><td><p>08935.681000/</p><p>1090-01</p></td><td><p>25000.570714/</p><p>2009-58</p></td><td><p>Portaria nº 1.886/GM/MS, de 19/08/2009</p></td><td><p>Portaria nº 2.356/GM/MS, de 27/10/2014</p></td></tr></table>
+| UF | Município | Programa<br>da UPA | Categoria | Proposta | SIPAR | Portaria de habilitação em investimento | Portaria que Altera o Porte da<br>UPA 24h a ser revogada |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SC | Florianópolis | PAC2 | Nova | 08935.681000/<br>1090-01 | 25000.570714/<br>2009-58 | Portaria nº 1.886/GM/MS, de 19/08/2009 | Portaria nº 2.356/GM/MS, de 27/10/2014 |

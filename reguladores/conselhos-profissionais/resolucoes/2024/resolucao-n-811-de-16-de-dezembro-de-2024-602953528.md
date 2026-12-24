@@ -23,7 +23,10 @@ O Conselho Federal de Nutrição(CFN), no uso das atribuições que lhe são con
 
 **Art. 1º** Fixar, para o exercício de 2025, os seguintes valores de taxas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>FATO GERADOR</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Registro de Título de Especialista</p></td>      <td rowspan="1" colspan="1"><p>R$ 42,04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Habilitação para adoção da fitoterapia por pós-graduação lato sensu em nível de especialização em fitoterapia</p></td>      <td rowspan="1" colspan="1"><p>R$ 42,04</p></td>     </tr>    </tbody>   </table>
+| FATO GERADOR | VALOR - R$ |
+| --- | --- |
+| I - Registro de Título de Especialista | R$ 42,04 |
+| II - Habilitação para adoção da fitoterapia por pós-graduação lato sensu em nível de especialização em fitoterapia | R$ 42,04 |
 
 **§ 1º** Os Microempreendedores Individuais (MEIs) que se enquadrem nas situações dos incisos do caput os custos reduzidos a 0 (zero), inclusive os prévios, à inscrição, ao registro, ao funcionamento, ao alvará, à licença, ao cadastro, às alterações e procedimentos de baixa e encerramento, assim como os valores referentes a taxas, a emolumentos e a demais contribuições, inclusive de anotação de responsabilidade técnica.
 
@@ -61,7 +64,14 @@ III - for impedido de votar por estar inadimplente com suas obrigações pecuni�
 
 **Art. 3º** A multa a que se sujeita a pessoa jurídica, por inobservância da legislação, a ser aplicada pelos CRNs, variará de acordo com os valores de multas vigentes à época da lavratura do auto de infração, abaixo descritos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INFRAÇÃO CARACTERIZADA</p></td>      <td rowspan="1" colspan="1"><p>VALOR BASE DE REFERÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>PERCENTUAIS - %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Pessoa jurídica com atividade ou objeto social na área de alimentação e nutrição humana, sem registro no CRN da jurisdição.</p></td>      <td rowspan="1" colspan="1"><p>R$ 7.920,35 e</p><p>R$ 7.866,89</p></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Inexistência de nutricionista.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Inexistência de nutricionista assumindo a responsabilidade técnica (RT) pelas atividades de alimentação e nutrição.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>70%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - Quadro técnico (QT) de Nutricionistas insuficiente para a garantia da contínua assistência alimentar e nutricional.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>60%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - Pessoa jurídica que utilize documentação emitida pelo CRN cujos dados não mais correspondam à realidade, com o objetivo de simular situação de regularidade ou de qualificação não mais existente.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>50%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - Pessoa jurídica que não efetue a atualização de dados contidos nos arquivos do CRN da sua jurisdição, em até 30 (trinta) dias corridos da data da alteração.</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>30%</p></td>     </tr>    </tbody>   </table>
+| INFRAÇÃO CARACTERIZADA | VALOR BASE DE REFERÊNCIA | PERCENTUAIS - % |
+| --- | --- | --- |
+| I - Pessoa jurídica com atividade ou objeto social na área de alimentação e nutrição humana, sem registro no CRN da jurisdição. | R$ 7.920,35 e<br>R$ 7.866,89 | 50% |
+| II - Inexistência de nutricionista. |  | 70% |
+| III - Inexistência de nutricionista assumindo a responsabilidade técnica (RT) pelas atividades de alimentação e nutrição. |  | 70% |
+| IV - Quadro técnico (QT) de Nutricionistas insuficiente para a garantia da contínua assistência alimentar e nutricional. |  | 60% |
+| V - Pessoa jurídica que utilize documentação emitida pelo CRN cujos dados não mais correspondam à realidade, com o objetivo de simular situação de regularidade ou de qualificação não mais existente. |  | 50% |
+| VI - Pessoa jurídica que não efetue a atualização de dados contidos nos arquivos do CRN da sua jurisdição, em até 30 (trinta) dias corridos da data da alteração. |  | 30% |
 
 **§ 1º** O valor base de referência é o maior valor de anuidade das pessoas jurídicas vigente à época da lavratura do auto de infração.
 
@@ -71,11 +81,31 @@ III - for impedido de votar por estar inadimplente com suas obrigações pecuni�
 
 I - Valores de multa para Nutricionistas:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INFRAÇÃO CARACTERIZADA</p></td>      <td rowspan="1" colspan="1"><p>BASE DE CÁLCULO ANUIDADE VIGENTE DO REGIONAL PARA NUTRICIONISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - Ser bacharel em Nutrição e estar atuando sem a devida inscrição no CRN:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) Falta de inscrição originária provisória/definitiva)</p></td>      <td rowspan="1" colspan="1"><p>5 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) Falta de inscrição secundária.</p></td>      <td rowspan="1" colspan="1"><p>2 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) Inscrição em baixa temporária.</p></td>      <td rowspan="1" colspan="1"><p>3 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d) Inscrição provisória vencida ou cancelada, a pedido ou por vencimento do prazo de validade</p></td>      <td rowspan="1" colspan="1"><p>3 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e) Inscrição originária definitiva cancelada ou cancelada a pedido</p></td>      <td rowspan="1" colspan="1"><p>3 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>f) Inscrição secundária cancelada.</p></td>      <td rowspan="1" colspan="1"><p>2 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Ser Nutricionista com impedimento temporário de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão.</p></td>      <td rowspan="1" colspan="1"><p>5 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - Ser bacharel em Nutrição com impedimento definitivo de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão.</p></td>      <td rowspan="1" colspan="1"><p>5 anuidades</p></td>     </tr>    </tbody>   </table>
+| INFRAÇÃO CARACTERIZADA | BASE DE CÁLCULO ANUIDADE VIGENTE DO REGIONAL PARA NUTRICIONISTA |
+| --- | --- |
+| I - Ser bacharel em Nutrição e estar atuando sem a devida inscrição no CRN: |  |
+| a) Falta de inscrição originária provisória/definitiva) | 5 anuidades |
+| b) Falta de inscrição secundária. | 2 anuidades |
+| c) Inscrição em baixa temporária. | 3 anuidades |
+| d) Inscrição provisória vencida ou cancelada, a pedido ou por vencimento do prazo de validade | 3 anuidades |
+| e) Inscrição originária definitiva cancelada ou cancelada a pedido | 3 anuidades |
+| f) Inscrição secundária cancelada. | 2 anuidades |
+| II - Ser Nutricionista com impedimento temporário de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão. | 5 anuidades |
+| III - Ser bacharel em Nutrição com impedimento definitivo de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão. | 5 anuidades |
 
 II - Valores de multa para Técnico em Nutrição e Dietética (TND):
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INFRAÇÃO CARACTERIZADA</p></td>      <td rowspan="1" colspan="1"><p>BASE DE CÁLCULO ANUIDADE VIGENTE DO REGIONAL PARA NUTRICIONISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>- Ter formação técnica em Nutrição e Dietética, e estar atuando sem a devida inscrição no CRN:</p></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A - Falta de inscrição originária (provisória/definitiva).</p></td>      <td rowspan="1" colspan="1"><p>5 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B - Falta de inscrição secundária.</p></td>      <td rowspan="1" colspan="1"><p>2 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C - Inscrição em baixa temporária.</p></td>      <td rowspan="1" colspan="1"><p>3 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D - Inscrição provisória vencida ou cancelada (a pedido ou por vencimento do prazo de validade).</p></td>      <td rowspan="1" colspan="1"><p>3 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>E - Inscrição originária definitiva cancelada ou cancelada a pedido.</p></td>      <td rowspan="1" colspan="1"><p>3 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>F - Inscrição secundária cancelada.</p></td>      <td rowspan="1" colspan="1"><p>2 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Ser TND com impedimento temporário de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão.</p></td>      <td rowspan="1" colspan="1"><p>5 anuidades</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - Ter formação técnica em Nutrição e Dietética, com impedimento definitivo de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão.</p></td>      <td rowspan="1" colspan="1"><p>5 anuidades</p></td>     </tr>    </tbody>   </table>
+| INFRAÇÃO CARACTERIZADA | BASE DE CÁLCULO ANUIDADE VIGENTE DO REGIONAL PARA NUTRICIONISTA |
+| --- | --- |
+| - Ter formação técnica em Nutrição e Dietética, e estar atuando sem a devida inscrição no CRN: |  |
+| A - Falta de inscrição originária (provisória/definitiva). | 5 anuidades |
+| B - Falta de inscrição secundária. | 2 anuidades |
+| C - Inscrição em baixa temporária. | 3 anuidades |
+| D - Inscrição provisória vencida ou cancelada (a pedido ou por vencimento do prazo de validade). | 3 anuidades |
+| E - Inscrição originária definitiva cancelada ou cancelada a pedido. | 3 anuidades |
+| F - Inscrição secundária cancelada. | 2 anuidades |
+| II - Ser TND com impedimento temporário de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão. | 5 anuidades |
+| II - Ter formação técnica em Nutrição e Dietética, com impedimento definitivo de exercer a profissão em razão de decisão condenatória transitada em julgado e que esteja comprovadamente no exercício da profissão. | 5 anuidades |
 
 **Art. 5º** Ficam revogadas a Resolução CFN nº 767, de 20 de dezembro de 2023, que fixa os valores de taxas, emolumentos e multas para o exercício de 2024, e dá outras providências, e também a Resolução CFN nº 776, de 20 de maio de 2024, que revogou ad referendum do Plenário do CFN, os incisos I a XII e XV do art. 1º dessa Resolução CFN nº 767, de 2023.
 

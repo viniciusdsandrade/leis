@@ -37,4 +37,32 @@ HALIM ANTONIO GIRADE
 
 ## ANEXO
 
-<table><tr></tr><tr><td></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>DATA DA ADESÃO</p></td><td><p>DATA DE</p><p>ADESÃO</p></td></tr><tr><td><p>1</p></td><td><p>L</p></td><td><p>Chã Preta</p></td><td><p>100</p></td><td><p>18/04/2018</p></td></tr><tr><td><p>2</p></td><td><p>AL</p></td><td><p>Dois Riachos</p></td><td><p>100</p></td><td><p>05/04/2018</p></td></tr><tr><td><p>3</p></td><td><p>AM</p></td><td><p>Lábrea</p></td><td><p>150</p></td><td><p>27/04/2018</p></td></tr><tr><td><p>4</p></td><td><p>AM</p></td><td><p>São Gabriel da Cachoeira</p></td><td><p>100</p></td><td><p>25/04/2018</p></td></tr><tr><td><p>5</p></td><td><p>BA</p></td><td><p>Abaíra</p></td><td><p>100</p></td><td><p>12/04/2018</p></td></tr><tr><td><p>6</p></td><td><p>BA</p></td><td><p>Itaguaçu da Bahia</p></td><td><p>100</p></td><td><p>06/04/2018</p></td></tr><tr><td><p>7</p></td><td><p>BA</p></td><td><p>Itororó</p></td><td><p>100</p></td><td><p>26/04/2018</p></td></tr><tr><td><p>8</p></td><td><p>BA</p></td><td><p>Macaúbas</p></td><td><p>150</p></td><td><p>10/04/2018</p></td></tr><tr><td><p>9</p></td><td><p>BA</p></td><td><p>Maracás</p></td><td><p>150</p></td><td><p>26/04/2018</p></td></tr><tr><td><p>10</p></td><td><p>BA</p></td><td><p>Marcionílio Souza</p></td><td><p>100</p></td><td><p>26/04/2018</p></td></tr><tr><td><p>11</p></td><td><p>GO</p></td><td><p>Trindade</p></td><td><p>800</p></td><td><p>25/04/2018</p></td></tr><tr><td><p>12</p></td><td><p>MA</p></td><td><p>Amapá do Maranhão</p></td><td><p>100</p></td><td><p>24/04/2018</p></td></tr><tr><td><p>13</p></td><td><p>MA</p></td><td><p>Fortaleza dos Nogueiras</p></td><td><p>100</p></td><td><p>06/04/2018</p></td></tr><tr><td><p>14</p></td><td><p>MA</p></td><td><p>Governador Newton Bello</p></td><td><p>100</p></td><td><p>20/04/2018</p></td></tr><tr><td><p>15</p></td><td><p>MA</p></td><td><p>São Vicente Ferrer</p></td><td><p>150</p></td><td><p>24/04/2018</p></td></tr><tr><td><p>16</p></td><td><p>MG</p></td><td><p>Montezuma</p></td><td><p>100</p></td><td><p>19/04/2018</p></td></tr><tr><td><p>17</p></td><td><p>MS</p></td><td><p>Coxim</p></td><td><p>200</p></td><td><p>04/04/2018</p></td></tr><tr><td><p>18</p></td><td><p>MS</p></td><td><p>São Gabriel do Oeste</p></td><td><p>150</p></td><td><p>12/04/2018</p></td></tr><tr><td><p>19</p></td><td><p>PA</p></td><td><p>São Geraldo do Araguaia</p></td><td><p>150</p></td><td><p>09/04/2018</p></td></tr><tr><td><p>20</p></td><td><p>PE</p></td><td><p>Carnaubeira da Penha</p></td><td><p>100</p></td><td><p>05/04/2018</p></td></tr><tr><td><p>21</p></td><td><p>PI</p></td><td><p>Altos</p></td><td><p>300</p></td><td><p>24/04/2018</p></td></tr><tr><td><p>22</p></td><td><p>PR</p></td><td><p>Dois Vizinhos</p></td><td><p>100</p></td><td><p>19/04/2018</p></td></tr><tr><td><p>23</p></td><td><p>PR</p></td><td><p>Itapejara d´Oeste</p></td><td><p>100</p></td><td><p>27/04/2018</p></td></tr><tr><td><p>24</p></td><td><p>RN</p></td><td><p>Macau</p></td><td><p>150</p></td><td><p>11/04/2018</p></td></tr><tr><td><p>25</p></td><td><p>RO</p></td><td><p>Alto Alegre dos Parecis</p></td><td><p>100</p></td><td><p>24/04/2018</p></td></tr><tr><td><p>26</p></td><td><p>RS</p></td><td><p>Seberi</p></td><td><p>100</p></td><td><p>10/04/2018</p></td></tr><tr><td><p>27</p></td><td><p>TO</p></td><td><p>Divinópolis do Tocantins</p></td><td><p>100</p></td><td><p>20/04/2018</p></td></tr></table>
+|  | UF | MUNICÍPIO | DATA DA ADESÃO | DATA DE<br>ADESÃO |
+| --- | --- | --- | --- | --- |
+| 1 | L | Chã Preta | 100 | 18/04/2018 |
+| 2 | AL | Dois Riachos | 100 | 05/04/2018 |
+| 3 | AM | Lábrea | 150 | 27/04/2018 |
+| 4 | AM | São Gabriel da Cachoeira | 100 | 25/04/2018 |
+| 5 | BA | Abaíra | 100 | 12/04/2018 |
+| 6 | BA | Itaguaçu da Bahia | 100 | 06/04/2018 |
+| 7 | BA | Itororó | 100 | 26/04/2018 |
+| 8 | BA | Macaúbas | 150 | 10/04/2018 |
+| 9 | BA | Maracás | 150 | 26/04/2018 |
+| 10 | BA | Marcionílio Souza | 100 | 26/04/2018 |
+| 11 | GO | Trindade | 800 | 25/04/2018 |
+| 12 | MA | Amapá do Maranhão | 100 | 24/04/2018 |
+| 13 | MA | Fortaleza dos Nogueiras | 100 | 06/04/2018 |
+| 14 | MA | Governador Newton Bello | 100 | 20/04/2018 |
+| 15 | MA | São Vicente Ferrer | 150 | 24/04/2018 |
+| 16 | MG | Montezuma | 100 | 19/04/2018 |
+| 17 | MS | Coxim | 200 | 04/04/2018 |
+| 18 | MS | São Gabriel do Oeste | 150 | 12/04/2018 |
+| 19 | PA | São Geraldo do Araguaia | 150 | 09/04/2018 |
+| 20 | PE | Carnaubeira da Penha | 100 | 05/04/2018 |
+| 21 | PI | Altos | 300 | 24/04/2018 |
+| 22 | PR | Dois Vizinhos | 100 | 19/04/2018 |
+| 23 | PR | Itapejara d´Oeste | 100 | 27/04/2018 |
+| 24 | RN | Macau | 150 | 11/04/2018 |
+| 25 | RO | Alto Alegre dos Parecis | 100 | 24/04/2018 |
+| 26 | RS | Seberi | 100 | 10/04/2018 |
+| 27 | TO | Divinópolis do Tocantins | 100 | 20/04/2018 |

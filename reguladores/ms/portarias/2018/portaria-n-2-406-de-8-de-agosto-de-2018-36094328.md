@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RN</p></td><td><p>CARAUBAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000209628201800</p></td><td><p>81785125</p></td><td><p>1.300.000,00</p></td><td><p>1.300.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>RN</p></td><td><p>JARDIM DE PIRANHAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE JARDIM DE PIRANHAS - RN</p></td><td><p>36000209669201800</p></td><td><p>81785125</p></td><td><p>1.394.000,00</p></td><td><p>1.394.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>RN</p></td><td><p>TENENTE ANANIAS</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000209645201800</p></td><td><p>81785125</p></td><td><p>500.000,00</p></td><td><p>500.000,00</p></td><td><p>10122201545250001</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>3.194.000,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | CARAUBAS | FUNDO MUNICIPAL DE SAUDE | 36000209628201800 | 81785125 | 1.300.000,00 | 1.300.000,00 | 10122201545250001 |
+| RN | JARDIM DE PIRANHAS | FUNDO MUNICIPAL DE SAUDE DE JARDIM DE PIRANHAS - RN | 36000209669201800 | 81785125 | 1.394.000,00 | 1.394.000,00 | 10122201545250001 |
+| RN | TENENTE ANANIAS | FUNDO MUNICIPAL DE SAUDE | 36000209645201800 | 81785125 | 500.000,00 | 500.000,00 | 10122201545250001 |
+| TOTAL | 3 PROPOSTAS |  | 3.194.000,00 |  |  |  |  |

@@ -35,4 +35,10 @@ ROBERTO POJO
 
 Percentual A Ser Aplicado Por Faixa de Valor Nominal da Operação de Crédito
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Faixa</p></td>      <td rowspan="1" colspan="1"><p>Valor a antecipar</p></td>      <td rowspan="1" colspan="1"><p>% a ser aplicado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Até R$ 300.000,00</p></td>      <td rowspan="1" colspan="1"><p>0,42%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>De R$ 300.000,01 a R$ 1.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>0,34%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>De R$ 1.000.000,01 a R$ 10.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>0,27%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4</p></td>      <td rowspan="1" colspan="1"><p>De R$ 10.000.000,01 a R$ 100.000.000,00</p></td>      <td rowspan="1" colspan="1"><p>0,22%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 100.000.000,01</p></td>      <td rowspan="1" colspan="1"><p>0,17%</p></td>     </tr>    </tbody>   </table>
+| Faixa | Valor a antecipar | % a ser aplicado |
+| --- | --- | --- |
+| 1 | Até R$ 300.000,00 | 0,42% |
+| 2 | De R$ 300.000,01 a R$ 1.000.000,00 | 0,34% |
+| 3 | De R$ 1.000.000,01 a R$ 10.000.000,00 | 0,27% |
+| 4 | De R$ 10.000.000,01 a R$ 100.000.000,00 | 0,22% |
+| 5 | Acima de R$ 100.000.000,01 | 0,17% |

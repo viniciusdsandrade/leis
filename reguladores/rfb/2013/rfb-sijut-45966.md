@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/45966/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/45966/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "45966"
-sha256_texto: "3ca62479a563d8937b9f82c3a2c700cdfa2c0559201c62a9528b9c9d53861daf"
+sha256_texto: "f60ec9514176acbdaf24500998dcad5a1e5a08db252d992b25d44e50360941d7"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 199, de 12 de setembro de 2013
@@ -25,7 +25,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** Autorizado o fornecimento de 19.680 (dezenove mil, seiscentos e oitenta) selos para uísque importação amarelo, código 9829-14, todos destinados à selagem no exterior dos produtos e quantidades abaixo especificados.
 
-<table>   <tr>    <td>    <p>Unidade</p>    </td>    <td>    <p>Caixa</p>    </td>    <td>    <p>Marca    comercial</p>    </td>    <td>    <p>Características    do produto</p>    </td>   </tr>   <tr>    <td rowspan="5">    <p>19.680</p>    </td>    <td rowspan="5">    <p>820</p>    </td>    <td rowspan="5">    <p>*Johnnie Walker Collection</p>    </td>    <td>    <p>Uísque    escocês acondicionado em caixas com 6 *cartuchos, contendo 4 garrafas de 200    ml 40 GL idade acima de 15 anos. Cada  cartucho    é composto de:</p>    </td>   </tr>   <tr>    <td>    <p>1 garrafa de uísque escocês    Johnnie Walker Red</p>    </td>   </tr>   <tr>            <td>    <p>1 garrafa de uísque escocês    Johnnie Walker Black</p>    </td>   </tr>   <tr>            <td>    <p>1 garrafa de uísque escocês Johnnie Walker Gold</p>    </td>   </tr>   <tr>            <td>    <p>1 garrafa de uísque escocês    Johnnie Walker Blue</p>    </td>   </tr>  </table>
+<table>
+<tr><td>Unidade</td><td>Caixa</td><td>Marca comercial</td><td>Características do produto</td></tr>
+<tr><td rowspan="5">19.680</td><td rowspan="5">820</td><td rowspan="5">*Johnnie Walker Collection</td><td>Uísque escocês acondicionado em caixas com 6 *cartuchos, contendo 4 garrafas de 200 ml 40 GL idade acima de 15 anos. Cada cartucho é composto de:</td></tr>
+<tr><td>1 garrafa de uísque escocês Johnnie Walker Red</td></tr>
+<tr><td>1 garrafa de uísque escocês Johnnie Walker Black</td></tr>
+<tr><td>1 garrafa de uísque escocês Johnnie Walker Gold</td></tr>
+<tr><td>1 garrafa de uísque escocês Johnnie Walker Blue</td></tr>
+</table>
 
 **Art. 2º** O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

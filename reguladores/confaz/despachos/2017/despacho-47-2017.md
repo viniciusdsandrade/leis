@@ -27,10 +27,14 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade Comunitária da Região de Chapecó - UNO
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>WONDER SISTEMAS DE INFORMAÇOES LTDA</p> </td> <td> <p>01.121.592/0001-62</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNO2532017, nome: ProbusECF, versão: 1.150, código MD5:</p> <p>4844D3A39228FD5740B1B362720CA86D</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| WONDER SISTEMAS DE INFORMAÇOES LTDA | 01.121.592/0001-62 | Laudo de Análise Funcional PAF-ECF número: UNO2532017, nome: ProbusECF, versão: 1.150, código MD5:<br>4844D3A39228FD5740B1B362720CA86D |
 
 2 - Fundação Visconde de Cairu – FVC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>CLOVENILDO LEITAO COSTA ME</p> </td> <td> <p>04.773.333/0001-04</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número:FVC0252017, nome: SICNET, versão: 1.0.0.2, código MD5:</p> <p>E39C3C88FE6D35308DF822AFCF90A8F2 SICNET.EXE</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| CLOVENILDO LEITAO COSTA ME | 04.773.333/0001-04 | Laudo de Análise Funcional PAF-ECF número:FVC0252017, nome: SICNET, versão: 1.0.0.2, código MD5:<br>E39C3C88FE6D35308DF822AFCF90A8F2 SICNET.EXE |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

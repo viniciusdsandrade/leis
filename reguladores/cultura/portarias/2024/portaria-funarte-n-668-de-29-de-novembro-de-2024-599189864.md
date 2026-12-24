@@ -23,7 +23,9 @@ Considerando: A Portaria Funarte nº 666, de 26 de novembro de 2024, publicada n
 
 **Art.1°** Homologar a classificação da Empresa Brasileira de Produtos e Serviços Culturais - EMBRASESC na etapa de renovação de apoio do concurso, nos seguintes termos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROJETO</p></td>      <td rowspan="1" colspan="1"><p>PROPONENTE</p></td>      <td rowspan="1" colspan="1"><p>CONCORRENTE</p></td>      <td rowspan="1" colspan="1"><p>REGIÃO</p></td>      <td rowspan="1" colspan="1"><p>MÓDULO FINANCEIRO</p></td>      <td rowspan="1" colspan="1"><p>APOIO CONCEDIDO</p></td>      <td rowspan="1" colspan="1"><p>PONTUAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Casarão Arte Cultura e Cidadania</p></td>      <td rowspan="1" colspan="1"><p>Empresa Brasileira de Produtos e Serviços Culturais - EMBRASESC</p></td>      <td rowspan="1" colspan="1"><p>Casarão</p></td>      <td rowspan="1" colspan="1"><p>Norte</p></td>      <td rowspan="1" colspan="1"><p>R$500.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$375.000,00</p></td>      <td rowspan="1" colspan="1"><p>47.05</p></td>     </tr>    </tbody>   </table>
+| PROJETO | PROPONENTE | CONCORRENTE | REGIÃO | MÓDULO FINANCEIRO | APOIO CONCEDIDO | PONTUAÇÃO |
+| --- | --- | --- | --- | --- | --- | --- |
+| Casarão Arte Cultura e Cidadania | Empresa Brasileira de Produtos e Serviços Culturais - EMBRASESC | Casarão | Norte | R$500.000,00 | R$375.000,00 | 47.05 |
 
 **Art.2°** Esta portaria entra em vigor na data de sua publicação.
 

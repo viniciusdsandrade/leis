@@ -35,4 +35,9 @@ Vice-Presidente do Comitê
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Reunião</p></td>      <td rowspan="1" colspan="1"><p>Data</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>14/03/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>30/05/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>29/08/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª Reunião Ordinária</p></td>      <td rowspan="1" colspan="1"><p>28/11/2025</p></td>     </tr>    </tbody>   </table>
+| Reunião | Data |
+| --- | --- |
+| 1ª Reunião Ordinária | 14/03/2025 |
+| 2ª Reunião Ordinária | 30/05/2025 |
+| 3ª Reunião Ordinária | 29/08/2025 |
+| 4ª Reunião Ordinária | 28/11/2025 |

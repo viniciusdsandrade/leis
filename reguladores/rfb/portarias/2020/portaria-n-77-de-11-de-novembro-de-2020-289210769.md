@@ -57,7 +57,25 @@ JACKSON ALUIR CORBARI
 
 3 - Termo de Compromisso
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Após ser certificado como Operador Econômico Autorizado (OEA), o requerente qualificado no item 1 se compromete a:</p><p>1. Pautar suas relações pelos princípios da cooperação, confiança e transparência;</p><p>1. Desenvolver políticas de incremento à segurança da cadeia logística e de aprimoramento da eficácia da gestão de risco;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2. Comunicar à RFB:</p><p>3.1 Quaisquer alterações em seus processos de trabalho, estrutura ou em sistemas que possam comprometer a manutenção do atendimento aos requisitos e critérios exigidos para a obtenção da certificação; e</p><p>3.2 Eventuais incidentes que possam afetar ou colocar em risco a segurança da cadeia logística ou o cumprimento das normas aplicáveis ao comércio exterior.</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3. Cumprir as regras estabelecidas pela RFB para utilização da marca do Programa Brasileiro de Operador Autorizado;</p><p>4. Adotar medidas que permitam a agilização do procedimento de inspeção documental e física das cargas selecionadas pelo controle aduaneiro;</p><p>5. Cumprir de maneira rápida e eficiente as determinações e as solicitações emitidas pela RFB; e</p><p>6. Manter atualizada a lista dos funcionários escolhidos para servirem como ponto de contato entre o OEA e a RFB.</p></td>     </tr>    </tbody>   </table>
+Após ser certificado como Operador Econômico Autorizado (OEA), o requerente qualificado no item 1 se compromete a:
+
+1. Pautar suas relações pelos princípios da cooperação, confiança e transparência;
+
+1. Desenvolver políticas de incremento à segurança da cadeia logística e de aprimoramento da eficácia da gestão de risco;
+
+2. Comunicar à RFB:
+
+3.1 Quaisquer alterações em seus processos de trabalho, estrutura ou em sistemas que possam comprometer a manutenção do atendimento aos requisitos e critérios exigidos para a obtenção da certificação; e
+
+3.2 Eventuais incidentes que possam afetar ou colocar em risco a segurança da cadeia logística ou o cumprimento das normas aplicáveis ao comércio exterior.
+
+3. Cumprir as regras estabelecidas pela RFB para utilização da marca do Programa Brasileiro de Operador Autorizado;
+
+4. Adotar medidas que permitam a agilização do procedimento de inspeção documental e física das cargas selecionadas pelo controle aduaneiro;
+
+5. Cumprir de maneira rápida e eficiente as determinações e as solicitações emitidas pela RFB; e
+
+6. Manter atualizada a lista dos funcionários escolhidos para servirem como ponto de contato entre o OEA e a RFB.
 
 3.1 - Manifestação de concordância com o Termo de Compromisso.
 

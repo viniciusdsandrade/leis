@@ -27,4 +27,7 @@ ALEXANDRE SANTINI
 
 ## Anexo I — META INSTITUCIONAL/GLOBAL - 9º CICLO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>META</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO DAS METAS</p></td>      <td rowspan="1" colspan="1"><p>META EXECUTADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>Executar, no mínimo, 80% dos limites de empenhos autorizados pelo Poder Executivo, correspondentes à LOA2023, até o final do exercício financeiro</p></td>      <td rowspan="1" colspan="1"><p>89,45%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>Executar, no mínimo, 20% dos limites de empenhos autorizados à FCRB pelo Poder Executivo, correspondentes à LOA2024 até 31/5/2024</p></td>      <td rowspan="1" colspan="1"><p>51,12%</p></td>     </tr>    </tbody>   </table>
+| META | DESCRIÇÃO DAS METAS | META EXECUTADA |
+| --- | --- | --- |
+| 1 | Executar, no mínimo, 80% dos limites de empenhos autorizados pelo Poder Executivo, correspondentes à LOA2023, até o final do exercício financeiro | 89,45% |
+| 2 | Executar, no mínimo, 20% dos limites de empenhos autorizados à FCRB pelo Poder Executivo, correspondentes à LOA2024 até 31/5/2024 | 51,12% |

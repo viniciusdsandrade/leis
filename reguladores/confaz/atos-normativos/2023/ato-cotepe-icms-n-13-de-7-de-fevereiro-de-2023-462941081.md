@@ -33,7 +33,8 @@ CONSIDERANDO que a empresa abaixo relacionada recebeu manifestação favorável 
 
 RIO GRANDE DO SUL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>EMPRESA: AEL SISTEMAS S.A.</p><p>CNPJ: 88.031.539/0001-59</p><p>IE: 096/0757317</p><p>END: Av. Sertório, 4400 - Vila Floresta</p><p>Porto Alegre - RS, CEP: 91.040-620</p></td>     </tr>    </tbody>   </table>
+| 3 | EMPRESA: AEL SISTEMAS S.A.<br>CNPJ: 88.031.539/0001-59<br>IE: 096/0757317<br>END: Av. Sertório, 4400 - Vila Floresta<br>Porto Alegre - RS, CEP: 91.040-620 |
+| --- | --- |
 
 ''.
 

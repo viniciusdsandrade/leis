@@ -27,7 +27,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica reabilitada a Irmandade da Santa Casa de Misericórdia, localizado em Santos/SP como Centro de Assistência de Alta Complexidade em Oncologia - CACON com Serviço de Oncologia Pediátrica (Código 17.13).
 
-<table><tr></tr><tr><td><p>Estabelecimento - Município/UF</p></td><td><p>CNES</p></td><td><p>Habilitação</p></td><td><p>CNPJ</p></td></tr><tr><td><p>Irmandade da Santa Casa de Misericórdia - Santos/SP</p></td><td><p>22025752</p></td><td><p>CACON com Serviço de Oncologia Pediátrica</p></td><td><p>58.198.524/0001-19</p></td></tr></table>
+| Estabelecimento - Município/UF | CNES | Habilitação | CNPJ |
+| --- | --- | --- | --- |
+| Irmandade da Santa Casa de Misericórdia - Santos/SP | 22025752 | CACON com Serviço de Oncologia Pediátrica | 58.198.524/0001-19 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

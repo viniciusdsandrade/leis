@@ -23,11 +23,36 @@ A SUBSECRETÁRIA DE RELAÇÕES FINANCEIRAS INTERGOVERNAMENTAIS DO TESOURO NACION
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>AMAPÁ</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>AMAZONAS</p></td><td><p>12.252.873.927,12</p></td><td><p>1.021.072.827,26</p></td></tr><tr><td><p>BAHIA</p></td><td><p>28.985.398.270,56</p></td><td><p>2.415.449.855,88</p></td></tr><tr><td><p>DISTRITO FEDERAL</p></td><td><p>17.497.964.022,96</p></td><td><p>1.458.163.668,58</p></td></tr><tr><td><p>MARANHÃO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>RIO GRANDE DO NORTE</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>RORAIMA</p></td><td><p>2.779.733.070,48</p></td><td><p>231.644.422,54</p></td></tr></table>
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| --- | --- | --- |
+| AMAPÁ | Faltam Dados | Faltam Dados |
+| AMAZONAS | 12.252.873.927,12 | 1.021.072.827,26 |
+| BAHIA | 28.985.398.270,56 | 2.415.449.855,88 |
+| DISTRITO FEDERAL | 17.497.964.022,96 | 1.458.163.668,58 |
+| MARANHÃO | Faltam Dados | Faltam Dados |
+| RIO GRANDE DO NORTE | Faltam Dados | Faltam Dados |
+| RORAIMA | 2.779.733.070,48 | 231.644.422,54 |
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>Apucarana/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Bauru/SP</p></td><td><p>644.483.062,80</p></td><td><p>53.706.921,90</p></td></tr><tr><td><p>Blumenau/SC</p></td><td><p>693.778.538,52</p></td><td><p>57.814.878,21</p></td></tr><tr><td><p>Campina Grande/PB</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Coelho Neto/MA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Cristalina/GO</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Diadema/SP</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Guarapuava/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Juazeiro/BA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Maringá/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Porto Seguro/BA</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Rio de Janeiro/RJ</p></td><td><p>15.919.330.438,44</p></td><td><p>1.326.610.869,87</p></td></tr><tr><td><p>São Carlos/SP</p></td><td><p>543.329.264,76</p></td><td><p>45.277.438,73</p></td></tr><tr><td><p>São Paulo/SP</p></td><td><p>43.272.255.079,92</p></td><td><p>3.606.021.256,66</p></td></tr><tr><td><p>Umuarama/PR</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td></tr><tr><td><p>Valinhos/SP</p></td><td><p>372.442.005,36</p></td><td><p>31.036.833,78</p></td></tr></table>
+| MUNICÍPIOS | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| --- | --- | --- |
+| Apucarana/PR | Faltam Dados | Faltam Dados |
+| Bauru/SP | 644.483.062,80 | 53.706.921,90 |
+| Blumenau/SC | 693.778.538,52 | 57.814.878,21 |
+| Campina Grande/PB | Faltam Dados | Faltam Dados |
+| Coelho Neto/MA | Faltam Dados | Faltam Dados |
+| Cristalina/GO | Faltam Dados | Faltam Dados |
+| Diadema/SP | Faltam Dados | Faltam Dados |
+| Guarapuava/PR | Faltam Dados | Faltam Dados |
+| Juazeiro/BA | Faltam Dados | Faltam Dados |
+| Maringá/PR | Faltam Dados | Faltam Dados |
+| Porto Seguro/BA | Faltam Dados | Faltam Dados |
+| Rio de Janeiro/RJ | 15.919.330.438,44 | 1.326.610.869,87 |
+| São Carlos/SP | 543.329.264,76 | 45.277.438,73 |
+| São Paulo/SP | 43.272.255.079,92 | 3.606.021.256,66 |
+| Umuarama/PR | Faltam Dados | Faltam Dados |
+| Valinhos/SP | 372.442.005,36 | 31.036.833,78 |
 
 **§ 1º** A apuração da RLR dos Municípios se restringe àqueles que não foram relacionados no Anexo I ou no Anexo II da Portaria STN nº 693, de 20 de dezembro de 2010, e que possuem contrato de refinanciamento de dívidas firmado com a União, ao amparo da Medida Provisória nº 2.185-35, de 24 de agosto de 2001, e/ou da Lei nº 8.727, de 5 de novembro de 1993.
 
@@ -35,11 +60,67 @@ R$ 1,00
 
 **Art. 2º** As retificações dos valores da RLR da unidade da Federação abaixo, tendo em vista alterações nas apurações, são as seguintes:
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Apucarana/PR</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>dez/17</p></td><td><p>1002 de 29/11/17</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>182.510.611,80</p></td><td><p>15.209.217,65</p></td></tr><tr><td><p>mar/18</p></td><td><p>184 de 28/02/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>178.564.450,44</p></td><td><p>14.880.370,87</p></td></tr><tr><td><p>abr/18</p></td><td><p>251 de 29/03/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>180.368.247,60</p></td><td><p>15.030.687,30</p></td></tr><tr><td><p>mai/18</p></td><td><p>293 de 27/04/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>182.182.804,92</p></td><td><p>15.181.900,41</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Bauru/SP</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>dez/17</p></td><td><p>1002 de 29/11/17</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>613.297.541,52</p></td><td><p>51.108.128,46</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Blumenau/SC</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>mar/18</p></td><td><p>184 de 28/02/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>621.465.036,00</p></td><td><p>51.788.753,00</p></td></tr><tr><td><p>jun/18</p></td><td><p>350 de 29/05/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>647.930.299,08</p></td><td><p>53.994.191,59</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Campina Grande/PB</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>dez/17</p></td><td><p>1002 de 29/11/17</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>484.961.351,04</p></td><td><p>40.413.445,92</p></td></tr><tr><td><p>fev/18</p></td><td><p>079 de 31/01/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>484.156.669,56</p></td><td><p>40.346.389,13</p></td></tr><tr><td><p>jun/18</p></td><td><p>350 de 29/05/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>419.232.746,40</p></td><td><p>34.936.062,20</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Guarapuava/PR</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>ago/17</p></td><td><p>660 de 28/07/17</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>269.226.940,92</p></td><td><p>22.435.578,41</p></td></tr><tr><td><p>abr/18</p></td><td><p>251 de 29/03/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>262.446.976,08</p></td><td><p>21.870.581,34</p></td></tr><tr><td><p>mai/18</p></td><td><p>293 de 27/04/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>266.433.002,28</p></td><td><p>22.202.750,19</p><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>Maringá/PR</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>jan/18</p></td><td><p>1118 de 28/12/17</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>966.565.386,12</p></td><td><p>80.547.115,51</p></td></tr><tr><td><p>abr/18</p></td><td><p>251 de 29/03/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>991.557.381,60</p></td><td><p>82.629.781,80</p></td></tr><tr><td><p>mai/18</p></td><td><p>293 de 27/04/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>1.021.936.327,92</p></td><td><p>85.161.360,66</p><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>São Carlos/SP</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>mar/18</p></td><td><p>184 de 28/02/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>500.707.908,00</p></td><td><p>41.725.659,00</p></td></tr><tr><td><p>abr/18</p></td><td><p>251 de 29/03/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>508.034.889,00</p></td><td><p>42.336.240,75</p></td></tr><tr><td><p>mai/18</p></td><td><p>293 de 27/04/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>521.979.960,72</p></td><td><p>43.498.330,06</p></td></tr><tr><td><p>jun/18</p></td><td><p>350 de 29/05/18</p></td><td><p>Faltam Dados</p></td><td><p>Faltam Dados</p></td><td><p>517.584.241,56</p></td><td><p>43.132.020,13</p><p></p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>São Paulo/SP</p></td></tr><tr><td><p>MÊS</p></td><td><p>DIVULGAÇÃO ANTERIOR</p></td><td><p>VALOR ATUAL</p></td></tr><tr><td><p>PAGTº</p></td><td><p>PORTARIA Nº</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td></tr><tr><td><p>jul/18</p></td><td><p>474 de 29/06/18</p></td><td><p>42.953.498.282,52</p></td><td><p>3.579.458.190,21</p></td><td><p>42.952.898.282,52</p></td><td><p>3.579.408.190,21</p></td></tr></table>
+|  |  |  |  |  | R$ 1,00 |
+| --- | --- | --- | --- | --- | --- |
+| Apucarana/PR |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| dez/17 | 1002 de 29/11/17 | Faltam Dados | Faltam Dados | 182.510.611,80 | 15.209.217,65 |
+| mar/18 | 184 de 28/02/18 | Faltam Dados | Faltam Dados | 178.564.450,44 | 14.880.370,87 |
+| abr/18 | 251 de 29/03/18 | Faltam Dados | Faltam Dados | 180.368.247,60 | 15.030.687,30 |
+| mai/18 | 293 de 27/04/18 | Faltam Dados | Faltam Dados | 182.182.804,92 | 15.181.900,41 |
+|  |  |  |  |  | R$ 1,00 |
+| Bauru/SP |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| dez/17 | 1002 de 29/11/17 | Faltam Dados | Faltam Dados | 613.297.541,52 | 51.108.128,46 |
+|  |  |  |  |  | R$ 1,00 |
+| Blumenau/SC |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| mar/18 | 184 de 28/02/18 | Faltam Dados | Faltam Dados | 621.465.036,00 | 51.788.753,00 |
+| jun/18 | 350 de 29/05/18 | Faltam Dados | Faltam Dados | 647.930.299,08 | 53.994.191,59 |
+|  |  |  |  |  | R$ 1,00 |
+| Campina Grande/PB |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| dez/17 | 1002 de 29/11/17 | Faltam Dados | Faltam Dados | 484.961.351,04 | 40.413.445,92 |
+| fev/18 | 079 de 31/01/18 | Faltam Dados | Faltam Dados | 484.156.669,56 | 40.346.389,13 |
+| jun/18 | 350 de 29/05/18 | Faltam Dados | Faltam Dados | 419.232.746,40 | 34.936.062,20 |
+|  |  |  |  |  | R$ 1,00 |
+| Guarapuava/PR |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| ago/17 | 660 de 28/07/17 | Faltam Dados | Faltam Dados | 269.226.940,92 | 22.435.578,41 |
+| abr/18 | 251 de 29/03/18 | Faltam Dados | Faltam Dados | 262.446.976,08 | 21.870.581,34 |
+| mai/18 | 293 de 27/04/18 | Faltam Dados | Faltam Dados | 266.433.002,28 | 22.202.750,19 |
+|  |  |  |  |  | R$ 1,00 |
+| Maringá/PR |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| jan/18 | 1118 de 28/12/17 | Faltam Dados | Faltam Dados | 966.565.386,12 | 80.547.115,51 |
+| abr/18 | 251 de 29/03/18 | Faltam Dados | Faltam Dados | 991.557.381,60 | 82.629.781,80 |
+| mai/18 | 293 de 27/04/18 | Faltam Dados | Faltam Dados | 1.021.936.327,92 | 85.161.360,66 |
+|  |  |  |  |  | R$ 1,00 |
+| São Carlos/SP |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| mar/18 | 184 de 28/02/18 | Faltam Dados | Faltam Dados | 500.707.908,00 | 41.725.659,00 |
+| abr/18 | 251 de 29/03/18 | Faltam Dados | Faltam Dados | 508.034.889,00 | 42.336.240,75 |
+| mai/18 | 293 de 27/04/18 | Faltam Dados | Faltam Dados | 521.979.960,72 | 43.498.330,06 |
+| jun/18 | 350 de 29/05/18 | Faltam Dados | Faltam Dados | 517.584.241,56 | 43.132.020,13 |
+|  |  |  |  |  | R$ 1,00 |
+| São Paulo/SP |  |  |  |  |  |
+| MÊS | DIVULGAÇÃO ANTERIOR | VALOR ATUAL |  |  |  |
+| PAGTº | PORTARIA Nº | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) |
+| jul/18 | 474 de 29/06/18 | 42.953.498.282,52 | 3.579.458.190,21 | 42.952.898.282,52 | 3.579.408.190,21 |
 
 **Art. 3º** O valor da RLR calculado em decorrência de medida liminar obtida pelo Estado a ser utilizado como base de cálculo dos pagamentos efetuados no mês de agosto de 2018, é:
 
-<table><tr><td></td><td></td><td></td><td><p>R$ 1,00</p></td></tr><tr><td><p>ESTADOS</p></td><td><p>RLR 12 MESES</p></td><td><p>RLR MÉDIA MENSAL</p><p>(1/12 AVOS)</p></td><td><p>MESES REALIZADOS</p></td></tr><tr><td><p>BAHIA</p></td><td><p>28.183.650.423,00</p></td><td><p>2.348.637.535,25</p></td><td><p>12</p></td></tr></table>
+|  |  |  | R$ 1,00 |
+| --- | --- | --- | --- |
+| ESTADOS | RLR 12 MESES | RLR MÉDIA MENSAL<br>(1/12 AVOS) | MESES REALIZADOS |
+| BAHIA | 28.183.650.423,00 | 2.348.637.535,25 | 12 |
 
 **Art. 4º** A RLR é calculada a partir da receita realizada nos doze meses anteriores ao mês imediatamente anterior àquele que se está apurando. A RLR MÉDIA MENSAL corresponde à média aritmética simples dos doze meses usados no cálculo.
 

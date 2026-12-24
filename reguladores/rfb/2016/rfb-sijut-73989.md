@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73989/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73989/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73989"
-sha256_texto: "de9b95951ac6f5af0fb92db2718b0aac2e0d11f78ea8ed01b362fd39596f5979"
+sha256_texto: "1ee3b49399793b3c38a3bd381057ff51431f9628452e9e27814186f78e517de9"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RBO nº 2, de 17 de maio de 2016
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RIO BRANCO, no uso de suas atribuiç�
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>PROCESSO</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			OU RAZÃO SOCIAL</p>  		</td>  		<td>  			<p>DATA  			DO EVENTO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10293.720020/2016-81</p>  		</td>  		<td>  			<p>12.811.384/0001-01</p>  		</td>  		<td>  			<p>ABC  			Acre Com. Imp. E Exp. LTDA</p>  		</td>  		<td>  			<p>04/11/2015</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>10293.720021/2016-26</p>  		</td>  		<td>  			<p>12.811.408/0001-22</p>  		</td>  		<td>  			<p>Mundo  			Comércio Acre Imp. Exp. LTDA</p>  		</td>  		<td>  			<p>04/11/2015</p>  		</td>  	</tr>  </table>
+| PROCESSO | CNPJ | NOME OU RAZÃO SOCIAL | DATA DO EVENTO |
+| --- | --- | --- | --- |
+| 10293.720020/2016-81 | 12.811.384/0001-01 | ABC Acre Com. Imp. E Exp. LTDA | 04/11/2015 |
+| 10293.720021/2016-26 | 12.811.408/0001-22 | Mundo Comércio Acre Imp. Exp. LTDA | 04/11/2015 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44685/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44685/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44685"
-sha256_texto: "fee2d13d23d93c93749b83c9466c02482ffb47f2999c49339e8ca1d6d9c65c74"
+sha256_texto: "0662b674b010d7084cb55a43c39a35a5baa6a8bec0c40456a12be5a6a8a111dc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/NHO nº 25, de 6 de agosto de 2013
@@ -27,7 +27,10 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NOVO HAMBURGO/RS, no uso das atribui�
 
 **Art. 2º** O estabelecimento supra identificado está autorizado a engarrafar os produtos discriminados a seguir:
 
-<table>   <tr>    <td>    <p>PRODUTO </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td>    <p>CAPACIDADE DO RECIPIENTE(ml)</p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto de Mesa Seco Bordô </p>    </td>    <td>    <p>VINHOS MONTEMEZZO </p>    </td>    <td>    <p>750 e 4.600 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco de Mesa Seco Niágara </p>    </td>    <td>    <p>VINHOS MONTEMEZZO </p>    </td>    <td>    <p>750 e 4.600 </p>    </td>   </tr>  </table>
+| PRODUTO | MARCA COMERCIAL | CAPACIDADE DO RECIPIENTE(ml) |
+| --- | --- | --- |
+| Vinho Tinto de Mesa Seco Bordô | VINHOS MONTEMEZZO | 750 e 4.600 |
+| Vinho Branco de Mesa Seco Niágara | VINHOS MONTEMEZZO | 750 e 4.600 |
 
 **Art. 3º** O presente registro poderá ser cancelado a qualquer tempo em caso de desatendimento ou inobservância, pelo estabelecimento, dos requisitos que condicionaram sua concessão.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47626/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47626/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47626"
-sha256_texto: "5893b9297ffe25fca947969873f3d6fbcdac1fa5bd2476911cc6d9869e2b3e17"
+sha256_texto: "eaf998ef68537306fe46b2a9fcdac76f89bc580e7f0f27daa4c240e0cbd7563c"
 baixado_em: "2026-10-20"
 ---
 # Portaria Derat/SPO nº 466, de 4 de novembro de 2013
@@ -25,7 +25,11 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 **Art. 1º** Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista nos inciso II do art. 5º da Lei nº 9.964, de 10 de abril de 2000, as pessoas jurídicas relacionadas no quadro abaixo, com efeitos a partir da data indicada, conforme despacho decisório exarado no processo administrativo a seguir indicado.
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>    <td>    <p>PROCESSO </p>    </td>    <td>    <p>DT. EFEITO </p>    </td>   </tr>   <tr>    <td>    <p>62.773.221/0001-50 </p>    </td>    <td>    <p>ANODIZAÇÃO 3 IRMÃOS LTDA - EPP </p>    </td>    <td>    <p>19679.014920/2013-93 </p>    </td>    <td>    <p>02/12/13 </p>    </td>   </tr>   <tr>    <td>    <p>67.551.663/0001-75 </p>    </td>    <td>    <p>AVANTEL TELECOMUNICAÇÕES LTDA-ME </p>    </td>    <td>    <p>19679.014923/2013-27 </p>    </td>    <td>    <p>02/12/13 </p>    </td>   </tr>   <tr>    <td>    <p>54.101.100/0001-33 </p>    </td>    <td>    <p>JARDIM DAS LARANJEIRAS ALIMENTAÇÃO LTDA. </p>    </td>    <td>    <p>19679.018140/2013-12 </p>    </td>    <td>    <p>02/12/13 </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 62.773.221/0001-50 | ANODIZAÇÃO 3 IRMÃOS LTDA - EPP | 19679.014920/2013-93 | 02/12/13 |
+| 67.551.663/0001-75 | AVANTEL TELECOMUNICAÇÕES LTDA-ME | 19679.014923/2013-27 | 02/12/13 |
+| 54.101.100/0001-33 | JARDIM DAS LARANJEIRAS ALIMENTAÇÃO LTDA. | 19679.018140/2013-12 | 02/12/13 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

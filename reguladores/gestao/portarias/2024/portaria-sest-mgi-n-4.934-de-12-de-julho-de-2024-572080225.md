@@ -23,7 +23,14 @@ O SECRETÁRIO SUBSTITUTO DE COORDENAÇÃO E GOVERNANÇA DAS EMPRESAS ESTATAIS, D
 
 **Art. 1º** Fixar o limite para o quadro de pessoal próprio do Grupo Hospitalar Conceição - GHC em 11.742 (onze mil, setecentas e quarenta e duas) vagas, conforme discriminado no Quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO DE PESSOAL GHC</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE</p></td>      <td rowspan="1" colspan="1"><p>PRAZO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Próprio permanente</p></td>      <td rowspan="1" colspan="1"><p>10.852</p></td>      <td rowspan="1" colspan="1"><p>Indeterminado</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Quadro Temporário Demanda Emergencial - Estado de calamidade, Decreto nº 57.596 de 1º de maio de 2024, no Rio Grande do Sul</p></td>      <td rowspan="1" colspan="1"><p>890</p></td>      <td rowspan="1" colspan="1"><p>31.12.2024</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="2"><p>11.742</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">QUADRO DE PESSOAL GHC</td></tr>
+<tr><td>TIPO</td><td>QUANTIDADE</td><td>PRAZO</td></tr>
+<tr><td>Quadro Próprio permanente</td><td>10.852</td><td>Indeterminado</td></tr>
+<tr><td>Quadro Temporário Demanda Emergencial - Estado de calamidade, Decreto nº 57.596 de 1º de maio de 2024, no Rio Grande do Sul</td><td>890</td><td>31.12.2024</td></tr>
+<tr><td>TOTAL</td><td colspan="2">11.742</td></tr>
+</table>
 
 **Art. 2º** Para fins de controle do limite do quantitativo de pessoal das empresas são considerados:
 

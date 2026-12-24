@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/748/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/748/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "748"
-sha256_texto: "62690969cc604ba858cec01c23a3eb25116a4ddbd7dcfaf37554fd502c905d00"
+sha256_texto: "98d9999a42fa85ced91983a806848821ada8d09d96ba5c008745ef65f0d64e10"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 9, de 22 de janeiro de 1998
@@ -33,6 +33,8 @@ b) produto importado, classificado especificamente, tendo em vista a graduação
 
 CGC MARCA CÓDIGO TIPI/ CAP. LETRA COMERCIAL NCM 61.084.794/0001-03 Bols Blue Bay 2208.90.00 200ml C
 
-<table>        <tbody>          <tr>            <td>              <div>                     CGC           MARCA      CÓDIGO TIPI/      CAP.  LETRA              </div>                                 COMERCIAL     NCM              61.084.794/0001-03 Bols Blue                                   Bay       2208.90.00        200ml   C            </td>          </tr>        </tbody>      </table>
+CGC MARCA CÓDIGO TIPI/ CAP. LETRA
+
+COMERCIAL NCM 61.084.794/0001-03 Bols Blue Bay 2208.90.00 200ml C
 
 EVERARDO MACIEL

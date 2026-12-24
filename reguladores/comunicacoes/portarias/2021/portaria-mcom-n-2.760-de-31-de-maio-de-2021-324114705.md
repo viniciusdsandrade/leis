@@ -33,4 +33,7 @@ FÁBIO FARIA
 
 ANEXO I - Homologação do Resultado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome da Pessoa Jurídica</p></td>      <td rowspan="1" colspan="1"><p>Situação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1˚ LUGAR</p></td>      <td rowspan="1" colspan="1"><p>PROGRESSO DO ACRE COMUNICAÇÕES LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2˚ LUGAR</p></td>      <td rowspan="1" colspan="1"><p>RÁDIO, TV E JORNAL IMPRESSO AMAZÔNIA LTDA</p></td>      <td rowspan="1" colspan="1"><p>HABILITADA</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome da Pessoa Jurídica | Situação |
+| --- | --- | --- |
+| 1˚ LUGAR | PROGRESSO DO ACRE COMUNICAÇÕES LTDA | HABILITADA |
+| 2˚ LUGAR | RÁDIO, TV E JORNAL IMPRESSO AMAZÔNIA LTDA | HABILITADA |

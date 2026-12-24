@@ -31,7 +31,10 @@ Considerando a Resolução CIB/SC n° 277/2018, e a Resolução CIB/PR nº 001 C
 
 **Art. 1º** - Transferir recursos do limite financeiro da média e alta complexidade - MAC do estado de Santa Catarina, para o limite financeiro - MAC do estado do Paraná, no montante anual de R$ 929.280,00 (novecentos e vinte e nove mil, duzentos e oitenta reais), correspondente ao pacto interestadual da PPI Assistencial, alocando-o, a partir da 1ª parcela de 2019, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>420000</p></td><td><p>Gestão Estadual de Santa Catarina - SC</p></td><td><p>(-929.280,00)</p></td></tr><tr><td><p>421500</p></td><td><p>Gestão Estadual do Paraná - PR</p></td><td><p>929.280,00</p></td></tr></table>
+| CÓDIGO | MUNICÍPIO | VALOR ANUAL |
+| --- | --- | --- |
+| 420000 | Gestão Estadual de Santa Catarina - SC | (-929.280,00) |
+| 421500 | Gestão Estadual do Paraná - PR | 929.280,00 |
 
 **§ 1º** - O Estado do Paraná fará jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores descritos nos art. 1º desta Portaria.
 

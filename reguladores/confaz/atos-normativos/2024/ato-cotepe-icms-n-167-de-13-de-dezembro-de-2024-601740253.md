@@ -31,13 +31,24 @@ I - o item 30 ao campo referente ao Estado da Bahia:
 
 "
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: BAHIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>37.543.498/0003-00</p></td>      <td rowspan="1" colspan="1"><p>219.772.200</p></td>      <td rowspan="1" colspan="1"><p>VOQEN ENERGIA LTDA.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: BAHIA</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>30</td><td>BA</td><td>37.543.498/0003-00</td><td>219.772.200</td><td>VOQEN ENERGIA LTDA.</td></tr>
+</table>
 
 ";
 
 II - o campo referente ao Estado do Mato Grosso com os itens 1 e 2:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="5"><p>Unidade Federada: MATO GROSSO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>INSCRIÇÃO ESTADUAL</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>06.023.921/0001-56</p></td>      <td rowspan="1" colspan="1"><p>13.256.775-0</p></td>      <td rowspan="1" colspan="1"><p>COMPANHIA MATO-GROSSENSE DE GÁS - MTGÁS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2</p></td>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>06.023.921/0002-37</p></td>      <td rowspan="1" colspan="1"><p>13.311.896-7</p></td>      <td rowspan="1" colspan="1"><p>COMPANHIA MATO-GROSSENSE DE GÁS - MTGÁS</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="5">Unidade Federada: MATO GROSSO</td></tr>
+<tr><td>ITEM</td><td>UF</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td></tr>
+<tr><td>1</td><td>MT</td><td>06.023.921/0001-56</td><td>13.256.775-0</td><td>COMPANHIA MATO-GROSSENSE DE GÁS - MTGÁS</td></tr>
+<tr><td>2</td><td>MT</td><td>06.023.921/0002-37</td><td>13.311.896-7</td><td>COMPANHIA MATO-GROSSENSE DE GÁS - MTGÁS</td></tr>
+</table>
 
 ".
 

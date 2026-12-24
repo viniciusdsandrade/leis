@@ -23,9 +23,22 @@ O MINISTRO DE ESTADO DAS COMUNICAÇÕES, no uso da atribuição que lhe confere 
 
 **Art. 2º** Os quadros societário e diretivo da cessionária, após a operação realizada, ficarão assim constituídos:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>COTAS</p></td>      <td rowspan="1" colspan="1"><p>VALOR - R$</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paula Pimentel Mussi Khury</p></td>      <td rowspan="1" colspan="1"><p>5.125</p></td>      <td rowspan="1" colspan="1"><p>5.125,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Pimentel Mussi</p></td>      <td rowspan="1" colspan="1"><p>5.125</p></td>      <td rowspan="1" colspan="1"><p>5.125,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Fernando Pimentel Mussi</p></td>      <td rowspan="1" colspan="1"><p>5.125</p></td>      <td rowspan="1" colspan="1"><p>5.125,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Guilherme Gomes Mussi</p></td>      <td rowspan="1" colspan="1"><p>20.500</p></td>      <td rowspan="1" colspan="1"><p>20.500,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Yvone Pimentel Mussi</p></td>      <td rowspan="1" colspan="1"><p>5.125</p></td>      <td rowspan="1" colspan="1"><p>5.125,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL</p></td>      <td rowspan="1" colspan="1"><p>41.000</p></td>      <td rowspan="1" colspan="1"><p>41.000,00</p></td>     </tr>    </tbody>   </table>
+| NOME | COTAS | VALOR - R$ |
+| --- | --- | --- |
+| Paula Pimentel Mussi Khury | 5.125 | 5.125,00 |
+| Guilherme Pimentel Mussi | 5.125 | 5.125,00 |
+| Luis Fernando Pimentel Mussi | 5.125 | 5.125,00 |
+| Luis Guilherme Gomes Mussi | 20.500 | 20.500,00 |
+| Yvone Pimentel Mussi | 5.125 | 5.125,00 |
+| TOTAL | 41.000 | 41.000,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>CARGO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Paula Pimentel Mussi Khury</p></td>      <td rowspan="1" colspan="1"><p>Administradora</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guilherme Pimentel Mussi</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Fernando Pimentel Mussi</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Luis Guilherme Gomes Mussi</p></td>      <td rowspan="1" colspan="1"><p>Administrador</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Yvone Pimentel Mussi</p></td>      <td rowspan="1" colspan="1"><p>Administradora</p></td>     </tr>    </tbody>   </table>
+| NOME | CARGO |
+| --- | --- |
+| Paula Pimentel Mussi Khury | Administradora |
+| Guilherme Pimentel Mussi | Administrador |
+| Luis Fernando Pimentel Mussi | Administrador |
+| Luis Guilherme Gomes Mussi | Administrador |
+| Yvone Pimentel Mussi | Administradora |
 
 **Art. 3º** A execução do serviço de radiodifusão, cuja outorga é transferida por esta Portaria, reger-se-á de acordo com o Código Brasileiro de Telecomunicações, leis subsequentes e seus regulamentos.
 

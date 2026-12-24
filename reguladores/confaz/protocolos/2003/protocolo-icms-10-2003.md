@@ -146,33 +146,91 @@ Salvador, BA, 4 de abril de 2003.
 
 ## ANEXO I
 
-<table><tbody><tr><td> <p>GOVERNO DO ESTADO (UF EMITENTE) - SECRETARIA DA FAZENDA</p> <p>SISTEMA DE CONTROLE INTERESTADUAL DE MERCADORIAS EM TRÂNSITO</p> </td> <td> <p>  </p><p></p> </td> <td> <p>NÚMERO PASSE</p> <p>  </p><p></p> <p>  </p><p></p> </td> </tr></tbody></table>
+| GOVERNO DO ESTADO (UF EMITENTE) - SECRETARIA DA FAZENDA<br>SISTEMA DE CONTROLE INTERESTADUAL DE MERCADORIAS EM TRÂNSITO | NÚMERO PASSE |
+| --- | --- |
 
-<table><tbody><tr><td> <p>PASSE FISCAL INTERESTADUAL</p> <p>PROTOCOLO ICMS             /03</p> </td> </tr></tbody></table>
+PASSE FISCAL INTERESTADUAL
 
-<table><tbody><tr><td colspan="4"> <p>IDENTIFICAÇÃO DO TRANSPORTADOR</p> </td> </tr><tr><td colspan="2"> <p>Nome do transportador (Motorista)</p> <p>  </p><p></p> </td> <td> <p>CPF</p> <p>  </p><p></p> </td> <td> <p>Prontuário CNH</p> <p>  </p><p></p> </td> </tr><tr><td colspan="2"> <p>Placa Principal/UF</p> <p>  </p><p></p> </td> <td> <p>Placa Secundária/UF</p> <p>  </p><p></p> </td> <td> <p>Outra Placa/UF</p> </td> </tr><tr><td> <p>CNPJ Transportadora</p> <p>  </p><p></p> </td> <td colspan="3"> <p>Razão Social da Transportadora</p> <p>  </p><p></p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+PROTOCOLO ICMS /03
 
-<table><tbody><tr><td colspan="6"> <p>IDENTIFICAÇÃO DO ESTADO EMITENTE</p> </td> </tr><tr><td> <p>UF</p> <p>  </p><p></p> </td> <td colspan="2"> <p>REPARTIÇÃO FISCAL EMITENTE</p> <p>  </p><p></p> </td> <td colspan="2"> <p>DATA</p> <p>  </p><p></p> </td> <td> <p>HORA</p> <p>  </p><p></p> </td> </tr><tr><td colspan="2"> <p>REPARTIÇÃO FISCAL DE SAÍDA DO ESTADO EMITENTE</p> <p>  </p><p></p> </td> <td colspan="2"> <p>UF DE ORIGEM DAS MERCADORIAS</p> <p>  </p><p></p> </td> <td colspan="2"> <p>UF DE DESTINO FINAL</p> <p>  </p><p></p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+<table>
+<tr><td colspan="4">IDENTIFICAÇÃO DO TRANSPORTADOR</td></tr>
+<tr><td colspan="2">Nome do transportador (Motorista)</td><td>CPF</td><td>Prontuário CNH</td></tr>
+<tr><td colspan="2">Placa Principal/UF</td><td>Placa Secundária/UF</td><td>Outra Placa/UF</td></tr>
+<tr><td>CNPJ Transportadora</td><td colspan="3">Razão Social da Transportadora</td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table><tbody><tr><td> <p>DOCUMENTAÇÃO FISCAL E MERCADORIAS</p> </td> </tr><tr><td> <p>Nº NF     REMETENTE      DESTINATÁRIO</p> <p>EMISSÃO      DESCRIÇÃO DAS MERCADORIAS     UNID.     QUANT.      VALOR TOTAL NF</p> </td> </tr><tr><td> <p>OBSERVAÇÕES:</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="6">IDENTIFICAÇÃO DO ESTADO EMITENTE</td></tr>
+<tr><td>UF</td><td colspan="2">REPARTIÇÃO FISCAL EMITENTE</td><td colspan="2">DATA</td><td>HORA</td></tr>
+<tr><td colspan="2">REPARTIÇÃO FISCAL DE SAÍDA DO ESTADO EMITENTE</td><td colspan="2">UF DE ORIGEM DAS MERCADORIAS</td><td colspan="2">UF DE DESTINO FINAL</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
-<table><tbody><tr><td> <p>TERMO DE DEPÓSITO</p> </td> </tr><tr><td> <p>Com a lavratura do presente Termo de Depósito, o transportador e os responsáveis solidários qualificados neste Passe Fiscal Interestadual são nomeados fiéis depositários das mercadorias relacionadas neste documento, ficando os mesmos responsáveis pela guarda das mercadorias perante todas as Secretarias de Fazenda das Unidades Federadas do trajeto e entrega das mesmas aos contribuintes das Unidades Federadas de destino especificadas nas documentações fiscais, bem como pela solicitação da baixa desse termo, no primeiro posto de entrada da Unidade Federada de destino final das mercadorias.    </p> <p>  </p><p></p> <p>Caso não seja comprovada a entrada das mercadorias na Unidade Federada de destino final, após o prazo máximo de 30 dias, a Unidade Federada responsável poderá efetuar o lançamento de ofício, nos termos da Cláusula Sexta do Protocolo ICMS       /03, ficando os fiéis depositários, qualificados neste documento, responsáveis pelo pagamento do imposto e da multa, conforme a legislação da respectiva Unidade Federada.</p> <p>  </p><p></p> <p>      ______________               __________________________________________         ________________________________           </p> <p>                     Data                              Nome do Depositário por Extenso (Transportador)                                   Assinatura</p> </td> </tr></tbody></table>
+DOCUMENTAÇÃO FISCAL E MERCADORIAS
 
-<table><tbody><tr><td colspan="3"> <p>IDENTIFICAÇÃO DO RESPONSÁVEL PELA EMISSÃO</p> </td> </tr><tr><td> <p>NOME DO SERVIDOR</p> </td> <td> <p>MATRÍCULA</p> </td> <td> <p>ASSINATURA</p> </td> </tr></tbody></table>
+Nº NF REMETENTE DESTINATÁRIO
 
-<table><tbody><tr><td> <p>REGISTROS DE PASSAGEM NAS UNIDADES FEDERADAS DO PERCURSO</p> </td> </tr></tbody></table>
+EMISSÃO DESCRIÇÃO DAS MERCADORIAS UNID. QUANT. VALOR TOTAL NF
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>DATA</p> <p>         /           /</p> </td> <td> <p>HORA</p> </td> <td> <p>REPARTIÇÃO FISCAL (PF)</p> </td> <td> <p>AUTENTICAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>MATRÍCULA DO SERVIDOR:</p> </td> <td colspan="2" rowspan="2"> <p>ASSINATURA SOB CARIMBO</p> </td> </tr><tr><td colspan="3"> <p>NOME DO SERVIDOR POR EXTENSO</p> </td> </tr></tbody></table>
+OBSERVAÇÕES:
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>DATA</p> <p>         /           /</p> </td> <td> <p>HORA</p> </td> <td> <p>REPARTIÇÃO FISCAL (PF)</p> </td> <td> <p>AUTENTICAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>MATRÍCULA DO SERVIDOR:</p> </td> <td colspan="2" rowspan="2"> <p>ASSINATURA SOB CARIMBO</p> </td> </tr><tr><td colspan="3"> <p>NOME DO SERVIDOR POR EXTENSO</p> </td> </tr></tbody></table>
+TERMO DE DEPÓSITO
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>DATA</p> <p>         /           /</p> </td> <td> <p>HORA</p> </td> <td> <p>REPARTIÇÃO FISCAL (PF)</p> </td> <td> <p>AUTENTICAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>MATRÍCULA DO SERVIDOR:</p> </td> <td colspan="2" rowspan="2"> <p>ASSINATURA SOB CARIMBO</p> </td> </tr><tr><td colspan="3"> <p>NOME DO SERVIDOR POR EXTENSO</p> </td> </tr></tbody></table>
+Com a lavratura do presente Termo de Depósito, o transportador e os responsáveis solidários qualificados neste Passe Fiscal Interestadual são nomeados fiéis depositários das mercadorias relacionadas neste documento, ficando os mesmos responsáveis pela guarda das mercadorias perante todas as Secretarias de Fazenda das Unidades Federadas do trajeto e entrega das mesmas aos contribuintes das Unidades Federadas de destino especificadas nas documentações fiscais, bem como pela solicitação da baixa desse termo, no primeiro posto de entrada da Unidade Federada de destino final das mercadorias.
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>DATA</p> <p>         /           /</p> </td> <td> <p>HORA</p> </td> <td> <p>REPARTIÇÃO FISCAL (PF)</p> </td> <td> <p>AUTENTICAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>MATRÍCULA DO SERVIDOR:</p> </td> <td colspan="2" rowspan="2"> <p>ASSINATURA SOB CARIMBO</p> </td> </tr><tr><td colspan="3"> <p>NOME DO SERVIDOR POR EXTENSO</p> <p>  </p><p></p> </td> </tr></tbody></table>
+Caso não seja comprovada a entrada das mercadorias na Unidade Federada de destino final, após o prazo máximo de 30 dias, a Unidade Federada responsável poderá efetuar o lançamento de ofício, nos termos da Cláusula Sexta do Protocolo ICMS /03, ficando os fiéis depositários, qualificados neste documento, responsáveis pelo pagamento do imposto e da multa, conforme a legislação da respectiva Unidade Federada.
 
-<table><tbody><tr><td> <p>UF</p> </td> <td> <p>DATA</p> <p>         /           /</p> </td> <td> <p>HORA</p> </td> <td> <p>REPARTIÇÃO FISCAL (PF)</p> </td> <td> <p>AUTENTICAÇÃO</p> </td> </tr><tr><td colspan="3"> <p>MATRÍCULA DO SERVIDOR:</p> </td> <td colspan="2" rowspan="2"> <p>ASSINATURA SOB CARIMBO</p> </td> </tr><tr><td colspan="3"> <p>NOME DO SERVIDOR POR EXTENSO</p> <p>  </p><p></p> </td> </tr></tbody></table>
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-<table><tbody><tr><td colspan="5"> <p>REGISTRO DE BAIXA NA UNIDADE FEDERADA DE DESTINO DAS MERCADORIAS</p> </td> </tr><tr><td colspan="5"> <p>TERMO DE EXONERAÇÃO DE RESPONSABILIDADE</p> <p>  </p><p></p> <p>Pelo presente termo, fica o transportador e demais responsáveis identificados neste passe, exonerados das responsabilidades de fiéis depositários das mercadorias constantes nas documentações aqui relacionadas.</p> <p>  </p><p></p> <p>      __________             _________________________________________        ____________________________           </p> <p>          Data                      Nome do Depositário por Extenso (Transportador)                                Assinatura</p> </td> </tr><tr><td> <p>REPARTIÇÃO FISCAL</p> <p>  </p><p></p> <p>  </p><p></p> </td> <td colspan="2"> <p>DATA</p> <p>         /           /</p> </td> <td> <p>HORA</p> </td> <td> <p>AUTENTICAÇÃO</p> </td> </tr><tr><td colspan="2"> <p>MATRÍCULA DO SERVIDOR:</p> </td> <td colspan="3" rowspan="2"> <p>ASSINATURA SOB CARIMBO</p> </td> </tr><tr><td colspan="2"> <p>NOME DO SERVIDOR POR EXTENSO</p> <p>  </p><p></p> </td> </tr><tr><td></td> <td></td> <td></td> <td></td> <td></td> </tr></tbody></table>
+Data Nome do Depositário por Extenso (Transportador) Assinatura
+
+<table>
+<tr><td colspan="3">IDENTIFICAÇÃO DO RESPONSÁVEL PELA EMISSÃO</td></tr>
+<tr><td>NOME DO SERVIDOR</td><td>MATRÍCULA</td><td>ASSINATURA</td></tr>
+</table>
+
+REGISTROS DE PASSAGEM NAS UNIDADES FEDERADAS DO PERCURSO
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td>UF</td><td>DATA<br>/ /</td><td>HORA</td><td>REPARTIÇÃO FISCAL (PF)</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="3">MATRÍCULA DO SERVIDOR:</td><td colspan="2" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="3">NOME DO SERVIDOR POR EXTENSO</td></tr>
+</table>
+
+<table>
+<tr><td colspan="5">REGISTRO DE BAIXA NA UNIDADE FEDERADA DE DESTINO DAS MERCADORIAS</td></tr>
+<tr><td colspan="5">TERMO DE EXONERAÇÃO DE RESPONSABILIDADE<br>Pelo presente termo, fica o transportador e demais responsáveis identificados neste passe, exonerados das responsabilidades de fiéis depositários das mercadorias constantes nas documentações aqui relacionadas.<br>__________ _________________________________________ ____________________________<br>Data Nome do Depositário por Extenso (Transportador) Assinatura</td></tr>
+<tr><td>REPARTIÇÃO FISCAL</td><td colspan="2">DATA<br>/ /</td><td>HORA</td><td>AUTENTICAÇÃO</td></tr>
+<tr><td colspan="2">MATRÍCULA DO SERVIDOR:</td><td colspan="3" rowspan="2">ASSINATURA SOB CARIMBO</td></tr>
+<tr><td colspan="2">NOME DO SERVIDOR POR EXTENSO</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
 
 Nova redação dada ao Anexo II pelo Prot. ICMS 21/03, efeitos a partir de 15.10.03.
 
@@ -220,7 +278,47 @@ Acrescido o item 18 ao Anexo II pelo Prot. ICMS 19/06, efeitos a partir de 14.07
 
 18\. solventes:
 
-<table><tbody><tr><td> <p>  </p><p></p> </td> <td> <p> NCM </p><p></p>  </td> <td> <p>PRODUTO</p> </td> </tr><tr><td> <p> 18.1. </p><p></p>  </td> <td> <p> 2707.10.00 </p><p></p>  </td> <td> <p> Benzol (benzenos); </p><p></p>  </td> </tr><tr><td> <p> 18.2 </p><p></p>  </td> <td> <p> 2707.20.00 </p><p></p>  </td> <td> <p> Tolenol (tolueno); </p><p></p>  </td> </tr><tr><td> <p> 18.3. </p><p></p>  </td> <td> <p> 2707.30.00 </p><p></p>  </td> <td> <p> Xilol (xilenos); </p><p></p>  </td> </tr><tr><td> <p> 18.4 </p><p></p>  </td> <td> <p> 2707.40.00 </p><p></p>  </td> <td> <p> Naftaleno; </p><p></p>  </td> </tr><tr><td> <p> 18.5 </p><p></p>  </td> <td> <p> 2707.50.00 </p><p></p>  </td> <td> <p> Outras misturas de hidrocarbonetos aromáticos que destilam, incluídas as perdas, uma fração superior ou igual a 65% , em volume, a 250°C, segundo o método ASTM D 86; </p><p></p>  </td> </tr><tr><td> <p> 18.6 </p><p></p>  </td> <td> <p> 2710.11.10 </p><p></p>  </td> <td> <p> Hexano comercial; </p><p></p>  </td> </tr><tr><td> <p> 18.7 </p><p></p>  </td> <td> <p> 2710.11.30 </p><p></p>  </td> <td> <p> Aguarrás mineral (“white spirit”); </p><p></p>  </td> </tr><tr><td> <p> 18.8 </p><p></p>  </td> <td> <p> 2710.11.49 </p><p></p>  </td> <td> <p> Outras naftas; </p><p></p>  </td> </tr><tr><td> <p> 18.9 </p><p></p>  </td> <td> <p> 2710.19.19 </p><p></p>  </td> <td> <p> Outros querosenes; </p><p></p>  </td> </tr><tr><td> <p> 18.10 </p><p></p>  </td> <td> <p> 2901.10.00 </p><p></p>  </td> <td> <p> Hidrocarbonetos acíclicos saturados; </p><p></p>  </td> </tr><tr><td> <p> 18.11 </p><p></p>  </td> <td> <p> 2902.11.00 </p><p></p>  </td> <td> <p> Cicloexano; </p><p></p>  </td> </tr><tr><td> <p> 18.12 </p><p></p>  </td> <td> <p> 2902.19 </p><p></p>  </td> <td> <p> Outros hidrocarbonetos cíclicos, ciclânicos, ciclênicos, cicloterpênicos; </p><p></p>  </td> </tr><tr><td colspan="3"> <p>Acrescidos os subitens 18.12.1 e 18.12.2 pelo Prot. ICMS 29/08, efeitos a ppartir de 14.04.08</p> </td> </tr><tr><td> <p> 18.12.1 </p><p></p>  </td> <td> <p> 2902.19.10             </p><p></p>  </td> <td> <p> Limoneno </p><p></p>  </td> </tr><tr><td> <p> 18.12.2 </p><p></p>  </td> <td> <p> 2902.19.90             </p><p></p>  </td> <td> <p> Outros hidrocarbonetos cíclicos </p><p></p>  </td> </tr><tr><td> <p> 18.14 </p><p></p>  </td> <td> <p> 2902.30.00 </p><p></p>  </td> <td> <p> Tolueno; </p><p></p>  </td> </tr><tr><td> <p> 18.15 </p><p></p>  </td> <td> <p> 2902.4 </p><p></p>  </td> <td> <p> Xilenos; </p><p></p>  <p>   </p><p></p>  </td> </tr><tr><td colspan="3"> <p>Acrescidos os subitens 18.15.1, 18.15.2, 18.15.3 e 18.15.4 pelo Prot. ICMS 29/08, efeitos a partir de 14.04.08</p> </td> </tr><tr><td> <p> 18.15.1 </p><p></p>  </td> <td> <p> 2902.41.00             </p><p></p>  </td> <td> <p> o-Xileno </p><p></p>  </td> </tr><tr><td> <p> 18.15.2 </p><p></p>  </td> <td> <p> 2902.42.00             </p><p></p>  </td> <td> <p> m-Xileno </p><p></p>  </td> </tr><tr><td> <p> 18.15.3 </p><p></p>  </td> <td> <p> 2902.43.00                 </p><p></p>  </td> <td> <p> p-Xileno </p><p></p>  </td> </tr><tr><td> <p> 18.15.4 </p><p></p>  </td> <td> <p> 2902.44.00              </p><p></p>  </td> <td> <p> Mistura de isômeros do xileno </p><p></p>  <p>   </p><p></p>  </td> </tr><tr><td colspan="3"> <p>Acrescidos os subitens 18.17 a 18.29 pelo Prot. ICMS 29/08, efeitos a partir dde 14.04.08</p> </td> </tr><tr><td> <p> 18.17 </p><p></p>  </td> <td> <p> 2710.11.21           </p><p></p>  </td> <td> <p> Diisobutileno </p><p></p>  </td> </tr><tr><td> <p> 18.18 </p><p></p>  </td> <td> <p> 2710.11.29           </p><p></p>  </td> <td> <p> Outras misturas de alquilídeos </p><p></p>  </td> </tr><tr><td> <p> 18.19 </p><p></p>  </td> <td> <p> 2710.11.41           </p><p></p>  </td> <td> <p> Naftas para petroquímica </p><p></p>  </td> </tr><tr><td> <p> 18.20 </p><p></p>  </td> <td> <p> 2902.50.00              </p><p></p>  </td> <td> <p> Estireno </p><p></p>  </td> </tr><tr><td> <p> 18.21 </p><p></p>  </td> <td> <p> 2902.60.00              </p><p></p>  </td> <td> <p> Etilbenzeno </p><p></p>  </td> </tr><tr><td> <p> 18.22 </p><p></p>  </td> <td> <p> 2902.70.00              </p><p></p>  </td> <td> <p> Cumeno </p><p></p>  </td> </tr><tr><td> <p> 18.23 </p><p></p>  </td> <td> <p> 2902.90.10               </p><p></p>  </td> <td> <p> Difenila </p><p></p>  </td> </tr><tr><td> <p> 18.24 </p><p></p>  </td> <td> <p> 2902.90.20               </p><p></p>  </td> <td> <p> Naftaleno (Hidrocarbonetos Cíclicos) </p><p></p>  </td> </tr><tr><td> <p> 18.25 </p><p></p>  </td> <td> <p> 2902.90.30               </p><p></p>  </td> <td> <p> Antraceno </p><p></p>  </td> </tr><tr><td> <p> 18.26 </p><p></p>  </td> <td> <p> 2902.90.40               </p><p></p>  </td> <td> <p> alfa-Metilestireno </p><p></p>  </td> </tr><tr><td> <p> 18.27 </p><p></p>  </td> <td> <p> 3817.00.10                 </p><p></p>  </td> <td> <p> Misturas de alquilbenzenos </p><p></p>  </td> </tr><tr><td> <p> 18.28 </p><p></p>  </td> <td> <p> 3817.00.20                 </p><p></p>  </td> <td> <p> Misturas de alquilnaftalenos      </p><p></p>  </td> </tr><tr><td colspan="3"> <p>Acrescidos os itens 19 e 20 pelo Prot. ICMS 29/08, efeitos a partir de 14.04.08</p> </td> </tr><tr><td> <p> 19 </p><p></p>  </td> <td> <p> 2711.19.10 </p><p></p>  </td> <td> <p> GLP – gás liquefeito de petróleo </p><p></p>  </td> </tr><tr><td> <p> 20 </p><p></p>  </td> <td> <p> 2711.11.00 </p><p></p>  </td> <td> <p> GLGN – gás liquefeito de gás natural </p><p></p>  </td> </tr></tbody></table>
+<table>
+<tr><td></td><td>NCM</td><td>PRODUTO</td></tr>
+<tr><td>18.1.</td><td>2707.10.00</td><td>Benzol (benzenos);</td></tr>
+<tr><td>18.2</td><td>2707.20.00</td><td>Tolenol (tolueno);</td></tr>
+<tr><td>18.3.</td><td>2707.30.00</td><td>Xilol (xilenos);</td></tr>
+<tr><td>18.4</td><td>2707.40.00</td><td>Naftaleno;</td></tr>
+<tr><td>18.5</td><td>2707.50.00</td><td>Outras misturas de hidrocarbonetos aromáticos que destilam, incluídas as perdas, uma fração superior ou igual a 65% , em volume, a 250°C, segundo o método ASTM D 86;</td></tr>
+<tr><td>18.6</td><td>2710.11.10</td><td>Hexano comercial;</td></tr>
+<tr><td>18.7</td><td>2710.11.30</td><td>Aguarrás mineral (“white spirit”);</td></tr>
+<tr><td>18.8</td><td>2710.11.49</td><td>Outras naftas;</td></tr>
+<tr><td>18.9</td><td>2710.19.19</td><td>Outros querosenes;</td></tr>
+<tr><td>18.10</td><td>2901.10.00</td><td>Hidrocarbonetos acíclicos saturados;</td></tr>
+<tr><td>18.11</td><td>2902.11.00</td><td>Cicloexano;</td></tr>
+<tr><td>18.12</td><td>2902.19</td><td>Outros hidrocarbonetos cíclicos, ciclânicos, ciclênicos, cicloterpênicos;</td></tr>
+<tr><td colspan="3">Acrescidos os subitens 18.12.1 e 18.12.2 pelo Prot. ICMS 29/08, efeitos a ppartir de 14.04.08</td></tr>
+<tr><td>18.12.1</td><td>2902.19.10</td><td>Limoneno</td></tr>
+<tr><td>18.12.2</td><td>2902.19.90</td><td>Outros hidrocarbonetos cíclicos</td></tr>
+<tr><td>18.14</td><td>2902.30.00</td><td>Tolueno;</td></tr>
+<tr><td>18.15</td><td>2902.4</td><td>Xilenos;</td></tr>
+<tr><td colspan="3">Acrescidos os subitens 18.15.1, 18.15.2, 18.15.3 e 18.15.4 pelo Prot. ICMS 29/08, efeitos a partir de 14.04.08</td></tr>
+<tr><td>18.15.1</td><td>2902.41.00</td><td>o-Xileno</td></tr>
+<tr><td>18.15.2</td><td>2902.42.00</td><td>m-Xileno</td></tr>
+<tr><td>18.15.3</td><td>2902.43.00</td><td>p-Xileno</td></tr>
+<tr><td>18.15.4</td><td>2902.44.00</td><td>Mistura de isômeros do xileno</td></tr>
+<tr><td colspan="3">Acrescidos os subitens 18.17 a 18.29 pelo Prot. ICMS 29/08, efeitos a partir dde 14.04.08</td></tr>
+<tr><td>18.17</td><td>2710.11.21</td><td>Diisobutileno</td></tr>
+<tr><td>18.18</td><td>2710.11.29</td><td>Outras misturas de alquilídeos</td></tr>
+<tr><td>18.19</td><td>2710.11.41</td><td>Naftas para petroquímica</td></tr>
+<tr><td>18.20</td><td>2902.50.00</td><td>Estireno</td></tr>
+<tr><td>18.21</td><td>2902.60.00</td><td>Etilbenzeno</td></tr>
+<tr><td>18.22</td><td>2902.70.00</td><td>Cumeno</td></tr>
+<tr><td>18.23</td><td>2902.90.10</td><td>Difenila</td></tr>
+<tr><td>18.24</td><td>2902.90.20</td><td>Naftaleno (Hidrocarbonetos Cíclicos)</td></tr>
+<tr><td>18.25</td><td>2902.90.30</td><td>Antraceno</td></tr>
+<tr><td>18.26</td><td>2902.90.40</td><td>alfa-Metilestireno</td></tr>
+<tr><td>18.27</td><td>3817.00.10</td><td>Misturas de alquilbenzenos</td></tr>
+<tr><td>18.28</td><td>3817.00.20</td><td>Misturas de alquilnaftalenos</td></tr>
+<tr><td colspan="3">Acrescidos os itens 19 e 20 pelo Prot. ICMS 29/08, efeitos a partir de 14.04.08</td></tr>
+<tr><td>19</td><td>2711.19.10</td><td>GLP – gás liquefeito de petróleo</td></tr>
+<tr><td>20</td><td>2711.11.00</td><td>GLGN – gás liquefeito de gás natural</td></tr>
+</table>
 
 Redação original, efeitos até 14.10.03.
 

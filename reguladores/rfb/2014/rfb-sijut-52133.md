@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52133/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52133/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52133"
-sha256_texto: "28b8c92b5540277f1e3f9539859d533db16cb75e9065dd5f9c4a8a67136e2f38"
+sha256_texto: "de1db88aa1f107995fb3abb5fecc84ff2cf7a216d6559a9d6a00c70cec5eded5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 65, de 2 de maio de 2014
@@ -43,8 +43,14 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>00.167.956/0001-82</p>    </td>    <td>    <p>02.702.638/0001-08</p>    </td>    <td>    <p>76.494.657/0001-14</p>    </td>    <td>    <p>81.072.399/0001-18</p>    </td>   </tr>   <tr>    <td>    <p>00.269.004/0001-70</p>    </td>    <td>    <p>03.295.285/0001-23</p>    </td>    <td>    <p>77.370.096/0001-04</p>    </td>    <td>    <p>82.216.136/0001-06</p>    </td>   </tr>   <tr>    <td>    <p>01.066.766/0001-31</p>    </td>    <td>    <p>03.365.352/0001-39</p>    </td>    <td>    <p>78.290.210/0001-59</p>    </td>    <td>    <p>85.518.181/0001-03</p>    </td>   </tr>   <tr>    <td>    <p>01.225.786/0001-08</p>    </td>    <td>    <p>18.168.641/0001-15</p>    </td>    <td>    <p>79.805.222/0001-31</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>01.799.164/0001-93</p>    </td>    <td>    <p>76.225.382/0001-13</p>    </td>    <td>    <p>80.003.916/0001-34</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>02.250.458/0001-24</p>    </td>    <td>    <p>76.483.726/0001-94</p>    </td>    <td>    <p>80.843.758/0001-20</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.167.956/0001-82 | 02.702.638/0001-08 | 76.494.657/0001-14 | 81.072.399/0001-18 |
+| --- | --- | --- | --- |
+| 00.269.004/0001-70 | 03.295.285/0001-23 | 77.370.096/0001-04 | 82.216.136/0001-06 |
+| 01.066.766/0001-31 | 03.365.352/0001-39 | 78.290.210/0001-59 | 85.518.181/0001-03 |
+| 01.225.786/0001-08 | 18.168.641/0001-15 | 79.805.222/0001-31 |  |
+| 01.799.164/0001-93 | 76.225.382/0001-13 | 80.003.916/0001-34 |  |
+| 02.250.458/0001-24 | 76.483.726/0001-94 | 80.843.758/0001-20 |  |
 
 Relação dos CPF das pessoas físicas excluídas
 
-<table>   <tr>    <td>    <p>582.979.609-00</p>    </td>   </tr>  </table>
+582.979.609-00

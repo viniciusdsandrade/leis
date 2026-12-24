@@ -27,10 +27,16 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Workgroup Serviços e Comercio de Produtos de Informática Ltda - ME</p> <p> </p> </td> <td> <p> </p> <p>00.213.648/0001-46</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1062017,nome: WORKMOTOR, versão: 2.1.4, código MD-5:</p> <p>A1874453BE589B5E73F9B6B4435CCC26 *UWKMOTOR</p> </td> </tr><tr><td> <p> </p> <p>Ailton Domingos Reynaldo – ME</p> </td> <td> <p> </p> <p>02.433.981/0001-96</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1172016R1,nome: Inova Farma, versão: 1.10, código MD-5:</p> <p>21BC71088BD8F231F7FD3A73B8842508 *INOVAFARMA</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Workgroup Serviços e Comercio de Produtos de Informática Ltda - ME | 00.213.648/0001-46 | Laudo de Análise Funcional de PAF-ECF número:POL1062017,nome: WORKMOTOR, versão: 2.1.4, código MD-5:<br>A1874453BE589B5E73F9B6B4435CCC26 \*UWKMOTOR |
+| Ailton Domingos Reynaldo – ME | 02.433.981/0001-96 | Laudo de Análise Funcional de PAF-ECF número:POL1172016R1,nome: Inova Farma, versão: 1.10, código MD-5:<br>21BC71088BD8F231F7FD3A73B8842508 \*INOVAFARMA |
 
 2\. Instituto de Tecnologia do Paraná – TEC
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Silvia Redon - ME</p> <p> </p> </td> <td> <p> </p> <p>07.784.174/0001-31</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:TEC0192017,nome: Manager Control, versão: 9.0, código MD-5:</p> <p>390feb095e938950c96f6fd2c0e7e0ff</p> </td> </tr><tr><td> <p> </p> <p>Softecsul Tecnologia Ltda - EPP</p> </td> <td> <p> </p> <p>73.922.916/0001-72</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:TEC0202017,nome:COMPANY, versão: 8.13.0.0, código MD-5:</p> <p>a4b1fcb76d97729d6aa2532c93f5be45</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Silvia Redon - ME | 07.784.174/0001-31 | Laudo de Análise Funcional de PAF-ECF número:TEC0192017,nome: Manager Control, versão: 9.0, código MD-5:<br>390feb095e938950c96f6fd2c0e7e0ff |
+| Softecsul Tecnologia Ltda - EPP | 73.922.916/0001-72 | Laudo de Análise Funcional de PAF-ECF número:TEC0202017,nome:COMPANY, versão: 8.13.0.0, código MD-5:<br>a4b1fcb76d97729d6aa2532c93f5be45 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

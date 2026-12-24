@@ -29,10 +29,18 @@ Nº de Vagas: 01 (uma), sendo esta, preferencialmente, reservada para pessoas ca
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Vania Sorgatto Collaço</p></td>      <td rowspan="1" colspan="1"><p>9,07</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Edna Ribeiro de Jesus</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Miriane Pereira Drews</p></td>      <td rowspan="1" colspan="1"><p>8,23</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Isis da Silva Galindo</p></td>      <td rowspan="1" colspan="1"><p>7,43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Gabriela Beims Gapski</p></td>      <td rowspan="1" colspan="1"><p>7,06</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Vania Sorgatto Collaço | 9,07 |
+| 2º | Edna Ribeiro de Jesus | 8,30 |
+| 3º | Miriane Pereira Drews | 8,23 |
+| 4º | Isis da Silva Galindo | 7,43 |
+| 5º | Gabriela Beims Gapski | 7,06 |
 
 Lista de pessoas candidatas negras:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Edna Ribeiro de Jesus</p></td>      <td rowspan="1" colspan="1"><p>8,30</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Edna Ribeiro de Jesus | 8,30 |
 
 CARLA CERDOTE DA SILVA

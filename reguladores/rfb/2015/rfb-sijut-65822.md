@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/65822/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65822/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "65822"
-sha256_texto: "e25b7d6faab968735efa9f33e5c3f227273dde121d71410188fb4500fa3e7684"
+sha256_texto: "65a617661eb438a16c2da7e2b9597ce881109a44b9d1a035b052a8fe0cbabc41"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Derat/SPO nº 446, de 3 de julho de 2015
@@ -25,16 +25,44 @@ A DELEGADA DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO
 
 Declarar INAPTAS as inscrições abaixo, no Cadastro Nacional de Pessoa Jurídica (CNPJ), por localização desconhecida, nos termos do inciso II do artigo 37 e do artigo 39 da supracitada IN.
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 18088.720106/2015-61</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			VIDAL &amp; GRANADO COMERCIO DE ALIMENTOS LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			14.365.767/0001-29</p>  		</td>  	</tr>  </table>
+PROCESSO N.º: 18088.720106/2015-61
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 18088.720125/2015-97</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			FIRENZE SERVIÇOS DE COBRANÇA LTDA- ME</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			13.913.240/0001-29</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: VIDAL &amp; GRANADO COMERCIO DE ALIMENTOS LTDA
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 10880.723653/2015-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			PEN BRASIL COMERCIAL IMPORTADORA E</p>  			<p>EXPORTADORA  			LTDA - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			14.717.406/0001-02</p>  		</td>  	</tr>  </table>
+CNPJ: 14.365.767/0001-29
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 18088.720140/2015-35</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			G.S.G. COMERCIAL E DISTRIBUIDORA DE PRODUTOS</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>INDUSTRIALIZADOS  			LTDA. - EPP</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			13.980.477/0001-22</p>  		</td>  	</tr>  </table>
+PROCESSO N.º: 18088.720125/2015-97
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 18088.720138/2015-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			G.E.C. COMERCIAL LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			11.552.165/0001-92</p>  		</td>  	</tr>  </table>
+CONTRIBUINTE: FIRENZE SERVIÇOS DE COBRANÇA LTDA- ME
 
-<table>  	<col>  	<tr>  		<td>  			<p>PROCESSO  			N.º: 18088.720139/2015-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CONTRIBUINTE:  			COMERCIAL CITY LIBERDADE LTDA</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			11.571.335/0001-86</p>  		</td>  	</tr>  </table>
+CNPJ: 13.913.240/0001-29
+
+PROCESSO N.º: 10880.723653/2015-41
+
+CONTRIBUINTE: PEN BRASIL COMERCIAL IMPORTADORA E
+
+EXPORTADORA LTDA - EPP
+
+CNPJ: 14.717.406/0001-02
+
+PROCESSO N.º: 18088.720140/2015-35
+
+CONTRIBUINTE: G.S.G. COMERCIAL E DISTRIBUIDORA DE PRODUTOS
+
+INDUSTRIALIZADOS LTDA. - EPP
+
+CNPJ: 13.980.477/0001-22
+
+PROCESSO N.º: 18088.720138/2015-66
+
+CONTRIBUINTE: G.E.C. COMERCIAL LTDA
+
+CNPJ: 11.552.165/0001-92
+
+PROCESSO N.º: 18088.720139/2015-19
+
+CONTRIBUINTE: COMERCIAL CITY LIBERDADE LTDA
+
+CNPJ: 11.571.335/0001-86
 
 MARILDA APARECIDA CLAUDINO

@@ -53,4 +53,10 @@ MOZART JULIO TABOSA SALES
 
 TABELA DE HABILITAÇÕES DO CNES
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>RESPONSABILIDADE</p></td>      <td rowspan="1" colspan="1"><p>LEITOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38.11 Agora tem Especialistas 3 Unidade Móvel Exame de Imagem</p></td>      <td rowspan="1" colspan="1"><p>CENTRALIZADA</p></td>      <td rowspan="1" colspan="1"><p>N/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38.12 Agora tem Especialistas 3 Unidade Móvel Oftalmologia</p></td>      <td rowspan="1" colspan="1"><p>CENTRALIZADA</p></td>      <td rowspan="1" colspan="1"><p>N/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38.13 Agora tem Especialistas 3 Unidade Móvel Saúde da Mulher</p></td>      <td rowspan="1" colspan="1"><p>CENTRALIZADA</p></td>      <td rowspan="1" colspan="1"><p>N/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38.14 Agora tem Especialistas 3 Unidade Móvel Cardiologia</p></td>      <td rowspan="1" colspan="1"><p>CENTRALIZADA</p></td>      <td rowspan="1" colspan="1"><p>N/A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>38.15 Agora tem Especialistas 3 Unidade Móvel Saúde Bucal</p></td>      <td rowspan="1" colspan="1"><p>CENTRALIZADA</p></td>      <td rowspan="1" colspan="1"><p>N/A</p></td>     </tr>    </tbody>   </table>
+| HABILITAÇÃO | RESPONSABILIDADE | LEITOS |
+| --- | --- | --- |
+| 38.11 Agora tem Especialistas 3 Unidade Móvel Exame de Imagem | CENTRALIZADA | N/A |
+| 38.12 Agora tem Especialistas 3 Unidade Móvel Oftalmologia | CENTRALIZADA | N/A |
+| 38.13 Agora tem Especialistas 3 Unidade Móvel Saúde da Mulher | CENTRALIZADA | N/A |
+| 38.14 Agora tem Especialistas 3 Unidade Móvel Cardiologia | CENTRALIZADA | N/A |
+| 38.15 Agora tem Especialistas 3 Unidade Móvel Saúde Bucal | CENTRALIZADA | N/A |

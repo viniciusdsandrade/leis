@@ -29,11 +29,16 @@ Publica os Laudos de Análise Funcional - PAF -ECF.
 
 1\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>T&amp;J INFORMÁTICA LTDA.</p> </td> <td> <p>03.086.192/0001-99</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0302013, nome: EASYPDV, versão: 1.2, código MD-5: 6191D91B493D37422F88DF7346C41C88</p> </td> </tr><tr><td> <p>TRAVAIN E BRAMBILLA LTDA</p> </td> <td> <p>06.019.555/0001-61</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0332013, nome: Spartum FC, versão: 1.0.0.0, código MD-5: 11905ED0B984A382ACF8C7660BD7EA9E</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| T&amp;J INFORMÁTICA LTDA. | 03.086.192/0001-99 | Laudo de Análise Funcional de PAF-ECF número: IFL0302013, nome: EASYPDV, versão: 1.2, código MD-5: 6191D91B493D37422F88DF7346C41C88 |
+| TRAVAIN E BRAMBILLA LTDA | 06.019.555/0001-61 | Laudo de Análise Funcional de PAF-ECF número: IFL0332013, nome: Spartum FC, versão: 1.0.0.0, código MD-5: 11905ED0B984A382ACF8C7660BD7EA9E |
 
 2\. Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>FREEDON CONSULTORIA EM TECNOLOGIA EIRELI</p> </td> <td> <p>10.302.2820001-35</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número POL3142013, nome: SISTEMA DE AUTOMACAO DE LIVRARIAS, versão: 6.2, código MD-5: 6edb95b7f4c42f467f1c3cebba8b5b12 *Caixa</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| FREEDON CONSULTORIA EM TECNOLOGIA EIRELI | 10.302.2820001-35 | Laudo de Análise Funcional de PAF-ECF número POL3142013, nome: SISTEMA DE AUTOMACAO DE LIVRARIAS, versão: 6.2, código MD-5: 6edb95b7f4c42f467f1c3cebba8b5b12 \*Caixa |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 

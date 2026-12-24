@@ -23,7 +23,13 @@ O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribu
 
 Art. 1oHabilitar provisoriamente, nos termos do art. 23-A do Decreto no5.906, de 26 de setembro 2006, a empresa WEC FIOS E CABOS ESPECIAIS LTDA - EPP, inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o no24.326.833/0001-05, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, quando da fabricação dos seguintes produtos e respectivos modelos:
 
-<table><tr></tr><tr><td><p><strong>PRODUTO</strong></p></td><td><p><strong>MODELOS</strong></p></td></tr><tr><td><p>Cabo de fibra óptica</p></td><td><p>CFOA-SM-ARD-S-2/144-FO; CFOA-MM-ARD-S-2/144-FO; CFOA-OS-ARD-S-2/144-FO; CFOA-NZD-ARD-S-2/144-FO; CFOA-MM-BLI A/B-S-2/144-FO;</p></td></tr><tr><td></td><td><p>CFOA-SM-ARD-G-2/144-FO; CFOA-MM-ARD-G-2/144-FO; CFOA-OS-ARD-G-2/144-FO;</p></td></tr><tr><td></td><td><p>CFOA-NZD-ARD-G-2/144-FO; CFOA-MM-BLI A/B-G-2/144-FO; CFOA-SM-ARDU-S-1/12-FO; CFOA-MM-ARDU-S-1/12-FO;</p></td></tr><tr><td></td><td><p>CFOA-OS-ARDU-S-1/12-FO; CFOA-NZD-ARDU-S-1/12-FO; CFOA-BLI A/B-ARDU-S-1/12-FO; CFOAC-BLI A/B-CM-1/2FO-CO-LSZH;.</p></td></tr><tr><td></td><td><p>CFOAC-BLI A/B-CM-1/2FO-AR-LSZH; CFOAC-SM-FIG.8-2/12FO; CFOAC-MM-FIG.8-2/12FO; CFOAC-OS-FIG.8-2/12FO; CFOAC-NZD-FIG.8-2/12FO; CFOAC-BLI A/B-FIG.8-2/12FO</p></td></tr></table>
+| **PRODUTO** | **MODELOS** |
+| --- | --- |
+| Cabo de fibra óptica | CFOA-SM-ARD-S-2/144-FO; CFOA-MM-ARD-S-2/144-FO; CFOA-OS-ARD-S-2/144-FO; CFOA-NZD-ARD-S-2/144-FO; CFOA-MM-BLI A/B-S-2/144-FO; |
+|  | CFOA-SM-ARD-G-2/144-FO; CFOA-MM-ARD-G-2/144-FO; CFOA-OS-ARD-G-2/144-FO; |
+|  | CFOA-NZD-ARD-G-2/144-FO; CFOA-MM-BLI A/B-G-2/144-FO; CFOA-SM-ARDU-S-1/12-FO; CFOA-MM-ARDU-S-1/12-FO; |
+|  | CFOA-OS-ARDU-S-1/12-FO; CFOA-NZD-ARDU-S-1/12-FO; CFOA-BLI A/B-ARDU-S-1/12-FO; CFOAC-BLI A/B-CM-1/2FO-CO-LSZH;. |
+|  | CFOAC-BLI A/B-CM-1/2FO-AR-LSZH; CFOAC-SM-FIG.8-2/12FO; CFOAC-MM-FIG.8-2/12FO; CFOAC-OS-FIG.8-2/12FO; CFOAC-NZD-FIG.8-2/12FO; CFOAC-BLI A/B-FIG.8-2/12FO |
 
 § 1oFarão jus, provisoriamente, aos incentivos fiscais, nos termos desta Portaria, os acessórios, os sobressalentes, as ferramentas, os manuais de operação, os cabos para interconexão e de alimentação que, em quantidade normal, acompanhem o bem mencionado neste artigo, conforme consta no processo MDIC supracitado.
 

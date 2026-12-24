@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69445/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69445/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69445"
-sha256_texto: "c5d3aaccf5bf57ea76886a4df0cb1b3374c44b2d2d78d1e915cacffcbbd06640"
+sha256_texto: "d159c9f2ecbe9f7a7a8f433caa411568252e50f75e10928dcd95294353aad6f2"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 348, de 8 de outubro de 2012
@@ -27,7 +27,9 @@ Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal – REFIS, por estar co
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>47.077.409/0001-70  			  			</p>  		</td>  		<td>  			<p>VJ  			ELETRONICA LTDA   			</p>  		</td>  		<td>  			<p>19839.004476/2012-37  			  			</p>  		</td>  		<td>  			<p>01/11/2012  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 47.077.409/0001-70 | VJ ELETRONICA LTDA | 19839.004476/2012-37 | 01/11/2012 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

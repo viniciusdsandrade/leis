@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/72936/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/72936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "72936"
-sha256_texto: "cb88347863a1845212af1b6eddaceb18e3c6c145489dee6e27e3c8442f5de84f"
+sha256_texto: "2b8bf727e199b17367789e2a025126b0c332821c5f704f927047ccbaadf5a26e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 122, de 5 de abril de 2016
@@ -27,13 +27,19 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no exercício das a
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>11707.721076/2015-26</p>  			</td>  			<td>  				<p>04.098.413/0001-01</p>  			</td>  			<td>  				<p>PC  				VITORINO SERVIÇO DE INSPEÇÃO LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11707.721209/2015-64</p>  			</td>  			<td>  				<p>05.941.581/0001-80</p>  			</td>  			<td>  				<p>T.T.T  				ENTREGAS RÁPIDAS LTDA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>11707.721409/2015-17</p>  			</td>  			<td>  				<p>02.026.843/0001-92</p>  			</td>  			<td>  				<p>ABRAV  				S/C LTDA.</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.721076/2015-26 | 04.098.413/0001-01 | PC VITORINO SERVIÇO DE INSPEÇÃO LTDA - ME |
+| 11707.721209/2015-64 | 05.941.581/0001-80 | T.T.T ENTREGAS RÁPIDAS LTDA - ME |
+| 11707.721409/2015-17 | 02.026.843/0001-92 | ABRAV S/C LTDA. |
 
 Art. 2º- TORNAR INAPTAS as inscrições no Cadastro Nacional da Pessoa Jurídica (CNPJ) das sociedades abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1.470/2014, com redação dada pela Instrução Normativa RFB nº 1.511/2014, em virtude de encontrarem-se omissas de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>12448.721940/2016-31</p>  			</td>  			<td>  				<p>68.760.578/0001-80</p>  			</td>  			<td>  				<p>CORUM  				CORRETORA DE SEGUROS LTDA – ME</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 12448.721940/2016-31 | 68.760.578/0001-80 | CORUM CORRETORA DE SEGUROS LTDA – ME |
 
 Art. 3º- Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

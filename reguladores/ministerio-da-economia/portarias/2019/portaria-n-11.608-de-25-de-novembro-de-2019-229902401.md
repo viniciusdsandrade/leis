@@ -23,7 +23,9 @@ O SECRETÁRIO DE DESENVOLVIMENTO DA INDÚSTRIA, COMÉRCIO, SERVIÇOS E INOVAÇÃ
 
 **Art. 1º** Incluir, no art.1º da Portaria SDCI/MDIC nº 102, de 21 de novembro de 2018, o modelo de produto a seguir:
 
-<table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Comutador de pacotes para redes (Switch)</p></td><td><p>PS800</p></td></tr></table>
+| PRODUTO | MODELO |
+| --- | --- |
+| Comutador de pacotes para redes (Switch) | PS800 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -83,7 +83,15 @@ II - nível de endividamento - dado pela razão entre a Dívida Consolidada (DC)
 
 Limite Calculado
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Capag</p></td>      <td rowspan="1" colspan="3"><p>Nível de Endividamento (% DC/RCL)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Menor ou igual a 60</p></td>      <td rowspan="1" colspan="1"><p>Maior que 60 e menor ou igual a 150</p></td>      <td rowspan="1" colspan="1"><p>Maior que 150</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>A</p></td>      <td rowspan="1" colspan="1"><p>12% da RCL</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>B</p></td>      <td rowspan="1" colspan="1"><p>8% da RCL</p></td>      <td rowspan="1" colspan="1"><p>6% da RCL</p></td>      <td rowspan="1" colspan="1"><p>4% da RCL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>C</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>D</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>      <td rowspan="1" colspan="1"><p>0</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Capag</td><td colspan="3">Nível de Endividamento (% DC/RCL)</td></tr>
+<tr><td></td><td>Menor ou igual a 60</td><td>Maior que 60 e menor ou igual a 150</td><td>Maior que 150</td></tr>
+<tr><td>A</td><td>12% da RCL</td><td>-</td><td>-</td></tr>
+<tr><td>B</td><td>8% da RCL</td><td>6% da RCL</td><td>4% da RCL</td></tr>
+<tr><td>C</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>D</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
 
 **§ 1º.** A metodologia de apuração da DC e da RCL será aquela utilizada para a avaliação do PAF.
 

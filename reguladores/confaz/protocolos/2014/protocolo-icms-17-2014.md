@@ -33,7 +33,22 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>ITEM</p> </td> <td> <p>DESCRIÇÃO</p> </td> <td> <p>NBM/SH</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Aparelhos para filtrar ou depurar água - depuradores de água, exceto os elétricos e os indicados no item 1.1</p> </td> <td> <p>8421.21.00</p> </td> </tr><tr><td> <p>1.1</p> </td> <td> <p>Aparelhos para filtrar ou depurar água - filtros de barro</p> </td> <td> <p>8421.21.00</p> </td> </tr><tr><td> <p>2</p> </td> <td> <p>Concentradores de oxigênio por depuração do ar, com capacidade de saída inferior ou igual a 6 litros por minuto</p> </td> <td> <p>8421.39.30</p> </td> </tr><tr><td> <p>3</p> </td> <td> <p>Balanças para pessoas, incluídas as balanças para bebês; balanças de uso doméstico</p> </td> <td> <p>8423.10.00</p> </td> </tr><tr><td> <p>4</p> </td> <td> <p>Pistolas aerográficas e aparelhos semelhantes</p> </td> <td> <p>8424.20.00</p> </td> </tr><tr><td> <p>5</p> </td> <td> <p>Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão</p> </td> <td> <p>8424.30.10, <br> 8424.30.90 <br> e <br> 8424.90.90</p> </td> </tr><tr><td> <p>6</p> </td> <td> <p>Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato não superior a 22cm x 36cm, quando não dobradas</p> </td> <td> <p>8443.12.00</p> </td> </tr><tr><td> <p>7</p> </td> <td> <p>Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto os produtos de uso agrícola</p> </td> <td> <p>84.67</p> </td> </tr><tr><td> <p>8</p> </td> <td> <p>Maçaricos de uso manual e suas partes</p> </td> <td> <p>8468.10.00 <br> e <br> 8468.90.10</p> </td> </tr><tr><td> <p>9</p> </td> <td> <p>Máquinas e aparelhos a gás e suas partes</p> </td> <td> <p>8468.20.00 <br> e <br> 8468.90.90</p> </td> </tr><tr><td> <p>10</p> </td> <td> <p>Máquinas e aparelhos para soldadura forte ou fraca</p> </td> <td> <p>8515.1</p> </td> </tr><tr><td> <p>11</p> </td> <td> <p>Máquinas e aparelhos para soldar metais por resistência</p> </td> <td> <p>8515.2</p> </td> </tr><tr><td> <p>12</p> </td> <td> <p>Partes de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de máquinas e aparelhos para soldar metais por resistência da posição 8515.2 - Exceto dos produtos destinados à construção civil</p> </td> <td> <p>8515.90</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>Talhas, cadernais e moitões</p> </td> <td> <p>84.25</p> </td> </tr></tbody></table>
+| ITEM | DESCRIÇÃO | NBM/SH |
+| --- | --- | --- |
+| 1 | Aparelhos para filtrar ou depurar água - depuradores de água, exceto os elétricos e os indicados no item 1.1 | 8421.21.00 |
+| 1.1 | Aparelhos para filtrar ou depurar água - filtros de barro | 8421.21.00 |
+| 2 | Concentradores de oxigênio por depuração do ar, com capacidade de saída inferior ou igual a 6 litros por minuto | 8421.39.30 |
+| 3 | Balanças para pessoas, incluídas as balanças para bebês; balanças de uso doméstico | 8423.10.00 |
+| 4 | Pistolas aerográficas e aparelhos semelhantes | 8424.20.00 |
+| 5 | Máquinas e aparelhos de jato de água e vapor e aparelhos de jato semelhantes e suas partes, exceto lavadoras de alta pressão | 8424.30.10,<br>8424.30.90<br>e<br>8424.90.90 |
+| 6 | Máquinas e aparelhos de impressão, por ofsete, dos tipos utilizados em escritórios, alimentados por folhas de formato não superior a 22cm x 36cm, quando não dobradas | 8443.12.00 |
+| 7 | Ferramentas pneumáticas, hidráulicas ou com motor (elétrico ou não elétrico) incorporado, de uso manual, exceto os produtos de uso agrícola | 84.67 |
+| 8 | Maçaricos de uso manual e suas partes | 8468.10.00<br>e<br>8468.90.10 |
+| 9 | Máquinas e aparelhos a gás e suas partes | 8468.20.00<br>e<br>8468.90.90 |
+| 10 | Máquinas e aparelhos para soldadura forte ou fraca | 8515.1 |
+| 11 | Máquinas e aparelhos para soldar metais por resistência | 8515.2 |
+| 12 | Partes de máquinas e aparelhos para soldadura forte ou fraca da posição 8515.1, e de máquinas e aparelhos para soldar metais por resistência da posição 8515.2 - Exceto dos produtos destinados à construção civil | 8515.90 |
+| 13 | Talhas, cadernais e moitões | 84.25 |
 
 .”
 

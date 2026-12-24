@@ -21,7 +21,9 @@ O SUPERINTENDENTE DE AGRICULTURA E PECUÁRIA NO ESTADO DE SÃO PAULO, no uso de 
 
 **Art. 1** - CANCELAR A HABILITAÇÃO da Médica Veterinária abaixo relacionada, para fornecer Guia de Trânsito Animal/GTA, constante na Portaria nº 656, de 29/05/2023, publicada no Diário Oficial da União, Seção 1, de 02/06/2023, página 6, por infringir o disposto na Instrução Normativa 22, de 20 de junho de 2013, itens I e II do Artigo 9º, conforme Parecer da Coordenação de Defesa Agropecuária constante no processo SEI 21052.001796/2024-68 - Aves e Ovos Férteis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Número</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CRMV - SP nº</p></td>      <td rowspan="1" colspan="1"><p>Nº do processo SEI</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1211-SP</p></td>      <td rowspan="1" colspan="1"><p>Iasmim Papille dos Santos</p></td>      <td rowspan="1" colspan="1"><p>53.549</p></td>      <td rowspan="1" colspan="1"><p>21052.001796/2024-68</p></td>     </tr>    </tbody>   </table>
+| Número | Nome | CRMV - SP nº | Nº do processo SEI |
+| --- | --- | --- | --- |
+| 1211-SP | Iasmim Papille dos Santos | 53.549 | 21052.001796/2024-68 |
 
 **Art. 2** - Esta Portaria entra em vigor na data de sua publicação.
 

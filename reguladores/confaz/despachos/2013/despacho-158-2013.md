@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revenda de ECF.
 
 **Nº 158 - O Secretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ,** no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º do Regimento desse Conselho, e em cumprimento ao disposto na cláusula décima sétima do Convênio ICMS 09/09, de 03 de abril de 2009, torna público que estão habilitadas a exercer a atividade de distribuição e revenda de equipamentos Emissores de Cupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ENDEREÇO</p> </td> </tr><tr><td> <p>VINICIUS PEREIRA LUNA NETO 89020677691</p> </td> <td> <p>14.499.356/0001-26</p> </td> <td> <p>Av. Professora Elza Bacelar, 899 A</p> <p>Progresso</p> <p>Raul Soares/MG</p> <p>CEP: 35.350-000</p> </td> </tr><tr><td> <p>ROGERIO DE OLIVEIRA HEITOR - ME</p> </td> <td> <p>05.232.901/0001-22</p> </td> <td> <p>Av. João Paulinneli de Carvalho, 190</p> <p>São Conrrado</p> <p>Bambui/MG</p> <p>CEP: 38.900-000</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| VINICIUS PEREIRA LUNA NETO 89020677691 | 14.499.356/0001-26 | Av. Professora Elza Bacelar, 899 A<br>Progresso<br>Raul Soares/MG<br>CEP: 35.350-000 |
+| ROGERIO DE OLIVEIRA HEITOR - ME | 05.232.901/0001-22 | Av. João Paulinneli de Carvalho, 190<br>São Conrrado<br>Bambui/MG<br>CEP: 38.900-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

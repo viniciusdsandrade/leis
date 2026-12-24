@@ -35,7 +35,15 @@ CORAÇÃO: 24.11
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 03 13 SP 30</p></td></tr><tr><td><p>II - membro: João Nelson Rodrigues Branco, cirurgião cardiovascular e torácico, CRM 31854;</p></td></tr><tr><td><p>III - membro: Guilherme Flora Vargas, cirurgião cardiovascular, CRM 48232;</p></td></tr><tr><td><p>IV - membro: Carlos Alberto Teles, cirurgião cardíaco, CRM 43581;</p></td></tr><tr><td><p>V - membro: Erlon Oliveira de Abreu Silva, cardiologista, CRM 141322.</p></td></tr></table>
+Nº do SNT 1 03 13 SP 30
+
+II - membro: João Nelson Rodrigues Branco, cirurgião cardiovascular e torácico, CRM 31854;
+
+III - membro: Guilherme Flora Vargas, cirurgião cardiovascular, CRM 48232;
+
+IV - membro: Carlos Alberto Teles, cirurgião cardíaco, CRM 43581;
+
+V - membro: Erlon Oliveira de Abreu Silva, cardiologista, CRM 141322.
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada pela Portaria nº 1.962/SAS/MS, de 19 de dezembro de 2017, publicada no Diário Oficial da União nº 246, de 26 de dezembro de 2017, Seção 1, página 948, os membros a seguir:
 
@@ -43,7 +51,11 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 99 SP 60</p></td></tr><tr><td><p>II - membro: Cássio Antonio Bottene Schneider, urologista, CRM 64642;</p></td></tr><tr><td><p>III - membro: João Paulo da Cunha, urologista, CRM 108570.</p></td></tr></table>
+Nº do SNT 1 01 99 SP 60
+
+II - membro: Cássio Antonio Bottene Schneider, urologista, CRM 64642;
+
+III - membro: João Paulo da Cunha, urologista, CRM 108570.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada pela Portaria nº 1.409/SAS/MS, de 5 de setembro de 2018, publicada no Diário Oficial da União nº 177, de 13 de setembro de 2018, Seção 1, página 83, o membro a seguir:
 
@@ -51,7 +63,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>Nº do SNT 1 01 99 SP 60</p></td></tr><tr><td><p>II - membro: Daniel Borges Drumond, nefrologista, CRM 166566;</p></td></tr></table>
+Nº do SNT 1 01 99 SP 60
+
+II - membro: Daniel Borges Drumond, nefrologista, CRM 166566;
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

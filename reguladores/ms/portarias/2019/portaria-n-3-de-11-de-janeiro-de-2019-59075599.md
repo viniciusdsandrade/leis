@@ -35,20 +35,746 @@ ANTÔNIO FERREIRA LIMA FILHO
 
 Relação dos médicos-residentes de Medicina Geral de Família e Comunidade deferidos e indeferidos nos termos do Edital SGTES/MS nº 20, de 6 de dezembro de 2018.
 
-<table><tr></tr><tr><td><p>CPF</p></td><td><p>NOME</p></td><td><p>RESULTDOS</p></td></tr><tr><td><p>XXX.166.942-XX</p></td><td><p>ADRIANA SOARES MOURAO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.553.226-XX</p></td><td><p>ADRIANO FERREIRA MELO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.914.449-XX</p></td><td><p>ADRIANO SALDANHA BARAN</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.747.004-XX</p></td><td><p>ADRIELLE MAYARA LEITE DOS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.045.081-XX</p></td><td><p>ADRYANE REIS NUNES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.803.897-XX</p></td><td><p>AISHA ONAM CARMO DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.604.014-XX</p></td><td><p>ALBA MEIRELES DE FREITAS LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.436.187-XX</p></td><td><p>ALESSANDRA CARDOSO RENTROIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.115.264-XX</p></td><td><p>ALEX DE OLIVEIRA ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.065.990-XX</p></td><td><p>ALEXANDRE PITHAN COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.763.362-XX</p></td><td><p>ALEXANDRE VALENTE CALANDRINI DE AZEVEDO FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.118.082-XX</p></td><td><p>ALEXSANDRO SILVA DA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.160.141-XX</p></td><td><p>ALICE MAGALHÃES FALEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.437.746-XX</p></td><td><p>ALINE FERREIRA RICIERI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.126.830-XX</p></td><td><p>ALINE GRIMALDI LERIAS</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>XXX.896.441-XX</p></td><td><p>ALINNE VARGAS MENDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.553.414-XX</p></td><td><p>ALISSON FELLIPE DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.192.287-XX</p></td><td><p>ALLAN ALVES NOGUEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.380.393-XX</p></td><td><p>ALVARO DANIEL DE CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.283.406-XX</p></td><td><p>AMANDA ALMEIDA BARBOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.589.948-XX</p></td><td><p>AMANDA BASTOS FAGUNDES LESSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.416.359-XX</p></td><td><p>AMANDA ELISA ZAJANKAUSKAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.813.668-XX</p></td><td><p>AMANDA GUEDES DOS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.881.064-XX</p></td><td><p>AMANDA JÉSSICA BERNARDO DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.372.444-XX</p></td><td><p>AMANDA MARRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.503.779-XX</p></td><td><p>AMANDA MAYUMI UMEZAWA STADLER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.027.648-XX</p></td><td><p>AMANDA MIGUEL DE SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.620.184-XX</p></td><td><p>AMANDA SILVA HENRIQUE BARBOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.150.426-XX</p></td><td><p>AMAYNARA SILVA SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.708.716-XX</p></td><td><p>ANA AMÉLIA MENDES FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.866.658-XX</p></td><td><p>ANA CAROLINA DAMITTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.211.748-XX</p></td><td><p>ANA CAROLINA DE PAULA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.124.601-XX</p></td><td><p>ANA CAROLINA DE PAULA LATORRACA ZERWES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.130.031-XX</p></td><td><p>ANA CAROLINA DE SOUZA LIBERATOSCIOLI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.417.748-XX</p></td><td><p>ANA CAROLINA HAGA KUNIYOSHI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.865.208-XX</p></td><td><p>ANA FLÁVIA GALARÇA LEMOS O'DONNELL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.488.708-XX</p></td><td><p>ANA FLÁVIA TAVARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.420.697-XX</p></td><td><p>ANA LAURA MARQUES BARTA LAPIDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.473.525-XX</p></td><td><p>ANA VITÓRIA TEIXEIRA DE MEDEIROS GOMES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.326.008-XX</p></td><td><p>ANAISA TOMIYAMA SUZUKI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.869.646-XX</p></td><td><p>ANDERSON EUSTÁQUIO DE AZEVEDO.</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.657.767-XX</p></td><td><p>ANDRÉ ALMEIDA SOARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.319.819-XX</p></td><td><p>ANDRÉ LUÍS FELICIDADE SILCA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.308.898-XX</p></td><td><p>ANDRE LUIS MARSCHALL ARDEVINO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.084.646-XX</p></td><td><p>ANDRÉIA CRISTINA MARTINS BORGES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.696.346-XX</p></td><td><p>ANDRESA PEREIRA ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.074.966-XX</p></td><td><p>ANDRESSA SILVA BRAGA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.038.320-XX</p></td><td><p>ANGÉLICA VAN DER LAAN MENDONÇA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.896.763-XX</p></td><td><p>ANNA SILVIA DE OLIVEIRA FAÇANHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.395.358-XX</p></td><td><p>ANTONIO DE ALMEIDA NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.920.661-XX</p></td><td><p>ANTONIO MACHADO DE ALMEIDA NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.020.789-XX</p></td><td><p>ARIANA CAROLINA LUCIANO VALIM</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.354.726-XX</p></td><td><p>ARIANE CARDOSO FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.130.520-XX</p></td><td><p>ARIEL CAMARGO GRIS DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.682.876-XX</p></td><td><p>ARTHUR CESAR MARTINS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.134.578-XX</p></td><td><p>ARTHUR FELIPE OLIVEIRA E SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.687.348-XX</p></td><td><p>ARTHUR GEISE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.231.931-XX</p></td><td><p>ARTUR BURLE GONÇALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.046.186-XX</p></td><td><p>BÁRBARA CARDOSO E SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.757.673-XX</p></td><td><p>BÁRBARA DE ALENCAR RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.580.759-XX</p></td><td><p>BÁRBARA MOREIRA STORCK</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.085.940-XX</p></td><td><p>BÁRBARA STELZER LUPI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.462.026-XX</p></td><td><p>BÁRBARA VIANA AZEVEDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.267.600-XX</p></td><td><p>BEATRIZ CRISTINA DALOSTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.896.827-XX</p></td><td><p>BEATRIZ ESTEVES BORGERTH TEIXEIRA</p></td><td><p>DEFERIDO</p></td></tr></table>
+| CPF | NOME | RESULTDOS |
+| --- | --- | --- |
+| XXX.166.942-XX | ADRIANA SOARES MOURAO | DEFERIDO |
+| XXX.553.226-XX | ADRIANO FERREIRA MELO | DEFERIDO |
+| XXX.914.449-XX | ADRIANO SALDANHA BARAN | DEFERIDO |
+| XXX.747.004-XX | ADRIELLE MAYARA LEITE DOS SANTOS | DEFERIDO |
+| XXX.045.081-XX | ADRYANE REIS NUNES DA SILVA | DEFERIDO |
+| XXX.803.897-XX | AISHA ONAM CARMO DA SILVA | DEFERIDO |
+| XXX.604.014-XX | ALBA MEIRELES DE FREITAS LIMA | DEFERIDO |
+| XXX.436.187-XX | ALESSANDRA CARDOSO RENTROIA | DEFERIDO |
+| XXX.115.264-XX | ALEX DE OLIVEIRA ALMEIDA | DEFERIDO |
+| XXX.065.990-XX | ALEXANDRE PITHAN COSTA | DEFERIDO |
+| XXX.763.362-XX | ALEXANDRE VALENTE CALANDRINI DE AZEVEDO FILHO | DEFERIDO |
+| XXX.118.082-XX | ALEXSANDRO SILVA DA COSTA | DEFERIDO |
+| XXX.160.141-XX | ALICE MAGALHÃES FALEIRO | DEFERIDO |
+| XXX.437.746-XX | ALINE FERREIRA RICIERI | DEFERIDO |
+| XXX.126.830-XX | ALINE GRIMALDI LERIAS | INDEFERIDO |
+| XXX.896.441-XX | ALINNE VARGAS MENDES | DEFERIDO |
+| XXX.553.414-XX | ALISSON FELLIPE DA SILVA | DEFERIDO |
+| XXX.192.287-XX | ALLAN ALVES NOGUEIRA | DEFERIDO |
+| XXX.380.393-XX | ALVARO DANIEL DE CARVALHO | DEFERIDO |
+| XXX.283.406-XX | AMANDA ALMEIDA BARBOSA | DEFERIDO |
+| XXX.589.948-XX | AMANDA BASTOS FAGUNDES LESSA | DEFERIDO |
+| XXX.416.359-XX | AMANDA ELISA ZAJANKAUSKAS | DEFERIDO |
+| XXX.813.668-XX | AMANDA GUEDES DOS SANTOS | DEFERIDO |
+| XXX.881.064-XX | AMANDA JÉSSICA BERNARDO DA SILVA | DEFERIDO |
+| XXX.372.444-XX | AMANDA MARRA | DEFERIDO |
+| XXX.503.779-XX | AMANDA MAYUMI UMEZAWA STADLER | DEFERIDO |
+| XXX.027.648-XX | AMANDA MIGUEL DE SOUZA | DEFERIDO |
+| XXX.620.184-XX | AMANDA SILVA HENRIQUE BARBOSA | DEFERIDO |
+| XXX.150.426-XX | AMAYNARA SILVA SOUSA | DEFERIDO |
+| XXX.708.716-XX | ANA AMÉLIA MENDES FERREIRA | DEFERIDO |
+| XXX.866.658-XX | ANA CAROLINA DAMITTO | DEFERIDO |
+| XXX.211.748-XX | ANA CAROLINA DE PAULA | DEFERIDO |
+| XXX.124.601-XX | ANA CAROLINA DE PAULA LATORRACA ZERWES | DEFERIDO |
+| XXX.130.031-XX | ANA CAROLINA DE SOUZA LIBERATOSCIOLI | DEFERIDO |
+| XXX.417.748-XX | ANA CAROLINA HAGA KUNIYOSHI | DEFERIDO |
+| XXX.865.208-XX | ANA FLÁVIA GALARÇA LEMOS O'DONNELL | DEFERIDO |
+| XXX.488.708-XX | ANA FLÁVIA TAVARES | DEFERIDO |
+| XXX.420.697-XX | ANA LAURA MARQUES BARTA LAPIDO | DEFERIDO |
+| XXX.473.525-XX | ANA VITÓRIA TEIXEIRA DE MEDEIROS GOMES | DEFERIDO |
+| XXX.326.008-XX | ANAISA TOMIYAMA SUZUKI | DEFERIDO |
+| XXX.869.646-XX | ANDERSON EUSTÁQUIO DE AZEVEDO. | DEFERIDO |
+| XXX.657.767-XX | ANDRÉ ALMEIDA SOARES | DEFERIDO |
+| XXX.319.819-XX | ANDRÉ LUÍS FELICIDADE SILCA | DEFERIDO |
+| XXX.308.898-XX | ANDRE LUIS MARSCHALL ARDEVINO | DEFERIDO |
+| XXX.084.646-XX | ANDRÉIA CRISTINA MARTINS BORGES | DEFERIDO |
+| XXX.696.346-XX | ANDRESA PEREIRA ALVES | DEFERIDO |
+| XXX.074.966-XX | ANDRESSA SILVA BRAGA | DEFERIDO |
+| XXX.038.320-XX | ANGÉLICA VAN DER LAAN MENDONÇA | DEFERIDO |
+| XXX.896.763-XX | ANNA SILVIA DE OLIVEIRA FAÇANHA | DEFERIDO |
+| XXX.395.358-XX | ANTONIO DE ALMEIDA NETO | DEFERIDO |
+| XXX.920.661-XX | ANTONIO MACHADO DE ALMEIDA NETO | DEFERIDO |
+| XXX.020.789-XX | ARIANA CAROLINA LUCIANO VALIM | DEFERIDO |
+| XXX.354.726-XX | ARIANE CARDOSO FERREIRA | DEFERIDO |
+| XXX.130.520-XX | ARIEL CAMARGO GRIS DA SILVA | DEFERIDO |
+| XXX.682.876-XX | ARTHUR CESAR MARTINS | DEFERIDO |
+| XXX.134.578-XX | ARTHUR FELIPE OLIVEIRA E SILVA | DEFERIDO |
+| XXX.687.348-XX | ARTHUR GEISE | DEFERIDO |
+| XXX.231.931-XX | ARTUR BURLE GONÇALVES | DEFERIDO |
+| XXX.046.186-XX | BÁRBARA CARDOSO E SANTOS | DEFERIDO |
+| XXX.757.673-XX | BÁRBARA DE ALENCAR RODRIGUES | DEFERIDO |
+| XXX.580.759-XX | BÁRBARA MOREIRA STORCK | DEFERIDO |
+| XXX.085.940-XX | BÁRBARA STELZER LUPI | DEFERIDO |
+| XXX.462.026-XX | BÁRBARA VIANA AZEVEDO | DEFERIDO |
+| XXX.267.600-XX | BEATRIZ CRISTINA DALOSTO | DEFERIDO |
+| XXX.896.827-XX | BEATRIZ ESTEVES BORGERTH TEIXEIRA | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.055.173-XX</p></td><td><p>BEATRIZ FARIAS CABRAL DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.111.700-XX</p></td><td><p>BERNARDO MACHADO CADO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.074.072-XX</p></td><td><p>BERNARDO QUEIROZ DE MENEZES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.111.694-XX</p></td><td><p>BIANCA CARVALHO DE ASSIS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.504.608-XX</p></td><td><p>BIANCA LOPES DONNABELLA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.430.906-XX</p></td><td><p>BRENDA FREITAS DA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.056.122-XX</p></td><td><p>BRENDA GONCALVES MACIEL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.771.996-XX</p></td><td><p>BRENDHA SILVA GIVISIEZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.607.286-XX</p></td><td><p>BRENO GABRIEL RODRIGUES QUEIROZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.328.817-XX</p></td><td><p>BRUNA CHAGAS DE AZEVEDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.993.727-XX</p></td><td><p>BRUNA CHEIM SADER MALHEIROS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.598.211-XX</p></td><td><p>BRUNA EVELLYN DE LIMA ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.918.668-XX</p></td><td><p>BRUNA FERNANDES DE BARROS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.431.138-XX</p></td><td><p>BRUNA MARIA BONATTI DA SILVA FELIPE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.022.299-XX</p></td><td><p>BRUNA MENON LOUREIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.667.918-XX</p></td><td><p>BRUNA NEVES ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.534.196-XX</p></td><td><p>BRUNA NUNES VARGAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.158.564-XX</p></td><td><p>BRUNA RODRIGUES DE ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.444.594-XX</p></td><td><p>BRUNO DANTAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.232.781-XX</p></td><td><p>BRUNO JOSE ELEUTERIO GUIMARAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.035.918-XX</p></td><td><p>BRUNO KEIJI OKOSHI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.783.690-XX</p></td><td><p>BRUNO KRAS FRIEDRISCH</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.760.228-XX</p></td><td><p>BRUNO LEPRI DE SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.435.466-XX</p></td><td><p>BRUNO PORTO SOARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.981.243-XX</p></td><td><p>BRUZO RALDEN ARAÚJO FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.286.778-XX</p></td><td><p>CAIO VIEIRA MAGALHAES ORNELAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.614.091-XX</p></td><td><p>CAIQUE MOLINARI RIBEIRO PINTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.163.839-XX</p></td><td><p>CAMILA CRISTI VIEIRA BERTI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.808.888-XX</p></td><td><p>CAMILA DO NASCIMENTO RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.093.408-XX</p></td><td><p>CAMILA FAVA MORENO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.636.947-XX</p></td><td><p>CAMILA JÉSSICA GODINHO PINHEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.710.675-XX</p></td><td><p>CAMILA LYRA BORGES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.568.154-XX</p></td><td><p>CAMILA MARIA CARNEIRO CAMPOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.098.478-XX</p></td><td><p>CAMILA ROCHA NEGRI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.206.489-XX</p></td><td><p>CAMILA VIEIRA RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.819.512-XX</p></td><td><p>CAMILA VIEIRA ROSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.642.180-XX</p></td><td><p>CÂNDIDA PEREIRA MELO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.331.292-XX</p></td><td><p>CARLA AIDA CECHINEL DE CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.936.431-XX</p></td><td><p>CARLA BARBOSA CORREIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.327.230-XX</p></td><td><p>CARLA DA CRUZ TEIXEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.278.276-XX</p></td><td><p>CARLA LOPES TEIXEIRA GOMES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.891.566-XX</p></td><td><p>CARLA OLIVEIRA VINHAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.792.286-XX</p></td><td><p>CARLA PATRÍCIA PERPÉTUA MEDEIROS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.066.561-XX</p></td><td><p>CARLA PAULINE DE SIQUEIRA DUNCK</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.321.202-XX</p></td><td><p>CARLOS EDUARDO ADRIANO FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.662.936-XX</p></td><td><p>CARLOS EDUARDO GOMES MARCHETTI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.056.924-XX</p></td><td><p>CARLOS ENRRIQUE PLACENCIA PISCOYA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.522.018-XX</p></td><td><p>CAROLINA DOS SANTOS VIEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.538.397-XX</p></td><td><p>CAROLINA FIGUEIREDO GOMES DE REZENDE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.032.451-XX</p></td><td><p>CAROLINA SANTOS GONÇALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.376.710-XX</p></td><td><p>CAROLINA SILVA CHAVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.502.138-XX</p></td><td><p>CAROLINA VISCOVINI DE CARVALHO SALLAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.285.187-XX</p></td><td><p>CAROLINE RATO CORRALES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.963.099-XX</p></td><td><p>CASSIM DE SOUZA ANDERLE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.367.517-XX</p></td><td><p>CÁSSIO NEWTON BOMFIM BARBOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.399.191-XX</p></td><td><p>CAUANE PONCE SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.334.321-XX</p></td><td><p>CECILIA CUCAGNA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.176.499-XX</p></td><td><p>CESAR AUGUSTO DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.708.562-XX</p></td><td><p>CIANY ANDRÉA VALOIS CAVOLCANTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.376.511-XX</p></td><td><p>CIBELE BEZERRA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.346.871-XX</p></td><td><p>CITRYA JAKELLINNE ALVES SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.456.869-XX</p></td><td><p>CLARA KUBELKA FERNANDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.313.676-XX</p></td><td><p>CLARISSA SANTOS RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.194.872-XX</p></td><td><p>CLEISE ILAINE FERREIRA PINHEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.705.328-XX</p></td><td><p>CRISTIANE FURTADO MALUF</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.756.098-XX</p></td><td><p>CRISTINA ZAIA NOGUEIRA RAMOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.837.951-XX</p></td><td><p>DAIANA MÁRCIA DE MELO CRUZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.551.646-XX</p></td><td><p>DAMIANA ROGAI SIQUEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.044.807-XX</p></td><td><p>DANDARA GOMES DA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.724.776-XX</p></td><td><p>DANIEL APARECIDO DOS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.377.688-XX</p></td><td><p>DANIEL CAMPOS BARBOSA CREPALDI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.821.578-XX</p></td><td><p>DANIEL DO NASCIMENTO ANTONIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.849.796-XX</p></td><td><p>DANIEL MAGALHÃES GONÇALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.700.981-XX</p></td><td><p>DANIELA GUIMARÃES DE SIQUEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.488.527-XX</p></td><td><p>DANIELA HÄRTER PAMPLONA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.839.451-XX</p></td><td><p>DANIELLA CAMPOS FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.989.225-XX</p></td><td><p>DANIELLA LADEIA DE LIMA</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.055.173-XX | BEATRIZ FARIAS CABRAL DE OLIVEIRA | DEFERIDO |
+| --- | --- | --- |
+| XXX.111.700-XX | BERNARDO MACHADO CADO | DEFERIDO |
+| XXX.074.072-XX | BERNARDO QUEIROZ DE MENEZES | DEFERIDO |
+| XXX.111.694-XX | BIANCA CARVALHO DE ASSIS | DEFERIDO |
+| XXX.504.608-XX | BIANCA LOPES DONNABELLA | DEFERIDO |
+| XXX.430.906-XX | BRENDA FREITAS DA COSTA | DEFERIDO |
+| XXX.056.122-XX | BRENDA GONCALVES MACIEL | DEFERIDO |
+| XXX.771.996-XX | BRENDHA SILVA GIVISIEZ | DEFERIDO |
+| XXX.607.286-XX | BRENO GABRIEL RODRIGUES QUEIROZ | DEFERIDO |
+| XXX.328.817-XX | BRUNA CHAGAS DE AZEVEDO | DEFERIDO |
+| XXX.993.727-XX | BRUNA CHEIM SADER MALHEIROS | DEFERIDO |
+| XXX.598.211-XX | BRUNA EVELLYN DE LIMA ALVES | DEFERIDO |
+| XXX.918.668-XX | BRUNA FERNANDES DE BARROS | DEFERIDO |
+| XXX.431.138-XX | BRUNA MARIA BONATTI DA SILVA FELIPE | DEFERIDO |
+| XXX.022.299-XX | BRUNA MENON LOUREIRO | DEFERIDO |
+| XXX.667.918-XX | BRUNA NEVES ALVES | DEFERIDO |
+| XXX.534.196-XX | BRUNA NUNES VARGAS | DEFERIDO |
+| XXX.158.564-XX | BRUNA RODRIGUES DE ALMEIDA | DEFERIDO |
+| XXX.444.594-XX | BRUNO DANTAS | DEFERIDO |
+| XXX.232.781-XX | BRUNO JOSE ELEUTERIO GUIMARAES | DEFERIDO |
+| XXX.035.918-XX | BRUNO KEIJI OKOSHI | DEFERIDO |
+| XXX.783.690-XX | BRUNO KRAS FRIEDRISCH | DEFERIDO |
+| XXX.760.228-XX | BRUNO LEPRI DE SOUZA | DEFERIDO |
+| XXX.435.466-XX | BRUNO PORTO SOARES | DEFERIDO |
+| XXX.981.243-XX | BRUZO RALDEN ARAÚJO FERREIRA | DEFERIDO |
+| XXX.286.778-XX | CAIO VIEIRA MAGALHAES ORNELAS | DEFERIDO |
+| XXX.614.091-XX | CAIQUE MOLINARI RIBEIRO PINTO | DEFERIDO |
+| XXX.163.839-XX | CAMILA CRISTI VIEIRA BERTI | DEFERIDO |
+| XXX.808.888-XX | CAMILA DO NASCIMENTO RODRIGUES | DEFERIDO |
+| XXX.093.408-XX | CAMILA FAVA MORENO | DEFERIDO |
+| XXX.636.947-XX | CAMILA JÉSSICA GODINHO PINHEIRO | DEFERIDO |
+| XXX.710.675-XX | CAMILA LYRA BORGES | DEFERIDO |
+| XXX.568.154-XX | CAMILA MARIA CARNEIRO CAMPOS | DEFERIDO |
+| XXX.098.478-XX | CAMILA ROCHA NEGRI | DEFERIDO |
+| XXX.206.489-XX | CAMILA VIEIRA RODRIGUES | DEFERIDO |
+| XXX.819.512-XX | CAMILA VIEIRA ROSA | DEFERIDO |
+| XXX.642.180-XX | CÂNDIDA PEREIRA MELO | DEFERIDO |
+| XXX.331.292-XX | CARLA AIDA CECHINEL DE CARVALHO | DEFERIDO |
+| XXX.936.431-XX | CARLA BARBOSA CORREIA | DEFERIDO |
+| XXX.327.230-XX | CARLA DA CRUZ TEIXEIRA | DEFERIDO |
+| XXX.278.276-XX | CARLA LOPES TEIXEIRA GOMES | DEFERIDO |
+| XXX.891.566-XX | CARLA OLIVEIRA VINHAL | DEFERIDO |
+| XXX.792.286-XX | CARLA PATRÍCIA PERPÉTUA MEDEIROS | DEFERIDO |
+| XXX.066.561-XX | CARLA PAULINE DE SIQUEIRA DUNCK | DEFERIDO |
+| XXX.321.202-XX | CARLOS EDUARDO ADRIANO FILHO | DEFERIDO |
+| XXX.662.936-XX | CARLOS EDUARDO GOMES MARCHETTI | DEFERIDO |
+| XXX.056.924-XX | CARLOS ENRRIQUE PLACENCIA PISCOYA | DEFERIDO |
+| XXX.522.018-XX | CAROLINA DOS SANTOS VIEIRA | DEFERIDO |
+| XXX.538.397-XX | CAROLINA FIGUEIREDO GOMES DE REZENDE | DEFERIDO |
+| XXX.032.451-XX | CAROLINA SANTOS GONÇALVES | DEFERIDO |
+| XXX.376.710-XX | CAROLINA SILVA CHAVES | DEFERIDO |
+| XXX.502.138-XX | CAROLINA VISCOVINI DE CARVALHO SALLAS | DEFERIDO |
+| XXX.285.187-XX | CAROLINE RATO CORRALES | DEFERIDO |
+| XXX.963.099-XX | CASSIM DE SOUZA ANDERLE | DEFERIDO |
+| XXX.367.517-XX | CÁSSIO NEWTON BOMFIM BARBOSA | DEFERIDO |
+| XXX.399.191-XX | CAUANE PONCE SILVA | DEFERIDO |
+| XXX.334.321-XX | CECILIA CUCAGNA | DEFERIDO |
+| XXX.176.499-XX | CESAR AUGUSTO DA SILVA | DEFERIDO |
+| XXX.708.562-XX | CIANY ANDRÉA VALOIS CAVOLCANTE | DEFERIDO |
+| XXX.376.511-XX | CIBELE BEZERRA COSTA | DEFERIDO |
+| XXX.346.871-XX | CITRYA JAKELLINNE ALVES SOUSA | DEFERIDO |
+| XXX.456.869-XX | CLARA KUBELKA FERNANDES | DEFERIDO |
+| XXX.313.676-XX | CLARISSA SANTOS RODRIGUES | DEFERIDO |
+| XXX.194.872-XX | CLEISE ILAINE FERREIRA PINHEIRO | DEFERIDO |
+| XXX.705.328-XX | CRISTIANE FURTADO MALUF | DEFERIDO |
+| XXX.756.098-XX | CRISTINA ZAIA NOGUEIRA RAMOS | DEFERIDO |
+| XXX.837.951-XX | DAIANA MÁRCIA DE MELO CRUZ | DEFERIDO |
+| XXX.551.646-XX | DAMIANA ROGAI SIQUEIRA | DEFERIDO |
+| XXX.044.807-XX | DANDARA GOMES DA COSTA | DEFERIDO |
+| XXX.724.776-XX | DANIEL APARECIDO DOS SANTOS | DEFERIDO |
+| XXX.377.688-XX | DANIEL CAMPOS BARBOSA CREPALDI | DEFERIDO |
+| XXX.821.578-XX | DANIEL DO NASCIMENTO ANTONIO | DEFERIDO |
+| XXX.849.796-XX | DANIEL MAGALHÃES GONÇALVES | DEFERIDO |
+| XXX.700.981-XX | DANIELA GUIMARÃES DE SIQUEIRA | DEFERIDO |
+| XXX.488.527-XX | DANIELA HÄRTER PAMPLONA | DEFERIDO |
+| XXX.839.451-XX | DANIELLA CAMPOS FERREIRA | DEFERIDO |
+| XXX.989.225-XX | DANIELLA LADEIA DE LIMA | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.887.029-XX</p></td><td><p>DANIELLE CRISTINA PERINI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.474.967-XX</p></td><td><p>DANIELLE FERREIRA ROMANO MAIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.607.926-XX</p></td><td><p>DANIELLE FLÁVIO RIBEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.847.747-XX</p></td><td><p>DANIELLY FRANGILO AGUIAR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.805.571-XX</p></td><td><p>DANIELY DIAS VECHI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.892.091-XX</p></td><td><p>DANILO AQUINO AMORIM</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.642.074-XX</p></td><td><p>DANILO FERREIRA LEITÃO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.229.331-XX</p></td><td><p>DANILO MACIEL CARNEIRO FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.561.537-XX</p></td><td><p>DAPHNE LOURENCO DE CARVALHO ANDRADE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.088.918-XX</p></td><td><p>DAREN ATHIE BOY RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.052.748-XX</p></td><td><p>DARIZON JOSÉ DE OLIVEIRA FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.266.911-XX</p></td><td><p>DAYANA SIQUEIRA URIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.237.096-XX</p></td><td><p>DAYANNE LUIZA DE CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.970.586-XX</p></td><td><p>DEBORAH CAMPOS DOS REIS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.973.149-XX</p></td><td><p>DEBORAH NELLY RODRIGUES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.649.771-XX</p></td><td><p>DENISE RIBEIRO DUARTE GIOVANNINI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.201.365-XX</p></td><td><p>DIANA SADDI PORTELA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.574.678-XX</p></td><td><p>DIANDRA VILELA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.477.731-XX</p></td><td><p>DIEGO MARTIN VILLALPANDO VILLARROEL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.558.304-XX</p></td><td><p>DJANINO FERNANDES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.074.848-XX</p></td><td><p>DOLORES NORONHA GALDEANO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.630.724-XX</p></td><td><p>DUILIO MONTENEGRO E SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.431.878-XX</p></td><td><p>EDGARD WINSTON CASTELLO SENTEVILLES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.095.280-XX</p></td><td><p>EDUARDO ARQUIMINO POSTAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.929.217-XX</p></td><td><p>EDUARDO CORREA BARGIONA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.022.199-XX</p></td><td><p>EDUARDO DA COSTA SIQUEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.214.576-XX</p></td><td><p>EDUARDO HENRIQUE FAGUNDES RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.496.127-XX</p></td><td><p>EDUARDO LUCENA VIANNA SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.971.448-XX</p></td><td><p>EDUARDO RICARDO VIEGAS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.258.506-XX</p></td><td><p>EIKE LÚCIO VIEIRA VIANA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.428.824-XX</p></td><td><p>ELAINE BARBOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.467.541-XX</p></td><td><p>ELEM PATRICIA MOURA NOGUEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.546.489-XX</p></td><td><p>ELEONORA WIESE ZACCHI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.422.059-XX</p></td><td><p>ELISA CRISTINA CORREIA MOTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.238.077-XX</p></td><td><p>ÉLLEN DA FONSECA VIEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.816.476-XX</p></td><td><p>ELOÁ FERREIRA MIRANDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.222.713-XX</p></td><td><p>ELZAFA GOMES DE SOUSA DA COSTA E SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.423.602-XX</p></td><td><p>EMANUEL AUGUSTO BUTEL TAVARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.653.884-XX</p></td><td><p>EMANUEL XIMENES SILVINO EVANGELISTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.831.084-XX</p></td><td><p>EMANUELLE GOMES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.989.614-XX</p></td><td><p>ENIELTON FERREIRA DIAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.803.541-XX</p></td><td><p>ENOQUE JÚNIO DA ROCHA CALADO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.364.088-XX</p></td><td><p>ERIC MAGALHÃES DE MORAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.159.546-XX</p></td><td><p>ERICKSON VALADÃO DOS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.711.602-XX</p></td><td><p>ERIKA VITORINO FREITAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.456.209-XX</p></td><td><p>EROS OLIMPIO IVO ALBUQUERQUE DE ARAUJO FREITAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.183.848-XX</p></td><td><p>ESTELA MION PETRILLO DUARTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.370.077-XX</p></td><td><p>ESTEVÃO GOULART RAVIZZINI MONTEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.533.382-XX</p></td><td><p>EUGENIO REGO DE QUEIROZ JUNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.589.691-XX</p></td><td><p>EVELYN DE OLIVEIRA ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.602.521-XX</p></td><td><p>EVELYN DE RAMOS TAVARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.012.684-XX</p></td><td><p>EVERTON CAMILO VASCONCELOS DA NÓBREGA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.176.459-XX</p></td><td><p>EVERTON LUIZ RODRIGUES FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.343.569-XX</p></td><td><p>FABIANA AKEMI IGA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.851.924-XX</p></td><td><p>FÁBIO FERREIRA LEITE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.162.598-XX</p></td><td><p>FÁBIO MORAES FELICES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.114.462-XX</p></td><td><p>FABÍOLA KELLY ROCHA FERREIRA SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.746.168-XX</p></td><td><p>FABRICIO CALVO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.560.902-XX</p></td><td><p>FABRICIO DE SOUSA GAMA PANTOJA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.706.079-XX</p></td><td><p>FAUSTO NOCHI JUNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.659.517-XX</p></td><td><p>FELIPE ALVES DOS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.880.873-XX</p></td><td><p>FELIPE CANDIDO DE CASTRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.563.817-XX</p></td><td><p>FELIPE DA MATTA SAIEG</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.810.329-XX</p></td><td><p>FELIPE DE SOUZA GUTIERRE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.694.527-XX</p></td><td><p>FELIPE FERREIRA MAGNANINI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.385.527-XX</p></td><td><p>FELIPE LUNA EIRIZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.469.858-XX</p></td><td><p>FELIPE MARCHINI BOMFANTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.844.577-XX</p></td><td><p>FELIPE MARQUES LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.372.559-XX</p></td><td><p>FELIPE MENDES PONTAROLLA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.528.616-XX</p></td><td><p>FELIPE SOARES MOTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.192.751-XX</p></td><td><p>FERNANDA ALVES DE ARAUJO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.701.527-XX</p></td><td><p>FERNANDA CARVALHO RIZZO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.950.151-XX</p></td><td><p>FERNANDA DE ALMEIDA ANDRIOTTI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.219.101-XX</p></td><td><p>FERNANDA FERREIRA E SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.214.403-XX</p></td><td><p>FERNANDA FONTELES MOREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.880.745-XX</p></td><td><p>FERNANDA MARTI GARCIA CHAVEZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.738.668-XX</p></td><td><p>FERNANDA MELLO ORTIGOSA NOGUEIRA</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.887.029-XX | DANIELLE CRISTINA PERINI | DEFERIDO |
+| --- | --- | --- |
+| XXX.474.967-XX | DANIELLE FERREIRA ROMANO MAIA | DEFERIDO |
+| XXX.607.926-XX | DANIELLE FLÁVIO RIBEIRO | DEFERIDO |
+| XXX.847.747-XX | DANIELLY FRANGILO AGUIAR | DEFERIDO |
+| XXX.805.571-XX | DANIELY DIAS VECHI | DEFERIDO |
+| XXX.892.091-XX | DANILO AQUINO AMORIM | DEFERIDO |
+| XXX.642.074-XX | DANILO FERREIRA LEITÃO | DEFERIDO |
+| XXX.229.331-XX | DANILO MACIEL CARNEIRO FILHO | DEFERIDO |
+| XXX.561.537-XX | DAPHNE LOURENCO DE CARVALHO ANDRADE | DEFERIDO |
+| XXX.088.918-XX | DAREN ATHIE BOY RODRIGUES | DEFERIDO |
+| XXX.052.748-XX | DARIZON JOSÉ DE OLIVEIRA FILHO | DEFERIDO |
+| XXX.266.911-XX | DAYANA SIQUEIRA URIO | DEFERIDO |
+| XXX.237.096-XX | DAYANNE LUIZA DE CARVALHO | DEFERIDO |
+| XXX.970.586-XX | DEBORAH CAMPOS DOS REIS | DEFERIDO |
+| XXX.973.149-XX | DEBORAH NELLY RODRIGUES DA SILVA | DEFERIDO |
+| XXX.649.771-XX | DENISE RIBEIRO DUARTE GIOVANNINI | DEFERIDO |
+| XXX.201.365-XX | DIANA SADDI PORTELA | DEFERIDO |
+| XXX.574.678-XX | DIANDRA VILELA SILVA | DEFERIDO |
+| XXX.477.731-XX | DIEGO MARTIN VILLALPANDO VILLARROEL | DEFERIDO |
+| XXX.558.304-XX | DJANINO FERNANDES DA SILVA | DEFERIDO |
+| XXX.074.848-XX | DOLORES NORONHA GALDEANO | DEFERIDO |
+| XXX.630.724-XX | DUILIO MONTENEGRO E SILVA | DEFERIDO |
+| XXX.431.878-XX | EDGARD WINSTON CASTELLO SENTEVILLES | DEFERIDO |
+| XXX.095.280-XX | EDUARDO ARQUIMINO POSTAL | DEFERIDO |
+| XXX.929.217-XX | EDUARDO CORREA BARGIONA | DEFERIDO |
+| XXX.022.199-XX | EDUARDO DA COSTA SIQUEIRA | DEFERIDO |
+| XXX.214.576-XX | EDUARDO HENRIQUE FAGUNDES RODRIGUES | DEFERIDO |
+| XXX.496.127-XX | EDUARDO LUCENA VIANNA SANTOS | DEFERIDO |
+| XXX.971.448-XX | EDUARDO RICARDO VIEGAS SANTOS | DEFERIDO |
+| XXX.258.506-XX | EIKE LÚCIO VIEIRA VIANA | DEFERIDO |
+| XXX.428.824-XX | ELAINE BARBOSA | DEFERIDO |
+| XXX.467.541-XX | ELEM PATRICIA MOURA NOGUEIRA | DEFERIDO |
+| XXX.546.489-XX | ELEONORA WIESE ZACCHI | DEFERIDO |
+| XXX.422.059-XX | ELISA CRISTINA CORREIA MOTA | DEFERIDO |
+| XXX.238.077-XX | ÉLLEN DA FONSECA VIEIRA | DEFERIDO |
+| XXX.816.476-XX | ELOÁ FERREIRA MIRANDA | DEFERIDO |
+| XXX.222.713-XX | ELZAFA GOMES DE SOUSA DA COSTA E SILVA | DEFERIDO |
+| XXX.423.602-XX | EMANUEL AUGUSTO BUTEL TAVARES | DEFERIDO |
+| XXX.653.884-XX | EMANUEL XIMENES SILVINO EVANGELISTA | DEFERIDO |
+| XXX.831.084-XX | EMANUELLE GOMES DA SILVA | DEFERIDO |
+| XXX.989.614-XX | ENIELTON FERREIRA DIAS | DEFERIDO |
+| XXX.803.541-XX | ENOQUE JÚNIO DA ROCHA CALADO | DEFERIDO |
+| XXX.364.088-XX | ERIC MAGALHÃES DE MORAES | DEFERIDO |
+| XXX.159.546-XX | ERICKSON VALADÃO DOS SANTOS | DEFERIDO |
+| XXX.711.602-XX | ERIKA VITORINO FREITAS | DEFERIDO |
+| XXX.456.209-XX | EROS OLIMPIO IVO ALBUQUERQUE DE ARAUJO FREITAS | DEFERIDO |
+| XXX.183.848-XX | ESTELA MION PETRILLO DUARTE | DEFERIDO |
+| XXX.370.077-XX | ESTEVÃO GOULART RAVIZZINI MONTEIRO | DEFERIDO |
+| XXX.533.382-XX | EUGENIO REGO DE QUEIROZ JUNIOR | DEFERIDO |
+| XXX.589.691-XX | EVELYN DE OLIVEIRA ALMEIDA | DEFERIDO |
+| XXX.602.521-XX | EVELYN DE RAMOS TAVARES | DEFERIDO |
+| XXX.012.684-XX | EVERTON CAMILO VASCONCELOS DA NÓBREGA | DEFERIDO |
+| XXX.176.459-XX | EVERTON LUIZ RODRIGUES FERREIRA | DEFERIDO |
+| XXX.343.569-XX | FABIANA AKEMI IGA | DEFERIDO |
+| XXX.851.924-XX | FÁBIO FERREIRA LEITE | DEFERIDO |
+| XXX.162.598-XX | FÁBIO MORAES FELICES | DEFERIDO |
+| XXX.114.462-XX | FABÍOLA KELLY ROCHA FERREIRA SANTOS | DEFERIDO |
+| XXX.746.168-XX | FABRICIO CALVO | DEFERIDO |
+| XXX.560.902-XX | FABRICIO DE SOUSA GAMA PANTOJA | DEFERIDO |
+| XXX.706.079-XX | FAUSTO NOCHI JUNIOR | DEFERIDO |
+| XXX.659.517-XX | FELIPE ALVES DOS SANTOS | DEFERIDO |
+| XXX.880.873-XX | FELIPE CANDIDO DE CASTRO | DEFERIDO |
+| XXX.563.817-XX | FELIPE DA MATTA SAIEG | DEFERIDO |
+| XXX.810.329-XX | FELIPE DE SOUZA GUTIERRE | DEFERIDO |
+| XXX.694.527-XX | FELIPE FERREIRA MAGNANINI | DEFERIDO |
+| XXX.385.527-XX | FELIPE LUNA EIRIZ | DEFERIDO |
+| XXX.469.858-XX | FELIPE MARCHINI BOMFANTE | DEFERIDO |
+| XXX.844.577-XX | FELIPE MARQUES LIMA | DEFERIDO |
+| XXX.372.559-XX | FELIPE MENDES PONTAROLLA | DEFERIDO |
+| XXX.528.616-XX | FELIPE SOARES MOTA | DEFERIDO |
+| XXX.192.751-XX | FERNANDA ALVES DE ARAUJO | DEFERIDO |
+| XXX.701.527-XX | FERNANDA CARVALHO RIZZO | DEFERIDO |
+| XXX.950.151-XX | FERNANDA DE ALMEIDA ANDRIOTTI | DEFERIDO |
+| XXX.219.101-XX | FERNANDA FERREIRA E SILVA | DEFERIDO |
+| XXX.214.403-XX | FERNANDA FONTELES MOREIRA | DEFERIDO |
+| XXX.880.745-XX | FERNANDA MARTI GARCIA CHAVEZ | DEFERIDO |
+| XXX.738.668-XX | FERNANDA MELLO ORTIGOSA NOGUEIRA | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.910.218-XX</p></td><td><p>FERNANDA MENEGUCCI DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.922.577-XX</p></td><td><p>FERNANDA PIRES DILLY</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.423.559-XX</p></td><td><p>FERNANDA TASSO BORGES FERNANDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.236.789-XX</p></td><td><p>FERNANDA YURIANE HAYASHI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.706.551-XX</p></td><td><p>FERNANDO HENRIQUE BARANHUK RABELLO DE MELLO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.999.703-XX</p></td><td><p>FERNANDO IBIAPINA PAZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.507.527-XX</p></td><td><p>FERNANDO MILANEZZI SANTORIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.984.731-XX</p></td><td><p>FERNANDO ZERQUERA ELEAGA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.435.474-XX</p></td><td><p>FIDEL CESÁRIO DE LIMA ALBUQUERQUE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.822.587-XX</p></td><td><p>FILIPE GIL PENA BAPTISTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.112.948-XX</p></td><td><p>FLAVIA ALICE PORTEZAN MIRANDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.661.516-XX</p></td><td><p>FLÁVIA RODRIGUES DE FRANÇA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.273.548-XX</p></td><td><p>FLÁVIO PEREIRA SIZER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.725.541-XX</p></td><td><p>FRANCIELE ALEXANDRE DO PRADO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.009.780-XX</p></td><td><p>FRANCINE VEADRIGO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.156.873-XX</p></td><td><p>FRANCISCO BRUNO SANTANA DA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.046.053-XX</p></td><td><p>FRANCISCO DOS SANTOS FONSECA</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>XXX.818.373-XX</p></td><td><p>FRANCISCO RODRIGO SALES BACURAU</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.554.978-XX</p></td><td><p>GABRIEL ANDREGHETTO RIBEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.893.748-XX</p></td><td><p>GABRIEL CALIXTO PULHIEZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.408.338-XX</p></td><td><p>GABRIEL GEBER BLINDER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.580.248-XX</p></td><td><p>GABRIEL GLEBOCKI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.810.077-XX</p></td><td><p>GABRIEL LEVINBUK DE ANDRADE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.643.186-XX</p></td><td><p>GABRIEL SILVEIRA DE PAIVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.110.566-XX</p></td><td><p>GABRIELA ALVES FONSECA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.200.772-XX</p></td><td><p>GABRIELA DA SILVA LOPES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.802.397-XX</p></td><td><p>GABRIELA DE CARVALHO MARTINS RIBAS AMARANTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.764.017-XX</p></td><td><p>GABRIELA DE OLIVEIRA GUERRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.933.767-XX</p></td><td><p>GABRIELA DINIZ FRANÇA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.669.140-XX</p></td><td><p>GABRIELA GALVÃO SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.210.776-XX</p></td><td><p>GABRIELA GOUVEIA CALIL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.336.640-XX</p></td><td><p>GABRIELA MENEGOL BASSANI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.725.627-XX</p></td><td><p>GABRIELA NUNES LORDELLO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.826.097-XX</p></td><td><p>GABRIELA SALVINI TABOADA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.261.747-XX</p></td><td><p>GABRIELA SANTANNA MACHADO SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.616.368-XX</p></td><td><p>GABRIELA TIZIANEL CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.868.228-XX</p></td><td><p>GABRIELLA CERAZI SARTORI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.222.956-XX</p></td><td><p>GABRIELLA MACIEL FIAMONCINI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.828.337-XX</p></td><td><p>GABRIELLA VANDERLINDE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.294.274-XX</p></td><td><p>GABY MARIA CARVALHO DE FREITAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.571.096-XX</p></td><td><p>GEÍSA MARIE BERNARDINO FELICÍSSIMO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.317.180-XX</p></td><td><p>GEORGE HENRIQUE ALIATTI MANTESE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.345.844-XX</p></td><td><p>GEÓRGIA PAIVA DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.084.032-XX</p></td><td><p>GEORGINA DOS SANTOS MONTEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.914.079-XX</p></td><td><p>GIGLIOLLE ROMANCINI DE SOUZA LIN</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.116.346-XX</p></td><td><p>GIORDANO BRUNO DE OLIVEIRA ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.977.488-XX</p></td><td><p>GIOVANA LIBERATO DE CASTRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.698.837-XX</p></td><td><p>GIRESSE ACAKPOVI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.563.348-XX</p></td><td><p>GISELE ANTUNES RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.280.664-XX</p></td><td><p>GRAYCE CAVALCANTE RAMOS DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.324.209-XX</p></td><td><p>GRAZIELLA CARLES CIVIDINI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.163.654-XX</p></td><td><p>GUILHERME AUGUSTO COSTA VASCONCELOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.721.336-XX</p></td><td><p>GUILHERME DE SOUSA BARBOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.387.769-XX</p></td><td><p>GUILHERME POLESELLO CRUZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.639.847-XX</p></td><td><p>GUILHERME VALE ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.282.924-XX</p></td><td><p>GUSTAVO ALEXANDRE BARBOSA DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.121.375-XX</p></td><td><p>GUSTAVO ARAÚJO CARDOSO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.613.892-XX</p></td><td><p>GUSTAVO PIRES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.685.101-XX</p></td><td><p>GUY BRESSAN NARIKAWA DE SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.986.223-XX</p></td><td><p>HALANE MARIA ROCHA PINTO LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.592.174-XX</p></td><td><p>HAMANA OLIVEIRA QUEIROZ BESSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.781.111-XX</p></td><td><p>HELIO JOSE DE ALMEIDA JUNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.727.774-XX</p></td><td><p>HELLEN PEREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.655.693-XX</p></td><td><p>HELLEN STEPHANE PITA DANTAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.693.107-XX</p></td><td><p>HELOISA FARIA DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.304.110-XX</p></td><td><p>HENRIQUE DE AZEREDO MIRENDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.392.794-XX</p></td><td><p>HERIBERTO CABRAL DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.078.002-XX</p></td><td><p>HERIKO ROCHA CRAVEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.339.145-XX</p></td><td><p>IASMIN CAVALCANTE MACHADO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.648.421-XX</p></td><td><p>IGOR CABRAL SANTOS DE MELO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.994.241-XX</p></td><td><p>IGOR MANOEL AGUIRRE LEMOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.915.626-XX</p></td><td><p>IGOR OLIVEIRA SIDONIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.962.429-XX</p></td><td><p>ILANA DEBARBA NEDEFF</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.263.099-XX</p></td><td><p>ILKA MARI IKEBUTI TOYAMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.357.741-XX</p></td><td><p>INDIRA BRANDÃO DE CARVALHO ANTUNES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.480.602-XX</p></td><td><p>INGRID DANDARA JEZIORNY</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.091.791-XX</p></td><td><p>INGRYD MICAELA DE CARVALHO</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.910.218-XX | FERNANDA MENEGUCCI DE OLIVEIRA | DEFERIDO |
+| --- | --- | --- |
+| XXX.922.577-XX | FERNANDA PIRES DILLY | DEFERIDO |
+| XXX.423.559-XX | FERNANDA TASSO BORGES FERNANDES | DEFERIDO |
+| XXX.236.789-XX | FERNANDA YURIANE HAYASHI | DEFERIDO |
+| XXX.706.551-XX | FERNANDO HENRIQUE BARANHUK RABELLO DE MELLO | DEFERIDO |
+| XXX.999.703-XX | FERNANDO IBIAPINA PAZ | DEFERIDO |
+| XXX.507.527-XX | FERNANDO MILANEZZI SANTORIO | DEFERIDO |
+| XXX.984.731-XX | FERNANDO ZERQUERA ELEAGA | DEFERIDO |
+| XXX.435.474-XX | FIDEL CESÁRIO DE LIMA ALBUQUERQUE | DEFERIDO |
+| XXX.822.587-XX | FILIPE GIL PENA BAPTISTA | DEFERIDO |
+| XXX.112.948-XX | FLAVIA ALICE PORTEZAN MIRANDA | DEFERIDO |
+| XXX.661.516-XX | FLÁVIA RODRIGUES DE FRANÇA | DEFERIDO |
+| XXX.273.548-XX | FLÁVIO PEREIRA SIZER | DEFERIDO |
+| XXX.725.541-XX | FRANCIELE ALEXANDRE DO PRADO | DEFERIDO |
+| XXX.009.780-XX | FRANCINE VEADRIGO | DEFERIDO |
+| XXX.156.873-XX | FRANCISCO BRUNO SANTANA DA COSTA | DEFERIDO |
+| XXX.046.053-XX | FRANCISCO DOS SANTOS FONSECA | INDEFERIDO |
+| XXX.818.373-XX | FRANCISCO RODRIGO SALES BACURAU | DEFERIDO |
+| XXX.554.978-XX | GABRIEL ANDREGHETTO RIBEIRO | DEFERIDO |
+| XXX.893.748-XX | GABRIEL CALIXTO PULHIEZ | DEFERIDO |
+| XXX.408.338-XX | GABRIEL GEBER BLINDER | DEFERIDO |
+| XXX.580.248-XX | GABRIEL GLEBOCKI | DEFERIDO |
+| XXX.810.077-XX | GABRIEL LEVINBUK DE ANDRADE | DEFERIDO |
+| XXX.643.186-XX | GABRIEL SILVEIRA DE PAIVA | DEFERIDO |
+| XXX.110.566-XX | GABRIELA ALVES FONSECA | DEFERIDO |
+| XXX.200.772-XX | GABRIELA DA SILVA LOPES | DEFERIDO |
+| XXX.802.397-XX | GABRIELA DE CARVALHO MARTINS RIBAS AMARANTE | DEFERIDO |
+| XXX.764.017-XX | GABRIELA DE OLIVEIRA GUERRA | DEFERIDO |
+| XXX.933.767-XX | GABRIELA DINIZ FRANÇA | DEFERIDO |
+| XXX.669.140-XX | GABRIELA GALVÃO SANTOS | DEFERIDO |
+| XXX.210.776-XX | GABRIELA GOUVEIA CALIL | DEFERIDO |
+| XXX.336.640-XX | GABRIELA MENEGOL BASSANI | DEFERIDO |
+| XXX.725.627-XX | GABRIELA NUNES LORDELLO | DEFERIDO |
+| XXX.826.097-XX | GABRIELA SALVINI TABOADA | DEFERIDO |
+| XXX.261.747-XX | GABRIELA SANTANNA MACHADO SILVA | DEFERIDO |
+| XXX.616.368-XX | GABRIELA TIZIANEL CARVALHO | DEFERIDO |
+| XXX.868.228-XX | GABRIELLA CERAZI SARTORI | DEFERIDO |
+| XXX.222.956-XX | GABRIELLA MACIEL FIAMONCINI | DEFERIDO |
+| XXX.828.337-XX | GABRIELLA VANDERLINDE | DEFERIDO |
+| XXX.294.274-XX | GABY MARIA CARVALHO DE FREITAS | DEFERIDO |
+| XXX.571.096-XX | GEÍSA MARIE BERNARDINO FELICÍSSIMO | DEFERIDO |
+| XXX.317.180-XX | GEORGE HENRIQUE ALIATTI MANTESE | DEFERIDO |
+| XXX.345.844-XX | GEÓRGIA PAIVA DE OLIVEIRA | DEFERIDO |
+| XXX.084.032-XX | GEORGINA DOS SANTOS MONTEIRO | DEFERIDO |
+| XXX.914.079-XX | GIGLIOLLE ROMANCINI DE SOUZA LIN | DEFERIDO |
+| XXX.116.346-XX | GIORDANO BRUNO DE OLIVEIRA ALVES | DEFERIDO |
+| XXX.977.488-XX | GIOVANA LIBERATO DE CASTRO | DEFERIDO |
+| XXX.698.837-XX | GIRESSE ACAKPOVI | DEFERIDO |
+| XXX.563.348-XX | GISELE ANTUNES RODRIGUES | DEFERIDO |
+| XXX.280.664-XX | GRAYCE CAVALCANTE RAMOS DE OLIVEIRA | DEFERIDO |
+| XXX.324.209-XX | GRAZIELLA CARLES CIVIDINI | DEFERIDO |
+| XXX.163.654-XX | GUILHERME AUGUSTO COSTA VASCONCELOS | DEFERIDO |
+| XXX.721.336-XX | GUILHERME DE SOUSA BARBOSA | DEFERIDO |
+| XXX.387.769-XX | GUILHERME POLESELLO CRUZ | DEFERIDO |
+| XXX.639.847-XX | GUILHERME VALE ALVES | DEFERIDO |
+| XXX.282.924-XX | GUSTAVO ALEXANDRE BARBOSA DA SILVA | DEFERIDO |
+| XXX.121.375-XX | GUSTAVO ARAÚJO CARDOSO | DEFERIDO |
+| XXX.613.892-XX | GUSTAVO PIRES DA SILVA | DEFERIDO |
+| XXX.685.101-XX | GUY BRESSAN NARIKAWA DE SOUSA | DEFERIDO |
+| XXX.986.223-XX | HALANE MARIA ROCHA PINTO LIMA | DEFERIDO |
+| XXX.592.174-XX | HAMANA OLIVEIRA QUEIROZ BESSA | DEFERIDO |
+| XXX.781.111-XX | HELIO JOSE DE ALMEIDA JUNIOR | DEFERIDO |
+| XXX.727.774-XX | HELLEN PEREIRA | DEFERIDO |
+| XXX.655.693-XX | HELLEN STEPHANE PITA DANTAS | DEFERIDO |
+| XXX.693.107-XX | HELOISA FARIA DE OLIVEIRA | DEFERIDO |
+| XXX.304.110-XX | HENRIQUE DE AZEREDO MIRENDA | DEFERIDO |
+| XXX.392.794-XX | HERIBERTO CABRAL DA SILVA | DEFERIDO |
+| XXX.078.002-XX | HERIKO ROCHA CRAVEIRO | DEFERIDO |
+| XXX.339.145-XX | IASMIN CAVALCANTE MACHADO | DEFERIDO |
+| XXX.648.421-XX | IGOR CABRAL SANTOS DE MELO | DEFERIDO |
+| XXX.994.241-XX | IGOR MANOEL AGUIRRE LEMOS | DEFERIDO |
+| XXX.915.626-XX | IGOR OLIVEIRA SIDONIO | DEFERIDO |
+| XXX.962.429-XX | ILANA DEBARBA NEDEFF | DEFERIDO |
+| XXX.263.099-XX | ILKA MARI IKEBUTI TOYAMA | DEFERIDO |
+| XXX.357.741-XX | INDIRA BRANDÃO DE CARVALHO ANTUNES | DEFERIDO |
+| XXX.480.602-XX | INGRID DANDARA JEZIORNY | DEFERIDO |
+| XXX.091.791-XX | INGRYD MICAELA DE CARVALHO | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.716.936-XX</p></td><td><p>ISABEL CRISTINA DE FREITAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.628.665-XX</p></td><td><p>ISABELA CRUZ DE VASCONCELOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.318.807-XX</p></td><td><p>ISABELA FERREIRA OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.624.918-XX</p></td><td><p>ISABELA GUERSON JUNQUEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.528.797-XX</p></td><td><p>ISABELA LECCO TESSAROLO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.601.218-XX</p></td><td><p>ISABELLA BARBOSA GUIMARÃES AZEVEDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.107.466-XX</p></td><td><p>ISABELLA DE OLIVEIRA FADONI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.086.816-XX</p></td><td><p>ISADORA ATAIDE CALDEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.245.660-XX</p></td><td><p>ISADORA CRISTINA OLESIAK CORDENONSI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.120.091-XX</p></td><td><p>ISADORA PARREIRA MONTEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.784.667-XX</p></td><td><p>ISADORA VENCIONECK LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.561.751-XX</p></td><td><p>ÍSIS COSME GARCIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.978.953-XX</p></td><td><p>ISRAEL SANTOS DE FIGUEIREDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.026.987-XX</p></td><td><p>IVY DE CAMPOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.212.126-XX</p></td><td><p>IZABELLA CRISTINA PIMENTA ROCHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.785.391-XX</p></td><td><p>IZABELLE SILVA FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.652.612-XX</p></td><td><p>JACKSON PINHEIRO GONÇALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.756.397-XX</p></td><td><p>JACQUELINE MARIA BALBINO PEREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.776.737-XX</p></td><td><p>JADE MALHEIROS ALMAWY</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.420.691-XX</p></td><td><p>JADSON LUIZ COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.044.606-XX</p></td><td><p>JALLYS RAFAEL GONÇALVES PESSOA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.921.094-XX</p></td><td><p>JÂNDERSON JESSÉ DANTAS MARTINS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.356.390-XX</p></td><td><p>JAQUELINE HERMANN PELISSON</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.061.010-XX</p></td><td><p>JEAN MAITO RAGNINI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.008.074-XX</p></td><td><p>JEDSON RIBEIRO DE MOURA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.727.488-XX</p></td><td><p>JESSICA ALVANESSA PEÇANHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.263.637-XX</p></td><td><p>JESSICA BORBA COUTINHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.070.016-XX</p></td><td><p>JÉSSICA FERNANDES DOS ANJOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.734.736-XX</p></td><td><p>JESSICA OLIVEIRA BRANDÃO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.866.552-XX</p></td><td><p>JÉSSICA PATRÍCIA GONÇALVES NUNES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.480.884-XX</p></td><td><p>JESSIKA THAIS DA SILVA MAIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.697.788-XX</p></td><td><p>JOANA LUGLI TOLOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.658.651-XX</p></td><td><p>JOÃO ALBERTO NOVIS GOMES MONTEIRO NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.546.599-XX</p></td><td><p>JOÃO ALFREDO CADORIN DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.673.698-XX</p></td><td><p>JOAO ANTONIO SMANIA GOMES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.143.922-XX</p></td><td><p>JOÃO ERLEY DE ATHAYDE FERREIRA SALES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.379.133-XX</p></td><td><p>JOÃO PAULO DA SILVA BATISTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.413.837-XX</p></td><td><p>JOÃO PEDRO DE LIMA TORTORI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.249.098-XX</p></td><td><p>JOÃO ROGER GOES PEREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.985.813-XX</p></td><td><p>JOÃO VICTO FERREIRA ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.753.002-XX</p></td><td><p>JOELMA FLÓRENCE LOBO DA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.637.972-XX</p></td><td><p>JOELMA PEREIRA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.057.959-XX</p></td><td><p>JOHN EDWARD TOIGO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.320.521-XX</p></td><td><p>JORDANA MATOS DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.682.369-XX</p></td><td><p>JORDANA RAUEN</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.010.874-XX</p></td><td><p>JORDÃO LOBO FERNANDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.463.632-XX</p></td><td><p>JORGE PATRICK SILVA DA ROCHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.826.153-XX</p></td><td><p>JOSÉ KÍLDERE ALVES DO NASCIMENTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.500.288-XX</p></td><td><p>JOSÉ OTAVIO CAVANI FERRAZ DE ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.349.701-XX</p></td><td><p>JOSÉ VICTOR RABELO RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.129.478-XX</p></td><td><p>JOSE WAGNER DE LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.076.974-XX</p></td><td><p>JOSÉ WILLIAM FERNANDES DE FIGUEIREDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.525.680-XX</p></td><td><p>JOSIANE CANEZ FARIAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.362.063-XX</p></td><td><p>JOSYMAR NASCIMENTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.166.834-XX</p></td><td><p>JOURDANA DÁVILLA COSTA BENICIO DINIZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.989.549-XX</p></td><td><p>JULIA FARABOLINI D IPPOLITO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.900.229-XX</p></td><td><p>JULIA FELDMANN UHRY</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.795.098-XX</p></td><td><p>JULIANA BRAGANÇA SAKAMOTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.039.574-XX</p></td><td><p>JULIANA CANTIDIO MENDES SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.892.826-XX</p></td><td><p>JULIANA COSTA PORTUGAL OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.476.077-XX</p></td><td><p>JULIANA DA COSTA SANTANA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.052.766-XX</p></td><td><p>JULIANA DE FREITAS NEVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.429.481-XX</p></td><td><p>JULIANA MARTINS DE ALMEIDA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.297.051-XX</p></td><td><p>JULIANA NOGUEIRA GARCIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.606.791-XX</p></td><td><p>JULIANA PAULO DA CRUZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.560.306-XX</p></td><td><p>JUNEO SOARES DA SILVA REIS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.654.574-XX</p></td><td><p>KADZA MARIA PEREIRA DE MEDEIROS MARQUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.132.928-XX</p></td><td><p>KARINA SOARES DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.132.888-XX</p></td><td><p>KARINE GUIMARAES LACERDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.723.840-XX</p></td><td><p>KARINE KERSTING PULS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.126.054-XX</p></td><td><p>KARLA JEANE SOUSA DA MATA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.788.846-XX</p></td><td><p>KAROLINE PEREIRA REIS VIEIRA DE CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.848.820-XX</p></td><td><p>KAROLYNE SIQUEIRA SILVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.528.227-XX</p></td><td><p>KELI PINHEIRO FIGUEIRA TAVARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.287.546-XX</p></td><td><p>KELLEN VAZ RAMOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.347.837-XX</p></td><td><p>KELLY CALAES CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.898.902-XX</p></td><td><p>KELLY JACKLINE BARROS MELO</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.716.936-XX | ISABEL CRISTINA DE FREITAS | DEFERIDO |
+| --- | --- | --- |
+| XXX.628.665-XX | ISABELA CRUZ DE VASCONCELOS | DEFERIDO |
+| XXX.318.807-XX | ISABELA FERREIRA OLIVEIRA | DEFERIDO |
+| XXX.624.918-XX | ISABELA GUERSON JUNQUEIRA | DEFERIDO |
+| XXX.528.797-XX | ISABELA LECCO TESSAROLO | DEFERIDO |
+| XXX.601.218-XX | ISABELLA BARBOSA GUIMARÃES AZEVEDO | DEFERIDO |
+| XXX.107.466-XX | ISABELLA DE OLIVEIRA FADONI | DEFERIDO |
+| XXX.086.816-XX | ISADORA ATAIDE CALDEIRA | DEFERIDO |
+| XXX.245.660-XX | ISADORA CRISTINA OLESIAK CORDENONSI | DEFERIDO |
+| XXX.120.091-XX | ISADORA PARREIRA MONTEIRO | DEFERIDO |
+| XXX.784.667-XX | ISADORA VENCIONECK LIMA | DEFERIDO |
+| XXX.561.751-XX | ÍSIS COSME GARCIA | DEFERIDO |
+| XXX.978.953-XX | ISRAEL SANTOS DE FIGUEIREDO | DEFERIDO |
+| XXX.026.987-XX | IVY DE CAMPOS | DEFERIDO |
+| XXX.212.126-XX | IZABELLA CRISTINA PIMENTA ROCHA | DEFERIDO |
+| XXX.785.391-XX | IZABELLE SILVA FERREIRA | DEFERIDO |
+| XXX.652.612-XX | JACKSON PINHEIRO GONÇALVES | DEFERIDO |
+| XXX.756.397-XX | JACQUELINE MARIA BALBINO PEREIRA | DEFERIDO |
+| XXX.776.737-XX | JADE MALHEIROS ALMAWY | DEFERIDO |
+| XXX.420.691-XX | JADSON LUIZ COSTA | DEFERIDO |
+| XXX.044.606-XX | JALLYS RAFAEL GONÇALVES PESSOA | DEFERIDO |
+| XXX.921.094-XX | JÂNDERSON JESSÉ DANTAS MARTINS | DEFERIDO |
+| XXX.356.390-XX | JAQUELINE HERMANN PELISSON | DEFERIDO |
+| XXX.061.010-XX | JEAN MAITO RAGNINI | DEFERIDO |
+| XXX.008.074-XX | JEDSON RIBEIRO DE MOURA | DEFERIDO |
+| XXX.727.488-XX | JESSICA ALVANESSA PEÇANHA | DEFERIDO |
+| XXX.263.637-XX | JESSICA BORBA COUTINHO | DEFERIDO |
+| XXX.070.016-XX | JÉSSICA FERNANDES DOS ANJOS | DEFERIDO |
+| XXX.734.736-XX | JESSICA OLIVEIRA BRANDÃO | DEFERIDO |
+| XXX.866.552-XX | JÉSSICA PATRÍCIA GONÇALVES NUNES | DEFERIDO |
+| XXX.480.884-XX | JESSIKA THAIS DA SILVA MAIA | DEFERIDO |
+| XXX.697.788-XX | JOANA LUGLI TOLOSA | DEFERIDO |
+| XXX.658.651-XX | JOÃO ALBERTO NOVIS GOMES MONTEIRO NETO | DEFERIDO |
+| XXX.546.599-XX | JOÃO ALFREDO CADORIN DA SILVA | DEFERIDO |
+| XXX.673.698-XX | JOAO ANTONIO SMANIA GOMES | DEFERIDO |
+| XXX.143.922-XX | JOÃO ERLEY DE ATHAYDE FERREIRA SALES | DEFERIDO |
+| XXX.379.133-XX | JOÃO PAULO DA SILVA BATISTA | DEFERIDO |
+| XXX.413.837-XX | JOÃO PEDRO DE LIMA TORTORI | DEFERIDO |
+| XXX.249.098-XX | JOÃO ROGER GOES PEREIRA | DEFERIDO |
+| XXX.985.813-XX | JOÃO VICTO FERREIRA ALVES | DEFERIDO |
+| XXX.753.002-XX | JOELMA FLÓRENCE LOBO DA COSTA | DEFERIDO |
+| XXX.637.972-XX | JOELMA PEREIRA COSTA | DEFERIDO |
+| XXX.057.959-XX | JOHN EDWARD TOIGO | DEFERIDO |
+| XXX.320.521-XX | JORDANA MATOS DE OLIVEIRA | DEFERIDO |
+| XXX.682.369-XX | JORDANA RAUEN | DEFERIDO |
+| XXX.010.874-XX | JORDÃO LOBO FERNANDES | DEFERIDO |
+| XXX.463.632-XX | JORGE PATRICK SILVA DA ROCHA | DEFERIDO |
+| XXX.826.153-XX | JOSÉ KÍLDERE ALVES DO NASCIMENTO | DEFERIDO |
+| XXX.500.288-XX | JOSÉ OTAVIO CAVANI FERRAZ DE ALMEIDA | DEFERIDO |
+| XXX.349.701-XX | JOSÉ VICTOR RABELO RODRIGUES | DEFERIDO |
+| XXX.129.478-XX | JOSE WAGNER DE LIMA | DEFERIDO |
+| XXX.076.974-XX | JOSÉ WILLIAM FERNANDES DE FIGUEIREDO | DEFERIDO |
+| XXX.525.680-XX | JOSIANE CANEZ FARIAS | DEFERIDO |
+| XXX.362.063-XX | JOSYMAR NASCIMENTO | DEFERIDO |
+| XXX.166.834-XX | JOURDANA DÁVILLA COSTA BENICIO DINIZ | DEFERIDO |
+| XXX.989.549-XX | JULIA FARABOLINI D IPPOLITO | DEFERIDO |
+| XXX.900.229-XX | JULIA FELDMANN UHRY | DEFERIDO |
+| XXX.795.098-XX | JULIANA BRAGANÇA SAKAMOTO | DEFERIDO |
+| XXX.039.574-XX | JULIANA CANTIDIO MENDES SILVA | DEFERIDO |
+| XXX.892.826-XX | JULIANA COSTA PORTUGAL OLIVEIRA | DEFERIDO |
+| XXX.476.077-XX | JULIANA DA COSTA SANTANA | DEFERIDO |
+| XXX.052.766-XX | JULIANA DE FREITAS NEVES | DEFERIDO |
+| XXX.429.481-XX | JULIANA MARTINS DE ALMEIDA SILVA | DEFERIDO |
+| XXX.297.051-XX | JULIANA NOGUEIRA GARCIA | DEFERIDO |
+| XXX.606.791-XX | JULIANA PAULO DA CRUZ | DEFERIDO |
+| XXX.560.306-XX | JUNEO SOARES DA SILVA REIS | DEFERIDO |
+| XXX.654.574-XX | KADZA MARIA PEREIRA DE MEDEIROS MARQUES | DEFERIDO |
+| XXX.132.928-XX | KARINA SOARES DE OLIVEIRA | DEFERIDO |
+| XXX.132.888-XX | KARINE GUIMARAES LACERDA | DEFERIDO |
+| XXX.723.840-XX | KARINE KERSTING PULS | DEFERIDO |
+| XXX.126.054-XX | KARLA JEANE SOUSA DA MATA | DEFERIDO |
+| XXX.788.846-XX | KAROLINE PEREIRA REIS VIEIRA DE CARVALHO | DEFERIDO |
+| XXX.848.820-XX | KAROLYNE SIQUEIRA SILVEIRA | DEFERIDO |
+| XXX.528.227-XX | KELI PINHEIRO FIGUEIRA TAVARES | DEFERIDO |
+| XXX.287.546-XX | KELLEN VAZ RAMOS | DEFERIDO |
+| XXX.347.837-XX | KELLY CALAES CARVALHO | DEFERIDO |
+| XXX.898.902-XX | KELLY JACKLINE BARROS MELO | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.693.276-XX</p></td><td><p>KELLY KAROLINE EUGENIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.737.981-XX</p></td><td><p>KLELVIN CARLOS DE CAMPOS ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.680.643-XX</p></td><td><p>KRYSHNA HAYZZA LEITE SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.598.407-XX</p></td><td><p>LAILA ALMEIDA NEGREIROS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.517.381-XX</p></td><td><p>LAÍS BEZERRA DO NASCIMENTO MATOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.909.955-XX</p></td><td><p>LAIS DUTRA DE FREITAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.612.436-XX</p></td><td><p>LAÍS NEIVA E OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.357.234-XX</p></td><td><p>LAÍSA IANE XAVIER SALES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.616.282-XX</p></td><td><p>LAISA VAZ DOS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.023.572-XX</p></td><td><p>LANNA SILVA LACERDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.974.144-XX</p></td><td><p>LARA MARIA TAUMATURGO DIAS CORREIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.486.983-XX</p></td><td><p>LARA SOARES DUARTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.074.946-XX</p></td><td><p>LARESSA SILVA CARDOSO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.332.199-XX</p></td><td><p>LARISSA BEATRIZ VOLSKI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.680.787-XX</p></td><td><p>LARISSA DE CASTRO FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.350.697-XX</p></td><td><p>LARISSA ESTEVAM DE FREITAS PICOLO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.213.731-XX</p></td><td><p>LARISSA GOMES DA SILVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.873.891-XX</p></td><td><p>LARISSA NUNES DE ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.413.908-XX</p></td><td><p>LARISSA OLIVEIRA ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.687.317-XX</p></td><td><p>LARISSA RODRIGUES JATOBÁ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.230.322-XX</p></td><td><p>LARISSA RUSSO RAMOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.663.041-XX</p></td><td><p>LARISSA SANTOS BIZINOTTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.452.414-XX</p></td><td><p>LAURA BARBOSA DE OLIVEIRA MEDEIROS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.101.051-XX</p></td><td><p>LAURA BEATRIZ MENDONÇA DE AMORIM</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.455.598-XX</p></td><td><p>LAURA DAMADA GARCIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.599.218-XX</p></td><td><p>LAURA GUARALDO MARTINIANO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.691.110-XX</p></td><td><p>LAURA MOMBACH MOTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.463.339-XX</p></td><td><p>LAURA SILVEIRA REYES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.558.637-XX</p></td><td><p>LAURA VICARI DO VALLE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.024.897-XX</p></td><td><p>LAYLA ROCHA CABIDO ZUCATELLI NOSSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.551.591-XX</p></td><td><p>LÁZARA ALYNE OLIVEIRA CABRAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.225.876-XX</p></td><td><p>LEANDRO GUIMARAES MOREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.220.751-XX</p></td><td><p>LEIFA NAIANE SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.756.013-XX</p></td><td><p>LEILAH DE ALENCAR MEDEIROS NETA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.507.751-XX</p></td><td><p>LENILDO FILHO DIAS DE MORAIS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.770.997-XX</p></td><td><p>LEONARDO LEMOS GOTTGTROY</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.304.477-XX</p></td><td><p>LEOPOLDO MORAIS NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.355.136-XX</p></td><td><p>LETÍCIA ASSIS CÂNDIDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.138.617-XX</p></td><td><p>LETICIA MARILIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.245.502-XX</p></td><td><p>LETICIA REPISO BURGARELLI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.085.397-XX</p></td><td><p>LIA MELERO DOS ANJOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.010.636-XX</p></td><td><p>LIGIANE FIGUEIREDO FALCI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.610.058-XX</p></td><td><p>LILIAN CAROL GONDIM RIZZIOLLI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.948.103-XX</p></td><td><p>LILIANE SABOIA GURGEL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.509.688-XX</p></td><td><p>LINA YAMAGUCHI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.017.281-XX</p></td><td><p>LISLENE RAMOS RODRIGUES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.570.067-XX</p></td><td><p>LÍVIA FREITAS RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.583.316-XX</p></td><td><p>LÍVIA JANAÍNA MARTINS DE SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.937.982-XX</p></td><td><p>LIVIA MATOS PESSOA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.775.374-XX</p></td><td><p>LIVIA MENDES DANTAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.331.297-XX</p></td><td><p>LOÏSE MARIANNE CANTARINI FABER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.604.522-XX</p></td><td><p>LORENA LACERDA FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.770.466-XX</p></td><td><p>LORENA VIANA SOARES CALDEIRA DE MELO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.605.876-XX</p></td><td><p>LORENNA CAMPOS VENANCIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.535.521-XX</p></td><td><p>LORRANNE DIAS LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.959.858-XX</p></td><td><p>LOURENA GONÇALVES DANTAS SCHIAVON</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.334.448-XX</p></td><td><p>LUAN ESTRELA PIETRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.280.118-XX</p></td><td><p>LUANA AJALA CHRISTIANO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.572.016-XX</p></td><td><p>LUANA ALMEIDA SILVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.679.392-XX</p></td><td><p>LUANA DE SOUZA BARBOSA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.478.848-XX</p></td><td><p>LUANA GUASTINI DELFIM</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.191.548-XX</p></td><td><p>LUCAS FREITAS BERGAMASCHI PEREIRA DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.382.853-XX</p></td><td><p>LUCAS GONÇALVES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.138.716-XX</p></td><td><p>LUCAS JARDIM PRATES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.341.925-XX</p></td><td><p>LUCAS MOURA ARAUJO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.285.397-XX</p></td><td><p>LUCAS VIEIRA SOUZA DO NASCIMENTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.948.260-XX</p></td><td><p>LUCAS ZANETTI MILANI</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>XXX.570.020-XX</p></td><td><p>LUCIANA DE OLIVEIRA JUCHEN</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.558.366-XX</p></td><td><p>LUDMILA GODINHO RIBEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.937.624-XX</p></td><td><p>LUÍSA VIEIRA SOUTO MAIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.120.882-XX</p></td><td><p>LUITA DE OLIVEIRA PANTOJA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.762.787-XX</p></td><td><p>LUIZ AUGUSTO DE AZEVEDO PINHEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.427.928-XX</p></td><td><p>LUIZ GUSTAVO CUNHA CLAUDINO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.021.374-XX</p></td><td><p>LUIZ PAULO GOMES DOS SANTOS ROSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.367.657-XX</p></td><td><p>LUIZA GARCIA DE MORAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.766.147-XX</p></td><td><p>LUNIZIA MATTOS MARIANO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.625.246-XX</p></td><td><p>MAÍRA LOPES XAVIER</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.693.276-XX | KELLY KAROLINE EUGENIO | DEFERIDO |
+| --- | --- | --- |
+| XXX.737.981-XX | KLELVIN CARLOS DE CAMPOS ALMEIDA | DEFERIDO |
+| XXX.680.643-XX | KRYSHNA HAYZZA LEITE SANTOS | DEFERIDO |
+| XXX.598.407-XX | LAILA ALMEIDA NEGREIROS | DEFERIDO |
+| XXX.517.381-XX | LAÍS BEZERRA DO NASCIMENTO MATOS | DEFERIDO |
+| XXX.909.955-XX | LAIS DUTRA DE FREITAS | DEFERIDO |
+| XXX.612.436-XX | LAÍS NEIVA E OLIVEIRA | DEFERIDO |
+| XXX.357.234-XX | LAÍSA IANE XAVIER SALES | DEFERIDO |
+| XXX.616.282-XX | LAISA VAZ DOS SANTOS | DEFERIDO |
+| XXX.023.572-XX | LANNA SILVA LACERDA | DEFERIDO |
+| XXX.974.144-XX | LARA MARIA TAUMATURGO DIAS CORREIA | DEFERIDO |
+| XXX.486.983-XX | LARA SOARES DUARTE | DEFERIDO |
+| XXX.074.946-XX | LARESSA SILVA CARDOSO | DEFERIDO |
+| XXX.332.199-XX | LARISSA BEATRIZ VOLSKI | DEFERIDO |
+| XXX.680.787-XX | LARISSA DE CASTRO FERREIRA | DEFERIDO |
+| XXX.350.697-XX | LARISSA ESTEVAM DE FREITAS PICOLO | DEFERIDO |
+| XXX.213.731-XX | LARISSA GOMES DA SILVEIRA | DEFERIDO |
+| XXX.873.891-XX | LARISSA NUNES DE ALMEIDA | DEFERIDO |
+| XXX.413.908-XX | LARISSA OLIVEIRA ALMEIDA | DEFERIDO |
+| XXX.687.317-XX | LARISSA RODRIGUES JATOBÁ | DEFERIDO |
+| XXX.230.322-XX | LARISSA RUSSO RAMOS | DEFERIDO |
+| XXX.663.041-XX | LARISSA SANTOS BIZINOTTO | DEFERIDO |
+| XXX.452.414-XX | LAURA BARBOSA DE OLIVEIRA MEDEIROS | DEFERIDO |
+| XXX.101.051-XX | LAURA BEATRIZ MENDONÇA DE AMORIM | DEFERIDO |
+| XXX.455.598-XX | LAURA DAMADA GARCIA | DEFERIDO |
+| XXX.599.218-XX | LAURA GUARALDO MARTINIANO | DEFERIDO |
+| XXX.691.110-XX | LAURA MOMBACH MOTA | DEFERIDO |
+| XXX.463.339-XX | LAURA SILVEIRA REYES | DEFERIDO |
+| XXX.558.637-XX | LAURA VICARI DO VALLE | DEFERIDO |
+| XXX.024.897-XX | LAYLA ROCHA CABIDO ZUCATELLI NOSSA | DEFERIDO |
+| XXX.551.591-XX | LÁZARA ALYNE OLIVEIRA CABRAL | DEFERIDO |
+| XXX.225.876-XX | LEANDRO GUIMARAES MOREIRA | DEFERIDO |
+| XXX.220.751-XX | LEIFA NAIANE SANTOS | DEFERIDO |
+| XXX.756.013-XX | LEILAH DE ALENCAR MEDEIROS NETA | DEFERIDO |
+| XXX.507.751-XX | LENILDO FILHO DIAS DE MORAIS | DEFERIDO |
+| XXX.770.997-XX | LEONARDO LEMOS GOTTGTROY | DEFERIDO |
+| XXX.304.477-XX | LEOPOLDO MORAIS NETO | DEFERIDO |
+| XXX.355.136-XX | LETÍCIA ASSIS CÂNDIDO | DEFERIDO |
+| XXX.138.617-XX | LETICIA MARILIA | DEFERIDO |
+| XXX.245.502-XX | LETICIA REPISO BURGARELLI | DEFERIDO |
+| XXX.085.397-XX | LIA MELERO DOS ANJOS | DEFERIDO |
+| XXX.010.636-XX | LIGIANE FIGUEIREDO FALCI | DEFERIDO |
+| XXX.610.058-XX | LILIAN CAROL GONDIM RIZZIOLLI | DEFERIDO |
+| XXX.948.103-XX | LILIANE SABOIA GURGEL | DEFERIDO |
+| XXX.509.688-XX | LINA YAMAGUCHI | DEFERIDO |
+| XXX.017.281-XX | LISLENE RAMOS RODRIGUES DA SILVA | DEFERIDO |
+| XXX.570.067-XX | LÍVIA FREITAS RODRIGUES | DEFERIDO |
+| XXX.583.316-XX | LÍVIA JANAÍNA MARTINS DE SOUZA | DEFERIDO |
+| XXX.937.982-XX | LIVIA MATOS PESSOA | DEFERIDO |
+| XXX.775.374-XX | LIVIA MENDES DANTAS | DEFERIDO |
+| XXX.331.297-XX | LOÏSE MARIANNE CANTARINI FABER | DEFERIDO |
+| XXX.604.522-XX | LORENA LACERDA FERREIRA | DEFERIDO |
+| XXX.770.466-XX | LORENA VIANA SOARES CALDEIRA DE MELO | DEFERIDO |
+| XXX.605.876-XX | LORENNA CAMPOS VENANCIO | DEFERIDO |
+| XXX.535.521-XX | LORRANNE DIAS LIMA | DEFERIDO |
+| XXX.959.858-XX | LOURENA GONÇALVES DANTAS SCHIAVON | DEFERIDO |
+| XXX.334.448-XX | LUAN ESTRELA PIETRO | DEFERIDO |
+| XXX.280.118-XX | LUANA AJALA CHRISTIANO | DEFERIDO |
+| XXX.572.016-XX | LUANA ALMEIDA SILVEIRA | DEFERIDO |
+| XXX.679.392-XX | LUANA DE SOUZA BARBOSA SILVA | DEFERIDO |
+| XXX.478.848-XX | LUANA GUASTINI DELFIM | DEFERIDO |
+| XXX.191.548-XX | LUCAS FREITAS BERGAMASCHI PEREIRA DA SILVA | DEFERIDO |
+| XXX.382.853-XX | LUCAS GONÇALVES DA SILVA | DEFERIDO |
+| XXX.138.716-XX | LUCAS JARDIM PRATES | DEFERIDO |
+| XXX.341.925-XX | LUCAS MOURA ARAUJO | DEFERIDO |
+| XXX.285.397-XX | LUCAS VIEIRA SOUZA DO NASCIMENTO | DEFERIDO |
+| XXX.948.260-XX | LUCAS ZANETTI MILANI | INDEFERIDO |
+| XXX.570.020-XX | LUCIANA DE OLIVEIRA JUCHEN | DEFERIDO |
+| XXX.558.366-XX | LUDMILA GODINHO RIBEIRO | DEFERIDO |
+| XXX.937.624-XX | LUÍSA VIEIRA SOUTO MAIOR | DEFERIDO |
+| XXX.120.882-XX | LUITA DE OLIVEIRA PANTOJA | DEFERIDO |
+| XXX.762.787-XX | LUIZ AUGUSTO DE AZEVEDO PINHEIRO | DEFERIDO |
+| XXX.427.928-XX | LUIZ GUSTAVO CUNHA CLAUDINO | DEFERIDO |
+| XXX.021.374-XX | LUIZ PAULO GOMES DOS SANTOS ROSA | DEFERIDO |
+| XXX.367.657-XX | LUIZA GARCIA DE MORAES | DEFERIDO |
+| XXX.766.147-XX | LUNIZIA MATTOS MARIANO | DEFERIDO |
+| XXX.625.246-XX | MAÍRA LOPES XAVIER | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.189.491-XX</p></td><td><p>MAÍSA RODRIGUES CALDAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.565.121-XX</p></td><td><p>MARCELA SOUZA BOLDT</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.067.654-XX</p></td><td><p>MARCELLA BARROS ALENCAR CORREIA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.927.937-XX</p></td><td><p>MARCELLA SILVA PASOTTE CANGUÇÚ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.762.006-XX</p></td><td><p>MARCELO HENRIQUE CANCHERINI MARQUES BARREIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.108.239-XX</p></td><td><p>MARCELO TOHORU NAKAMURA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.365.451-XX</p></td><td><p>MARCIA GIZELE ORNELAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.163.156-XX</p></td><td><p>MÁRCIO GUILHERME NUNES CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.477.477-XX</p></td><td><p>MÁRCIO MACHADO DE ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.620.564-XX</p></td><td><p>MARCO AURELIO SMITH FILGUEIRAS FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.080.987-XX</p></td><td><p>MARCOS BRUNO SOARES DA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.234.838-XX</p></td><td><p>MARCOS FILIPE RODRIGUES BOSQUIERO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.803.754-XX</p></td><td><p>MARCOS PEREIRA DE OLIVEIRA FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.802.443-XX</p></td><td><p>MARCUS DIMITRI PONTES DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.554.788-XX</p></td><td><p>MARCUS VINICIUS RODRIGUES DE AGRELA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.966.014-XX</p></td><td><p>MARIA ANGÉLICA PEREIRA BARBOSA BRASILEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.187.346-XX</p></td><td><p>MARIA BEATRIZ COSTA CARROZZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.748.642-XX</p></td><td><p>MARIA CRISTINA REIS SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.170.394-XX</p></td><td><p>MARIA EDUARDA SOUZA LEÃO DE ANDRADA OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.701.381-XX</p></td><td><p>MARIA ELISA DUARTE NADAF</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.062.896-XX</p></td><td><p>MARIA FERNANDA SALES DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.122.868-XX</p></td><td><p>MARIA GABRIELA TROCOLI ZANETTI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.417.643-XX</p></td><td><p>MARIA LARA SALVIANO SILVA VITAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.142.739-XX</p></td><td><p>MARIA LUIZA REDONDO RIBEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.564.886-XX</p></td><td><p>MARIA LUIZA TERRA SANTOS ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.490.054-XX</p></td><td><p>MARIA OLÍVIA LIMA DE MENDONÇA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.401.394-XX</p></td><td><p>MARIA TEREZA MIRANDA TOMAZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.208.641-XX</p></td><td><p>MARIANA ALVES RODRIGUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.850.726-XX</p></td><td><p>MARIANA APARECIDA DUMBA SOARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.887.791-XX</p></td><td><p>MARIANA BARBARA OLIVEIRA SILVA LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.708.486-XX</p></td><td><p>MARIANA BRAGA ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.417.736-XX</p></td><td><p>MARIANA DE MELO SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.919.724-XX</p></td><td><p>MARIANA FERRAZ CORNÉLIO GOIANA NOVAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.712.115-XX</p></td><td><p>MARIANA OLIVEIRA LEITE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.891.846-XX</p></td><td><p>MARIANA OLIVEIRA ZACHARIAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.100.352-XX</p></td><td><p>MARIANA SANCHEZ GRABNER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.680.918-XX</p></td><td><p>MARIE ELISE DA CRUZ FICKINGER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.405.480-XX</p></td><td><p>MARINA AYUB</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.168.068-XX</p></td><td><p>MARINA FERRAZ SAPIENCIE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.160.799-XX</p></td><td><p>MARINA FRANCISCON GOMES DA CRUZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.873.805-XX</p></td><td><p>MARINA GUIMARÃES OLIVEIRA MARQUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.380.086-XX</p></td><td><p>MARINA MONTEIRO FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.251.876-XX</p></td><td><p>MARINA PASSOS SEIXAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.262.131-XX</p></td><td><p>MARINA STABILE DO PATROCÍNIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.099.405-XX</p></td><td><p>MÁRIO FERRARI NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.764.818-XX</p></td><td><p>MARTA BORGES BERNARDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.563.033-XX</p></td><td><p>MATEUS DA COSTA E SILVA RIBEIRO SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.065.296-XX</p></td><td><p>MATEUS SILVA DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.640.389-XX</p></td><td><p>MAYSA YOKO MURAI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.341.781-XX</p></td><td><p>MCARTHUR ALEXANDER BARROW</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.942.426-XX</p></td><td><p>MELÂNIA MORAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.159.456-XX</p></td><td><p>MELINA MASINI FREESZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.544.223-XX</p></td><td><p>MELQUIDES RAIMUNDO FEITOSA DE CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.999.808-XX</p></td><td><p>MICHEL SILVIO DUAILIBI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.475.859-XX</p></td><td><p>MICHELLE MEDEIROS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.744.538-XX</p></td><td><p>MILENA APARECIDA PERENTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.830.578-XX</p></td><td><p>MILENA MOASSAB BRUNI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.393.799-XX</p></td><td><p>MIRELLA PESSINE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.151.652-XX</p></td><td><p>MÔNICA DA CUNHA MACHADO RESENDE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.490.637-XX</p></td><td><p>MÔNICA DE SOUZA ANSUATIGUI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.749.298-XX</p></td><td><p>MÔNICA HELTAI LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.959.708-XX</p></td><td><p>MURILLO CARLOS DE MORAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.857.631-XX</p></td><td><p>MURILLO FEITOSA DE MELO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.002.653-XX</p></td><td><p>NAIANNE RIBEIRO SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.995.326-XX</p></td><td><p>NAIARA LOPES BURGOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.855.972-XX</p></td><td><p>NANA LUANDA REIS DE ANDRADE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.232.646-XX</p></td><td><p>NARCELIO SILVA AMARAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.149.994-XX</p></td><td><p>NATÁLIA BARROS BARBOZA DINIZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.914.579-XX</p></td><td><p>NATALIA BATILANA DE CARVALHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.004.786-XX</p></td><td><p>NATÁLIA CORRÊA DE ASSIS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.369.315-XX</p></td><td><p>NATÁLIA PIERDONÁ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.033.601-XX</p></td><td><p>NATÁLIA ROSE DE ALMEIDA LEITE FURTADO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.439.511-XX</p></td><td><p>NATALIA SOUZA GOMES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.903.402-XX</p></td><td><p>NATHALIA DE ALMADA BARATA PEREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.446.344-XX</p></td><td><p>NATHALIA PALITOT FERNANDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.261.834-XX</p></td><td><p>NATHIA MARIA LORENA DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.931.598-XX</p></td><td><p>NAYARA MARQUES</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.189.491-XX | MAÍSA RODRIGUES CALDAS | DEFERIDO |
+| --- | --- | --- |
+| XXX.565.121-XX | MARCELA SOUZA BOLDT | DEFERIDO |
+| XXX.067.654-XX | MARCELLA BARROS ALENCAR CORREIA | DEFERIDO |
+| XXX.927.937-XX | MARCELLA SILVA PASOTTE CANGUÇÚ | DEFERIDO |
+| XXX.762.006-XX | MARCELO HENRIQUE CANCHERINI MARQUES BARREIRO | DEFERIDO |
+| XXX.108.239-XX | MARCELO TOHORU NAKAMURA | DEFERIDO |
+| XXX.365.451-XX | MARCIA GIZELE ORNELAS | DEFERIDO |
+| XXX.163.156-XX | MÁRCIO GUILHERME NUNES CARVALHO | DEFERIDO |
+| XXX.477.477-XX | MÁRCIO MACHADO DE ALMEIDA | DEFERIDO |
+| XXX.620.564-XX | MARCO AURELIO SMITH FILGUEIRAS FILHO | DEFERIDO |
+| XXX.080.987-XX | MARCOS BRUNO SOARES DA COSTA | DEFERIDO |
+| XXX.234.838-XX | MARCOS FILIPE RODRIGUES BOSQUIERO | DEFERIDO |
+| XXX.803.754-XX | MARCOS PEREIRA DE OLIVEIRA FILHO | DEFERIDO |
+| XXX.802.443-XX | MARCUS DIMITRI PONTES DE OLIVEIRA | DEFERIDO |
+| XXX.554.788-XX | MARCUS VINICIUS RODRIGUES DE AGRELA | DEFERIDO |
+| XXX.966.014-XX | MARIA ANGÉLICA PEREIRA BARBOSA BRASILEIRO | DEFERIDO |
+| XXX.187.346-XX | MARIA BEATRIZ COSTA CARROZZA | DEFERIDO |
+| XXX.748.642-XX | MARIA CRISTINA REIS SOUZA | DEFERIDO |
+| XXX.170.394-XX | MARIA EDUARDA SOUZA LEÃO DE ANDRADA OLIVEIRA | DEFERIDO |
+| XXX.701.381-XX | MARIA ELISA DUARTE NADAF | DEFERIDO |
+| XXX.062.896-XX | MARIA FERNANDA SALES DE OLIVEIRA | DEFERIDO |
+| XXX.122.868-XX | MARIA GABRIELA TROCOLI ZANETTI | DEFERIDO |
+| XXX.417.643-XX | MARIA LARA SALVIANO SILVA VITAL | DEFERIDO |
+| XXX.142.739-XX | MARIA LUIZA REDONDO RIBEIRO | DEFERIDO |
+| XXX.564.886-XX | MARIA LUIZA TERRA SANTOS ALVES | DEFERIDO |
+| XXX.490.054-XX | MARIA OLÍVIA LIMA DE MENDONÇA | DEFERIDO |
+| XXX.401.394-XX | MARIA TEREZA MIRANDA TOMAZ | DEFERIDO |
+| XXX.208.641-XX | MARIANA ALVES RODRIGUES | DEFERIDO |
+| XXX.850.726-XX | MARIANA APARECIDA DUMBA SOARES | DEFERIDO |
+| XXX.887.791-XX | MARIANA BARBARA OLIVEIRA SILVA LIMA | DEFERIDO |
+| XXX.708.486-XX | MARIANA BRAGA ALMEIDA | DEFERIDO |
+| XXX.417.736-XX | MARIANA DE MELO SANTOS | DEFERIDO |
+| XXX.919.724-XX | MARIANA FERRAZ CORNÉLIO GOIANA NOVAES | DEFERIDO |
+| XXX.712.115-XX | MARIANA OLIVEIRA LEITE | DEFERIDO |
+| XXX.891.846-XX | MARIANA OLIVEIRA ZACHARIAS | DEFERIDO |
+| XXX.100.352-XX | MARIANA SANCHEZ GRABNER | DEFERIDO |
+| XXX.680.918-XX | MARIE ELISE DA CRUZ FICKINGER | DEFERIDO |
+| XXX.405.480-XX | MARINA AYUB | DEFERIDO |
+| XXX.168.068-XX | MARINA FERRAZ SAPIENCIE | DEFERIDO |
+| XXX.160.799-XX | MARINA FRANCISCON GOMES DA CRUZ | DEFERIDO |
+| XXX.873.805-XX | MARINA GUIMARÃES OLIVEIRA MARQUES | DEFERIDO |
+| XXX.380.086-XX | MARINA MONTEIRO FERREIRA | DEFERIDO |
+| XXX.251.876-XX | MARINA PASSOS SEIXAS | DEFERIDO |
+| XXX.262.131-XX | MARINA STABILE DO PATROCÍNIO | DEFERIDO |
+| XXX.099.405-XX | MÁRIO FERRARI NETO | DEFERIDO |
+| XXX.764.818-XX | MARTA BORGES BERNARDO | DEFERIDO |
+| XXX.563.033-XX | MATEUS DA COSTA E SILVA RIBEIRO SANTOS | DEFERIDO |
+| XXX.065.296-XX | MATEUS SILVA DE OLIVEIRA | DEFERIDO |
+| XXX.640.389-XX | MAYSA YOKO MURAI | DEFERIDO |
+| XXX.341.781-XX | MCARTHUR ALEXANDER BARROW | DEFERIDO |
+| XXX.942.426-XX | MELÂNIA MORAES | DEFERIDO |
+| XXX.159.456-XX | MELINA MASINI FREESZ | DEFERIDO |
+| XXX.544.223-XX | MELQUIDES RAIMUNDO FEITOSA DE CARVALHO | DEFERIDO |
+| XXX.999.808-XX | MICHEL SILVIO DUAILIBI | DEFERIDO |
+| XXX.475.859-XX | MICHELLE MEDEIROS | DEFERIDO |
+| XXX.744.538-XX | MILENA APARECIDA PERENTE | DEFERIDO |
+| XXX.830.578-XX | MILENA MOASSAB BRUNI | DEFERIDO |
+| XXX.393.799-XX | MIRELLA PESSINE | DEFERIDO |
+| XXX.151.652-XX | MÔNICA DA CUNHA MACHADO RESENDE | DEFERIDO |
+| XXX.490.637-XX | MÔNICA DE SOUZA ANSUATIGUI | DEFERIDO |
+| XXX.749.298-XX | MÔNICA HELTAI LIMA | DEFERIDO |
+| XXX.959.708-XX | MURILLO CARLOS DE MORAES | DEFERIDO |
+| XXX.857.631-XX | MURILLO FEITOSA DE MELO | DEFERIDO |
+| XXX.002.653-XX | NAIANNE RIBEIRO SOUSA | DEFERIDO |
+| XXX.995.326-XX | NAIARA LOPES BURGOS | DEFERIDO |
+| XXX.855.972-XX | NANA LUANDA REIS DE ANDRADE | DEFERIDO |
+| XXX.232.646-XX | NARCELIO SILVA AMARAL | DEFERIDO |
+| XXX.149.994-XX | NATÁLIA BARROS BARBOZA DINIZ | DEFERIDO |
+| XXX.914.579-XX | NATALIA BATILANA DE CARVALHO | DEFERIDO |
+| XXX.004.786-XX | NATÁLIA CORRÊA DE ASSIS | DEFERIDO |
+| XXX.369.315-XX | NATÁLIA PIERDONÁ | DEFERIDO |
+| XXX.033.601-XX | NATÁLIA ROSE DE ALMEIDA LEITE FURTADO | DEFERIDO |
+| XXX.439.511-XX | NATALIA SOUZA GOMES | DEFERIDO |
+| XXX.903.402-XX | NATHALIA DE ALMADA BARATA PEREIRA | DEFERIDO |
+| XXX.446.344-XX | NATHALIA PALITOT FERNANDES | DEFERIDO |
+| XXX.261.834-XX | NATHIA MARIA LORENA DA SILVA | DEFERIDO |
+| XXX.931.598-XX | NAYARA MARQUES | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.830.554-XX</p></td><td><p>NEFFTALI VENANCIO COUTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.151.874-XX</p></td><td><p>NILSON NOGUEIRA MENDES NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.688.502-XX</p></td><td><p>NINA COELHO DE MOURA SALDANHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.728.437-XX</p></td><td><p>NUNO GAMA DE ANDRADE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.147.503-XX</p></td><td><p>OLINDINA BARBOSA GADELHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.844.226-XX</p></td><td><p>OLIVER NICOLAS SANTOS CASTILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.628.587-XX</p></td><td><p>OLÍVIA BARRA STRZALKOWSKI CANÁRIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.784.106-XX</p></td><td><p>ORLANDO OTÁVIO ZUBA MIRANDA DE ALMEIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.884.142-XX</p></td><td><p>PALOMA SEITZ MAGALHÃES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.482.196-XX</p></td><td><p>PATRICIA LAFETA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.043.198-XX</p></td><td><p>PATRICK HARRIS DE MESQUITA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.764.549-XX</p></td><td><p>PAULO HENRIQUE MAI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.920.591-XX</p></td><td><p>PAULO MATEUS COSTA BEZERRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.699.066-XX</p></td><td><p>PAULO NAVES AGUIAR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.685.379-XX</p></td><td><p>PAULO ROBERTO DE PAULI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.407.374-XX</p></td><td><p>PAULO SÉRGIO FRANCA DE ATHAYDE JÚNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.369.489-XX</p></td><td><p>PAULO VIKTOR RIBEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.421.421-XX</p></td><td><p>PEDRO AUGUSTO SILVA RUAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.783.611-XX</p></td><td><p>PEDRO HENRIQUE ANTUNES MOREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.960.966-XX</p></td><td><p>PEDRO HENRIQUE GOMES LIMA DO NASCIMENTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.795.011-XX</p></td><td><p>PEDRO HENRIQUE SOARES SOUZA DE SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.787.514-XX</p></td><td><p>PEDRO HUGO ALVES FONTES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.603.914-XX</p></td><td><p>PEDRO PABLO DE GUSMÃO BONILLA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.896.105-XX</p></td><td><p>PEDRO PEREIRA MAGALHAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.244.525-XX</p></td><td><p>PEDRO PINA COELHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.690.215-XX</p></td><td><p>PEDRO ROCHA CORREIA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.984.936-XX</p></td><td><p>PEDRO TOLLEDO MENEZES NEVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.822.363-XX</p></td><td><p>PEDRO VICTOR MENEZES ALVES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.256.031-XX</p></td><td><p>PEDRO VINÍCIUS RODRIGUES DE GODOI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.987.832-XX</p></td><td><p>PÉRICLES RICARDO DE SOUZA RIBEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.646.474-XX</p></td><td><p>PIERRE ANTONNY ALMEIDA GOMES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.395.275-XX</p></td><td><p>POLIANA LEITE DINIZ SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.810.576-XX</p></td><td><p>POLLYANNA CRISTINE DIAS FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.471.157-XX</p></td><td><p>PRISCILA DOS SANTOS MAGESTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.087.636-XX</p></td><td><p>PRISCILA MAGALHÃES CARDOSO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.319.152-XX</p></td><td><p>PRISCILA MARTINS DA SILVA TOURINHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.472.797-XX</p></td><td><p>PRISCILA PIMENTEL BOECHAT LEITE PINHEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.609.944-XX</p></td><td><p>PRISCILA RAMALHO DRUMMOND TOMIC</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.509.407-XX</p></td><td><p>PRISCILA VIEIRA DOS ANJOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.143.686-XX</p></td><td><p>PRISCILLA INOCENCIO RODRIGUES RIBEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.658.504-XX</p></td><td><p>PRISCILLA LEITE COSTA ANDRADE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.713.114-XX</p></td><td><p>PRISCILLA LUCENA DE FIGUEIREDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.370.834-XX</p></td><td><p>PRISCYLLA WANDERLEY LACERDA BARREIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.322.577-XX</p></td><td><p>QUEZIA CRISTINA DA SILVA SIMÕES LESSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.384.087-XX</p></td><td><p>RACHEL KNIBEL CERQUEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.675.616-XX</p></td><td><p>RACIDIO APARECIDO DA ROCHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.088.686-XX</p></td><td><p>RAFAEL ALONCIO COELHO TABELINI PACHECO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.070.260-XX</p></td><td><p>RAFAEL FIRMINO BALLESTER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.106.908-XX</p></td><td><p>RAFAEL PERES LAZARINI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.963.090-XX</p></td><td><p>RAFAEL PUPE GEIGER</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.496.228-XX</p></td><td><p>RAFAEL ROSA SILVEIRA AMARAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.150.512-XX</p></td><td><p>RAFAEL SANTOS RODRIGUES VIEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.218.439-XX</p></td><td><p>RAFAELA BOCK</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.104.627-XX</p></td><td><p>RAFAELA POLILLO MARTINS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.465.941-XX</p></td><td><p>RAFAELLA BRITTO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.699.505-XX</p></td><td><p>RAFAELLA KATARINNE NASCIMENTO CORDEIRO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.717.073-XX</p></td><td><p>RAISA CABRAL KURY</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.500.458-XX</p></td><td><p>RAÍSSA MIWA TAKEDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.826.266-XX</p></td><td><p>RAÍSSA ROBLES DE MOURA ARGUELHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.651.274-XX</p></td><td><p>RAMON FERNANDES DE ABRANTES BARBOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.143.347-XX</p></td><td><p>RAMON FRAGA DE SOUZA LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.981.183-XX</p></td><td><p>RAPHAEL ALVES DE FREITAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.033.263-XX</p></td><td><p>RAPHAEL LACERDA BARBOSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.545.434-XX</p></td><td><p>RAPHAEL MARQUES CABRAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.269.027-XX</p></td><td><p>RAPHAEL RIBEIRO PONTES PROVIETTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.465.454-XX</p></td><td><p>RAPHAEL VINICIUS NASCIMENTO PESSOA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.918.807-XX</p></td><td><p>RAPHAELA BARBOZA FERREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.320.034-XX</p></td><td><p>RAQUEL ARAUJO DE VASCONCELOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.631.873-XX</p></td><td><p>RAQUEL CARVALHO DE SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.356.878-XX</p></td><td><p>RAQUEL COSTA MIRANDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.216.074-XX</p></td><td><p>RAQUEL FERREIRA LAVOR DE LACERDA D'ASSUNÇÃO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.243.123-XX</p></td><td><p>RAQUEL MACHADO MENDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.273.264-XX</p></td><td><p>RAUL QUEIROZ MOTA DE SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.287.663-XX</p></td><td><p>RAVENA DE SOUSA BORGES DA FONSÊCA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.668.804-XX</p></td><td><p>RAYANE ARAÚJO TORRES LEMOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.529.844-XX</p></td><td><p>REBECA CATÃO LUCENA DINIZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.294.841-XX</p></td><td><p>REBECA DE SOUSA CARVALHO</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.830.554-XX | NEFFTALI VENANCIO COUTO | DEFERIDO |
+| --- | --- | --- |
+| XXX.151.874-XX | NILSON NOGUEIRA MENDES NETO | DEFERIDO |
+| XXX.688.502-XX | NINA COELHO DE MOURA SALDANHA | DEFERIDO |
+| XXX.728.437-XX | NUNO GAMA DE ANDRADE | DEFERIDO |
+| XXX.147.503-XX | OLINDINA BARBOSA GADELHA | DEFERIDO |
+| XXX.844.226-XX | OLIVER NICOLAS SANTOS CASTILHO | DEFERIDO |
+| XXX.628.587-XX | OLÍVIA BARRA STRZALKOWSKI CANÁRIO | DEFERIDO |
+| XXX.784.106-XX | ORLANDO OTÁVIO ZUBA MIRANDA DE ALMEIDA | DEFERIDO |
+| XXX.884.142-XX | PALOMA SEITZ MAGALHÃES | DEFERIDO |
+| XXX.482.196-XX | PATRICIA LAFETA COSTA | DEFERIDO |
+| XXX.043.198-XX | PATRICK HARRIS DE MESQUITA | DEFERIDO |
+| XXX.764.549-XX | PAULO HENRIQUE MAI | DEFERIDO |
+| XXX.920.591-XX | PAULO MATEUS COSTA BEZERRA | DEFERIDO |
+| XXX.699.066-XX | PAULO NAVES AGUIAR | DEFERIDO |
+| XXX.685.379-XX | PAULO ROBERTO DE PAULI | DEFERIDO |
+| XXX.407.374-XX | PAULO SÉRGIO FRANCA DE ATHAYDE JÚNIOR | DEFERIDO |
+| XXX.369.489-XX | PAULO VIKTOR RIBEIRO | DEFERIDO |
+| XXX.421.421-XX | PEDRO AUGUSTO SILVA RUAS | DEFERIDO |
+| XXX.783.611-XX | PEDRO HENRIQUE ANTUNES MOREIRA | DEFERIDO |
+| XXX.960.966-XX | PEDRO HENRIQUE GOMES LIMA DO NASCIMENTO | DEFERIDO |
+| XXX.795.011-XX | PEDRO HENRIQUE SOARES SOUZA DE SOUZA | DEFERIDO |
+| XXX.787.514-XX | PEDRO HUGO ALVES FONTES | DEFERIDO |
+| XXX.603.914-XX | PEDRO PABLO DE GUSMÃO BONILLA | DEFERIDO |
+| XXX.896.105-XX | PEDRO PEREIRA MAGALHAES | DEFERIDO |
+| XXX.244.525-XX | PEDRO PINA COELHO | DEFERIDO |
+| XXX.690.215-XX | PEDRO ROCHA CORREIA SILVA | DEFERIDO |
+| XXX.984.936-XX | PEDRO TOLLEDO MENEZES NEVES | DEFERIDO |
+| XXX.822.363-XX | PEDRO VICTOR MENEZES ALVES | DEFERIDO |
+| XXX.256.031-XX | PEDRO VINÍCIUS RODRIGUES DE GODOI | DEFERIDO |
+| XXX.987.832-XX | PÉRICLES RICARDO DE SOUZA RIBEIRO | DEFERIDO |
+| XXX.646.474-XX | PIERRE ANTONNY ALMEIDA GOMES | DEFERIDO |
+| XXX.395.275-XX | POLIANA LEITE DINIZ SANTOS | DEFERIDO |
+| XXX.810.576-XX | POLLYANNA CRISTINE DIAS FERREIRA | DEFERIDO |
+| XXX.471.157-XX | PRISCILA DOS SANTOS MAGESTE | DEFERIDO |
+| XXX.087.636-XX | PRISCILA MAGALHÃES CARDOSO | DEFERIDO |
+| XXX.319.152-XX | PRISCILA MARTINS DA SILVA TOURINHO | DEFERIDO |
+| XXX.472.797-XX | PRISCILA PIMENTEL BOECHAT LEITE PINHEIRO | DEFERIDO |
+| XXX.609.944-XX | PRISCILA RAMALHO DRUMMOND TOMIC | DEFERIDO |
+| XXX.509.407-XX | PRISCILA VIEIRA DOS ANJOS | DEFERIDO |
+| XXX.143.686-XX | PRISCILLA INOCENCIO RODRIGUES RIBEIRO | DEFERIDO |
+| XXX.658.504-XX | PRISCILLA LEITE COSTA ANDRADE | DEFERIDO |
+| XXX.713.114-XX | PRISCILLA LUCENA DE FIGUEIREDO | DEFERIDO |
+| XXX.370.834-XX | PRISCYLLA WANDERLEY LACERDA BARREIRO | DEFERIDO |
+| XXX.322.577-XX | QUEZIA CRISTINA DA SILVA SIMÕES LESSA | DEFERIDO |
+| XXX.384.087-XX | RACHEL KNIBEL CERQUEIRA | DEFERIDO |
+| XXX.675.616-XX | RACIDIO APARECIDO DA ROCHA | DEFERIDO |
+| XXX.088.686-XX | RAFAEL ALONCIO COELHO TABELINI PACHECO | DEFERIDO |
+| XXX.070.260-XX | RAFAEL FIRMINO BALLESTER | DEFERIDO |
+| XXX.106.908-XX | RAFAEL PERES LAZARINI | DEFERIDO |
+| XXX.963.090-XX | RAFAEL PUPE GEIGER | DEFERIDO |
+| XXX.496.228-XX | RAFAEL ROSA SILVEIRA AMARAL | DEFERIDO |
+| XXX.150.512-XX | RAFAEL SANTOS RODRIGUES VIEIRA | DEFERIDO |
+| XXX.218.439-XX | RAFAELA BOCK | DEFERIDO |
+| XXX.104.627-XX | RAFAELA POLILLO MARTINS | DEFERIDO |
+| XXX.465.941-XX | RAFAELLA BRITTO | DEFERIDO |
+| XXX.699.505-XX | RAFAELLA KATARINNE NASCIMENTO CORDEIRO | DEFERIDO |
+| XXX.717.073-XX | RAISA CABRAL KURY | DEFERIDO |
+| XXX.500.458-XX | RAÍSSA MIWA TAKEDA | DEFERIDO |
+| XXX.826.266-XX | RAÍSSA ROBLES DE MOURA ARGUELHO | DEFERIDO |
+| XXX.651.274-XX | RAMON FERNANDES DE ABRANTES BARBOSA | DEFERIDO |
+| XXX.143.347-XX | RAMON FRAGA DE SOUZA LIMA | DEFERIDO |
+| XXX.981.183-XX | RAPHAEL ALVES DE FREITAS | DEFERIDO |
+| XXX.033.263-XX | RAPHAEL LACERDA BARBOSA | DEFERIDO |
+| XXX.545.434-XX | RAPHAEL MARQUES CABRAL | DEFERIDO |
+| XXX.269.027-XX | RAPHAEL RIBEIRO PONTES PROVIETTE | DEFERIDO |
+| XXX.465.454-XX | RAPHAEL VINICIUS NASCIMENTO PESSOA | DEFERIDO |
+| XXX.918.807-XX | RAPHAELA BARBOZA FERREIRA | DEFERIDO |
+| XXX.320.034-XX | RAQUEL ARAUJO DE VASCONCELOS | DEFERIDO |
+| XXX.631.873-XX | RAQUEL CARVALHO DE SOUSA | DEFERIDO |
+| XXX.356.878-XX | RAQUEL COSTA MIRANDA | DEFERIDO |
+| XXX.216.074-XX | RAQUEL FERREIRA LAVOR DE LACERDA D'ASSUNÇÃO | DEFERIDO |
+| XXX.243.123-XX | RAQUEL MACHADO MENDES | DEFERIDO |
+| XXX.273.264-XX | RAUL QUEIROZ MOTA DE SOUSA | DEFERIDO |
+| XXX.287.663-XX | RAVENA DE SOUSA BORGES DA FONSÊCA | DEFERIDO |
+| XXX.668.804-XX | RAYANE ARAÚJO TORRES LEMOS | DEFERIDO |
+| XXX.529.844-XX | REBECA CATÃO LUCENA DINIZ | DEFERIDO |
+| XXX.294.841-XX | REBECA DE SOUSA CARVALHO | DEFERIDO |
 
-<table><tr></tr><tr><td><p>XXX.357.499-XX</p></td><td><p>REINALDO DEI TOS NETO NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.174.141-XX</p></td><td><p>RENAN DE ASSIS PEREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.841.367-XX</p></td><td><p>RENAN VERÍSSIMO DA SILVEIRA MEIRELLES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.960.690-XX</p></td><td><p>RENATA GONÇALVES TEIXEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.029.566-XX</p></td><td><p>RENATA MARTINS MORAIS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.758.943-XX</p></td><td><p>RENATA SAMPAIO DE ALCANTARA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.370.500-XX</p></td><td><p>RENATA SCHMITZ BOOTH</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.535.904-XX</p></td><td><p>RENATO CAVALCANTI BARRETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.626.467-XX</p></td><td><p>RENATO DE OLIVEIRA BARBOSA JUNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.528.647-XX</p></td><td><p>RENATO GIL DE ALMEIDA RANGEL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.972.598-XX</p></td><td><p>RENATO LUIS FERNANDES SILVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.097.162-XX</p></td><td><p>RENILDA ROSA AIRES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.939.008-XX</p></td><td><p>RICARDO FAE DE MOURA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.954.958-XX</p></td><td><p>RICARDO JOSÉ CONSENTINO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.989.178-XX</p></td><td><p>RICARDO JOSÉ KRIGUER JUNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.610.804-XX</p></td><td><p>RICARDO MONTENEGRO NÓBREGA DE PONTES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.682.750-XX</p></td><td><p>RICARDO PRETTO REOLOM</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.559.732-XX</p></td><td><p>RITA DE CÁSSIA FURTADO COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.744.098-XX</p></td><td><p>RITA DE CÁSSIA RAMOS MEDEIROS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.346.929-XX</p></td><td><p>RITA FRANCISCA LOPES DE LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.111.066-XX</p></td><td><p>ROBERTA COELHO DE MARCO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.560.751-XX</p></td><td><p>ROBERTA DE FELICE SIMOES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.231.927-XX</p></td><td><p>ROBERTO FRANCISCO FUNDÃO SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.181.577-XX</p></td><td><p>RODRIGO BARBOSA DOS SANTOS STEIN</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.872.503-XX</p></td><td><p>RODRIGO GARCIA SAMPAIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.624.518-XX</p></td><td><p>RODRIGO OCAMPOS TROITINO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.074.933-XX</p></td><td><p>ROGÉRIO DA SILVA LOGRADO JÚNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.725.193-XX</p></td><td><p>RONYERE GUILHERME FERNANDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.976.967-XX</p></td><td><p>ROZILEIA SILVA LEONARDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.561.696-XX</p></td><td><p>SABRINA MARIA CHAVES FERNANDES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.622.984-XX</p></td><td><p>SAMARA MELO SOUZA DE QUEIROZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.945.497-XX</p></td><td><p>SAMILA SILVA GUIMARAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.790.266-XX</p></td><td><p>SAMUEL FAGUNDES SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.219.836-XX</p></td><td><p>SAMYRA ALFENAS SILVA FURTADO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.738.116-XX</p></td><td><p>SARA APARECIDA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.988.069-XX</p></td><td><p>SARA STEPHANY BOBÉKI PEREIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.771.206-XX</p></td><td><p>SARAH MATTOS PAOLINELLI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.054.647-XX</p></td><td><p>SERGIO HENRIQUE ALLEMAND MOTTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.798.862-XX</p></td><td><p>SERLEN MARIA ROCHA MONTEIRO KISHI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.570.268-XX</p></td><td><p>SILVANA BENJAMIN DEODATO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.945.941-XX</p></td><td><p>SILVIA CAROLINA PEREIRA DE SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.005.951-XX</p></td><td><p>SÍLVIO ANTÔNIO GOMES DOS SANTOS FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.897.481-XX</p></td><td><p>SIMONE CARNEIRO DALLABRIDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.528.379-XX</p></td><td><p>SIMONE CAVALLI PIANA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.071.258-XX</p></td><td><p>STELA ARTIOLI DE MORAES SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.875.811-XX</p></td><td><p>SUELLEN DA SILVA BERALDO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.287.122-XX</p></td><td><p>SUELLEN DO AMARAL ALCÂNTARA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.957.747-XX</p></td><td><p>SUZANA DE ARAUJO CARDOSO GIFFONI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.718.444-XX</p></td><td><p>SUZANA PACHECO LIBERAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.029.994-XX</p></td><td><p>TÁCIA ADRIANA FLORENTINO DE LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.404.971-XX</p></td><td><p>TAHYNE KOZIEL MASSON</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.845.377-XX</p></td><td><p>TAINÁ CHRISTINA DE OLIVEIRA LEANDRO CORRAL</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.641.677-XX</p></td><td><p>TAÍS GUIMARÃES TIBURCIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.330.965-XX</p></td><td><p>TAIS SANTANA DE PINHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.346.279-XX</p></td><td><p>TALITHA FORMAGIO TELLES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.839.730-XX</p></td><td><p>TAMARA BRUN VIDALETTI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.128.812-XX</p></td><td><p>TAMIRES RAMALHO OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.833.094-XX</p></td><td><p>TATIANA PATRICIA TEIXEIRA BEZERRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.576.842-XX</p></td><td><p>TATIANA SOUSA CAVALCANTE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.098.797-XX</p></td><td><p>THAINA BUSQUE DOS SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.619.997-XX</p></td><td><p>THAIS BARROSO VARGAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.210.967-XX</p></td><td><p>THAÍS DE ALBUQUERQUE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.204.348-XX</p></td><td><p>THAIS MARIA OLIVEIRA DIAS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.957.127-XX</p></td><td><p>THAIS MARTINS CARDOSO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.235.602-XX</p></td><td><p>THAIS MARTINS NOVAES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.456.749-XX</p></td><td><p>THAIS PASSARINHO SMITH DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.620.188-XX</p></td><td><p>THAIS RANZANI TISEO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.048.291-XX</p></td><td><p>THAIS RODRIGUES BEZERRA NUNES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.361.953-XX</p></td><td><p>THALES BEZERRA DE ALCÂNTARA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.562.876-XX</p></td><td><p>THALITA TORRES SALES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.818.136-XX</p></td><td><p>THAMARA JOYCE ALVES ROCHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.195.826-XX</p></td><td><p>THAMIRES MENDONCA SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.988.130-XX</p></td><td><p>THATIANE SANTOS DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.262.592-XX</p></td><td><p>THATIANE TANAKA OTA</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>XXX.052.601-XX</p></td><td><p>THATYANE DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.191.073-XX</p></td><td><p>THAYANNE KAROLINE COIMBRA SOARES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.121.036-XX</p></td><td><p>THAYLON FARIA NÓBREGA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.700.777-XX</p></td><td><p>THAYS SCAPIN COCA DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.394.721-XX</p></td><td><p>THAYSA SILVA FONSECA</p></td><td><p>INDEFERIDO</p></td></tr><tr><td><p>XXX.381.352-XX</p></td><td><p>THIAGO CRISTIANO SILVA DE JESUS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.608.826-XX</p></td><td><p>THIAGO DOS SANTOS ROCHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.288.402-XX</p></td><td><p>THIAGO NEVES SANTA ROSA DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.443.455-XX</p></td><td><p>THIARA CRISTINA DE SOUZA SANTOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.944.514-XX</p></td><td><p>TIAGO JOSÉ SILVA SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.315.058-XX</p></td><td><p>TIAGO KIETZMANN PENALVES ROCHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.099.729-XX</p></td><td><p>TICIANA FERREIRA BAEZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.342.001-XX</p></td><td><p>TUANNE LETÍCIA BAZZI CARDOSO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.293.354-XX</p></td><td><p>TULIO MARANHÃO NETO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.577.651-XX</p></td><td><p>TULLYO MYCHEL FERNANDES RAMOS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.115.388-XX</p></td><td><p>UGO CARAMORI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.766.605-XX</p></td><td><p>VALERI VANESCA RODRIGUES DE ASSIS</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.460.341-XX</p></td><td><p>VALERIA ALEJANDRA LARA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.119.562-XX</p></td><td><p>VALÉRIA MOREIRA RACK</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.302.379-XX</p></td><td><p>VANESSA CAROLINE BATISTÃO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.383.124-XX</p></td><td><p>VANESSA DE OLIVEIRA HOLANDA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.937.364-XX</p></td><td><p>VANESSA GOMES DA SILVA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.527.984-XX</p></td><td><p>VANESSA GONÇALVES DIAS BASTNEN</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.800.154-XX</p></td><td><p>VANESSA VÍVIAN DE LIMA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.096.698-XX</p></td><td><p>VICTOR GRISANTI FILOGONIO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.819.196-XX</p></td><td><p>VICTOR KELLES TUPY DA FONSECA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.586.838-XX</p></td><td><p>VICTOR THOMÉ PERALES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.961.949-XX</p></td><td><p>VINICIUS ESTEVAM DA COSTA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.851.421-XX</p></td><td><p>VINICIUS MATOS MARQUES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.068.180-XX</p></td><td><p>VINICIUS VICARI</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.006.891-XX</p></td><td><p>VITOR SEABRA PIRES</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.466.336-XX</p></td><td><p>VÍTOR VINÍCIUS OLIVEIRA REZENDE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.672.891-XX</p></td><td><p>VIVIAN DIAS RODRIGUES SCHMALTZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.837.614-XX</p></td><td><p>VIVIAN RAYSSA MACHADO RAIMUNDO DE LIMA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.925.606-XX</p></td><td><p>VIVIANE SILVA RAMPINELLI DE SOUZA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.274.897-XX</p></td><td><p>VLÁDIA BEZERRA OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.171.770-XX</p></td><td><p>WALESCA CHRIST PETTERLE</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.417.633-XX</p></td><td><p>WATRUSY LIMA DE OLIVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.273.898-XX</p></td><td><p>WELLINGTON PEDRO DE SOUSA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.214.707-XX</p></td><td><p>WELZA DE ABREU BRITO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.699.555-XX</p></td><td><p>WILLIAM DOS SANTOS FERRAZ FILHO</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.393.177-XX</p></td><td><p>WILLIAM JABER JÚNIOR</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.193.994-XX</p></td><td><p>WRYELL GOMES MUNIZ</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.999.438-XX</p></td><td><p>YANNICK DA SILVA KORNPROBST</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.380.488-XX</p></td><td><p>YHASLEN CAVALIERI ROCHA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.525.268-XX</p></td><td><p>YNGREDH ENDYOL COSTA DA SILVEIRA</p></td><td><p>DEFERIDO</p></td></tr><tr><td><p>XXX.045.933-XX</p></td><td><p>YURI NEYSON FERREIRA BRITO</p></td><td><p>DEFERIDO</p></td></tr></table>
+| XXX.357.499-XX | REINALDO DEI TOS NETO NETO | DEFERIDO |
+| --- | --- | --- |
+| XXX.174.141-XX | RENAN DE ASSIS PEREIRA | DEFERIDO |
+| XXX.841.367-XX | RENAN VERÍSSIMO DA SILVEIRA MEIRELLES | DEFERIDO |
+| XXX.960.690-XX | RENATA GONÇALVES TEIXEIRA | DEFERIDO |
+| XXX.029.566-XX | RENATA MARTINS MORAIS | DEFERIDO |
+| XXX.758.943-XX | RENATA SAMPAIO DE ALCANTARA | DEFERIDO |
+| XXX.370.500-XX | RENATA SCHMITZ BOOTH | DEFERIDO |
+| XXX.535.904-XX | RENATO CAVALCANTI BARRETO | DEFERIDO |
+| XXX.626.467-XX | RENATO DE OLIVEIRA BARBOSA JUNIOR | DEFERIDO |
+| XXX.528.647-XX | RENATO GIL DE ALMEIDA RANGEL | DEFERIDO |
+| XXX.972.598-XX | RENATO LUIS FERNANDES SILVEIRA | DEFERIDO |
+| XXX.097.162-XX | RENILDA ROSA AIRES | DEFERIDO |
+| XXX.939.008-XX | RICARDO FAE DE MOURA | DEFERIDO |
+| XXX.954.958-XX | RICARDO JOSÉ CONSENTINO | DEFERIDO |
+| XXX.989.178-XX | RICARDO JOSÉ KRIGUER JUNIOR | DEFERIDO |
+| XXX.610.804-XX | RICARDO MONTENEGRO NÓBREGA DE PONTES | DEFERIDO |
+| XXX.682.750-XX | RICARDO PRETTO REOLOM | DEFERIDO |
+| XXX.559.732-XX | RITA DE CÁSSIA FURTADO COSTA | DEFERIDO |
+| XXX.744.098-XX | RITA DE CÁSSIA RAMOS MEDEIROS | DEFERIDO |
+| XXX.346.929-XX | RITA FRANCISCA LOPES DE LIMA | DEFERIDO |
+| XXX.111.066-XX | ROBERTA COELHO DE MARCO | DEFERIDO |
+| XXX.560.751-XX | ROBERTA DE FELICE SIMOES | DEFERIDO |
+| XXX.231.927-XX | ROBERTO FRANCISCO FUNDÃO SANTOS | DEFERIDO |
+| XXX.181.577-XX | RODRIGO BARBOSA DOS SANTOS STEIN | DEFERIDO |
+| XXX.872.503-XX | RODRIGO GARCIA SAMPAIO | DEFERIDO |
+| XXX.624.518-XX | RODRIGO OCAMPOS TROITINO | DEFERIDO |
+| XXX.074.933-XX | ROGÉRIO DA SILVA LOGRADO JÚNIOR | DEFERIDO |
+| XXX.725.193-XX | RONYERE GUILHERME FERNANDES | DEFERIDO |
+| XXX.976.967-XX | ROZILEIA SILVA LEONARDO | DEFERIDO |
+| XXX.561.696-XX | SABRINA MARIA CHAVES FERNANDES | DEFERIDO |
+| XXX.622.984-XX | SAMARA MELO SOUZA DE QUEIROZ | DEFERIDO |
+| XXX.945.497-XX | SAMILA SILVA GUIMARAES | DEFERIDO |
+| XXX.790.266-XX | SAMUEL FAGUNDES SILVA | DEFERIDO |
+| XXX.219.836-XX | SAMYRA ALFENAS SILVA FURTADO | DEFERIDO |
+| XXX.738.116-XX | SARA APARECIDA SILVA | DEFERIDO |
+| XXX.988.069-XX | SARA STEPHANY BOBÉKI PEREIRA | DEFERIDO |
+| XXX.771.206-XX | SARAH MATTOS PAOLINELLI | DEFERIDO |
+| XXX.054.647-XX | SERGIO HENRIQUE ALLEMAND MOTTA | DEFERIDO |
+| XXX.798.862-XX | SERLEN MARIA ROCHA MONTEIRO KISHI | DEFERIDO |
+| XXX.570.268-XX | SILVANA BENJAMIN DEODATO | DEFERIDO |
+| XXX.945.941-XX | SILVIA CAROLINA PEREIRA DE SOUZA | DEFERIDO |
+| XXX.005.951-XX | SÍLVIO ANTÔNIO GOMES DOS SANTOS FILHO | DEFERIDO |
+| XXX.897.481-XX | SIMONE CARNEIRO DALLABRIDA | DEFERIDO |
+| XXX.528.379-XX | SIMONE CAVALLI PIANA | DEFERIDO |
+| XXX.071.258-XX | STELA ARTIOLI DE MORAES SOUZA | DEFERIDO |
+| XXX.875.811-XX | SUELLEN DA SILVA BERALDO | DEFERIDO |
+| XXX.287.122-XX | SUELLEN DO AMARAL ALCÂNTARA | DEFERIDO |
+| XXX.957.747-XX | SUZANA DE ARAUJO CARDOSO GIFFONI | DEFERIDO |
+| XXX.718.444-XX | SUZANA PACHECO LIBERAL | DEFERIDO |
+| XXX.029.994-XX | TÁCIA ADRIANA FLORENTINO DE LIMA | DEFERIDO |
+| XXX.404.971-XX | TAHYNE KOZIEL MASSON | DEFERIDO |
+| XXX.845.377-XX | TAINÁ CHRISTINA DE OLIVEIRA LEANDRO CORRAL | DEFERIDO |
+| XXX.641.677-XX | TAÍS GUIMARÃES TIBURCIO | DEFERIDO |
+| XXX.330.965-XX | TAIS SANTANA DE PINHO | DEFERIDO |
+| XXX.346.279-XX | TALITHA FORMAGIO TELLES | DEFERIDO |
+| XXX.839.730-XX | TAMARA BRUN VIDALETTI | DEFERIDO |
+| XXX.128.812-XX | TAMIRES RAMALHO OLIVEIRA | DEFERIDO |
+| XXX.833.094-XX | TATIANA PATRICIA TEIXEIRA BEZERRA | DEFERIDO |
+| XXX.576.842-XX | TATIANA SOUSA CAVALCANTE | DEFERIDO |
+| XXX.098.797-XX | THAINA BUSQUE DOS SANTOS | DEFERIDO |
+| XXX.619.997-XX | THAIS BARROSO VARGAS | DEFERIDO |
+| XXX.210.967-XX | THAÍS DE ALBUQUERQUE | DEFERIDO |
+| XXX.204.348-XX | THAIS MARIA OLIVEIRA DIAS | DEFERIDO |
+| XXX.957.127-XX | THAIS MARTINS CARDOSO | DEFERIDO |
+| XXX.235.602-XX | THAIS MARTINS NOVAES | DEFERIDO |
+| XXX.456.749-XX | THAIS PASSARINHO SMITH DA SILVA | DEFERIDO |
+| XXX.620.188-XX | THAIS RANZANI TISEO | DEFERIDO |
+| XXX.048.291-XX | THAIS RODRIGUES BEZERRA NUNES | DEFERIDO |
+| XXX.361.953-XX | THALES BEZERRA DE ALCÂNTARA | DEFERIDO |
+| XXX.562.876-XX | THALITA TORRES SALES | DEFERIDO |
+| XXX.818.136-XX | THAMARA JOYCE ALVES ROCHA | DEFERIDO |
+| XXX.195.826-XX | THAMIRES MENDONCA SANTOS | DEFERIDO |
+| XXX.988.130-XX | THATIANE SANTOS DA SILVA | DEFERIDO |
+| XXX.262.592-XX | THATIANE TANAKA OTA | INDEFERIDO |
+| XXX.052.601-XX | THATYANE DA SILVA | DEFERIDO |
+| XXX.191.073-XX | THAYANNE KAROLINE COIMBRA SOARES | DEFERIDO |
+| XXX.121.036-XX | THAYLON FARIA NÓBREGA | DEFERIDO |
+| XXX.700.777-XX | THAYS SCAPIN COCA DA SILVA | DEFERIDO |
+| XXX.394.721-XX | THAYSA SILVA FONSECA | INDEFERIDO |
+| XXX.381.352-XX | THIAGO CRISTIANO SILVA DE JESUS | DEFERIDO |
+| XXX.608.826-XX | THIAGO DOS SANTOS ROCHA | DEFERIDO |
+| XXX.288.402-XX | THIAGO NEVES SANTA ROSA DA SILVA | DEFERIDO |
+| XXX.443.455-XX | THIARA CRISTINA DE SOUZA SANTOS | DEFERIDO |
+| XXX.944.514-XX | TIAGO JOSÉ SILVA SOUSA | DEFERIDO |
+| XXX.315.058-XX | TIAGO KIETZMANN PENALVES ROCHA | DEFERIDO |
+| XXX.099.729-XX | TICIANA FERREIRA BAEZ | DEFERIDO |
+| XXX.342.001-XX | TUANNE LETÍCIA BAZZI CARDOSO | DEFERIDO |
+| XXX.293.354-XX | TULIO MARANHÃO NETO | DEFERIDO |
+| XXX.577.651-XX | TULLYO MYCHEL FERNANDES RAMOS | DEFERIDO |
+| XXX.115.388-XX | UGO CARAMORI | DEFERIDO |
+| XXX.766.605-XX | VALERI VANESCA RODRIGUES DE ASSIS | DEFERIDO |
+| XXX.460.341-XX | VALERIA ALEJANDRA LARA | DEFERIDO |
+| XXX.119.562-XX | VALÉRIA MOREIRA RACK | DEFERIDO |
+| XXX.302.379-XX | VANESSA CAROLINE BATISTÃO | DEFERIDO |
+| XXX.383.124-XX | VANESSA DE OLIVEIRA HOLANDA | DEFERIDO |
+| XXX.937.364-XX | VANESSA GOMES DA SILVA | DEFERIDO |
+| XXX.527.984-XX | VANESSA GONÇALVES DIAS BASTNEN | DEFERIDO |
+| XXX.800.154-XX | VANESSA VÍVIAN DE LIMA COSTA | DEFERIDO |
+| XXX.096.698-XX | VICTOR GRISANTI FILOGONIO | DEFERIDO |
+| XXX.819.196-XX | VICTOR KELLES TUPY DA FONSECA | DEFERIDO |
+| XXX.586.838-XX | VICTOR THOMÉ PERALES | DEFERIDO |
+| XXX.961.949-XX | VINICIUS ESTEVAM DA COSTA | DEFERIDO |
+| XXX.851.421-XX | VINICIUS MATOS MARQUES | DEFERIDO |
+| XXX.068.180-XX | VINICIUS VICARI | DEFERIDO |
+| XXX.006.891-XX | VITOR SEABRA PIRES | DEFERIDO |
+| XXX.466.336-XX | VÍTOR VINÍCIUS OLIVEIRA REZENDE | DEFERIDO |
+| XXX.672.891-XX | VIVIAN DIAS RODRIGUES SCHMALTZ | DEFERIDO |
+| XXX.837.614-XX | VIVIAN RAYSSA MACHADO RAIMUNDO DE LIMA | DEFERIDO |
+| XXX.925.606-XX | VIVIANE SILVA RAMPINELLI DE SOUZA | DEFERIDO |
+| XXX.274.897-XX | VLÁDIA BEZERRA OLIVEIRA | DEFERIDO |
+| XXX.171.770-XX | WALESCA CHRIST PETTERLE | DEFERIDO |
+| XXX.417.633-XX | WATRUSY LIMA DE OLIVEIRA | DEFERIDO |
+| XXX.273.898-XX | WELLINGTON PEDRO DE SOUSA | DEFERIDO |
+| XXX.214.707-XX | WELZA DE ABREU BRITO | DEFERIDO |
+| XXX.699.555-XX | WILLIAM DOS SANTOS FERRAZ FILHO | DEFERIDO |
+| XXX.393.177-XX | WILLIAM JABER JÚNIOR | DEFERIDO |
+| XXX.193.994-XX | WRYELL GOMES MUNIZ | DEFERIDO |
+| XXX.999.438-XX | YANNICK DA SILVA KORNPROBST | DEFERIDO |
+| XXX.380.488-XX | YHASLEN CAVALIERI ROCHA | DEFERIDO |
+| XXX.525.268-XX | YNGREDH ENDYOL COSTA DA SILVEIRA | DEFERIDO |
+| XXX.045.933-XX | YURI NEYSON FERREIRA BRITO | DEFERIDO |

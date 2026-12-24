@@ -43,4 +43,12 @@ Secretária Especial do Programa de Parcerias de Investimentos do Ministério da
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Rodada</p></td>      <td rowspan="1" colspan="1"><p>Edital</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3ª</p></td>      <td rowspan="1" colspan="1"><p>Março/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4ª</p></td>      <td rowspan="1" colspan="1"><p>Maio/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5ª</p></td>      <td rowspan="1" colspan="1"><p>Julho/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6ª</p></td>      <td rowspan="1" colspan="1"><p>Setembro/2021</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>7ª</p></td>      <td rowspan="1" colspan="1"><p>Janeiro/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8ª</p></td>      <td rowspan="1" colspan="1"><p>Março/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>9ª</p></td>      <td rowspan="1" colspan="1"><p>Maio/2022</p></td>     </tr>    </tbody>   </table>
+| Rodada | Edital |
+| --- | --- |
+| 3ª | Março/2021 |
+| 4ª | Maio/2021 |
+| 5ª | Julho/2021 |
+| 6ª | Setembro/2021 |
+| 7ª | Janeiro/2022 |
+| 8ª | Março/2022 |
+| 9ª | Maio/2022 |

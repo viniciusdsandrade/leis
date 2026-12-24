@@ -41,7 +41,26 @@ V - atender aos requisitos relativos às unidades habitacionais citados no art. 
 
 Relação de beneficiários
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="9"><p>Relação de Beneficiários</p></td>     </tr>     <tr>      <td rowspan="1" colspan="7"><p>Unidades Habitacionais</p></td>      <td rowspan="1" colspan="2"><p>Situação do Imóvel</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NIS</p></td>      <td rowspan="1" colspan="1"><p>Endereço</p></td>      <td rowspan="1" colspan="1"><p>Bairro</p></td>      <td rowspan="1" colspan="2"><p>Coordenadas Geográficas*</p></td>      <td rowspan="1" colspan="1"><p>Situação da Habitação**</p></td>      <td rowspan="1" colspan="1"><p>Conclusão do Laudo Técnico Complementar***</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Latitude</p></td>      <td rowspan="1" colspan="1"><p>Longitude</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>Secretaria Municipal de Assistência Social Responsável legal do ente federativo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>(nº do CPF) (nº do CPF)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>Responsável Técnico pela Avaliação da situação da habitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>(nº do CPF)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>* Coordenadas Geográficas: em Graus Decimais e DATUM WGS 84;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>** Situação da Habitação: 1 - Destruída; 2 - Interditada definitivamente; ou 3 - Adjacente às destruídas ou adjacentes às interditadas definitivamente;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="9"><p>*** Conclusão do Laudo Técnico Complementar (se for o caso): 1 - Condenada; ou 2 - Não Condenada.</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="9">Relação de Beneficiários</td></tr>
+<tr><td colspan="7">Unidades Habitacionais</td><td colspan="2">Situação do Imóvel</td></tr>
+<tr><td>Nome</td><td>CPF</td><td>NIS</td><td>Endereço</td><td>Bairro</td><td colspan="2">Coordenadas Geográficas*</td><td>Situação da Habitação**</td><td>Conclusão do Laudo Técnico Complementar***</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td>Latitude</td><td>Longitude</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td colspan="9"></td></tr>
+<tr><td colspan="9">Secretaria Municipal de Assistência Social Responsável legal do ente federativo</td></tr>
+<tr><td colspan="9">(nº do CPF) (nº do CPF)</td></tr>
+<tr><td colspan="9"></td></tr>
+<tr><td colspan="9">Responsável Técnico pela Avaliação da situação da habitação</td></tr>
+<tr><td colspan="9">(nº do CPF)</td></tr>
+<tr><td colspan="9"></td></tr>
+<tr><td colspan="9">* Coordenadas Geográficas: em Graus Decimais e DATUM WGS 84;</td></tr>
+<tr><td colspan="9">** Situação da Habitação: 1 - Destruída; 2 - Interditada definitivamente; ou 3 - Adjacente às destruídas ou adjacentes às interditadas definitivamente;</td></tr>
+<tr><td colspan="9">*** Conclusão do Laudo Técnico Complementar (se for o caso): 1 - Condenada; ou 2 - Não Condenada.</td></tr>
+</table>
 
 .........................." (NR)
 

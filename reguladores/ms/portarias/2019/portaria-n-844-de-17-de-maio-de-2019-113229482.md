@@ -37,11 +37,21 @@ Considerando a avaliação técnica realizada pela Coordenação-Geral de Saúde
 
 **Art. 1º** Ficam desabilitados, como Centros de Reabilitação Auditiva na Média Complexidade, os estabelecimentos de Saúde a seguir descritos:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>MG</p></td><td><p>Formiga</p></td><td><p>OTOCENTER DE FORMIGA</p></td><td><p>2194287</p></td><td><p>Estadual</p></td><td><p>Centro de Reabilitação Auditiva na Média Complexidade - código 22.04</p></td></tr><tr><td><p>MG</p></td><td><p>Teófilo Otoni</p></td><td><p>AUDIOTONI</p></td><td><p>3280349</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Média Complexidade - código 22.04</p></td></tr><tr><td><p>MG</p></td><td><p>Uberaba</p></td><td><p>CLINICAS INTEGRADAS HOSPITAL UNIVERSITARIO MARIO PALMERIO</p></td><td><p>2195585</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Média Complexidade - código 22.04</p></td></tr><tr><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>CENTRO CLINICO DE FONOAUDIOLOGIA DA PUC MINAS</p></td><td><p>6518745</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Média Complexidade - código 22.04</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| MG | Formiga | OTOCENTER DE FORMIGA | 2194287 | Estadual | Centro de Reabilitação Auditiva na Média Complexidade - código 22.04 |
+| MG | Teófilo Otoni | AUDIOTONI | 3280349 | Municipal | Centro de Reabilitação Auditiva na Média Complexidade - código 22.04 |
+| MG | Uberaba | CLINICAS INTEGRADAS HOSPITAL UNIVERSITARIO MARIO PALMERIO | 2195585 | Municipal | Centro de Reabilitação Auditiva na Média Complexidade - código 22.04 |
+| MG | Belo Horizonte | CENTRO CLINICO DE FONOAUDIOLOGIA DA PUC MINAS | 6518745 | Municipal | Centro de Reabilitação Auditiva na Média Complexidade - código 22.04 |
 
 **Art. 2º** Ficam habilitados, como Centros de Reabilitação Auditiva na Alta Complexidade, os estabelecimentos de Saúde a seguir descritos:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>MODALIDADE</p></td></tr><tr><td><p>MG</p></td><td><p>Formiga</p></td><td><p>OTOCENTER DE FORMIGA</p></td><td><p>2194287</p></td><td><p>Estadual</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr><tr><td><p>MG</p></td><td><p>Teófilo Otoni</p></td><td><p>AUDIOTONI</p></td><td><p>3280349</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr><tr><td><p>MG</p></td><td><p>Uberaba</p></td><td><p>CLINICAS INTEGRADAS HOSPITAL UNIVERSITARIO MARIO PALMERIO</p></td><td><p>2195585</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr><tr><td><p>MG</p></td><td><p>Belo Horizonte</p></td><td><p>CENTRO CLINICO DE FONOAUDIOLOGIA DA PUC MINAS</p></td><td><p>6518745</p></td><td><p>Municipal</p></td><td><p>Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05</p></td></tr></table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | MODALIDADE |
+| --- | --- | --- | --- | --- | --- |
+| MG | Formiga | OTOCENTER DE FORMIGA | 2194287 | Estadual | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
+| MG | Teófilo Otoni | AUDIOTONI | 3280349 | Municipal | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
+| MG | Uberaba | CLINICAS INTEGRADAS HOSPITAL UNIVERSITARIO MARIO PALMERIO | 2195585 | Municipal | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
+| MG | Belo Horizonte | CENTRO CLINICO DE FONOAUDIOLOGIA DA PUC MINAS | 6518745 | Municipal | Centro de Reabilitação Auditiva na Alta Complexidade - código 22.05 |
 
 **Art. 3°** Os estabelecimentos habilitados serão monitorados e caso apresentem irregularidades na prestação dos serviços, serão advertidos, ficando a cargo da Coordenação-Geral de Saúde da Pessoa com Deficiência - DAPES/SAS/MS a análise sobre a continuidade ou não da habilitação.
 

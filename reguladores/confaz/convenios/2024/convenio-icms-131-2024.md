@@ -45,7 +45,10 @@ I - os itens 16 e 17 ao Anexo I:
 
 Entidades Filantrópicas
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Vila Bela da Santíssima Trindade</p> </td> <td> <p>03.004.504/0003-30</p> </td> <td> <p>Missão Cristã Brasileira</p> </td> </tr><tr><td> <p>17</p> </td> <td> <p>Diamantino</p> </td> <td> <p>31.827.187/0001-25</p> </td> <td> <p>Associação Santa Madre Paulina</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 16 | Vila Bela da Santíssima Trindade | 03.004.504/0003-30 | Missão Cristã Brasileira |
+| 17 | Diamantino | 31.827.187/0001-25 | Associação Santa Madre Paulina |
 
 ”;
 
@@ -55,7 +58,9 @@ II – o Anexo IV:
 
 (Entidades Beneficiadas do Estado do Ceará)
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>Fortaleza</p> </td> <td> <p>07.273.592/0001-64</p> </td> <td> <p>Irmandade Beneficente da Santa Casa da Misericórdia de Fortaleza</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 1 | Fortaleza | 07.273.592/0001-64 | Irmandade Beneficente da Santa Casa da Misericórdia de Fortaleza |
 
 ”.
 
@@ -71,7 +76,9 @@ No inciso I da cláusula terceira do Convênio ICMS nº 131, de 6 de dezembro de
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Vila Bela da Santíssima Trintade</p> </td> <td> <p>03.004.504/0003-30</p> </td> <td> <p>Missão Cristã Brasileira</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 16 | Vila Bela da Santíssima Trintade | 03.004.504/0003-30 | Missão Cristã Brasileira |
 
 ”;
 
@@ -79,7 +86,9 @@ No inciso I da cláusula terceira do Convênio ICMS nº 131, de 6 de dezembro de
 
 “
 
-<table><tbody><tr><td> <p>Item</p> </td> <td> <p>Município</p> </td> <td> <p>CNPJ</p> </td> <td> <p>Entidade (nome empresarial)</p> </td> </tr><tr><td> <p>16</p> </td> <td> <p>Vila Bela da Santíssima Trindade</p> </td> <td> <p>03.004.504/0003-30</p> </td> <td> <p>Missão Cristã Brasileira</p> </td> </tr></tbody></table>
+| Item | Município | CNPJ | Entidade (nome empresarial) |
+| --- | --- | --- | --- |
+| 16 | Vila Bela da Santíssima Trindade | 03.004.504/0003-30 | Missão Cristã Brasileira |
 
 ”.
 

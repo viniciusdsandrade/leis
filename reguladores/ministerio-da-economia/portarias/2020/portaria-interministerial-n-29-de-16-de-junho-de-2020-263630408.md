@@ -73,6 +73,39 @@ Secretário Executivo do Ministério da Ciência, Tecnologia, Inovações e Comu
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Nº FORMULAÇÕES A BASE DE:</p></td><td><p>NCM</p></td></tr><tr><td><p>1. Extrato beta-caroteno</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>2. Extrato de ácido carmínico</p></td><td><p>3203.00.21</p></td></tr><tr><td><p>3. Extrato de anil</p></td><td><p>3203.00.21</p></td></tr><tr><td><p>4. Extrato de antocianina</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>5. Extrato de beterraba</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>6. Extrato de cenoura negra</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>7. Extrato de chá verde</p></td><td><p>2101.20.10</p></td></tr><tr><td><p>8. Extrato de clorofilina</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>9. Extrato de clorofilina de cobre</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>10. Extrato de clorofilina de cobre do sódio</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>11.Extrato de clorofilina de sódio</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>12. Extrato de colorau</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>13. Extrato de curcumina</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>14. Extrato de grãos verdes de café</p></td><td><p>1302.19.99</p></td></tr><tr><td><p>15. Extrato de guaraná</p></td><td><p>1302.19.99</p></td></tr><tr><td><p>16. Extrato de papaína</p></td><td><p>1211.90.90</p></td></tr><tr><td><p>17. Extrato de páprica</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>18. Extrato de rabanete</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>19. Extrato de talin</p></td><td><p>3504.00.90</p></td></tr><tr><td><p>20. Extrato vegetal de quillajaceae</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>21. Extratos de polifenóis</p></td><td><p>1302.19.99</p></td></tr><tr><td><p>22. Mistura de extratos de carotenóides</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>23. Óleo de palmito</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>24. Pó de beterraba</p></td><td><p>2106.90.90</p></td></tr><tr><td><p>25. Pó de carmin</p></td><td><p>3203.00.21</p></td></tr><tr><td><p>26. Suspensão de licopeno</p></td><td><p>3203.00.19</p></td></tr><tr><td><p>27. Outros condimentos e temperos compostos para alimentos</p></td><td><p>2106.90.90</p></td></tr><tr><td><p>28. Condimentos e temperos compostos</p></td><td><p>2103.90.29</p></td></tr><tr><td><p>29. Preparação alimentícia de extrato de malte contendo menos de 40%, em peso, de cacau</p></td><td><p>1901.90.90</p></td></tr><tr><td><p>30. Metabissulfitos</p></td><td><p>2832.10.90</p><p>2832.20.00</p></td></tr><tr><td><p>31. Hidróxido de sódio</p></td><td><p>2815.12.00</p></td></tr><tr><td><p>32. Hidróxido de potássio</p></td><td><p>2815.20.00</p></td></tr></table>
+| Nº FORMULAÇÕES A BASE DE: | NCM |
+| --- | --- |
+| 1. Extrato beta-caroteno | 3203.00.19 |
+| 2. Extrato de ácido carmínico | 3203.00.21 |
+| 3. Extrato de anil | 3203.00.21 |
+| 4. Extrato de antocianina | 3203.00.19 |
+| 5. Extrato de beterraba | 3203.00.19 |
+| 6. Extrato de cenoura negra | 3203.00.19 |
+| 7. Extrato de chá verde | 2101.20.10 |
+| 8. Extrato de clorofilina | 3203.00.19 |
+| 9. Extrato de clorofilina de cobre | 3203.00.19 |
+| 10. Extrato de clorofilina de cobre do sódio | 3203.00.19 |
+| 11.Extrato de clorofilina de sódio | 3203.00.19 |
+| 12. Extrato de colorau | 3203.00.19 |
+| 13. Extrato de curcumina | 3203.00.19 |
+| 14. Extrato de grãos verdes de café | 1302.19.99 |
+| 15. Extrato de guaraná | 1302.19.99 |
+| 16. Extrato de papaína | 1211.90.90 |
+| 17. Extrato de páprica | 3203.00.19 |
+| 18. Extrato de rabanete | 3203.00.19 |
+| 19. Extrato de talin | 3504.00.90 |
+| 20. Extrato vegetal de quillajaceae | 3203.00.19 |
+| 21. Extratos de polifenóis | 1302.19.99 |
+| 22. Mistura de extratos de carotenóides | 3203.00.19 |
+| 23. Óleo de palmito | 3203.00.19 |
+| 24. Pó de beterraba | 2106.90.90 |
+| 25. Pó de carmin | 3203.00.21 |
+| 26. Suspensão de licopeno | 3203.00.19 |
+| 27. Outros condimentos e temperos compostos para alimentos | 2106.90.90 |
+| 28. Condimentos e temperos compostos | 2103.90.29 |
+| 29. Preparação alimentícia de extrato de malte contendo menos de 40%, em peso, de cacau | 1901.90.90 |
+| 30. Metabissulfitos | 2832.10.90<br>2832.20.00 |
+| 31. Hidróxido de sódio | 2815.12.00 |
+| 32. Hidróxido de potássio | 2815.20.00 |
 
 Republicada por conter incorreção no texto original, publicada no DOU nº 120, p. 63, de 25/6/2020.

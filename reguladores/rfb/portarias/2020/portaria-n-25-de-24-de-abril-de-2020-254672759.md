@@ -31,4 +31,6 @@ JULIANO BRITO DA JUSTA NEVES
 
 ANEXO ÚNICO
 
-<table><tr></tr><tr><td><p>ATIVIDADE</p></td><td><p>META</p></td><td><p>RESULTADO</p></td></tr><tr><td><p>Desenvolvimento de sistemas corporativos na área de tecnologia da informação</p></td><td><p>1,15</p></td><td><p>1,82</p></td></tr></table>
+| ATIVIDADE | META | RESULTADO |
+| --- | --- | --- |
+| Desenvolvimento de sistemas corporativos na área de tecnologia da informação | 1,15 | 1,82 |

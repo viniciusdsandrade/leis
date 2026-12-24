@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57736/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57736/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57736"
-sha256_texto: "1c6414aa2187656d919e46dd47b079eaf7b8d1c62770061c30a9dec62eb1f8e1"
+sha256_texto: "bcc51c1995371be547dd967e9a3a0382f5980773042b08eac5339e7aa6349700"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 181, de 30 de outubro de 2014
@@ -45,4 +45,16 @@ ANEXO ÚNICO
 
 (Enquadramento de Bebidas para efeito de cálculo e pagamento do IPI)
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td colspan="5">  			<p>CNPJ:  			12.679.101/0001-10 (BEBIDAS FLORETE  			LTDA) (PJ65)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>BLACK  			WEST</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.90.00</p>  		</td>  		<td>  			<p>K</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>TERRA  			SANTA (SECOS E SUAVES, BRANCOS E TINTOS)</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>C</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>KOSTOFF  			GUARANÁ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>KOSTOFF  			CRANBERRY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>KOSTOFF  			FRUTAS ROXAS</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>KOSTOFF  			CHERRY</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>KOSTOFF  			AÇAÍ</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>KOSTOFF  			ABACAXI</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>12.679.101/0001-10</p>  		</td>  		<td>  			<p>KOSTOFF  			ABSINTO</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td colspan="5">CNPJ: 12.679.101/0001-10 (BEBIDAS FLORETE LTDA) (PJ65)</td></tr>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td>CAPACIDADE (mililitros)</td><td>CÓDIGO TIPI</td><td>ENQUADRAMENTO (letra)</td></tr>
+<tr><td>12.679.101/0001-10</td><td>BLACK WEST</td><td>De 671ml até 1000ml</td><td>2208.90.00</td><td>K</td></tr>
+<tr><td>12.679.101/0001-10</td><td>TERRA SANTA (SECOS E SUAVES, BRANCOS E TINTOS)</td><td>De 671ml até 1000ml</td><td>2204.21.00</td><td>C</td></tr>
+<tr><td>12.679.101/0001-10</td><td>KOSTOFF GUARANÁ</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>12.679.101/0001-10</td><td>KOSTOFF CRANBERRY</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>12.679.101/0001-10</td><td>KOSTOFF FRUTAS ROXAS</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>12.679.101/0001-10</td><td>KOSTOFF CHERRY</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>12.679.101/0001-10</td><td>KOSTOFF AÇAÍ</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>12.679.101/0001-10</td><td>KOSTOFF ABACAXI</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+<tr><td>12.679.101/0001-10</td><td>KOSTOFF ABSINTO</td><td>De 671ml até 1000ml</td><td>2206.00.90</td><td>D</td></tr>
+</table>

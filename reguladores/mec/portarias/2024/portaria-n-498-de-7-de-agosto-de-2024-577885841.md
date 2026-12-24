@@ -21,14 +21,67 @@ O PRÓ-REITOR DE DESENVOLVIMENTO DE PESSOAS, no uso das atribuições previstas 
 
 Homologar o resultado do Concurso Público para Carreira de Magistério Superior promovido por esta Universidade, conforme Edital n.º 01/2024, publicado no Diário Oficial da União de 02/01/2024, de acordo com os dados abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Matemática e Estatística</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Departamento: Matemática</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Matemática Geral</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 Horas Semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Processo: 23066.030108/2024-43</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Adriano Pedreira Cattai</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Danúzia Nascimento Figueirêdo</p></td>     </tr>    </tbody>   </table>
+| Campus: Salvador | Unidade Universitária: Instituto de Matemática e Estatística |
+| --- | --- |
+| Departamento: Matemática | Área de Conhecimento: Matemática Geral |
+| Cargo: Professor do Magistério Superior | Classe: A |
+| Denominação: Professor Adjunto A | Regime de Trabalho: 20 Horas Semanais |
+| Processo: 23066.030108/2024-43 | Vagas: 1 |
+| Ordem de Classificação Geral | Nome: |
+| 1º | Adriano Pedreira Cattai |
+| 2º | Danúzia Nascimento Figueirêdo |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Escola de Medicina Veterinária e Zootecnia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Medicina Veterinária Preventiva e Produção Animal</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Medicina Veterinária de animais silvestres / Saúde e conservação de animais silvestres</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.029178/2024-59</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Ianei de Oliveira Carneiro</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Débora Costa Viegas de Lima</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus: Salvador</td><td>Unidade Universitária: Escola de Medicina Veterinária e Zootecnia</td></tr>
+<tr><td colspan="2">Departamento: Medicina Veterinária Preventiva e Produção Animal</td><td>Área de Conhecimento: Medicina Veterinária de animais silvestres / Saúde e conservação de animais silvestres</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.029178/2024-59</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Ianei de Oliveira Carneiro</td></tr>
+<tr><td>2º</td><td></td><td>Débora Costa Viegas de Lima</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Psicologia Social, Intervenções Grupais e Assistência Social</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.029292/2024-89</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Khalil da Costa Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Luane Neves Santos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Wanderson Vilton Nunes da Silva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ana Caroline Toffanelli</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus: Salvador</td><td>Unidade Universitária: Instituto de Psicologia</td></tr>
+<tr><td colspan="2">Departamento: Coordenação Acadêmica</td><td>Área de Conhecimento: Psicologia Social, Intervenções Grupais e Assistência Social</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.029292/2024-89</td><td>Vagas: 1, conforme §1º do Art. 3º da Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td>1º</td><td>Khalil da Costa Silva</td></tr>
+<tr><td>2º</td><td></td><td>Luane Neves Santos</td></tr>
+<tr><td>3º</td><td></td><td>Wanderson Vilton Nunes da Silva</td></tr>
+<tr><td>4º</td><td></td><td>Ana Caroline Toffanelli</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Faculdade de Medicina da Bahia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Medicina Interna e Apoio Diagnóstico</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Clínica Médica com ênfase em Oncologia e/ou Hematologia (componentes: MEDD91 - Clínica Médica 1A; MEDD98 - Clínica Médica 2A; MEDE16 - Clínica Médica 3A; MEDE24 - Trabalho de Conclusão de Curso IV; MEDE25 - Internato em Clínica Médica IA; e MEDE31 - Internato em Clínica Médica IIA)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: 20 horas semanais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.023935/2024-81</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Edvan de Queiroz Crusoe</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Luciene da Cruz Oliveira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Marianna Batista Vieira Lima</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus: Salvador</td><td>Unidade Universitária: Faculdade de Medicina da Bahia</td></tr>
+<tr><td colspan="2">Departamento: Medicina Interna e Apoio Diagnóstico</td><td>Área de Conhecimento: Clínica Médica com ênfase em Oncologia e/ou Hematologia (componentes: MEDD91 - Clínica Médica 1A; MEDD98 - Clínica Médica 2A; MEDE16 - Clínica Médica 3A; MEDE24 - Trabalho de Conclusão de Curso IV; MEDE25 - Internato em Clínica Médica IA; e MEDE31 - Internato em Clínica Médica IIA)</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Assistente A</td><td>Regime de Trabalho: 20 horas semanais</td></tr>
+<tr><td colspan="2">Processo: 23066.023935/2024-81</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Edvan de Queiroz Crusoe</td></tr>
+<tr><td>2º</td><td>1º</td><td>Luciene da Cruz Oliveira</td></tr>
+<tr><td>3º</td><td></td><td>Marianna Batista Vieira Lima</td></tr>
+</table>
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>Campus: Salvador</p></td>      <td rowspan="1" colspan="1"><p>Unidade Universitária: Instituto de Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Departamento: Coordenação Acadêmica</p></td>      <td rowspan="1" colspan="1"><p>Área de Conhecimento: Gestalt-terapia, Fenomenologia e Abordagens Humanísticas em Psicologia</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Cargo: Professor do Magistério Superior</p></td>      <td rowspan="1" colspan="1"><p>Classe: A</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Denominação: Professor Adjunto A</p></td>      <td rowspan="1" colspan="1"><p>Regime de Trabalho: Dedicação Exclusiva</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Processo: 23066.029294/2024-78</p></td>      <td rowspan="1" colspan="1"><p>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Geral</p></td>      <td rowspan="1" colspan="1"><p>Ordem de Classificação Negro:</p></td>      <td rowspan="1" colspan="1"><p>Nome:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Aline Tonheiro Palmeira</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Achilles Gonçalves Coelho Júnior</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Welison de Lima Sousa</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Cristiana Kaipper Dias</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">Campus: Salvador</td><td>Unidade Universitária: Instituto de Psicologia</td></tr>
+<tr><td colspan="2">Departamento: Coordenação Acadêmica</td><td>Área de Conhecimento: Gestalt-terapia, Fenomenologia e Abordagens Humanísticas em Psicologia</td></tr>
+<tr><td colspan="2">Cargo: Professor do Magistério Superior</td><td>Classe: A</td></tr>
+<tr><td colspan="2">Denominação: Professor Adjunto A</td><td>Regime de Trabalho: Dedicação Exclusiva</td></tr>
+<tr><td colspan="2">Processo: 23066.029294/2024-78</td><td>Vagas: 1, sendo esta preferencialmente ocupada por candidato autodeclarado negro, conforme Lei nº 12.990/2014 e Edital nº 01/2023</td></tr>
+<tr><td>Ordem de Classificação Geral</td><td>Ordem de Classificação Negro:</td><td>Nome:</td></tr>
+<tr><td>1º</td><td></td><td>Aline Tonheiro Palmeira</td></tr>
+<tr><td>2º</td><td></td><td>Achilles Gonçalves Coelho Júnior</td></tr>
+<tr><td>3º</td><td>1º</td><td>Welison de Lima Sousa</td></tr>
+<tr><td>4º</td><td></td><td>Cristiana Kaipper Dias</td></tr>
+</table>
 
 JEILSON BARRETO ANDRADE

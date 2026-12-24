@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57658/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57658/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57658"
-sha256_texto: "8192163d8c0e1a83d99e80daba2ce39fb761d8386cf4928018aa32eb54a874e6"
+sha256_texto: "d1c7bc30ab29faad3a0c0df1c87e5afe636b67633b5fc4ef73cef6bbfc9d1114"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 184, de 27 de outubro de 2014
@@ -27,7 +27,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 “Art. 2º O estabelecimento supracitado está autorizado a engarrafar os produtos abaixo discriminados:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Classificação  			Fiscal</p>  		</td>  		<td>  			<p>Tipo  			do Recipiente</p>  		</td>  		<td>  			<p>Capacidade  			do Recipiente</p>  		</td>  	</tr>  	<tr>  		<td colspan="5">  			<p>Produtos  			Elaborados e Engarrafados para Natural Products Indústria  			Comércio e Serviços Ltda – CNPJ  			04.123.496/0002-22 – Garibaldi (RS)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco de Mesa Meio Seco Fino</p>  		</td>  		<td>  			<p>Onorabile</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1000  			ml</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto de Mesa Meio Seco Fino</p>  		</td>  		<td>  			<p>Onorabile</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>não  			retornável</p>  		</td>  		<td>  			<p>1000  			ml</p>  		</td>  	</tr>  </table>
+<table>
+<tr><td>Descrição do Produto</td><td>Marca Comercial</td><td>Classificação Fiscal</td><td>Tipo do Recipiente</td><td>Capacidade do Recipiente</td></tr>
+<tr><td colspan="5">Produtos Elaborados e Engarrafados para Natural Products Indústria Comércio e Serviços Ltda – CNPJ 04.123.496/0002-22 – Garibaldi (RS)</td></tr>
+<tr><td>Vinho Branco de Mesa Meio Seco Fino</td><td>Onorabile</td><td>2204.21.00</td><td>não retornável</td><td>1000 ml</td></tr>
+<tr><td>Vinho Tinto de Mesa Meio Seco Fino</td><td>Onorabile</td><td>2204.21.00</td><td>não retornável</td><td>1000 ml</td></tr>
+</table>
 
 “
 

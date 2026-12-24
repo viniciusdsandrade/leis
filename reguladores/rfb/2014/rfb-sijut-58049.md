@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58049/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58049/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58049"
-sha256_texto: "280e91955d3294023f827852ee3c5c248b0a6978150b5c1de13529e169986cad"
+sha256_texto: "5d350dc12993e1d7ae8bac828dd0732d3593caf386b5a22c8921bd4706cabf54"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 19, de 6 de novembro de 2014
@@ -25,7 +25,9 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Ajudante de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11080.731374/2014-58</p>  		</td>  		<td>  			<p>DIOSEFER  			EZEQUIEL PIRES</p>  		</td>  		<td>  			<p>016.176.850-46</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11080.731374/2014-58 | DIOSEFER EZEQUIEL PIRES | 016.176.850-46 |
 
 **Art. 2º.** Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União.
 

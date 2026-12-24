@@ -29,10 +29,17 @@ Diretor-Geral
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho de Meta</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>2025</p></td>      <td rowspan="1" colspan="1"><p>2026</p></td>      <td rowspan="1" colspan="1"><p>2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cascavel - Guarapuava</p></td>      <td rowspan="1" colspan="1"><p>421.651.000</p></td>      <td rowspan="1" colspan="1"><p>426.384.200</p></td>      <td rowspan="1" colspan="1"><p>432.634.300</p></td>      <td rowspan="1" colspan="1"><p>438.127.168</p></td>      <td rowspan="1" colspan="1"><p>443.823.264</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>421.651.000</p></td>      <td rowspan="1" colspan="1"><p>426.384.200</p></td>      <td rowspan="1" colspan="1"><p>432.634.300</p></td>      <td rowspan="1" colspan="1"><p>438.127.168</p></td>      <td rowspan="1" colspan="1"><p>443.823.264</p></td>     </tr>    </tbody>   </table>
+| Trecho de Meta | 2023 | 2024 | 2025 | 2026 | 2027 |
+| --- | --- | --- | --- | --- | --- |
+| Cascavel - Guarapuava | 421.651.000 | 426.384.200 | 432.634.300 | 438.127.168 | 443.823.264 |
+| Total | 421.651.000 | 426.384.200 | 432.634.300 | 438.127.168 | 443.823.264 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Trecho</p></td>      <td rowspan="1" colspan="1"><p>Segmentos</p></td>      <td rowspan="1" colspan="1"><p>Extensão (km)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guarapuava - Cascavel</p></td>      <td rowspan="1" colspan="1"><p>Cascavel (SCA) - Guarapuava (LGP)</p></td>      <td rowspan="1" colspan="1"><p>248,098</p></td>     </tr>    </tbody>   </table>
+| Trecho | Segmentos | Extensão (km) |
+| --- | --- | --- |
+| Guarapuava - Cascavel | Cascavel (SCA) - Guarapuava (LGP) | 248,098 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANO</p></td>      <td rowspan="1" colspan="1"><p>2023</p></td>      <td rowspan="1" colspan="1"><p>2024</p></td>      <td rowspan="1" colspan="1"><p>2025</p></td>      <td rowspan="1" colspan="1"><p>2026</p></td>      <td rowspan="1" colspan="1"><p>2027</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Meta</p></td>      <td rowspan="1" colspan="1"><p>36,36</p></td>      <td rowspan="1" colspan="1"><p>36,36</p></td>      <td rowspan="1" colspan="1"><p>36,36</p></td>      <td rowspan="1" colspan="1"><p>36,36</p></td>      <td rowspan="1" colspan="1"><p>36,36</p></td>     </tr>    </tbody>   </table>
+| ANO | 2023 | 2024 | 2025 | 2026 | 2027 |
+| --- | --- | --- | --- | --- | --- |
+| Meta | 36,36 | 36,36 | 36,36 | 36,36 | 36,36 |

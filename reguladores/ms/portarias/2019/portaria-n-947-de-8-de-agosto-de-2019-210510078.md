@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 SANTA CATARINA
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 05 SC 01</p></td></tr><tr><td><p>II - Denominação: Banco de Olhos de Joinville</p></td></tr><tr><td><p>III - CNPJ: 83.791.848/0001-03</p></td></tr><tr><td><p>IV - CNES: 3678385</p></td></tr><tr><td><p>V - Endereço: Avenida Getúlio Vargas, n° 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.</p></td></tr></table>
+I - Nº do SNT 3 51 05 SC 01
+
+II - Denominação: Banco de Olhos de Joinville
+
+III - CNPJ: 83.791.848/0001-03
+
+IV - CNES: 3678385
+
+V - Endereço: Avenida Getúlio Vargas, n° 238, Bairro: Centro, Joinville/SC, CEP: 89.202-000.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

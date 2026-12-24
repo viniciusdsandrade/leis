@@ -39,4 +39,7 @@ LUIZ HENRIQUE MADETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO IBGE</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>PI</p></td><td><p>220887</p></td><td><p>Ribeira do Piauí</p></td></tr><tr><td><p>SP</p></td><td><p>350700</p></td><td><p>Boituva</p></td></tr></table>
+| UF | CÓDIGO IBGE | MUNICÍPIO |
+| --- | --- | --- |
+| PI | 220887 | Ribeira do Piauí |
+| SP | 350700 | Boituva |

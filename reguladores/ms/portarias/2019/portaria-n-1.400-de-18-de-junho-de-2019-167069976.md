@@ -41,4 +41,7 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de habilitação em custeio</p></td><td><p>Custeio Anual R$</p></td><td><p>Total de custeio anual repassado R$</p></td><td><p>Gestão do recurso</p></td><td><p>PT. Suspensão</p></td><td><p>Parcela para restabelecimento</p></td></tr><tr><td><p>RJ</p></td><td><p>Rio de Janeiro</p></td><td><p>330455</p></td><td><p>6716911</p></td><td><p>PORTARIA N° 1.037, DE 3 DE JUNHO DE 2013 e PORTARIA Nº 1.038, DE 3 DE JUNHO DE 2013</p></td><td><p>R$ 3.000.000,00</p></td><td><p>R$ 3.000.000,00</p></td><td><p>Municipal</p></td><td><p>2.572/2018</p></td><td><p>04/2019</p></td></tr><tr><td><p>SP</p></td><td><p>Mauá</p></td><td><p>352940</p></td><td><p>2061562</p></td><td><p>Portaria Nº 57/GM/MS, de 7 de janeiro de 2014</p></td><td><p>R$ 2.100.000,00</p></td><td><p>R$ 2.100.000,00</p></td><td><p>Municipal</p></td><td><p>2.329/2018</p></td><td><p>07/2019</p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de habilitação em custeio | Custeio Anual R$ | Total de custeio anual repassado R$ | Gestão do recurso | PT. Suspensão | Parcela para restabelecimento |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | Rio de Janeiro | 330455 | 6716911 | PORTARIA N° 1.037, DE 3 DE JUNHO DE 2013 e PORTARIA Nº 1.038, DE 3 DE JUNHO DE 2013 | R$ 3.000.000,00 | R$ 3.000.000,00 | Municipal | 2.572/2018 | 04/2019 |
+| SP | Mauá | 352940 | 2061562 | Portaria Nº 57/GM/MS, de 7 de janeiro de 2014 | R$ 2.100.000,00 | R$ 2.100.000,00 | Municipal | 2.329/2018 | 07/2019 |

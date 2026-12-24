@@ -124,7 +124,12 @@ Acrescido o § 3º à cláusula segunda pelo Convênio ICMS 93/09, efeitos a par
 
 I - com relação ao § 2º:
 
-<table><tbody><tr><td rowspan="2"> <p> </p> </td> <td colspan="3"> <p>Alíquota interna na unidade federada de destino</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> <td> <p>19%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 7%</p> </td> <td> <p>22,13%</p> </td> <td> <p>23,62%</p> </td> <td> <p>25,15%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>15,57%</p> </td> <td> <p>16,98%</p> </td> <td> <p>18,42%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2"></td><td colspan="3">Alíquota interna na unidade federada de destino</td></tr>
+<tr><td>17%</td><td>18%</td><td>19%</td></tr>
+<tr><td>Alíquota interestadual de 7%</td><td>22,13%</td><td>23,62%</td><td>25,15%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>15,57%</td><td>16,98%</td><td>18,42%</td></tr>
+</table>
 
 II - nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada, na forma do § 1º.
 

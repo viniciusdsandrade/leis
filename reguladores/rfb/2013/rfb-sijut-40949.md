@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40949/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40949/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40949"
-sha256_texto: "8e90f201123504d6f95530b052357ea2fcc1174648cc8693ae6d322e2372d31c"
+sha256_texto: "a97286fb653b3e12dbc6065d0d9c8e47c9dc328e022436b7faf7b9f36f62e00a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo IRF/BHE nº 10, de 1º de abril de 2013
@@ -25,7 +25,10 @@ O INSPETOR - CHEFE DA RECEITA FEDERAL DO BRASIL EM BELO HORIZONTE, no uso das at
 
 **Art. 1º** Incluídas no Registro de Ajudante de Despachante Aduaneiro as seguintes pessoas:
 
-<table>   <tr>    <td>    <p>NOME: </p>    </td>    <td>    <p>CPF/Nº REGISTRO: </p>    </td>    <td>    <p>Nº PROCESSO: </p>    </td>   </tr>   <tr>    <td>    <p>JUSSARA RODRIGUES FERREIRA </p>    </td>    <td>    <p>037.757.916-55 </p>    </td>    <td>    <p>13603.720.951/2013-84 </p>    </td>   </tr>   <tr>    <td>    <p>RICARDO MATEUS NUNES </p>    </td>    <td>    <p>087.789.106-19 </p>    </td>    <td>    <p>13609.720.560/2013-18 </p>    </td>   </tr>  </table>
+| NOME: | CPF/Nº REGISTRO: | Nº PROCESSO: |
+| --- | --- | --- |
+| JUSSARA RODRIGUES FERREIRA | 037.757.916-55 | 13603.720.951/2013-84 |
+| RICARDO MATEUS NUNES | 087.789.106-19 | 13609.720.560/2013-18 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Despachantes Aduaneiros e de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º e 2º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

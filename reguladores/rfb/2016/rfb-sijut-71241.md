@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/71241/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/71241/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "71241"
-sha256_texto: "36175dab225a498081898d7434fb94a56137b5eda44716a2d8eefd01debcf23d"
+sha256_texto: "512268f44babb80e3482328f0bfe8e8a9f8f857018ef118ca2310c91be0e3e8e"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 3, de 28 de janeiro de 2016
@@ -27,7 +27,9 @@ Art. 1~~º~~ - Autorizado o fornecimento de 3.600 (três mil e seicentos) selos 
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CARACTERÍSTICA  			DO PRODUTO</p>  		</td>  		<td>  			<p>QUANT.  			CAIXAS</p>  		</td>  		<td>  			<p>QUANT.  			UNIDADES</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>DEWUAR’S  			12YO</p>  		</td>  		<td>  			<p>Caixa  			com 06 garrafas de 1l, 40 GL, idade até 12 anos</p>  		</td>  		<td>  			<p>600</p>  		</td>  		<td>  			<p>3.600</p>  		</td>  	</tr>  </table>
+| MARCA COMERCIAL | CARACTERÍSTICA DO PRODUTO | QUANT. CAIXAS | QUANT. UNIDADES |
+| --- | --- | --- | --- |
+| DEWUAR’S 12YO | Caixa com 06 garrafas de 1l, 40 GL, idade até 12 anos | 600 | 3.600 |
 
 Art. 2~~º~~ - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

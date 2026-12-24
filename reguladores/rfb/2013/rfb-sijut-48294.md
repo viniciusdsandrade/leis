@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48294/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48294/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48294"
-sha256_texto: "5c4965dd0263233b9aebf4e9964b0b59d464bc20055dd7207fc87c283767453d"
+sha256_texto: "820e460d1a48790fbfacec59cfd25d8fe6b209a55ac029d7c315ecdb4bdffb74"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PPE nº 3, de 3 de dezembro de 2013
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>45.303.963/0001-00</p>    </td>    <td>    <p>64.866.940/0001-40</p>    </td>   </tr>  </table>
+| 45.303.963/0001-00 | 64.866.940/0001-40 |
+| --- | --- |

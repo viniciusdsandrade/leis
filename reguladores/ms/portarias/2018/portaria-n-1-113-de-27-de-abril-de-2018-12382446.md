@@ -35,4 +35,6 @@ ADEILSON LOUREIRO CAVALCANTE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>Portaria de Investimento</p></td><td><p>Descrição</p></td><td><p>Gestão</p></td><td><p>NUP-SEI</p></td><td><p>Valor de recurso de investimento repassado</p></td></tr><tr><td><p>ES</p></td><td><p>Cachoeiro do Itapemirim</p></td><td><p>Portaria nº 2.947/GM/MS, de 4 de dezembro de 2013</p></td><td><p>Central de Regulação das Urgências (CRU)</p></td><td><p>Estadual</p></td><td><p>25000.057129/2017-77</p></td><td><p>R$ 474.765,21</p></td></tr></table>
+| UF | Município | Portaria de Investimento | Descrição | Gestão | NUP-SEI | Valor de recurso de investimento repassado |
+| --- | --- | --- | --- | --- | --- | --- |
+| ES | Cachoeiro do Itapemirim | Portaria nº 2.947/GM/MS, de 4 de dezembro de 2013 | Central de Regulação das Urgências (CRU) | Estadual | 25000.057129/2017-77 | R$ 474.765,21 |

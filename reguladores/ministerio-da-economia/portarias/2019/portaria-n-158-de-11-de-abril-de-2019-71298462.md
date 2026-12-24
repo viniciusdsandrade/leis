@@ -29,4 +29,12 @@ MARCELO PACHECO DOS GUARANYS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal</p></td><td><p>Cargos em Comissão das Agências Reguladoras</p></td></tr><tr><td><p>NES</p></td><td><p>CD I, CD II</p></td></tr><tr><td><p>DAS-6</p></td><td><p>CGE I</p></td></tr><tr><td><p>DAS-5</p></td><td><p>CGE II, CGE III, CA I, CA II, CCT V</p></td></tr><tr><td><p>DAS-4</p></td><td><p>CGE IV, CCT IV</p></td></tr><tr><td><p>DAS-3</p></td><td><p>CA III, CCT III</p></td></tr><tr><td><p>DAS-2</p></td><td><p>CAS I, CCT II</p></td></tr><tr><td><p>DAS-1</p></td><td><p>CAS II, CCT I</p></td></tr></table>
+| Cargos em Comissão e Funções Comissionadas do Poder Executivo Federal | Cargos em Comissão das Agências Reguladoras |
+| --- | --- |
+| NES | CD I, CD II |
+| DAS-6 | CGE I |
+| DAS-5 | CGE II, CGE III, CA I, CA II, CCT V |
+| DAS-4 | CGE IV, CCT IV |
+| DAS-3 | CA III, CCT III |
+| DAS-2 | CAS I, CCT II |
+| DAS-1 | CAS II, CCT I |

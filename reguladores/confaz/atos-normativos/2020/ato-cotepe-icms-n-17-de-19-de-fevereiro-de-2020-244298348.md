@@ -29,7 +29,9 @@ Considerando a solicitação da Secretaria de Fazenda do Estado de Minas Gerais,
 
 ## ANEXO I — MINAS GERAIS
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>RAZÃO SOCIAL</p></td><td><p>CNPJ</p></td></tr><tr><td><p>117</p></td><td><p>VELOSO GREEN COFFEE EXPORTAÇÃO LTDA.</p></td><td><p>19.449.347/0001-44</p></td></tr></table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 117 | VELOSO GREEN COFFEE EXPORTAÇÃO LTDA. | 19.449.347/0001-44 |
 
 ".
 

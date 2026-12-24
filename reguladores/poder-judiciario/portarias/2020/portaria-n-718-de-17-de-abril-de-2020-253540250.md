@@ -21,23 +21,50 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO DISTRITO FEDERAL E TERRITÓRIOS, no uso 
 
 **Art. 1º** Agregar os valores abaixo relacionados, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>código CJ</p></td><td><p>nível e descrição CJ</p></td><td><p>localização CJ</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>2048</p></td><td><p>CJ-03 Assessor</p></td><td><p>Gabinete da Segunda Vice-Presidência - GSVP</p></td><td><p>12.940,02</p></td></tr><tr><td><p>2</p></td><td><p>4</p></td><td><p>CJ-03 Assessor</p></td><td><p>Assessoria da Segunda Vice-Presidência - ASVP</p></td><td><p>12.940,02</p></td></tr><tr><td><p>3</p></td><td><p>1972</p></td><td><p>CJ-03 Coordenador</p></td><td><p>Núcleo Permanente de Justiça Restaurativa- NUJURES</p></td><td><p>12.940,02</p></td></tr><tr><td><p>4</p></td><td><p>2049</p></td><td><p>CJ-03 Presidente</p></td><td><p>Comissão Permanente de Apoio ao Concurso para Servidores e para Delegação de Serviços de Notas e Registros = CACSD</p></td><td><p>12.940,02</p></td></tr><tr><td><p>Total</p></td><td><p>R$ 51.760,08</p></td></tr></table>
+| item | código CJ | nível e descrição CJ | localização CJ | valor R$ |
+| --- | --- | --- | --- | --- |
+| 1 | 2048 | CJ-03 Assessor | Gabinete da Segunda Vice-Presidência - GSVP | 12.940,02 |
+| 2 | 4 | CJ-03 Assessor | Assessoria da Segunda Vice-Presidência - ASVP | 12.940,02 |
+| 3 | 1972 | CJ-03 Coordenador | Núcleo Permanente de Justiça Restaurativa- NUJURES | 12.940,02 |
+| 4 | 2049 | CJ-03 Presidente | Comissão Permanente de Apoio ao Concurso para Servidores e para Delegação de Serviços de Notas e Registros = CACSD | 12.940,02 |
+| Total | R$ 51.760,08 |  |  |  |
 
 **Art. 2º** Utilizar o valor total especificado no artigo 1º para criação dos Cargos Comissionados abaixo relacionados, destinando-as conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>nível e descrição CJ</p></td><td><p>localização CJ</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>CJ-01 Assessor</p></td><td><p>Gabinete da Segunda Vice-Presidência - GSVP</p></td><td><p>9.216,74</p></td></tr><tr><td><p>2</p></td><td><p>CJ-01 Assessor</p></td><td><p>Gabinete da Segunda Vice-Presidência - GSVP</p></td><td><p>9.216,74</p></td></tr><tr><td><p>3</p></td><td><p>CJ-01 Assessor</p></td><td><p>Assessoria da Segunda Vice-Presidência - ASVP</p></td><td><p>9.216,74</p></td></tr><tr><td><p>4</p></td><td><p>CJ-02 Coordenador</p></td><td><p>Núcleo Permanente de Justiça Restaurativa - NUJURES</p></td><td><p>11.382,88</p></td></tr><tr><td><p>5</p></td><td><p>CJ-02 Presidente</p></td><td><p>Comissão Permanente de Apoio ao Concurso para Servidores e para Delegação de Serviços de Notas e Registros - CACSD</p></td><td><p>11.382,88</p></td></tr><tr><td><p>total</p></td><td><p>50.415,98</p></td></tr><tr><td><p>Saldo</p></td><td><p>1.344,10</p></td></tr></table>
+| item | nível e descrição CJ | localização CJ | valor R$ |
+| --- | --- | --- | --- |
+| 1 | CJ-01 Assessor | Gabinete da Segunda Vice-Presidência - GSVP | 9.216,74 |
+| 2 | CJ-01 Assessor | Gabinete da Segunda Vice-Presidência - GSVP | 9.216,74 |
+| 3 | CJ-01 Assessor | Assessoria da Segunda Vice-Presidência - ASVP | 9.216,74 |
+| 4 | CJ-02 Coordenador | Núcleo Permanente de Justiça Restaurativa - NUJURES | 11.382,88 |
+| 5 | CJ-02 Presidente | Comissão Permanente de Apoio ao Concurso para Servidores e para Delegação de Serviços de Notas e Registros - CACSD | 11.382,88 |
+| total | 50.415,98 |  |  |
+| Saldo | 1.344,10 |  |  |
 
 **Art. 3º** Agregar os valores abaixo relacionados, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>código FC</p></td><td><p>nível e descrição FC</p></td><td><p>localização FC</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>4544</p></td><td><p>FC-05 Supervisor</p></td><td><p>Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados -CEJUSCSuper</p></td><td><p>2.232,38</p></td></tr><tr><td><p>2</p></td><td><p>5316</p></td><td><p>FC-05</p></td><td><p>Núcleo Permanente de Mediação e Conciliação - NUPEMEC</p></td><td><p>2.232,38</p></td></tr><tr><td><p>Total</p></td><td><p>4.464,76</p></td></tr></table>
+| item | código FC | nível e descrição FC | localização FC | valor R$ |
+| --- | --- | --- | --- | --- |
+| 1 | 4544 | FC-05 Supervisor | Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados -CEJUSCSuper | 2.232,38 |
+| 2 | 5316 | FC-05 | Núcleo Permanente de Mediação e Conciliação - NUPEMEC | 2.232,38 |
+| Total | 4.464,76 |  |  |  |
 
 **Art. 4º** Utilizar o valor total especificado no artigo 3º para criação das Funções Comissionadas abaixo relacionadas, destinando-as conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p>item</p></td><td><p>nível e descrição FC</p></td><td><p>localização FC</p></td><td><p>valor R$</p></td></tr><tr><td><p>1</p></td><td><p>FC-02</p></td><td><p>Núcleo Permanente de Mediação e Conciliação - NUPEMEC</p></td><td><p>1.185,05</p></td></tr><tr><td><p>2</p></td><td><p>FC-02</p></td><td><p>Núcleo Permanente de Mediação e Conciliação - NUPEMEC</p></td><td><p>1.185,05</p></td></tr><tr><td><p>3</p></td><td><p>FC-01</p></td><td><p>Núcleo Permanente de Mediação e Conciliação - NUPEMEC</p></td><td><p>1.019,17</p></td></tr><tr><td><p>4</p></td><td><p>FC-01</p></td><td><p>Núcleo Permanente de Mediação e Conciliação - NUPEMEC</p></td><td><p>1.019,17</p></td></tr><tr><td><p>total</p></td><td><p>4.408,44</p></td></tr><tr><td><p>Saldo</p></td><td><p>56,32</p></td></tr></table>
+| item | nível e descrição FC | localização FC | valor R$ |
+| --- | --- | --- | --- |
+| 1 | FC-02 | Núcleo Permanente de Mediação e Conciliação - NUPEMEC | 1.185,05 |
+| 2 | FC-02 | Núcleo Permanente de Mediação e Conciliação - NUPEMEC | 1.185,05 |
+| 3 | FC-01 | Núcleo Permanente de Mediação e Conciliação - NUPEMEC | 1.019,17 |
+| 4 | FC-01 | Núcleo Permanente de Mediação e Conciliação - NUPEMEC | 1.019,17 |
+| total | 4.408,44 |  |  |
+| Saldo | 56,32 |  |  |
 
 5º Transformar a Função Comissionada abaixo relacionada, conforme quadro a seguir:
 
-<table><tr></tr><tr><td><p><em>item</em></p></td><td><p><em>código FC</em></p></td><td><p><em>nível, descrição e origem FC</em></p></td><td><p><em>nível, descrição e destino FC</em></p></td></tr><tr><td><p>1</p></td><td><p>5344</p></td><td><p>FC-02 do Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados - CEJUSCSuper</p></td><td><p>FC-02 do Gabinete da Segunda Vice-Presidência - GSVP</p></td></tr></table>
+| *item* | *código FC* | *nível, descrição e origem FC* | *nível, descrição e destino FC* |
+| --- | --- | --- | --- |
+| 1 | 5344 | FC-02 do Centro Judiciário de Solução de Conflitos e de Cidadania Superendividados - CEJUSCSuper | FC-02 do Gabinete da Segunda Vice-Presidência - GSVP |
 
 **Art. 6º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44893/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44893/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44893"
-sha256_texto: "aadb1da745ac69314aa223a0ab257abdf76e42b08d732c646fe439462b784ece"
+sha256_texto: "351712eba415fd42c776ac88a39da030a7ac2b931d22d9ca9eadfd3f50d20ceb"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 18, de 14 de agosto de 2013
@@ -25,7 +25,10 @@ O INSPETOR-CHEFE DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL DO PORTO DE VITÓRIA
 
 **Art. 1°** Cancelar no Registro de Despachantes Aduaneiros, A PEDIDO, as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>INSCRIÇÃO </p>    </td>    <td>    <p>NOME </p>    </td>    <td>    <p>CPF </p>    </td>    <td>    <p>PROCESSO </p>    </td>   </tr>   <tr>    <td>    <p>7D/02.265 </p>    </td>    <td>    <p>CAROLINE FADEL KONINCK </p>    </td>    <td>    <p>055.604.047-30 </p>    </td>    <td>    <p>12466.721154/2011-10 </p>    </td>   </tr>   <tr>    <td>    <p>7D/01.557 </p>    </td>    <td>    <p>GEANI ESTHER PERTEL </p>    </td>    <td>    <p>826.753.767-87 </p>    </td>    <td>    <p>12466.722687/2013-72 </p>    </td>   </tr>  </table>
+| INSCRIÇÃO | NOME | CPF | PROCESSO |
+| --- | --- | --- | --- |
+| 7D/02.265 | CAROLINE FADEL KONINCK | 055.604.047-30 | 12466.721154/2011-10 |
+| 7D/01.557 | GEANI ESTHER PERTEL | 826.753.767-87 | 12466.722687/2013-72 |
 
 **Art. 3°** Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

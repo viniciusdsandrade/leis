@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51169/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51169/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51169"
-sha256_texto: "539131ed84c627e29fa6224f6b770037415222119a2643e67eea8a4da329bb6d"
+sha256_texto: "e42764a70f9da25089b21b9f86094d88de050ffbbba8622320a61c86a3e428a2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/VIT nº 7, de 27 de março de 2014
@@ -27,7 +27,11 @@ DECLARA:
 
 **Art. 2º** Incluir no registro de Ajudante de Despachantes Aduaneiros as seguintes inscrições:
 
-<table>   <tr>    <td>    <p>NOME</p>    </td>    <td>    <p>CPF</p>    </td>    <td>    <p>PROCESSO</p>    </td>   </tr>   <tr>    <td>    <p>MELQUISEDEQUE NOVAES DOS SANTOS</p>    </td>    <td>    <p>149.761.387-63</p>    </td>    <td>    <p>12466.723402/2013-11</p>    </td>   </tr>   <tr>    <td>    <p>WILLY BRAHM ARTHUR RIBEIRO CAETANO</p>    </td>    <td>    <p>110.250.247-29</p>    </td>    <td>    <p>12466.724544/2013-03</p>    </td>   </tr>   <tr>    <td>    <p>ANA PAULA ROSSETO MARTINELI</p>    </td>    <td>    <p>043.612.937-08</p>    </td>    <td>    <p>12466.720304/2014-11</p>    </td>   </tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| MELQUISEDEQUE NOVAES DOS SANTOS | 149.761.387-63 | 12466.723402/2013-11 |
+| WILLY BRAHM ARTHUR RIBEIRO CAETANO | 110.250.247-29 | 12466.724544/2013-03 |
+| ANA PAULA ROSSETO MARTINELI | 043.612.937-08 | 12466.720304/2014-11 |
 
 **Art. 3º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

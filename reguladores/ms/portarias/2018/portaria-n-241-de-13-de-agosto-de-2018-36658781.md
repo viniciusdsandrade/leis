@@ -27,4 +27,6 @@ ROGÉRIO LUIZ ZERAIK ABDALL
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>NOME</p></td><td><p>RNE</p></td><td><p>RMS</p></td><td><p>PROCESSO/SIPAR</p></td></tr><tr><td><p>IVONNE DE ELBA PARDO HERNANDEZ</p></td><td><p>V984356-Q</p></td><td><p>4300637</p></td><td><p>25000.081475/2014-23</p></td></tr></table>
+| NOME | RNE | RMS | PROCESSO/SIPAR |
+| --- | --- | --- | --- |
+| IVONNE DE ELBA PARDO HERNANDEZ | V984356-Q | 4300637 | 25000.081475/2014-23 |

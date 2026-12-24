@@ -23,7 +23,11 @@ O Conselho Federal de Nutricionistas (CFN), no exercício das competências prev
 
 CRN-4 - 1ª REFORMULAÇÃO ORÇAMENTÁRIA - 2022
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p><strong>RECEITAS - R$</strong></p></td>      <td rowspan="1" colspan="1"><p><strong>DESPESAS - R$</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Corrente: 10.338.200,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Corrente: 8.723.200,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Receita Capital: 450.000,00</p></td>      <td rowspan="1" colspan="1"><p>Despesa Capital: 2.065.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TOTAL: 10.788.200,00</p></td>      <td rowspan="1" colspan="1"><p>TOTAL: 10.788.200,00</p></td>     </tr>    </tbody>   </table>
+| **RECEITAS - R$** | **DESPESAS - R$** |
+| --- | --- |
+| Receita Corrente: 10.338.200,00 | Despesa Corrente: 8.723.200,00 |
+| Receita Capital: 450.000,00 | Despesa Capital: 2.065.000,00 |
+| TOTAL: 10.788.200,00 | TOTAL: 10.788.200,00 |
 
 **Art. 2º** Esta Resolução entra em vigor na data de sua publicação.
 

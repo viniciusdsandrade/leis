@@ -23,7 +23,10 @@ O SECRETÁRIO DE COMÉRCIO EXTERIOR, DA SECRETARIA ESPECIAL DE COMÉRCIO EXTERIO
 
 **Art. 1º** A alocação de cota para importação estabelecida pela Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior nº 197, de 2 de junho de 2021, publicada no D.O.U. de 9 de junho de 2021, será realizada conforme a seguir:
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ALÍQUOTA DO II</p></td>      <td rowspan="1" colspan="1"><p>COTA GLOBAL</p></td>      <td rowspan="1" colspan="1"><p>COTA MÁXIMA INICIAL POR EMPRESA</p></td>      <td rowspan="1" colspan="1"><p>VIGÊNCIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2833.11.10</p></td>      <td rowspan="1" colspan="1"><p>Anidro</p></td>      <td rowspan="1" colspan="1"><p>0%</p></td>      <td rowspan="1" colspan="1"><p>455.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>45.000 toneladas</p></td>      <td rowspan="1" colspan="1"><p>07/11/2021 a 05/05/2022</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>Ex 001 - Para a fabricação de detergentes em pó por secagem em torre spray e por dry mix</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+| CÓDIGO NCM | DESCRIÇÃO | ALÍQUOTA DO II | COTA GLOBAL | COTA MÁXIMA INICIAL POR EMPRESA | VIGÊNCIA |
+| --- | --- | --- | --- | --- | --- |
+| 2833.11.10 | Anidro | 0% | 455.000 toneladas | 45.000 toneladas | 07/11/2021 a 05/05/2022 |
+|  | Ex 001 - Para a fabricação de detergentes em pó por secagem em torre spray e por dry mix |  |  |  |  |
 
 a) o exame dos pedidos de Licença de Importação (LI) será realizado por ordem de registro no Sistema Integrado de Comércio Exterior (SISCOMEX);
 

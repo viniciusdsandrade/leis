@@ -29,7 +29,10 @@ Parágrafo 3 - A GTA mencionada neste artigo, deverá ser emitida com base na GT
 
 EGRESSOS DE EVENTOS:
 
-<table><tr></tr><tr><td><p>Número</p></td><td><p>Médico Veterinário</p></td><td><p>CRMV - SP nº</p></td></tr><tr><td><p>1120 - SP</p></td><td><p>Luiz Miguel Possomato</p></td><td><p>34.142</p></td></tr><tr><td><p>1121 - SP</p></td><td><p>Rodrigo Campana Pereira</p></td><td><p>29.906</p></td></tr></table>
+| Número | Médico Veterinário | CRMV - SP nº |
+| --- | --- | --- |
+| 1120 - SP | Luiz Miguel Possomato | 34.142 |
+| 1121 - SP | Rodrigo Campana Pereira | 29.906 |
 
 **Art. 2** - Esta Portaria tem validade até 30 de abril de 2021 e entra em vigor na data de sua publicação, podendo ocorrer suspensão e cancelamento da habilitação de qualquer médico veterinário nela contido, em razão do não cumprimento da legislação vigente, em atendimento ao disposto nos Artigos 8º e 9º da Instrução Normativa nº 22, de 20 de junho de 2013.
 

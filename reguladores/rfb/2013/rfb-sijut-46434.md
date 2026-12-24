@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46434/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46434/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46434"
-sha256_texto: "61b5fe46964c83414b9a0ab73f2d6ace87e4e76905717d3c1a50081b15a429a5"
+sha256_texto: "b81bbe589bddd84aaccc134bcd286b1cc7b78060a858c8a2785d75a3de67c148"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SDR nº 55, de 23 de setembro de 2013
@@ -25,7 +25,10 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SALVADOR, no uso das atribui�
 
 \- Nulidade do estabelecimento abaixo, em razão de vício verificado na sua constituição:
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>   </tr>   <tr>    <td>    <p>07.773.122/0001-60 </p>    </td>    <td>    <p>JALFARMA REPRESENTAÇÕES LTDA </p>    </td>   </tr>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>RAZÃO SOCIAL </p>    </td>   </tr>  </table>
+| CNPJ | RAZÃO SOCIAL |
+| --- | --- |
+| 07.773.122/0001-60 | JALFARMA REPRESENTAÇÕES LTDA |
+| CNPJ | RAZÃO SOCIAL |
 
 CRISTIANO RIBEIRO SAMPAIO
 

@@ -37,7 +37,9 @@ RIM: 24.08
 
 MARANHÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 99 MA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XXVII - membro: Francisco Sérgio Moura Silva do Nascimento, urologista, CRM 6809 - MA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 99 MA 01
+
+XXVII - membro: Francisco Sérgio Moura Silva do Nascimento, urologista, CRM 6809 - MA.
 
 **Art. 2º** Fica incluído na equipe de transplante habilitada no art. 9° da Portaria nº 509/SAS/MS, de 17 de abril de 2019, publicada no Diário Oficial da União nº 79, de 25 de abril de 2019, Seção 1, páginas 50 e 51, o membro a seguir:
 
@@ -45,7 +47,9 @@ CÓRNEA: 24.07
 
 PERNAMBUCO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 12 PE 05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990-PE.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 12 PE 05
+
+III - membro: Marcela Valença de Oliveira Cavalcanti, oftalmologista, CRM 23990-PE.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

@@ -27,6 +27,9 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1\. Universidade do Sul de Santa Catarina – UNS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>MARKET AUTOMAÇÕES LTDA</p> </td> <td> <p>03049617000190</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0022017, nome: MARKET FRENTE, versão: 17.2.21, código MD-5: b9c2c943b71bf9e3615c47f87b2ed4a7</p> </td> </tr><tr><td> <p>CSS CORPORATIVO SISTEMAS E SOLUÇÕES LTDA – ME</p> </td> <td> <p>06029750000172</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF número: UNS0012017, nome:</p> <p> LOGOSYSTEM LOJA, versão:</p> <p> 2.09, código MD-5:</p> <p>e2ace581b48cd21f391e191e1b91bd65</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| MARKET AUTOMAÇÕES LTDA | 03049617000190 | Laudo de Análise Funcional PAF-ECF número: UNS0022017, nome: MARKET FRENTE, versão: 17.2.21, código MD-5: b9c2c943b71bf9e3615c47f87b2ed4a7 |
+| CSS CORPORATIVO SISTEMAS E SOLUÇÕES LTDA – ME | 06029750000172 | Laudo de Análise Funcional PAF-ECF número: UNS0012017, nome:<br>LOGOSYSTEM LOJA, versão:<br>2.09, código MD-5:<br>e2ace581b48cd21f391e191e1b91bd65 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

@@ -29,7 +29,9 @@ Considerando a solicitação recebida da Secretaria de Fazenda do Estado da Bahi
 
 ## ANEXO IV — BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ITEM</p></td>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>SUCAFINA BRASIL INDUSTRIA, COMERCIO E EXPORTAÇÃO LTDA</p></td>      <td rowspan="1" colspan="1"><p>07.146.352/0005-22</p></td>     </tr>    </tbody>   </table>
+| ITEM | RAZÃO SOCIAL | CNPJ |
+| --- | --- | --- |
+| 10 | SUCAFINA BRASIL INDUSTRIA, COMERCIO E EXPORTAÇÃO LTDA | 07.146.352/0005-22 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

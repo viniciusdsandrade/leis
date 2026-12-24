@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63829/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63829/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63829"
-sha256_texto: "f1194532a53e0e1c24c90929397e3f1673a9352a0a3dd9dfe1831fbd3794f0c1"
+sha256_texto: "510a72abf3f417564fc6ef3ed0b41822eb0e4a719bf04cea83374fcfca3420e5"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo ALF/SDR nº 2, de 6 de maio de 2015
@@ -25,7 +25,17 @@ O INSPETOR-CHEFE ADJUNTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO PORTO DE 
 
 **Art. 1º** Os interessados abaixo relacionados atenderam os requisitos para inscrição no Registro Informatizado de Ajudantes de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>PROCESSO  			Nº</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>362.354.667-49</p>  		</td>  		<td>  			<p>ZENY  			BARCELLOS DA COSTA</p>  		</td>  		<td>  			<p>12689.721093/2014-19</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>048.410.085-86</p>  		</td>  		<td>  			<p>FELIPE  			BARCELLOS DA COSTA</p>  		</td>  		<td>  			<p>12689.721094/2014-55</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>051.153.665-84  			  			</p>  		</td>  		<td>  			<p>RAFAEL  			DO CARMO VIEIRA</p>  		</td>  		<td>  			<p>12689.721665/2014-51  			  			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>044.291.545-46</p>  		</td>  		<td>  			<p>JEFFERSON  			OLIVEIRA MACHADO</p>  		</td>  		<td>  			<p>12689.721688/2014-66</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>284.334.405-00</p>  		</td>  		<td>  			<p>IVANHOE  			DA SILVA BITTENCOURT</p>  		</td>  		<td>  			<p>12689.721874/2014-03</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>569.235.705-49</p>  		</td>  		<td>  			<p>MARCOS  			DOS REIS SANTOS</p>  		</td>  		<td>  			<p>12689.  			720041/2015-06</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>042.437.085-92</p>  		</td>  		<td>  			<p>NIDJAMENA  			MARLEI TUDE MARTINS</p>  		</td>  		<td>  			<p>12689.720328/2015-28</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>051.011.895-02</p>  		</td>  		<td>  			<p>HUGO  			RIBEIRO VASCONCELLOS NETO</p>  		</td>  		<td>  			<p>12689.720388/2015-41</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>021.057.755-00</p>  		</td>  		<td>  			<p>MARCONE  			DOS SANTOS SILVA</p>  		</td>  		<td>  			<p>12689.721425/2014-57</p>  		</td>  	</tr>  </table>
+| CPF | NOME | PROCESSO Nº |
+| --- | --- | --- |
+| 362.354.667-49 | ZENY BARCELLOS DA COSTA | 12689.721093/2014-19 |
+| 048.410.085-86 | FELIPE BARCELLOS DA COSTA | 12689.721094/2014-55 |
+| 051.153.665-84 | RAFAEL DO CARMO VIEIRA | 12689.721665/2014-51 |
+| 044.291.545-46 | JEFFERSON OLIVEIRA MACHADO | 12689.721688/2014-66 |
+| 284.334.405-00 | IVANHOE DA SILVA BITTENCOURT | 12689.721874/2014-03 |
+| 569.235.705-49 | MARCOS DOS REIS SANTOS | 12689. 720041/2015-06 |
+| 042.437.085-92 | NIDJAMENA MARLEI TUDE MARTINS | 12689.720328/2015-28 |
+| 051.011.895-02 | HUGO RIBEIRO VASCONCELLOS NETO | 12689.720388/2015-41 |
+| 021.057.755-00 | MARCONE DOS SANTOS SILVA | 12689.721425/2014-57 |
 
 **Art. 2º** Os interessados relacionados no art. 1º deverão se inscrever no Registro Informatizado de Ajudantes de Despachante Aduaneiro, por meio do Sistema CAD-ADUANA, nos termos do art. 9º da Instrução Normativa RFB nº 1.273, de 6 de junho de 2012, e dos arts. 1º, 2º e 4º do Ato Declaratório Executivo Coana nº 16, de 8 de junho de 2012.
 

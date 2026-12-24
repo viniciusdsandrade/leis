@@ -41,7 +41,15 @@ CÓRNEA/ESCLERA: 24.07
 
 PARÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 2 11 11 PA 04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>I - denominação: Hospital Universitário Bettina Ferro de Souza</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - CNPJ: 34.621.748/0005-57</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - CNES: 2694751</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>IV - endereço: Avenida Augusto Correa, nº 01, Campus Profiss Saúde, Bairro: Guamá, Belém/PA, CEP: 66.075-110.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 2 11 11 PA 04
+
+I - denominação: Hospital Universitário Bettina Ferro de Souza
+
+II - CNPJ: 34.621.748/0005-57
+
+III - CNES: 2694751
+
+IV - endereço: Avenida Augusto Correa, nº 01, Campus Profiss Saúde, Bairro: Guamá, Belém/PA, CEP: 66.075-110.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria - para estabelecimento de saúde - terá validade até maio/2023, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017 e conforme solicitação da Central Estadual de Transplantes do Pará.
 

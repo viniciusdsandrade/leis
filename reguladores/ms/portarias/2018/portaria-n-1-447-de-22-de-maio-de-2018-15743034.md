@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde do Departamento 
 
 **Art. 1º** Fica habilitado como Unidade Especializada em DRC com TRS/Diálise tipo IV com hemodiálise e como Unidade Especializada em DRC com TRS/Diálise tipo IV com diálise peritoneal, códigos 15.13 e 15.14, o estabelecimento de saúde:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>Nome /Razão Social/Município/UF</p></td></tr><tr><td><p>64.923.618/0001-06</p></td><td><p>2090244</p></td><td><p>IBENE BEBEDOURO/ INSTITUTO BEBEDOURO DE NEFROLOGIA S S/ BEBEDOURO / SP</p></td></tr></table>
+| CNPJ | CNES | Nome /Razão Social/Município/UF |
+| --- | --- | --- |
+| 64.923.618/0001-06 | 2090244 | IBENE BEBEDOURO/ INSTITUTO BEBEDOURO DE NEFROLOGIA S S/ BEBEDOURO / SP |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde da Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, do Componente Fundo de Ações Estratégicas e Compensação-FAEC no montante anual de R$ 855.192,00 (oitocentos e cinquenta e cinco mil cento e noventa e dois reais), ao Estado de São Paulo, destinado ao custeio da Nefrologia.
 

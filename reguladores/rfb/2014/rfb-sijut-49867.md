@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/49867/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49867/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "49867"
-sha256_texto: "fc6d6fc540b23242fa1772439b863f8d99a0d36ff413668563d3fc4a843841c1"
+sha256_texto: "4f32ad8c4b5d677257d01e23adf1d64d3e23ca3ea35dcb7765ef2d75f1663d19"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/PTG nº 4, de 5 de fevereiro de 2014
@@ -25,6 +25,8 @@ O CHEFE DA SEÇÃO DE CONTROLE E ACOMPANHAMENTO TRIBUTÁRIO - SACAT - DE PONTA G
 
 **Artigo 1º.** Baixada a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, por se encontrar com seu registro cancelado na Junta Comercial do Paraná - JUCEPAR conforme disposto no artigo 27, inciso IV RFB nº 1.183/2011 e de acordo com o apurado no respectivo processo administrativo fiscal.
 
-<table>   <tr>    <td>    <p>CONTRIBUINTE </p>    </td>    <td>    <p>CNPJ </p>    </td>    <td>    <p>PROCESSO Nº </p>    </td>   </tr>   <tr>    <td>    <p>CRB FERREIRA </p>    </td>    <td>    <p>00.115.422/0001-02 </p>    </td>    <td>    <p>10980.011464/2005-21 </p>    </td>   </tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO Nº |
+| --- | --- | --- |
+| CRB FERREIRA | 00.115.422/0001-02 | 10980.011464/2005-21 |
 
 LUIZA HELENA MACHADO DE SOUSA LESSA

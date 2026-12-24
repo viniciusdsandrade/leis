@@ -31,4 +31,13 @@ Diretor-Geral
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Razão Social</p></td><td><p>TAF</p></td><td><p>CNPJ</p></td></tr><tr><td><p>ANCORA TURISMO TRANSPORTE DE PASSAGEIROS LTDA</p></td><td><p>41.9107</p></td><td><p>05.006.880/0001-27</p></td></tr><tr><td><p>CARMEM S. SANTOS TRANSPORTE DE PASSAGEIROS - EIRELI - ME</p></td><td><p>35.9115</p></td><td><p>06.238.187/0001-42</p></td></tr><tr><td><p>EXPRESSO RONDON LTDA</p></td><td><p>41.2702</p></td><td><p>75.776.898/0001-93</p></td></tr><tr><td><p>FW E CRW VIAGENS E TURISMO LTDA</p></td><td><p>41.9258</p></td><td><p>10.895.377/0001-00</p></td></tr><tr><td><p>J. V. S. AGENCIA DE VIAGENS E TURISMO LTDA - ME</p></td><td><p>31.7199</p></td><td><p>13.866.303/0001-33</p></td></tr><tr><td><p>RESENDE E ANDRADE TURISMO LTDA - ME</p></td><td><p>31.9161</p></td><td><p>11.349.257/0001-70</p></td></tr><tr><td><p>RICARDO BARBOSA DOS SANTOS EIRELI ME</p></td><td><p>26.9178</p></td><td><p>05.047.557/0001-00</p></td></tr><tr><td><p>TRANSPORTE TURISMO LTDA</p></td><td><p>43.1010</p></td><td><p>92.772.540/0001-01</p></td></tr></table>
+| Razão Social | TAF | CNPJ |
+| --- | --- | --- |
+| ANCORA TURISMO TRANSPORTE DE PASSAGEIROS LTDA | 41.9107 | 05.006.880/0001-27 |
+| CARMEM S. SANTOS TRANSPORTE DE PASSAGEIROS - EIRELI - ME | 35.9115 | 06.238.187/0001-42 |
+| EXPRESSO RONDON LTDA | 41.2702 | 75.776.898/0001-93 |
+| FW E CRW VIAGENS E TURISMO LTDA | 41.9258 | 10.895.377/0001-00 |
+| J. V. S. AGENCIA DE VIAGENS E TURISMO LTDA - ME | 31.7199 | 13.866.303/0001-33 |
+| RESENDE E ANDRADE TURISMO LTDA - ME | 31.9161 | 11.349.257/0001-70 |
+| RICARDO BARBOSA DOS SANTOS EIRELI ME | 26.9178 | 05.047.557/0001-00 |
+| TRANSPORTE TURISMO LTDA | 43.1010 | 92.772.540/0001-01 |

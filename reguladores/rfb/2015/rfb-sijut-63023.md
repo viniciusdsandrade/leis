@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63023/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63023/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63023"
-sha256_texto: "5eb73743b99e80ca20aeaa93d6472d086d8eb9a73035121379fbcb6159237118"
+sha256_texto: "9a8e7b63da96b52943f6966c1d4bc7e3367365159265be3348c99a0ae448fdce"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ1 nº 99, de 6 de abril de 2015
@@ -25,11 +25,15 @@ A DELEGADA DA RECEITA FEDERAL DO BRASIL NO RIO DE JANEIRO I, no uso de suas atri
 
 **Art. 1º** - TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 22; 37, inciso II; e 39, inciso I; da Instrução Normativa RFB nº 1.470, em virtude de não ter sido localizada em seu domicílio tributário:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>11773.720046/2014-28</p>  			</td>  			<td>  				<p>02.781.690/0001-99</p>  			</td>  			<td>  				<p>ARCO-SUL  				DISTRIBUIDORA DE ALIMENTOS LTDA - ME</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11773.720046/2014-28 | 02.781.690/0001-99 | ARCO-SUL DISTRIBUIDORA DE ALIMENTOS LTDA - ME |
 
 **Art. 2º** -TORNAR INAPTA a inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) da sociedade abaixo, conforme os artigos 37, inciso I, e 38, § 2º, da Instrução Normativa RFB nº 1.470/2014, com redação dada pela Instrução Normativa RFB nº 1.511/2014, em virtude de encontrar-se omissa de declarações e demonstrativos em 2 (dois), ou mais, exercícios consecutivos:
 
-<table>  	<col>  	<col>  	<col>  	<thead>  		<tr>  			<td>  				<p>PROCESSO  				ADMINISTRATIVO</p>  			</td>  			<td>  				<p>INSCRIÇÃO  				CNPJ</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL</p>  			</td>  		</tr>  	</thead>  	<tbody>  		<tr>  			<td>  				<p>11707.720764/2014-98</p>  			</td>  			<td>  				<p>68.583.905/0001-75</p>  			</td>  			<td>  				<p>MTSB  				PARTICIPAÇÕES E EMPREENDIMENTOS LTDA - ME</p>  			</td>  		</tr>  	</tbody>  </table>
+| PROCESSO ADMINISTRATIVO | INSCRIÇÃO CNPJ | NOME EMPRESARIAL |
+| --- | --- | --- |
+| 11707.720764/2014-98 | 68.583.905/0001-75 | MTSB PARTICIPAÇÕES E EMPREENDIMENTOS LTDA - ME |
 
 **Art. 3º** -Este ATO DECLARATÓRIO EXECUTIVO entrará em vigor na data de sua publicação.
 

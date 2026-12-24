@@ -39,7 +39,14 @@ Demonstrações Separadas
 
 Correlação às Normas Internacionais de Contabilidade - IAS 27 (IASB - BV 2012)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Sumário</p></td>      <td rowspan="1" colspan="1"><p>Item</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>OBJETIVO</p></td>      <td rowspan="1" colspan="1"><p>1</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ALCANCE</p></td>      <td rowspan="1" colspan="1"><p>2 - 3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DEFINIÇÕES</p></td>      <td rowspan="1" colspan="1"><p>4 - 8</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ELABORAÇÃO DAS DEMONSTRAÇÕES SEPARADAS</p></td>      <td rowspan="1" colspan="1"><p>9 - 14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIVULGAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>15 - 17</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DISPOSIÇÕES TRANSITÓRIAS</p></td>      <td rowspan="1" colspan="1"><p>18 - 20</p></td>     </tr>    </tbody>   </table>
+| Sumário | Item |
+| --- | --- |
+| OBJETIVO | 1 |
+| ALCANCE | 2 - 3 |
+| DEFINIÇÕES | 4 - 8 |
+| ELABORAÇÃO DAS DEMONSTRAÇÕES SEPARADAS | 9 - 14 |
+| DIVULGAÇÃO | 15 - 17 |
+| DISPOSIÇÕES TRANSITÓRIAS | 18 - 20 |
 
 Objetivo
 

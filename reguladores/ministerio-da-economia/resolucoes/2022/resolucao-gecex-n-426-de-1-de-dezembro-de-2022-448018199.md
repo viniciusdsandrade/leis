@@ -33,8 +33,12 @@ Presidente do Comitê
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8701.95.90</p></td>      <td rowspan="1" colspan="1"><p>003</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex |
+| --- | --- |
+| 8701.95.90 | 003 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>Nº Ex</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8701.95.90</p></td>      <td rowspan="1" colspan="1"><p>015</p></td>      <td rowspan="1" colspan="1"><p>Tratores florestais articulados sobre rodas, com ou sem esteiras, para baldeio de toras de madeira, com ou sem guincho auxiliar de tração, com capacidade de carga igual ou superior a 15t com tração 4 x 6 ou superior, com grua de alcance máximo igual ou superior a 7,5m e garra hidráulica, velocidade máxima de deslocamento inferior a 25km/h, potência do motor superior a 210HP, com transmissão hidrostática de 2 velocidades, denominados tecnicamente "Forwarder".</p></td>     </tr>    </tbody>   </table>
+| NCM | Nº Ex | Descrição |
+| --- | --- | --- |
+| 8701.95.90 | 015 | Tratores florestais articulados sobre rodas, com ou sem esteiras, para baldeio de toras de madeira, com ou sem guincho auxiliar de tração, com capacidade de carga igual ou superior a 15t com tração 4 x 6 ou superior, com grua de alcance máximo igual ou superior a 7,5m e garra hidráulica, velocidade máxima de deslocamento inferior a 25km/h, potência do motor superior a 210HP, com transmissão hidrostática de 2 velocidades, denominados tecnicamente "Forwarder". |

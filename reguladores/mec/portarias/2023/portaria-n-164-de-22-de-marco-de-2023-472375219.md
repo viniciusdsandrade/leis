@@ -25,7 +25,9 @@ A PRESIDENTE DO FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCAÇÃO, no uso de suas 
 
 **Art. 2º** Em cumprimento ao item 7.2 do Edital de Convocação nº 01/2022 - CGPLI, o FNDE torna público que está INVALIDADA a inscrição da obra listada abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO DA OBRA INVALIDADA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>0080P240200000040</p></td>     </tr>    </tbody>   </table>
+CÓDIGO DA OBRA INVALIDADA
+
+0080P240200000040
 
 **Art.3º** A lista completa dos recursos educacionais digitais com inscrições validadas e invalidadas encontra-se disponível no portal do FNDE, em https://www.gov.br/fnde/pt-br/acesso-a-informacao/acoes-e-programas/programas/programas-do-livro/consultas-editais/editais/edital-no-01-2022-cgpli-pnld-2024-2027.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/58763/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/58763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "58763"
-sha256_texto: "d713c96dd75af09ed116ff61e12866169ff012682fcc7bebe8a62cade1ec7935"
+sha256_texto: "eb4adc537d563bc1c1c0025ef71d98b76d40ff1d704f8351226445a03afbb5d9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/MNS nº 165, de 28 de novembro de 2014
@@ -43,8 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 CNPJ da Pessoa Jurídica excluída
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>63.735.419/0001-01</p>  		</td>  		<td>  			<p>84.453.786/0001-92</p>  		</td>  	</tr>  </table>
+| 63.735.419/0001-01 | 84.453.786/0001-92 |
+| --- | --- |
 
 CPF da Pessoa Física excluída
 
-<table>  	<col>  	<tr>  		<td>  			<p>009.037.362-68  			  			</p>  		</td>  	</tr>  </table>
+009.037.362-68

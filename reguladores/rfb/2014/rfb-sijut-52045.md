@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52045/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52045/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52045"
-sha256_texto: "8ff5dcff8a3758b3d0557c2409d056892d7bf0747aaefa18b820a3473b04bf60"
+sha256_texto: "d7c75c070a23707c9e28cd3aa69ac92e4a0ea148540cb609b4a8d31f6867a84e"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CCI nº 15, de 28 de abril de 2014
@@ -27,7 +27,13 @@ O Chefe da EAC-2 da Delegacia da Receita Federal do Brasil em Camaçari/BA, no u
 
 **Art. 2º** - Vincular o presente ADE ao projeto aprovado pela Portaria do Ministério de Minas e Energia (MME) nº 156, de 19/3/2012 (DOU de 21/3/2012), e ao Contrato de Empreitada Integral a Preço Global para a Implantação do Projeto Eólico EOL Chuí II, celebrado entre o interessado e a empresa EÓLICA CHUÍ II S/A, CNPJ nº 14.606.986/0001-52, pessoa jurídica habilitada no REIDI, conforme abaixo:
 
-<table>   <tr>    <td>    <p>Identificação do Projeto</p>    </td>    <td>    <p>EOL CHUÍ II</p>    </td>   </tr>   <tr>    <td>    <p>Localização</p>    </td>    <td>    <p>Município de Chuí/RS</p>    </td>   </tr>   <tr>    <td>    <p>Matrícula CEI</p>    </td>    <td>    <p>51.223.35221/71</p>    </td>   </tr>   <tr>    <td>    <p>Setor da infraestrutura favorecido</p>    </td>    <td>    <p>Energia</p>    </td>   </tr>   <tr>    <td>    <p>Tipo</p>    </td>    <td>    <p>Central Geradora Eólica</p>    </td>   </tr>   <tr>    <td>    <p>Prazo estimado para execução</p>    </td>    <td>    <p>Fevereiro/2015</p>    </td>   </tr>  </table>
+| Identificação do Projeto | EOL CHUÍ II |
+| --- | --- |
+| Localização | Município de Chuí/RS |
+| Matrícula CEI | 51.223.35221/71 |
+| Setor da infraestrutura favorecido | Energia |
+| Tipo | Central Geradora Eólica |
+| Prazo estimado para execução | Fevereiro/2015 |
 
 **Art. 3º** - O prazo para fruição do beneficio extingue-se após decorridos 5 (cinco) anos contados da data da HABILITAÇÃO da pessoa jurídica titular do projeto.
 

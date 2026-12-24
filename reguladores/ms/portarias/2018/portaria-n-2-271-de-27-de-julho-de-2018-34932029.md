@@ -49,6 +49,8 @@ GILBERTO OCCHI
 
 MUNICÍPIO CREDENCIADO - EQUIPE DE SAÚDE BUCAL
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESB 1 Novo Credenciamento</p></td><td><p>ESB 2 Novo Credenciamento</p></td><td><p>Total de ESB 1*</p></td><td><p>Total de ESB 2*</p></td></tr><tr><td><p>AM</p></td><td><p>130260</p></td><td><p>Manaus</p></td><td><p>23</p></td><td><p>0</p></td><td><p>104</p></td><td><p>3</p></td></tr></table>
+| UF | IBGE | Município | ESB 1 Novo Credenciamento | ESB 2 Novo Credenciamento | Total de ESB 1\* | Total de ESB 2\* |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 130260 | Manaus | 23 | 0 | 104 | 3 |
 
 \* Considera o credenciamento autorizado na respectiva Portaria somado aos credenciamentos anteriormente publicados pelo Ministério da Saúde.

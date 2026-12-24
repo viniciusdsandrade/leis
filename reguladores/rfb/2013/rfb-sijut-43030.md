@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43030/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43030/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43030"
-sha256_texto: "d7733e0dbc87473fb3383ff94692d40a7a1e423ec44847731b91f610fdf915b5"
+sha256_texto: "ea4c77be56a9711ee4de73954c8ae07f84e3f3eb7f1344bc415a5c4ae3e97eb3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/LIM nº 2, de 14 de junho de 2013
@@ -37,4 +37,14 @@ JOSUÉ LOPES BARREIRA JÚNIOR
 
 ## ANEXO
 
-<table>   <tr>    <td colspan="3">    <p>Relação do CNPJ das pessoas jurídicas excluídas </p>    </td>   </tr>   <tr>    <td>    <p>00.621.686/0001-38 </p>    </td>    <td>    <p>00.988.820/0001-33 </p>    </td>    <td>    <p>01.604.203/0001-50 </p>    </td>   </tr>   <tr>    <td>    <p>01.645.715/0001-64 </p>    </td>    <td>    <p>03.133.593/0001-52 </p>    </td>    <td>    <p>03.203.369/0001-90 </p>    </td>   </tr>   <tr>    <td>    <p>03.974.021/0001-04 </p>    </td>    <td>    <p>04.770.452/0001-03 </p>    </td>    <td>    <p>53.956.306/0001-82 </p>    </td>   </tr>   <tr>    <td>    <p>69.076.925/0001-12 </p>    </td>    <td>    <p>69.308.195/0001-38 </p>    </td>    <td>    <p>96.467.345/0001-29 </p>    </td>   </tr>   <tr>    <td colspan="3">    <p>Relação dos CPF das pessoas físicas excluídas </p>    </td>   </tr>   <tr>    <td>    <p>017.060.338-50 </p>    </td>    <td>    <p>038.710.978-10 </p>    </td>    <td>    <p>092.153.128-11 </p>    </td>   </tr>   <tr>    <td>    <p>345.444.028-91 </p>    </td>    <td>    <p>386.826.218-00 </p>    </td>    <td>    <p>440.782.268-68 </p>    </td>   </tr>   <tr>    <td>    <p>821.395.128-04 </p>    </td>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+<table>
+<tr><td colspan="3">Relação do CNPJ das pessoas jurídicas excluídas</td></tr>
+<tr><td>00.621.686/0001-38</td><td>00.988.820/0001-33</td><td>01.604.203/0001-50</td></tr>
+<tr><td>01.645.715/0001-64</td><td>03.133.593/0001-52</td><td>03.203.369/0001-90</td></tr>
+<tr><td>03.974.021/0001-04</td><td>04.770.452/0001-03</td><td>53.956.306/0001-82</td></tr>
+<tr><td>69.076.925/0001-12</td><td>69.308.195/0001-38</td><td>96.467.345/0001-29</td></tr>
+<tr><td colspan="3">Relação dos CPF das pessoas físicas excluídas</td></tr>
+<tr><td>017.060.338-50</td><td>038.710.978-10</td><td>092.153.128-11</td></tr>
+<tr><td>345.444.028-91</td><td>386.826.218-00</td><td>440.782.268-68</td></tr>
+<tr><td>821.395.128-04</td><td></td><td></td></tr>
+</table>

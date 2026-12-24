@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69239/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69239/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69239"
-sha256_texto: "408fd7d6647bb1a2d1f562d7b162b4182871d969fe3d6bfa816a47937d6f6745"
+sha256_texto: "57bacf67e6e21a9d54cb0d00cb0b43dc3415a6b5213c320df0f8cffa1aa6098f"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/POA nº 68, de 21 de maio de 2012
@@ -27,7 +27,12 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE com delegação de compe
 
 .
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>87.849.808/0001-26  				  				</p>  			</td>  			<td>  				<p>VONTOPLAST  				PRODUTOS PLÁSTICOS LTDA   				</p>  			</td>  			<td>  				<p>11080.000841/2012-32  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>92.751.239/0001-11  				  				</p>  			</td>  			<td>  				<p>MOTOPEL  				MOTOR PEÇAS PELOTAS S/A   				</p>  			</td>  			<td>  				<p>11080.000849/2012-07  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>92.925.429/0001-08  				  				</p>  			</td>  			<td>  				<p>CLUBE  				DOS JANGADEIROS   				</p>  			</td>  			<td>  				<p>11080.000852/2012-12  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>91.649.814/0001-07  				  				</p>  			</td>  			<td>  				<p>A  				NASI ENGENHARIA LTDA   				</p>  			</td>  			<td>  				<p>11080.000868/2012-25  				  				</p>  			</td>  		</tr>  	</table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 87.849.808/0001-26 | VONTOPLAST PRODUTOS PLÁSTICOS LTDA | 11080.000841/2012-32 |
+| 92.751.239/0001-11 | MOTOPEL MOTOR PEÇAS PELOTAS S/A | 11080.000849/2012-07 |
+| 92.925.429/0001-08 | CLUBE DOS JANGADEIROS | 11080.000852/2012-12 |
+| 91.649.814/0001-07 | A NASI ENGENHARIA LTDA | 11080.000868/2012-25 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

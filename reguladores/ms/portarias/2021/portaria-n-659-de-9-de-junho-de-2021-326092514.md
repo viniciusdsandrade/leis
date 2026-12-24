@@ -33,13 +33,17 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada, do
 
 **Art. 1º** Fica desabilitado o estabelecimento a seguir descrito como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON - com serviço de radioterapia.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Irmandade de Nossa Senhora das Graças/ Hospital Nossa Senha das Graças/Sete Lagoas/MG</p></td>      <td rowspan="1" colspan="1"><p>2206528</p></td>      <td rowspan="1" colspan="1"><p>24.993.560/0001-52</p></td>      <td rowspan="1" colspan="1"><p>17.07</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com serviço de radioterapia</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| Irmandade de Nossa Senhora das Graças/ Hospital Nossa Senha das Graças/Sete Lagoas/MG | 2206528 | 24.993.560/0001-52 | 17.07 | Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com serviço de radioterapia |
 
 **Art. 2º** Fica excluído o código de habilitação 17.07 - UNACON com serviço de radioterapia do Hospital Nossa Senha das Graças.
 
 **Art. 3º** Fica habilitado o estabelecimento a seguir descrito como Unidade de Assistência de Alta Complexidade em Oncologia - UNACON - com serviço de radioterapia.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Razão Social/Nome fantasia/Município/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (CÓDIGO DO CNES)</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO (Descrição)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Hospital Imaculada Conceição/Hospital Imaculada Conceição Curvelo/MG</p></td>      <td rowspan="1" colspan="1"><p>2148293</p></td>      <td rowspan="1" colspan="1"><p>16.881.161/0001-71</p></td>      <td rowspan="1" colspan="1"><p>17.07</p></td>      <td rowspan="1" colspan="1"><p>Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com serviço de radioterapia</p></td>     </tr>    </tbody>   </table>
+| Razão Social/Nome fantasia/Município/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO (CÓDIGO DO CNES) | TIPO DE HABILITAÇÃO (Descrição) |
+| --- | --- | --- | --- | --- |
+| Hospital Imaculada Conceição/Hospital Imaculada Conceição Curvelo/MG | 2148293 | 16.881.161/0001-71 | 17.07 | Unidade de Assistência de Alta Complexidade em Oncologia - UNACON com serviço de radioterapia |
 
 **Art. 4º** O recurso para o custeio da habilitação constante do art. 2º será remanejado do Teto de Média e Alta Complexidade do Município de Sete Lagoas (MG), em virtude da desabilitação do Hospital Nossa Senha das Graças, para o Teto de Média e Alta Complexidade do Município de Curvelo (MG).
 

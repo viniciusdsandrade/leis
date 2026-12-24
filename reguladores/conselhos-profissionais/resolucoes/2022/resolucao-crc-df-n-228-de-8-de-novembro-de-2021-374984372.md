@@ -31,11 +31,32 @@ CONSIDERANDO a manifestação favorável da Câmara de Controle Interno, mediant
 
 RECEITA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas Correntes R$ 7.720.750,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.1</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Contribuições R$ 6.495.880,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.2</p></td>      <td rowspan="1" colspan="1"><p>Exploração de Bens e Serviços R$ 389.361,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.3</p></td>      <td rowspan="1" colspan="1"><p>Financeiras R$ 609.615,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.4</p></td>      <td rowspan="1" colspan="1"><p>Transferências R$ 50.226,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Receitas Correntes R$ 175.668,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2</p></td>      <td rowspan="1" colspan="1"><p>Receitas de Capital R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2</p></td>      <td rowspan="1" colspan="1"><p>Alienações de Bens R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2.01</p></td>      <td rowspan="1" colspan="1"><p>Alienações de Bens Móveis R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2.01.01</p></td>      <td rowspan="1" colspan="1"><p>Equipamentos e Mat. Permanentes R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.2.2.2.01.01.005</p></td>      <td rowspan="1" colspan="1"><p>Veículos R$ 50.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL R$ 7.770.750,00</p></td>     </tr>    </tbody>   </table>
+| 6.2.1 | Receitas Correntes R$ 7.720.750,00 |
+| --- | --- |
+| 6.2.1.1 | Receitas de Contribuições R$ 6.495.880,00 |
+| 6.2.1.2 | Exploração de Bens e Serviços R$ 389.361,00 |
+| 6.2.1.3 | Financeiras R$ 609.615,00 |
+| 6.2.1.4 | Transferências R$ 50.226,00 |
+| 6.2.1.9 | Outras Receitas Correntes R$ 175.668,00 |
+| 6.2.2 | Receitas de Capital R$ 50.000,00 |
+| 6.2.2.2 | Alienações de Bens R$ 50.000,00 |
+| 6.2.2.2.01 | Alienações de Bens Móveis R$ 50.000,00 |
+| 6.2.2.2.01.01 | Equipamentos e Mat. Permanentes R$ 50.000,00 |
+| 6.2.2.2.01.01.005 | Veículos R$ 50.000,00 |
+|  | TOTAL R$ 7.770.750,00 |
 
 Artigo 3º- A Despesa será realizada com observância do seguinte desdobramento sintético: DESPESA
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1</p></td>      <td rowspan="1" colspan="1"><p>Despesas Correntes R$ 7.395.650,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.1</p></td>      <td rowspan="1" colspan="1"><p>Pessoal e Encargos R$ 3.877.880,03</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3</p></td>      <td rowspan="1" colspan="1"><p>Uso de Bens e Serviços R$ 1.777.422,85</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.4</p></td>      <td rowspan="1" colspan="1"><p>Financeiras R$ 141.662,12</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.6</p></td>      <td rowspan="1" colspan="1"><p>Tributária e Contributivas R$ 1.550.385,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.9</p></td>      <td rowspan="1" colspan="1"><p>Outras Despesas Correntes R$ 48.300,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2</p></td>      <td rowspan="1" colspan="1"><p>Despesas de Capital R$ 375.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.2.1</p></td>      <td rowspan="1" colspan="1"><p>Investimentos R$ 375.100,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>TOTAL R$ 7.770.750,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1 | Despesas Correntes R$ 7.395.650,00 |
+| --- | --- |
+| 6.3.1.1 | Pessoal e Encargos R$ 3.877.880,03 |
+| 6.3.1.3 | Uso de Bens e Serviços R$ 1.777.422,85 |
+| 6.3.1.4 | Financeiras R$ 141.662,12 |
+| 6.3.1.6 | Tributária e Contributivas R$ 1.550.385,00 |
+| 6.3.1.9 | Outras Despesas Correntes R$ 48.300,00 |
+| 6.3.2 | Despesas de Capital R$ 375.100,00 |
+| 6.3.2.1 | Investimentos R$ 375.100,00 |
+|  | TOTAL R$ 7.770.750,00 |
 
 Artigo 4°- O presidente fica autorizado a abrir créditos adicionais, obrigatoriamente, com a indicação das fontes de recursos oriundos de anulação parcial ou total de contas, até o limite de 30% (trinta por cento) da despesa fixada.
 

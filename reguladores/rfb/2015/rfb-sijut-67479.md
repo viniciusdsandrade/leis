@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/67479/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/67479/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "67479"
-sha256_texto: "1168c302871e25162cc0f59e910def60d4bd000d8101b6028d9da6bd1f36712e"
+sha256_texto: "ae21c0c149e411fa054a7228f69d546f054de0db83fe918e7e74fcba71c4b253"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 167, de 28 de agosto de 2015
@@ -25,7 +25,13 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL, no uso das atribuiçõ
 
 **Art. 1º** Fica autorizado o fornecimento de 4.128 (quatro mil cento e vinte e oito) selos de controle de Vinho Amarelo ao estabelecimento importador Makonys Importação e Exportação Ltda, inscrito no CNPJ sob nº 06.169.286/0001-10 e Registro Especial de Importador nº 10106/120, para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Gabriel Blanco Mairena Wines, localizado em Federico Serpa, 658, Luján de Cuyo, Mendoza – Argentina:
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do Produto</p>  		</td>  		<td>  			<p>Marca  			Comercial</p>  		</td>  		<td>  			<p>Capacidade  			do recipiente</p>  		</td>  		<td>  			<p>Safra</p>  		</td>  		<td>  			<p>Graduação  			Alcoólica</p>  		</td>  		<td>  			<p>Unidades  			Importadas</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Espumante Brut</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>12,5%</p>  		</td>  		<td>  			<p>264</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Branco Seco Fino Torrontes</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>14,1%</p>  		</td>  		<td>  			<p>504</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Bonarda</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2014</p>  		</td>  		<td>  			<p>14,1%</p>  		</td>  		<td>  			<p>780</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Cabernet Sauvignon</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2015</p>  		</td>  		<td>  			<p>14,1%</p>  		</td>  		<td>  			<p>900</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Vinho  			Tinto Seco Fino Malbec</p>  		</td>  		<td>  			<p>Mairena</p>  		</td>  		<td>  			<p>750  			ml</p>  		</td>  		<td>  			<p>2013</p>  		</td>  		<td>  			<p>14,9%</p>  		</td>  		<td>  			<p>1.680</p>  		</td>  	</tr>  </table>
+| Descrição do Produto | Marca Comercial | Capacidade do recipiente | Safra | Graduação Alcoólica | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Branco Espumante Brut | Mairena | 750 ml | 2015 | 12,5% | 264 |
+| Vinho Branco Seco Fino Torrontes | Mairena | 750 ml | 2014 | 14,1% | 504 |
+| Vinho Tinto Seco Fino Bonarda | Mairena | 750 ml | 2014 | 14,1% | 780 |
+| Vinho Tinto Seco Fino Cabernet Sauvignon | Mairena | 750 ml | 2015 | 14,1% | 900 |
+| Vinho Tinto Seco Fino Malbec | Mairena | 750 ml | 2013 | 14,9% | 1.680 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.
 

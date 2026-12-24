@@ -37,7 +37,25 @@ MEDULA ÓSSEA ALOGÊNICO APARENTADO: 24.02
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 12 PR 11</p></td></tr><tr><td><p>II - responsável técnico: Michel Michels de Oliveira, hematologista e hemoterapeuta, CRM 18284;</p></td></tr><tr><td><p>III - membro: Daniela Carinhanha Setubal, hematologista e hemoterapeuta, CRM 18418;</p></td></tr><tr><td><p>IV - membro: Euripides Ferreira, hematologista e hemoterapeuta, CRM 1722;</p></td></tr><tr><td><p>V - membro: Selmo Minucelli, hematologista e hemoterapeuta, CRM 16897;</p><p>VI - membro: Karina Costa Maia Viana, hematologista e hemoterapeuta, CRM 17900;</p><p>VII - membro: José Zanis Neto, hematologista e hemoterapeuta, CRM 7320;</p></td></tr><tr><td><p>VIII - membro: João Samuel de Holanda Farias , hematologista e hemoterapeuta, CRM 27413;</p><p>IX - membro: Larissa Alessandra Medeiros, hematologista e hemoterapeuta, CRM 22886;</p><p>X - membro: Bruno Francisco Buzetti Spinelli, hematologista e hemoterapeuta, CRM 28314;</p></td></tr></table>
+I - Nº do SNT: 1 21 12 PR 11
+
+II - responsável técnico: Michel Michels de Oliveira, hematologista e hemoterapeuta, CRM 18284;
+
+III - membro: Daniela Carinhanha Setubal, hematologista e hemoterapeuta, CRM 18418;
+
+IV - membro: Euripides Ferreira, hematologista e hemoterapeuta, CRM 1722;
+
+V - membro: Selmo Minucelli, hematologista e hemoterapeuta, CRM 16897;
+
+VI - membro: Karina Costa Maia Viana, hematologista e hemoterapeuta, CRM 17900;
+
+VII - membro: José Zanis Neto, hematologista e hemoterapeuta, CRM 7320;
+
+VIII - membro: João Samuel de Holanda Farias , hematologista e hemoterapeuta, CRM 27413;
+
+IX - membro: Larissa Alessandra Medeiros, hematologista e hemoterapeuta, CRM 22886;
+
+X - membro: Bruno Francisco Buzetti Spinelli, hematologista e hemoterapeuta, CRM 28314;
 
 **Art. 2°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º, 7° e 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

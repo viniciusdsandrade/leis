@@ -27,8 +27,17 @@ FABIO LYRIO SANTOS
 
 Área de Estudo/Disciplina: QUÍMICA - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Q-002</p></td>      <td rowspan="1" colspan="1"><p>Barbara Queiroz Guimarães</p></td>      <td rowspan="1" colspan="1"><p>67,60</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Q-010</p></td>      <td rowspan="1" colspan="1"><p>Thays Cardoso Valim</p></td>      <td rowspan="1" colspan="1"><p>66,00</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| Q-002 | Barbara Queiroz Guimarães | 67,60 | 1º |
+| Q-010 | Thays Cardoso Valim | 66,00 | 2º |
 
 Área de Estudo/Disciplina: MATEMATICA - 40 horas
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>INSC.</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>TOTAL DE PONTOS</p></td>      <td rowspan="1" colspan="1"><p>CLASSIFICAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-005</p></td>      <td rowspan="1" colspan="1"><p>Allan Arnon de Magalhães</p></td>      <td rowspan="1" colspan="1"><p>74,00</p></td>      <td rowspan="1" colspan="1"><p>1º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-013</p></td>      <td rowspan="1" colspan="1"><p>Kaique Matias de Andrade Roberto</p></td>      <td rowspan="1" colspan="1"><p>68,40</p></td>      <td rowspan="1" colspan="1"><p>2º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-019</p></td>      <td rowspan="1" colspan="1"><p>Jonatthan Bayer</p></td>      <td rowspan="1" colspan="1"><p>66,80</p></td>      <td rowspan="1" colspan="1"><p>3º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-020</p></td>      <td rowspan="1" colspan="1"><p>Alexandre Silva dos Reis</p></td>      <td rowspan="1" colspan="1"><p>60,40</p></td>      <td rowspan="1" colspan="1"><p>4º</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>M-008</p></td>      <td rowspan="1" colspan="1"><p>Yeverson Carlos Costa dos Santos</p></td>      <td rowspan="1" colspan="1"><p>54,00</p></td>      <td rowspan="1" colspan="1"><p>5º</p></td>     </tr>    </tbody>   </table>
+| INSC. | NOME | TOTAL DE PONTOS | CLASSIFICAÇÃO |
+| --- | --- | --- | --- |
+| M-005 | Allan Arnon de Magalhães | 74,00 | 1º |
+| M-013 | Kaique Matias de Andrade Roberto | 68,40 | 2º |
+| M-019 | Jonatthan Bayer | 66,80 | 3º |
+| M-020 | Alexandre Silva dos Reis | 60,40 | 4º |
+| M-008 | Yeverson Carlos Costa dos Santos | 54,00 | 5º |

@@ -21,7 +21,16 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA-ANEEL, no uso das atri
 
 **Art. 1º** Fixar a distribuição dos quantitativos de cargos comissionados da ANEEL, conforme quadro abaixo:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>CARGO COMISSIONADO DE</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>QUANTITATIVO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>DIREÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CD I</p><p>CD II</p></td>      <td rowspan="1" colspan="1"><p>01</p><p>04</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GERÊNCIA EXECUTIVA</p></td>      <td rowspan="1" colspan="1"><p>CGE I</p><p>CGE II</p><p>CGE III</p><p>CGE IV</p></td>      <td rowspan="1" colspan="1"><p>14</p><p>04</p><p>13</p><p>34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSESSORIA</p></td>      <td rowspan="1" colspan="1"><p>CA I</p><p>CA II</p><p>CA III</p></td>      <td rowspan="1" colspan="1"><p>01</p><p>08</p><p>14</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>ASSISTÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>CAS II</p></td>      <td rowspan="1" colspan="1"><p>01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TÉCNICO</p></td>      <td rowspan="1" colspan="1"><p>CCT V</p><p>CCT IV</p><p>CCT III</p><p>CCT II</p><p>CCT I</p></td>      <td rowspan="1" colspan="1"><p>15</p><p>93</p><p>03</p><p>26</p><p>66</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="3">QUADRO DEMONSTRATIVO DOS CARGOS COMISSIONADOS</td></tr>
+<tr><td>CARGO COMISSIONADO DE</td><td>CÓDIGO</td><td>QUANTITATIVO</td></tr>
+<tr><td>DIREÇÃO</td><td>CD I<br>CD II</td><td>01<br>04</td></tr>
+<tr><td>GERÊNCIA EXECUTIVA</td><td>CGE I<br>CGE II<br>CGE III<br>CGE IV</td><td>14<br>04<br>13<br>34</td></tr>
+<tr><td>ASSESSORIA</td><td>CA I<br>CA II<br>CA III</td><td>01<br>08<br>14</td></tr>
+<tr><td>ASSISTÊNCIA</td><td>CAS II</td><td>01</td></tr>
+<tr><td>TÉCNICO</td><td>CCT V<br>CCT IV<br>CCT III<br>CCT II<br>CCT I</td><td>15<br>93<br>03<br>26<br>66</td></tr>
+</table>
 
 **Art. 2º** O custo total dos cargos comissionados, com as alterações, passa a ser de R$ 1.367.418,55 (um milhão, trezentos e sessenta e sete mil, quatrocentos e dezoito reais e cinquenta e cinco centavos), inferior ao valor de R$ 1.377.578,83 (um milhão, trezentos e setenta e sete mil, quinhentos e setenta e oito reais e oitenta e três centavos) definido pela Lei nº 9.986/2000.
 

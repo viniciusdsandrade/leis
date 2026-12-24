@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43313/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43313/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43313"
-sha256_texto: "c32272de29193c2bded4cc5f2d3f41a4c68197726f0c1a5cfce3f33eab073a9b"
+sha256_texto: "6223d1106ff074039754a23eead0bce979005db9b10b6ddb6dd3d014b11961e3"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/POA nº 48, de 25 de junho de 2013
@@ -41,4 +41,5 @@ Relação da pessoa jurídica excluída do Parcelamento Especial (Paex).
 
 Duas parcelas consecutivas ou alternadas sem recolhimento ou com recolhimento parcial.
 
-<table>   <tr>    <td>    <p>93.362.069/0001-46 </p>    </td>    <td>    <p>NJ JUNIOR EMPREENDIMENTOS IMOBILIAR </p>    </td>   </tr>  </table>
+| 93.362.069/0001-46 | NJ JUNIOR EMPREENDIMENTOS IMOBILIAR |
+| --- | --- |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/60755/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/60755/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "60755"
-sha256_texto: "06bfd234caaf1dcbc69cea8506658f9ff931f25547f4e4a2f83ef1f71428e854"
+sha256_texto: "0f6201b6c64bca7a4078759ffdc521288fd7ad608330ff4c7ccc106ef462e246"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo IRF/RJO nº 11, de 2 de fevereiro de 2015
@@ -25,7 +25,10 @@ O INSPETOR CHEFE DA RECEITA FEDERAL DO BRASIL NO ESTADO DO RIO DE JANEIRO, no us
 
 **Art. 1º** Incluídos no registro de Ajudantes de Despachante Aduaneiro as seguintes inscrições:
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>Nome</p>  			</td>  			<td>  				<p>CPF</p>  			</td>  			<td>  				<p>Processo</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>LEVI  				ANTONIO MOURA DO NASCIMENTO</p>  			</td>  			<td>  				<p>132.914.257-82</p>  			</td>  			<td>  				<p>10074.720034/2015-07</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>SIDNEY  				DE SENA ARAUJO</p>  			</td>  			<td>  				<p>137.062.967-21</p>  			</td>  			<td>  				<p>10074.720013/2015-83</p>  			</td>  		</tr>  	</table>
+| Nome | CPF | Processo |
+| --- | --- | --- |
+| LEVI ANTONIO MOURA DO NASCIMENTO | 132.914.257-82 | 10074.720034/2015-07 |
+| SIDNEY DE SENA ARAUJO | 137.062.967-21 | 10074.720013/2015-83 |
 
 Art 2º Este ato entra em vigor na data de sua publicação no Diário Oficial da União.
 

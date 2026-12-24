@@ -23,7 +23,13 @@ O PRESIDENTE DO CONSELHO DIRETOR DA AGÊNCIA NACIONAL DE TELECOMUNICAÇÕES, no 
 
 **Art. 2º** Em razão da transformação, o quantitativo final de cargos de Gerência Executiva, códigos CGE-III e CGE-IV, e Cargos Comissionados Técnicos, códigos CCT-V, CCT-IV e CCT-III, estarão distribuídos conforme a tabela abaixo, de modo a alterar o total previsto na Portaria nº 372, de 16 de maio de 2013:
 
-<table><tr></tr><tr><td><p>Código</p></td><td><p>Quantidade após a Portaria nº 408/2019</p></td><td><p>Quantidade proposta</p></td></tr><tr><td><p>CGE-IV</p></td><td><p>2</p></td><td><p>3</p></td></tr><tr><td><p>CGE-III</p></td><td><p>2</p></td><td><p>1</p></td></tr><tr><td><p>CCT-V</p></td><td><p>66</p></td><td><p>67</p></td></tr><tr><td><p>CCT-IV</p></td><td><p>277</p></td><td><p>278</p></td></tr><tr><td><p>CCT-III</p></td><td><p>101</p></td><td><p>100</p></td></tr></table>
+| Código | Quantidade após a Portaria nº 408/2019 | Quantidade proposta |
+| --- | --- | --- |
+| CGE-IV | 2 | 3 |
+| CGE-III | 2 | 1 |
+| CCT-V | 66 | 67 |
+| CCT-IV | 277 | 278 |
+| CCT-III | 101 | 100 |
 
 **Art. 3º** Esta Portaria entrará em vigor na data da sua publicação.
 

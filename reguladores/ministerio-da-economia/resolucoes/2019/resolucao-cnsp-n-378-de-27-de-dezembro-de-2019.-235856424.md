@@ -25,7 +25,15 @@ A SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, na forma do disposto no art. 36
 
 "Art. 47. Os prêmios tarifários, por categoria, ficam estabelecidos conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p><strong>Categorias</strong></p></td><td><p>Prêmios tarifários</p></td></tr><tr><td><p>CAT 01</p></td><td><p>R$ 1,06</p></td></tr><tr><td><p>CAT 02</p></td><td><p>R$ 1,06</p></td></tr><tr><td><p>CAT 03</p></td><td><p>R$ 6,38</p></td></tr><tr><td><p>CAT 04</p></td><td><p>R$ 3,93</p></td></tr><tr><td><p>CAT 08</p></td><td><p>R$ 1,50</p></td></tr><tr><td><p>CAT 09</p></td><td><p>R$ 8,10</p></td></tr><tr><td><p>CAT 10</p></td><td><p>R$ 1,61</p></td></tr></table>
+| **Categorias** | Prêmios tarifários |
+| --- | --- |
+| CAT 01 | R$ 1,06 |
+| CAT 02 | R$ 1,06 |
+| CAT 03 | R$ 6,38 |
+| CAT 04 | R$ 3,93 |
+| CAT 08 | R$ 1,50 |
+| CAT 09 | R$ 8,10 |
+| CAT 10 | R$ 1,61 |
 
 " (NR)
 
@@ -33,7 +41,14 @@ A SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, na forma do disposto no art. 36
 
 "Art. 49. Os percentuais de repasse dos prêmios tarifários arrecadados, na forma da legislação vigente, ficam estabelecidos conforme tabela a seguir:
 
-<table><tr></tr><tr><td><p>Componentes</p></td><td><p><strong>Percentuais (%)</strong></p></td></tr><tr><td><p><strong>SUS</strong></p></td><td><p>45,00</p></td></tr><tr><td><p>DENATRAN</p></td><td><p>5,00</p></td></tr><tr><td><p>DESPESAS ADMINISTRATIVAS</p></td><td><p>0,00</p></td></tr><tr><td><p>Margem de Resultado</p></td><td><p><strong>2,00</strong></p></td></tr><tr><td><p><strong>Corretagem média</strong></p></td><td><p>0,00</p></td></tr><tr><td><p><strong>Sinistros + Despesas com sinistros</strong></p></td><td><p>48,00</p></td></tr></table>
+| Componentes | **Percentuais (%)** |
+| --- | --- |
+| **SUS** | 45,00 |
+| DENATRAN | 5,00 |
+| DESPESAS ADMINISTRATIVAS | 0,00 |
+| Margem de Resultado | **2,00** |
+| **Corretagem média** | 0,00 |
+| **Sinistros + Despesas com sinistros** | 48,00 |
 
 " (NR)
 

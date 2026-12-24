@@ -31,7 +31,9 @@ Considerando a documentação apresentada pelo Município de Adamantina (SP) na 
 
 **Art. 1º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde - Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar, no montante anual de R$ 692.856,05 (seiscentos e noventa e dois mil oitocentos e cinquenta e seis reais e cinco centavos), a ser incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Estado de São Paulo e Município de Adamantina, conforme descrito a seguir:
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>SP</p></td><td><p>350010</p></td><td><p>ADAMANTINA</p></td><td><p>CLINICA NOSSO LAR</p></td><td><p>2082446</p></td><td><p>MUNICIPAL</p></td><td><p>692.856,05</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- |
+| SP | 350010 | ADAMANTINA | CLINICA NOSSO LAR | 2082446 | MUNICIPAL | 692.856,05 |
 
 **Parágrafo único.** O não cumprimento das obrigações dispostas dos art. 340 ao art. 349 da Portaria de Consolidação nº 6/GM/MS, de 28 de setembro de 2017, implicará na suspensão das transferências financeiras.
 

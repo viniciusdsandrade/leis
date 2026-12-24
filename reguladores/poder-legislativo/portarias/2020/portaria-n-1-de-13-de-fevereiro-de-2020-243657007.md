@@ -35,4 +35,18 @@ CÂMARA DOS DEPUTADOS
 
 CRONOGRAMA ANUAL DE DESEMBOLSO MENSAL - 2020
 
-<table><tr><td></td><td></td><td><p>R$1,00</p></td></tr><tr><td><p>MÊS</p></td><td><p>PESSOAL E ENCARGOS SOCIAIS</p></td><td><p>OUTRAS DESPESAS CORRENTES E INVESTIMENTOS</p></td></tr><tr><td><p>Janeiro</p></td><td><p>541.980.000</p></td><td><p>102.862.000</p></td></tr><tr><td><p>Até fevereiro</p></td><td><p>952.160.000</p></td><td><p>205.724.000</p></td></tr><tr><td><p>Até março</p></td><td><p>1.362.340.000</p></td><td><p>308.586.000</p></td></tr><tr><td><p>Até abril</p></td><td><p>1.772.520.000</p></td><td><p>411.448.000</p></td></tr><tr><td><p>Até maio</p></td><td><p>2.182.700.000</p></td><td><p>514.310.000</p></td></tr><tr><td><p>Até junho</p></td><td><p>2.592.880.000</p></td><td><p>617.172.000</p></td></tr><tr><td><p>Até julho</p></td><td><p>3.003.060.000</p></td><td><p>720.034.000</p></td></tr><tr><td><p>Até agosto</p></td><td><p>3.413.240.000</p></td><td><p>822.896.000</p></td></tr><tr><td><p>Até setembro</p></td><td><p>3.823.420.000</p></td><td><p>925.758.000</p></td></tr><tr><td><p>Até outubro</p></td><td><p>4.233.600.000</p></td><td><p>1.028.620.000</p></td></tr><tr><td><p>Até novembro</p></td><td><p>4.643.780.000</p></td><td><p>1.131.482.000</p></td></tr><tr><td><p>Até dezembro</p></td><td><p>5.030.779.616</p></td><td><p>1.234.348.653</p></td></tr></table>
+|  |  | R$1,00 |
+| --- | --- | --- |
+| MÊS | PESSOAL E ENCARGOS SOCIAIS | OUTRAS DESPESAS CORRENTES E INVESTIMENTOS |
+| Janeiro | 541.980.000 | 102.862.000 |
+| Até fevereiro | 952.160.000 | 205.724.000 |
+| Até março | 1.362.340.000 | 308.586.000 |
+| Até abril | 1.772.520.000 | 411.448.000 |
+| Até maio | 2.182.700.000 | 514.310.000 |
+| Até junho | 2.592.880.000 | 617.172.000 |
+| Até julho | 3.003.060.000 | 720.034.000 |
+| Até agosto | 3.413.240.000 | 822.896.000 |
+| Até setembro | 3.823.420.000 | 925.758.000 |
+| Até outubro | 4.233.600.000 | 1.028.620.000 |
+| Até novembro | 4.643.780.000 | 1.131.482.000 |
+| Até dezembro | 5.030.779.616 | 1.234.348.653 |

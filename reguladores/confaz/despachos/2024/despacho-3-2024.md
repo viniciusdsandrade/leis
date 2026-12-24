@@ -27,6 +27,8 @@ I - Constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Software Show Informática LTDA </p> <p>Estrada Antiga de Itu, 140, Estância São Francisco</p> <p>Itapevi/SP</p> <p>CEP: 06695-570</p> </td> <td> <p>51.093.131/0001-00</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0012023</p> <p>Nome: SS PDV</p> <p>Versão: 4.0</p> <p>Código MD5: 85a4424809a729c3bb59a68723089b6e</p> <p>Data do término da análise: 29/11/2023</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Software Show Informática LTDA<br>Estrada Antiga de Itu, 140, Estância São Francisco<br>Itapevi/SP<br>CEP: 06695-570 | 51.093.131/0001-00 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0012023<br>Nome: SS PDV<br>Versão: 4.0<br>Código MD5: 85a4424809a729c3bb59a68723089b6e<br>Data do término da análise: 29/11/2023 |
 
 RENATA LARISSA SILVESTRE

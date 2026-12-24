@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/70077/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/70077/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "70077"
-sha256_texto: "f8d648b1d71da6d9015cfc51de0f8d1cb2ec6998c7f2bfd5ea0c092f226d8c9f"
+sha256_texto: "48e72551cccda664e80bb1be592682608df5db260e73554cd44c23aa9df98988"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo IRF/CTA nº 9, de 3 de dezembro de 2015
@@ -29,6 +29,8 @@ A Inspetora-Chefe da Inspetoria da Receita Federal do Brasil em Curitiba/PR, no 
 
 a
 
-<table>  		<col>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>INTERESSADO</p>  			</td>  			<td>  				<p>CNPJ</p>  			</td>  			<td>  				<p>PROCESSO</p>  			</td>  			<td>  				<p>DATA  				DA INAPTIDÃO</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GARANTIA  				TOTAL LTDA.</p>  			</td>  			<td>  				<p>10.197.224/0001-99</p>  			</td>  			<td>  				<p>15165.720943/2014-51</p>  			</td>  			<td>  				<p>01/10/2012</p>  			</td>  		</tr>  	</table>
+| INTERESSADO | CNPJ | PROCESSO | DATA DA INAPTIDÃO |
+| --- | --- | --- | --- |
+| GARANTIA TOTAL LTDA. | 10.197.224/0001-99 | 15165.720943/2014-51 | 01/10/2012 |
 
 CLÁUDIA REGINA LEÃO DO N. THOMAZ

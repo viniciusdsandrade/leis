@@ -29,4 +29,6 @@ ERNO HARZHEIM
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>PROCESSO</p></td><td><p>NOME</p></td><td><p>RMS</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td></tr><tr><td><p>25000.009425/2018-42</p></td><td><p>ROSALVO FILGUEIRA MAIA NETO</p></td><td><p>2301246</p></td><td><p>CE</p></td><td><p>BARBALHA</p></td></tr></table>
+| PROCESSO | NOME | RMS | UF | MUNICÍPIO |
+| --- | --- | --- | --- | --- |
+| 25000.009425/2018-42 | ROSALVO FILGUEIRA MAIA NETO | 2301246 | CE | BARBALHA |

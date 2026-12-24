@@ -27,7 +27,9 @@ Publica o Credenciamento de Empresa Fabricante - Convertedora de Bobina de Papel
 
 **Nº 92 - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ**, no uso de suas atribuições que lhe são conferidas pelo inciso IX do art. 5º do Regimento deste Conselho, e em cumprimento ao disposto no art. 11 do Ato COTEPE ICMS 4/10, de 11 de março de 2010, publica o credenciamento da empresa fabricante - convertedora a seguir identificada para fabricação de bobinas de papel para uso em equipamento Emissor de Cupom Fiscal - ECF:
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>MAC PAPÉIS INDÚSTRIA E COMÉRCIO LTDA - ME</p> </td> <td> <p>Rua P 15 nº 36 - CEP: 74.543-290 - Goiânia - GO</p> </td> <td> <p>04.991.175/0001-69</p> </td> <td> <p>10.349.446</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| MAC PAPÉIS INDÚSTRIA E COMÉRCIO LTDA - ME | Rua P 15 nº 36 - CEP: 74.543-290 - Goiânia - GO | 04.991.175/0001-69 | 10.349.446 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
 
@@ -41,7 +43,9 @@ No Despacho 92/13, de 2 de maio de 2013, publicado no DOU de 3 de maio de 2013, 
 
 “...
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>MAC PAPÉIS INDÚISTRIA E COMÉRCIO LTDA - ME</p> </td> <td> <p>Rua P 15 nº 36 - CEP: 74.543-290 - Goiânia - GO</p> </td> <td> <p>04.991.175/0001-69</p> </td> <td> <p>10.349.446-4</p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| MAC PAPÉIS INDÚISTRIA E COMÉRCIO LTDA - ME | Rua P 15 nº 36 - CEP: 74.543-290 - Goiânia - GO | 04.991.175/0001-69 | 10.349.446-4 |
 
 ...”,
 
@@ -49,7 +53,9 @@ No Despacho 92/13, de 2 de maio de 2013, publicado no DOU de 3 de maio de 2013, 
 
 “...
 
-<table><tbody><tr><td> <p>DENOMINAÇÃO</p> </td> <td> <p>ENDEREÇO</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSC. ESTADUAL</p> </td> </tr><tr><td> <p>MAC PAPÉIS <strong>INDÚSTRIA</strong> E COMÉRCIO LTDA - ME</p> </td> <td> <p>Rua P 15 nº 36 - CEP: 74.543-290 - Goiânia - GO</p> </td> <td> <p>04.991.175/0001-69</p> </td> <td> <p><strong>10.349.446</strong></p> </td> </tr></tbody></table>
+| DENOMINAÇÃO | ENDEREÇO | CNPJ | INSC. ESTADUAL |
+| --- | --- | --- | --- |
+| MAC PAPÉIS **INDÚSTRIA** E COMÉRCIO LTDA - ME | Rua P 15 nº 36 - CEP: 74.543-290 - Goiânia - GO | 04.991.175/0001-69 | **10.349.446** |
 
 ...”.
 

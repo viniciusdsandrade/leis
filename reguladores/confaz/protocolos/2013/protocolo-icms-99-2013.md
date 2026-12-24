@@ -29,6 +29,10 @@ P R O T O C O L O
 
 ANEXO ÚNICO
 
-<table><tr><td>      <p>       ITEM      </p>     </td>     <td>      <p>       CÓDIGO NCM/SH      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>     <td>      <p>       MVA (%) ORIGINAL      </p>     </td>    </tr><tr><td>      <p>       1      </p>     </td>     <td>      <p>       9404.10.00      </p>     </td>     <td>      <p>       Suportes para cama (somiês), inclusive “Box”      </p>     </td>     <td>      <p>               106,06        </p><p></p>                  </td>    </tr><tr><td>      <p>       2      </p>     </td>     <td>      <p>       9404.2      </p>     </td>     <td>      <p>       Colchões      </p>     </td>     <td>      <p>               83,20        </p><p></p>                  </td>    </tr><tr><td>      <p>       3      </p>     </td>     <td>      <p>       9404.90.00      </p>     </td>     <td>      <p>       Travesseiros e        <em>        pillow       </em>      </p>     </td>     <td>      <p>               79,26        </p><p></p>                  </td>    </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL |
+| --- | --- | --- | --- |
+| 1 | 9404.10.00 | Suportes para cama (somiês), inclusive “Box” | 106,06 |
+| 2 | 9404.2 | Colchões | 83,20 |
+| 3 | 9404.90.00 | Travesseiros e *pillow* | 79,26 |
 
 **Cláusula segunda** Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.

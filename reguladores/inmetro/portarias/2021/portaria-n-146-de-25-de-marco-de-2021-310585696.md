@@ -23,7 +23,9 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - Inmet
 
 **Art. 1º** Tornar pública a renovação de 01 (uma) bolsa concedida por Encomenda, em consonância com os critérios descritos na Portaria Inmetro nº 140, de 22 de maio de 2017, publicada no DOU de 25/05/2017, seção nº 01, páginas nº 42 e 43, por um período de 12 (doze) meses, a contar de 01/03/2021, conforme quadro abaixo.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nome do Bolsista</p></td>      <td rowspan="1" colspan="1"><p>Nível da Bolsa</p></td>      <td rowspan="1" colspan="1"><p>Unidade Responsável</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Michelle Moretzsohn Holperin</p></td>      <td rowspan="1" colspan="1"><p>DCT-2A 60%</p></td>      <td rowspan="1" colspan="1"><p>DCONF</p></td>     </tr>    </tbody>   </table>
+| Nome do Bolsista | Nível da Bolsa | Unidade Responsável |
+| --- | --- | --- |
+| Michelle Moretzsohn Holperin | DCT-2A 60% | DCONF |
 
 **Art. 2º** Esta Portaria entrará em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 1º de março de 2021.
 

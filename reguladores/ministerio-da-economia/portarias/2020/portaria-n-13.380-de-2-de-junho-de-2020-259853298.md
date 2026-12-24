@@ -27,50 +27,269 @@ AMARO LUIZ DE OLIVEIRA GOMES
 
 ## ANEXO I
 
-<table><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>299.886.393</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>32.151.028</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>32.151.028</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>267.735.365</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>267.735.365</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>199.886.393</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>67.848.972</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>299.886.393</p></td></tr></table>
+| ANEXO I | Outras Alterações Orçamentárias |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 299.886.393 |
+| 6.1.0.0.00.00 - Recursos Próprios | 32.151.028 |
+| 6.1.1.0.00.00 - Geração Própria | 32.151.028 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 267.735.365 |
+| 6.2.1.0.00.00 - Tesouro | 267.735.365 |
+| 6.2.1.1.00.00 - Direto | 199.886.393 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 67.848.972 |
+| TOTAL GERAL | 299.886.393 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>32.151.028</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 32.151.028 |
+| --- | --- |
 
-<table><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>267.735.365</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>199.886.393</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>199.886.393</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>199.886.393</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>199.886.393</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>199.886.393</p></td></tr></table>
+| TOTAL DE RECEITAS DE CAPITAL | 267.735.365 |
+| --- | --- |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 199.886.393 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 199.886.393 |
+| 6.2.1.0.00.00 - Tesouro | 199.886.393 |
+| 6.2.1.1.00.00 - Direto | 199.886.393 |
+| TOTAL GERAL | 199.886.393 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>199.886.393</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39212 - Companhia das Docas do Estado da Bahia - CODEBA</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>50.000</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>50.000</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>50.000</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>50.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>50.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 199.886.393 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39212 - Companhia das Docas do Estado da Bahia - CODEBA |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 50.000 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 50.000 |
+| 6.2.1.0.00.00 - Tesouro | 50.000 |
+| 6.2.1.1.00.00 - Direto | 50.000 |
+| TOTAL GERAL | 50.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>50.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>181.120.972</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>181.120.972</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>181.120.972</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>181.120.972</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>181.120.972</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 50.000 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 181.120.972 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 181.120.972 |
+| 6.2.1.0.00.00 - Tesouro | 181.120.972 |
+| 6.2.1.1.00.00 - Direto | 181.120.972 |
+| TOTAL GERAL | 181.120.972 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>181.120.972</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39215 - Companhia Docas do Pará - CDP</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>50.000</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>50.000</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>50.000</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>50.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>50.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 181.120.972 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39215 - Companhia Docas do Pará - CDP |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 50.000 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 50.000 |
+| 6.2.1.0.00.00 - Tesouro | 50.000 |
+| 6.2.1.1.00.00 - Direto | 50.000 |
+| TOTAL GERAL | 50.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>50.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>18.165.421</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>18.165.421</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>18.165.421</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>18.165.421</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>18.165.421</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 50.000 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 18.165.421 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 18.165.421 |
+| 6.2.1.0.00.00 - Tesouro | 18.165.421 |
+| 6.2.1.1.00.00 - Direto | 18.165.421 |
+| TOTAL GERAL | 18.165.421 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>18.165.421</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39217 - Companhia Docas do Rio Grande do Norte - CODERN</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>500.000</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>500.000</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>500.000</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>500.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>500.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 18.165.421 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39217 - Companhia Docas do Rio Grande do Norte - CODERN |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 500.000 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 500.000 |
+| 6.2.1.0.00.00 - Tesouro | 500.000 |
+| 6.2.1.1.00.00 - Direto | 500.000 |
+| TOTAL GERAL | 500.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>500.000</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>32.151.028</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>32.151.028</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>67.848.972</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>67.848.972</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>67.848.972</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>100.000.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 500.000 |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 100.000.000 |
+| 6.1.0.0.00.00 - Recursos Próprios | 32.151.028 |
+| 6.1.1.0.00.00 - Geração Própria | 32.151.028 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 67.848.972 |
+| 6.2.1.0.00.00 - Tesouro | 67.848.972 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 67.848.972 |
+| TOTAL GERAL | 100.000.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>32.151.028</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>67.848.972</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>32.151.028</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>32.151.028</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>67.848.972</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>67.848.972</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>67.848.972</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>100.000.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 32.151.028 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 67.848.972 |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |
+| ANEXO I | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 100.000.000 |
+| 6.1.0.0.00.00 - Recursos Próprios | 32.151.028 |
+| 6.1.1.0.00.00 - Geração Própria | 32.151.028 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 67.848.972 |
+| 6.2.1.0.00.00 - Tesouro | 67.848.972 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 67.848.972 |
+| TOTAL GERAL | 100.000.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>32.151.028</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>67.848.972</p><p></p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 32.151.028 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 67.848.972 |
 
 ## ANEXO II
 
-<table><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>299.886.393</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>124.964.690</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>124.964.690</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>174.921.703</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>174.921.703</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>74.921.703</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>299.886.393</p></td></tr></table>
+| ANEXO II | Outras Alterações Orçamentárias |
+| --- | --- |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 299.886.393 |
+| 6.1.0.0.00.00 - Recursos Próprios | 124.964.690 |
+| 6.1.1.0.00.00 - Geração Própria | 124.964.690 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 174.921.703 |
+| 6.2.1.0.00.00 - Tesouro | 174.921.703 |
+| 6.2.1.1.00.00 - Direto | 100.000.000 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 74.921.703 |
+| TOTAL GERAL | 299.886.393 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>124.964.690</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 124.964.690 |
+| --- | --- |
 
-<table><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>174.921.703</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>199.886.393</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>124.964.690</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>124.964.690</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>74.921.703</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>74.921.703</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>74.921.703</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>199.886.393</p></td></tr></table>
+| TOTAL DE RECEITAS DE CAPITAL | 174.921.703 |
+| --- | --- |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 199.886.393 |
+| 6.1.0.0.00.00 - Recursos Próprios | 124.964.690 |
+| 6.1.1.0.00.00 - Geração Própria | 124.964.690 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 74.921.703 |
+| 6.2.1.0.00.00 - Tesouro | 74.921.703 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 74.921.703 |
+| TOTAL GERAL | 199.886.393 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>124.964.690</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>74.921.703</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 124.964.690 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 74.921.703 |
 
-<table><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39212 - Companhia das Docas do Estado da Bahia - CODEBA</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>50.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>50.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>50.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>50.000</p></td></tr></table>
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| --- | --- |
+| UNIDADE: 39212 - Companhia das Docas do Estado da Bahia - CODEBA |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 50.000 |
+| 6.1.0.0.00.00 - Recursos Próprios | 50.000 |
+| 6.1.1.0.00.00 - Geração Própria | 50.000 |
+| TOTAL GERAL | 50.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>50.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>181.120.972</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>124.364.690</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>124.364.690</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>56.756.282</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>56.756.282</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>56.756.282</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>181.120.972</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 50.000 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39213 - Companhia Docas do Estado de São Paulo - CODESP |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 181.120.972 |
+| 6.1.0.0.00.00 - Recursos Próprios | 124.364.690 |
+| 6.1.1.0.00.00 - Geração Própria | 124.364.690 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 56.756.282 |
+| 6.2.1.0.00.00 - Tesouro | 56.756.282 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 56.756.282 |
+| TOTAL GERAL | 181.120.972 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>124.364.690</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>56.756.282</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39215 - Companhia Docas do Pará - CDP</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>50.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>50.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>50.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>50.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 124.364.690 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 56.756.282 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39215 - Companhia Docas do Pará - CDP |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 50.000 |
+| 6.1.0.0.00.00 - Recursos Próprios | 50.000 |
+| 6.1.1.0.00.00 - Geração Própria | 50.000 |
+| TOTAL GERAL | 50.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>50.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>18.165.421</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>18.165.421</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>18.165.421</p></td></tr><tr><td><p>6.2.1.3.00.00 - Saldos de Exercícios Anteriores</p></td><td><p>18.165.421</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>18.165.421</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 50.000 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39216 - Companhia Docas do Rio de Janeiro - CDRJ |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 18.165.421 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 18.165.421 |
+| 6.2.1.0.00.00 - Tesouro | 18.165.421 |
+| 6.2.1.3.00.00 - Saldos de Exercícios Anteriores | 18.165.421 |
+| TOTAL GERAL | 18.165.421 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>18.165.421</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 39000 - Ministério da Infraestrutura</p></td><td></td></tr><tr><td><p>UNIDADE: 39217 - Companhia Docas do Rio Grande do Norte - CODERN</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>500.000</p></td></tr><tr><td><p>6.1.0.0.00.00 - Recursos Próprios</p></td><td><p>500.000</p></td></tr><tr><td><p>6.1.1.0.00.00 - Geração Própria</p></td><td><p>500.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>500.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 18.165.421 |
+| ÓRGÃO: 39000 - Ministério da Infraestrutura |  |
+| UNIDADE: 39217 - Companhia Docas do Rio Grande do Norte - CODERN |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 500.000 |
+| 6.1.0.0.00.00 - Recursos Próprios | 500.000 |
+| 6.1.1.0.00.00 - Geração Própria | 500.000 |
+| TOTAL GERAL | 500.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>500.000</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>0</p></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>100.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>100.000.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 500.000 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 0 |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 100.000.000 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 100.000.000 |
+| 6.2.1.0.00.00 - Tesouro | 100.000.000 |
+| 6.2.1.1.00.00 - Direto | 100.000.000 |
+| TOTAL GERAL | 100.000.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>100.000.000</p></td></tr><tr><td></td><td></td></tr><tr><td></td><td></td></tr><tr><td><p>ÓRGÃO: 52000 - Ministério da Defesa</p></td><td></td></tr><tr><td><p>UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( CANCELAMENTO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td></td></tr><tr><td><p>QUADRO SÍNTESE POR RECEITA</p></td></tr><tr><td><p>6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.2.1.0.00.00 - Tesouro</p></td><td><p>100.000.000</p></td></tr><tr><td><p>6.2.1.1.00.00 - Direto</p></td><td><p>100.000.000</p></td></tr><tr><td><p>TOTAL GERAL</p></td><td><p>100.000.000</p></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 100.000.000 |
+| ÓRGÃO: 52000 - Ministério da Defesa |  |
+| UNIDADE: 52231 - Empresa Gerencial de Projetos Navais - EMGEPRON |  |
+| ANEXO II | Outras Alterações Orçamentárias |
+| PROGRAMA DE TRABALHO ( CANCELAMENTO ) | Recurso de Todas as Fontes R$ 1,00 |
+| QUADRO SÍNTESE POR RECEITA |  |
+| 6.0.0.0.00.00 - Recursos de Capital - Orçamento de Investimento | 100.000.000 |
+| 6.2.0.0.00.00 - Recursos para Aumento do Patrimônio Líquido | 100.000.000 |
+| 6.2.1.0.00.00 - Tesouro | 100.000.000 |
+| 6.2.1.1.00.00 - Direto | 100.000.000 |
+| TOTAL GERAL | 100.000.000 |
 
-<table><tr><td><p>TOTAL DE RECEITAS CORRENTES</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL DE RECEITAS DE CAPITAL</p></td><td><p>100.000.000</p></td></tr><tr><td></td><td></td></tr></table>
+| TOTAL DE RECEITAS CORRENTES | 0 |
+| --- | --- |
+| TOTAL DE RECEITAS DE CAPITAL | 100.000.000 |

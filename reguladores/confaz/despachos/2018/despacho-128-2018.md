@@ -27,20 +27,30 @@ I - Não constatado “não conformidade”:
 
 a) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Softwarelab Tecnologia Ltda - ME Rua 2 de Setembro, 2.639, Itoupava Norte</p> <p>Blumenau /SC</p> <p>CEP: 89.052-002</p> </td> <td> <p>17.564.682/0001-68</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0592018</p> <p>Nome: BSAGILLEPDV</p> <p>Versão: 4.0</p> <p>Código MD5: EEBFE2161D509DC37E666AF2AA38A588 *BSPAF</p> <p>Data do término da análise: 20/08/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Softwarelab Tecnologia Ltda - ME Rua 2 de Setembro, 2.639, Itoupava Norte<br>Blumenau /SC<br>CEP: 89.052-002 | 17.564.682/0001-68 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0592018<br>Nome: BSAGILLEPDV<br>Versão: 4.0<br>Código MD5: EEBFE2161D509DC37E666AF2AA38A588 \*BSPAF<br>Data do término da análise: 20/08/2018 |
 
 b) Fundação Universitária do Desenvolvimento do Oeste – UNOCHAPECÓ
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Infoger Sistemas Ltda<br> Rua Guaporé, 1040D, Presidente Médici</p> <p>Chapecó/SC</p> <p>CEP: 89.801-101</p> </td> <td> <p>03.657.739/0001-69</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2992018</p> <p>Nome: InfoComFC</p> <p>Versão: 9.1.10.0</p> <p>Código MD5: DCB986E75936DA269A3CFC6AE7D516DC</p> <p>Data do término da análise: 18/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Infoger Sistemas Ltda<br>Rua Guaporé, 1040D, Presidente Médici<br>Chapecó/SC<br>CEP: 89.801-101 | 03.657.739/0001-69 | Laudo de Análise Funcional PAF-ECF registrado sob o número: UNO2992018<br>Nome: InfoComFC<br>Versão: 9.1.10.0<br>Código MD5: DCB986E75936DA269A3CFC6AE7D516DC<br>Data do término da análise: 18/10/2018 |
 
 II - Constatado “não conformidade”:
 
 a) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Workgroup Serviços e Comercio de Produtos de Informática Ltda -ME</p> <p>Avenida Campo Salles, 532, Sala 82, Centro</p> <p>Campinas/SP</p> <p>CEP: 13.010-081</p> </td> <td> <p>00.213.648/0001-46</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL1062017R1</p> <p>Nome: WORKMOTOR</p> <p>Versão: 2.1.4</p> <p>Código MD5: A1874453BE589B5E73F9B6B4435CCC26 *UWKMOTOR</p> <p>Data do término da análise: 04/10/2017</p> </td> </tr><tr><td> <p>Desempenho Consultoria de Informática Ltda- ME</p> <p>Rua Barão de Itapetininga, 255, 8º andar, Sala 813/814, República</p> <p>São Paulo/SP</p> <p>CEP: 01.042-001</p> </td> <td> <p>05.258.974/0001-93</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0682018</p> <p>Nome: SAV MODULO FISCAL</p> <p>Versão: 4.288.400</p> <p>Código MD5: 292A0BD87B32216732774D099C1EE51B *SAVMF</p> <p>Data do término da análise: 14/09/2018</p> </td> </tr><tr><td> <p>Gigatron Franchising Eireli ME Rua Liberdade, 1503, São Cristóvão</p> <p>Birigui/SP</p> <p>CEP: 16.200-374</p> </td> <td> <p>03.368.152/0001-30</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0702018</p> <p>Nome: GIGAHPAF-ECF</p> <p>Versão: 3141150175</p> <p>Código MD5: A732ED02B8DC3D50FAE7C286661B4DD5 *GIGAHPAF_ECF</p> <p>Data do término da análise: 04/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Workgroup Serviços e Comercio de Produtos de Informática Ltda -ME<br>Avenida Campo Salles, 532, Sala 82, Centro<br>Campinas/SP<br>CEP: 13.010-081 | 00.213.648/0001-46 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL1062017R1<br>Nome: WORKMOTOR<br>Versão: 2.1.4<br>Código MD5: A1874453BE589B5E73F9B6B4435CCC26 \*UWKMOTOR<br>Data do término da análise: 04/10/2017 |
+| Desempenho Consultoria de Informática Ltda- ME<br>Rua Barão de Itapetininga, 255, 8º andar, Sala 813/814, República<br>São Paulo/SP<br>CEP: 01.042-001 | 05.258.974/0001-93 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0682018<br>Nome: SAV MODULO FISCAL<br>Versão: 4.288.400<br>Código MD5: 292A0BD87B32216732774D099C1EE51B \*SAVMF<br>Data do término da análise: 14/09/2018 |
+| Gigatron Franchising Eireli ME Rua Liberdade, 1503, São Cristóvão<br>Birigui/SP<br>CEP: 16.200-374 | 03.368.152/0001-30 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0702018<br>Nome: GIGAHPAF-ECF<br>Versão: 3141150175<br>Código MD5: A732ED02B8DC3D50FAE7C286661B4DD5 \*GIGAHPAF\_ECF<br>Data do término da análise: 04/10/2018 |
 
 b) Pontifícia Universidade Católica do Rio Grande do Sul – PUC/RS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Useall Software Ltda</p> <p>Rua Visconde de Cairú, 630, Santa Bárbara</p> <p>Criciúma/SC</p> <p>CEP: 88.804-320</p> </td> <td> <p>03.907.818/0001-80</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0222018</p> <p>Nome: Useall Loja</p> <p>Versão: 1.7.9.0</p> <p>Código MD5: 185c5c4ee46dd2159dfad9b1337c16e3 *Useall_Loja</p> <p>Data do término da análise: 17/10/2018</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Useall Software Ltda<br>Rua Visconde de Cairú, 630, Santa Bárbara<br>Criciúma/SC<br>CEP: 88.804-320 | 03.907.818/0001-80 | Laudo de Análise Funcional PAF-ECF registrado sob o número: PRS0222018<br>Nome: Useall Loja<br>Versão: 1.7.9.0<br>Código MD5: 185c5c4ee46dd2159dfad9b1337c16e3 \*Useall\_Loja<br>Data do término da análise: 17/10/2018 |
 
 BRUNO PESSANHA NEGRIS

@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE AMPLIAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>RN</p></td><td><p>JUNDIA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>14034776000118002</p></td><td><p>24090008</p></td><td><p>131.285,00</p></td><td><p>131.285,00</p></td><td><p>10301201585810024</p></td></tr><tr><td><p>SC</p></td><td><p>FRAIBURGO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE FRAIBURGO</p></td><td><p>10496741000118005</p></td><td><p>29250001</p></td><td><p>149.988,00</p></td><td><p>149.988,00</p></td><td><p>10301201585810042</p></td></tr><tr><td><p>SP</p></td><td><p>PRESIDENTE VENCESLAU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>13799876000118002</p></td><td><p>25340004</p><p>33600007</p></td><td><p>149.976,00</p><p>150.000,00</p></td><td><p>299.976,00</p></td><td><p>10301201585810035</p><p>10301201585810035</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>581.249,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RN | JUNDIA | FUNDO MUNICIPAL DE SAUDE | 14034776000118002 | 24090008 | 131.285,00 | 131.285,00 | 10301201585810024 |
+| SC | FRAIBURGO | FUNDO MUNICIPAL DE SAUDE DE FRAIBURGO | 10496741000118005 | 29250001 | 149.988,00 | 149.988,00 | 10301201585810042 |
+| SP | PRESIDENTE VENCESLAU | FUNDO MUNICIPAL DE SAUDE | 13799876000118002 | 25340004<br>33600007 | 149.976,00<br>150.000,00 | 299.976,00 | 10301201585810035<br>10301201585810035 |
+| TOTAL | 3 PROPOSTAS |  | 581.249,00 |  |  |  |  |

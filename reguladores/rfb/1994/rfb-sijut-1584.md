@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1584/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1584/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1584"
-sha256_texto: "3b49792c5e8f0cab509a94b7f97736ed8222580f87b7f60e2080392154237543"
+sha256_texto: "c76a610fc0e45f4ffac20eb26e8429b9e518a7390246e70b2be5f92a5d58b9e7"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 33, de 14 de março de 1994
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para os dias 17, 18, 21 e 22 de 
 
 DIA CR$ 17/03/94 438,48 18/03/94 445,41 21/03/94 452,45 22/03/94 459,60
 
-<table>      <tbody>        <tr>          <td>                          DIA               CR$          17/03/94          438,48          18/03/94          445,41          21/03/94          452,45          22/03/94          459,60          </td>        </tr>      </tbody>    </table>
+DIA CR$ 17/03/94 438,48 18/03/94 445,41 21/03/94 452,45 22/03/94 459,60
 
 OSIRIS DE AZEVEDO LOPES FILHO

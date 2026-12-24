@@ -37,7 +37,52 @@ CONSIDERANDO o constante dos autos do Processo nº 53500.020152/2012-04, resolve
 
 **Art. 2º** Alterar a tabela de Faixas de radiofrequências utilizáveis por equipamentos de radiação restrita com limites de emissão alternativos, definidos em especificações técnicas, constante do Anexo I ao Regulamento sobre Equipamentos de Radiocomunicação de Radiação Restrita, aprovado pela Resolução nº 680, de 27 de junho de 2017, nos seguintes termos:
 
-<table><tr></tr><tr><td><p>Frequência Inicial</p></td><td><p>Frequência Final</p></td><td><p>Unidade</p></td></tr><tr><td><p>9</p></td><td><p>490</p></td><td><p>kHz</p></td></tr><tr><td><p>13,11</p></td><td><p>13,36</p></td><td><p>MHz</p></td></tr><tr><td><p>13,41</p></td><td><p>14,01</p></td><td><p>MHz</p></td></tr><tr><td><p>26,97</p></td><td><p>27,28</p></td><td><p>MHz</p></td></tr><tr><td><p>40,66</p></td><td><p>40,7</p></td><td><p>MHz</p></td></tr><tr><td><p>43,7</p></td><td><p>47</p></td><td><p>MHz</p></td></tr><tr><td><p>48,7</p></td><td><p>50</p></td><td><p>MHz</p></td></tr><tr><td><p>50,79</p></td><td><p>50,99</p></td><td><p>MHz</p></td></tr><tr><td><p>53,05</p></td><td><p>53,85</p></td><td><p>MHz</p></td></tr><tr><td><p>54</p></td><td><p>73</p></td><td><p>MHz</p></td></tr><tr><td><p>74,6</p></td><td><p>74,8</p></td><td><p>MHz</p></td></tr><tr><td><p>75,2</p></td><td><p>108</p></td><td><p>MHz</p></td></tr><tr><td><p>138</p></td><td><p>149,9</p></td><td><p>MHz</p></td></tr><tr><td><p>150,05</p></td><td><p>156,52475</p></td><td><p>MHz</p></td></tr><tr><td><p>156,52525</p></td><td><p>156,7</p></td><td><p>MHz</p></td></tr><tr><td><p>156,9</p></td><td><p>242,95</p></td><td><p>MHz</p></td></tr><tr><td><p>243</p></td><td><p>322</p></td><td><p>MHz</p></td></tr><tr><td><p>335,4</p></td><td><p>399,9</p></td><td><p>MHz</p></td></tr><tr><td><p>410</p></td><td><p>608</p></td><td><p>MHz</p></td></tr><tr><td><p>614</p></td><td><p>907,5</p></td><td><p>MHz</p></td></tr><tr><td><p>915</p></td><td><p>940</p></td><td><p>MHz</p></td></tr><tr><td><p>944</p></td><td><p>948</p></td><td><p>MHz</p></td></tr><tr><td><p>1910</p></td><td><p>1920</p></td><td><p>MHz</p></td></tr><tr><td><p>2400</p></td><td><p>2.483,5</p></td><td><p>MHz</p></td></tr><tr><td><p>2900</p></td><td><p>3.260</p></td><td><p>MHz</p></td></tr><tr><td><p>3.267</p></td><td><p>3.332</p></td><td><p>MHz</p></td></tr><tr><td><p>3.339</p></td><td><p>3.345,8</p></td><td><p>MHz</p></td></tr><tr><td><p>3.352,5</p></td><td><p>4.200</p></td><td><p>MHz</p></td></tr><tr><td><p>4.400</p></td><td><p>4.800</p></td><td><p>MHz</p></td></tr><tr><td><p>5.150</p></td><td><p>5.350</p></td><td><p>MHz</p></td></tr><tr><td><p>5.460</p></td><td><p>6.650</p></td><td><p>MHz</p></td></tr><tr><td><p>6.675,2</p></td><td><p>8.025</p></td><td><p>MHz</p></td></tr><tr><td><p>8.500</p></td><td><p>9.000</p></td><td><p>MHz</p></td></tr><tr><td><p>9.200</p></td><td><p>9.300</p></td><td><p>MHz</p></td></tr><tr><td><p>9.500</p></td><td><p>10.600</p></td><td><p>MHz</p></td></tr><tr><td><p>18,82</p></td><td><p>18,87</p></td><td><p>GHz</p></td></tr><tr><td><p>19,16</p></td><td><p>19,26</p></td><td><p>GHz</p></td></tr><tr><td><p>22</p></td><td><p>22,01</p></td><td><p>GHz</p></td></tr><tr><td><p>23,12</p></td><td><p>23,6</p></td><td><p>GHz</p></td></tr><tr><td><p>24</p></td><td><p>29</p></td><td><p>GHz</p></td></tr><tr><td><p>46,7</p></td><td><p>46,9</p></td><td><p>GHz</p></td></tr><tr><td><p>57</p></td><td><p>64</p></td><td><p>GHz</p></td></tr><tr><td><p>76</p></td><td><p>77</p></td><td><p>GHz</p></td></tr><tr><td><p>77,5</p></td><td><p>78</p></td><td><p>GHz</p></td></tr></table>
+| Frequência Inicial | Frequência Final | Unidade |
+| --- | --- | --- |
+| 9 | 490 | kHz |
+| 13,11 | 13,36 | MHz |
+| 13,41 | 14,01 | MHz |
+| 26,97 | 27,28 | MHz |
+| 40,66 | 40,7 | MHz |
+| 43,7 | 47 | MHz |
+| 48,7 | 50 | MHz |
+| 50,79 | 50,99 | MHz |
+| 53,05 | 53,85 | MHz |
+| 54 | 73 | MHz |
+| 74,6 | 74,8 | MHz |
+| 75,2 | 108 | MHz |
+| 138 | 149,9 | MHz |
+| 150,05 | 156,52475 | MHz |
+| 156,52525 | 156,7 | MHz |
+| 156,9 | 242,95 | MHz |
+| 243 | 322 | MHz |
+| 335,4 | 399,9 | MHz |
+| 410 | 608 | MHz |
+| 614 | 907,5 | MHz |
+| 915 | 940 | MHz |
+| 944 | 948 | MHz |
+| 1910 | 1920 | MHz |
+| 2400 | 2.483,5 | MHz |
+| 2900 | 3.260 | MHz |
+| 3.267 | 3.332 | MHz |
+| 3.339 | 3.345,8 | MHz |
+| 3.352,5 | 4.200 | MHz |
+| 4.400 | 4.800 | MHz |
+| 5.150 | 5.350 | MHz |
+| 5.460 | 6.650 | MHz |
+| 6.675,2 | 8.025 | MHz |
+| 8.500 | 9.000 | MHz |
+| 9.200 | 9.300 | MHz |
+| 9.500 | 10.600 | MHz |
+| 18,82 | 18,87 | GHz |
+| 19,16 | 19,26 | GHz |
+| 22 | 22,01 | GHz |
+| 23,12 | 23,6 | GHz |
+| 24 | 29 | GHz |
+| 46,7 | 46,9 | GHz |
+| 57 | 64 | GHz |
+| 76 | 77 | GHz |
+| 77,5 | 78 | GHz |
 
 **Art. 3º** Esta Resolução entra em vigor na data de sua publicação.
 

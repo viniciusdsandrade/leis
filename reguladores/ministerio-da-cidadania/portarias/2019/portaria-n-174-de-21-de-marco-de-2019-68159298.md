@@ -27,4 +27,5 @@ JOSÉ PAULO SOARES MARTINS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CAMILA CAVALHEIRO HAMDAN</p></td><td><p>97201839187</p></td><td><p>Artes Visuais</p></td><td><p>Fotografia - Design - Moda - Artes Plásticas - Artes Gráficas - Exposição de Artes - Formação técnica e artística de profissionais. Projeto educativo de artes visuais - Projeto de fomento à cadeia produtiva arte visual.</p></td><td><p>Nível III</p></td></tr></table>
+| CAMILA CAVALHEIRO HAMDAN | 97201839187 | Artes Visuais | Fotografia - Design - Moda - Artes Plásticas - Artes Gráficas - Exposição de Artes - Formação técnica e artística de profissionais. Projeto educativo de artes visuais - Projeto de fomento à cadeia produtiva arte visual. | Nível III |
+| --- | --- | --- | --- | --- |

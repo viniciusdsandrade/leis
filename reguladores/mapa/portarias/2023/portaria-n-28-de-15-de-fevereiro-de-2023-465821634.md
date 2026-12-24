@@ -29,4 +29,6 @@ Marcílio de Sousa Magalhães
 
 ## ANEXO I
 
-<table>    <tbody>     <tr>      <td rowspan="1" colspan="1"><p>Nº DA HABILITAÇÃO NO SSA-MG</p></td>      <td rowspan="1" colspan="1"><p>MÉDICO VETERINÁRIO</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO DA INSCRIÇÃO NO CRMV-MG</p></td>      <td rowspan="1" colspan="1"><p>NÚMERO E UF DA INSCRIÇÃO SECUNDÁRIA NO CRMV</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1228/2023</p></td>      <td rowspan="1" colspan="1"><p>THAÍS BATISTA DUARTE</p></td>      <td rowspan="1" colspan="1"><p>24495</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+| Nº DA HABILITAÇÃO NO SSA-MG | MÉDICO VETERINÁRIO | NÚMERO DA INSCRIÇÃO NO CRMV-MG | NÚMERO E UF DA INSCRIÇÃO SECUNDÁRIA NO CRMV |
+| --- | --- | --- | --- |
+| 1228/2023 | THAÍS BATISTA DUARTE | 24495 | - |

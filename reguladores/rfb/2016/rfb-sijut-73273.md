@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73273/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73273/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73273"
-sha256_texto: "a289715b144dc4ccdf4878329b94a6bad86110fe8cf52b63a8299b37cbbd0140"
+sha256_texto: "59568c54df084914d446fba5b4aee9f9b8af738ba4092cd591a4f6e653ce1eaa"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/CXL nº 34, de 26 de abril de 2016
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL/RS, tendo em vista a co
 
 Art. 1~~º~~ Excluir do Programa de Recuperação Fiscal - REFIS, por estar configurada a hipótese de exclusão prevista no art. 5~~º~~, inciso II, da Lei n~~º~~ 9.964, de 10 de abril de 2000 – inadimplência por três meses consecutivos ou seis meses alternados, o que primeiro ocorrer, relativamente a qualquer dos tributos e das contribuições abrangidos pelo Refis, inclusive os com vencimento após 29 de fevereiro de 2000 – a pessoa jurídica relacionada no quadro abaixo, com efeitos a partir de 01 de maio de 2016, conforme proposta exarada no processo administrativo a seguir indicado.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>94.603.644/0001-18</p>  		</td>  		<td>  			<p>CIVOCAR  			INDÚSTRIA DE COMPONENTES AUTOMOTIVOS LTDA - EPP</p>  		</td>  		<td>  			<p>11020.720800/2016-02</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO |
+| --- | --- | --- |
+| 94.603.644/0001-18 | CIVOCAR INDÚSTRIA DE COMPONENTES AUTOMOTIVOS LTDA - EPP | 11020.720800/2016-02 |
 
 Art. 2~~º~~ Esta Portaria entra em vigor na data de sua publicação.
 

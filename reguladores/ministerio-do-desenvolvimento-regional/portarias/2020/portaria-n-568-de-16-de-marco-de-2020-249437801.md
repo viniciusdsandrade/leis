@@ -37,4 +37,8 @@ ROGÉRIO MARINHO
 
 SELEÇÃO AVANÇAR CIDADES - MOBILIDADE URBANA (GRUPO 02) - PRÓ-TRANSPORTE - SETOR PÚBLICO
 
-<table><tr></tr><tr><td><p>Proponente</p></td><td><p>Protocolo</p></td><td><p>Objeto</p></td><td><p>Agente Financeiro</p></td><td><p>Valor de Financiamento</p></td></tr><tr><td><p>Curitiba-PR</p></td><td><p>3573.2.1802/2019</p></td><td><p>Execução das Obras de Implantação de Três Conjuntos de Estações Tubo no Eixo BRT-Linha Verde: 1. Estação Avenida das Torres 2. Estação Centro Politécnico/UFPR 3. Estação Jardim Botânico</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$ 6.117.231,88</p></td></tr><tr><td><p>São Paulo-SP</p></td><td><p>3796.2.1311/2018</p></td><td><p>Execução de obras e serviços complementares do Corredor da Avenida Chucri Zaidan</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$ 199.994.000,00</p></td></tr><tr><td><p>Serra-ES</p></td><td><p>3371.5.3005/2018</p></td><td><p>Elaboração de Plano de Mobilidade Urbana de Serra-ES</p></td><td><p>Caixa Econômica Federal</p></td><td><p>R$ 3.415.330,04</p></td></tr></table>
+| Proponente | Protocolo | Objeto | Agente Financeiro | Valor de Financiamento |
+| --- | --- | --- | --- | --- |
+| Curitiba-PR | 3573.2.1802/2019 | Execução das Obras de Implantação de Três Conjuntos de Estações Tubo no Eixo BRT-Linha Verde: 1. Estação Avenida das Torres 2. Estação Centro Politécnico/UFPR 3. Estação Jardim Botânico | Caixa Econômica Federal | R$ 6.117.231,88 |
+| São Paulo-SP | 3796.2.1311/2018 | Execução de obras e serviços complementares do Corredor da Avenida Chucri Zaidan | Caixa Econômica Federal | R$ 199.994.000,00 |
+| Serra-ES | 3371.5.3005/2018 | Elaboração de Plano de Mobilidade Urbana de Serra-ES | Caixa Econômica Federal | R$ 3.415.330,04 |

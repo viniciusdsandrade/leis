@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51989/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51989/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51989"
-sha256_texto: "b41859e31415073b12bd6bcd2556bdbc6c156748615a42cf05440a43efc36d4d"
+sha256_texto: "bd5da5003742c524b49dd313913c6fc48e2301fe53e7dd65a53c05ae37c1ebbc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SBC nº 10, de 23 de abril de 2014
@@ -43,4 +43,9 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJ das pessoas jurídicas excluídas.
 
-<table>   <tr>    <td>    <p>00.343.092/0001-02</p>    </td>    <td>    <p>46.565.297/0001-33</p>    </td>    <td>    <p>62.902.747/0001-92</p>    </td>   </tr>   <tr>    <td>    <p>00.507.676/0001-76</p>    </td>    <td>    <p>48.752.042/0001-05</p>    </td>    <td>    <p>64.739.014/0001-04</p>    </td>   </tr>   <tr>    <td>    <p>01.605.802/0001-98</p>    </td>    <td>    <p>52.679.198/0001-85</p>    </td>    <td>    <p>96.249.404/0001-92</p>    </td>   </tr>   <tr>    <td>    <p>01.909.393/0001-13</p>    </td>    <td>    <p>54.515.291/0001-80</p>    </td>    <td>    <p> </p>    </td>   </tr>   <tr>    <td>    <p>03.010.370/0001-06</p>    </td>    <td>    <p>55.062.897/0001-70</p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| 00.343.092/0001-02 | 46.565.297/0001-33 | 62.902.747/0001-92 |
+| --- | --- | --- |
+| 00.507.676/0001-76 | 48.752.042/0001-05 | 64.739.014/0001-04 |
+| 01.605.802/0001-98 | 52.679.198/0001-85 | 96.249.404/0001-92 |
+| 01.909.393/0001-13 | 54.515.291/0001-80 |  |
+| 03.010.370/0001-06 | 55.062.897/0001-70 |  |

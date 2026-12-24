@@ -41,8 +41,12 @@ MARCELO ANTÔNIO CARTAXO QUEIROGA LOPES
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE QUALIFICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEDUZIDO ( ANO R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>351840</p></td>      <td rowspan="1" colspan="1"><p>GUARATINGUETA</p></td>      <td rowspan="1" colspan="1"><p>6898971</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>SRT II</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA Nº 3.707/GM/MS, DE 22 DE DEZEMBRO DE 2020</p></td>      <td rowspan="1" colspan="1"><p>240.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA DE QUALIFICAÇÃO | VALOR A SER DEDUZIDO ( ANO R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 351840 | GUARATINGUETA | 6898971 | MUNICIPAL | SRT II | PORTARIA Nº 3.707/GM/MS, DE 22 DE DEZEMBRO DE 2020 | 240.000,00 |
 
 ## ANEXO II
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR DA HABILITAÇÃO (MÊS)</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO REFERENCIADO</p></td>      <td rowspan="1" colspan="1"><p>VALOR A SER DEVOLVIDO (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>351840</p></td>      <td rowspan="1" colspan="1"><p>GUARATINGUETA</p></td>      <td rowspan="1" colspan="1"><p>6898971</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>SRT II</p></td>      <td rowspan="1" colspan="1"><p>20.000,00</p></td>      <td rowspan="1" colspan="1"><p>1ª PARCELA DE 2021 À 5ª PARCELA DE 2021</p></td>      <td rowspan="1" colspan="1"><p>100.000,00</p><p></p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | VALOR DA HABILITAÇÃO (MÊS) | PERÍODO REFERENCIADO | VALOR A SER DEVOLVIDO (R$) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SP | 351840 | GUARATINGUETA | 6898971 | MUNICIPAL | SRT II | 20.000,00 | 1ª PARCELA DE 2021 À 5ª PARCELA DE 2021 | 100.000,00 |

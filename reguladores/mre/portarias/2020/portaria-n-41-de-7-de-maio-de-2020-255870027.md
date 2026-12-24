@@ -21,7 +21,11 @@ O PRESIDENTE DA FUNDAÇÃO ALEXANDRE DE GUSMÃO - FUNAG, no exercício das atrib
 
 **Art. 1°** Fixar as metas globais para o ciclo de avaliação institucional de desempenho da FUNAG para o período de 7 de maio de 2020 a 6 de maio de 2021, em consonância com o disposto no art. 5°, § 1°, inciso I, do Decreto nº 7.133, de 2010, conforme estabelecido abaixo:
 
-<table><tr></tr><tr><td><p>Indicador</p></td><td><p>Unidade</p></td><td><p>Percentual de execução previsto</p></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>Realização de debates</p></td><td><p>20</p></td><td><p>100%</p></td></tr><tr><td><p>Edição de obras</p></td><td><p>20</p></td><td><p>100%</p></td></tr><tr><td><p>Total</p></td><td><p>40</p></td><td><p>100%</p></td></tr></table>
+| Indicador | Unidade | Percentual de execução previsto |
+| --- | --- | --- |
+| Realização de debates | 20 | 100% |
+| Edição de obras | 20 | 100% |
+| Total | 40 | 100% |
 
 **Art. 2°** Esta portaria entrará em vigor no primeiro dia do mês subsequente à data de publicação ou em seu primeiro dia útil.
 

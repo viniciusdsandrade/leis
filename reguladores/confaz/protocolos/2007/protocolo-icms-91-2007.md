@@ -43,7 +43,13 @@ II - às operações entre industrial ou importador, qualificados como sujeitos 
 
 **§ 1º** Inexistindo o valor de que trata o "caput", a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, acrescido dos valores correspondentes a frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, adicionado da parcela resultante da aplicação, sobre o referido montante, de um dos percentuais indicados na tabela a seguir apresentada:
 
-<table><tbody><tr><td rowspan="3"> <p>ALÍQUOTAS DOS ESTADOS DE ORIGEM</p> </td> <td colspan="2"> <p>PERCENTUAL DE AGREGAÇÃO</p> </td> </tr><tr><td colspan="2"> <p>ALÍQUOTA INTERNA NA UF DE DESTINO</p> </td> </tr><tr><td> <p>17%</p> </td> <td> <p>18%</p> </td> </tr><tr><td> <p>Alíquota interestadual de 12%</p> </td> <td> <p>54,80%</p> </td> <td> <p>56,68%</p> </td> </tr><tr><td> <p>Operações internas</p> </td> <td> <p>46%</p> </td> <td> <p>46%</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="3">ALÍQUOTAS DOS ESTADOS DE ORIGEM</td><td colspan="2">PERCENTUAL DE AGREGAÇÃO</td></tr>
+<tr><td colspan="2">ALÍQUOTA INTERNA NA UF DE DESTINO</td></tr>
+<tr><td>17%</td><td>18%</td></tr>
+<tr><td>Alíquota interestadual de 12%</td><td>54,80%</td><td>56,68%</td></tr>
+<tr><td>Operações internas</td><td>46%</td><td>46%</td></tr>
+</table>
 
 **§ 2º** Na impossibilidade de inclusão do valor do frete na composição da base de cálculo, o recolhimento do imposto correspondente será efetuado pelo estabelecimento destinatário, acrescido do percentual de que trata o parágrafo anterior.
 

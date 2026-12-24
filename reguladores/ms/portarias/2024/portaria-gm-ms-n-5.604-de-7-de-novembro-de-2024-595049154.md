@@ -55,4 +55,9 @@ NÍSIA TRINDADE LIMA
 
 IDENTIFICAÇÕES NACIONAIS DE EQUIPE - INE POR MUNICÍPIO REFERENTE ÀS EQUIPES DE SAÚDE DA FAMÍLIA - ESF PARA FINS DA TRANSFERÊNCIA DOS INCENTIVOS DE CUSTEIO FEDERAL, ACOMPANHAMENTO, MONITORAMENTO E AVALIAÇÃO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INE</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IED</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431980</p></td>      <td rowspan="1" colspan="1"><p>SÃO VICENTE DO SUL</p></td>      <td rowspan="1" colspan="1"><p>0002445263</p></td>      <td rowspan="1" colspan="1"><p>Equipe de Saúde da Família</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>1 MUNICÍPIO</p></td>      <td rowspan="1" colspan="2"><p>1 eSF</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>MUNICÍPIO</td><td>INE</td><td>DESCRIÇÃO</td><td>IED</td></tr>
+<tr><td>RS</td><td>431980</td><td>SÃO VICENTE DO SUL</td><td>0002445263</td><td>Equipe de Saúde da Família</td><td>3</td></tr>
+<tr><td colspan="3">1 MUNICÍPIO</td><td colspan="2">1 eSF</td><td>-</td></tr>
+</table>

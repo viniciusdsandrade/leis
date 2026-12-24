@@ -43,4 +43,6 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>DESCRIÇÃO</p></td><td><p>PORTARIA HABILITA ÇÃO EM CUSTEIO</p></td><td><p>INCENTIVO FINANCEIRO DE HABILITA ÇÃO ANUAL R$</p></td><td><p>VALOR ANUAL DE INCREMENTO DEVIDO À AMAZÔNIA LEGAL R$</p></td><td><p>VALOR ANUAL DO INCREMENTO DE CUSTEIO EM 2013 R$</p></td><td><p>VALOR ANUAL DE DECRÉSCIMO DE CUSTEIO DE 2015 R$</p></td><td><p>VALOR ANUAL DO REPASSE A SER SUSPENSO R$</p></td></tr><tr><td><p>171510</p></td><td><p>TO</p></td><td><p>NOVO ACORDO</p></td><td><p>6999530</p></td><td><p>MUNICIPAL</p></td><td><p>USB</p></td><td><p>Portaria nº 262/GM/MS, de 13 de fevereiro de 2012</p></td><td><p>150.000,00</p></td><td><p>45.000,00</p></td><td><p>141.750,00</p></td><td><p>132.000,00</p></td><td><p>204.750,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | DESCRIÇÃO | PORTARIA HABILITA ÇÃO EM CUSTEIO | INCENTIVO FINANCEIRO DE HABILITA ÇÃO ANUAL R$ | VALOR ANUAL DE INCREMENTO DEVIDO À AMAZÔNIA LEGAL R$ | VALOR ANUAL DO INCREMENTO DE CUSTEIO EM 2013 R$ | VALOR ANUAL DE DECRÉSCIMO DE CUSTEIO DE 2015 R$ | VALOR ANUAL DO REPASSE A SER SUSPENSO R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 171510 | TO | NOVO ACORDO | 6999530 | MUNICIPAL | USB | Portaria nº 262/GM/MS, de 13 de fevereiro de 2012 | 150.000,00 | 45.000,00 | 141.750,00 | 132.000,00 | 204.750,00 |

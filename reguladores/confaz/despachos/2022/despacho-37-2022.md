@@ -27,6 +27,8 @@ I - Não constatada “não conformidade”:
 
 a) Instituto Filadélfia de Londrina - UNIFIL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>GPE Comercio de Roupas e Acessorios Eireli</p> <p>R Brigadeiro Franco, 2300, Centro</p> <p>Curitiba/PR</p> <p>CEP: 80.250-030</p> </td> <td> <p>33.141.620/0001-08</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0012022</p> <p>Nome: VND</p> <p>Versão: 6.0</p> <p>Código MD5: 7c0e0d32e6fa37ed87e6081d3c444c5f</p> <p>Data do término da análise: 09/06/2022</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| GPE Comercio de Roupas e Acessorios Eireli<br>R Brigadeiro Franco, 2300, Centro<br>Curitiba/PR<br>CEP: 80.250-030 | 33.141.620/0001-08 | Laudo de Análise Funcional PAF-ECF registrado sob o número: IFL0012022<br>Nome: VND<br>Versão: 6.0<br>Código MD5: 7c0e0d32e6fa37ed87e6081d3c444c5f<br>Data do término da análise: 09/06/2022 |
 
 CARLOS HENRIQUE DE AZEVEDO OLIVEIRA

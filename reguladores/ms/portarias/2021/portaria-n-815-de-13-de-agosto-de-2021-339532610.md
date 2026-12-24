@@ -43,4 +43,6 @@ SERGIO YOSHIMASA OKANE
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>Nº PROPOSTA SAIPS</p></td>      <td rowspan="1" colspan="1"><p>Nível de Referência</p></td>      <td rowspan="1" colspan="1"><p>Código de Desabilitação</p></td>      <td rowspan="1" colspan="1"><p>Código de Habilitação</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Juiz de Fora</p></td>      <td rowspan="1" colspan="1"><p>Santa Casa de Misericórdia de Juiz de Fora</p></td>      <td rowspan="1" colspan="1"><p>2153882</p></td>      <td rowspan="1" colspan="1"><p>Municipal</p></td>      <td rowspan="1" colspan="1"><p>41473</p></td>      <td rowspan="1" colspan="1"><p>Tipo 1</p></td>      <td rowspan="1" colspan="1"><p>14.01</p></td>      <td rowspan="1" colspan="1"><p>14.13</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº PROPOSTA SAIPS | Nível de Referência | Código de Desabilitação | Código de Habilitação |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Juiz de Fora | Santa Casa de Misericórdia de Juiz de Fora | 2153882 | Municipal | 41473 | Tipo 1 | 14.01 | 14.13 |

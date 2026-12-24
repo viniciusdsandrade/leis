@@ -37,7 +37,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 04 SP 34</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>VI - membro: Marcelo Perosa de Miranda, cirurgião geral, CRM 65380-SP;.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 04 SP 34
+
+VI - membro: Marcelo Perosa de Miranda, cirurgião geral, CRM 65380-SP;.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

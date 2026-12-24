@@ -25,7 +25,29 @@ CONSIDERANDO, as atribuições legais e a competência outorgada ao Conselho Fed
 
 **Art. 1º** Fixar o valor das anuidades, taxas, emolumentos e multas, nos termos da tabela infra para aplicabilidade e cobrança pelos Conselhos Regionais de Biomedicina das pessoas físicas e jurídicas.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Pessoas Físicas</p></td>      <td rowspan="1" colspan="1"><p>2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Biomédicos</p></td>      <td rowspan="1" colspan="1"><p>R$ 600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tecnólogos da Área de Saúde</p></td>      <td rowspan="1" colspan="1"><p>R$ 297,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Técnicos da Área de Saúde</p></td>      <td rowspan="1" colspan="1"><p>R$ 176,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Pessoas Jurídicas (valor do capital social registrado)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Até R$ 9.162,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 631,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 9.162,01 a R$ 50.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 786,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 50.000,01 a R$ 91.620,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.011,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>De R$ 91.620,01 a R$ 458.100,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.311,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Acima de R$ 458.100,01</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.701,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>Emolumentos</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição e/ou reingresso de pessoa física</p></td>      <td rowspan="1" colspan="1"><p>R$ 113,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Inscrição e/ou reingresso de pessoa jurídica</p></td>      <td rowspan="1" colspan="1"><p>R$ 233,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição de 1ª ou 2ª via, ou substituição da Cédula de identidade profissional</p></td>      <td rowspan="1" colspan="1"><p>R$ 113,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição de certidão ou certificado de registro</p></td>      <td rowspan="1" colspan="1"><p>R$ 112,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Expedição de 2ª via de certificado de registro de Responsabilidade técnica</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de transferência</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de expediente</p></td>      <td rowspan="1" colspan="1"><p>R$ 109,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Taxa de remessa</p></td>      <td rowspan="1" colspan="1"><p>R$ 36,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Certidões on-line</p></td>      <td rowspan="1" colspan="1"><p>Isentas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Pessoas Físicas</td><td>2025</td></tr>
+<tr><td>Biomédicos</td><td>R$ 600,00</td></tr>
+<tr><td>Tecnólogos da Área de Saúde</td><td>R$ 297,00</td></tr>
+<tr><td>Técnicos da Área de Saúde</td><td>R$ 176,00</td></tr>
+<tr><td colspan="2">Pessoas Jurídicas (valor do capital social registrado)</td></tr>
+<tr><td>Até R$ 9.162,00</td><td>R$ 631,00</td></tr>
+<tr><td>De R$ 9.162,01 a R$ 50.000,00</td><td>R$ 786,00</td></tr>
+<tr><td>De R$ 50.000,01 a R$ 91.620,00</td><td>R$ 1.011,00</td></tr>
+<tr><td>De R$ 91.620,01 a R$ 458.100,00</td><td>R$ 1.311,00</td></tr>
+<tr><td>Acima de R$ 458.100,01</td><td>R$ 1.701,00</td></tr>
+<tr><td colspan="2">Emolumentos</td></tr>
+<tr><td>Inscrição e/ou reingresso de pessoa física</td><td>R$ 113,00</td></tr>
+<tr><td>Inscrição e/ou reingresso de pessoa jurídica</td><td>R$ 233,00</td></tr>
+<tr><td>Expedição de 1ª ou 2ª via, ou substituição da Cédula de identidade profissional</td><td>R$ 113,00</td></tr>
+<tr><td>Expedição de certidão ou certificado de registro</td><td>R$ 112,00</td></tr>
+<tr><td>Expedição de 2ª via de certificado de registro de Responsabilidade técnica</td><td>R$ 109,00</td></tr>
+<tr><td>Taxa de transferência</td><td>R$ 109,00</td></tr>
+<tr><td>Taxa de expediente</td><td>R$ 109,00</td></tr>
+<tr><td>Taxa de remessa</td><td>R$ 36,00</td></tr>
+<tr><td>Certidões on-line</td><td>Isentas</td></tr>
+</table>
 
 **Art. 2º** A anuidade das filiais é de 50% (cinquenta por cento) do valor pago a esse título pela matriz, por estabelecimento.
 

@@ -33,7 +33,11 @@ Considerando a correspondente avaliação pela Coordenação-Geral de Urgência 
 
 **Art. 1º** Ficam habilitados e reclassificados os leito da Unidade de Terapia Intensiva - UTI Adulto Tipo II, do estabelecimento descrito a seguir.
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº DE LEITOS</p></td><td><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td><td><p>CÓDIGO E DESCRIÇÃO DO INCENTIVO</p></td><td><p>IMPACTO FINANCEIRO ANUAL RAU</p></td><td><p>IMPACTO FINANCEIRO DA PORTARIA GM/MS Nº 1.276 DE 26 DE JUNHO DE 2013</p></td><td><p>COMPLEMENTO DE CUSTEIO RAU (R$)</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>RJ</p></td><td><p>330000</p></td><td><p>RIO DE JANEIRO</p></td><td><p>INST EST DE CARDIOLOGIA ALOYSIO DE CASTRO</p></td><td><p>2269678</p></td><td><p>ESTADUAL</p></td><td><p>1</p></td><td><p>26.01 - UTI II ADULTO</p></td><td><p>82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA</p></td><td><p>262.800,00</p></td><td><p>-</p></td><td><p>-</p></td><td><p>262.800,00</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td><p>17</p></td><td><p>-</p></td><td><p>-</p></td><td><p>4.467.600,00</p></td><td><p>689.356,80</p></td><td><p>3.778.243,20</p></td><td><p>3.778.243,20</p></td></tr><tr><td><p>TOTAL</p></td><td><p>4.041.043,20</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | Nº DE LEITOS | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DO INCENTIVO | IMPACTO FINANCEIRO ANUAL RAU | IMPACTO FINANCEIRO DA PORTARIA GM/MS Nº 1.276 DE 26 DE JUNHO DE 2013 | COMPLEMENTO DE CUSTEIO RAU (R$) | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RJ | 330000 | RIO DE JANEIRO | INST EST DE CARDIOLOGIA ALOYSIO DE CASTRO | 2269678 | ESTADUAL | 1 | 26.01 - UTI II ADULTO | 82.18 - UTI REDE DE URGÊNCIA E EMERGÊNCIA | 262.800,00 | - | - | 262.800,00 |
+|  |  |  |  |  |  | 17 | - | - | 4.467.600,00 | 689.356,80 | 3.778.243,20 | 3.778.243,20 |
+| TOTAL | 4.041.043,20 |  |  |  |  |  |  |  |  |  |  |  |
 
 **Parágrafo único.** Os leitos tipo I (Cód. 26.96), ora reclassificados no caput desse artigo, deverão ser desabilitados do CNES.
 

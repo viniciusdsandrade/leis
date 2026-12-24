@@ -21,7 +21,9 @@ O SECRETÁRIO DO PATRIMÔNIO DA UNIÃO DO MINISTÉRIO DA GESTÃO E DA INOVAÇÃO
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União em Minas Gerais a realizar os procedimentos para Regularização Fundiária de Interesse Específico, mediante venda direta, do bem a seguir discriminado, na forma do art. 8º da Lei nº 13.240, de 30 de dezembro de 2015, observando-se, no que couber, o disposto na Lei nº 13.465, de 11 de julho de 2017, na Lei nº 9.636, de 15 de maio de 1998, e nas demais normas aplicáveis:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Item</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Área</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>Inconfidentes</p></td>      <td rowspan="1" colspan="1"><p>Rua Sargento Mor Toledo Piza, nº 326, constituído pelo Lote nº 16 - Quadra 03</p></td>      <td rowspan="1" colspan="1"><p>24.669</p></td>      <td rowspan="1" colspan="1"><p>Cartório de Registro de Imóveis da Comarca de Ouro Fino/MG</p></td>      <td rowspan="1" colspan="1"><p>Casa</p></td>      <td rowspan="1" colspan="1"><p>218,16 m²</p></td>     </tr>    </tbody>   </table>
+| Item | UF | Município | Logradouro | Matrícula | Cartório | Descrição | Área |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | MG | Inconfidentes | Rua Sargento Mor Toledo Piza, nº 326, constituído pelo Lote nº 16 - Quadra 03 | 24.669 | Cartório de Registro de Imóveis da Comarca de Ouro Fino/MG | Casa | 218,16 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

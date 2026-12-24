@@ -61,4 +61,9 @@ GILBERTO OCCHI
 
 ENTES HABILITADOS A RECEBEREM RECURSOS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>PROGRAMA ORÇAMENTÁRIO</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MG</p></td><td><p>UNAI</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE UNAI</p></td><td><p>20597480000118017</p></td><td><p>249.924,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td><p>RJ</p></td><td><p>NOVA IGUACU</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>10497795000118023</p></td><td><p>222.000,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td><p>RO</p></td><td><p>CACOAL</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE CACOAL</p></td><td><p>19112323000118003</p></td><td><p>240.000,00</p></td><td><p>0000</p></td><td><p>10302201520R40001</p></td></tr><tr><td></td><td></td><td><p>TOTAL</p></td><td><p>3 PROPOSTA(S)</p></td><td><p>711.924,00</p></td><td></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | VALOR TOTAL DA PROPOSTA (R$) | PROGRAMA ORÇAMENTÁRIO | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- |
+| MG | UNAI | FUNDO MUNICIPAL DE SAUDE DE UNAI | 20597480000118017 | 249.924,00 | 0000 | 10302201520R40001 |
+| RJ | NOVA IGUACU | FUNDO MUNICIPAL DE SAUDE | 10497795000118023 | 222.000,00 | 0000 | 10302201520R40001 |
+| RO | CACOAL | FUNDO MUNICIPAL DE SAUDE DE CACOAL | 19112323000118003 | 240.000,00 | 0000 | 10302201520R40001 |
+|  |  | TOTAL | 3 PROPOSTA(S) | 711.924,00 |  |  |

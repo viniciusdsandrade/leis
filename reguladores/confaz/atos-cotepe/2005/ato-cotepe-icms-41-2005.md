@@ -25,7 +25,18 @@ baixado_em: 2026-11-28
 
 “
 
-<table><tr><td colspan="2">     <p>             <strong>        CALENDÁRIO    2005        </strong></p><p></p>                      </td>   </tr><tr><td>     <p>             <strong>        INCISOS DA    CLÁUSULA DÉCIMA SEXTA        </strong></p><p></p>                      </td>    <td>     <p>             <strong>        MÊS DE    TRANSMISSÃO       </strong>                   </p><p></p>               </td>   </tr><tr><td>     <p>                            </p><p></p>                      </td>    <td>     <p>             <strong>        NOV        </strong></p><p></p>                      </td>   </tr><tr><td>     <p>             I       </p><p></p>               </td>    <td>     <p>             1       </p><p></p>               </td>   </tr><tr><td>     <p>             II       </p><p></p>               </td>    <td>     <p>             2 e 3       </p><p></p>               </td>   </tr><tr><td>     <p>             III       </p><p></p>               </td>    <td>     <p>             4       </p><p></p>               </td>   </tr><tr><td>     <p>             IV       </p><p></p>               </td>    <td>     <p>             Até dia 4       </p><p></p>               </td>   </tr><tr><td>     <p>             V - a       </p><p></p>               </td>    <td>     <p>             Até dia 13       </p><p></p>               </td>   </tr><tr><td>     <p>             V - b       </p><p></p>               </td>    <td>     <p>             Até dia 23       </p><p></p>               </td>   </tr><tr><td>     <p>                    </p><p></p>               </td>    <td>     <p>                    </p><p></p>               </td>   </tr></table>
+<table>
+<tr><td colspan="2"><strong>CALENDÁRIO 2005</strong></td></tr>
+<tr><td><strong>INCISOS DA CLÁUSULA DÉCIMA SEXTA</strong></td><td><strong>MÊS DE TRANSMISSÃO</strong></td></tr>
+<tr><td></td><td><strong>NOV</strong></td></tr>
+<tr><td>I</td><td>1</td></tr>
+<tr><td>II</td><td>2 e 3</td></tr>
+<tr><td>III</td><td>4</td></tr>
+<tr><td>IV</td><td>Até dia 4</td></tr>
+<tr><td>V - a</td><td>Até dia 13</td></tr>
+<tr><td>V - b</td><td>Até dia 23</td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 ”.
 

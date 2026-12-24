@@ -23,11 +23,17 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, tendo em vista 
 
 Art. 1oFica alterada para dois por cento as alíquotas ad valorem do Imposto de Importação das mercadorias classificadas nos seguintes códigos da Nomenclatura Comum do Mercosul - NCM, pelo prazo de doze meses, conforme quotas discriminadas na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>2921.51.33</p></td><td><p>N-(1,3-Dimetilbutil)-N'-fenil-<em>p</em>-fenilenodiamina</p></td><td><p>10.440 toneladas</p></td></tr><tr><td><p>3919.90.90</p></td><td><p>Outras</p></td><td></td></tr><tr><td></td><td><p>Ex 001 - Laminados de politereftalato de etileno, autoadesivos, em rolos de largura igual ou superior a 910 mm, mas inferior ou igual a 1.830 mm, com tratamento de superfície para proporcionar controle térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil.</p></td><td><p>200 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 2921.51.33 | N-(1,3-Dimetilbutil)-N'-fenil-*p*-fenilenodiamina | 10.440 toneladas |
+| 3919.90.90 | Outras |  |
+|  | Ex 001 - Laminados de politereftalato de etileno, autoadesivos, em rolos de largura igual ou superior a 910 mm, mas inferior ou igual a 1.830 mm, com tratamento de superfície para proporcionar controle térmico, controle de luminosidade e filtragem de raios UVA e UVB, concebidos para revestimento de vidros dos tipos utilizados em veículos automóveis ou na construção civil. | 200 toneladas |
 
 Art. 2oFica alterada para dois por cento a alíquota ad valorem do Imposto de Importação da mercadoria classificada no seguinte código da Nomenclatura Comum do Mercosul - NCM, pelo prazo de setenta e sete dias, conforme quota discriminada na tabela abaixo:
 
-<table><tr></tr><tr><td><p>NCM</p></td><td><p>DESCRIÇÃO</p></td><td><p>QUOTA</p></td></tr><tr><td><p>2933.71.00</p></td><td><p>-- 6-Hexanolactama (epsilon-caprolactama)</p></td><td><p>667 toneladas</p></td></tr></table>
+| NCM | DESCRIÇÃO | QUOTA |
+| --- | --- | --- |
+| 2933.71.00 | -- 6-Hexanolactama (epsilon-caprolactama) | 667 toneladas |
 
 Art. 3oAs alíquotas correspondentes aos códigos acima, da Nomenclatura Comum do Mercosul - NCM, ficam assinaladas com o sinal gráfico \*\*, enquanto vigorarem as referidas reduções tarifárias.
 

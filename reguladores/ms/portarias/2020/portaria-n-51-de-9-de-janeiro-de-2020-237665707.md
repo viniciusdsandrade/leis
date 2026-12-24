@@ -43,4 +43,6 @@ JOÃO GABBARDO DOS REIS
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>Nº PROPOSTA SAIPS</p></td><td><p>CUSTEIO</p></td><td><p>CÓDIGO DE INCENTIVO QUALIFICAÇÃO</p></td><td><p>AMAZÔNIA LEGAL</p></td><td><p>INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$</p></td></tr><tr><td><p>355240</p></td><td><p>SP</p></td><td><p>Sumaré</p></td><td><p>2825260</p></td><td><p>Municipal</p></td><td><p>111475</p></td><td><p>Opção VIII</p></td><td><p>82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII</p></td><td><p>NÃO</p></td><td><p>3.000.000,00</p></td></tr></table>
+| IBGE | UF | MUNICÍPIO | CNES | GESTÃO | Nº PROPOSTA SAIPS | CUSTEIO | CÓDIGO DE INCENTIVO QUALIFICAÇÃO | AMAZÔNIA LEGAL | INCENTIVO FINANCEIRO DE QUALIFICAÇÃO ANUAL R$ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 355240 | SP | Sumaré | 2825260 | Municipal | 111475 | Opção VIII | 82.03 - QUALIFICAÇÃO UPA 24h NOVA - OPÇÃO VIII | NÃO | 3.000.000,00 |

@@ -29,4 +29,33 @@ GEORGE SOARES
 
 ## ANEXOS
 
-<table><tr><td><p>ÓRGÃO: 55000 - Ministério do Desenvolvimento Social</p></td></tr><tr><td><p>UNIDADE: 55902 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO I</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( ACRÉSCIMO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>4.698.707.385</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E81</p></td><td><p>Benefícios Previdenciários Urbanos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.698.707.385</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E81 0001</p></td><td><p>Benefícios Previdenciários Urbanos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.698.707.385</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>180</p></td><td><p>169.292.039</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>186</p></td><td><p>2.482.691.252</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>300</p></td><td><p>1.910.629.094</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>363</p></td><td><p>136.095.000</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>4.698.707.385</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.698.707.385</p></td></tr><tr><td><p></p></td><td></td></tr><tr><td><p>ÓRGÃO: 55000 - Ministério do Desenvolvimento Social</p></td></tr><tr><td><p>UNIDADE: 55902 - Fundo do Regime Geral de Previdência Social</p></td><td></td></tr><tr><td><p>ANEXO II</p></td><td><p>Outras Alterações Orçamentárias</p></td></tr><tr><td><p>PROGRAMA DE TRABALHO ( REDUÇÃO )</p></td><td><p>Recurso de Todas as Fontes R$ 1,00</p></td></tr><tr><td><p>FUNCIONAL</p></td><td><p>PROGRAMÁTICA</p></td><td><p>PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO</p></td><td><p>E</p><p>S</p><p>F</p></td><td><p>G</p><p>N</p><p>D</p></td><td><p>R</p><p>P</p></td><td><p>M</p><p>O</p><p>D</p></td><td><p>I</p><p>U</p></td><td><p>F</p><p>T</p><p>E</p></td><td><p>VALOR</p></td></tr><tr><td><p>2061</p></td><td><p>Previdência Social</p></td><td><p>4.698.707.385</p></td></tr><tr><td></td><td></td><td><p>Operações Especiais</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E81</p></td><td><p>Benefícios Previdenciários Urbanos</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.698.707.385</p></td></tr><tr><td><p>09 271</p></td><td><p>2061 0E81 0001</p></td><td><p>Benefícios Previdenciários Urbanos - Nacional</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>4.698.707.385</p></td></tr><tr><td></td><td></td><td></td><td><p>S</p></td><td><p>3</p></td><td><p>1</p></td><td><p>90</p></td><td><p>0</p></td><td><p>954</p></td><td><p>4.698.707.385</p></td></tr><tr><td><p>TOTAL - FISCAL</p></td><td><p>0</p></td></tr><tr><td><p>TOTAL - SEGURIDADE</p></td><td><p>4.698.707.385</p></td></tr><tr><td><p>TOTAL - GERAL</p></td><td><p>4.698.707.385</p></td></tr></table>
+| ÓRGÃO: 55000 - Ministério do Desenvolvimento Social |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UNIDADE: 55902 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO I | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( ACRÉSCIMO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2061 | Previdência Social | 4.698.707.385 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 0E81 | Benefícios Previdenciários Urbanos |  |  |  |  |  |  | 4.698.707.385 |
+| 09 271 | 2061 0E81 0001 | Benefícios Previdenciários Urbanos - Nacional |  |  |  |  |  |  | 4.698.707.385 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 180 | 169.292.039 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 186 | 2.482.691.252 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 300 | 1.910.629.094 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 363 | 136.095.000 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 4.698.707.385 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.698.707.385 |  |  |  |  |  |  |  |  |
+| ÓRGÃO: 55000 - Ministério do Desenvolvimento Social |  |  |  |  |  |  |  |  |  |
+| UNIDADE: 55902 - Fundo do Regime Geral de Previdência Social |  |  |  |  |  |  |  |  |  |
+| ANEXO II | Outras Alterações Orçamentárias |  |  |  |  |  |  |  |  |
+| PROGRAMA DE TRABALHO ( REDUÇÃO ) | Recurso de Todas as Fontes R$ 1,00 |  |  |  |  |  |  |  |  |
+| FUNCIONAL | PROGRAMÁTICA | PROGRAMA/AÇÃO/LOCALIZADOR/PRODUTO | E<br>S<br>F | G<br>N<br>D | R<br>P | M<br>O<br>D | I<br>U | F<br>T<br>E | VALOR |
+| 2061 | Previdência Social | 4.698.707.385 |  |  |  |  |  |  |  |
+|  |  | Operações Especiais |  |  |  |  |  |  |  |
+| 09 271 | 2061 0E81 | Benefícios Previdenciários Urbanos |  |  |  |  |  |  | 4.698.707.385 |
+| 09 271 | 2061 0E81 0001 | Benefícios Previdenciários Urbanos - Nacional |  |  |  |  |  |  | 4.698.707.385 |
+|  |  |  | S | 3 | 1 | 90 | 0 | 954 | 4.698.707.385 |
+| TOTAL - FISCAL | 0 |  |  |  |  |  |  |  |  |
+| TOTAL - SEGURIDADE | 4.698.707.385 |  |  |  |  |  |  |  |  |
+| TOTAL - GERAL | 4.698.707.385 |  |  |  |  |  |  |  |  |

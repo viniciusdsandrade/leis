@@ -27,18 +27,28 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>VISUAL MIX SOLUCOES LTDA</p> </td> <td> <p>04.965.410/0001-28</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0872017, nome: VISUALSTORE2, versão: 100.24.34, código MD-5:</p> <p>E2B4174B8D96BB134C5984110EF40DE0 *PDVLINUX</p> </td> </tr><tr><td> <p>J.N. Moura Informática Ltda ME</p> </td> <td> <p>64.152.986/0001-06</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: POL0842017, nome: PDV MOURA, versão: 1.7, código MD-5:</p> <p>140B3C9C5F4D1193919D0C77E7DBAA34 *PDVS</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| VISUAL MIX SOLUCOES LTDA | 04.965.410/0001-28 | Laudo de Análise Funcional de PAF-ECF número: POL0872017, nome: VISUALSTORE2, versão: 100.24.34, código MD-5:<br>E2B4174B8D96BB134C5984110EF40DE0 \*PDVLINUX |
+| J.N. Moura Informática Ltda ME | 64.152.986/0001-06 | Laudo de Análise Funcional de PAF-ECF número: POL0842017, nome: PDV MOURA, versão: 1.7, código MD-5:<br>140B3C9C5F4D1193919D0C77E7DBAA34 \*PDVS |
 
 2.Fundação Instituto Nacional de Telecomunicações - INA
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Unisys Brasil Ltda.</p> <p> </p> </td> <td> <p> </p> <p>33.426.420/0025-60</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: INA0052017, nome: TPLinux_AT, versão: AT.13.c00, código MD-5:</p> <p>D58189B9EB80B3788D1A85CA463D93CD</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Unisys Brasil Ltda. | 33.426.420/0025-60 | Laudo de Análise Funcional de PAF-ECF número: INA0052017, nome: TPLinux\_AT, versão: AT.13.c00, código MD-5:<br>D58189B9EB80B3788D1A85CA463D93CD |
 
 3\. Pontifícia Universidade Católica do Rio grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Tecnnicon Sistemas Gerenciaias Ltda</p> <p> </p> </td> <td> <p>93.070.159/0001-63</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0082017,nome: TECNICON PAF-ECF, versão: 2017.0.06.0, código</p> <p> MD-5:</p> <p>db303254318f114361699d5cad76f31d</p> <p>*TecniconEcf</p> </td> </tr><tr><td> <p>Partner Sistemas de Informação Ltda</p> <p> </p> </td> <td> <p>00.829.816/0001-22</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0102017,nome: VERSA- PAF, versão: 2.9.0, códigoMD-5:</p> <p>a1f3dc02856de2ee66af9c368e89eba85</p> <p>*VERSAPDV</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Tecnnicon Sistemas Gerenciaias Ltda | 93.070.159/0001-63 | Laudo de Análise Funcional de PAF-ECF número:PRS0082017,nome: TECNICON PAF-ECF, versão: 2017.0.06.0, código<br>MD-5:<br>db303254318f114361699d5cad76f31d<br>\*TecniconEcf |
+| Partner Sistemas de Informação Ltda | 00.829.816/0001-22 | Laudo de Análise Funcional de PAF-ECF número:PRS0102017,nome: VERSA- PAF, versão: 2.9.0, códigoMD-5:<br>a1f3dc02856de2ee66af9c368e89eba85<br>\*VERSAPDV |
 
 4\. Instituto Filadélfia de Londrina - IFL
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>PRIMERTECH COMERCIO DE EQUIPAMENTOS DE</p> <p>INFORMATICA LTDA</p> </td> <td> <p>18.522.777/0001-81</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número: IFL0132017, nome: FIREPDV, versão: 2017.0.6, código MD-5:</p> <p>5DEF6E62AC7878991A66213DE89C90AB</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| PRIMERTECH COMERCIO DE EQUIPAMENTOS DE<br>INFORMATICA LTDA | 18.522.777/0001-81 | Laudo de Análise Funcional de PAF-ECF número: IFL0132017, nome: FIREPDV, versão: 2017.0.6, código MD-5:<br>5DEF6E62AC7878991A66213DE89C90AB |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

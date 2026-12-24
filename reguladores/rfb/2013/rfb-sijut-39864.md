@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39864/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39864/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39864"
-sha256_texto: "d3897d3c487a577ae5bdb728d993699ca4950e636c88f1809730dba0bed17e48"
+sha256_texto: "677868ee6f9dfd8af070b4e8d4b6818c64a875a406fbbe48861747970f44ffb6"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/JNE nº 1, de 26 de fevereiro de 2013
@@ -43,4 +43,4 @@ Saldo devedor equivalente a, pelo menos, três parcelas consecutivasdo Paes.
 
 Relação dos CNPJ das pessoas jurídicas excluídas
 
-<table>   <tr>    <td>    <p>07.573.579/0001-20 </p>    </td>   </tr>  </table>
+07.573.579/0001-20

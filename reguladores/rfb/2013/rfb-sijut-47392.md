@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47392/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47392/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47392"
-sha256_texto: "ce6bd08b8dc3be0b8b7b80ac6af1ff45cc4cfe059be71d501548d9bdbc477d03"
+sha256_texto: "d21620c3f9ccef98c0a2d58390d9ada54d240854c5b5976431f33101f935187c"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CXL nº 228, de 29 de outubro de 2013
@@ -25,6 +25,9 @@ O DELEGADO SUBSTITUTO DA RECEITA FEDERAL DO BRASIL EM CAXIAS DO SUL (RS), no uso
 
 Artigo único. Fica autorizado o fornecimento de 2.100 selos de controle Vinho Amarelo ao estabelecimento importador Layoanny Importadora Ltda, inscrito no CNPJ sob nº 15.803.934/0001-39 e Registro Especial de Importador nº 10106/417 para selagem no exterior dos produtos abaixo relacionados, produzidos e engarrafados por Sandra Mabel Ponce Jujuy - 2283-CP8332 General Roço - Rio Negro - Argentina.
 
-<table>   <tr>    <td>    <p>Produto </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Capacidade </p>    </td>    <td>    <p>Graduação Alcoólica </p>    </td>    <td>    <p>Safra </p>    </td>    <td>    <p>Unidades Importadas </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Tinto Seco Fino Pinot    Noir </p>    </td>    <td>    <p>Miras </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2011 </p>    </td>    <td>    <p>1.800 </p>    </td>   </tr>   <tr>    <td>    <p>Vinho Branco Seco Fino    Chardonnay </p>    </td>    <td>    <p>Miras </p>    </td>    <td>    <p>750 ml </p>    </td>    <td>    <p>13,5º </p>    </td>    <td>    <p>2012 </p>    </td>    <td>    <p>300 </p>    </td>   </tr>  </table>
+| Produto | Marca Comercial | Capacidade | Graduação Alcoólica | Safra | Unidades Importadas |
+| --- | --- | --- | --- | --- | --- |
+| Vinho Tinto Seco Fino Pinot Noir | Miras | 750 ml | 13,5º | 2011 | 1.800 |
+| Vinho Branco Seco Fino Chardonnay | Miras | 750 ml | 13,5º | 2012 | 300 |
 
 VALMOR JOSÉ LÁZZARI

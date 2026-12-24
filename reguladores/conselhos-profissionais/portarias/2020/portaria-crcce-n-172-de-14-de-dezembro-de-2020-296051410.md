@@ -21,11 +21,17 @@ O Presidente do CONSELHO REGIONAL DE CONTABILIDADE DO CEARÁ, no exercício de s
 
 **Art. 1º** -Fica aberto o crédito adicional suplementar no valor de R$ 2.600,00 (dois mil e seiscentos reais) para a seguinte dotação em cumprimento a Lei 4.320/64:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.003</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇOS ADVOCATÍCIOS</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.023</p></td>      <td rowspan="1" colspan="1"><p>SEGUROS DE BENS MÓVEIS</p></td>      <td rowspan="1" colspan="1"><p>600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.044</p></td>      <td rowspan="1" colspan="1"><p>IMPRESSOS GRÁFICOS</p></td>      <td rowspan="1" colspan="1"><p>1.000,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>TOTAL SUPLEMENTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>2.600,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.003 | SERVIÇOS ADVOCATÍCIOS | 1.000,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.023 | SEGUROS DE BENS MÓVEIS | 600,00 |
+| 6.3.1.3.02.01.044 | IMPRESSOS GRÁFICOS | 1.000,00 |
+| 6.3.1.3.02.01.001 | TOTAL SUPLEMENTAÇÃO | 2.600,00 |
 
 **Art. 2º** - Os recursos para cobertura deste crédito suplementar serão provenientes da anulação parcial das seguintes dotações:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.021</p></td>      <td rowspan="1" colspan="1"><p>SERV. APOIO ADM. OPERACIONAL</p></td>      <td rowspan="1" colspan="1"><p>2.600,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>6.3.1.3.02.01.001</p></td>      <td rowspan="1" colspan="1"><p>TOTAL ANULAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>2.600,00</p></td>     </tr>    </tbody>   </table>
+| 6.3.1.3.02.01.021 | SERV. APOIO ADM. OPERACIONAL | 2.600,00 |
+| --- | --- | --- |
+| 6.3.1.3.02.01.001 | TOTAL ANULAÇÃO | 2.600,00 |
 
 **Art. 3º** - Esta Portaria entra em vigor na data de sua assinatura.
 

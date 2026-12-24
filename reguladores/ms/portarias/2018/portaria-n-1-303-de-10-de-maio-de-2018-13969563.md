@@ -55,8 +55,14 @@ GILBERTO OCCHI
 
 ## ANEXO I — HABILITAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Habilitação</p></td><td><p>Classificação anterior da Habilitação</p></td><td><p>Nova Classificação da Habilitação</p></td><td><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>PropostaSAIPS</p></td></tr><tr><td><p>MG</p></td><td><p>Contagem</p></td><td><p>3118601</p></td><td><p>2189860</p></td><td><p>Portaria nº 3.058/GM/MS, de 27/12/2012</p></td><td><p>UPA 24h - Porte I</p></td><td><p>UPA 24h - Opção V</p></td><td><p>R$ 900.000,00</p></td><td><p>25000.001348/ 201378</p></td><td><p>Municipal</p></td><td><p>82.42</p></td><td><p>17751</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$ 900.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Habilitação | Classificação anterior da Habilitação | Nova Classificação da Habilitação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | CÓD | PropostaSAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Contagem | 3118601 | 2189860 | Portaria nº 3.058/GM/MS, de 27/12/2012 | UPA 24h - Porte I | UPA 24h - Opção V | R$ 900.000,00 | 25000.001348/ 201378 | Municipal | 82.42 | 17751 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | R$ 900.000,00 |  |  |  |  |  |  |
 
 ## ANEXO II — QUALIFICAÇÃO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Portaria de Qualificação</p></td><td><p>Classificação anterior da Qualificação</p></td><td><p>Nova Classificaçãoda Qualificação</p></td><td><p>Valor do acréscimo anual no Teto MAC</p><p></p></td><td><p>SIPAR</p></td><td><p>Gestão</p></td><td><p>CÓD</p></td><td><p>Proposta SAIPS</p></td></tr><tr><td><p>MG</p></td><td><p>Contagem</p></td><td><p>3118601</p></td><td><p>2189860</p></td><td><p>Portaria nº 1.472/GM/MS de 13/06/2017</p></td><td><p>UPA 24h - Porte I</p></td><td><p>UPA 24h - Opção V</p></td><td><p>R$660.000,00</p></td><td><p>25000.001348/ 201378</p></td><td><p>Municipal</p></td><td><p>82.02</p><p></p></td><td><p>18773</p></td></tr><tr><td><p></p></td><td><p>TOTAL IMPACTO ANUAL</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p>R$660.000,00</p></td><td><p></p></td><td><p></p></td><td><p></p></td><td><p></p></td></tr></table>
+| UF | Município | IBGE | CNES | Portaria de Qualificação | Classificação anterior da Qualificação | Nova Classificaçãoda Qualificação | Valor do acréscimo anual no Teto MAC | SIPAR | Gestão | CÓD | Proposta SAIPS |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| MG | Contagem | 3118601 | 2189860 | Portaria nº 1.472/GM/MS de 13/06/2017 | UPA 24h - Porte I | UPA 24h - Opção V | R$660.000,00 | 25000.001348/ 201378 | Municipal | 82.02 | 18773 |
+|  | TOTAL IMPACTO ANUAL |  |  |  | R$660.000,00 |  |  |  |  |  |  |

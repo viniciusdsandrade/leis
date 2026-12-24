@@ -29,4 +29,6 @@ NÉSIO FERNANDES
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>PROCESSO RMS</p></td>      <td rowspan="1" colspan="1"><p>CPF</p></td>      <td rowspan="1" colspan="1"><p>NOME</p></td>      <td rowspan="1" colspan="1"><p>RMS</p></td>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>INÍCIO DE ATIVIDADES</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25000.216895/2018-61</p></td>      <td rowspan="1" colspan="1"><p>XXX.670.125-XX</p></td>      <td rowspan="1" colspan="1"><p>PRISCILA VIEIRA OLIVEIRA</p></td>      <td rowspan="1" colspan="1"><p>2902319</p></td>      <td rowspan="1" colspan="1"><p>BA</p></td>      <td rowspan="1" colspan="1"><p>CAMPO BELO</p></td>      <td rowspan="1" colspan="1"><p>10/07/2023</p></td>     </tr>    </tbody>   </table>
+| PROCESSO RMS | CPF | NOME | RMS | UF | MUNICÍPIO | INÍCIO DE ATIVIDADES |
+| --- | --- | --- | --- | --- | --- | --- |
+| 25000.216895/2018-61 | XXX.670.125-XX | PRISCILA VIEIRA OLIVEIRA | 2902319 | BA | CAMPO BELO | 10/07/2023 |

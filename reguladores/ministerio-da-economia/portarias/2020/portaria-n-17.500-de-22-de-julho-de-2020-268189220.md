@@ -31,4 +31,96 @@ ALEX BOLSAS
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>GERÊNCIA</p><p>REGIONAL</p></td><td><p>MUNICÍPIOS</p><p>JURISDICIONADOS</p></td><td><p>AGÊNCIA</p><p>REGIONAL</p></td></tr><tr><td><p>Cabo Frio</p></td><td><p>Araruama</p></td><td></td></tr><tr><td></td><td><p>Armação dos Búzios</p></td><td><p>Armação dos Búzios</p></td></tr><tr><td></td><td><p>Arraial do Cabo</p></td><td></td></tr><tr><td></td><td><p>Cabo Frio</p></td><td></td></tr><tr><td></td><td><p>Carapebus</p></td><td></td></tr><tr><td></td><td><p>Casemiro de Abreu</p></td><td></td></tr><tr><td></td><td><p>Conceição de Macabu</p></td><td></td></tr><tr><td></td><td><p>Iguaba Grande</p></td><td></td></tr><tr><td></td><td><p>Macaé</p></td><td><p>Macaé</p></td></tr><tr><td></td><td><p>Quissamã</p></td><td></td></tr><tr><td></td><td><p>Rio das Ostras</p></td><td><p>Rio das Ostras</p></td></tr><tr><td></td><td><p>São da Pedro da Aldeia</p></td><td><p>São da Pedro da Aldeia</p></td></tr><tr><td></td><td><p>Saquarema</p></td><td><p>Saquarema</p></td></tr><tr><td><p>Campos dos Goytacazes</p></td><td><p>Campos dos Goytacazes</p></td><td></td></tr><tr><td></td><td><p>Cardoso Moreira</p></td><td></td></tr><tr><td></td><td><p>São Fidélis</p></td><td><p>São Fidélis</p></td></tr><tr><td></td><td><p>São Francisco de Itabapoana</p></td><td></td></tr><tr><td></td><td><p>São João da Barra</p></td><td></td></tr><tr><td><p>Duque de Caxias</p></td><td><p>Belford Roxo</p></td><td><p>Belford Roxo</p></td></tr><tr><td></td><td><p>Duque de Caxias</p></td><td></td></tr><tr><td></td><td><p>Guapimirim</p></td><td></td></tr><tr><td></td><td><p>Magé</p></td><td><p>Magé</p></td></tr><tr><td></td><td><p>São João de Meriti</p></td><td><p>São João de Meriti</p></td></tr><tr><td><p>Itaguaí</p></td><td><p>Angra dos Reis</p></td><td><p>Angra dos Reis</p></td></tr><tr><td></td><td><p>Itaguaí</p></td><td></td></tr><tr><td></td><td><p>Mangaratiba</p></td><td></td></tr><tr><td></td><td><p>Parati</p></td><td><p>Parati</p></td></tr><tr><td></td><td><p>Seropédica</p></td><td></td></tr><tr><td><p>Itaperuna</p></td><td><p>Aperibé</p></td><td></td></tr><tr><td></td><td><p>Bom Jesus de Itabapoana</p></td><td><p>Bom Jesus de Itabapoana</p></td></tr><tr><td></td><td><p>Cambuci</p></td><td></td></tr><tr><td></td><td><p>Italva</p></td><td></td></tr><tr><td></td><td><p>Itaocara</p></td><td></td></tr><tr><td></td><td><p>Itaperuna</p></td><td></td></tr><tr><td></td><td><p>Lage de Muriaé</p></td><td></td></tr><tr><td></td><td><p>Miracema</p></td><td></td></tr><tr><td></td><td><p>Natividade</p></td><td></td></tr><tr><td></td><td><p>Porciúncula</p></td><td></td></tr><tr><td></td><td><p>Santo Antônio de Pádua</p></td><td><p>Santo Antônio de Pádua</p></td></tr><tr><td></td><td><p>São José de Ubá</p></td><td></td></tr><tr><td></td><td><p>Varre-Sai</p></td><td></td></tr><tr><td><p>Niterói</p></td><td><p>Itaboraí</p></td><td><p>Itaboraí</p></td></tr><tr><td></td><td><p>Maricá</p></td><td></td></tr><tr><td></td><td><p>Niterói</p></td><td></td></tr><tr><td></td><td><p>Rio Bonito</p></td><td><p>Rio Bonito</p></td></tr><tr><td></td><td><p>São Gonçalo</p></td><td><p>São Gonçalo e Alcântara</p></td></tr><tr><td></td><td><p>Silva Jardim</p></td><td></td></tr><tr><td></td><td><p>Tanguá</p></td><td></td></tr><tr><td><p>Nova Friburgo</p></td><td><p>Bom Jardim</p></td><td></td></tr><tr><td></td><td><p>Cachoeiras de Macacu</p></td><td><p>Cachoeiras de Macacu</p></td></tr><tr><td></td><td><p>Cantagalo</p></td><td><p>Cantagalo</p></td></tr><tr><td></td><td><p>Carmo</p></td><td></td></tr><tr><td></td><td><p>Cordeiro</p></td><td></td></tr><tr><td></td><td><p>Duas Barras</p></td><td></td></tr><tr><td></td><td><p>Macuco</p></td><td></td></tr><tr><td></td><td><p>Nova Friburgo</p></td><td></td></tr><tr><td></td><td><p>Santa Maria Madalena</p></td><td></td></tr><tr><td></td><td><p>São Sebastião do Alto</p></td><td></td></tr><tr><td></td><td><p>Sumidouro</p></td><td></td></tr><tr><td></td><td><p>Trajano de Moraes</p></td><td></td></tr><tr><td><p>Nova Iguaçu</p></td><td><p>Japeri</p></td><td></td></tr><tr><td></td><td><p>Mesquita</p></td><td><p>Mesquita</p></td></tr><tr><td></td><td><p>Nilópolis</p></td><td></td></tr><tr><td></td><td><p>Nova Iguaçu</p></td><td></td></tr><tr><td></td><td><p>Paracambi</p></td><td></td></tr><tr><td></td><td><p>Queimados</p></td><td><p>Queimados</p></td></tr><tr><td><p>Petrópolis</p></td><td><p>Areal</p></td><td></td></tr><tr><td></td><td><p>Comendador Levy Gasparian</p></td><td></td></tr><tr><td></td><td><p>Miguel Pereira</p></td><td><p>Miguel Pereira</p></td></tr><tr><td></td><td><p>Paraíba do Sul</p></td><td></td></tr><tr><td></td><td><p>Paty do Alferes</p></td><td></td></tr><tr><td></td><td><p>Petrópolis</p></td><td></td></tr><tr><td></td><td><p>São José do Vale do Rio Preto</p></td><td></td></tr><tr><td></td><td><p>Sapucaia</p></td><td><p>Sapucaia</p></td></tr><tr><td></td><td><p>Teresópolis</p></td><td><p>Teresópolis</p></td></tr><tr><td></td><td><p>Três Rios</p></td><td><p>Três Rios</p></td></tr><tr><td><p>Volta Redonda</p></td><td><p>Barra do Piraí</p></td><td><p>Barra do Piraí</p></td></tr><tr><td></td><td><p>Barra Mansa</p></td><td><p>Barra Mansa</p></td></tr><tr><td></td><td><p>Engenheiro Paulo de Frontin</p></td><td></td></tr><tr><td></td><td><p>Itatiaia</p></td><td></td></tr><tr><td></td><td><p>Mendes</p></td><td></td></tr><tr><td></td><td><p>Pinheiral</p></td><td></td></tr><tr><td></td><td><p>Piraí</p></td><td></td></tr><tr><td></td><td><p>Porto Real</p></td><td></td></tr><tr><td></td><td><p>Quatis</p></td><td></td></tr><tr><td></td><td><p>Resende</p></td><td><p>Resende</p></td></tr><tr><td></td><td><p>Rio Claro</p></td><td></td></tr><tr><td></td><td><p>Rio das Flores</p></td><td></td></tr><tr><td></td><td><p>Valença</p></td><td><p>Valença</p></td></tr><tr><td></td><td><p>Vassouras</p></td><td><p>Vassouras</p></td></tr><tr><td></td><td><p>Volta Redonda</p></td><td></td></tr></table>
+| GERÊNCIA<br>REGIONAL | MUNICÍPIOS<br>JURISDICIONADOS | AGÊNCIA<br>REGIONAL |
+| --- | --- | --- |
+| Cabo Frio | Araruama |  |
+|  | Armação dos Búzios | Armação dos Búzios |
+|  | Arraial do Cabo |  |
+|  | Cabo Frio |  |
+|  | Carapebus |  |
+|  | Casemiro de Abreu |  |
+|  | Conceição de Macabu |  |
+|  | Iguaba Grande |  |
+|  | Macaé | Macaé |
+|  | Quissamã |  |
+|  | Rio das Ostras | Rio das Ostras |
+|  | São da Pedro da Aldeia | São da Pedro da Aldeia |
+|  | Saquarema | Saquarema |
+| Campos dos Goytacazes | Campos dos Goytacazes |  |
+|  | Cardoso Moreira |  |
+|  | São Fidélis | São Fidélis |
+|  | São Francisco de Itabapoana |  |
+|  | São João da Barra |  |
+| Duque de Caxias | Belford Roxo | Belford Roxo |
+|  | Duque de Caxias |  |
+|  | Guapimirim |  |
+|  | Magé | Magé |
+|  | São João de Meriti | São João de Meriti |
+| Itaguaí | Angra dos Reis | Angra dos Reis |
+|  | Itaguaí |  |
+|  | Mangaratiba |  |
+|  | Parati | Parati |
+|  | Seropédica |  |
+| Itaperuna | Aperibé |  |
+|  | Bom Jesus de Itabapoana | Bom Jesus de Itabapoana |
+|  | Cambuci |  |
+|  | Italva |  |
+|  | Itaocara |  |
+|  | Itaperuna |  |
+|  | Lage de Muriaé |  |
+|  | Miracema |  |
+|  | Natividade |  |
+|  | Porciúncula |  |
+|  | Santo Antônio de Pádua | Santo Antônio de Pádua |
+|  | São José de Ubá |  |
+|  | Varre-Sai |  |
+| Niterói | Itaboraí | Itaboraí |
+|  | Maricá |  |
+|  | Niterói |  |
+|  | Rio Bonito | Rio Bonito |
+|  | São Gonçalo | São Gonçalo e Alcântara |
+|  | Silva Jardim |  |
+|  | Tanguá |  |
+| Nova Friburgo | Bom Jardim |  |
+|  | Cachoeiras de Macacu | Cachoeiras de Macacu |
+|  | Cantagalo | Cantagalo |
+|  | Carmo |  |
+|  | Cordeiro |  |
+|  | Duas Barras |  |
+|  | Macuco |  |
+|  | Nova Friburgo |  |
+|  | Santa Maria Madalena |  |
+|  | São Sebastião do Alto |  |
+|  | Sumidouro |  |
+|  | Trajano de Moraes |  |
+| Nova Iguaçu | Japeri |  |
+|  | Mesquita | Mesquita |
+|  | Nilópolis |  |
+|  | Nova Iguaçu |  |
+|  | Paracambi |  |
+|  | Queimados | Queimados |
+| Petrópolis | Areal |  |
+|  | Comendador Levy Gasparian |  |
+|  | Miguel Pereira | Miguel Pereira |
+|  | Paraíba do Sul |  |
+|  | Paty do Alferes |  |
+|  | Petrópolis |  |
+|  | São José do Vale do Rio Preto |  |
+|  | Sapucaia | Sapucaia |
+|  | Teresópolis | Teresópolis |
+|  | Três Rios | Três Rios |
+| Volta Redonda | Barra do Piraí | Barra do Piraí |
+|  | Barra Mansa | Barra Mansa |
+|  | Engenheiro Paulo de Frontin |  |
+|  | Itatiaia |  |
+|  | Mendes |  |
+|  | Pinheiral |  |
+|  | Piraí |  |
+|  | Porto Real |  |
+|  | Quatis |  |
+|  | Resende | Resende |
+|  | Rio Claro |  |
+|  | Rio das Flores |  |
+|  | Valença | Valença |
+|  | Vassouras | Vassouras |
+|  | Volta Redonda |  |

@@ -21,7 +21,9 @@ O SECRETÁRIO DE COORDENAÇÃO E GOVERNANÇA DO PATRIMÔNIO DA UNIÃO, DA SECRET
 
 **Art. 1º** Autorizar a Superintendência do Patrimônio da União em Goiás a realizar os procedimentos para alienação onerosa do bem a seguir discriminado, mediante venda, precedida de licitação, na modalidade concorrência pública, nos termos das Leis nº 8.666, de 21 de junho de 1993, e nº 9.636, de 15 de maio de 1998, observando-se, no que couber, o disposto na Lei nº 13.240, de 30 de dezembro de 2015, e nas demais normas aplicáveis.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="1"><p>Logradouro</p></td>      <td rowspan="1" colspan="1"><p>Matrícula</p></td>      <td rowspan="1" colspan="1"><p>Cartório</p></td>      <td rowspan="1" colspan="1"><p>Descrição</p></td>      <td rowspan="1" colspan="1"><p>Metragem</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>GO</p></td>      <td rowspan="1" colspan="1"><p>Goiânia</p></td>      <td rowspan="1" colspan="1"><p>Avenida Independência, Quadra 69-A, Lote 36 - Setor Aeroporto</p></td>      <td rowspan="1" colspan="1"><p>63.177</p></td>      <td rowspan="1" colspan="1"><p>Cartório de Registro de Imóveis da 2ª Circunscrição</p></td>      <td rowspan="1" colspan="1"><p>Terreno</p></td>      <td rowspan="1" colspan="1"><p>569,70 m²</p></td>     </tr>    </tbody>   </table>
+| UF | Município | Logradouro | Matrícula | Cartório | Descrição | Metragem |
+| --- | --- | --- | --- | --- | --- | --- |
+| GO | Goiânia | Avenida Independência, Quadra 69-A, Lote 36 - Setor Aeroporto | 63.177 | Cartório de Registro de Imóveis da 2ª Circunscrição | Terreno | 569,70 m² |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

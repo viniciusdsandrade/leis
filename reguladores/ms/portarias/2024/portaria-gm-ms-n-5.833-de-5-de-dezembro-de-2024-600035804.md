@@ -43,12 +43,25 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO I — RELAÇÃO DOS MUNICÍPIOS BLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>351905</p></td>      <td rowspan="1" colspan="1"><p>HOLAMBRA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>SP</p></td>      <td rowspan="1" colspan="1"><p>352200</p></td>      <td rowspan="1" colspan="1"><p>ITAJU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>410270</p></td>      <td rowspan="1" colspan="1"><p>BARRA DO JACARE</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>411680</p></td>      <td rowspan="1" colspan="1"><p>NOVA CANTU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PR</p></td>      <td rowspan="1" colspan="1"><p>412310</p></td>      <td rowspan="1" colspan="1"><p>SANTA AMELIA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MT</p></td>      <td rowspan="1" colspan="1"><p>510336</p></td>      <td rowspan="1" colspan="1"><p>CONQUISTA D'OESTE</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| SP | 351905 | HOLAMBRA |
+| SP | 352200 | ITAJU |
+| PR | 410270 | BARRA DO JACARE |
+| PR | 411680 | NOVA CANTU |
+| PR | 412310 | SANTA AMELIA |
+| MT | 510336 | CONQUISTA D'OESTE |
 
 Fonte: NDIS/DRAC/SAES/MS, 28/11/2024
 
 ## ANEXO II — RELAÇÃO DOS MUNICÍPIOS DESBLOQUEADOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Código Município (IBGE)</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>220117</p></td>      <td rowspan="1" colspan="1"><p>Barra D'Alcântara</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>MG</p></td>      <td rowspan="1" colspan="1"><p>311720</p></td>      <td rowspan="1" colspan="1"><p>Conceição das Pedras</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431843</p></td>      <td rowspan="1" colspan="1"><p>São João do Polesine</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431700</p></td>      <td rowspan="1" colspan="1"><p>Santana da Boa Vista</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>432235</p></td>      <td rowspan="1" colspan="1"><p>União da Serra</p></td>     </tr>    </tbody>   </table>
+| UF | Código Município (IBGE) | Município |
+| --- | --- | --- |
+| PI | 220117 | Barra D'Alcântara |
+| MG | 311720 | Conceição das Pedras |
+| RS | 431843 | São João do Polesine |
+| RS | 431700 | Santana da Boa Vista |
+| RS | 432235 | União da Serra |
 
 Fonte: NDIS/DRAC/SAES/MS, 28/11/2024

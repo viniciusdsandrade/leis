@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154262
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154262/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154262"
-sha256_texto: "b4e6360579a081017edf06af7613fc472ce29d6609d20b6e1c93a6dc548a1a9b"
+sha256_texto: "d7ef278ecb22e626a40ff3cb0e2a9c520c8a62da69b5f6dd18ebad326233cc55"
 baixado_em: "2026-11-14"
 ---
 # Ato Declaratório Executivo Cosit nº 57, de 22 de outubro de 2026
@@ -33,8 +33,50 @@ ANEXO ÚNICO
 
 Anexo Único
 
-<table>   <tr>    <td>    <p>Veículo:    Azure A-9BR</p>    <p>Marca:    Higer</p>    <p>Fabricante:    Higer Bus Company Limited</p>    <p>Modelo/Versão:    MD 100F</p>    </td>   </tr>   <tr>    <td>    <p>Motor:    Elétrico - síncrono de imã permanente</p>    <p>Potência:    155 kW</p>    <p>Volume    interno: 44.187 dm3</p>    <p>Ano/Modelo:    2024/2025</p>    </td>   </tr>  </table>
+Veículo: Azure A-9BR
 
-<table>   <tr>    <td></td>   </tr>   <tr>    <td>    <p>Veículo:    Azure A-13BR</p>    <p>Marca:    Higer</p>    <p>Fabricante:    Higer Bus Company Limited</p>    <p>Modelo/Versão:    Azure A-13BR</p>    </td>   </tr>   <tr>    <td>    <p>Motor:    Elétrico - síncrono de imã permanente</p>    <p>Potência:    350 kW</p>    <p>Volume    interno: 71.140 dm3</p>    <p>Ano/Modelo:    2024/2025</p>    </td>   </tr>  </table>
+Marca: Higer
 
-<table>   <tr>    <td></td>   </tr>   <tr>    <td>    <p>Veículo:    Fencer</p>    <p>Marca:    Higer</p>    <p>Fabricante:    Higer Bus Company Limited</p>    <p>Modelo/Versão:    Fencer</p>    </td>   </tr>   <tr>    <td>    <p>Motor:    Elétrico - fonte interna (bateria)</p>    <p>Potência:    248 kW</p>    <p>Volume    interno: 62.140 dm3</p>    <p>Ano/Modelo:    2025/2025</p>    </td>   </tr>  </table>
+Fabricante: Higer Bus Company Limited
+
+Modelo/Versão: MD 100F
+
+Motor: Elétrico - síncrono de imã permanente
+
+Potência: 155 kW
+
+Volume interno: 44.187 dm3
+
+Ano/Modelo: 2024/2025
+
+Veículo: Azure A-13BR
+
+Marca: Higer
+
+Fabricante: Higer Bus Company Limited
+
+Modelo/Versão: Azure A-13BR
+
+Motor: Elétrico - síncrono de imã permanente
+
+Potência: 350 kW
+
+Volume interno: 71.140 dm3
+
+Ano/Modelo: 2024/2025
+
+Veículo: Fencer
+
+Marca: Higer
+
+Fabricante: Higer Bus Company Limited
+
+Modelo/Versão: Fencer
+
+Motor: Elétrico - fonte interna (bateria)
+
+Potência: 248 kW
+
+Volume interno: 62.140 dm3
+
+Ano/Modelo: 2025/2025

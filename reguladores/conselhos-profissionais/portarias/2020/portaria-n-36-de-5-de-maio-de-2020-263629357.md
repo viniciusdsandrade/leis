@@ -23,11 +23,29 @@ O Presidente em Exercício do CONSELHO REGIONAL DE CONTABILIDADE DO RIO GRANDE D
 
 **Art. 1º** Aprovar a abertura de crédito adicional suplementar ao orçamento do Conselho Regional de Contabilidade do Rio Grande do Norte para o exercício financeiro de 2020, no valor de R$ 3.140,00 (três mil e centro e quarenta reais) nas seguintes dotações: SUPLEMENTA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>3.140,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>3.140,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>1.140,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>1.140,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>1.140,00</p></td></tr><tr><td><p>6.3.1.3.02.01.036</p></td><td><p>Serviços de Telecomunicações</p></td><td><p>1.140,00</p></td></tr><tr><td><p>6.3.1.9</p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.9.01</p></td><td><p>Outras Despesas Correntes</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01</p></td><td><p>Demais Despesas Correntes</p></td><td><p>2.000,00</p></td></tr><tr><td><p>6.3.1.9.01.01.002</p></td><td><p>Indenizações, Restituições e Reposições</p></td><td><p>2.000,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 3.140,00 |
+| 6.3.1 | Despesas Correntes | 3.140,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 1.140,00 |
+| 6.3.1.3.02 | Serviços | 1.140,00 |
+| 6.3.1.3.02.01 | Serviços | 1.140,00 |
+| 6.3.1.3.02.01.036 | Serviços de Telecomunicações | 1.140,00 |
+| 6.3.1.9 | Outras Despesas Correntes | 2.000,00 |
+| 6.3.1.9.01 | Outras Despesas Correntes | 2.000,00 |
+| 6.3.1.9.01.01 | Demais Despesas Correntes | 2.000,00 |
+| 6.3.1.9.01.01.002 | Indenizações, Restituições e Reposições | 2.000,00 |
 
 Parágrafo Único. Os Recursos para a cobertura do crédito serão provenientes da anulação parcial (total) das seguintes dotações: ANULA:
 
-<table><tr></tr><tr><td><p>CÓDIGO</p></td><td><p>NOMENCLATURA</p></td><td><p>VALOR R$</p></td></tr><tr><td><p>6.3</p></td><td><p>Execução da Despesa</p></td><td><p>3.140,00</p></td></tr><tr><td><p>6.3.1</p></td><td><p>Despesas Correntes</p></td><td><p>3.140,00</p></td></tr><tr><td><p>6.3.1.3</p></td><td><p>Uso de Bens e Serviços</p></td><td><p>3.140,00</p></td></tr><tr><td><p>6.3.1.3.02</p></td><td><p>Serviços</p></td><td><p>3.140,00</p></td></tr><tr><td><p>6.3.1.3.02.01</p></td><td><p>Serviços</p></td><td><p>3.140,00</p></td></tr><tr><td><p>6.3.1.3.02.01.027</p></td><td><p>Locação de Bens Imóveis</p></td><td><p>3.140,00</p></td></tr></table>
+| CÓDIGO | NOMENCLATURA | VALOR R$ |
+| --- | --- | --- |
+| 6.3 | Execução da Despesa | 3.140,00 |
+| 6.3.1 | Despesas Correntes | 3.140,00 |
+| 6.3.1.3 | Uso de Bens e Serviços | 3.140,00 |
+| 6.3.1.3.02 | Serviços | 3.140,00 |
+| 6.3.1.3.02.01 | Serviços | 3.140,00 |
+| 6.3.1.3.02.01.027 | Locação de Bens Imóveis | 3.140,00 |
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua assinatura, revogando-se as disposições em contrário.
 

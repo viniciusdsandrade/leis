@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69313/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69313/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69313"
-sha256_texto: "6fdc5f6cc72efc0d3e3ea50ad0f05df46a8b666bbc9c1cb38b406c533f3d6ece"
+sha256_texto: "03b9bbca3d59f2522ecc5554686ce07cc081970cd1942e049652a8b393247173"
 baixado_em: "2026-10-21"
 ---
 # Portaria DRF/POA nº 35, de 19 de março de 2012
@@ -27,7 +27,14 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM PORTO ALEGRE, com delegação de comp
 
 Novo segmento
 
-<table>  		<col>  		<col>  		<col>  		<tr>  			<td>  				<p>NOME  				EMPRESARIAL   				</p>  			</td>  			<td>  				<p>CNPJ  				  				</p>  			</td>  			<td>  				<p>PROCESSO  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>GARAGEM  				CATHARINO ANDREATTA   				</p>  			</td>  			<td>  				<p>87.082.483/0001-07  				  				</p>  			</td>  			<td>  				<p>11080.000421/2012-56  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>JOARTE  				IND. GRAFICA   				</p>  			</td>  			<td>  				<p>92.302.223/0001-21  				  				</p>  			</td>  			<td>  				<p>11080.000423/2012-45  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>AIR  				CANDIDO DE SOUZA AVILA ME   				</p>  			</td>  			<td>  				<p>93.735.561/0001-10  				  				</p>  			</td>  			<td>  				<p>11080.000422/2012-09  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>PUGLIESE  				E CIA   				</p>  			</td>  			<td>  				<p>90.853.920/0001-45  				  				</p>  			</td>  			<td>  				<p>11080.000420/2012-10  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CRECHE  				MARIA CHIQUITA   				</p>  			</td>  			<td>  				<p>90.858.390/0001-28  				  				</p>  			</td>  			<td>  				<p>11080.000419/2012-87  				  				</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>A  				3 ASSESSORES IMOBILIÁRIOS   				</p>  			</td>  			<td>  				<p>94.913.167/0001-97  				  				</p>  			</td>  			<td>  				<p>11080.000430/2012-47  				  				</p>  			</td>  		</tr>  	</table>
+| NOME EMPRESARIAL | CNPJ | PROCESSO |
+| --- | --- | --- |
+| GARAGEM CATHARINO ANDREATTA | 87.082.483/0001-07 | 11080.000421/2012-56 |
+| JOARTE IND. GRAFICA | 92.302.223/0001-21 | 11080.000423/2012-45 |
+| AIR CANDIDO DE SOUZA AVILA ME | 93.735.561/0001-10 | 11080.000422/2012-09 |
+| PUGLIESE E CIA | 90.853.920/0001-45 | 11080.000420/2012-10 |
+| CRECHE MARIA CHIQUITA | 90.858.390/0001-28 | 11080.000419/2012-87 |
+| A 3 ASSESSORES IMOBILIÁRIOS | 94.913.167/0001-97 | 11080.000430/2012-47 |
 
 **Art. 2º.** Esta Portaria entra em vigor na data de sua publicação.
 

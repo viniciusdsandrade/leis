@@ -27,7 +27,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de Mato
 
 **Art. 1º** Fica acrescido o item 11 à "Relação de contribuintes beneficiados" do Ato COTEPE/ICMS 23/18, de 27 de março de 2018, no campo referente ao Estado de Mato Grosso, com a seguinte redação:
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>11</p></td><td><p>MT</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>20.003.699/0002-31</p></td><td><p>13.748.175-6</p></td><td><p>FS AGRISOLUTIONS INDÚSTRIA DE BIOCOMBUSTÍVEIS LTDA</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 11 | MT | SIM | SIM | 20.003.699/0002-31 | 13.748.175-6 | FS AGRISOLUTIONS INDÚSTRIA DE BIOCOMBUSTÍVEIS LTDA |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação no Diário Oficial da União.
 

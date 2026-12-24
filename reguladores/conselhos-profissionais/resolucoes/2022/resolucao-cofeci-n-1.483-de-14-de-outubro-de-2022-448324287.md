@@ -23,7 +23,9 @@ O CONSELHO FEDERAL DE CORRETORES DE IMÓVEIS-COFECI, no uso das suas atribuiçõ
 
 **Art. 1º** O valor base a ser utilizado para definição dos valores de anuidades, emolumentos e multas disciplinares devidos ao Sistema Cofeci-Creci a partir de 1° de janeiro de 2023, calculado com base no IPCA (art. 16, §§ 1º, I e II e 2º da Lei 6.530/78) é R$ 795,00 (setecentos e noventa e cinco Reais), conforme demonstrativo de atualização a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>ANO DE APLICAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>PERÍODO DE ATUALIZAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>IPCA (%) ACUMULADO</p></td>      <td rowspan="1" colspan="1"><p>CÁLCULO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ARREDONDADO(R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2023</p></td>      <td rowspan="1" colspan="1"><p>01/out/2021 &gt; 30/set/2022</p></td>      <td rowspan="1" colspan="1"><p>07,17%</p></td>      <td rowspan="1" colspan="1"><p>741,76x1,0717 = R$ 794,94</p></td>      <td rowspan="1" colspan="1"><p>795,00</p></td>     </tr>    </tbody>   </table>
+| ANO DE APLICAÇÃO | PERÍODO DE ATUALIZAÇÃO | IPCA (%) ACUMULADO | CÁLCULO | VALOR ARREDONDADO(R$) |
+| --- | --- | --- | --- | --- |
+| 2023 | 01/out/2021 &gt; 30/set/2022 | 07,17% | 741,76x1,0717 = R$ 794,94 | 795,00 |
 
 #### Capítulo II. Da Anuidade. seção I. Do Fato Gerador, da Abertura de Créditos e Data de Vencimento.
 
@@ -35,13 +37,26 @@ O CONSELHO FEDERAL DE CORRETORES DE IMÓVEIS-COFECI, no uso das suas atribuiçõ
 
 **Art. 5º** Os valores dos créditos de anuidades lançados a débito no exercício de 2023 observarão os critérios a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I.</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Física e Empresário:</p></td>      <td rowspan="1" colspan="1"><p>R$ 795,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II.</p></td>      <td rowspan="1" colspan="2"><p>Pessoa Jurídica (matriz), de acordo com os seguintes níveis de Capital Social:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 0,01 até R$ 70.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.590,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 70.001,00 até R$ 140.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 1.988,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 140.001,00 até R$ 210.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.385,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>d)</p></td>      <td rowspan="1" colspan="1"><p>De R$ 210.001,00 até R$ 280.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 2.783,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>e)</p></td>      <td rowspan="1" colspan="1"><p>Acima de R$ 280.000,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 3.180,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>I.</td><td>Pessoa Física e Empresário:</td><td>R$ 795,00</td></tr>
+<tr><td>II.</td><td colspan="2">Pessoa Jurídica (matriz), de acordo com os seguintes níveis de Capital Social:</td></tr>
+<tr><td>a)</td><td>De R$ 0,01 até R$ 70.000,00</td><td>R$ 1.590,00</td></tr>
+<tr><td>b)</td><td>De R$ 70.001,00 até R$ 140.000,00</td><td>R$ 1.988,00</td></tr>
+<tr><td>c)</td><td>De R$ 140.001,00 até R$ 210.000,00</td><td>R$ 2.385,00</td></tr>
+<tr><td>d)</td><td>De R$ 210.001,00 até R$ 280.000,00</td><td>R$ 2.783,00</td></tr>
+<tr><td>e)</td><td>Acima de R$ 280.000,00</td><td>R$ 3.180,00</td></tr>
+</table>
 
 **§ 1º** O valor do crédito de anuidade lançado no ato da inscrição será calculado pro rata temporis pelo tempo que ainda restar do ano da inscrição, conforme art. 21, parágrafo único (pessoa física) e art. 28, parágrafo único (pessoa jurídica), da Resolução-Cofeci nº 327/92. § 2º O valor da anuidade devida por filial de pessoa jurídica será equivalente a 50% (cinquenta por cento) do valor lançado a débito da matriz. seção III. Do Recebimento à Vista com Desconto.
 
 **Art. 6º** É facultado ao Creci, conceder desconto para recebimento antecipado do crédito de anuidade do exercício de 2023, observados os critérios a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA LIMITE PARA PAGAMENTO</p></td>      <td rowspan="1" colspan="1"><p>DESCONTO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16/01/2023</p></td>      <td rowspan="1" colspan="1"><p>Até 10% (dez por cento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15/02/2023</p></td>      <td rowspan="1" colspan="1"><p>Até 6% (seis por cento)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15/03/2023</p></td>      <td rowspan="1" colspan="1"><p>Até 4% (quatro por cento)</p></td>     </tr>    </tbody>   </table>
+| DATA LIMITE PARA PAGAMENTO | DESCONTO |
+| --- | --- |
+| 16/01/2023 | Até 10% (dez por cento) |
+| 15/02/2023 | Até 6% (seis por cento) |
+| 15/03/2023 | Até 4% (quatro por cento) |
 
 **Parágrafo único** - Cópia da Portaria que estabelecer os percentuais de desconto deverá ser encaminhada ao Cofeci. seção IV. Do Recebimento em Parcelas.
 
@@ -49,11 +64,21 @@ O CONSELHO FEDERAL DE CORRETORES DE IMÓVEIS-COFECI, no uso das suas atribuiçõ
 
 I. Pagamento por meio de cartão de crédito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE PARCELAS,</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a)</p></td>      <td rowspan="1" colspan="1"><p>16/01/2023</p></td>      <td rowspan="1" colspan="1"><p>Até 12(doze) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b)</p></td>      <td rowspan="1" colspan="1"><p>15/02/2023</p></td>      <td rowspan="1" colspan="1"><p>Até 11(onze) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c)</p></td>      <td rowspan="1" colspan="1"><p>15/03/2023</p></td>      <td rowspan="1" colspan="1"><p>Até 10(dez) parcelas</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO</td><td>QUANTIDADE DE PARCELAS,</td></tr>
+<tr><td>a)</td><td>16/01/2023</td><td>Até 12(doze) parcelas</td></tr>
+<tr><td>b)</td><td>15/02/2023</td><td>Até 11(onze) parcelas</td></tr>
+<tr><td>c)</td><td>15/03/2023</td><td>Até 10(dez) parcelas</td></tr>
+</table>
 
 I. Pagamento por meio de boleto bancário:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO E PAGAMENTO DA PRIMEIRA PARCELA</p></td>      <td rowspan="1" colspan="1"><p>QUANTIDADE DE PARCELAS, A PRIMEIRA À VISTA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>a) 3</p></td>      <td rowspan="1" colspan="1"><p>Até 05 (cinco) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>b) 3</p></td>      <td rowspan="1" colspan="1"><p>Até 04 (quatro) parcelas</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>c) 3</p></td>      <td rowspan="1" colspan="1"><p>Até 03 (três) parcelas</p></td>     </tr>    </tbody>   </table>
+| DATA LIMITE PARA REQUERIMENTO DE PARCELAMENTO E PAGAMENTO DA PRIMEIRA PARCELA | QUANTIDADE DE PARCELAS, A PRIMEIRA À VISTA |
+| --- | --- |
+| a) 3 | Até 05 (cinco) parcelas |
+| b) 3 | Até 04 (quatro) parcelas |
+| c) 3 | Até 03 (três) parcelas |
 
 #### CAPÍTULO III. DOS EMOLUMENTOS. SEÇÃO I. DO FATO GERADOR E DA ABERTURA DE CRÉDITO.
 
@@ -63,15 +88,54 @@ I. Pagamento por meio de boleto bancário:
 
 **Art. 10** Os emolumentos serão recebidos exclusivamente em razão da prestação ou disponibilidade dos serviços a seguir especificados:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>I.</p></td>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA (PF)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01</p></td>      <td rowspan="1" colspan="1"><p>Inscrição principal</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE (Valor básico pro rata temporis)</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02</p></td>      <td rowspan="1" colspan="1"><p>Inscrição secundária - NO CRECI RECEPTOR</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03</p></td>      <td rowspan="1" colspan="1"><p>Inscrição Eventual</p><p>INCLUI EXPEDIENTES DIVERSOS</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04</p></td>      <td rowspan="1" colspan="1"><p>Reativação de inscrição - PARA INSCRIÇÃO SUSPENSA A PEDIDO</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Reinscrição - PARA INSCRIÇÃO CANCELADA A PEDIDO</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>06</p></td>      <td rowspan="1" colspan="1"><p>Transferência de inscrição para outro Regional</p><p>PEDIDO NO REGIONAL DE ORIGEM</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>07</p></td>      <td rowspan="1" colspan="1"><p>Emissão de 2ª via da Cédula de Identidade/Regularidade</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>08</p></td>      <td rowspan="1" colspan="1"><p>Consulta prévia de nome profissional abreviado</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>09</p></td>      <td rowspan="1" colspan="1"><p>Averbação de nome profissional abreviado</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>10</p></td>      <td rowspan="1" colspan="1"><p>Transformação de inscrição secundária em principal</p></td>      <td rowspan="1" colspan="1"><p>R$199,00</p></td>     </tr>    </tbody>   </table>
+| I. | PESSOA FÍSICA (PF) | VALOR |
+| --- | --- | --- |
+| 01 | Inscrição principal<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE (Valor básico pro rata temporis) | R$ 199,00 |
+| 02 | Inscrição secundária - NO CRECI RECEPTOR<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 199,00 |
+| 03 | Inscrição Eventual<br>INCLUI EXPEDIENTES DIVERSOS<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 199,00 |
+| 04 | Reativação de inscrição - PARA INSCRIÇÃO SUSPENSA A PEDIDO<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 199,00 |
+| 05 | Reinscrição - PARA INSCRIÇÃO CANCELADA A PEDIDO<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DA CÉDULA DE IDENTIDADE<br>NÃO INCLUI O VALOR DA ANUIDADE | R$ 199,00 |
+| 06 | Transferência de inscrição para outro Regional<br>PEDIDO NO REGIONAL DE ORIGEM | R$ 199,00 |
+| 07 | Emissão de 2ª via da Cédula de Identidade/Regularidade | R$ 80,00 |
+| 08 | Consulta prévia de nome profissional abreviado | R$ 80,00 |
+| 09 | Averbação de nome profissional abreviado | R$ 80,00 |
+| 10 | Transformação de inscrição secundária em principal | R$199,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>II.</p></td>      <td rowspan="1" colspan="1"><p>PESSOA JURÍDICA (PJ)</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>11</p></td>      <td rowspan="1" colspan="1"><p>Inscrição (matriz ou filial em outra jurisdição)</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>25% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>12</p></td>      <td rowspan="1" colspan="1"><p>Reativação de inscrição</p><p>PARA INSCRIÇÃO SUSPENSA A PEDIDO</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>25% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>13</p></td>      <td rowspan="1" colspan="1"><p>Reinscrição</p><p>PARA INSCRIÇÃO CANCELADA A PEDIDO</p><p>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO</p><p>NÃO INCLUI O VALOR DA ANUIDADE</p></td>      <td rowspan="1" colspan="1"><p>25% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>14</p></td>      <td rowspan="1" colspan="1"><p>Averbação de filial na mesma jurisdição</p><p>ART. 39, LETRA D, RESOLUÇÃO Nº 327/92</p></td>      <td rowspan="1" colspan="1"><p>20% do valor da anuidade devida pela PJ requerente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>15</p></td>      <td rowspan="1" colspan="1"><p>Emissão de 2ª via de Certificado de Inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>16</p></td>      <td rowspan="1" colspan="1"><p>Consulta prévia de nome de fantasia</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>17</p></td>      <td rowspan="1" colspan="1"><p>Averbação de nome de fantasia</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>    </tbody>   </table>
+| II. | PESSOA JURÍDICA (PJ) | VALOR |
+| --- | --- | --- |
+| 11 | Inscrição (matriz ou filial em outra jurisdição)<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO<br>NÃO INCLUI O VALOR DA ANUIDADE | 25% do valor da anuidade devida pela PJ requerente |
+| 12 | Reativação de inscrição<br>PARA INSCRIÇÃO SUSPENSA A PEDIDO<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO<br>NÃO INCLUI O VALOR DA ANUIDADE | 25% do valor da anuidade devida pela PJ requerente |
+| 13 | Reinscrição<br>PARA INSCRIÇÃO CANCELADA A PEDIDO<br>INCLUI EXPEDIENTES DIVERSOS E EMISSÃO DE CERTIFICADO<br>NÃO INCLUI O VALOR DA ANUIDADE | 25% do valor da anuidade devida pela PJ requerente |
+| 14 | Averbação de filial na mesma jurisdição<br>ART. 39, LETRA D, RESOLUÇÃO Nº 327/92 | 20% do valor da anuidade devida pela PJ requerente |
+| 15 | Emissão de 2ª via de Certificado de Inscrição | R$ 80,00 |
+| 16 | Consulta prévia de nome de fantasia | R$ 80,00 |
+| 17 | Averbação de nome de fantasia | R$ 80,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>III.</p></td>      <td rowspan="1" colspan="1"><p>PESSOA FÍSICA E OU PESSOA JURÍDICA, CONFORME O CASO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>18</p></td>      <td rowspan="1" colspan="1"><p>Suspensão de inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>19</p></td>      <td rowspan="1" colspan="1"><p>Prorrogação da suspensão da inscrição</p></td>      <td rowspan="1" colspan="1"><p>R$ 199,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>20</p></td>      <td rowspan="1" colspan="1"><p>Registro de estagiário</p><p>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 238,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>21</p></td>      <td rowspan="1" colspan="1"><p>Renovação de registro de estágio</p><p>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 238,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>22</p></td>      <td rowspan="1" colspan="1"><p>Emissão de 2ª via de comprovante de registro de estágio</p><p>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23</p></td>      <td rowspan="1" colspan="1"><p>Certidões</p></td>      <td rowspan="1" colspan="1"><p>R$ 40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>24</p></td>      <td rowspan="1" colspan="1"><p>Desarquivamento de processo</p></td>      <td rowspan="1" colspan="1"><p>R$ 40,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>25</p></td>      <td rowspan="1" colspan="1"><p>Cópia de documentos sem autenticação administrativa - por folha</p></td>      <td rowspan="1" colspan="1"><p>R$ 2,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>26</p></td>      <td rowspan="1" colspan="1"><p>Cópia de documentos com autenticação administrativa - por folha</p></td>      <td rowspan="1" colspan="1"><p>R$ 3,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>27</p></td>      <td rowspan="1" colspan="1"><p>Expedientes Diversos - RECEBIDO COMO PAGAMENTO POR SOLICITAÇÃO DE SERVIÇO NÃO ESPECIFICADO NESTA TABELA</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>    </tbody>   </table>
+| III. | PESSOA FÍSICA E OU PESSOA JURÍDICA, CONFORME O CASO | VALOR |
+| --- | --- | --- |
+| 18 | Suspensão de inscrição | R$ 199,00 |
+| 19 | Prorrogação da suspensão da inscrição | R$ 199,00 |
+| 20 | Registro de estagiário<br>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO | R$ 238,00 |
+| 21 | Renovação de registro de estágio<br>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO | R$ 238,00 |
+| 22 | Emissão de 2ª via de comprovante de registro de estágio<br>PAGO PELA PF OU PJ CONCEDENTE DO ESTÁGIO | R$ 80,00 |
+| 23 | Certidões | R$ 40,00 |
+| 24 | Desarquivamento de processo | R$ 40,00 |
+| 25 | Cópia de documentos sem autenticação administrativa - por folha | R$ 2,00 |
+| 26 | Cópia de documentos com autenticação administrativa - por folha | R$ 3,00 |
+| 27 | Expedientes Diversos - RECEBIDO COMO PAGAMENTO POR SOLICITAÇÃO DE SERVIÇO NÃO ESPECIFICADO NESTA TABELA | R$ 80,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>IV.</p></td>      <td rowspan="1" colspan="1"><p>CADASTRO NACIONAL DE AVALIADORES IMOBILIÁRIOS - CNAI</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>28</p></td>      <td rowspan="1" colspan="1"><p>Inscrição no CNAI</p></td>      <td rowspan="1" colspan="1"><p>R$ 238,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>29</p></td>      <td rowspan="1" colspan="1"><p>Renovação de inscrição no CNAI</p></td>      <td rowspan="1" colspan="1"><p>R$ 238,00</p></td>     </tr>    </tbody>   </table>
+| IV. | CADASTRO NACIONAL DE AVALIADORES IMOBILIÁRIOS - CNAI | VALOR |
+| --- | --- | --- |
+| 28 | Inscrição no CNAI | R$ 238,00 |
+| 29 | Renovação de inscrição no CNAI | R$ 238,00 |
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>V.</p></td>      <td rowspan="1" colspan="1"><p>SGR - SISTEMA DE GOVERNANÇA E REGISTRO</p></td>      <td rowspan="1" colspan="1"><p>VALOR MÁXIMO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>30</p></td>      <td rowspan="1" colspan="1"><p>Registro de Parecer Técnico de Avaliação Mercadológica</p></td>      <td rowspan="1" colspan="1"><p>R$ 15,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>31</p></td>      <td rowspan="1" colspan="1"><p>Registro de títulos e documentos relacionados à intermediação</p></td>      <td rowspan="1" colspan="1"><p>R$ 15,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>32</p></td>      <td rowspan="1" colspan="1"><p>Registro de títulos e documentos relacionados à locação</p></td>      <td rowspan="1" colspan="1"><p>R$ 15,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>33</p></td>      <td rowspan="1" colspan="1"><p>Registro de títulos e documentos relacionados à compra e venda</p></td>      <td rowspan="1" colspan="1"><p>R$ 15,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>34</p></td>      <td rowspan="1" colspan="1"><p>Vistoria eletrônica de imóvel</p></td>      <td rowspan="1" colspan="1"><p>R$ 30,00</p></td>     </tr>    </tbody>   </table>
+| V. | SGR - SISTEMA DE GOVERNANÇA E REGISTRO | VALOR MÁXIMO |
+| --- | --- | --- |
+| 30 | Registro de Parecer Técnico de Avaliação Mercadológica | R$ 15,00 |
+| 31 | Registro de títulos e documentos relacionados à intermediação | R$ 15,00 |
+| 32 | Registro de títulos e documentos relacionados à locação | R$ 15,00 |
+| 33 | Registro de títulos e documentos relacionados à compra e venda | R$ 15,00 |
+| 34 | Vistoria eletrônica de imóvel | R$ 30,00 |
 
 **§ 1º** O Creci nominará suas receitas de emolumentos com os mesmos nomes estabelecidos neste artigo. § 2º É vedado ao Creci instituir qualquer modalidade de taxa ou emolumento não previsto nesta Resolução. seção III. Do Recebimento.
 
@@ -91,7 +155,13 @@ I. Pagamento por meio de boleto bancário:
 
 **Art. 18** O Creci lançará, a débito da pessoa física ou jurídica inadimplente, os custos despendidos com a cobrança administrativa do crédito vencido, observados os valores a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>DESPESA</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.</p></td>      <td rowspan="1" colspan="1"><p>Notificação por via postal simples</p></td>      <td rowspan="1" colspan="1"><p>R$ 10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>02.</p></td>      <td rowspan="1" colspan="1"><p>Notificação por via postal com aviso de recebimento (AR)</p></td>      <td rowspan="1" colspan="1"><p>R$ 20,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>03.</p></td>      <td rowspan="1" colspan="1"><p>Diligência para atualização de endereço</p></td>      <td rowspan="1" colspan="1"><p>R$ 10,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>04.</p></td>      <td rowspan="1" colspan="1"><p>Diligência por meio de Agente de Fiscalização</p></td>      <td rowspan="1" colspan="1"><p>R$ 80,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>05</p></td>      <td rowspan="1" colspan="1"><p>Notificação por edital</p></td>      <td rowspan="1" colspan="1"><p>Custo global da publicação dividido pela quantidade de notificados</p></td>     </tr>    </tbody>   </table>
+|  | DESPESA | VALOR |
+| --- | --- | --- |
+| 01. | Notificação por via postal simples | R$ 10,00 |
+| 02. | Notificação por via postal com aviso de recebimento (AR) | R$ 20,00 |
+| 03. | Diligência para atualização de endereço | R$ 10,00 |
+| 04. | Diligência por meio de Agente de Fiscalização | R$ 80,00 |
+| 05 | Notificação por edital | Custo global da publicação dividido pela quantidade de notificados |
 
 Capítulo VI . Do Recebimento de Crédito de Anuidade ou de Multa Vencidos. Art. 19 Aplica-se ao recebimento de créditos de anuidade do exercício de 2023, ou de multa aplicada no mesmo exercício, depois de vencidos, no que couber, as disposições contidas na Resolução-Cofeci nº 1.482/2022.
 

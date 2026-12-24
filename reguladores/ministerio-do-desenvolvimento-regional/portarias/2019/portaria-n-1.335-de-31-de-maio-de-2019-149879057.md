@@ -23,7 +23,20 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS, COBRADE: 1.3.2.1.4, a situação de emergência nos municípios relacionados abaixo.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>N°</p> 			</td> 			<td> 			<p>MUNICÍPIOS</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>1</p> 			</td> 			<td> 			<p>Amorinópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>Arenópolis</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>3</p> 			</td> 			<td> 			<p>Baliza</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>Bom Jardim de Goiás</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>5</p> 			</td> 			<td> 			<p>Caiapônia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>6</p> 			</td> 			<td> 			<p>Diorama</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>7</p> 			</td> 			<td> 			<p>Doverlândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>8</p> 			</td> 			<td> 			<p>Iporá</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>9</p> 			</td> 			<td> 			<p>Israelândia</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>10</p> 			</td> 			<td> 			<p>Jaupaci</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>11</p> 			</td> 			<td> 			<p>Palestina de Goiás</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>12</p> 			</td> 			<td> 			<p>Piranhas</p> 			</td> 		</tr> 	</tbody> </table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 1 | Amorinópolis |
+| 2 | Arenópolis |
+| 3 | Baliza |
+| 4 | Bom Jardim de Goiás |
+| 5 | Caiapônia |
+| 6 | Diorama |
+| 7 | Doverlândia |
+| 8 | Iporá |
+| 9 | Israelândia |
+| 10 | Jaupaci |
+| 11 | Palestina de Goiás |
+| 12 | Piranhas |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

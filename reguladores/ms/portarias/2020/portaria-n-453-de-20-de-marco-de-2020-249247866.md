@@ -51,4 +51,8 @@ LUIZ HENRIQUE MANDETTA
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>IBGE</p></td><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ESTABELECIMENTO</p></td><td><p>CNES</p></td><td><p>GESTÃO</p></td><td><p>CÓDIGO DE INCENTIVO</p></td><td><p>LEITOS DE ENFERMARIA DE RETAGUARDA</p></td><td><p>VALOR CUSTEIO (R$ ANO)</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>NOVOS R$</p></td><td><p>QUALIFICADOS R$</p></td><td><p>TOTAL DE LEITOS</p></td><td></td></tr><tr><td><p>313270</p></td><td><p>MG</p></td><td><p>ITAMBACURI</p></td><td><p>HOSPITAL NOSSA SENHORA DOS ANJOS</p></td><td><p>2185563</p></td><td><p>MUNICIPAL</p></td><td><p>82.15</p></td><td><p>6</p></td><td><p>6</p></td><td><p>12</p></td><td><p>930.750,00</p></td></tr><tr><td><p>TOTAL</p></td><td><p></p></td><td><p>558.450,00</p></td><td><p>372.300,00</p></td><td></td><td></td></tr></table>
+| IBGE | UF | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO DE INCENTIVO | LEITOS DE ENFERMARIA DE RETAGUARDA | VALOR CUSTEIO (R$ ANO) |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | NOVOS R$ | QUALIFICADOS R$ | TOTAL DE LEITOS |  |
+| 313270 | MG | ITAMBACURI | HOSPITAL NOSSA SENHORA DOS ANJOS | 2185563 | MUNICIPAL | 82.15 | 6 | 6 | 12 | 930.750,00 |
+| TOTAL |  | 558.450,00 | 372.300,00 |  |  |  |  |  |  |  |

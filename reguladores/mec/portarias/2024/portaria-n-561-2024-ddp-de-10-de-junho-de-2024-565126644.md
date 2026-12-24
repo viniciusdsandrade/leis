@@ -29,6 +29,12 @@ Nº de Vagas: 01 (uma).
 
 Lista Geral:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Pessoa Candidata</p></td>      <td rowspan="1" colspan="1"><p>Média final</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>Manuel Aníbal Silva Portugal e Vasconcelos Ferreira</p></td>      <td rowspan="1" colspan="1"><p>9,80</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>Ana Lúcia Lopes-Ahn</p></td>      <td rowspan="1" colspan="1"><p>9,50</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º</p></td>      <td rowspan="1" colspan="1"><p>Luciane Stallivieri</p></td>      <td rowspan="1" colspan="1"><p>9,40</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>4º</p></td>      <td rowspan="1" colspan="1"><p>Vania de Fátima Barros Estivalete</p></td>      <td rowspan="1" colspan="1"><p>9,20</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>5º</p></td>      <td rowspan="1" colspan="1"><p>Claudio Damacena</p></td>      <td rowspan="1" colspan="1"><p>9,10</p></td>     </tr>    </tbody>   </table>
+| Classificação | Pessoa Candidata | Média final |
+| --- | --- | --- |
+| 1º | Manuel Aníbal Silva Portugal e Vasconcelos Ferreira | 9,80 |
+| 2º | Ana Lúcia Lopes-Ahn | 9,50 |
+| 3º | Luciane Stallivieri | 9,40 |
+| 4º | Vania de Fátima Barros Estivalete | 9,20 |
+| 5º | Claudio Damacena | 9,10 |
 
 CARLA CERDOTE DA SILVA

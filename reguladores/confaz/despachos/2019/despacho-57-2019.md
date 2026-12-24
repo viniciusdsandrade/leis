@@ -27,6 +27,8 @@ I - Não constatado “não conformidade”:
 
 a) Escola Politécnica de Minas Gerais – POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p>Totvs Brasília Software Ltda</p> <p>Rua 135, 419, QD. F43A, LT. 22E, 16, 18, 20, 144, 146, Setor Marista</p> <p>Goiânia/GO</p> <p>CEP: 74.180-020</p> </td> <td> <p>07.577.599/0005-01</p> </td> <td> <p>Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0162019</p> <p>Nome: PCINF2030 Auto Serviço</p> <p>Versão: 29.3.0.0</p> <p>Código MD5: 5F385CF9C6114A5FD86D2B4B8019D8AA *PCINF2030</p> <p>Data do término da análise: 02/05/2019</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Totvs Brasília Software Ltda<br>Rua 135, 419, QD. F43A, LT. 22E, 16, 18, 20, 144, 146, Setor Marista<br>Goiânia/GO<br>CEP: 74.180-020 | 07.577.599/0005-01 | Laudo de Análise Funcional PAF-ECF registrado sob o número: POL0162019<br>Nome: PCINF2030 Auto Serviço<br>Versão: 29.3.0.0<br>Código MD5: 5F385CF9C6114A5FD86D2B4B8019D8AA \*PCINF2030<br>Data do término da análise: 02/05/2019 |
 
 BRUNO PESSANHA NEGRIS

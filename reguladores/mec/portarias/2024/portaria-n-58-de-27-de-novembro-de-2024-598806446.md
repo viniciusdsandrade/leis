@@ -25,7 +25,13 @@ O SECRETÁRIO DE EDUCAÇÃO PROFISSIONAL E TECNOLÓGICA DO MINISTÉRIO DA EDUCA�
 
 O valor a ser repassado refere-se à execução da oferta de cursos de qualificação profissional na ação da Bolsa-Formação, prevista na Lei nº 12.513 de 26 de outubro de 2011:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>Instituição</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>      <td rowspan="1" colspan="1"><p>Total (R$)</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>Centro de Educação Tecnológica do Amazonas (Cetam/AM)</p></td>      <td rowspan="1" colspan="1"><p>05.846.254/0001-49</p></td>      <td rowspan="1" colspan="1"><p>23000.030516/2023-89</p></td>      <td rowspan="1" colspan="1"><p>388.725,63</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PA</p></td>      <td rowspan="1" colspan="1"><p>Secretaria de Estado de Ciência, Tecnologia e Educação Superior, Profissional e Tecnológica do Pará (Sectet/PA)</p></td>      <td rowspan="1" colspan="1"><p>08.978.226/0001-73</p></td>      <td rowspan="1" colspan="1"><p>23000.030517/2023-23</p></td>      <td rowspan="1" colspan="1"><p>326.768,28</p></td>     </tr>     <tr>      <td rowspan="1" colspan="4"><p>Total</p></td>      <td rowspan="1" colspan="1"><p>715.493,91</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>Instituição</td><td>CNPJ</td><td>Processo</td><td>Total (R$)</td></tr>
+<tr><td>AM</td><td>Centro de Educação Tecnológica do Amazonas (Cetam/AM)</td><td>05.846.254/0001-49</td><td>23000.030516/2023-89</td><td>388.725,63</td></tr>
+<tr><td>PA</td><td>Secretaria de Estado de Ciência, Tecnologia e Educação Superior, Profissional e Tecnológica do Pará (Sectet/PA)</td><td>08.978.226/0001-73</td><td>23000.030517/2023-23</td><td>326.768,28</td></tr>
+<tr><td colspan="4">Total</td><td>715.493,91</td></tr>
+</table>
 
 **Art. 2º** O empenho e a transferência de que se trata o art. 1º desta Portaria deverão ser emitidos à conta da Classificação Funcional Programática: 12.363.5012.21B4.26298.0001 - Apoio à Formação Profissional e Tecnológica - Plano Interno LFP07P1902N Pronatec Transferência instituições estaduais e municipais, Plano Orçamentário 0002 PTRES 191589.
 

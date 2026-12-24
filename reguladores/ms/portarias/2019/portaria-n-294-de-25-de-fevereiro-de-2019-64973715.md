@@ -29,7 +29,14 @@ Considerando a avaliação técnica da Coordenação-Geral de Atenção Hospital
 
 **Art.1º** Ficam habilitados, o número de leitos da Unidade de Cuidado Intermediário Neonatal Canguru - UCINCa e leitos de Unidade de Cuidados Intermediários Convencional - UCINCo nos hospitais a seguir relacionados:
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>UF</p> 			</td> 			<td> 			<p>MUNICÍPIO</p> 			</td> 			<td> 			<p>ESTABELECIMENTO</p> 			</td> 			<td> 			<p>CNES</p> 			</td> 			<td> 			<p>Proposta SAIPS</p> 			</td> 			<td> 			<p>GESTÃO</p> 			</td> 			<td> 			<p>LEITOS UCINCa</p> 			</td> 			<td> 			<p>LEITOS UCINCo</p> 			</td> 			<td> 			<p>LEITOS</p> 			</td> 			<td> 			<p>VALOR CUSTEIO ANUAL</p> 			</td> 		</tr> 		<tr> 			<td rowspan="3"> 			<p>SC</p> 			</td> 			<td> 			<p>BLUMENAU</p> 			</td> 			<td> 			<p>HOSPITAL SANTO ANTONIO</p> 			</td> 			<td> 			<p>2558254</p> 			</td> 			<td> 			<p>52.163</p> 			</td> 			<td> 			<p>MUNICIPAL</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>28.03</p> 			</td> 			<td> 			<p>197.100,00</p> 			</td> 		</tr> 		<tr> 			<td rowspan="2"> 			<p>XANXERÊ</p> 			</td> 			<td rowspan="2"> 			<p>HOSPITAL REGIONAL SÃO PAULO - ASSEC</p> 			</td> 			<td rowspan="2"> 			<p>2411393</p> 			</td> 			<td> 			<p>68.714</p> 			</td> 			<td rowspan="2"> 			<p>ESTADUAL</p> 			</td> 			<td> 			<p>2</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>28.03</p> 			</td> 			<td> 			<p>210.240,00</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>68.334</p> 			</td> 			<td> 			<p>0</p> 			</td> 			<td> 			<p>4</p> 			</td> 			<td> 			<p>28.02</p> 			</td> 			<td> 			<p>98.550,00</p> 			</td> 		</tr> 		<tr> 			<td colspan="8"> 			<p>TOTAL IMPACTO FINANCEIRO</p> 			</td> 			<td> </td> 			<td> 			<p><strong>505.890,00</strong></p> 			</td> 		</tr> 	</tbody> </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>MUNICÍPIO</td><td>ESTABELECIMENTO</td><td>CNES</td><td>Proposta SAIPS</td><td>GESTÃO</td><td>LEITOS UCINCa</td><td>LEITOS UCINCo</td><td>LEITOS</td><td>VALOR CUSTEIO ANUAL</td></tr>
+<tr><td rowspan="3">SC</td><td>BLUMENAU</td><td>HOSPITAL SANTO ANTONIO</td><td>2558254</td><td>52.163</td><td>MUNICIPAL</td><td>4</td><td>0</td><td>28.03</td><td>197.100,00</td></tr>
+<tr><td rowspan="2">XANXERÊ</td><td rowspan="2">HOSPITAL REGIONAL SÃO PAULO - ASSEC</td><td rowspan="2">2411393</td><td>68.714</td><td rowspan="2">ESTADUAL</td><td>2</td><td>0</td><td>28.03</td><td>210.240,00</td></tr>
+<tr><td>68.334</td><td>0</td><td>4</td><td>28.02</td><td>98.550,00</td></tr>
+<tr><td colspan="8">TOTAL IMPACTO FINANCEIRO</td><td></td><td><strong>505.890,00</strong></td></tr>
+</table>
 
 **Art. 2º** Determinar que as referidas unidades poderão ser submetidas à avaliação por técnicos da Secretaria de Atenção à Saúde/MS, e, no caso de descumprimento dos requisitos estabelecidos na Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017 - Título IV, terão suspensos os efeitos de seu cadastramento.
 

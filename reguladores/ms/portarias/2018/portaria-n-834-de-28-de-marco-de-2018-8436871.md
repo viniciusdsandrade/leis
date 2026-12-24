@@ -35,7 +35,9 @@ Considerando a avaliação da Secretaria de Atenção à Saúde - Departamento d
 
 **Art. 1º** Fica habilitado o estabelecimento a seguir descrito, como Unidade de Atenção Especializada em Alta Complexidade em Oftalmologia - Habilitação - 0503- UNIDADE DE ATENÇÃO ESPECIALIZADA EM OFTALMOLOGIA:
 
-<table><tr></tr><tr><td><p>CNPJ</p></td><td><p>CNES</p></td><td><p>ESTABELECIMENTO</p></td></tr><tr><td><p>25.335.803/0001-28</p></td><td><p>2195437</p></td><td><p>Associação Beneficente Católica/Hospital Santa Isabel de Ubá, Município de Ubá/Minas Gerais</p></td></tr></table>
+| CNPJ | CNES | ESTABELECIMENTO |
+| --- | --- | --- |
+| 25.335.803/0001-28 | 2195437 | Associação Beneficente Católica/Hospital Santa Isabel de Ubá, Município de Ubá/Minas Gerais |
 
 **Art. 2º** Fica estabelecido recurso do Bloco de Custeio das Ações e Serviços Públicos de Saúde no montante anual de R$ 1.089.945,24 (um milhão, oitenta e nove mil, novecentos e quarenta e cinco reais e vinte e quatro centavos), a ser incorporado ao Grupo de Atenção de Média e Alta Complexidade Ambulatorial e Hospitalar - MAC do Estado de Minas Gerais.
 

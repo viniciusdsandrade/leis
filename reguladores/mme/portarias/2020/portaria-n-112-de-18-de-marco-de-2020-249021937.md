@@ -153,4 +153,20 @@ BENTO ALBUQUERQUE
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura</p></td></tr><tr><td><p>Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica</p></td></tr><tr><td><p>Representante legal: Guilherme Brandão Pereira de Souza</p></td><td><p>CPF: 053.097.339-14</p></td></tr><tr><td><p>Responsável técnico: Guilherme Brandão Pereira de Souza</p></td><td><p>CPF: 053.097.339-14</p></td></tr><tr><td><p>Contador: Willian Fraga Pereira</p></td><td><p>CPF: 008.104.320-13</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>4.018.060,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>8.828.460,00</p></td></tr><tr><td><p>Outros</p></td><td><p>262.120,00</p></td></tr><tr><td><p>Total (1)</p></td><td><p>13.108.640,00</p></td></tr><tr><td><p>Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$)</p></td></tr><tr><td><p>Bens</p></td><td><p>3.646.390,00</p></td></tr><tr><td><p>Serviços</p></td><td><p>8.506.220,00</p></td></tr><tr><td><p>Outros</p></td><td><p>262.120,00</p></td></tr><tr><td><p>Total (2)</p></td><td><p>12.414.730,00</p></td></tr><tr><td><p>Período de execução do projeto: De 2 de junho de 2021 a 2 de setembro de 2022.</p></td></tr></table>
+| Informações do Projeto de Enquadramento no REIDI - Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura |  |
+| --- | --- |
+| Representante Legal, Responsável Técnico e Contador da Pessoa Jurídica |  |
+| Representante legal: Guilherme Brandão Pereira de Souza | CPF: 053.097.339-14 |
+| Responsável técnico: Guilherme Brandão Pereira de Souza | CPF: 053.097.339-14 |
+| Contador: Willian Fraga Pereira | CPF: 008.104.320-13 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto com Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 4.018.060,00 |
+| Serviços | 8.828.460,00 |
+| Outros | 262.120,00 |
+| Total (1) | 13.108.640,00 |
+| Estimativas dos Valores dos Bens e Serviços do Projeto sem Incidência de PIS/PASEP E COFINS (R$) |  |
+| Bens | 3.646.390,00 |
+| Serviços | 8.506.220,00 |
+| Outros | 262.120,00 |
+| Total (2) | 12.414.730,00 |
+| Período de execução do projeto: De 2 de junho de 2021 a 2 de setembro de 2022. |  |

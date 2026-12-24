@@ -31,7 +31,34 @@ C O N V Ê N I O
 
 “
 
-<table><tbody><tr><td rowspan="2"> <p>Item</p> </td> <td rowspan="2"> <p>Fármacos</p> </td> <td> <p>NCM</p> </td> <td rowspan="2"> <p>Medicamentos</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Fármacos</p> </td> <td> <p>Medicamentos</p> </td> </tr><tr><td rowspan="3"> <p>20</p> </td> <td> <p>Calcitonina</p> </td> <td rowspan="3"> <p>2937.90.90</p> </td> <td> <p>Calcitonina - 200 UI - spray nasal - por frasco</p> </td> <td rowspan="3"> <p>3003.39.29/ 3004.39.25</p> </td> </tr><tr><td> <p>Calcitonina Sintética Humana</p> </td> <td> <p>Calcitonina Sintética Humana - 200 UI - spray nasal - por frasco</p> </td> </tr><tr><td> <p>Calcitonina Sintética de Salmão</p> </td> <td> <p>Calcitonina Sintética de Salmão - 200 UI - spray nasal - por frasco</p> </td> </tr><tr><td rowspan="4"> <p>55</p> </td> <td rowspan="4"> <p>Imunoglobulina Humana</p> </td> <td rowspan="4"> <p>3504.00.90</p> </td> <td> <p>Imunoglobulina Humana 0,5 g- injetável - (por frasco)</p> </td> <td rowspan="4"> <p>3002.10.35</p> </td> </tr><tr><td> <p>Imunoglobulina Humana 2,5 g - injetável - (por frasco)</p> </td> </tr><tr><td> <p>Imunoglobulina Humana 5,0 g - injetável - (por frasco)</p> </td> </tr><tr><td> <p>Imunoglobulina Humana 1,0 g - injetável - (por frasco)</p> </td> </tr><tr><td rowspan="7"> <p>67</p> </td> <td rowspan="7"> <p>Mesalazina</p> </td> <td rowspan="7"> <p>2922.50.99</p> <p> </p> </td> <td> <p>Mesalazina 1000 mg - por supositório</p> </td> <td rowspan="7"> <p>3003.90.49/ 3004.90.39</p> </td> </tr><tr><td> <p>Mesalazina 400 mg - por comprimido</p> </td> </tr><tr><td> <p>Mesalazina 500 mg - por comprimido</p> </td> </tr><tr><td> <p>Mesalazina 250 mg -  por supositório</p> </td> </tr><tr><td> <p>Mesalazina 500 mg -  por supositório</p> </td> </tr><tr><td> <p>Mesalazina 800 mg - por comprimido</p> </td> </tr><tr><td> <p>Mesalazina 1 g + diluente 100 ml (enema)-por dose</p> </td> </tr><tr><td rowspan="2"> <p>77</p> </td> <td rowspan="2"> <p>Pamidronato dissódico</p> </td> <td rowspan="2"> <p>2931.00.49</p> </td> <td> <p>Pamidronato Dissódico 60 mg injetável - por frasco ampola</p> </td> <td rowspan="2"> <p>3003.90.69/ 3004.90.59</p> </td> </tr><tr><td> <p>Pamidronato Dissódico 90 mg injetável - por frasco ampola</p> </td> </tr><tr><td> <p>86</p> </td> <td> <p>Risedronato Sódico</p> </td> <td> <p>2931.00.49</p> </td> <td> <p>Risedronato Sódico 35 mg - por comprimido</p> </td> <td> <p>3003.90.69/ 3004.90.59</p> </td> </tr><tr><td rowspan="2"> <p>92</p> </td> <td> <p>Selegilina</p> </td> <td rowspan="2"> <p>2921.59.90</p> </td> <td> <p>Selegilina 5 mg - por comprimido</p> </td> <td rowspan="2"> <p>3003.90.49/ 3004.90.39</p> </td> </tr><tr><td> <p>Cloridrato de Selegilina</p> </td> <td> <p>Cloridrato de Selegilina 5 mg - por comprimido</p> </td> </tr><tr><td rowspan="3"> <p>135</p> </td> <td rowspan="3"> <p>Fosfato de Oseltamivir</p> </td> <td rowspan="3"> <p>2924.29.49</p> </td> <td> <p>Fosfato de Oseltamivir 30 mg - por comprimido</p> </td> <td rowspan="3"> <p>3003.90.59/</p> <p>3004.90.49</p> </td> </tr><tr><td> <p>Fosfato de Oseltamivir 45 mg - por comprimido</p> </td> </tr><tr><td> <p>Fosfato de Oseltamivir 75 mg - por comprimido</p> </td> </tr><tr><td> <p>165</p> </td> <td> <p>Alfavelaglicerase</p> </td> <td> <p>3507.90.39</p> </td> <td> <p>Alfavelaglicerase 400 U.I. - injetável - por frasco-ampola</p> </td> <td> <p>3003.90.99/3004.90.99</p> </td> </tr><tr><td> <p>232</p> </td> <td> <p>Tofacitinibe</p> </td> <td> <p>2933.99.49</p> </td> <td> <p>Citrato de Tofacitinibe 5mg, comprimido revestido</p> </td> <td> <p>3004.90.69/</p> <p>3004.90.99</p> </td> </tr></tbody></table>
+<table>
+<tr><td rowspan="2">Item</td><td rowspan="2">Fármacos</td><td>NCM</td><td rowspan="2">Medicamentos</td><td>NCM</td></tr>
+<tr><td>Fármacos</td><td>Medicamentos</td></tr>
+<tr><td rowspan="3">20</td><td>Calcitonina</td><td rowspan="3">2937.90.90</td><td>Calcitonina - 200 UI - spray nasal - por frasco</td><td rowspan="3">3003.39.29/ 3004.39.25</td></tr>
+<tr><td>Calcitonina Sintética Humana</td><td>Calcitonina Sintética Humana - 200 UI - spray nasal - por frasco</td></tr>
+<tr><td>Calcitonina Sintética de Salmão</td><td>Calcitonina Sintética de Salmão - 200 UI - spray nasal - por frasco</td></tr>
+<tr><td rowspan="4">55</td><td rowspan="4">Imunoglobulina Humana</td><td rowspan="4">3504.00.90</td><td>Imunoglobulina Humana 0,5 g- injetável - (por frasco)</td><td rowspan="4">3002.10.35</td></tr>
+<tr><td>Imunoglobulina Humana 2,5 g - injetável - (por frasco)</td></tr>
+<tr><td>Imunoglobulina Humana 5,0 g - injetável - (por frasco)</td></tr>
+<tr><td>Imunoglobulina Humana 1,0 g - injetável - (por frasco)</td></tr>
+<tr><td rowspan="7">67</td><td rowspan="7">Mesalazina</td><td rowspan="7">2922.50.99</td><td>Mesalazina 1000 mg - por supositório</td><td rowspan="7">3003.90.49/ 3004.90.39</td></tr>
+<tr><td>Mesalazina 400 mg - por comprimido</td></tr>
+<tr><td>Mesalazina 500 mg - por comprimido</td></tr>
+<tr><td>Mesalazina 250 mg - por supositório</td></tr>
+<tr><td>Mesalazina 500 mg - por supositório</td></tr>
+<tr><td>Mesalazina 800 mg - por comprimido</td></tr>
+<tr><td>Mesalazina 1 g + diluente 100 ml (enema)-por dose</td></tr>
+<tr><td rowspan="2">77</td><td rowspan="2">Pamidronato dissódico</td><td rowspan="2">2931.00.49</td><td>Pamidronato Dissódico 60 mg injetável - por frasco ampola</td><td rowspan="2">3003.90.69/ 3004.90.59</td></tr>
+<tr><td>Pamidronato Dissódico 90 mg injetável - por frasco ampola</td></tr>
+<tr><td>86</td><td>Risedronato Sódico</td><td>2931.00.49</td><td>Risedronato Sódico 35 mg - por comprimido</td><td>3003.90.69/ 3004.90.59</td></tr>
+<tr><td rowspan="2">92</td><td>Selegilina</td><td rowspan="2">2921.59.90</td><td>Selegilina 5 mg - por comprimido</td><td rowspan="2">3003.90.49/ 3004.90.39</td></tr>
+<tr><td>Cloridrato de Selegilina</td><td>Cloridrato de Selegilina 5 mg - por comprimido</td></tr>
+<tr><td rowspan="3">135</td><td rowspan="3">Fosfato de Oseltamivir</td><td rowspan="3">2924.29.49</td><td>Fosfato de Oseltamivir 30 mg - por comprimido</td><td rowspan="3">3003.90.59/<br>3004.90.49</td></tr>
+<tr><td>Fosfato de Oseltamivir 45 mg - por comprimido</td></tr>
+<tr><td>Fosfato de Oseltamivir 75 mg - por comprimido</td></tr>
+<tr><td>165</td><td>Alfavelaglicerase</td><td>3507.90.39</td><td>Alfavelaglicerase 400 U.I. - injetável - por frasco-ampola</td><td>3003.90.99/3004.90.99</td></tr>
+<tr><td>232</td><td>Tofacitinibe</td><td>2933.99.49</td><td>Citrato de Tofacitinibe 5mg, comprimido revestido</td><td>3004.90.69/<br>3004.90.99</td></tr>
+</table>
 
 ”.
 

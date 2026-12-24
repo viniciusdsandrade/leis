@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/55011/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/55011/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "55011"
-sha256_texto: "dfdbde336d13bf4aeda1e31c73ea7e0e5ea3d8570a692f1c500623950a8a8b86"
+sha256_texto: "9144f694e3224c51ed3d5c1cf260c4b86a0ee36e48b55f700054a5df100a538f"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/URA nº 14, de 6 de agosto de 2014
@@ -25,11 +25,15 @@ O CHEFE DO SERVIÇO DE ADMINISTRAÇÃO ADUANEIRA, no uso da competência delegad
 
 **Art. 1º.** INCLUIR no Registro de Despachante Aduaneiro a seguinte pessoa:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11075.721075/2014-84</p>  		</td>  		<td>  			<p>PEDRO  			LUIZ CARRERA LEONETTI</p>  		</td>  		<td>  			<p>461.313.960-00</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11075.721075/2014-84 | PEDRO LUIZ CARRERA LEONETTI | 461.313.960-00 |
 
 **Art. 2º.** CANCELAR a inscrição no Registro de Ajudante de Despachantes Aduaneiros, em razão da inclusão no Registro de Despachante Aduaneiro, a seguinte pessoa.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Nº  			PROCESSO</p>  		</td>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>11080.0012004/2002-84</p>  		</td>  		<td>  			<p>PEDRO  			LUIZ CARRERA LEONETTI</p>  		</td>  		<td>  			<p>461.313.960-00</p>  		</td>  	</tr>  </table>
+| Nº PROCESSO | NOME | CPF |
+| --- | --- | --- |
+| 11080.0012004/2002-84 | PEDRO LUIZ CARRERA LEONETTI | 461.313.960-00 |
 
 Este Ato entrará em vigor na data de sua publicação no Diário Oficial da União
 

@@ -37,7 +37,11 @@ FIGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 02 01 SP 98</p></td></tr><tr><td><p>II - membro: Luiz Edson Carpatti Silva, gastroenterologista, CRM 3061;</p></td></tr><tr><td><p>III - membro: Pedro Carpatti Silva, cirurgião geral e do aparelho digestivo, CRM 146419.</p></td></tr></table>
+I - Nº do SNT: 1 02 01 SP 98
+
+II - membro: Luiz Edson Carpatti Silva, gastroenterologista, CRM 3061;
+
+III - membro: Pedro Carpatti Silva, cirurgião geral e do aparelho digestivo, CRM 146419.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

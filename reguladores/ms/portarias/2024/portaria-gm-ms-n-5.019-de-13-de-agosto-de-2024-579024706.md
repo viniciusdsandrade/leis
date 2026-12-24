@@ -51,4 +51,6 @@ NÍSIA TRINDADE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>ESTABELECIMENTO</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>GESTÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>VALOR ANUAL</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>RS</p></td>      <td rowspan="1" colspan="1"><p>431490</p></td>      <td rowspan="1" colspan="1"><p>PORTO ALEGRE</p></td>      <td rowspan="1" colspan="1"><p>ASSOCIAÇÃO HOSPITALAR VILA NOVA</p></td>      <td rowspan="1" colspan="1"><p>2693801</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>17.06 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM ONCOLOGIA - UNACON</p></td>      <td rowspan="1" colspan="1"><p>R$ 5.347.549,66</p></td>     </tr>    </tbody>   </table>
+| UF | IBGE | MUNICÍPIO | ESTABELECIMENTO | CNES | GESTÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | 431490 | PORTO ALEGRE | ASSOCIAÇÃO HOSPITALAR VILA NOVA | 2693801 | MUNICIPAL | 17.06 - UNIDADE DE ASSISTÊNCIA DE ALTA COMPLEXIDADE EM ONCOLOGIA - UNACON | R$ 5.347.549,66 |

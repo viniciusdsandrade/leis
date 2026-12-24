@@ -19,7 +19,25 @@ PORTARIA Nº 227, DE 2 DE MARÇO DE 2020
 
 O Coordenador de Política de Classificação Indicativa - Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Trailer: O OFICIAL E O ESPIÃO (AN OFFICER AND A SPY, França - 2019)</p></td></tr><tr><td><p>Produtor(es): Lengende Films</p></td></tr><tr><td><p>Diretor(es): Roman Polanski</p></td></tr><tr><td><p>Distribuidor(es): CALIFÓRNIA FILMES</p></td></tr><tr><td><p>Classificação Pretendida: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Gênero: Drama</p></td></tr><tr><td><p>Classificação Atribuída: não recomendado para menores de 14 (catorze) anos</p></td></tr><tr><td><p>Contém: Drogas , Violência e Temas Sensíveis</p></td></tr><tr><td><p>Processo: 08017.000247/2020-19</p></td></tr><tr><td><p>Requerente: CALIFORNIA FILMES</p></td></tr></table>
+Trailer: O OFICIAL E O ESPIÃO (AN OFFICER AND A SPY, França - 2019)
+
+Produtor(es): Lengende Films
+
+Diretor(es): Roman Polanski
+
+Distribuidor(es): CALIFÓRNIA FILMES
+
+Classificação Pretendida: não recomendado para menores de 14 (catorze) anos
+
+Gênero: Drama
+
+Classificação Atribuída: não recomendado para menores de 14 (catorze) anos
+
+Contém: Drogas , Violência e Temas Sensíveis
+
+Processo: 08017.000247/2020-19
+
+Requerente: CALIFORNIA FILMES
 
 EDUARDO DE ARAÚJO NEPOMUCENO
 
@@ -27,6 +45,22 @@ PORTARIA Nº 228, DE 2 DE MARÇO DE 2020
 
 O Coordenador de Política de Classificação Indicativa - Substituto, no uso de suas atribuições, tendo em vista o disposto nos artigos 21, inciso XVI, e 220, parágrafo 3º, inciso I, da Constituição Federal; artigo 74 da Lei 8.069, de 13 de julho de 1990, e com fundamento na Portaria MJ nº 1.189, de 03 de agosto de 2018 e na Portaria DPJUS nº 1 de 22 de abril de 2019, resolve classificar:
 
-<table><tr><td><p>Título: BRINK TOUCH DESCOBRIR E EXPLORAR (Brasil - 2019)</p></td></tr><tr><td><p>Produtor(es): SEM FRONTEIRAS TECNOLOGIA EDUCACIONAL</p></td></tr><tr><td><p>Distribuidor(es): BRINK MOBIL EQUIPAMENTOS EDUCACIONAIS</p></td></tr><tr><td><p>Classificação Pretendida: livre</p></td></tr><tr><td><p>Categoria: Educacional</p></td></tr><tr><td><p>Plataforma: Computador PC</p></td></tr><tr><td><p>Classificação Atribuída: livre</p></td></tr><tr><td><p>Processo: 08017.000491/2020-73</p></td></tr><tr><td><p>Requerente: BRINK MOBIL EQUIPAMENTOS EDUCACIONAIS</p></td></tr></table>
+Título: BRINK TOUCH DESCOBRIR E EXPLORAR (Brasil - 2019)
+
+Produtor(es): SEM FRONTEIRAS TECNOLOGIA EDUCACIONAL
+
+Distribuidor(es): BRINK MOBIL EQUIPAMENTOS EDUCACIONAIS
+
+Classificação Pretendida: livre
+
+Categoria: Educacional
+
+Plataforma: Computador PC
+
+Classificação Atribuída: livre
+
+Processo: 08017.000491/2020-73
+
+Requerente: BRINK MOBIL EQUIPAMENTOS EDUCACIONAIS
 
 EDUARDO DE ARAÚJO NEPOMUCENO

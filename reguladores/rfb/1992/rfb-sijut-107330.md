@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/107330
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107330/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "107330"
-sha256_texto: "8686da302449881d194099e1df3b7228bdcf7963397ee54410e2c2afe37047d6"
+sha256_texto: "db31c83ae3a2a034f3f4b223c5a26451d8451b0433bc0f9b858036ee48fb1d3d"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 141, de 18 de dezembro de 1992
@@ -27,7 +27,8 @@ O SECRETARIO DA RECEITA FEDERAL, no uso de suas atribuições, e tendo em vista 
 
 Art. 1º
 
-<table>   <tr>    <td>    <p>a)     RIR/80, ART.719</p>    <p>b)     Port. MF nº 205/75,Item 1</p>    <p>c)  Port.    MF nº 651/78</p>    </td>    <td>    <p>1) DRF    Classe "A", IRF Classe Especial e ALF Casse “A”</p>    <p>2) DRF    Classe "B" e ALF Classe “B"</p>    <p>3) DRF    Classe "C"</p>    <p>4) DRF    Classe "D" e IRF Classe "A"</p>    </td>    <td>    <p>9.000  UFIR</p>    <p>7.000  UFIR</p>    <p>5.000  UFIR</p>    <p>4.500  UFIR</p>    </td>   </tr>  </table>
+| a) RIR/80, ART.719<br>b) Port. MF nº 205/75,Item 1<br>c) Port. MF nº 651/78 | 1) DRF Classe "A", IRF Classe Especial e ALF Casse “A”<br>2) DRF Classe "B" e ALF Classe “B"<br>3) DRF Classe "C"<br>4) DRF Classe "D" e IRF Classe "A" | 9.000 UFIR<br>7.000 UFIR<br>5.000 UFIR<br>4.500 UFIR |
+| --- | --- | --- |
 
 **Art. 2º** A aplicação do disposto no Item anterior terá por base o valor da UFIR vigente na data em que for proferida a decisão, observando-se:
 

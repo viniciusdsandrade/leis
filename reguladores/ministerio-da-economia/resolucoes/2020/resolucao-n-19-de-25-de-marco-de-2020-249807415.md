@@ -39,7 +39,13 @@ Nos termos do art. 78 do Decreto nº 8.058, de 2013, direito antidumping signifi
 
 Os cálculos desenvolvidos pela Subsecretaria de Defesa Comercial e Interesse Público (SDCOM) indicaram a existência de dumping nas exportações dos países investigados para o Brasil, conforme demonstrado a seguir:
 
-<table><tr></tr><tr><td><p>Margens de Dumping</p></td></tr><tr><td><p>Produtor/Exportador</p></td><td><p>Margem Absoluta</p><p>de Dumping US$/kg</p></td><td><p>Margem Relativa de Dumping (%)</p></td></tr><tr><td><p>Axus</p></td><td><p>5,55</p></td><td><p>77,3</p></td></tr><tr><td><p>Jixing</p></td><td><p>0,57</p></td><td><p>27,4</p></td></tr><tr><td><p>Longteng</p></td><td><p>0,36</p></td><td><p>22,7</p></td></tr><tr><td><p>Pengsheng</p></td><td><p>2,79</p></td><td><p>99,3</p></td></tr></table>
+| Margens de Dumping |  |  |
+| --- | --- | --- |
+| Produtor/Exportador | Margem Absoluta<br>de Dumping US$/kg | Margem Relativa de Dumping (%) |
+| Axus | 5,55 | 77,3 |
+| Jixing | 0,57 | 27,4 |
+| Longteng | 0,36 | 22,7 |
+| Pengsheng | 2,79 | 99,3 |
 
 Na análise acerca da recomendação de aplicação de direitos provisórios foram observadas as disposições do art. 66 do Decreto no 8.058, de 2013. Nos termos do inciso III do referido artigo, compete à CAMEX o julgamento acerca da necessidade da adoção de medidas provisórias para impedir que ocorra dano durante a investigação.
 
@@ -89,6 +95,15 @@ Ressalte-se que os dados de importação a seguir não estão depurados, de modo
 
 Importações Brasileiras de Lápis (NCM 9609.10.00, em toneladas)
 
-<table><tr></tr><tr><td><p>Origens</p></td><td><p>2019</p></td><td><p>2018</p></td></tr><tr><td><p>China</p></td><td><p>6.949,8</p></td><td><p>6.658,6</p></td></tr><tr><td><p>Total investigado</p></td><td><p>6.949,8</p></td><td><p>6.658,6</p></td></tr><tr><td><p>Vietnã</p></td><td><p>132,1</p></td><td><p>215,4</p></td></tr><tr><td><p>Paquistão</p></td><td><p>7,3</p></td><td><p>76,5</p></td></tr><tr><td><p>Indonésia</p></td><td><p>96,3</p></td><td><p>94,1</p></td></tr><tr><td><p>França</p></td><td><p>41,2</p></td><td><p>34,6</p></td></tr><tr><td><p>Outras</p></td><td><p>121,1</p></td><td><p>87,3</p></td></tr><tr><td><p>Total</p></td><td><p>7.347,7</p></td><td><p>7.166,6</p></td></tr></table>
+| Origens | 2019 | 2018 |
+| --- | --- | --- |
+| China | 6.949,8 | 6.658,6 |
+| Total investigado | 6.949,8 | 6.658,6 |
+| Vietnã | 132,1 | 215,4 |
+| Paquistão | 7,3 | 76,5 |
+| Indonésia | 96,3 | 94,1 |
+| França | 41,2 | 34,6 |
+| Outras | 121,1 | 87,3 |
+| Total | 7.347,7 | 7.166,6 |
 
 Os dados de importação mais recentes, posteriores ao período de análise das importações da investigação original de dumping contidas na Circular SECEX nº 12/2020, demonstram um novo aumento do volume total importado em 2019, de 2,5% em relação a P5 (2018), considerando o total das importações da NCM 9609.10.00. O aumento das importações de lápis de origem chinesa é ainda mais pronunciado, de 4,4% de P5 para P6. Com isso, a China aumentou sua participação no volume total de importações do mercado brasileiro de 92,9% para 94,6% (+ 1,7 p.p.).

@@ -29,7 +29,13 @@ CONSIDERANDO a solicitação recebida da Secretaria de Estado da Fazenda de Sant
 
 “
 
-<table><tbody><tr><td colspan="8"> <p><strong>SANTA CATARINA </strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO<br> (IMPORTAÇÃO/TRANSFERÊNCIA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</p> </td> </tr><tr><td> <p>1</p> </td> <td> <p>SC</p> </td> <td> <p>ÓLEO DIESEL, GASOLINA, GLP/GLGN</p> </td> <td> <p>TRANSFERÊNCIA</p> </td> <td> <p>33.000.167/0045-22</p> </td> <td> <p>253133971</p> </td> <td> <p>PETROLEO BRASILEIRO S.A.</p> </td> <td> <p>1º.05.2023 (gasolina em 1º.06.2023)</p> </td> </tr><tr><td> <p>2</p> <p> </p> </td> <td> <p>SC</p> </td> <td> <p>ÓLEO DIESEL, GASOLINA, GLP/GLGN</p> </td> <td> <p>TRANSFERÊNCIA</p> </td> <td> <p>33.000.167/0028-21</p> </td> <td> <p>253175291</p> </td> <td> <p>PETROLEO BRASILEIRO S.A.</p> </td> <td> <p>1º.05.2023 (gasolina em 1º.06.2023)</p> </td> </tr><tr><td> <p>3</p> <p> </p> </td> <td> <p>SC</p> </td> <td> <p>ÓLEO DIESEL, GASOLINA, GLP/GLGN</p> </td> <td> <p>TRANSFERÊNCIA</p> </td> <td> <p>33.000.167/0017-79</p> </td> <td> <p>253190720</p> </td> <td> <p>PETROLEO BRASILEIRO S.A.</p> </td> <td> <p>1º.05.2023 (gasolina em 1º.06.2023)</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>SANTA CATARINA</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO<br>(IMPORTAÇÃO/TRANSFERÊNCIA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA DA CONCESSÃO</td></tr>
+<tr><td>1</td><td>SC</td><td>ÓLEO DIESEL, GASOLINA, GLP/GLGN</td><td>TRANSFERÊNCIA</td><td>33.000.167/0045-22</td><td>253133971</td><td>PETROLEO BRASILEIRO S.A.</td><td>1º.05.2023 (gasolina em 1º.06.2023)</td></tr>
+<tr><td>2</td><td>SC</td><td>ÓLEO DIESEL, GASOLINA, GLP/GLGN</td><td>TRANSFERÊNCIA</td><td>33.000.167/0028-21</td><td>253175291</td><td>PETROLEO BRASILEIRO S.A.</td><td>1º.05.2023 (gasolina em 1º.06.2023)</td></tr>
+<tr><td>3</td><td>SC</td><td>ÓLEO DIESEL, GASOLINA, GLP/GLGN</td><td>TRANSFERÊNCIA</td><td>33.000.167/0017-79</td><td>253190720</td><td>PETROLEO BRASILEIRO S.A.</td><td>1º.05.2023 (gasolina em 1º.06.2023)</td></tr>
+</table>
 
 ”.
 

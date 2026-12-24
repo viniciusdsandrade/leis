@@ -88,4 +88,9 @@ II – as operações internas com as mercadorias mencionadas no Anexo Único es
 
 **ANEXO ÚNICO**
 
-<table><tr><td rowspan="2">      <p>               <strong>         Código NCM/SH         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         Descrição         </strong></p><p></p>                          </td>     <td rowspan="2">      <p>               <strong>         MVA (%) Original         </strong></p><p></p>                          </td>     <td>     </td>    </tr><tr>          <td>     </td>    </tr><tr><td>      <p>               8712.00        </p><p></p>                   <p>               8714.9    4011.50.00        </p><p></p>                   <p>               4013.20.00        </p><p></p>                  </td>     <td>      <p>               Bicicletas e outros ciclos (incluídos os triciclos) sem    motor; partes e acessórios; pneus novos e câmaras-de-ar, de borracha, dos    tipos utilizados em bicicleta.        </p><p></p>                  </td>     <td>      <p>               45,00        </p><p></p>                  </td>     <td>     </td>    </tr><tr><td>      <p>               8512.10.00        </p><p></p>                  </td>     <td>      <p>               Aparelhos de iluminação e sinalização dos tipos utilizados    em bicicleta        </p><p></p>                  </td>     <td>      <p>               45,00        </p><p></p>                  </td>     <td>     </td>    </tr></table>
+<table>
+<tr><td rowspan="2"><strong>Código NCM/SH</strong></td><td rowspan="2"><strong>Descrição</strong></td><td rowspan="2"><strong>MVA (%) Original</strong></td><td></td></tr>
+<tr><td></td></tr>
+<tr><td>8712.00<br>8714.9 4011.50.00<br>4013.20.00</td><td>Bicicletas e outros ciclos (incluídos os triciclos) sem motor; partes e acessórios; pneus novos e câmaras-de-ar, de borracha, dos tipos utilizados em bicicleta.</td><td>45,00</td><td></td></tr>
+<tr><td>8512.10.00</td><td>Aparelhos de iluminação e sinalização dos tipos utilizados em bicicleta</td><td>45,00</td><td></td></tr>
+</table>

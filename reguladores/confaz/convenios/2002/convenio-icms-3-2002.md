@@ -30,13 +30,21 @@ Ficam convalidados os procedimentos adotados pelo Estado do Rio de Janeiro duran
 
 I - ICMS 37/00 , de 26 de junho de 2000, para as operações realizadas por refinaria de petróleo ou suas bases
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     GLP    </p>   </td>   <td colspan="2">            <p>     Óleo Combustível    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interesta    </p>    <p>     duais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interesta    </p>    <p>     Duais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interesta    </p>    <p>     duais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestà    </p>    <p>     duais    </p>   </td>  </tr><tr><td>            <p>     RJ    </p>   </td>   <td>            <p>     80,55%    </p>   </td>   <td>            <p>     157,92%    </p>   </td>   <td>            <p>     42,37%    </p>   </td>   <td>            <p>     61,78%    </p>   </td>   <td>            <p>     82,69%    </p>   </td>   <td>            <p>     107,60%    </p>   </td>   <td>            <p>     41,75%    </p>   </td>   <td>            <p>     72,86%    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">Óleo Combustível</td></tr>
+<tr><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>Duais</td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interestà<br>duais</td></tr>
+<tr><td>RJ</td><td>80,55%</td><td>157,92%</td><td>42,37%</td><td>61,78%</td><td>82,69%</td><td>107,60%</td><td>41,75%</td><td>72,86%</td></tr>
+</table>
 
 II -
 
 ICMS 03/99 , de 16 de abril de 1999, para as operações realizadas por importadores
 
-<table><tr><td rowspan="2">            <p>     UF    </p>   </td>   <td colspan="2">            <p>     Gasolina Automotiva    </p>   </td>   <td colspan="2">            <p>     Óleo Diesel    </p>   </td>   <td colspan="2">            <p>     GLP    </p>   </td>   <td colspan="2">            <p>     QAV    </p>   </td>  </tr><tr><td>            <p>     Internas    </p>   </td>   <td>            <p>     Interestaduais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interesta    </p>    <p>     Duais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interesta    </p>    <p>     duais    </p>   </td>   <td>            <p>     Internas    </p>   </td>   <td>            <p>     Interesta    </p>    <p>     duais    </p>   </td>  </tr><tr><td>            <p>     RJ    </p>   </td>   <td>            <p>     84,76%    </p>   </td>   <td>            <p>     163,94%    </p>   </td>   <td>            <p>     34,54%    </p>   </td>   <td>            <p>     52,88%    </p>   </td>   <td>            <p>     111,21%    </p>   </td>   <td>            <p>     140,01%    </p>   </td>   <td>            <p>     59,86%    </p>   </td>   <td>            <p>     99,82%    </p>   </td>  </tr></table>
+<table>
+<tr><td rowspan="2">UF</td><td colspan="2">Gasolina Automotiva</td><td colspan="2">Óleo Diesel</td><td colspan="2">GLP</td><td colspan="2">QAV</td></tr>
+<tr><td>Internas</td><td>Interestaduais</td><td>Internas</td><td>Interesta<br>Duais</td><td>Internas</td><td>Interesta<br>duais</td><td>Internas</td><td>Interesta<br>duais</td></tr>
+<tr><td>RJ</td><td>84,76%</td><td>163,94%</td><td>34,54%</td><td>52,88%</td><td>111,21%</td><td>140,01%</td><td>59,86%</td><td>99,82%</td></tr>
+</table>
 
 **Cláusula segunda**
 

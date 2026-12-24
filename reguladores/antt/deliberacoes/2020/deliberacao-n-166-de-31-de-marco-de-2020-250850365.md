@@ -29,7 +29,21 @@ Diretor-GeralEm Exercício
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>Tabela</p></td><td><p>Parcela Fixa</p></td><td><p>Parcela Variável</p></td></tr><tr><td></td><td><p>Valor</p></td><td><p>Unidade</p></td><td><p>Valor</p></td><td><p>Unidade</p></td></tr><tr><td><p>Adubos e Fertilizantes</p></td><td><p>52,37</p></td><td><p>R$/T</p></td><td><p>0,1293</p></td><td><p>R$/T.Km</p></td></tr><tr><td><p>Cimento, Cal e Clínquer</p></td><td><p>32,65</p></td><td><p>R$/T</p></td><td><p>0,1273</p></td><td><p>R$/T.Km</p></td></tr><tr><td><p>Açúcar</p></td><td><p>26,05</p></td><td><p>R$/T</p></td><td><p>0,1939</p></td><td><p>R$/T.Km</p></td></tr><tr><td><p>Óleo Vegetal</p></td><td><p>47,86</p></td><td><p>R$/T</p></td><td><p>0,1082</p></td><td><p>R$/T.Km</p></td></tr><tr><td><p>Grãos e Farelos</p></td><td><p>27,88</p></td><td><p>R$/T</p></td><td><p>0,0874</p></td><td><p>R$/T.Km</p></td></tr><tr><td><p>Combustíveis</p></td><td><p>42,25</p></td><td><p>R$/m3</p></td><td><p>0,4118</p></td><td><p>R$/m3.Km</p></td></tr><tr><td><p>Algodão</p></td><td><p>39,36</p></td><td><p>R$/T</p></td><td><p>0,1538</p></td><td><p>R$/T.Km</p></td></tr><tr><td><p>Contêiner Vazio de 20 Pés</p></td><td><p>233,32</p></td><td><p>R$/TEU</p></td><td><p>1,7284</p></td><td><p>R$/TEU.Km</p></td></tr><tr><td><p>Contêiner Vazio de 40 Pés</p></td><td><p>419,96</p></td><td><p>R$/TEU</p></td><td><p>3,1111</p></td><td><p>R$/TEU.Km</p></td></tr><tr><td><p>Contêiner Cheio de 20 Pés</p></td><td><p>325,90</p></td><td><p>R$/TEU</p></td><td><p>2,4135</p></td><td><p>R$/TEU.Km</p></td></tr><tr><td><p>Contêiner Cheio de 40 Pés</p></td><td><p>586,62</p></td><td><p>R$/TEU</p></td><td><p>4,3445</p></td><td><p>R$/TEU.Km</p></td></tr><tr><td><p>Demais Produtos</p></td><td><p>25,86</p></td><td><p>R$/T</p></td><td><p>0,1238</p></td><td><p>R$/T.Km</p></td></tr></table>
+| Tabela | Parcela Fixa | Parcela Variável |  |  |
+| --- | --- | --- | --- | --- |
+|  | Valor | Unidade | Valor | Unidade |
+| Adubos e Fertilizantes | 52,37 | R$/T | 0,1293 | R$/T.Km |
+| Cimento, Cal e Clínquer | 32,65 | R$/T | 0,1273 | R$/T.Km |
+| Açúcar | 26,05 | R$/T | 0,1939 | R$/T.Km |
+| Óleo Vegetal | 47,86 | R$/T | 0,1082 | R$/T.Km |
+| Grãos e Farelos | 27,88 | R$/T | 0,0874 | R$/T.Km |
+| Combustíveis | 42,25 | R$/m3 | 0,4118 | R$/m3.Km |
+| Algodão | 39,36 | R$/T | 0,1538 | R$/T.Km |
+| Contêiner Vazio de 20 Pés | 233,32 | R$/TEU | 1,7284 | R$/TEU.Km |
+| Contêiner Vazio de 40 Pés | 419,96 | R$/TEU | 3,1111 | R$/TEU.Km |
+| Contêiner Cheio de 20 Pés | 325,90 | R$/TEU | 2,4135 | R$/TEU.Km |
+| Contêiner Cheio de 40 Pés | 586,62 | R$/TEU | 4,3445 | R$/TEU.Km |
+| Demais Produtos | 25,86 | R$/T | 0,1238 | R$/T.Km |
 
 Fórmula de Cálculo:
 

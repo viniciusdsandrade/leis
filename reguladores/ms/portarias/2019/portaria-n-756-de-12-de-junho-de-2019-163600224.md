@@ -33,7 +33,11 @@ Considerando os dados e documentos encaminhados pela Secretaria de Estado de Goi
 
 **§ 1º** O total do recurso MAC anual do Estado de Goiás fica assim distribuído:
 
-<table><tr></tr><tr><td><p>DESTINAÇÃO</p></td><td><p>VALOR ANUAL (R$)</p></td></tr><tr><td><p>Fundo Estadual de Saúde</p></td><td><p>127.571.591,53</p></td></tr><tr><td><p>Fundos Municipais de Saúde</p></td><td><p>1.241.821.721,51</p></td></tr><tr><td><p>TOTAL</p></td><td><p>1.369.393.313,04</p></td></tr></table>
+| DESTINAÇÃO | VALOR ANUAL (R$) |
+| --- | --- |
+| Fundo Estadual de Saúde | 127.571.591,53 |
+| Fundos Municipais de Saúde | 1.241.821.721,51 |
+| TOTAL | 1.369.393.313,04 |
 
 **§ 2º** O estado e os municípios fazem jus à parcela mensal correspondente a 1/12 (um doze avos) dos valores remanejados, conforme detalhamento disponível para consulta no Sistema de Controle de Limite Financeiro da Média e Alta Complexidade - SISMAC - endereço eletrônico: http://sismac.saude.gov.br.
 

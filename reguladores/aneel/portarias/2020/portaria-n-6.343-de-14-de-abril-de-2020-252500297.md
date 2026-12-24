@@ -23,7 +23,11 @@ O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, no uso de sua
 
 **Art. 1º** ..........
 
-<table><tr></tr><tr><td><p>Mês</p></td><td><p>Datas das reuniões</p></td></tr><tr><td><p>...........</p></td></tr><tr><td><p>Abril</p></td><td><p>7, 14, 20 e 28</p></td></tr><tr><td><p>...........</p></td></tr></table>
+| Mês | Datas das reuniões |
+| --- | --- |
+| ........... |  |
+| Abril | 7, 14, 20 e 28 |
+| ........... |  |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

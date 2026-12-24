@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/40466/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/40466/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "40466"
-sha256_texto: "100081178bf0e53b305b09b5c24eb7d7d58b8098f631754f28cdb4538c96a281"
+sha256_texto: "6011928b56d564912fd047a5645326302674c5b6ff7c79568a8b77162db48e99"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/REC nº 24, de 21 de março de 2013
@@ -25,6 +25,9 @@ O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribui
 
 Art. Único. Baixar de Oficio, por cancelamento, a inscrição no CNPJ de número abaixo indicado, por estar o referido Número Cadastral CANCELADO na JUCEPE com base na Lei 8.934/1994.
 
-<table>   <tr>    <td>    <p>CNPJ BAIXADO / PROCESSO </p>    </td>    <td>    <p>NOME EMPRESARIAL </p>    </td>   </tr>   <tr>    <td>    <p>07.173.030/0001-49 </p>    </td>    <td>    <p>COMERCIAL MERCANTIL DE    PERNAMBUCO </p>    </td>   </tr>   <tr>    <td>    <p>19647.001399/2009-15 </p>    </td>    <td>    <p> </p>    </td>   </tr>  </table>
+| CNPJ BAIXADO / PROCESSO | NOME EMPRESARIAL |
+| --- | --- |
+| 07.173.030/0001-49 | COMERCIAL MERCANTIL DE PERNAMBUCO |
+| 19647.001399/2009-15 |  |
 
 PAULO JOSÉ ANTUNES DE LIRA

@@ -53,14 +53,52 @@ GILBERTO OCCHI
 
 ## ANEXO I — Municípios com credenciamento de ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td></tr><tr><td><p>AM</p></td><td><p>1301803</p></td><td><p>Ipixuna</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1302207</p></td><td><p>Juruá</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303502</p></td><td><p>Pauini</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501303</p></td><td><p>Barcarena</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501451</p></td><td><p>Belterra</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1503002</p></td><td><p>Faro</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1503754</p></td><td><p>Jacareacanga</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>3</p></td></tr><tr><td><p>PA</p></td><td><p>1506195</p></td><td><p>Rurópolis</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507979</p></td><td><p>Terra Santa</p></td><td><p>1</p></td></tr><tr><td><p>Total</p></td><td><p>-</p></td><td><p>10</p></td><td><p>12</p></td></tr></table>
+| UF | IBGE | Município | ESFR |
+| --- | --- | --- | --- |
+| AM | 1301803 | Ipixuna | 1 |
+| AM | 1302207 | Juruá | 1 |
+| AM | 1303502 | Pauini | 1 |
+| PA | 1501303 | Barcarena | 1 |
+| PA | 1501451 | Belterra | 1 |
+| PA | 1503002 | Faro | 1 |
+| PA | 1503754 | Jacareacanga | 1 |
+| PA | 1505304 | Oriximiná | 3 |
+| PA | 1506195 | Rurópolis | 1 |
+| PA | 1507979 | Terra Santa | 1 |
+| Total | - | 10 | 12 |
 
 ## ANEXO II — Embarcação e Unidades de Apoio credenciadas ao recebimento de incentivo financeiro mensal à ESFR
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Número de Unidade de Apoio</p></td><td><p>Número de Embarcação</p></td></tr><tr><td><p>AM</p></td><td><p>1301803</p></td><td><p>Ipixuna</p></td><td><p>1</p></td><td><p>9061</p></td><td><p>2</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1302207</p></td><td><p>Juruá</p></td><td><p>1</p></td><td><p>1627082</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>AM</p></td><td><p>1303502</p></td><td><p>Pauini</p></td><td><p>1</p></td><td><p>1661736</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1501303</p></td><td><p>Barcarena</p></td><td><p>1</p></td><td><p>1662511</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1501451</p></td><td><p>Belterra</p></td><td><p>1</p></td><td><p>20443</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1503002</p></td><td><p>Faro</p></td><td><p>1</p></td><td><p>1665731</p></td><td><p>4</p></td><td><p>4</p></td></tr><tr><td><p>PA</p></td><td><p>1503754</p></td><td><p>Jacareacanga</p></td><td><p>1</p></td><td><p>1666150</p></td><td><p>3</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>1</p></td><td><p>1604937</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>1</p></td><td><p>1618768</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>1</p></td><td><p>1618733</p></td><td><p>4</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1506195</p></td><td><p>Rurópolis</p></td><td><p>1</p></td><td><p>1665758</p></td><td><p>4</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507979</p></td><td><p>Terra Santa</p></td><td><p>1</p></td><td><p>1665782</p></td><td><p>4</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Número de Unidade de Apoio | Número de Embarcação |
+| --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301803 | Ipixuna | 1 | 9061 | 2 | 2 |
+| AM | 1302207 | Juruá | 1 | 1627082 | 4 | 4 |
+| AM | 1303502 | Pauini | 1 | 1661736 | 4 | 4 |
+| PA | 1501303 | Barcarena | 1 | 1662511 | 1 | 1 |
+| PA | 1501451 | Belterra | 1 | 20443 | 3 | 2 |
+| PA | 1503002 | Faro | 1 | 1665731 | 4 | 4 |
+| PA | 1503754 | Jacareacanga | 1 | 1666150 | 3 | 2 |
+| PA | 1505304 | Oriximiná | 1 | 1604937 | 4 | 1 |
+| PA | 1505304 | Oriximiná | 1 | 1618768 | 4 | 1 |
+| PA | 1505304 | Oriximiná | 1 | 1618733 | 4 | 2 |
+| PA | 1506195 | Rurópolis | 1 | 1665758 | 4 | 1 |
+| PA | 1507979 | Terra Santa | 1 | 1665782 | 4 | 2 |
 
 ## ANEXO III — Número de profissionais acrescidos à composição mínima da ESFR para recebimento de incentivo financeiro mensal
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>Município</p></td><td><p>ESFR</p></td><td><p>INE</p></td><td><p>Agente Comunitário de Saúde</p></td><td><p>Microscopista</p></td><td><p>Auxiliar ou Técnico de Enfermagem</p></td><td><p>Auxiliar ou Técnico de Saúde Bucal</p></td><td><p>Profissional de nível superior</p></td></tr><tr><td><p>AM</p></td><td><p>1301803</p></td><td><p>Ipixuna</p></td><td><p>1</p></td><td><p>9061</p></td><td><p>12</p></td><td><p>4</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>AM</p></td><td><p>1302207</p></td><td><p>Juruá</p></td><td><p>1</p></td><td><p>1627082</p></td><td><p>-</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>1</p></td></tr><tr><td><p>AM</p></td><td><p>1303502</p></td><td><p>Pauini</p></td><td><p>1</p></td><td><p>1661736</p></td><td><p>8*</p></td><td><p>1</p></td><td><p>2</p></td><td><p>1</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1501303</p></td><td><p>Barcarena</p></td><td><p>1</p></td><td><p>1662511</p></td><td><p>5</p></td><td><p>-</p></td><td><p>2</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1501451</p></td><td><p>Belterra</p></td><td><p>1</p></td><td><p>20443</p></td><td><p>-</p></td><td><p>1</p></td><td><p>4</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1503002</p></td><td><p>Faro</p></td><td><p>1</p></td><td><p>1665731</p></td><td><p>-</p></td><td><p>2</p></td><td><p>8</p></td><td><p>-</p></td><td><p>2</p></td></tr><tr><td><p>PA</p></td><td><p>1503754</p></td><td><p>Jacareacanga</p></td><td><p>1</p></td><td><p>1666150</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>-</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>1</p></td><td><p>1604937</p></td><td><p>-</p></td><td><p>1</p></td><td><p>4</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>1</p></td><td><p>1618768</p></td><td><p>-</p></td><td><p>1</p></td><td><p>4</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1505304</p></td><td><p>Oriximiná</p></td><td><p>1</p></td><td><p>1618733</p></td><td><p>-</p></td><td><p>1</p></td><td><p>4</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1506195</p></td><td><p>Rurópolis</p></td><td><p>1</p></td><td><p>1665758</p></td><td><p>-</p></td><td><p>1</p></td><td><p>1</p></td><td><p>-</p></td><td><p>1</p></td></tr><tr><td><p>PA</p></td><td><p>1507979</p></td><td><p>Terra Santa</p></td><td><p>1</p></td><td><p>1665782</p></td><td><p>-</p></td><td><p>4</p></td><td><p>6</p></td><td><p>-</p></td><td><p>2</p></td></tr></table>
+| UF | IBGE | Município | ESFR | INE | Agente Comunitário de Saúde | Microscopista | Auxiliar ou Técnico de Enfermagem | Auxiliar ou Técnico de Saúde Bucal | Profissional de nível superior |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AM | 1301803 | Ipixuna | 1 | 9061 | 12 | 4 | 8 | - | 2 |
+| AM | 1302207 | Juruá | 1 | 1627082 | - | - | 1 | 1 | 1 |
+| AM | 1303502 | Pauini | 1 | 1661736 | 8\* | 1 | 2 | 1 | 2 |
+| PA | 1501303 | Barcarena | 1 | 1662511 | 5 | - | 2 | - | 2 |
+| PA | 1501451 | Belterra | 1 | 20443 | - | 1 | 4 | - | 2 |
+| PA | 1503002 | Faro | 1 | 1665731 | - | 2 | 8 | - | 2 |
+| PA | 1503754 | Jacareacanga | 1 | 1666150 | - | 1 | 1 | - | - |
+| PA | 1505304 | Oriximiná | 1 | 1604937 | - | 1 | 4 | - | 1 |
+| PA | 1505304 | Oriximiná | 1 | 1618768 | - | 1 | 4 | - | 1 |
+| PA | 1505304 | Oriximiná | 1 | 1618733 | - | 1 | 4 | - | 1 |
+| PA | 1506195 | Rurópolis | 1 | 1665758 | - | 1 | 1 | - | 1 |
+| PA | 1507979 | Terra Santa | 1 | 1665782 | - | 4 | 6 | - | 2 |
 
 \* Os Agentes Comunitários de Saúde (ACS) acrescidos à composição mínima das ESFR já se encontram credenciados para o respectivo município.

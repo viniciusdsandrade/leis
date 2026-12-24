@@ -29,7 +29,12 @@ O SECRETÁRIO ESPECIAL DO TESOURO E ORÇAMENTO DO MINISTÉRIO DA ECONOMIA, tendo
 
 ACRÉSCIMO NO ANEXO II DO DECRETO Nº 10.961, DE 2022 - CRONOGRAMA DE PAGAMENTO RELATIVO ÀS DOTAÇÕES CONSTANTES DA LEI ORÇAMENTÁRIA DE 2022 E AOS RESTOS A PAGAR DAS FONTES ESPECIFICADAS (1)(2) - EXCLUI AS DESPESAS ELENCADAS NO ANEXO III À LEI Nº 14.194, DE 20 DE AGOSTO DE 2021
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="11"><p>R$ mil</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Órgãos</p></td>      <td rowspan="1" colspan="1"><p>Até Mar</p></td>      <td rowspan="1" colspan="1"><p>Até Abr</p></td>      <td rowspan="1" colspan="1"><p>Até Mai</p></td>      <td rowspan="1" colspan="1"><p>Até Jun</p></td>      <td rowspan="1" colspan="1"><p>Até Jul</p></td>      <td rowspan="1" colspan="1"><p>Até Ago</p></td>      <td rowspan="1" colspan="1"><p>Até Set</p></td>      <td rowspan="1" colspan="1"><p>Até Out</p></td>      <td rowspan="1" colspan="1"><p>Até Nov</p></td>      <td rowspan="1" colspan="1"><p>Até Dez</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>60000 Gabinete da Vice-Presidência da República</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>215</p></td>      <td rowspan="1" colspan="1"><p>-</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="11">R$ mil</td></tr>
+<tr><td>Órgãos</td><td>Até Mar</td><td>Até Abr</td><td>Até Mai</td><td>Até Jun</td><td>Até Jul</td><td>Até Ago</td><td>Até Set</td><td>Até Out</td><td>Até Nov</td><td>Até Dez</td></tr>
+<tr><td>60000 Gabinete da Vice-Presidência da República</td><td>215</td><td>215</td><td>215</td><td>215</td><td>215</td><td>215</td><td>215</td><td>215</td><td>215</td><td>-</td></tr>
+</table>
 
 1\. Fontes: Todas as fontes, exceto as fontes 21, 50, 63, 70, 80, 81, 82, 93 e 96 e suas correspondentes, resultantes da incorporação de saldos de exercícios anteriores.
 

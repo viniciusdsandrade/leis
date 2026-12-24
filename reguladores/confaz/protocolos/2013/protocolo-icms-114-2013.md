@@ -29,7 +29,11 @@ P R O T O C O L O
 
 "ANEXO ÚNICO
 
-<table><tr><td>      <p>       ITEM      </p>     </td>     <td>      <p>       CÓDIGO NCM/SH      </p>     </td>     <td>      <p>       DESCRIÇÃO      </p>     </td>     <td>      <p>       <strong>        MVA (%) ORIGINAL        </strong></p><p></p>                  </td>    </tr><tr><td>      <p>       1      </p>     </td>     <td>      <p>       9404.10.00      </p>     </td>     <td>      <p>       Suportes para cama (somiês), inclusive “box”      </p>     </td>     <td>      <p>               143,06        </p><p></p>                  </td>    </tr><tr><td>      <p>       2      </p>     </td>     <td>      <p>       9404.2      </p>     </td>     <td>      <p>       Colchões      </p>     </td>     <td>      <p>               76,87        </p><p></p>                  </td>    </tr><tr><td>      <p>       3      </p>     </td>     <td>      <p>       9404.90.00      </p>     </td>     <td>      <p>       Travesseiros,       <em>        pillow       </em>       <em>        e protetores de colchões       </em>      </p>     </td>     <td>      <p>               83,54        </p><p></p>                  </td>    </tr></table>
+| ITEM | CÓDIGO NCM/SH | DESCRIÇÃO | **MVA (%) ORIGINAL** |
+| --- | --- | --- | --- |
+| 1 | 9404.10.00 | Suportes para cama (somiês), inclusive “box” | 143,06 |
+| 2 | 9404.2 | Colchões | 76,87 |
+| 3 | 9404.90.00 | Travesseiros, *pillow e protetores de colchões* | 83,54 |
 
 ".
 

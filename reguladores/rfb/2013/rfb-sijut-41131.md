@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/41131/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/41131/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "41131"
-sha256_texto: "9bd798a0896ab153f5ea87044af800a6e67dea6b55d17f5b9464620ccd1c5025"
+sha256_texto: "cc958f2a5f0620dcf64c530ee12f667ce4e4ca9425e52b134dc58f16900b5e74"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 51, de 16 de abril de 2013
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM FLORIANÓPOLIS, no uso das atribuiç�
 
 **Art. 1º** - Autorizado o fornecimento de 10.812 (dez mil oitocentos e doze) selos de controle com selagem no exterior, Código 9829-14, Tipo uísque, cor amarelo, para os produtos e quantidades abaixo identificados, a saber:
 
-<table>   <tr>    <td>    <p>MARCA</p>    <p>COMERCIAL</p>    </td>    <td>    <p>QUANTIDADE</p>    <p>CAIXAS</p>    </td>    <td>    <p>QUANTIDADE</p>    <p>UNIDADES</p>    </td>    <td>    <p>CARACTERÍSTICA</p>    <p>DO PRODUTO</p>    </td>   </tr>   <tr>    <td>    <p>Gentleman Jac G6</p>    </td>    <td>    <p>1.802</p>    </td>    <td>    <p>10.812</p>    </td>    <td>    <p>Uísque , origem USA, em caixas de 6 garrafas de 1000    ml , graduação alcoólica de 40 GL.</p>    </td>   </tr>  </table>
+| MARCA<br>COMERCIAL | QUANTIDADE<br>CAIXAS | QUANTIDADE<br>UNIDADES | CARACTERÍSTICA<br>DO PRODUTO |
+| --- | --- | --- | --- |
+| Gentleman Jac G6 | 1.802 | 10.812 | Uísque , origem USA, em caixas de 6 garrafas de 1000 ml , graduação alcoólica de 40 GL. |
 
 **Art. 2º** - O presente Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União (DOU).
 

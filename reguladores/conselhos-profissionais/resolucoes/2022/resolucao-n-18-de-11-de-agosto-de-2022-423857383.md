@@ -157,31 +157,59 @@ Critérios mínimos para submissão das práticas psicológicas:
 
 I - atender ao Código de Ética Profissional do Psicólogo (CEPP) e demais legislações vigentes.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende satisfatoriamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não atende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não foram apresentados elementos para avaliar tal dimensão</p></td>     </tr>    </tbody>   </table>
+| ( ) | Atende satisfatoriamente |
+| --- | --- |
+| ( ) | Atende parcialmente |
+| ( ) | Não atende |
+| ( ) | Não foram apresentados elementos para avaliar tal dimensão |
 
 II - apresentar a concepção de desenvolvimento humano em que se baseia a prática.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende satisfatoriamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não atende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não foram apresentados elementos para avaliar tal dimensão</p></td>     </tr>    </tbody>   </table>
+| ( ) | Atende satisfatoriamente |
+| --- | --- |
+| ( ) | Atende parcialmente |
+| ( ) | Não atende |
+| ( ) | Não foram apresentados elementos para avaliar tal dimensão |
 
 III - apresentar fundamentação epistemológica em termos dos processos psicológicos envolvidos no uso da prática psicológica.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende satisfatoriamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não atende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não foram apresentados elementos para avaliar tal dimensão</p></td>     </tr>    </tbody>   </table>
+| ( ) | Atende satisfatoriamente |
+| --- | --- |
+| ( ) | Atende parcialmente |
+| ( ) | Não atende |
+| ( ) | Não foram apresentados elementos para avaliar tal dimensão |
 
 IV - explicitar as relações entre os problemas relativos ao fenômeno psicológico e psicossocial alvo e as estratégias de intervenção envolvidas na prática.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende satisfatoriamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não atende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não foram apresentados elementos para avaliar tal dimensão</p></td>     </tr>    </tbody>   </table>
+| ( ) | Atende satisfatoriamente |
+| --- | --- |
+| ( ) | Atende parcialmente |
+| ( ) | Não atende |
+| ( ) | Não foram apresentados elementos para avaliar tal dimensão |
 
 V - fundamentar com evidências científicas a associação entre a prática e os resultados por ela gerados.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende satisfatoriamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não atende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não foram apresentados elementos para avaliar tal dimensão</p></td>     </tr>    </tbody>   </table>
+| ( ) | Atende satisfatoriamente |
+| --- | --- |
+| ( ) | Atende parcialmente |
+| ( ) | Não atende |
+| ( ) | Não foram apresentados elementos para avaliar tal dimensão |
 
 VI - atender aos requisitos de ação profissional pautada nos valores da Declaração Universal dos Direitos Humanos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende satisfatoriamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não atende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não foram apresentados elementos para avaliar tal dimensão</p></td>     </tr>    </tbody>   </table>
+| ( ) | Atende satisfatoriamente |
+| --- | --- |
+| ( ) | Atende parcialmente |
+| ( ) | Não atende |
+| ( ) | Não foram apresentados elementos para avaliar tal dimensão |
 
 VII - explicitar em quais âmbitos, contextos e populações se dará a prática psicológica.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende satisfatoriamente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Atende parcialmente</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não atende</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>( )</p></td>      <td rowspan="1" colspan="1"><p>Não foram apresentados elementos para avaliar tal dimensão</p></td>     </tr>    </tbody>   </table>
+| ( ) | Atende satisfatoriamente |
+| --- | --- |
+| ( ) | Atende parcialmente |
+| ( ) | Não atende |
+| ( ) | Não foram apresentados elementos para avaliar tal dimensão |
 
 Ana Sandra Fernandes Arcoverde Nobrega
 

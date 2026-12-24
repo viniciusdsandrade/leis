@@ -25,6 +25,9 @@ Habilitação a exercer a atividade de distribuição e revendade ECF.
 
 **Nº 51 - OSecretário-Executivo do Conselho Nacional de Política Fazendária - CONFAZ** ,no uso das atribuições que lhe são conferidas pelo inciso IX, do art. 5º doRegimento desse Conselho, e em cumprimento ao disposto na cláusula décimasétima do Convênio ICMS09/09 , de 03 de abril de 2009, torna público que estão habilitadas aexercer a atividade de distribuição e revenda de equipamentos Emissores deCupom Fiscal (ECF) os seguintes estabelecimentos:
 
-<table><tr><td>    <p>     DENOMINAÇÃO    </p>   </td>   <td>    <p>     CNPJ    </p>   </td>   <td>    <p>     ENDEREÇO    </p>   </td>  </tr><tr><td>    <p>     SUPERMERCADOS BH COMERCIO DE ALIMENTOS LTDA    </p>   </td>   <td>    <p>     04.641.376/0055-29    </p>   </td>   <td>    <p>     Ave Toronto, 1436    </p>    <p>     Bairro: Jardim Canadá    </p>    <p>     Nova Lima/MG    </p>    <p>     CEP 34.000-000    </p>   </td>  </tr><tr><td>    <p>     INFOCK SOLUÇÕES INFORMÁTICA LTDA    </p>   </td>   <td>    <p>     11.659.682/0001-65    </p>   </td>   <td>    <p>     Rua Maria Jose Pereira de Assis, 129    </p>    <p>     Bairro: Jamapará    </p>    <p>     Sapucaia/RJ    </p>    <p>     CEP: 25887-000    </p>   </td>  </tr></table>
+| DENOMINAÇÃO | CNPJ | ENDEREÇO |
+| --- | --- | --- |
+| SUPERMERCADOS BH COMERCIO DE ALIMENTOS LTDA | 04.641.376/0055-29 | Ave Toronto, 1436<br>Bairro: Jardim Canadá<br>Nova Lima/MG<br>CEP 34.000-000 |
+| INFOCK SOLUÇÕES INFORMÁTICA LTDA | 11.659.682/0001-65 | Rua Maria Jose Pereira de Assis, 129<br>Bairro: Jamapará<br>Sapucaia/RJ<br>CEP: 25887-000 |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

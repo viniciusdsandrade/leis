@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69936/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69936"
-sha256_texto: "ac7412bf32d67ddb5c74ac4f69e1674515e4818062fe63205371e7367c24ca9a"
+sha256_texto: "5e751fe30f9f9c8b64c756db211c7f788c821305d8b2c67b434bdb8b09ae2ef2"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/GOI nº 29, de 30 de novembro de 2015
@@ -27,7 +27,10 @@ O Delegado da Receita Federal do Brasil em Goiânia – GO, exercendo a atribui�
 
 a
 
-<table>  		<col>  		<col>  		<tr>  			<td>  				<p>Estabelecimento:</p>  			</td>  			<td>  				<p>E.  				B. DA SILVA GRÁFICA E EDITORA BAHIA - ME</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>CNPJ  				nº:</p>  			</td>  			<td>  				<p>14.424.580/0001-59</p>  			</td>  		</tr>  		<tr>  			<td>  				<p>Endereço:</p>  			</td>  			<td>  				<p>Rua  				Jefferson, 94, Qd 100, Lt 02, Jardim Novo Mundo, Goiânia/GO,  				CEP 74713-270</p>  			</td>  		</tr>  	</table>
+| Estabelecimento: | E. B. DA SILVA GRÁFICA E EDITORA BAHIA - ME |
+| --- | --- |
+| CNPJ nº: | 14.424.580/0001-59 |
+| Endereço: | Rua Jefferson, 94, Qd 100, Lt 02, Jardim Novo Mundo, Goiânia/GO, CEP 74713-270 |
 
 **Art. 2º** A pessoa jurídica fica obrigada a entregar a Declaração Especial de Informações Relativas ao Controle do Papel Imune (DIF – Papel Imune), instituída pelo art. 10 da já mencionada Instrução Normativa, nos prazos de que trata a legislação específica.
 

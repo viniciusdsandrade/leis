@@ -96,4 +96,46 @@ Salvador, BA, 4 de abril de 2003.
 
 ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>FÁRMACO</p> </td> <td> <p>MATÉRIA-PRIMA</p> </td> <td> <p>NCM</p> </td> </tr><tr><td> <p>Lamivudina</p> </td> <td> <p> </p> </td> <td> <p>2934.99.93</p> </td> </tr><tr><td rowspan="7"> <p> </p> </td> <td> <p>1- Glioxilato de L-Metila</p> </td> <td> <p>2930.90.39</p> </td> </tr><tr><td> <p>2 - Ditiano</p> </td> <td> <p>2930.90.39</p> </td> </tr><tr><td> <p>3- Cistosina</p> </td> <td> <p>2933.59.99</p> </td> </tr><tr><td> <p>4 -Hexametil Disilazano</p> </td> <td> <p>2931.00.29</p> </td> </tr><tr><td> <p>5 -Cloreto de Tionila</p> </td> <td> <p>2812.10.21</p> </td> </tr><tr><td> <p>6 -Ácido Metanosulfônico</p> </td> <td> <p>2904.10.11</p> </td> </tr><tr><td> <p>7 -Borahidreto de Sódio</p> </td> <td> <p>2850.00.90</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td> <p>Zidovudina (AZT)</p> </td> <td> <p> </p> </td> <td> <p>2934.99.22</p> </td> </tr><tr><td rowspan="6"> <p> </p> </td> <td> <p>1 - Timidina</p> </td> <td> <p>2934.99.23</p> </td> </tr><tr><td> <p>2 - Cloreto de Tritila</p> </td> <td> <p>2903.69.19</p> </td> </tr><tr><td> <p>3 - Cloreto de Mesila</p> </td> <td> <p>2904.90.90</p> </td> </tr><tr><td> <p>4 - Piridina</p> </td> <td> <p>2933.31.10</p> </td> </tr><tr><td> <p>5 - Azida de Sódio</p> </td> <td> <p>2850.00.90</p> </td> </tr><tr><td> <p>6 - Dimetilsulfóxido</p> </td> <td> <p>2930.90.39</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td> <p>Estavudina</p> </td> <td> <p> </p> </td> <td> <p>2934.99.27</p> </td> </tr><tr><td rowspan="5"> <p> </p> </td> <td> <p>1 - Timidina</p> </td> <td> <p>2934.99.23</p> </td> </tr><tr><td> <p>2 - Cloreto de Tritila</p> </td> <td> <p>2903.69.19</p> </td> </tr><tr><td> <p>3 - Cloreto de Mesila</p> </td> <td> <p>2904.90.90</p> </td> </tr><tr><td> <p>4 -Piridina</p> </td> <td> <p>2933.31.10</p> </td> </tr><tr><td> <p>5 -Terbutóxido de Potássio</p> </td> <td> <p>2905.19.29</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td> <p>L-Timidina</p> </td> <td> <p> </p> </td> <td> <p>2933.59.49</p> </td> </tr><tr><td rowspan="7"> <p> </p> </td> <td> <p>1 - 2-Deoxi-L-Ribose</p> </td> <td> <p>2940.00.19</p> </td> </tr><tr><td> <p>2 - Ácido metanossulfônico</p> </td> <td> <p>2904.10.11</p> </td> </tr><tr><td> <p>3 - Cloreto de p-Toluila</p> </td> <td> <p>2916.39.90</p> </td> </tr><tr><td> <p>4 - 4-Dimetilaminopiridina</p> </td> <td> <p>2933.39.89</p> </td> </tr><tr><td> <p>5 - Cloreto de Acetila</p> </td> <td> <p>2915.90.90</p> </td> </tr><tr><td> <p>6 - Timina</p> </td> <td> <p>2933.59.99</p> </td> </tr><tr><td> <p>7 - Hexametil Disilazano</p> </td> <td> <p>2931.00.29</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td> <p>Azatioprina</p> </td> <td> <p> </p> </td> <td> <p>2933.59.34</p> </td> </tr><tr><td> <p> </p> </td> <td> <p>1- Nitro-Imidazol</p> </td> <td> <p>2933.29.19</p> </td> </tr><tr><td colspan="3"> <p> </p> </td> </tr><tr><td> <p>Mercaptopurina</p> </td> <td> <p> </p> </td> <td> <p>2933.59.35</p> </td> </tr><tr><td rowspan="3"> <p> </p> </td> <td> <p>1 - Hipoxantina</p> </td> <td> <p>2933.59.99</p> </td> </tr><tr><td> <p>2 - Pentassulfeto de Fósforo</p> </td> <td> <p>2813.90.10</p> </td> </tr><tr><td> <p>3 - Piridina</p> </td> <td> <p>2933.31.10</p> </td> </tr></tbody></table>
+<table>
+<tr><td>FÁRMACO</td><td>MATÉRIA-PRIMA</td><td>NCM</td></tr>
+<tr><td>Lamivudina</td><td></td><td>2934.99.93</td></tr>
+<tr><td rowspan="7"></td><td>1- Glioxilato de L-Metila</td><td>2930.90.39</td></tr>
+<tr><td>2 - Ditiano</td><td>2930.90.39</td></tr>
+<tr><td>3- Cistosina</td><td>2933.59.99</td></tr>
+<tr><td>4 -Hexametil Disilazano</td><td>2931.00.29</td></tr>
+<tr><td>5 -Cloreto de Tionila</td><td>2812.10.21</td></tr>
+<tr><td>6 -Ácido Metanosulfônico</td><td>2904.10.11</td></tr>
+<tr><td>7 -Borahidreto de Sódio</td><td>2850.00.90</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>Zidovudina (AZT)</td><td></td><td>2934.99.22</td></tr>
+<tr><td rowspan="6"></td><td>1 - Timidina</td><td>2934.99.23</td></tr>
+<tr><td>2 - Cloreto de Tritila</td><td>2903.69.19</td></tr>
+<tr><td>3 - Cloreto de Mesila</td><td>2904.90.90</td></tr>
+<tr><td>4 - Piridina</td><td>2933.31.10</td></tr>
+<tr><td>5 - Azida de Sódio</td><td>2850.00.90</td></tr>
+<tr><td>6 - Dimetilsulfóxido</td><td>2930.90.39</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>Estavudina</td><td></td><td>2934.99.27</td></tr>
+<tr><td rowspan="5"></td><td>1 - Timidina</td><td>2934.99.23</td></tr>
+<tr><td>2 - Cloreto de Tritila</td><td>2903.69.19</td></tr>
+<tr><td>3 - Cloreto de Mesila</td><td>2904.90.90</td></tr>
+<tr><td>4 -Piridina</td><td>2933.31.10</td></tr>
+<tr><td>5 -Terbutóxido de Potássio</td><td>2905.19.29</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>L-Timidina</td><td></td><td>2933.59.49</td></tr>
+<tr><td rowspan="7"></td><td>1 - 2-Deoxi-L-Ribose</td><td>2940.00.19</td></tr>
+<tr><td>2 - Ácido metanossulfônico</td><td>2904.10.11</td></tr>
+<tr><td>3 - Cloreto de p-Toluila</td><td>2916.39.90</td></tr>
+<tr><td>4 - 4-Dimetilaminopiridina</td><td>2933.39.89</td></tr>
+<tr><td>5 - Cloreto de Acetila</td><td>2915.90.90</td></tr>
+<tr><td>6 - Timina</td><td>2933.59.99</td></tr>
+<tr><td>7 - Hexametil Disilazano</td><td>2931.00.29</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>Azatioprina</td><td></td><td>2933.59.34</td></tr>
+<tr><td></td><td>1- Nitro-Imidazol</td><td>2933.29.19</td></tr>
+<tr><td colspan="3"></td></tr>
+<tr><td>Mercaptopurina</td><td></td><td>2933.59.35</td></tr>
+<tr><td rowspan="3"></td><td>1 - Hipoxantina</td><td>2933.59.99</td></tr>
+<tr><td>2 - Pentassulfeto de Fósforo</td><td>2813.90.10</td></tr>
+<tr><td>3 - Piridina</td><td>2933.31.10</td></tr>
+</table>

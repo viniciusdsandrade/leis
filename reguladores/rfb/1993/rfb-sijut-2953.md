@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2953/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2953/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2953"
-sha256_texto: "769de12d1536bf0c6dc6bcfcf51973b05e4070efa015f0dc5bfc00b3447e5f9b"
+sha256_texto: "ec682c12b56557ef8461a8c2b245961ed37c77b4d7594bf41e851cb17f6041e9"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 171, de 23 de novembro de 1993
@@ -27,6 +27,6 @@ Declara a expressão monetária da UFIR diária para o dia 25 de novembro de 199
 
 DIA CR$ 25/11/93 130,25
 
-<table>        <tbody>          <tr>            <td>                                DIA               CR$                               25/11/93         130,25            </td>          </tr>        </tbody>      </table>
+DIA CR$ 25/11/93 130,25
 
 OSIRIS DE AZEVEDO LOPES FILHO

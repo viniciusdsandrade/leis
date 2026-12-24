@@ -43,4 +43,12 @@ GILBERTO OCCHI
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>PB</p></td><td><p>Sousa</p></td><td><p>251620</p></td><td><p>3783618</p></td><td><p>CRU</p></td><td><p>25000.090102/2014-43</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>26573</p></td><td><p>R$ 127.260,00</p></td></tr><tr><td><p>PB</p></td><td><p>Sousa</p></td><td><p>251620</p></td><td><p>7743912</p></td><td><p>USB</p></td><td><p>25000.090102/2014-43</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>26573</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>PB</p></td><td><p>Sousa</p></td><td><p>251620</p></td><td><p>7284578</p></td><td><p>USB</p></td><td><p>25000.090102/2014-43</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>26573</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>PB</p></td><td><p>Sousa</p></td><td><p>251620</p></td><td><p>7281110</p></td><td><p>USB</p></td><td><p>25000.090102/2014-43</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>26573</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>PB</p></td><td><p>Sousa</p></td><td><p>251620</p></td><td><p>7785887</p></td><td><p>USA</p></td><td><p>25000.090102/2014-43</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>26573</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>PB</p></td><td><p>Sousa</p></td><td><p>251620</p></td><td><p>7284160</p></td><td><p>USA</p></td><td><p>25000.090102/2014-43</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>26573</p></td><td><p>R$ 116.652,00</p></td></tr><tr><td><p>TOTAL/ ANO</p></td><td><p>R$ 677.148,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PB | Sousa | 251620 | 3783618 | CRU | 25000.090102/2014-43 | Municipal | 82.51 | 26573 | R$ 127.260,00 |
+| PB | Sousa | 251620 | 7743912 | USB | 25000.090102/2014-43 | Municipal | 82.51 | 26573 | R$ 105.528,00 |
+| PB | Sousa | 251620 | 7284578 | USB | 25000.090102/2014-43 | Municipal | 82.51 | 26573 | R$ 105.528,00 |
+| PB | Sousa | 251620 | 7281110 | USB | 25000.090102/2014-43 | Municipal | 82.51 | 26573 | R$ 105.528,00 |
+| PB | Sousa | 251620 | 7785887 | USA | 25000.090102/2014-43 | Municipal | 82.51 | 26573 | R$ 116.652,00 |
+| PB | Sousa | 251620 | 7284160 | USA | 25000.090102/2014-43 | Municipal | 82.51 | 26573 | R$ 116.652,00 |
+| TOTAL/ ANO | R$ 677.148,00 |  |  |  |  |  |  |  |  |

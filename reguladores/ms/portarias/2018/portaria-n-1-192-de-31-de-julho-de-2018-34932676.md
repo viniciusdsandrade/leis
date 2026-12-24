@@ -35,9 +35,25 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 02 PR 06</p></td></tr><tr><td><p>II - denominação: Hoftalmar Hospital de Olhos Ltda</p></td></tr><tr><td><p>III - CNPJ: 80.899.834/0001-10</p></td></tr><tr><td><p>IV - CNES: 6030750</p></td></tr><tr><td><p>V - endereço: Av. Dr. Luiz Teixeira Mendes, nº 2310, Bairro: Zona 05, Maringá/PR, CEP: 87015-001.</p></td></tr></table>
+I - Nº do SNT: 2 11 02 PR 06
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 11 02 PR 11</p></td></tr><tr><td><p>II - denominação: HNSG Hospital da Providência - Hospital Nossa Senhora das Graças</p></td></tr><tr><td><p>III - CNPJ: 76.562.198/0005-92</p></td></tr><tr><td><p>IV - CNES: 2439360</p></td></tr><tr><td><p>V - endereço: Rua Rio Branco, nº 518, Bairro: Centro, Apucarana/PR, CEP: 86800-120.</p></td></tr></table>
+II - denominação: Hoftalmar Hospital de Olhos Ltda
+
+III - CNPJ: 80.899.834/0001-10
+
+IV - CNES: 6030750
+
+V - endereço: Av. Dr. Luiz Teixeira Mendes, nº 2310, Bairro: Zona 05, Maringá/PR, CEP: 87015-001.
+
+I - Nº do SNT: 2 11 02 PR 11
+
+II - denominação: HNSG Hospital da Providência - Hospital Nossa Senhora das Graças
+
+III - CNPJ: 76.562.198/0005-92
+
+IV - CNES: 2439360
+
+V - endereço: Rua Rio Branco, nº 518, Bairro: Centro, Apucarana/PR, CEP: 86800-120.
 
 **Art. 2°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico, ao estabelecimento de saúde a seguir identificado:
 
@@ -45,7 +61,15 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 2 21 16 PR 04</p></td></tr><tr><td><p>II - denominação: Hospital Angelina Caron</p></td></tr><tr><td><p>III - CNPJ: 07.088.017/0001-91</p></td></tr><tr><td><p>IV - CNES: 0013633</p></td></tr><tr><td><p>V - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.</p></td></tr></table>
+I - Nº do SNT: 2 21 16 PR 04
+
+II - denominação: Hospital Angelina Caron
+
+III - CNPJ: 07.088.017/0001-91
+
+IV - CNES: 0013633
+
+V - endereço: Rodovia do Caqui, nº 1.150, Bairro: Araçatuba, Campina Grande do Sul/PR, CEP: 83.430-000.
 
 **Art. 3°** Fica concedida renovação de autorização para realizar retirada e transplante de tecido ocular humano à equipe de saúde a seguir identificada:
 
@@ -53,9 +77,33 @@ CÓRNEA/ESCLERA: 24.07
 
 PARANÁ
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 02 PR 08</p></td></tr><tr><td><p>II - responsável técnico: Sérgio Augusto Vianna Doveinis, oftalmologista, CRM 12264;</p><p>III - membro: Antônio Carlos Schreiner, oftalmologista, CRM 7505;</p><p>IV - membro: Arthur Onofre Beltran, oftalmologista, CRM 11614;</p><p>V - membro: Mihael Ilich Castro Hinojosa, oftalmologista, CRM</p></td></tr><tr><td><p>15014;</p><p>VI - membro: Ricardo Eizi Tokunaga, oftalmologista, CRM 22355;</p><p>VII - membro: Simone Tieme Yabiku, oftalmologista, CRM 21721;</p><p>VIII - membro: Marcelo Shindy Iwamoto, oftalmologista, CRM 22077;</p></td></tr><tr><td><p>IX - membro: Paulo Yoshio Takeuti, oftalmologista, CRM 15274;</p><p>X - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059.</p><p>XI - membro: Gustavo Barros Siqueira, oftalmologista, CRM 19056.</p></td></tr><tr><td></td></tr></table>
+I - Nº do SNT: 1 11 02 PR 08
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 11 02 PR 03</p></td></tr><tr><td><p>II - responsável técnico: Enio Suequiti Suganuma, oftalmologista, CRM 17559.</p></td></tr></table>
+II - responsável técnico: Sérgio Augusto Vianna Doveinis, oftalmologista, CRM 12264;
+
+III - membro: Antônio Carlos Schreiner, oftalmologista, CRM 7505;
+
+IV - membro: Arthur Onofre Beltran, oftalmologista, CRM 11614;
+
+V - membro: Mihael Ilich Castro Hinojosa, oftalmologista, CRM
+
+15014;
+
+VI - membro: Ricardo Eizi Tokunaga, oftalmologista, CRM 22355;
+
+VII - membro: Simone Tieme Yabiku, oftalmologista, CRM 21721;
+
+VIII - membro: Marcelo Shindy Iwamoto, oftalmologista, CRM 22077;
+
+IX - membro: Paulo Yoshio Takeuti, oftalmologista, CRM 15274;
+
+X - membro: Leonardo Tamada Okimoto, oftalmologista, CRM 24059.
+
+XI - membro: Gustavo Barros Siqueira, oftalmologista, CRM 19056.
+
+I - Nº do SNT: 1 11 02 PR 03
+
+II - responsável técnico: Enio Suequiti Suganuma, oftalmologista, CRM 17559.
 
 **Art. 4°** Fica concedida renovação de autorização para realizar retirada e transplante de medula óssea autogênico à equipe de saúde a seguir identificada:
 
@@ -63,7 +111,27 @@ MEDULA ÓSSEA AUTOGÊNICO: 24.01
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT: 1 21 99 SP 15</p></td></tr><tr><td><p>II - responsável técnico: Cristiane Lange Saboia, hematologista, CRM 9967;</p></td></tr><tr><td><p>III - membro: Ivo Ronchi Junior, hemoterapeuta, CRM 6192;</p></td></tr><tr><td><p>IV - membro: Sergio Ricardo Penteado Filho, infectologista, CRM 14657;</p></td></tr><tr><td><p>V - membro: Carlos Gustavo Wing Chong Marmanillo, nefrologista, CRM 9539;</p><p>VI - membro: Caroline Cecy Kuenzer Caron Fukushima, pediatra, CRM 19866;</p><p>VII - membro: Luciano do Valle Saboia, oncologista, CRM 11436;</p></td></tr><tr><td><p>VIII - membro: Claudia Perego Fernandes, imunologista, CRM 25460;</p><p>IX - membro: Silvia Cristiane Gusso Scremin, radiologista, CRM 13860;</p><p>X - membro: Everson Keiti Takayama, anestesiologista, CRM 15232;</p></td></tr><tr><td><p>XI - membro: Tiele Assis Rikimaru Caron, anestesiologista, CRM 28411.</p></td></tr></table>
+I - Nº do SNT: 1 21 99 SP 15
+
+II - responsável técnico: Cristiane Lange Saboia, hematologista, CRM 9967;
+
+III - membro: Ivo Ronchi Junior, hemoterapeuta, CRM 6192;
+
+IV - membro: Sergio Ricardo Penteado Filho, infectologista, CRM 14657;
+
+V - membro: Carlos Gustavo Wing Chong Marmanillo, nefrologista, CRM 9539;
+
+VI - membro: Caroline Cecy Kuenzer Caron Fukushima, pediatra, CRM 19866;
+
+VII - membro: Luciano do Valle Saboia, oncologista, CRM 11436;
+
+VIII - membro: Claudia Perego Fernandes, imunologista, CRM 25460;
+
+IX - membro: Silvia Cristiane Gusso Scremin, radiologista, CRM 13860;
+
+X - membro: Everson Keiti Takayama, anestesiologista, CRM 15232;
+
+XI - membro: Tiele Assis Rikimaru Caron, anestesiologista, CRM 28411.
 
 **Art. 5°** As autorizações e renovações de autorizações concedidas por meio desta Portaria - para equipes especializadas e estabelecimentos de saúde - terão validade de dois anos a contar desta publicação, em conformidade com o estabelecido nos §§ 4º, 5º, 6º e 7° 8º do art. 11 do Decreto nº 9.175, de 18 de outubro de 2017.
 

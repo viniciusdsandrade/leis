@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47163/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47163/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47163"
-sha256_texto: "7660e0b1b7d37051005b7293aae5899346589eb94369dd648b496e92a67b4453"
+sha256_texto: "bca6a2a0dccd3e1e47eb311109fb46f1257e29575fce70fa962beeae95966578"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/RJ2 nº 180, de 22 de outubro de 2013
@@ -25,7 +25,11 @@ O Delegado da Delegacia da Receita Federal do Brasil no Rio de Janeiro – II, n
 
 **Art. 1º** Autorizar o fornecimento de 3.600 (Três mil e seiscentos) selos de controle, Código 9822-13, tipo Vinho Importação, Cor Amarela, para selagem no exterior, requerido no processo administrativo n° 18470.729233/2013-40, pela empresa GRENACHE IMPORTAÇÃO EXPORTAÇÃO E COMERCIO DE BEBIDAS E ALIMENTOS LTDA, CNPJ 09.025.005/0001-43, situada na Rua Gildásio Amado, n° 55 , SL 1609, Barra da Tijuca - Rio de janeiro -RJ, CEP 22631-020, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob n° 07109-001, na categoria de Importador, de acordo com os seguintes elementos discriminados, marca comercial, características e quantidades:
 
-<table>   <tr>    <td>    <p>MARCA    COMERCIAL</p>    </td>    <td>    <p>QUANT./CAIXA</p>    </td>    <td>    <p>QUANT./GARRAFAS/VOLUME</p>    </td>   </tr>   <tr>    <td>    <p>TRILOGIA    Tannat</p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>2.100/750    ml</p>    </td>   </tr>   <tr>    <td>    <p>PADRE    BARRETO Tannat</p>    </td>    <td>    <p>12</p>    </td>    <td>    <p>1.200/750    ml</p>    </td>   </tr>   <tr>    <td>    <p> </p>    </td>    <td>    <p> </p>    </td>    <td>    <p>Total    3.600</p>    </td>   </tr>  </table>
+| MARCA COMERCIAL | QUANT./CAIXA | QUANT./GARRAFAS/VOLUME |
+| --- | --- | --- |
+| TRILOGIA Tannat | 12 | 2.100/750 ml |
+| PADRE BARRETO Tannat | 12 | 1.200/750 ml |
+|  |  | Total 3.600 |
 
 **Art. 2º** Este ato entra em vigor na data da sua publicação.
 

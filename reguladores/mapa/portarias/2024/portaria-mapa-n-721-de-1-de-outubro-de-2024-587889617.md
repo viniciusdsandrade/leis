@@ -31,7 +31,13 @@ CARLOS FÁVARO
 
 PREÇOS MÍNIMOS DO SISAL - SAFRA 2024/2025
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Produtos</p></td>      <td rowspan="1" colspan="1"><p>Estados amparados</p></td>      <td rowspan="1" colspan="1"><p>Tipo</p></td>      <td rowspan="1" colspan="2"><p>Preços Mínimos (R$/kg)</p></td>      <td rowspan="1" colspan="1"><p>Variação</p></td>      <td rowspan="1" colspan="1"><p>Período de Vigência</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>2023/2024</p></td>      <td rowspan="1" colspan="1"><p>2024/2025</p></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Sisal</p></td>      <td rowspan="1" colspan="1"><p>BA, PB e RN</p></td>      <td rowspan="1" colspan="1"><p>-Bruto desfibrado(1)</p></td>      <td rowspan="1" colspan="1"><p>3,36</p></td>      <td rowspan="1" colspan="1"><p>3,78</p></td>      <td rowspan="1" colspan="1"><p>12,50%</p></td>      <td rowspan="1" colspan="1"><p>set/2024 a mar/2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>-Beneficiado(2)</p></td>      <td rowspan="1" colspan="1"><p>3,76</p></td>      <td rowspan="1" colspan="1"><p>4,38</p></td>      <td rowspan="1" colspan="1"><p>16,49%</p></td>      <td rowspan="1" colspan="1"></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>Produtos</td><td>Estados amparados</td><td>Tipo</td><td colspan="2">Preços Mínimos (R$/kg)</td><td>Variação</td><td>Período de Vigência</td></tr>
+<tr><td></td><td></td><td></td><td>2023/2024</td><td>2024/2025</td><td></td><td></td></tr>
+<tr><td>Sisal</td><td>BA, PB e RN</td><td>-Bruto desfibrado(1)</td><td>3,36</td><td>3,78</td><td>12,50%</td><td>set/2024 a mar/2025</td></tr>
+<tr><td></td><td></td><td>-Beneficiado(2)</td><td>3,76</td><td>4,38</td><td>16,49%</td><td></td></tr>
+</table>
 
 (1) Sisal bruto classificado pela Portaria MAPA nº 211, de 22 de abril de 1975
 

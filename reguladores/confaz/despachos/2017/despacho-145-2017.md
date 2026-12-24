@@ -27,10 +27,15 @@ Publica os Laudos de Análise Funcional - PAF – ECF.
 
 1.Escola Politécnica de Minas Gerais - POLIMIG
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Databit Tecnologia e Sistemas Ltda - EPP</p> </td> <td> <p> </p> <p>00.650.512/0001-01</p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:POL1032017,nome: Datashop, versão: 5.01, código MD-5:</p> <p>C3A5FEA3C1B0D344CF65FBD1B4F4213A * DATASHOP</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Databit Tecnologia e Sistemas Ltda - EPP | 00.650.512/0001-01 | Laudo de Análise Funcional de PAF-ECF número:POL1032017,nome: Datashop, versão: 5.01, código MD-5:<br>C3A5FEA3C1B0D344CF65FBD1B4F4213A \* DATASHOP |
 
 2\. Pontifícia Universidade Católica do Rio Grande do Sul - PRS
 
-<table><tbody><tr><td> <p>EMPRESA DESENVOLVEDORA</p> </td> <td> <p>CNPJ</p> </td> <td> <p>ESPECIFICAÇÕES DO LAUDO</p> </td> </tr><tr><td> <p> </p> <p>Linx Sistemas e Consultoria Ltda</p> <p> </p> </td> <td> <p> </p> <p>54.517.628/0001-98</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0142017,nome:D-PDV LINUX, versão: 02.0.23, código MD-5:</p> <p>fb69f08d542289305ceb8afabea15b1c</p> <p>*dpdv</p> </td> </tr><tr><td> <p> </p> <p>L.S. Gularte Sistemas Eireli ME</p> <p> </p> </td> <td> <p> </p> <p>06.011.603/0001-75</p> <p> </p> </td> <td> <p>Laudo de Análise Funcional de PAF-ECF número:PRS0092017,nome:Checkout, versão:4.00.75, código MD-5:</p> <p>53618513ea2d28b7783afa3a171fcbf9</p> <p>*CheckOut</p> </td> </tr></tbody></table>
+| EMPRESA DESENVOLVEDORA | CNPJ | ESPECIFICAÇÕES DO LAUDO |
+| --- | --- | --- |
+| Linx Sistemas e Consultoria Ltda | 54.517.628/0001-98 | Laudo de Análise Funcional de PAF-ECF número:PRS0142017,nome:D-PDV LINUX, versão: 02.0.23, código MD-5:<br>fb69f08d542289305ceb8afabea15b1c<br>\*dpdv |
+| L.S. Gularte Sistemas Eireli ME | 06.011.603/0001-75 | Laudo de Análise Funcional de PAF-ECF número:PRS0092017,nome:Checkout, versão:4.00.75, código MD-5:<br>53618513ea2d28b7783afa3a171fcbf9<br>\*CheckOut |
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA

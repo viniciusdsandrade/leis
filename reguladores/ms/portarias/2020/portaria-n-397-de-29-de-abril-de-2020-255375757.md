@@ -37,6 +37,204 @@ FRANCISCO DE ASSIS FIGUEIREDO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>CÓDIGO /NOME</p></td><td><p>ALTERAÇÕES</p></td></tr><tr><td></td><td><p>EXCLUIR CÓDIGOS CID:</p></td><td><p>INCLUIR CÓDIGOS CID:</p></td></tr><tr><td><p>03.01.01.019-6 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 1-ANOMALIAS CONGÊNITAS OU DE MANIFESTAÇÃO TARDIA</p></td><td><p>E60 Deficiência de zinco da dieta</p><p>E778 Outros distúrbios do metabolismo de glicoproteínas</p></td><td></td></tr><tr><td></td><td><p>F700 Retardo mental leve - menção de ausência de ou de comprometimento mínimo do comportamento</p></td><td></td></tr><tr><td></td><td><p>F701 Retardo mental leve - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F708 Retardo mental leve - outros comprometimentos do comportamento</p></td><td></td></tr><tr><td></td><td><p>F709 Retardo mental leve - sem menção de comprometimento do comportamento</p><p>F710 Retardo mental moderado - menção de ausência de ou de comprometimento mínimo do comportamento</p></td><td></td></tr><tr><td></td><td><p>F711 Retardo mental moderado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td><td></td></tr><tr><td></td><td><p>F718 Retardo mental moderado - outros comprometimentos do comportamento</p></td><td><p>G370 Esclerose difusa</p><p>G371 Desmielinização central do corpo caloso</p><p>G372 Mielinólise central da ponte</p><p>G373 Mielite transversa aguda em doenças desmielinizantes do sistema nervoso central</p></td></tr><tr><td></td><td><p>F719 Retardo mental moderado - sem menção de comprometimento do comportamento</p></td><td><p>G374 Mielite subaguda necrótica</p><p>G375 Esclerose concêntrica [baló]</p><p>G378 Outras doenças desmielinizantes especificadas do sistema nervoso central</p></td></tr><tr><td></td><td><p>F720 Retardo mental grave - menção de ausência de ou de comprometimento mínimo do comportamento</p></td><td><p>G379 Doença desmielinizante do sistema nervoso central, não especificada</p><p>G71. Distrofia muscular</p></td></tr><tr><td></td><td></td><td><p>G71. Transtornos miotônicos</p><p>G71. Miopatias congênitas</p><p>G710 Distrofia muscular</p></td></tr><tr><td></td><td><p>F721 Retardo mental grave - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td><td><p>G711 Transtornos miotônicos</p><p>G712 Miopatias congênitas</p><p>Q000 Anencefalia</p><p>Q001 Craniorraquisquise</p><p>Q002 Iniencefalia</p></td></tr><tr><td></td><td><p>F728 Retardo mental grave - outros comprometimentos do comportamento</p></td><td><p>Q859 Facomatose não especificada</p><p>Q922 Trissomia parcial major</p><p>Q923 Trissomia parcial minor</p><p>Q926 Cromossomos marcadores suplementares</p></td></tr><tr><td></td><td><p>F729 Retardo mental grave - sem menção de comprometimento do comportamento</p><p>F730 Retardo mental profundo - menção de ausência de ou de comprometimento mínimo do comportamento</p></td><td><p>Q928 Outras trissomias especificadas e trissomias parciais dos autossomos</p><p>Q929 Trissomia e trissomia parcial não especificada dos autossomos</p><p>Q933 Deleção do braço curto do cromossomo 4</p></td></tr><tr><td></td><td><p>F731 Retardo mental profundo - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F738 Retardo mental profundo - outros comprometimentos do comportamento</p></td><td><p>Q935 Outras deleções parciais de cromossomo</p><p>Q939 Deleções não especificadas dos autossomos</p><p>Z822 História familiar de surdez e perda de audição</p></td></tr><tr><td></td><td><p>F739 Retardo mental profundo - sem menção de comprometimento do comportamento</p><p>F780 Outro retardo mental - menção de ausência de ou de comprometimento mínimo do comportamento</p></td><td></td></tr><tr><td></td><td><p>F781 Outro retardo mental - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F788 Outro retardo mental - outros comprometimentos do comportamento</p></td><td></td></tr><tr><td></td><td><p>F789 Outro retardo mental - sem menção de comprometimento do comportamento</p><p>F790 Retardo mental não especificado - menção de ausência de ou de comprometimento mínimo do comportamento</p></td><td></td></tr><tr><td></td><td><p>F791 Retardo mental não especificado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F798 Retardo mental não especificado - outros comprometimentos do comportamento</p></td><td></td></tr><tr><td></td><td><p>F799 Retardo mental não especificado - sem menção de comprometimento do comportamento</p><p>Q447 Outras malformações congênitas do fígado</p></td><td></td></tr><tr><td><p>03.01.01.020-0 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 2- DEFICIÊNCIA INTELECTUAL</p></td><td></td><td></td></tr><tr><td></td><td><p>D610 Anemia aplástica constitucional</p><p>E700 Fenilcetonúria clássica</p><p>E701 Outras hiperfenilalaninemias</p><p>E702 Distúrbios do metabolismo da tirosina</p></td><td></td></tr><tr><td></td><td><p>E703 Albinismo</p><p>E708 Outros distúrbios do metabolismo de aminoácidos aromáticos</p><p>E709 Distúrbio não especificado do metabolismo de aminoácidos aromáticos</p></td><td><p>F701 Retardo mental leve - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F708 Retardo mental leve - outros comprometimentos do comportamento</p><p>F709 Retardo mental leve - sem menção de comprometimento do comportamento</p></td></tr><tr><td></td><td><p>E750 Gangliosidose GM2</p><p>E751 Outras gangliosidoses</p><p>E760 Mucopolissacaridose do tipo I</p><p>E761 Mucopolissacaridose do tipo II</p><p>E762 Outras mucopolissacaridoses</p></td><td><p>F711 Retardo mental moderado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F718 Retardo mental moderado - outros comprometimentos do comportamento</p></td></tr><tr><td></td><td><p>E763 Mucopolissacaridose não especificada</p><p>E768 Outros distúrbios do metabolismo do glicosaminoglicano</p><p>E769 Distúrbio não especificado do metabolismo do glicosaminoglicano</p></td><td><p>F719 Retardo mental moderado - sem menção de comprometimento do comportamento F720 Retardo mental grave - menção de ausência de ou de comprometimento mínimo do comportamento</p><p>F721 Retardo mental grave - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td></tr><tr><td></td><td><p>E770 Defeitos na modificação pós-translacional de enzimas lisossômicas</p><p>E771 Defeitos na degradação das glicoproteínas</p><p>E778 Outros distúrbios do metabolismo de glicoproteínas</p></td><td><p>F728 Retardo mental grave - outros comprometimentos do comportamento</p><p>F729 Retardo mental grave - sem menção de comprometimento do comportamento</p></td></tr><tr><td></td><td><p>E779 Distúrbio não especificado do metabolismo de glicoproteínas</p><p>G120 Atrofia muscular espinal infantil tipo I [Werdnig-Hoffman]</p></td><td><p>F731 Retardo mental profundo - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F738 Retardo mental profundo - outros comprometimentos do comportamento</p></td></tr><tr><td></td><td><p>G121 Outras atrofias musculares espinais hereditárias</p><p>G122 Doença do neurônio motor</p><p>G128 Outras atrofias musculares espinais e síndromes musculares correlatas</p></td><td><p>F739 Retardo mental profundo - sem menção de comprometimento do comportamento</p><p>F781 Outro retardo mental - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td></tr><tr><td></td><td><p>G129 Atrofia muscular espinal não especificada</p><p>G370 Esclerose difusa</p><p>G371 Desmielinização central do corpo caloso</p><p>G372 Mielinólise central da ponte</p></td><td><p>F788 Outro retardo mental - outros comprometimentos do comportamento</p><p>F789 Outro retardo mental - sem menção de comprometimento do comportamento</p></td></tr><tr><td></td><td><p>G373 Mielite transversa aguda em doenças desmielinizantes do sistema nervoso central</p><p>G374 Mielite subaguda necrótica</p><p>G375 Esclerose concêntrica [baló]</p></td><td><p>F791 Retardo mental não especificado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F798 Retardo mental não especificado - outros comprometimentos do comportamento</p></td></tr><tr><td></td><td><p>G378 Outras doenças desmielinizantes especificadas do sistema nervoso central</p><p>G379 Doença desmielinizante do sistema nervoso central, não especificada</p></td><td><p>F799 Retardo mental não especificado - sem menção de comprometimento do comportamento</p><p>F840 autismo</p><p>F841 autismo atipico</p><p>F848 outros transtornos globais do desenvolvimento</p></td></tr><tr><td></td><td><p>G710 Distrofia muscular</p><p>G711 Transtornos miotônicos</p><p>G712 Miopatias congênitas</p><p>Q000 Anencefalia</p></td><td></td></tr><tr><td></td><td><p>Q001 Craniorraquisquise</p><p>Q002 Iniencefalia</p><p>Q850 Neurofibromatose (não-maligna)</p><p>Q851 Esclerose tuberosa</p></td><td></td></tr><tr><td></td><td><p>Q858 Outras facomatoses não classificadas em outra parte</p><p>Q859 Facomatose não especificada</p><p>Q870 Síndromes com malformações congênitas afetando predominantemente o aspecto da face</p></td><td></td></tr><tr><td></td><td><p>Q871 Síndromes com malformações congênitas associadas predominantemente com nanismo</p><p>Q872 Síndromes com malformações congênitas afetando predominantemente os membros</p></td><td></td></tr><tr><td></td><td><p>Q873 Síndromes com malformações congênitas com hipercrescimento precoce</p><p>Q874 Síndrome de marfan</p></td><td></td></tr><tr><td></td><td><p>Q875 Outras síndromes com malformações congênitas com outras alterações do esqueleto</p><p>Q878 Outras síndromes com malformações congênitas especificadas, não classificadas em outra parte</p></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td><p>03.01.01.021-8 - AVALIAÇÃO CLÍNICA DE DIAGNÓSTICO DE DOENÇAS RARAS EIXO I: 3 - ERROS INATOS DE METABOLISMO</p></td><td><p>D610 Anemia aplástica constitucional</p><p>E161 Outra hipoglicemia</p><p>E700 Fenilcetonúria clássica</p><p>E703 Albinismo</p></td><td><p>E60 D</p></td></tr><tr><td></td><td><p>E710 Doença da urina em xarope de ácer (ou bordo) (maple-syrup urine disease)</p><p>E711 Outros distúrbios do metabolismo de aminoácidos de cadeia ramificada</p></td><td></td></tr><tr><td></td><td><p>E712 Distúrbio não especificado do metabolismo de aminoácidos de cadeia ramificada</p><p>E713 Distúrbios do metabolismo de ácidos graxos</p><p>E720 Distúrbios do transporte de aminoácidos</p></td><td></td></tr></table>
+| CÓDIGO /NOME | ALTERAÇÕES |  |
+| --- | --- | --- |
+|  | EXCLUIR CÓDIGOS CID: | INCLUIR CÓDIGOS CID: |
+| 03.01.01.019-6 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 1-ANOMALIAS CONGÊNITAS OU DE MANIFESTAÇÃO TARDIA | E60 Deficiência de zinco da dieta<br>E778 Outros distúrbios do metabolismo de glicoproteínas |  |
+|  | F700 Retardo mental leve - menção de ausência de ou de comprometimento mínimo do comportamento |  |
+|  | F701 Retardo mental leve - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F708 Retardo mental leve - outros comprometimentos do comportamento |  |
+|  | F709 Retardo mental leve - sem menção de comprometimento do comportamento<br>F710 Retardo mental moderado - menção de ausência de ou de comprometimento mínimo do comportamento |  |
+|  | F711 Retardo mental moderado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento |  |
+|  | F718 Retardo mental moderado - outros comprometimentos do comportamento | G370 Esclerose difusa<br>G371 Desmielinização central do corpo caloso<br>G372 Mielinólise central da ponte<br>G373 Mielite transversa aguda em doenças desmielinizantes do sistema nervoso central |
+|  | F719 Retardo mental moderado - sem menção de comprometimento do comportamento | G374 Mielite subaguda necrótica<br>G375 Esclerose concêntrica [baló]<br>G378 Outras doenças desmielinizantes especificadas do sistema nervoso central |
+|  | F720 Retardo mental grave - menção de ausência de ou de comprometimento mínimo do comportamento | G379 Doença desmielinizante do sistema nervoso central, não especificada<br>G71. Distrofia muscular |
+|  |  | G71. Transtornos miotônicos<br>G71. Miopatias congênitas<br>G710 Distrofia muscular |
+|  | F721 Retardo mental grave - comprometimento significativo do comportamento, requerendo vigilância ou tratamento | G711 Transtornos miotônicos<br>G712 Miopatias congênitas<br>Q000 Anencefalia<br>Q001 Craniorraquisquise<br>Q002 Iniencefalia |
+|  | F728 Retardo mental grave - outros comprometimentos do comportamento | Q859 Facomatose não especificada<br>Q922 Trissomia parcial major<br>Q923 Trissomia parcial minor<br>Q926 Cromossomos marcadores suplementares |
+|  | F729 Retardo mental grave - sem menção de comprometimento do comportamento<br>F730 Retardo mental profundo - menção de ausência de ou de comprometimento mínimo do comportamento | Q928 Outras trissomias especificadas e trissomias parciais dos autossomos<br>Q929 Trissomia e trissomia parcial não especificada dos autossomos<br>Q933 Deleção do braço curto do cromossomo 4 |
+|  | F731 Retardo mental profundo - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F738 Retardo mental profundo - outros comprometimentos do comportamento | Q935 Outras deleções parciais de cromossomo<br>Q939 Deleções não especificadas dos autossomos<br>Z822 História familiar de surdez e perda de audição |
+|  | F739 Retardo mental profundo - sem menção de comprometimento do comportamento<br>F780 Outro retardo mental - menção de ausência de ou de comprometimento mínimo do comportamento |  |
+|  | F781 Outro retardo mental - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F788 Outro retardo mental - outros comprometimentos do comportamento |  |
+|  | F789 Outro retardo mental - sem menção de comprometimento do comportamento<br>F790 Retardo mental não especificado - menção de ausência de ou de comprometimento mínimo do comportamento |  |
+|  | F791 Retardo mental não especificado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F798 Retardo mental não especificado - outros comprometimentos do comportamento |  |
+|  | F799 Retardo mental não especificado - sem menção de comprometimento do comportamento<br>Q447 Outras malformações congênitas do fígado |  |
+| 03.01.01.020-0 - AVALIAÇÃO CLÍNICA PARA DIAGNÓSTICO DE DOENÇAS RARAS - EIXO I: 2- DEFICIÊNCIA INTELECTUAL |  |  |
+|  | D610 Anemia aplástica constitucional<br>E700 Fenilcetonúria clássica<br>E701 Outras hiperfenilalaninemias<br>E702 Distúrbios do metabolismo da tirosina |  |
+|  | E703 Albinismo<br>E708 Outros distúrbios do metabolismo de aminoácidos aromáticos<br>E709 Distúrbio não especificado do metabolismo de aminoácidos aromáticos | F701 Retardo mental leve - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F708 Retardo mental leve - outros comprometimentos do comportamento<br>F709 Retardo mental leve - sem menção de comprometimento do comportamento |
+|  | E750 Gangliosidose GM2<br>E751 Outras gangliosidoses<br>E760 Mucopolissacaridose do tipo I<br>E761 Mucopolissacaridose do tipo II<br>E762 Outras mucopolissacaridoses | F711 Retardo mental moderado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F718 Retardo mental moderado - outros comprometimentos do comportamento |
+|  | E763 Mucopolissacaridose não especificada<br>E768 Outros distúrbios do metabolismo do glicosaminoglicano<br>E769 Distúrbio não especificado do metabolismo do glicosaminoglicano | F719 Retardo mental moderado - sem menção de comprometimento do comportamento F720 Retardo mental grave - menção de ausência de ou de comprometimento mínimo do comportamento<br>F721 Retardo mental grave - comprometimento significativo do comportamento, requerendo vigilância ou tratamento |
+|  | E770 Defeitos na modificação pós-translacional de enzimas lisossômicas<br>E771 Defeitos na degradação das glicoproteínas<br>E778 Outros distúrbios do metabolismo de glicoproteínas | F728 Retardo mental grave - outros comprometimentos do comportamento<br>F729 Retardo mental grave - sem menção de comprometimento do comportamento |
+|  | E779 Distúrbio não especificado do metabolismo de glicoproteínas<br>G120 Atrofia muscular espinal infantil tipo I [Werdnig-Hoffman] | F731 Retardo mental profundo - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F738 Retardo mental profundo - outros comprometimentos do comportamento |
+|  | G121 Outras atrofias musculares espinais hereditárias<br>G122 Doença do neurônio motor<br>G128 Outras atrofias musculares espinais e síndromes musculares correlatas | F739 Retardo mental profundo - sem menção de comprometimento do comportamento<br>F781 Outro retardo mental - comprometimento significativo do comportamento, requerendo vigilância ou tratamento |
+|  | G129 Atrofia muscular espinal não especificada<br>G370 Esclerose difusa<br>G371 Desmielinização central do corpo caloso<br>G372 Mielinólise central da ponte | F788 Outro retardo mental - outros comprometimentos do comportamento<br>F789 Outro retardo mental - sem menção de comprometimento do comportamento |
+|  | G373 Mielite transversa aguda em doenças desmielinizantes do sistema nervoso central<br>G374 Mielite subaguda necrótica<br>G375 Esclerose concêntrica [baló] | F791 Retardo mental não especificado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento<br>F798 Retardo mental não especificado - outros comprometimentos do comportamento |
+|  | G378 Outras doenças desmielinizantes especificadas do sistema nervoso central<br>G379 Doença desmielinizante do sistema nervoso central, não especificada | F799 Retardo mental não especificado - sem menção de comprometimento do comportamento<br>F840 autismo<br>F841 autismo atipico<br>F848 outros transtornos globais do desenvolvimento |
+|  | G710 Distrofia muscular<br>G711 Transtornos miotônicos<br>G712 Miopatias congênitas<br>Q000 Anencefalia |  |
+|  | Q001 Craniorraquisquise<br>Q002 Iniencefalia<br>Q850 Neurofibromatose (não-maligna)<br>Q851 Esclerose tuberosa |  |
+|  | Q858 Outras facomatoses não classificadas em outra parte<br>Q859 Facomatose não especificada<br>Q870 Síndromes com malformações congênitas afetando predominantemente o aspecto da face |  |
+|  | Q871 Síndromes com malformações congênitas associadas predominantemente com nanismo<br>Q872 Síndromes com malformações congênitas afetando predominantemente os membros |  |
+|  | Q873 Síndromes com malformações congênitas com hipercrescimento precoce<br>Q874 Síndrome de marfan |  |
+|  | Q875 Outras síndromes com malformações congênitas com outras alterações do esqueleto<br>Q878 Outras síndromes com malformações congênitas especificadas, não classificadas em outra parte |  |
+| 03.01.01.021-8 - AVALIAÇÃO CLÍNICA DE DIAGNÓSTICO DE DOENÇAS RARAS EIXO I: 3 - ERROS INATOS DE METABOLISMO | D610 Anemia aplástica constitucional<br>E161 Outra hipoglicemia<br>E700 Fenilcetonúria clássica<br>E703 Albinismo | E60 D |
+|  | E710 Doença da urina em xarope de ácer (ou bordo) (maple-syrup urine disease)<br>E711 Outros distúrbios do metabolismo de aminoácidos de cadeia ramificada |  |
+|  | E712 Distúrbio não especificado do metabolismo de aminoácidos de cadeia ramificada<br>E713 Distúrbios do metabolismo de ácidos graxos<br>E720 Distúrbios do transporte de aminoácidos |  |
 
-<table><tr></tr><tr><td></td><td><p>E721 Distúrbios do metabolismo dos aminoácidos que contêm enxofre</p><p>E722 Distúrbios do metabolismo do ciclo da uréia</p><p>E723 Distúrbios do metabolismo da lisina e da</p></td><td></td></tr><tr><td></td><td><p>E724 Distúrbios do metabolismo da ornitina</p><p>E725 Distúrbios do metabolismo da glicina</p><p>E728 Outros distúrbios especificados do metabolismo dos aminoácidos</p></td><td></td></tr><tr><td></td><td><p>E729 Distúrbio não especificado do metabolismo dos aminoácidos</p><p>E740 Doença de depósito de glicogênio</p><p>E741 Distúrbios do metabolismo da frutose</p></td><td></td></tr><tr><td></td><td><p>E742 Distúrbios do metabolismo da galactose</p><p>E743 Outros distúrbios da absorção intestinal de carboidratos</p><p>E744 Distúrbios do metabolismo do piruvato e da gliconeogênese</p></td><td></td></tr><tr><td></td><td><p>E748 Outros distúrbios especificados do metabolismo de carboidratos</p><p>E749 Distúrbio não especificado do metabolismo de carboidratos</p></td><td></td></tr><tr><td></td><td><p>E752 Outras esfingolipidoses</p><p>E753 Esfingolipidose não especificada</p><p>E754 Lipofuscinose neuronal ceróide</p><p>E755 Outros distúrbios do depósito de lípides</p></td><td></td></tr><tr><td></td><td><p>E756 Distúrbio não especificado do depósito de lípides</p><p>E800 Porfiria hereditária eritropoética</p><p>E801 Porfiria cutânea tardia</p><p>E802 Outras porfirias</p></td><td></td></tr><tr><td></td><td><p>E803 Defeitos da catalase e da peroxidase</p><p>E804 Síndrome de gilbert</p><p>E805 Síndrome da crigler-najjar</p><p>E806 Outros distúrbios do metabolismo da bilirrubina</p></td><td></td></tr><tr><td></td><td><p>E807 Distúrbio não especificado do metabolismo da bilirrubina</p><p>E830 Distúrbios do metabolismo do cobre</p><p>E831 Doença do metabolismo do ferro</p></td><td></td></tr><tr><td></td><td><p>E832 Distúrbios do metabolismo do zinco</p><p>E833 Distúrbios do metabolismo do fósforo</p><p>E834 Distúrbios do metabolismo do magnésio</p><p>E835 Distúrbios do metabolismo do cálcio</p></td><td></td></tr><tr><td></td><td><p>E838 Outros distúrbios do metabolismo mineral</p><p>E839 Distúrbio não especificado do metabolismo mineral</p><p>E880 Distúrbios do metabolismo das proteínas plasmáticas não classificados em outra parte</p></td><td></td></tr><tr><td></td><td><p>F700 Retardo mental leve - menção de ausência de ou de comprometimento mínimo do comportamento</p><p>F701 Retardo mental leve - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td><td></td></tr><tr><td></td><td><p>F708 Retardo mental leve - outros comprometimentos do comportamento</p><p>F709 Retardo mental leve - sem menção de comprometimento do comportamento</p></td><td></td></tr><tr><td></td><td><p>F710 Retardo mental moderado - menção de ausência de ou de comprometimento mínimo do comportamento</p><p>F711 Retardo mental moderado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td><td></td></tr><tr><td></td><td><p>F718 Retardo mental moderado - outros comprometimentos do comportamento</p><p>F719 Retardo mental moderado - sem menção de comprometimento do comportamento</p></td><td></td></tr><tr><td></td><td><p>F720 Retardo mental grave - menção de ausência de ou de comprometimento mínimo do comportamento</p><p>F721 Retardo mental grave - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td><td></td></tr><tr><td></td><td><p>F728 Retardo mental grave - outros comprometimentos do comportamento</p><p>F729 Retardo mental grave - sem menção de comprometimento do comportamento</p></td><td></td></tr><tr><td></td><td><p>F730 Retardo mental profundo - menção de ausência de ou de comprometimento mínimo do comportamento</p><p>F731 Retardo mental profundo - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td><td></td></tr><tr><td></td><td><p>F738 Retardo mental profundo - outros comprometimentos do comportamento</p><p>F739 Retardo mental profundo - sem menção de comprometimento do comportamento</p></td><td></td></tr><tr><td></td><td><p>F780 Outro retardo mental - menção de ausência de ou de comprometimento mínimo do comportamento</p><p>F781 Outro retardo mental - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p></td><td></td></tr><tr><td></td><td><p>F788 Outro retardo mental - outros comprometimentos do comportamento</p><p>F789 Outro retardo mental - sem menção de comprometimento do comportamento</p></td><td></td></tr><tr><td></td><td><p>F790 Retardo mental não especificado - menção de ausência de ou de comprometimento mínimo do comportamento</p></td><td></td></tr><tr><td></td><td><p>F791 Retardo mental não especificado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento</p><p>F798 Retardo mental não especificado - outros comprometimentos do comportamento</p></td><td></td></tr><tr><td></td><td><p>F799 Retardo mental não especificado - sem menção de comprometimento do comportamento</p><p>G370 Esclerose difusa</p><p>G371 Desmielinização central do corpo caloso</p></td><td></td></tr><tr><td></td><td><p>G372 Mielinólise central da ponte</p><p>G373 Mielite transversa aguda em doenças desmielinizantes do sistema nervoso central</p><p>G374 Mielite subaguda necrótica</p><p>G375 Esclerose concêntrica [baló]</p></td><td></td></tr><tr><td></td><td><p>G378 Outras doenças desmielinizantes especificadas do sistema nervoso central</p><p>G379 Doença desmielinizante do sistema nervoso central, não especificada</p><p>G710 Distrofia muscular</p></td><td></td></tr><tr><td></td><td><p>G711 Transtornos miotônicos</p><p>G712 Miopatias congênitas</p><p>G713 Miopatia mitocondrial não classificada em outra parte</p><p>G719 Transtorno muscular primário não especificado</p></td><td></td></tr><tr><td></td><td><p>G720 Miopatia induzida por drogas</p><p>G721 Miopatia alcoólica</p><p>G722 Miopatia devida a outros agentes tóxicos</p><p>G723 Paralisia periódica</p></td><td></td></tr><tr><td></td><td><p>G724 Miopatia inflamatória não classificada em outra parte</p><p>G728 Outras miopatias especificadas</p><p>G729 Miopatia não especificada</p></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
+E721 Distúrbios do metabolismo dos aminoácidos que contêm enxofre
+
+E722 Distúrbios do metabolismo do ciclo da uréia
+
+E723 Distúrbios do metabolismo da lisina e da
+
+E724 Distúrbios do metabolismo da ornitina
+
+E725 Distúrbios do metabolismo da glicina
+
+E728 Outros distúrbios especificados do metabolismo dos aminoácidos
+
+E729 Distúrbio não especificado do metabolismo dos aminoácidos
+
+E740 Doença de depósito de glicogênio
+
+E741 Distúrbios do metabolismo da frutose
+
+E742 Distúrbios do metabolismo da galactose
+
+E743 Outros distúrbios da absorção intestinal de carboidratos
+
+E744 Distúrbios do metabolismo do piruvato e da gliconeogênese
+
+E748 Outros distúrbios especificados do metabolismo de carboidratos
+
+E749 Distúrbio não especificado do metabolismo de carboidratos
+
+E752 Outras esfingolipidoses
+
+E753 Esfingolipidose não especificada
+
+E754 Lipofuscinose neuronal ceróide
+
+E755 Outros distúrbios do depósito de lípides
+
+E756 Distúrbio não especificado do depósito de lípides
+
+E800 Porfiria hereditária eritropoética
+
+E801 Porfiria cutânea tardia
+
+E802 Outras porfirias
+
+E803 Defeitos da catalase e da peroxidase
+
+E804 Síndrome de gilbert
+
+E805 Síndrome da crigler-najjar
+
+E806 Outros distúrbios do metabolismo da bilirrubina
+
+E807 Distúrbio não especificado do metabolismo da bilirrubina
+
+E830 Distúrbios do metabolismo do cobre
+
+E831 Doença do metabolismo do ferro
+
+E832 Distúrbios do metabolismo do zinco
+
+E833 Distúrbios do metabolismo do fósforo
+
+E834 Distúrbios do metabolismo do magnésio
+
+E835 Distúrbios do metabolismo do cálcio
+
+E838 Outros distúrbios do metabolismo mineral
+
+E839 Distúrbio não especificado do metabolismo mineral
+
+E880 Distúrbios do metabolismo das proteínas plasmáticas não classificados em outra parte
+
+F700 Retardo mental leve - menção de ausência de ou de comprometimento mínimo do comportamento
+
+F701 Retardo mental leve - comprometimento significativo do comportamento, requerendo vigilância ou tratamento
+
+F708 Retardo mental leve - outros comprometimentos do comportamento
+
+F709 Retardo mental leve - sem menção de comprometimento do comportamento
+
+F710 Retardo mental moderado - menção de ausência de ou de comprometimento mínimo do comportamento
+
+F711 Retardo mental moderado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento
+
+F718 Retardo mental moderado - outros comprometimentos do comportamento
+
+F719 Retardo mental moderado - sem menção de comprometimento do comportamento
+
+F720 Retardo mental grave - menção de ausência de ou de comprometimento mínimo do comportamento
+
+F721 Retardo mental grave - comprometimento significativo do comportamento, requerendo vigilância ou tratamento
+
+F728 Retardo mental grave - outros comprometimentos do comportamento
+
+F729 Retardo mental grave - sem menção de comprometimento do comportamento
+
+F730 Retardo mental profundo - menção de ausência de ou de comprometimento mínimo do comportamento
+
+F731 Retardo mental profundo - comprometimento significativo do comportamento, requerendo vigilância ou tratamento
+
+F738 Retardo mental profundo - outros comprometimentos do comportamento
+
+F739 Retardo mental profundo - sem menção de comprometimento do comportamento
+
+F780 Outro retardo mental - menção de ausência de ou de comprometimento mínimo do comportamento
+
+F781 Outro retardo mental - comprometimento significativo do comportamento, requerendo vigilância ou tratamento
+
+F788 Outro retardo mental - outros comprometimentos do comportamento
+
+F789 Outro retardo mental - sem menção de comprometimento do comportamento
+
+F790 Retardo mental não especificado - menção de ausência de ou de comprometimento mínimo do comportamento
+
+F791 Retardo mental não especificado - comprometimento significativo do comportamento, requerendo vigilância ou tratamento
+
+F798 Retardo mental não especificado - outros comprometimentos do comportamento
+
+F799 Retardo mental não especificado - sem menção de comprometimento do comportamento
+
+G370 Esclerose difusa
+
+G371 Desmielinização central do corpo caloso
+
+G372 Mielinólise central da ponte
+
+G373 Mielite transversa aguda em doenças desmielinizantes do sistema nervoso central
+
+G374 Mielite subaguda necrótica
+
+G375 Esclerose concêntrica [baló]
+
+G378 Outras doenças desmielinizantes especificadas do sistema nervoso central
+
+G379 Doença desmielinizante do sistema nervoso central, não especificada
+
+G710 Distrofia muscular
+
+G711 Transtornos miotônicos
+
+G712 Miopatias congênitas
+
+G713 Miopatia mitocondrial não classificada em outra parte
+
+G719 Transtorno muscular primário não especificado
+
+G720 Miopatia induzida por drogas
+
+G721 Miopatia alcoólica
+
+G722 Miopatia devida a outros agentes tóxicos
+
+G723 Paralisia periódica
+
+G724 Miopatia inflamatória não classificada em outra parte
+
+G728 Outras miopatias especificadas
+
+G729 Miopatia não especificada

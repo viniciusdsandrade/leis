@@ -23,7 +23,9 @@ O COMITÊ EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso das atri
 
 **Art. 1º** Fica alterada a alíquota do Imposto de Importação do código 8703.10.00 da Nomenclatura Comum do Mercosul - NCM, na Tarifa Externa Comum - TEC, de que trata o Anexo I da Resolução nº 125, de 15 de dezembro de 2016, da Câmara de Comércio Exterior, conforme quadro a seguir:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>NCM</p></td>      <td rowspan="1" colspan="1"><p>DESCRIÇÃO</p></td>      <td rowspan="1" colspan="1"><p>TEC %</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>8703.10.00</p></td>      <td rowspan="1" colspan="1"><p>- Veículos especialmente concebidos para se deslocar sobre a neve; veículos especiais para transporte de pessoas nos campos de golfe e veículos semelhantes</p></td>      <td rowspan="1" colspan="1"><p>20</p></td>     </tr>    </tbody>   </table>
+| NCM | DESCRIÇÃO | TEC % |
+| --- | --- | --- |
+| 8703.10.00 | - Veículos especialmente concebidos para se deslocar sobre a neve; veículos especiais para transporte de pessoas nos campos de golfe e veículos semelhantes | 20 |
 
 **Art. 2º** Esta Resolução entrará em vigor em 1º de janeiro de 2021.
 

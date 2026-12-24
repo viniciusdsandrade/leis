@@ -33,7 +33,11 @@ I – o item 13 ao campo referente ao Estado de Mato Grosso no Anexo II:
 
 “ANEXO II
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL<br> (Diesel, B100, GLP, Gasolina, EAC)</p> </td> <td> <p>TIPO DE DIFERIMENTO (IMPORTAÇÃO/<br> TRANSFERÊNCIA/<br> OPERAÇÃO INTERNA)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>13</p> </td> <td> <p>MT</p> </td> <td> <p>EAC</p> </td> <td> <p>IMPORTAÇÃO, TRANSFERÊNCIA E OPERAÇÃO INTERNA</p> </td> <td> <p>45.335.934/0037-23</p> </td> <td> <p>14.111.375-8</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>12.06.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL<br>(Diesel, B100, GLP, Gasolina, EAC)</td><td>TIPO DE DIFERIMENTO (IMPORTAÇÃO/<br>TRANSFERÊNCIA/<br>OPERAÇÃO INTERNA)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>13</td><td>MT</td><td>EAC</td><td>IMPORTAÇÃO, TRANSFERÊNCIA E OPERAÇÃO INTERNA</td><td>45.335.934/0037-23</td><td>14.111.375-8</td><td>ECE S.A</td><td>12.06.2025</td></tr>
+</table>
 
 ”;
 
@@ -41,7 +45,11 @@ II – O item 14 ao campo referente ao Estado de Mato Grosso no Anexo IV:
 
 “ANEXO IV
 
-<table><tbody><tr><td colspan="8"> <p><strong>MATO GROSSO</strong></p> </td> </tr><tr><td> <p>ITEM</p> </td> <td> <p>UF</p> </td> <td> <p>TIPO DE COMBUSTÍVEL (EAC)</p> </td> <td> <p>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/<br> INTERESTADUAL ARMAZENAGEM)</p> </td> <td> <p>CNPJ</p> </td> <td> <p>INSCRIÇÃO ESTADUAL</p> </td> <td> <p>RAZÃO SOCIAL</p> </td> <td> <p>DATA DO INÍCIO DA VIGÊNCIA<br> DA CONCESSÃO</p> </td> </tr><tr><td> <p>14</p> </td> <td> <p>MT</p> </td> <td> <p>EAC</p> </td> <td> <p>OPERAÇÃO</p> <p>INTERNA E</p> <p>INTERESTADUAL</p> <p>ARMAZENAGEM</p> </td> <td> <p>45.335.934/0037-23</p> </td> <td> <p>14.111.375-8</p> </td> <td> <p>ECE S.A</p> </td> <td> <p>12.06.2025</p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="8"><strong>MATO GROSSO</strong></td></tr>
+<tr><td>ITEM</td><td>UF</td><td>TIPO DE COMBUSTÍVEL (EAC)</td><td>TIPO DE SUSPENSÃO (OPERAÇÃO INTERNA/<br>INTERESTADUAL ARMAZENAGEM)</td><td>CNPJ</td><td>INSCRIÇÃO ESTADUAL</td><td>RAZÃO SOCIAL</td><td>DATA DO INÍCIO DA VIGÊNCIA<br>DA CONCESSÃO</td></tr>
+<tr><td>14</td><td>MT</td><td>EAC</td><td>OPERAÇÃO<br>INTERNA E<br>INTERESTADUAL<br>ARMAZENAGEM</td><td>45.335.934/0037-23</td><td>14.111.375-8</td><td>ECE S.A</td><td>12.06.2025</td></tr>
+</table>
 
 ”.
 

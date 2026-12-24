@@ -25,7 +25,12 @@ O PRESIDENTE DO INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS, no uso da competênc
 
 ANEXO I - ADMINISTRAÇÃO CENTRAL
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>DENOMINAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>SIGLA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>(...)</p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.112.1</p></td>      <td rowspan="1" colspan="1"><p>Coordenação-Geral de Centralização do Regime Próprio de Previdência da União</p></td>      <td rowspan="1" colspan="1"><p>CGCRPPU</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>01.112.101</p></td>      <td rowspan="1" colspan="1"><p>Divisão de Gestão do Regime Próprio</p></td>      <td rowspan="1" colspan="1"><p>DGRP</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>23.001.91.0</p></td>      <td rowspan="1" colspan="1"><p>Agência da Previdência Social CEAB do Regime Próprio de Previdência Social</p></td>      <td rowspan="1" colspan="1"><p>CEABRPPS</p></td>     </tr>    </tbody>   </table>
+| CÓDIGO | DENOMINAÇÃO | SIGLA |
+| --- | --- | --- |
+|  | (...) |  |
+| 01.112.1 | Coordenação-Geral de Centralização do Regime Próprio de Previdência da União | CGCRPPU |
+| 01.112.101 | Divisão de Gestão do Regime Próprio | DGRP |
+| 23.001.91.0 | Agência da Previdência Social CEAB do Regime Próprio de Previdência Social | CEABRPPS |
 
 **Art. 2º** A CEABRPPS fica vinculada à Coordenação-Geral de Centralização do Regime Próprio de Previdência da União - CGCRPPU.
 

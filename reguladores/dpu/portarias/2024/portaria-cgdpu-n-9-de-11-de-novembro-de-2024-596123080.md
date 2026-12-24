@@ -21,7 +21,27 @@ O CORREGEDOR-GERAL FEDERAL, no uso das atribuições previstas no artigo 13, inc
 
 **Art. 1º.** Tornar público o seguinte calendário de correições ordinárias e inspeções funcionais em unidades da Defensoria Pública da União:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UNIDADES</p></td>      <td rowspan="1" colspan="1"><p>DATAS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Manaus/AM</p></td>      <td rowspan="1" colspan="1"><p>08 e 09 de janeiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Maceió/AL</p></td>      <td rowspan="1" colspan="1"><p>20 a 22 de janeiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Arapiraca/AL</p></td>      <td rowspan="1" colspan="1"><p>23 de janeiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Cascavel/PR</p></td>      <td rowspan="1" colspan="1"><p>11 de fevereiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Foz do Iguaçu/PR</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de fevereiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Florianópolis/SC</p></td>      <td rowspan="1" colspan="1"><p>17 e 18 de fevereiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Joinville/SC</p></td>      <td rowspan="1" colspan="1"><p>19 de fevereiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Criciúma/SC</p></td>      <td rowspan="1" colspan="1"><p>21 de fevereiro de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Campinas/SP</p></td>      <td rowspan="1" colspan="1"><p>11 e 12 de março de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Ribeirão Preto/SP</p></td>      <td rowspan="1" colspan="1"><p>13 e 14 de março de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Registro/SP</p></td>      <td rowspan="1" colspan="1"><p>25 e 26 de março de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Guarulhos/SP</p></td>      <td rowspan="1" colspan="1"><p>27 e 28 de março de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>São Paulo/SP</p></td>      <td rowspan="1" colspan="1"><p>08 a 10 de abril de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Osasco/SP</p></td>      <td rowspan="1" colspan="1"><p>11 de abril de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Natal/RN</p></td>      <td rowspan="1" colspan="1"><p>06 e 07 de maio de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Belo Horizonte/MG</p></td>      <td rowspan="1" colspan="1"><p>20 a 22 de maio de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília/DF - 2ª Categoria</p></td>      <td rowspan="1" colspan="1"><p>09 a 11 de junho de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília/DF - Categoria Especial</p></td>      <td rowspan="1" colspan="1"><p>12 e 13 de junho de 2025</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Brasília/DF - 1ª Categoria</p></td>      <td rowspan="1" colspan="1"><p>17 e 18 de junho de 2025</p></td>     </tr>    </tbody>   </table>
+| UNIDADES | DATAS |
+| --- | --- |
+| Manaus/AM | 08 e 09 de janeiro de 2025 |
+| Maceió/AL | 20 a 22 de janeiro de 2025 |
+| Arapiraca/AL | 23 de janeiro de 2025 |
+| Cascavel/PR | 11 de fevereiro de 2025 |
+| Foz do Iguaçu/PR | 13 e 14 de fevereiro de 2025 |
+| Florianópolis/SC | 17 e 18 de fevereiro de 2025 |
+| Joinville/SC | 19 de fevereiro de 2025 |
+| Criciúma/SC | 21 de fevereiro de 2025 |
+| Campinas/SP | 11 e 12 de março de 2025 |
+| Ribeirão Preto/SP | 13 e 14 de março de 2025 |
+| Registro/SP | 25 e 26 de março de 2025 |
+| Guarulhos/SP | 27 e 28 de março de 2025 |
+| São Paulo/SP | 08 a 10 de abril de 2025 |
+| Osasco/SP | 11 de abril de 2025 |
+| Natal/RN | 06 e 07 de maio de 2025 |
+| Belo Horizonte/MG | 20 a 22 de maio de 2025 |
+| Brasília/DF - 2ª Categoria | 09 a 11 de junho de 2025 |
+| Brasília/DF - Categoria Especial | 12 e 13 de junho de 2025 |
+| Brasília/DF - 1ª Categoria | 17 e 18 de junho de 2025 |
 
 **Art. 2º.** O Defensor Público-Chefe da unidade correicionada providenciará uma sala para os trabalhos da equipe de correição e suporte material e de pessoal.
 

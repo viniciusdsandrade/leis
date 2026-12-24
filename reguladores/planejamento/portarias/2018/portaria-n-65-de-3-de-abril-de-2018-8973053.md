@@ -33,4 +33,10 @@ AMPLIAÇÃO DOS LIMITES DE MOVIMENTAÇÃO E EMPENHO
 
 R$ 1,00
 
-<table><tr></tr><tr><td><p>Órgão</p></td><td><p>Demais</p></td></tr><tr><td></td><td><p>PAC</p></td><td><p>Emendas Impositivas</p></td><td><p>Outras</p></td><td><p>Total</p></td></tr><tr><td></td><td></td><td></td><td><p></p></td><td></td><td></td></tr><tr><td></td><td></td><td><p>Individuais</p></td><td><p>Bancada</p></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>53000</p></td><td><p>Ministério da Integração Nacional</p></td><td><p>28.500.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>28.500.000</p></td></tr><tr><td><p>81000</p></td><td><p>Ministério dos Direitos Humanos</p></td><td><p>0</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4.929.960</p></td><td><p>4.929.960</p></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><p>TOTAL</p></td><td><p>28.500.000</p></td><td><p>0</p></td><td><p>0</p></td><td><p>4.929.960</p></td><td><p>33.429.960</p></td></tr></table>
+| Órgão | Demais |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PAC | Emendas Impositivas | Outras | Total |  |  |
+|  |  | Individuais | Bancada |  |  |  |
+| 53000 | Ministério da Integração Nacional | 28.500.000 | 0 | 0 | 0 | 28.500.000 |
+| 81000 | Ministério dos Direitos Humanos | 0 | 0 | 0 | 4.929.960 | 4.929.960 |
+|  | TOTAL | 28.500.000 | 0 | 0 | 4.929.960 | 33.429.960 |

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69441/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69441/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69441"
-sha256_texto: "92c887819f4c733e7f80a4fd816adf3c21cfec7e42d7d4064a7bdc8910479e28"
+sha256_texto: "5ce80903df0969e0e171de419d46ddf557605b3e33c8ddac9494d7b0aad3e759"
 baixado_em: "2026-10-21"
 ---
 # Portaria Derat/SPO nº 357, de 18 de outubro de 2012
@@ -27,7 +27,9 @@ A DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE ADMINISTRAÇÃO TRIBUTÁRIA
 
 Novo segmento
 
-<table>  	<tr>  		<td>  			<p>CNPJ  			  			</p>  		</td>  		<td>  			<p>NOME  			EMPRESARIAL   			</p>  		</td>  		<td>  			<p>PROCESSO  			  			</p>  		</td>  		<td>  			<p>DT.  			EFEITO   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>61.275.293/0001-04  			  			</p>  		</td>  		<td>  			<p>TRANSPORTADORA  			TIFERET LTDA   			</p>  		</td>  		<td>  			<p>16152-000.080/2012-41  			  			</p>  		</td>  		<td>  			<p>01/11/2012  			  			</p>  		</td>  	</tr>  </table>
+| CNPJ | NOME EMPRESARIAL | PROCESSO | DT. EFEITO |
+| --- | --- | --- | --- |
+| 61.275.293/0001-04 | TRANSPORTADORA TIFERET LTDA | 16152-000.080/2012-41 | 01/11/2012 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

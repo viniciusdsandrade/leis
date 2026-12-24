@@ -39,7 +39,9 @@ MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 21 15 SP 39</p></td></tr><tr><td><p>II - membro: Marcos Roberto Pedron Oltramari, hematologista e hemoterapeuta, CRM 139717.</p></td></tr></table>
+I - Nº do SNT 1 21 15 SP 39
+
+II - membro: Marcos Roberto Pedron Oltramari, hematologista e hemoterapeuta, CRM 139717.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

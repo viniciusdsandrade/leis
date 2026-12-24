@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/69491/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69491/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "69491"
-sha256_texto: "108f5f3e7cc5ce711469a6f2c507771e22eb0d65a3886b88a5621a0cea3de8b3"
+sha256_texto: "55d6dbe071d03ccc5d12643eaffd87b0a66140920e2bedfb5c1c5afdce4f4100"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STS nº 35, de 12 de novembro de 2015
@@ -25,7 +25,9 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM SANTOS, no uso das atribuições que 
 
 **Art. 1º.** Inapta a inscrição no Cadastro Nacional da Pessoa Jurídica a seguir identificada, com base no inciso II do artigo 37 da Instrução Normativa RFB nº 1.470, de 30 de maio de 2014, uma vez que não foi localizada no endereço constante do CNPJ, conforme constatado no processo administrativo nº 15983.720225/2015-21:
 
-<table>  						<col>  						<col>  						<tr>  							<td>  								<p>NOME  								EMPRESARIAL</p>  							</td>  							<td>  								<p>INSCRIÇÃO  								NO CNPJ</p>  							</td>  						</tr>  						<tr>  							<td>  								<p>VALESUL  								PETRÓLEO LTDA</p>  							</td>  							<td>  								<p>04.829.133/0001-26</p>  							</td>  						</tr>  					</table>
+| NOME EMPRESARIAL | INSCRIÇÃO NO CNPJ |
+| --- | --- |
+| VALESUL PETRÓLEO LTDA | 04.829.133/0001-26 |
 
 **Art. 2º.** São considerados inidôneos, não produzindo efeitos tributários em favor de terceiros, os documentos emitidos pela pessoa jurídica mencionada no artigo 1º. a partir da data da publicação deste Ato declaratório.
 

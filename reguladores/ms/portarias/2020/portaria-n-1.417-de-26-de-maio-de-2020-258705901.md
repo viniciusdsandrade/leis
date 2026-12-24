@@ -33,4 +33,15 @@ EDUARDO PAZUELLO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>IBGE</p></td><td><p>MUNICÍPIO</p></td><td><p>GESTÃO</p></td><td><p>VALOR MENSAL</p></td><td><p>VALOR ANUAL</p></td></tr><tr><td><p>BA</p></td><td><p>290220</p></td><td><p>ARAMARI</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292110</p></td><td><p>MEDEIROS NETO</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>BA</p></td><td><p>292145</p></td><td><p>MIRANTE</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>MG</p></td><td><p>315430</p></td><td><p>RESPLENDOR</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>PI</p></td><td><p>221050</p></td><td><p>SÃO PEDRO DO PIAUÍ</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>RN</p></td><td><p>241220</p></td><td><p>SÃO JOSÉ DE MIPIBU</p></td><td><p>MUNICIPAL</p></td><td><p>R$12.000,00</p></td><td><p>R$144.000,00</p></td></tr><tr><td><p>SC</p></td><td><p>421830</p></td><td><p>TRÊS BARRAS</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>171886</p></td><td><p>SANTA FÉ DO ARAGUAIA</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>171888</p></td><td><p>SANTA MARIA DO TOCANTINS</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr><tr><td><p>TO</p></td><td><p>172125</p></td><td><p>TUPIRAMA</p></td><td><p>MUNICIPAL</p></td><td><p>R$7.500,00</p></td><td><p>R$90.000,00</p></td></tr></table>
+| UF | IBGE | MUNICÍPIO | GESTÃO | VALOR MENSAL | VALOR ANUAL |
+| --- | --- | --- | --- | --- | --- |
+| BA | 290220 | ARAMARI | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| BA | 292110 | MEDEIROS NETO | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| BA | 292145 | MIRANTE | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| MG | 315430 | RESPLENDOR | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| PI | 221050 | SÃO PEDRO DO PIAUÍ | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| RN | 241220 | SÃO JOSÉ DE MIPIBU | MUNICIPAL | R$12.000,00 | R$144.000,00 |
+| SC | 421830 | TRÊS BARRAS | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| TO | 171886 | SANTA FÉ DO ARAGUAIA | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| TO | 171888 | SANTA MARIA DO TOCANTINS | MUNICIPAL | R$7.500,00 | R$90.000,00 |
+| TO | 172125 | TUPIRAMA | MUNICIPAL | R$7.500,00 | R$90.000,00 |

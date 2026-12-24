@@ -43,7 +43,14 @@ II – a cláusula quinta-B:
 
 Extração de Petróleo e Gás Natural (E&P) e Processamento de Gás Natural (UPGN)
 
-<table><tbody><tr><td colspan="4"> <p><strong>TABELA - LIMITES MÁXIMOS DE CRÉDITO PRESUMIDO</strong></p> </td> </tr><tr><td rowspan="2"> <p><strong>UF</strong></p> </td> <td rowspan="2"> <p><strong>Município</strong></p> </td> <td rowspan="2"> <p><strong>Unidade</strong></p> </td> <td> <p> </p> </td> </tr><tr><td> <p><strong>% Limite (Vlr da Operação)</strong></p> </td> </tr><tr><td> <p>(...)</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr><tr><td> <p>ES</p> </td> <td> <p>Vitória</p> </td> <td> <p>UO-ES</p> </td> <td> <p><strong>2,00%</strong></p> </td> </tr><tr><td> <p>(...)</p> </td> <td> <p> </p> </td> <td> <p> </p> </td> <td> <p> </p> </td> </tr></tbody></table>
+<table>
+<tr><td colspan="4"><strong>TABELA - LIMITES MÁXIMOS DE CRÉDITO PRESUMIDO</strong></td></tr>
+<tr><td rowspan="2"><strong>UF</strong></td><td rowspan="2"><strong>Município</strong></td><td rowspan="2"><strong>Unidade</strong></td><td></td></tr>
+<tr><td><strong>% Limite (Vlr da Operação)</strong></td></tr>
+<tr><td>(...)</td><td></td><td></td><td></td></tr>
+<tr><td>ES</td><td>Vitória</td><td>UO-ES</td><td><strong>2,00%</strong></td></tr>
+<tr><td>(...)</td><td></td><td></td><td></td></tr>
+</table>
 
 ”.
 

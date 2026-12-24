@@ -55,4 +55,7 @@ LUIZ HENRIQUE MANDETTA
 
 Unidades Móveis (SAMU 192)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>Município</p></td><td><p>IBGE</p></td><td><p>CNES</p></td><td><p>Descrição</p></td><td><p>NUP-SEI</p></td><td><p>Gestão</p></td><td><p>Código</p></td><td><p>Proposta</p></td><td><p>Valor anual a ser incorporado</p></td></tr><tr><td><p>RS</p></td><td><p>Arvorezinha</p></td><td><p>430140</p></td><td><p>7238207</p></td><td><p>USB</p></td><td><p>25000.114281/2018-45</p></td><td><p>Municipal</p></td><td><p>82.51</p></td><td><p>23797</p></td><td><p>R$ 105.528,00</p></td></tr><tr><td><p>Total/ Ano</p></td><td><p></p></td><td><p>R$ 105.528,00</p></td></tr></table>
+| UF | Município | IBGE | CNES | Descrição | NUP-SEI | Gestão | Código | Proposta | Valor anual a ser incorporado |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| RS | Arvorezinha | 430140 | 7238207 | USB | 25000.114281/2018-45 | Municipal | 82.51 | 23797 | R$ 105.528,00 |
+| Total/ Ano |  | R$ 105.528,00 |  |  |  |  |  |  |  |

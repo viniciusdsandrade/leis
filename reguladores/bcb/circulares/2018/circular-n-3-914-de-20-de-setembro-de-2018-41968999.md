@@ -67,11 +67,39 @@ Diretor de Fiscalização
 
 Modelo de contrato de câmbio celebrado com clientes
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>Contrato de câmbio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Tipo do contrato de câmbio</p> 			</td> 			<td> 			<p>Número do contrato de câmbio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>[ __ ] compra [ __ ] venda</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Evento</p> 			</td> 			<td> 			<p>Data</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>[ __ ] contratação [ __ ] cancelamento [ __ ] alteração</p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Contrato de câmbio |  |
+| --- | --- |
+| Tipo do contrato de câmbio | Número do contrato de câmbio |
+| [ \_\_ ] compra [ \_\_ ] venda |  |
+| Evento | Data |
+| [ \_\_ ] contratação [ \_\_ ] cancelamento [ \_\_ ] alteração |  |
 
 As partes a seguir denominadas, instituição autorizada a operar no mercado de câmbio e cliente, contratam a presente operação de câmbio nas condições aqui estipuladas e declaram que a operação subordina-se às normas, condições e exigências legais e regulamentares aplicáveis à matéria.
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Instituição autorizada a operar no mercado de câmbio</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>CNPJ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Endereço</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cidade</p> 			</td> 			<td> 			<p>UF</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cliente</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>CPF/CNPJ/Ident. do estrangeiro</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Endereço</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cidade</p> 			</td> 			<td> 			<p>UF/País</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Instituição intermediadora*</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Nome</p> 			</td> 			<td> 			<p>CNPJ</p> 			</td> 		</tr> 		<tr> 			<td> 			<p> </p> 			</td> 			<td> 			<p> </p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Dados da operação</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cód. da moeda estrangeira</p> 			</td> 			<td> 			<p>Valor em moeda estrangeira</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>( )</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Taxa cambial</p> 			</td> 			<td> 			<p>Valor em moeda nacional</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>R$ ( )</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Valor Efetivo Total (VET)*</p> 			</td> 			<td> 			<p>Descrição da forma de entrega da moeda estrangeira</p> 			</td> 			<td> 			<p>Liquidação até</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Código da natureza</p> 			</td> 			<td> 			<p>Descrição da natureza do fato</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Pagador ou recebedor no exterior*</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>País do pagador ou do recebedor no exterior*</p> 			</td> 			<td> 			<p>Código da relação de vínculo entre o cliente e o pagador/recebedor no exterior*</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Percentual de adiantamento sobre o contrato de câmbio*</p> 			</td> 			<td> 			<p>RDE*</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Outras especificações</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Cláusulas contratuais</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Instruções de recebimento/pagamento</p> 			</td> 		</tr> 		<tr> 			<td> </td> 		</tr> 	</tbody> </table>
+| Instituição autorizada a operar no mercado de câmbio |  |  |
+| --- | --- | --- |
+| Nome | CNPJ |  |
+| Endereço |  |  |
+| Cidade | UF |  |
+| Cliente |  |  |
+| Nome | CPF/CNPJ/Ident. do estrangeiro |  |
+| Endereço |  |  |
+| Cidade | UF/País |  |
+| Instituição intermediadora\* |  |  |
+| Nome | CNPJ |  |
+| Dados da operação |  |  |
+| Cód. da moeda estrangeira | Valor em moeda estrangeira |  |
+|  | ( ) |  |
+| Taxa cambial | Valor em moeda nacional |  |
+|  | R$ ( ) |  |
+| Valor Efetivo Total (VET)\* | Descrição da forma de entrega da moeda estrangeira | Liquidação até |
+| Código da natureza | Descrição da natureza do fato |  |
+| Pagador ou recebedor no exterior\* |  |  |
+| País do pagador ou do recebedor no exterior\* | Código da relação de vínculo entre o cliente e o pagador/recebedor no exterior\* |  |
+| Percentual de adiantamento sobre o contrato de câmbio\* | RDE\* |  |
+| Outras especificações |  |  |
+| Cláusulas contratuais |  |  |
+| Instruções de recebimento/pagamento |  |  |
 
 O cliente declara ter pleno conhecimento do texto constante do respectivo contrato de câmbio, do art. 23 da Lei nº 4.131, de 3 de setembro de 1962, e em especial dos seus §§ 2º e 3º, transcritos neste documento, bem como da Circular nº 3.691, de 16 de dezembro de 2013, que regem a presente operação.
 
@@ -83,7 +111,8 @@ Art. 23, §§ 2º e 3º, da Lei nº 4.131, de 1962, com a redação dada pelo ar
 
 Assinaturas
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> 			<p>Instituição autorizada a operar no mercado de câmbio</p> 			</td> 			<td> 			<p>Cliente</p> 			</td> 			<td> 			<p>Instituição intermediadora*</p>  			<p> </p> 			</td> 		</tr> 	</tbody> </table>
+| Instituição autorizada a operar no mercado de câmbio | Cliente | Instituição intermediadora\* |
+| --- | --- | --- |
 
 \* Campo a ser preenchido quando aplicável.
 
@@ -91,7 +120,25 @@ Assinaturas
 
 Códigos de classificação de operações relativos a transferências unilaterais
 
-<table> 	<tbody> 		<tr> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>NATUREZA DA OPERAÇÃO</p> 			</td> 			<td> 			<p>Nº CÓDIGO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Transferências correntes</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Manutenção de residentes</p> 			</td> 			<td> 			<p>37004</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Manutenção de estudantes</p> 			</td> 			<td> 			<p>37011</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Impostos</p> 			</td> 			<td> 			<p>37028</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Contribuições à seguridade social</p> 			</td> 			<td> 			<p>37035</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Contribuições a fundos de pensão</p> 			</td> 			<td> 			<p>37042</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Recebimento de benefícios de seguridade social</p> 			</td> 			<td> 			<p>37059</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Recebimento de benefícios de fundos de pensão</p> 			</td> 			<td> 			<p>37066</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Cooperação internacional</p> 			</td> 			<td> 			<p>37073</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Doações</p> 			</td> 			<td> 			<p>37080</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Vales e reembolsos postais internacionais</p> 			</td> 			<td> 			<p>37097</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Outras transferências correntes</p> 			</td> 			<td> 			<p>37107</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Ingressos de moeda estrangeira com valores em reais preestabelecidos no exterior para direcionamento dos recursos a pessoas naturais</p> 			</td> 			<td> 			<p>37114</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Transferências de capital</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Doações para obras de infraestrutura e aquisição de bens de capital</p> 			</td> 			<td> 			<p>37200</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Patrimônio</p> 			</td> 			<td> 			<p>37217</p> 			</td> 		</tr> 		<tr> 			<td> </td> 			<td> 			<p>Outras transferências de capital</p> 			</td> 			<td> 			<p>37224</p> 			</td> 		</tr> 	</tbody> </table>
+|  | NATUREZA DA OPERAÇÃO | Nº CÓDIGO |
+| --- | --- | --- |
+| Transferências correntes |  |  |
+|  | Manutenção de residentes | 37004 |
+|  | Manutenção de estudantes | 37011 |
+|  | Impostos | 37028 |
+|  | Contribuições à seguridade social | 37035 |
+|  | Contribuições a fundos de pensão | 37042 |
+|  | Recebimento de benefícios de seguridade social | 37059 |
+|  | Recebimento de benefícios de fundos de pensão | 37066 |
+|  | Cooperação internacional | 37073 |
+|  | Doações | 37080 |
+|  | Vales e reembolsos postais internacionais | 37097 |
+|  | Outras transferências correntes | 37107 |
+|  | Ingressos de moeda estrangeira com valores em reais preestabelecidos no exterior para direcionamento dos recursos a pessoas naturais | 37114 |
+| Transferências de capital |  |  |
+|  | Doações para obras de infraestrutura e aquisição de bens de capital | 37200 |
+|  | Patrimônio | 37217 |
+|  | Outras transferências de capital | 37224 |
 
 ## ANEXO III — ANEXO X À CIRCULAR Nº 3.690, de 16 de dezembro de 2013
 
@@ -99,10 +146,31 @@ Códigos de classificação de operações relativos a arbitragens
 
 e a trocas de câmbio manual por sacado e câmbio sacado por manual
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>NATUREZA DA OPERAÇÃO</p> 			</td> 			<td> 			<p>Nº CÓDIGO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Arbitragens</p>  			<p>Operações no País</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Liquidação pronta</p> 			</td> 			<td> 			<p>80013</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Liquidação futura</p> 			</td> 			<td> 			<p>80518</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Operações no exterior</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Liquidação pronta</p> 			</td> 			<td> 			<p>83034</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Liquidação futura</p> 			</td> 			<td> 			<p>83058</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Troca de câmbio manual por sacado / sacado por manual</p> 			</td> 			<td> </td> 		</tr> 		<tr> 			<td> 			<p>Operações no País</p> 			</td> 			<td> 			<p>86017</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Operações no exterior</p> 			</td> 			<td> 			<p>86024</p> 			</td> 		</tr> 	</tbody> </table>
+| NATUREZA DA OPERAÇÃO | Nº CÓDIGO |
+| --- | --- |
+| Arbitragens<br>Operações no País |  |
+| Liquidação pronta | 80013 |
+| Liquidação futura | 80518 |
+| Operações no exterior |  |
+| Liquidação pronta | 83034 |
+| Liquidação futura | 83058 |
+| Troca de câmbio manual por sacado / sacado por manual |  |
+| Operações no País | 86017 |
+| Operações no exterior | 86024 |
 
 ## ANEXO IV — ANEXO XIX À CIRCULAR Nº 3.690, de 16 de dezembro de 2013
 
 Códigos relativos a formas de entrega da moeda estrangeira
 
-<table> 	<tbody> 		<tr> 			<td> 			<p>FORMA DE ENTREGA</p> 			</td> 			<td> 			<p>Nº CÓDIGO</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Carta de crédito - à vista</p> 			</td> 			<td> 			<p>10</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Carta de crédito - a prazo</p> 			</td> 			<td> 			<p>15</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Conta de depósito</p> 			</td> 			<td> 			<p>20</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Convênio de Pagamentos e Créditos Recíprocos (CCR)</p> 			</td> 			<td> 			<p>25</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cheque</p> 			</td> 			<td> 			<p>30</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Em espécie e/ou cheques de viagem</p> 			</td> 			<td> 			<p>50</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Cartão pré-pago</p> 			</td> 			<td> 			<p>55</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Teletransmissão</p> 			</td> 			<td> 			<p>65</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Títulos e valores</p> 			</td> 			<td> 			<p>75</p> 			</td> 		</tr> 		<tr> 			<td> 			<p>Simbólica</p> 			</td> 			<td> 			<p>90</p> 			</td> 		</tr> 	</tbody> </table>
+| FORMA DE ENTREGA | Nº CÓDIGO |
+| --- | --- |
+| Carta de crédito - à vista | 10 |
+| Carta de crédito - a prazo | 15 |
+| Conta de depósito | 20 |
+| Convênio de Pagamentos e Créditos Recíprocos (CCR) | 25 |
+| Cheque | 30 |
+| Em espécie e/ou cheques de viagem | 50 |
+| Cartão pré-pago | 55 |
+| Teletransmissão | 65 |
+| Títulos e valores | 75 |
+| Simbólica | 90 |

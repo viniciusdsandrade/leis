@@ -39,7 +39,11 @@ CÓRNEA/ESCLERA: 24.07
 
 BAHIA
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 11 09 BA 01</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>III - membro: Fernando Quadros da Silva Costa, oftalmologista, CRM 18399 - BA;</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>V - membro: Leandro Brito Farias Botelho e Silva, oftalmologista, CRM 26684 - BA.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 11 09 BA 01
+
+III - membro: Fernando Quadros da Silva Costa, oftalmologista, CRM 18399 - BA;
+
+V - membro: Leandro Brito Farias Botelho e Silva, oftalmologista, CRM 26684 - BA.
 
 **Art. 2º** Fica excluído da equipe de transplante habilitada pelo art. 5º, da Portaria SAES/MS nº 430, de 14 de abril de 2021, publicada no Diário Oficial da União nº 72, de 19 de abril de 2021, Seção 1 , página 174, o membro a seguir:
 
@@ -47,7 +51,9 @@ RIM/PÂNCREAS: 24.05
 
 PARANÁ
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 31 00 PR 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XVII - membro: Emir de Sa Riechi, urologista, CRM 11529 - PR.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 31 00 PR 08
+
+XVII - membro: Emir de Sa Riechi, urologista, CRM 11529 - PR.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada pelo art. 3º, da Portaria SAES/MS nº 659, de 24 de julho de 2020, publicada no Diário Oficial da União nº 147, de 03 de agosto de 2020, Seção 1 , página 74, o membro a seguir:
 
@@ -55,7 +61,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 11 SP 08</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>XV - membro: Luciana Neiva de Miranda, nefrologista, CRM 153378.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 01 11 SP 08
+
+XV - membro: Luciana Neiva de Miranda, nefrologista, CRM 153378.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 

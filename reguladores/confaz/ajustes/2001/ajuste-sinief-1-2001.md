@@ -27,7 +27,8 @@ AJUSTE
 
 **Cláusula primeira** No inciso II do § 1º do art. 88 do Convênio SINIEF 06/89, de 21 de fevereiro de 1989, fica acrescentada a alínea “l” com a seguinte redação:
 
-<table><tbody><tr><td> <p>“I)</p> </td> <td> <p>ICMS recolhimentos especiais</p> </td> <td> <p> Código 10008-0”</p> </td> </tr></tbody></table>
+| “I) | ICMS recolhimentos especiais | Código 10008-0” |
+| --- | --- | --- |
 
 **Cláusula segunda** A Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, modelo 23, prevista no art. 88 do Convênio SINIEF 06/89, de 21 de fevereiro de 1989, passa a vigorar conforme modelo anexo a este Ajuste.
 

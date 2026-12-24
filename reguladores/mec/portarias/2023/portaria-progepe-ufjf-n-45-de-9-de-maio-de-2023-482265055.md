@@ -27,7 +27,10 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 1.1.1 - Seleção nº 38: Departamento de Administração - Processo nº 23071.909072/2023-81 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>MARIA ROBERTA PEREIRA NELO</p></td>      <td rowspan="1" colspan="1"><p>6,77</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º</p></td>      <td rowspan="1" colspan="1"><p>ARTEMIZA OLIVEIRA SOUZA</p></td>      <td rowspan="1" colspan="1"><p>6,69</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | MARIA ROBERTA PEREIRA NELO | 6,77 |
+| 2º | ARTEMIZA OLIVEIRA SOUZA | 6,69 |
 
 2 - Edital nº 56/2023 - GRST/CAMP/PROGEPE - Seleção de Professor Substituto
 
@@ -35,7 +38,9 @@ O Pró-reitor Adjunto no exercício da Pró-Reitoria de Gestão de Pessoas da Un
 
 2.1.1 - Seleção nº 44: Departamento de Ciências Contábeis - Processo nº 23071.911566/2023-25 - Nº Vagas: 01 (uma)
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nota</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º</p></td>      <td rowspan="1" colspan="1"><p>JOYCE DANTAS DUTRA</p></td>      <td rowspan="1" colspan="1"><p>6,04</p></td>     </tr>    </tbody>   </table>
+| Classificação | Nome | Nota |
+| --- | --- | --- |
+| 1º | JOYCE DANTAS DUTRA | 6,04 |
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

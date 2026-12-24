@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/36358/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36358/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "36358"
-sha256_texto: "297677ecb7b39e645014d321d45afa1aa6fc4b599f167fc94699108553798f48"
+sha256_texto: "03c384bdbe9bb12d59b3170bb1a0dcebab32b9b726313379c71af3e629f35ba4"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo Cofis nº 30, de 1º de setembro de 2011
@@ -27,7 +27,9 @@ O COORDENADOR-GERAL DE FISCALIZAÇÃO DA SUBSECRETARIA DE FISCALIZAÇÃO DA SECR
 
 Classe Fiscal Embalagem Marca Comercial Versão Vigência III-R Rígida Dunhill Switch Twist of Menthol 16/08/2011
 
-<table>   <tr>    <td>    <p>Classe Fiscal </p>    </td>    <td>    <p>Embalagem </p>    </td>    <td>    <p>Marca Comercial </p>    </td>    <td>    <p>Versão </p>    </td>    <td>    <p>Vigência </p>    </td>   </tr>   <tr>    <td>    <p>III-R </p>    </td>    <td>    <p>Rígida </p>    </td>    <td>    <p>Dunhill </p>    </td>    <td>    <p>Switch Twist of Menthol </p>    </td>    <td>    <p>16/08/2011 </p>    </td>   </tr>  </table>
+| Classe Fiscal | Embalagem | Marca Comercial | Versão | Vigência |
+| --- | --- | --- | --- | --- |
+| III-R | Rígida | Dunhill | Switch Twist of Menthol | 16/08/2011 |
 
 **Art. 2º** O enquadramento a que se refere o artigo anterior foi comunicado à Secretaria da Receita Federal do Brasil pelo fabricante, em cumprimento ao disposto no art. 219, inciso III, do Decreto nº 7.212, de 2010.
 

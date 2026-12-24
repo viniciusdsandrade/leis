@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/63105/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/63105/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "63105"
-sha256_texto: "866500d67c59c3b023fde0ec86d0a6aaf1601fb90a3ba201dc677e7828f6638c"
+sha256_texto: "5c9057db2a39a8e825e70b91406139bcddbcae98f8ea609e4616875e99cfec56"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo Delex/SPO nº 40, de 9 de abril de 2015
@@ -27,6 +27,10 @@ Declarar INAPTA a inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ) 
 
 Novo segmento
 
-<table>  	<col>  	<tr>  		<td>  			<p>Empresa:  			MICRONAL S. A.</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>CNPJ:  			56.995.707/0001-30</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Processo:  			10314.728184/2014-08</p>  		</td>  	</tr>  </table>
+Empresa: MICRONAL S. A.
+
+CNPJ: 56.995.707/0001-30
+
+Processo: 10314.728184/2014-08
 
 PATRICK MOREIRA NOGALI

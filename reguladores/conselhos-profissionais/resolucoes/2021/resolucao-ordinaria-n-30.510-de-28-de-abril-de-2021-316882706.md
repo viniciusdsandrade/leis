@@ -21,7 +21,13 @@ Aprova a nova Diretoria CFQ eleita na 646ª Reunião Ordinária.
 
 O Conselho Federal de Química - CFQ, no uso de suas atribuições legais, aprovou por unanimidade, a eleição de sua Diretoria, assim constituída:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Vice-Presidente</p></td>      <td rowspan="1" colspan="1"><p>Conselheiro Fuad Haddad</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Vice-Presidente</p></td>      <td rowspan="1" colspan="1"><p>Conselheiro Roberto Lima Sampaio</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1ª Secretária</p></td>      <td rowspan="1" colspan="1"><p>Conselheira Ana Maria Biriba de Almeida</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Secretário</p></td>      <td rowspan="1" colspan="1"><p>Conselheiro Ali Veggi Atala</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Tesoureiro</p></td>      <td rowspan="1" colspan="1"><p>Conselheiro Newton Mario Battastini</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2ª Tesoureira</p></td>      <td rowspan="1" colspan="1"><p>Conselheira Renata Lilian Ribeiro Portugal Fagury</p></td>     </tr>    </tbody>   </table>
+| 1º Vice-Presidente | Conselheiro Fuad Haddad |
+| --- | --- |
+| 2º Vice-Presidente | Conselheiro Roberto Lima Sampaio |
+| 1ª Secretária | Conselheira Ana Maria Biriba de Almeida |
+| 2º Secretário | Conselheiro Ali Veggi Atala |
+| 1º Tesoureiro | Conselheiro Newton Mario Battastini |
+| 2ª Tesoureira | Conselheira Renata Lilian Ribeiro Portugal Fagury |
 
 Cujo mandato se inicia em 28 de abril de 2021 e termina no ato da posse da Diretoria seguinte, conforme parágrafo único do artigo 51 da Resolução Normativa nº 55, de 27 de março de 1981.
 

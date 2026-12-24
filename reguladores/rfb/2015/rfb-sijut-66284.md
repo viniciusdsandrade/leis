@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/66284/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/66284/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "66284"
-sha256_texto: "e190efd023e82d0146996490f4257b8f689743114d673b84b76f04edc07e8ad2"
+sha256_texto: "0875dac6ae7a0a4e5538d997540adefea18a57d6af86174098d9fb62810402a2"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CBA nº 149, de 18 de junho de 2015
@@ -25,7 +25,9 @@ O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM CUIABÁ-MT, no uso das atribu
 
 **Art. 1º** Incluído no Registro de Ajudante de Despachante Aduaneiro:
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>NOME</p>  		</td>  		<td>  			<p>CPF</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>RODRIGO  			REBOLA</p>  		</td>  		<td>  			<p>024.544.541-22</p>  		</td>  		<td>  			<p>10960.720065/2015-65</p>  		</td>  	</tr>  </table>
+| NOME | CPF | PROCESSO |
+| --- | --- | --- |
+| RODRIGO REBOLA | 024.544.541-22 | 10960.720065/2015-65 |
 
 **Art. 2º** Este Ato Declaratório Executivo entra em vigor na data de sua publicação.
 

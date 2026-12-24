@@ -37,7 +37,9 @@ RIM: 24.08
 
 BAHIA
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>Nº do SNT: 1 01 07 BA 05</p></td></tr><tr><td rowspan="1" colspan="1"><p>XVI - membro: Mariana Almeida Maynart, nefrologista, CRM 26735 - BA.</p></td></tr></table>
+Nº do SNT: 1 01 07 BA 05
+
+XVI - membro: Mariana Almeida Maynart, nefrologista, CRM 26735 - BA.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

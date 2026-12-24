@@ -29,7 +29,10 @@ CONSIDERANDO a solicitação recebida da Secretaria de Fazenda do Estado de São
 
 "
 
-<table><tr></tr><tr><td><p>ITEM</p></td><td><p>UF</p></td><td><p>TIPO DE ETANOL</p></td><td><p>CNPJ</p></td><td><p>INSCRIÇÃO ESTADUAL</p></td><td><p>RAZÃO SOCIAL</p></td></tr><tr><td></td><td></td><td><p>EAC</p></td><td><p>EHC</p></td><td></td><td></td><td></td></tr><tr><td><p>347</p></td><td><p>SP</p></td><td><p>SIM</p></td><td><p>SIM</p></td><td><p>09584935001451</p></td><td><p>513147152115</p></td><td><p>LOGUM LOGÍSTICA S.A.</p></td></tr></table>
+| ITEM | UF | TIPO DE ETANOL | CNPJ | INSCRIÇÃO ESTADUAL | RAZÃO SOCIAL |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | EAC | EHC |  |  |  |
+| 347 | SP | SIM | SIM | 09584935001451 | 513147152115 | LOGUM LOGÍSTICA S.A. |
 
 ".
 

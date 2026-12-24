@@ -29,6 +29,7 @@ P R O T O C O L O
 
 “ANEXO ÚNICO
 
-<table><tbody><tr><td> <p>35</p> </td> <td> <p>Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00</p> </td> <td> <p>68.09</p> </td> <td> <p>34</p> </td> </tr></tbody></table>
+| 35 | Obras de gesso ou de composições à base de gesso exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 68.09 | 34 |
+| --- | --- | --- | --- |
 
 **Cláusula segunda** Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.

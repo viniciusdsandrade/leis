@@ -43,7 +43,9 @@ TRANSPLANTE DE MEDULA ÓSSEA ALOGÊNICO NÃO APARENTADO: 24.03
 
 MINAS GERAIS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Nº do SNT: 1 21 19 MG 09</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>II - membro: Anderson Felipe da Silva, hematologista e hemoterapeuta, CRM 71424- MG.</p></td>     </tr>    </tbody>   </table>
+Nº do SNT: 1 21 19 MG 09
+
+II - membro: Anderson Felipe da Silva, hematologista e hemoterapeuta, CRM 71424- MG.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 

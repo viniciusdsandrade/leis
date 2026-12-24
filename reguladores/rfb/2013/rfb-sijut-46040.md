@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/46040/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/46040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "46040"
-sha256_texto: "83361023a5d250db65e3a55948651f5311e84811c91b65112b5a9c663457b16f"
+sha256_texto: "6296e5b527ca03a728877ed2209eef4dff4e34e87da9fe0fa162fdf55d338139"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VAR nº 41, de 10 de setembro de 2013
@@ -35,4 +35,13 @@ NEWTON KLEBER DE ABREU JUNIOR
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p>CNPJ </p>    </td>    <td>    <p>MARCA COMERCIAL </p>    </td>    <td colspan="2">    <p>CAPACIDADE (mililitros) </p>    </td>    <td>    <p>CÓDIGO </p>    <p>TIPI </p>    </td>    <td>    <p>ENQUADRAMENTO </p>    <p>(letra) </p>    </td>   </tr>   <tr>    <td>    <p>04.764.660/0001-08 </p>    </td>    <td>    <p>CANA &amp; CHOCOLATE (BATIDAS DEAGUARDENTE DE CANA)    </p>    </td>    <td>    <p>De 376ml 670ml (500ml) </p>    </td>    <td>    <p> até </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>04.764.660/0001-08 </p>    </td>    <td>    <p>CANA &amp; MEL (BATIDAS A BASE DE AGUARDENTE DE    CANA) </p>    </td>    <td>    <p>De 376ml 670ml (500ml) </p>    </td>    <td>    <p>até </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>04.764.660/0001-08 </p>    </td>    <td>    <p>CANA &amp; CANELA (BATIDAS A BASE DE AGUARDENTE DE    CANA) </p>    </td>    <td>    <p>De 376ml 670ml (500ml) </p>    </td>    <td>    <p>até </p>    </td>    <td>    <p>2208.90.00 </p>    </td>    <td>    <p>L </p>    </td>   </tr>   <tr>    <td>    <p>07.037.141/0001-28 </p>    </td>    <td>    <p>SETE CHAVES DE MINAS (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml 670ml (670ml) </p>    </td>    <td>    <p>até </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>N </p>    </td>   </tr>   <tr>    <td>    <p>10.849.855/0001-45 </p>    </td>    <td>    <p>PÉROLA BRANCA (RECIPIENTE RETORNAVEL) </p>    </td>    <td>    <p>De 376ml 670ml (670ml) </p>    </td>    <td>    <p>até </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>M </p>    </td>   </tr>   <tr>    <td>    <p>14.359.703/0001-15 </p>    </td>    <td>    <p>CACHAÇA DO SANTINHO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 376ml 670ml (500ml) </p>    </td>    <td>    <p>até </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>D </p>    </td>   </tr>   <tr>    <td>    <p>14.359.703/0001-15 </p>    </td>    <td>    <p>CACHAÇA DO SANTINHO (RECIPIENTE NAO-RETORNAVEL) </p>    </td>    <td>    <p>De 671ml 1000ml (950ml) </p>    </td>    <td>    <p>até </p>    </td>    <td>    <p>2208.40.00 </p>    </td>    <td>    <p>H </p>    </td>   </tr>  </table>
+<table>
+<tr><td>CNPJ</td><td>MARCA COMERCIAL</td><td colspan="2">CAPACIDADE (mililitros)</td><td>CÓDIGO<br>TIPI</td><td>ENQUADRAMENTO<br>(letra)</td></tr>
+<tr><td>04.764.660/0001-08</td><td>CANA &amp; CHOCOLATE (BATIDAS DEAGUARDENTE DE CANA)</td><td>De 376ml 670ml (500ml)</td><td>até</td><td>2208.90.00</td><td>L</td></tr>
+<tr><td>04.764.660/0001-08</td><td>CANA &amp; MEL (BATIDAS A BASE DE AGUARDENTE DE CANA)</td><td>De 376ml 670ml (500ml)</td><td>até</td><td>2208.90.00</td><td>L</td></tr>
+<tr><td>04.764.660/0001-08</td><td>CANA &amp; CANELA (BATIDAS A BASE DE AGUARDENTE DE CANA)</td><td>De 376ml 670ml (500ml)</td><td>até</td><td>2208.90.00</td><td>L</td></tr>
+<tr><td>07.037.141/0001-28</td><td>SETE CHAVES DE MINAS (RECIPIENTE NAO-RETORNAVEL)</td><td>De 376ml 670ml (670ml)</td><td>até</td><td>2208.40.00</td><td>N</td></tr>
+<tr><td>10.849.855/0001-45</td><td>PÉROLA BRANCA (RECIPIENTE RETORNAVEL)</td><td>De 376ml 670ml (670ml)</td><td>até</td><td>2208.40.00</td><td>M</td></tr>
+<tr><td>14.359.703/0001-15</td><td>CACHAÇA DO SANTINHO (RECIPIENTE NAO-RETORNAVEL)</td><td>De 376ml 670ml (500ml)</td><td>até</td><td>2208.40.00</td><td>D</td></tr>
+<tr><td>14.359.703/0001-15</td><td>CACHAÇA DO SANTINHO (RECIPIENTE NAO-RETORNAVEL)</td><td>De 671ml 1000ml (950ml)</td><td>até</td><td>2208.40.00</td><td>H</td></tr>
+</table>

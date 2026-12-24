@@ -31,4 +31,9 @@ DANILO DUPAS RIBEIRO
 
 ## ANEXO I
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>MATRÍCULA</p></td>      <td rowspan="1" colspan="1"><p>OCUPANTE ATUAL</p></td>      <td rowspan="1" colspan="3"><p>LOTAÇÃO ATUAL</p></td>      <td rowspan="1" colspan="3"><p>NOVA LOTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>LOTAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CARGO/FUNÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO</p></td>      <td rowspan="1" colspan="1"><p>LOTAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>VAGO</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria Técnica</p></td>      <td rowspan="1" colspan="1"><p>FCPE-101.3</p></td>      <td rowspan="1" colspan="1"><p>GABINETE DA PRESIDÊNCIA</p></td>      <td rowspan="1" colspan="1"><p>Chefe de Assessoria Técnica</p></td>      <td rowspan="1" colspan="1"><p>FCPE-101.3</p></td>      <td rowspan="1" colspan="1"><p>ASSESSORIA DE GOVERNANÇA E GESTÃO ESTRATÉGICA</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>MATRÍCULA</td><td>OCUPANTE ATUAL</td><td colspan="3">LOTAÇÃO ATUAL</td><td colspan="3">NOVA LOTAÇÃO</td></tr>
+<tr><td></td><td></td><td>CARGO/FUNÇÃO</td><td>CÓDIGO</td><td>LOTAÇÃO</td><td>CARGO/FUNÇÃO</td><td>CÓDIGO</td><td>LOTAÇÃO</td></tr>
+<tr><td></td><td>VAGO</td><td>Chefe de Assessoria Técnica</td><td>FCPE-101.3</td><td>GABINETE DA PRESIDÊNCIA</td><td>Chefe de Assessoria Técnica</td><td>FCPE-101.3</td><td>ASSESSORIA DE GOVERNANÇA E GESTÃO ESTRATÉGICA</td></tr>
+</table>

@@ -281,11 +281,23 @@ GUSTAVO H. RIGODANZO CANUTO
 
 ## ANEXO I
 
-<table><tr></tr><tr><td></td><td><p>DIRETRIZ 1</p></td><td><p>DIRETRIZ 2</p></td><td><p>DIRETRIZ(n)</p></td><td><p>DIRETRIZ (n+1)</p></td></tr><tr><td><p>Prioridade 1</p></td><td></td><td><p>x</p></td><td></td><td></td></tr><tr><td><p>Prioridade 2</p></td><td><p>x</p></td><td></td><td></td><td><p>x</p></td></tr><tr><td><p>Prioridade (n)</p></td><td></td><td></td><td></td><td></td></tr><tr><td><p>Prioridade (n+1)</p></td><td><p>x</p></td><td><p>x</p></td><td></td><td><p>x</p></td></tr></table>
+|  | DIRETRIZ 1 | DIRETRIZ 2 | DIRETRIZ(n) | DIRETRIZ (n+1) |
+| --- | --- | --- | --- | --- |
+| Prioridade 1 |  | x |  |  |
+| Prioridade 2 | x |  |  | x |
+| Prioridade (n) |  |  |  |  |
+| Prioridade (n+1) | x | x |  | x |
 
 ## ANEXO II
 
-<table><tr></tr><tr><td><p>Descrição das Atividades</p></td><td><p>Jan</p></td><td><p>Fev</p></td><td><p>Mar</p></td><td><p>Abr</p></td><td><p>Mai</p></td><td><p>Jun</p></td><td><p>Jul</p></td><td><p>Ago</p></td><td><p>Set</p></td><td><p>Out</p></td><td><p>Nov</p></td><td><p>Dez</p></td></tr><tr><td><p>1. Diretreizes e Orientações Gerais (MDR)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>x</p></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>2. Informar ao MDR e á SUDECO o calendário de eventos de divulgação do FCO (BANCO)</p></td><td></td><td></td><td></td><td><p>x</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td><p>3. Proposta do Programa de Financiamento - Programa (BANCO)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>x</p></td><td></td><td></td><td></td></tr><tr><td><p>4. Encaminha a proposta de programação para o Condel- financeiro (BANCO)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>x</p></td><td></td><td></td></tr><tr><td><p>5. Parecer sobre a proposta de programação (MDR e SUPER)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>x</p></td><td></td></tr><tr><td><p>6. Aprovação do Programa de Financiamento (CONDEL)</p></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><p>x</p></td></tr></table>
+| Descrição das Atividades | Jan | Fev | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Diretreizes e Orientações Gerais (MDR) |  |  |  |  |  |  | x |  |  |  |  |  |
+| 2. Informar ao MDR e á SUDECO o calendário de eventos de divulgação do FCO (BANCO) |  |  |  | x |  |  |  |  |  |  |  |  |
+| 3. Proposta do Programa de Financiamento - Programa (BANCO) |  |  |  |  |  |  |  |  | x |  |  |  |
+| 4. Encaminha a proposta de programação para o Condel- financeiro (BANCO) |  |  |  |  |  |  |  |  |  | x |  |  |
+| 5. Parecer sobre a proposta de programação (MDR e SUPER) |  |  |  |  |  |  |  |  |  |  | x |  |
+| 6. Aprovação do Programa de Financiamento (CONDEL) |  |  |  |  |  |  |  |  |  |  |  | x |
 
 X Conclusão
 

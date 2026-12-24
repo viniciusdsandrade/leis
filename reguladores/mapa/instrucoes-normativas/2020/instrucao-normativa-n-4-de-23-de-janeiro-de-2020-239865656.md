@@ -213,11 +213,17 @@ Se necessário, o MAPA deverá realizar análise de risco adicional baseada na p
 
 Este protocolo foi assinado em 13, de novembro, de 2019, em duas vias, nas versões em português, chinês e inglês, e deverá entrar em vigor na data de sua assinatura. Cada Parte deverá manter uma cópia das três versões do texto igualmente válidas. Em caso de divergência de interpretação, prevalecerá a versão em inglês. Este protocolo é válido por três anos. Após esse período, ambas as Partes revisarão a implementação do protocolo para determinar se disposições relevantes serão revisadas. Se nenhuma das Partes propuser modificações ou a rescisão do protocolo com antecedência de seis meses do término do prazo de vigência, o protocolo deverá ser renovado automaticamente por períodos consecutivos de três anos adicionais.
 
-<table><tr></tr><tr><td><p>Representante do Ministério da Agricultura, Pecuária e Abastecimento da República Federativa do Brasil</p></td><td><p>Representante da Administração Geral de Aduanas da República Popular da China</p></td></tr></table>
+| Representante do Ministério da Agricultura, Pecuária e Abastecimento da República Federativa do Brasil | Representante da Administração Geral de Aduanas da República Popular da China |
+| --- | --- |
 
 ## ANEXO I — LISTA DE PRAGAS DE PREOCUPAÇÃO DO BRASIL ASSOCIADAS A PERAS FRESCAS DA CHINA E DE MEDIDAS FITOSSANITÁRIAS CORRESPONDENTES
 
-<table><tr></tr><tr><td><p>PRAGAS</p></td><td><p>MEDIDAS FITOSSANITÁRIAS</p></td></tr><tr><td><p>•<em>Amphitetranychus viennensis</em></p><p>•<em>Tetranychus kanzawai</em></p><p>•<em>Tetranychus truncatus</em></p></td><td><p>• Programa de Gestão e Controle de Pragas</p><p>• Inspeção visual em campo</p><p>• Empacotamento</p><p>• Limpeza com compressor de ar</p><p>• Inspeção das exportações</p></td></tr><tr><td><p>•<em>Bactrocera dorsalis</em></p><p>•<em>Cydia pomonella</em></p><p>•<em>Cydia inopinata</em></p></td><td><p>• Programa de Gestão e Controle de Pragas</p><p>• Captura por armadilha</p><p>• Inspeção visual em campo</p><p>• Empacotamento</p><p>• Inspeção das exportações</p></td></tr><tr><td><p>•<em>Acrobasis pyrivorella</em></p><p>•<em>Adoxophyes orana</em></p><p>•<em>Carposina sasakii</em></p><p>•<em>Conogethes punctiferalis</em></p><p>•<em>Euzophera pyriella</em></p><p>•<em>Spilonota albicana</em></p></td><td><p>• Programa de Gestão e Controle de Pragas</p><p>• Inspeção visual em campo</p><p>• Empacotamento</p><p>• Inspeção das exportações</p></td></tr><tr><td><p><em>• Alternaria gaisen</em></p><p>•<em>Botryosphaeria berengeriana</em>f. sp<em>. piricola</em></p><p>•<em>Monilinia fructigena</em></p><p>•<em>Monilinia polystroma</em></p></td><td><p>• Programa de Gestão e Controle de Pragas</p><p>• Inspeção visual em campo</p><p>• Empacotamento</p><p>• Inspeção das exportações</p></td></tr></table>
+| PRAGAS | MEDIDAS FITOSSANITÁRIAS |
+| --- | --- |
+| •*Amphitetranychus viennensis*<br>•*Tetranychus kanzawai*<br>•*Tetranychus truncatus* | • Programa de Gestão e Controle de Pragas<br>• Inspeção visual em campo<br>• Empacotamento<br>• Limpeza com compressor de ar<br>• Inspeção das exportações |
+| •*Bactrocera dorsalis*<br>•*Cydia pomonella*<br>•*Cydia inopinata* | • Programa de Gestão e Controle de Pragas<br>• Captura por armadilha<br>• Inspeção visual em campo<br>• Empacotamento<br>• Inspeção das exportações |
+| •*Acrobasis pyrivorella*<br>•*Adoxophyes orana*<br>•*Carposina sasakii*<br>•*Conogethes punctiferalis*<br>•*Euzophera pyriella*<br>•*Spilonota albicana* | • Programa de Gestão e Controle de Pragas<br>• Inspeção visual em campo<br>• Empacotamento<br>• Inspeção das exportações |
+| *• Alternaria gaisen*<br>•*Botryosphaeria berengeriana*f. sp*. piricola*<br>•*Monilinia fructigena*<br>•*Monilinia polystroma* | • Programa de Gestão e Controle de Pragas<br>• Inspeção visual em campo<br>• Empacotamento<br>• Inspeção das exportações |
 
 ## ANEXO II
 

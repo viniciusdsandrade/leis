@@ -23,7 +23,12 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer, em decorrência de incêndios em parques, áreas de proteção ambiental e áreas de preservação permanente nacionais, estaduais ou municipais, COBRADE: 1.4.1.3.1, a situação de emergência nos municípios relacionados abaixo.
 
-<table><tr></tr><tr><td><p>N°</p></td><td><p>MUNICÍPIOS</p></td></tr><tr><td><p>01</p></td><td><p>Aquidauana</p></td></tr><tr><td><p>02</p></td><td><p>Bonito</p></td></tr><tr><td><p>03</p></td><td><p>Corumbá</p></td></tr><tr><td><p>04</p></td><td><p>Miranda</p></td></tr></table>
+| N° | MUNICÍPIOS |
+| --- | --- |
+| 01 | Aquidauana |
+| 02 | Bonito |
+| 03 | Corumbá |
+| 04 | Miranda |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

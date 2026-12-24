@@ -41,4 +41,7 @@ EDUARDO AZEVEDO RODRIGUES
 
 GARANTIAS FÍSICAS DE ENERGIA DAS USINAS HIDRELÉTRICAS DENOMINADAS UHE JIRAU E UHE SANTO ANTÔNIO
 
-<table><tr></tr><tr><td><p>Usina Hidrelétrica</p></td><td><p>Código Único de Empreendimentos de Geração (CEG) - ANEEL</p></td><td><p>Rio</p></td><td><p>UF</p></td><td><p>Nº de unidades</p></td><td><p>Nº de unidades de base</p></td><td><p>Potência instalada (MW)</p></td><td><p>Garantia Física de Energia Vigente (MWmed)</p></td><td><p>Variação de Garantia Física de Energia (MWmed)</p></td><td><p>Novo montante de Garantia Física de Energia</p><p>(MWmed)</p></td></tr><tr><td><p>UHE Jirau</p></td><td><p>UHE.PH.RO.029736-4.01</p></td><td><p>Madeira</p></td><td><p>RO</p></td><td><p>50</p></td><td><p>30</p></td><td><p>3.750,0</p></td><td><p>2.212,6</p></td><td><p>-7,0</p></td><td><p>2.205,6</p></td></tr><tr><td><p>UHE Santo Antônio</p></td><td><p>UHE.PH.RO.029707-0.01</p></td><td><p>Madeira</p></td><td><p>RO</p></td><td><p>50</p></td><td><p>35</p></td><td><p>3.568,0</p></td><td><p>2.328,1</p></td><td><p>57,0</p></td><td><p>2.385,1</p></td></tr></table>
+| Usina Hidrelétrica | Código Único de Empreendimentos de Geração (CEG) - ANEEL | Rio | UF | Nº de unidades | Nº de unidades de base | Potência instalada (MW) | Garantia Física de Energia Vigente (MWmed) | Variação de Garantia Física de Energia (MWmed) | Novo montante de Garantia Física de Energia<br>(MWmed) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UHE Jirau | UHE.PH.RO.029736-4.01 | Madeira | RO | 50 | 30 | 3.750,0 | 2.212,6 | -7,0 | 2.205,6 |
+| UHE Santo Antônio | UHE.PH.RO.029707-0.01 | Madeira | RO | 50 | 35 | 3.568,0 | 2.328,1 | 57,0 | 2.385,1 |

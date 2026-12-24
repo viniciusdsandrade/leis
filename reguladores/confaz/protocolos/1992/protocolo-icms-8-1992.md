@@ -53,4 +53,12 @@ Brasília, DF, 3 de abril de 1992.
 
 ANEXO ÚNICO
 
-<table><tr><td colspan="7">            <p>     Controle das Transferências de Créditos de ICMS - Protocolo ICMS 12/84    </p>   </td>  </tr><tr><td colspan="5">            <p>     Órgão emitente    </p>   </td>   <td colspan="2">            <p>     Estado:    </p>   </td>  </tr><tr><td colspan="5">            <p>     Período:    </p>   </td>   <td colspan="2">            <p>     Relação nº    </p>   </td>  </tr><tr><td>            <p>     Ordem    </p>   </td>   <td>            <p>     Nº Nota Fiscal    </p>   </td>   <td>            <p>     Data Emissão    </p>   </td>   <td colspan="3">            <p>     Empresa/Cooperativa    </p>   </td>   <td>            <p>     Valor CR$    </p>   </td>  </tr><tr><td>        </td>   <td>        </td>   <td>        </td>   <td>            <p>     Emitente e Município    </p>   </td>   <td colspan="2">            <p>     Destinatário e Município    </p>   </td>   <td>        </td>  </tr><tr><td>            <p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>    <p>          </p>   </td>   <td>        </td>   <td>        </td>   <td>        </td>   <td colspan="2">        </td>   <td>        </td>  </tr><tr><td colspan="7">            <p>     Local e Data:    </p>    <p>     Nome e Assinatura do Responsável    </p>   </td>  </tr></table>
+<table>
+<tr><td colspan="7">Controle das Transferências de Créditos de ICMS - Protocolo ICMS 12/84</td></tr>
+<tr><td colspan="5">Órgão emitente</td><td colspan="2">Estado:</td></tr>
+<tr><td colspan="5">Período:</td><td colspan="2">Relação nº</td></tr>
+<tr><td>Ordem</td><td>Nº Nota Fiscal</td><td>Data Emissão</td><td colspan="3">Empresa/Cooperativa</td><td>Valor CR$</td></tr>
+<tr><td></td><td></td><td></td><td>Emitente e Município</td><td colspan="2">Destinatário e Município</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td colspan="2"></td><td></td></tr>
+<tr><td colspan="7">Local e Data:<br>Nome e Assinatura do Responsável</td></tr>
+</table>

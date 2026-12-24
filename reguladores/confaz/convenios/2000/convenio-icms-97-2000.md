@@ -33,7 +33,10 @@ CONVÊNIO
 
 Fica o Estado do Tocantins, autorizado a dispensar, das empresas abaixo relacionadas, o pagamento de juros e multas relativos ao ICMS não pago no prazo legal, proveniente das aquisições feitas pela Secretaria de Infra-Estrutura, referente ao Programa de Eletrificação Rural do Estado do Tocantins - PERTINS:
 
-<table><tr><td>            <p>     Empresas    </p>   </td>   <td>            <p>     Concorrência    </p>   </td>   <td>            <p>     Contratos    </p>   </td>  </tr><tr><td>            <p>     CONSTRUZAN - Construtora e Incorporadora Ltda.    </p>   </td>   <td>            <p>     01/98 e 05/98    </p>   </td>   <td>            <p>     20/99 e 106/99    </p>   </td>  </tr><tr><td>            <p>     Remoel Engenharia Terraplanagem Comércio e Indústria Ltda.    </p>   </td>   <td>            <p>     01/98    </p>   </td>   <td>            <p>     23/99    </p>   </td>  </tr></table>
+| Empresas | Concorrência | Contratos |
+| --- | --- | --- |
+| CONSTRUZAN - Construtora e Incorporadora Ltda. | 01/98 e 05/98 | 20/99 e 106/99 |
+| Remoel Engenharia Terraplanagem Comércio e Indústria Ltda. | 01/98 | 23/99 |
 
 Cláusula segunda
 

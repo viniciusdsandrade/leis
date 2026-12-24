@@ -21,7 +21,13 @@ O SECRETÁRIO NACIONAL DE PROTEÇÃO E DEFESA CIVIL, no uso da competência que 
 
 **Art. 1º** Reconhecer a situação de emergência na área descrita no Formulário de Informações do Desastre - FIDE, conforme informações relacionadas abaixo.
 
-<table><tr></tr><tr><td rowspan="1" colspan="1"><p>UF</p></td><td rowspan="1" colspan="1"><p>Município</p></td><td rowspan="1" colspan="1"><p>Desastre</p></td><td rowspan="1" colspan="1"><p>Decreto</p></td><td rowspan="1" colspan="1"><p>Data</p></td><td rowspan="1" colspan="1"><p>Processo</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Arroio do Meio</p></td><td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td><td rowspan="1" colspan="1"><p>2.596</p></td><td rowspan="1" colspan="1"><p>08/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009371/2020-56</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Barra do Rio Azul</p></td><td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td><td rowspan="1" colspan="1"><p>1.207</p></td><td rowspan="1" colspan="1"><p>30/06/2020</p></td><td rowspan="1" colspan="1"><p>59051.009322/2020-13</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Itatiba do Sul</p></td><td rowspan="1" colspan="1"><p>Vendaval - 1.3.2.1.5</p></td><td rowspan="1" colspan="1"><p>2241</p></td><td rowspan="1" colspan="1"><p>06/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009366/2020-43</p></td></tr><tr><td rowspan="1" colspan="1"><p>RS</p></td><td rowspan="1" colspan="1"><p>Lajeado</p></td><td rowspan="1" colspan="1"><p>Inundações - 1.2.1.0.0</p></td><td rowspan="1" colspan="1"><p>11.646</p></td><td rowspan="1" colspan="1"><p>10/07/2020</p></td><td rowspan="1" colspan="1"><p>59051.009355/2020-63</p></td></tr><tr><td rowspan="1" colspan="1"><p>SC</p></td><td rowspan="1" colspan="1"><p>Anchieta</p></td><td rowspan="1" colspan="1"><p>Estiagem - 1.4.1.1.0</p></td><td rowspan="1" colspan="1"><p>067</p></td><td rowspan="1" colspan="1"><p>27/04/2020</p></td><td rowspan="1" colspan="1"><p>59051.009321/2020-79</p></td></tr></table>
+| UF | Município | Desastre | Decreto | Data | Processo |
+| --- | --- | --- | --- | --- | --- |
+| RS | Arroio do Meio | Inundações - 1.2.1.0.0 | 2.596 | 08/07/2020 | 59051.009371/2020-56 |
+| RS | Barra do Rio Azul | Vendaval - 1.3.2.1.5 | 1.207 | 30/06/2020 | 59051.009322/2020-13 |
+| RS | Itatiba do Sul | Vendaval - 1.3.2.1.5 | 2241 | 06/07/2020 | 59051.009366/2020-43 |
+| RS | Lajeado | Inundações - 1.2.1.0.0 | 11.646 | 10/07/2020 | 59051.009355/2020-63 |
+| SC | Anchieta | Estiagem - 1.4.1.1.0 | 067 | 27/04/2020 | 59051.009321/2020-79 |
 
 **Art. 2º** Esta portaria entra em vigor na data de sua publicação.
 

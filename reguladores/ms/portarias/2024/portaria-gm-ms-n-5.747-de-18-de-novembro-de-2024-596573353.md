@@ -45,4 +45,12 @@ NÍSIA TRINDADE DE LIMA
 
 ## ANEXO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>Município</p></td>      <td rowspan="1" colspan="2"><p>Programa de Trabalho</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p>10.305.5123.20YJ.6502</p></td>      <td rowspan="1" colspan="1"><p>20.36901.10.301.5119.219A.0001</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130040</p></td>      <td rowspan="1" colspan="1"><p>BARCELOS</p></td>      <td rowspan="1" colspan="1"><p>R$ 90.190,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 149.992,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AM</p></td>      <td rowspan="1" colspan="1"><p>130280</p></td>      <td rowspan="1" colspan="1"><p>MARAÃ</p></td>      <td rowspan="1" colspan="1"><p>R$ 46.175,00</p></td>      <td rowspan="1" colspan="1"><p>R$ 112.156,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>Total</p></td>      <td rowspan="1" colspan="1"><p></p><p>R$ 136.365,00</p><p></p></td>      <td rowspan="1" colspan="1"><p>R$ 262.148,00</p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>TOTAL GERAL</p></td>      <td rowspan="1" colspan="2"><p>R$398.513,00</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td>UF</td><td>IBGE</td><td>Município</td><td colspan="2">Programa de Trabalho</td></tr>
+<tr><td></td><td></td><td></td><td>10.305.5123.20YJ.6502</td><td>20.36901.10.301.5119.219A.0001</td></tr>
+<tr><td>AM</td><td>130040</td><td>BARCELOS</td><td>R$ 90.190,00</td><td>R$ 149.992,00</td></tr>
+<tr><td>AM</td><td>130280</td><td>MARAÃ</td><td>R$ 46.175,00</td><td>R$ 112.156,00</td></tr>
+<tr><td colspan="3">Total</td><td>R$ 136.365,00</td><td>R$ 262.148,00</td></tr>
+<tr><td colspan="3">TOTAL GERAL</td><td colspan="2">R$398.513,00</td></tr>
+</table>

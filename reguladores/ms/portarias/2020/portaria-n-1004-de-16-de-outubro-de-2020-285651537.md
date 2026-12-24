@@ -33,7 +33,9 @@ Considerando a avaliação da Coordenação-Geral de Atenção Especializada (CG
 
 **Art. 1º** Fica incluído código 35.07 - SERVIÇO DE REFERÊNCIA EIXO I DR DE ORIGEM GENÉTICA: 1 ANOMALIAS CONGÊNITAS OU DE MANIFESTAÇÃO - na habilitação do estabelecimento de saúde a seguir descrito:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF</p></td>      <td rowspan="1" colspan="1"><p>CNES</p></td>      <td rowspan="1" colspan="1"><p>CNPJ</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>AMBULATÓRIO DE ESPECIALIDADE DA FUABC/FACULDADE DE MEDICINA ABC/SANTO ANDRÉ</p></td>      <td rowspan="1" colspan="1"><p>2789582</p></td>      <td rowspan="1" colspan="1"><p>57.571.275/0004-45</p></td>      <td rowspan="1" colspan="1"><p>SERVIÇO DE ATENÇÃO ESPECIALIZADA EM DOENÇAS RARAS</p></td>      <td rowspan="1" colspan="1"><p>35.07 - SERVIÇO DE REFERÊNCIA EIXO I DR DE ORIGEM GENÉTICA: 1 ANOMALIAS CONGÊNITAS OU DE MANIFESTAÇÃO TARDIA</p></td>     </tr>    </tbody>   </table>
+| RAZÃO SOCIAL/NOME FANTASIA/MUNICÍPIO/UF | CNES | CNPJ | TIPO DE HABILITAÇÃO | CÓDIGO E DESCRIÇÃO DA HABILITAÇÃO |
+| --- | --- | --- | --- | --- |
+| AMBULATÓRIO DE ESPECIALIDADE DA FUABC/FACULDADE DE MEDICINA ABC/SANTO ANDRÉ | 2789582 | 57.571.275/0004-45 | SERVIÇO DE ATENÇÃO ESPECIALIZADA EM DOENÇAS RARAS | 35.07 - SERVIÇO DE REFERÊNCIA EIXO I DR DE ORIGEM GENÉTICA: 1 ANOMALIAS CONGÊNITAS OU DE MANIFESTAÇÃO TARDIA |
 
 **Parágrafo único.** O estabelecimento de saúde descrito no caput é habilitado como Serviço de Atenção Especializada em Doenças Raras, conforme Portaria nº 3.372/GM/MS, de 29 de novembro de 2016.
 

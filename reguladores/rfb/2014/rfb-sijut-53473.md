@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/53473/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/53473/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "53473"
-sha256_texto: "538c2763feb3b196b021ae3ddb3b6cbb0fb45e3ba8ae7366017b8c2e12d6299b"
+sha256_texto: "146a8f60ef80f1c0e2520f645b05bde186260c1729ae191f243d9307c048bdbe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/JOA nº 32, de 20 de junho de 2014
@@ -43,4 +43,5 @@ Três parcelas consecutivas ou seis alternadas sem recolhimento ou com recolhime
 
 Relação dos CNPJs das pessoas jurídicas excluídas
 
-<table>  	<col>  	<col>  	<tr>  		<td>  			<p>04.410.416/0001-39</p>  		</td>  		<td>  			<p>FIDERTEC  			TRANSPORTES LTDA - EPP</p>  		</td>  	</tr>  </table>
+| 04.410.416/0001-39 | FIDERTEC TRANSPORTES LTDA - EPP |
+| --- | --- |

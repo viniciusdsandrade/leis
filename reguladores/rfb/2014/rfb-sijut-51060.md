@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/51060/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/51060/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "51060"
-sha256_texto: "185ec7eadc63448b5396a4fa8531456b4c592e8d30cf8b93bc3b51b460ed28ec"
+sha256_texto: "0be5013a9dc088bacd7a4cb8392f7b0347b5c28fe1a39def0ce357105e87bcfe"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 70, de 18 de março de 2014
@@ -25,6 +25,8 @@ DANIEL DE SOUZA TRIGUEIRO, Chefe Substituto da Seção de Programação, Avalia�
 
 1\. Autorizar o fornecimento de 1.086(um mil e oitenta e seis) selos de controle, tipo Uísque, cor amarela, para selagem no exterior, a empresa PERNOD RICARD BRASIL INDÚSTRIA E COMÉRCIO LTDA., CNPJ nº 33.856.394/0001-33, inscrita no Registro Especial de Estabelecimento Importador de Bebidas Alcoólicas sob nº 04101/055, na categoria de Importador, de acordo com os seguintes elementos abaixo discriminados.
 
-<table>   <tr>    <td>    <p>Marca Comercial</p>    </td>    <td>    <p>Características do Produto</p>    </td>    <td>    <p>Quantidade de Unidade</p>    </td>   </tr>   <tr>    <td>    <p>GLENLIVET CANISTER 18    YEARS</p>    </td>    <td>    <p>Caixas de 6 garrafas de 1.000 ml, 40 GL, idade 18 anos, puro malte.</p>    </td>    <td>    <p>1.086</p>    </td>   </tr>  </table>
+| Marca Comercial | Características do Produto | Quantidade de Unidade |
+| --- | --- | --- |
+| GLENLIVET CANISTER 18 YEARS | Caixas de 6 garrafas de 1.000 ml, 40 GL, idade 18 anos, puro malte. | 1.086 |
 
 DANIEL DE SOUZA TRIGUEIRO

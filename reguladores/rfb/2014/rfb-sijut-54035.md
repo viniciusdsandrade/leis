@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/54035/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54035/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "54035"
-sha256_texto: "3704857adcea3b02b141731444bdfe55c972f4c174b67b1301d93ff2ec72d568"
+sha256_texto: "c21105b2e29bf9ec2e1884b0194ae14f0fdf2de9e2215608aab61d61822d6454"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/SCS nº 8, de 11 de julho de 2014
@@ -41,4 +41,11 @@ ANEXO ÚNICO
 
 Enquadramento de produtos para efeito de cálculo e pagamento do IPI
 
-<table>  	<col>  	<col>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>MARCA  			COMERCIAL</p>  		</td>  		<td>  			<p>CAPACIDADE  			(mililitros)</p>  		</td>  		<td>  			<p>CÓDIGO  			TIPI</p>  		</td>  		<td>  			<p>ENQUADRAMENTO  			(letra)</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.123.592/0001-06</p>  		</td>  		<td>  			<p>VINHOS  			PANIZ BRANCO (VINHO COMUM)</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.123.592/0001-06</p>  		</td>  		<td>  			<p>VINHOS  			PANIZ TINTO (VINHO COMUM)</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>15.123.592/0001-06</p>  		</td>  		<td>  			<p>VINHOS  			PANIZ NIAGRA (VINHO COMUM)</p>  		</td>  		<td>  			<p>Acima  			de 1000ml</p>  		</td>  		<td>  			<p>2204.21.00</p>  		</td>  		<td>  			<p>F</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.586.405/0001-46</p>  		</td>  		<td>  			<p>SAMBA  			SUL NINNOFF LICHIA</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2206.00.90</p>  		</td>  		<td>  			<p>D</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.586.405/0001-46</p>  		</td>  		<td>  			<p>MIKS  			- MAÇÃ VERDE, CHÁ MATE E ÁGUA TÔNICA</p>  		</td>  		<td>  			<p>De  			181ml até 375ml</p>  		</td>  		<td>  			<p>2208.90.00  			Ex 02</p>  		</td>  		<td>  			<p>G</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>90.586.405/0001-46</p>  		</td>  		<td>  			<p>NINON</p>  		</td>  		<td>  			<p>De  			671ml até 1000ml</p>  		</td>  		<td>  			<p>2208.40.00</p>  		</td>  		<td>  			<p>J</p>  		</td>  	</tr>  </table>
+| CNPJ | MARCA COMERCIAL | CAPACIDADE (mililitros) | CÓDIGO TIPI | ENQUADRAMENTO (letra) |
+| --- | --- | --- | --- | --- |
+| 15.123.592/0001-06 | VINHOS PANIZ BRANCO (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | F |
+| 15.123.592/0001-06 | VINHOS PANIZ TINTO (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | F |
+| 15.123.592/0001-06 | VINHOS PANIZ NIAGRA (VINHO COMUM) | Acima de 1000ml | 2204.21.00 | F |
+| 90.586.405/0001-46 | SAMBA SUL NINNOFF LICHIA | De 671ml até 1000ml | 2206.00.90 | D |
+| 90.586.405/0001-46 | MIKS - MAÇÃ VERDE, CHÁ MATE E ÁGUA TÔNICA | De 181ml até 375ml | 2208.90.00 Ex 02 | G |
+| 90.586.405/0001-46 | NINON | De 671ml até 1000ml | 2208.40.00 | J |

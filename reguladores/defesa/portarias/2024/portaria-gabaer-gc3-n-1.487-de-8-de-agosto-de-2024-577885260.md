@@ -47,4 +47,12 @@ Ten Brig Ar MARCELO KANITZ DAMASCENO
 
 ## ANEXO I — TABELA DE PERCENTUAL A SER DEDUZIDO DOS VALORES DE TARIFAS REPASSADOS AOS PROVEDORES DE SERVIÇOS
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="2"><p>DESPESAS DE COBRANÇA INCIDENTES SOBRE AS TARIFAS DE NAVEGAÇÃO AÉREA</p></td>     </tr>     <tr>      <td rowspan="1" colspan="2"><p>PERCENTUAL A SER DEDUZIDO DOS VALORES DE TARIFAS REPASSADOS AOS PROVEDORES DE SERVIÇOS</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>TARIFAS</p></td>      <td rowspan="1" colspan="1"><p>Percentuais</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de Uso das Comunicações e dos Auxílios à Navegação Aérea em Rota - TAN</p></td>      <td rowspan="1" colspan="1"><p>1,32%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de Uso das Comunicações e dos Auxílios-Rádio à Navegação Aérea em Área de Controle de Aproximação - TAT APP</p></td>      <td rowspan="1" colspan="1"><p>1,32%</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Tarifa de Uso das Comunicações e dos Auxílios-Rádio à Navegação Aérea em Área de Controle de Aeródromo - TAT ADR</p></td>      <td rowspan="1" colspan="1"><p>1,32%</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="2">DESPESAS DE COBRANÇA INCIDENTES SOBRE AS TARIFAS DE NAVEGAÇÃO AÉREA</td></tr>
+<tr><td colspan="2">PERCENTUAL A SER DEDUZIDO DOS VALORES DE TARIFAS REPASSADOS AOS PROVEDORES DE SERVIÇOS</td></tr>
+<tr><td>TARIFAS</td><td>Percentuais</td></tr>
+<tr><td>Tarifa de Uso das Comunicações e dos Auxílios à Navegação Aérea em Rota - TAN</td><td>1,32%</td></tr>
+<tr><td>Tarifa de Uso das Comunicações e dos Auxílios-Rádio à Navegação Aérea em Área de Controle de Aproximação - TAT APP</td><td>1,32%</td></tr>
+<tr><td>Tarifa de Uso das Comunicações e dos Auxílios-Rádio à Navegação Aérea em Área de Controle de Aeródromo - TAT ADR</td><td>1,32%</td></tr>
+</table>

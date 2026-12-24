@@ -23,7 +23,18 @@ O REITOR DA UNIVERSIDADE FEDERAL DO RECÔNCAVO DA BAHIA, no uso de suas atribui�
 
 Homologar o resultado do Concurso Público de Provas e Títulos realizado por esta Universidade, para os cargos da carreira do Magistério Superior, para exercício no Centro de Ciências da Saúde, conforme Edital nº. 05, de 01/10/2021, publicado no DOU de 05/10/2021, nº. 189, página 70, e no sítio www.ufrb.edu.br/concursos.
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="6"><p><strong>AMPLA CONCORRÊNCIA</strong></p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Saúde da Mulher/ Práticas do Cuidado em Saúde</p><p>Processo principal:23007.000027847/2021-43</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível:</p><p>Auxiliar A</p></td>      <td rowspan="1" colspan="1"><p>Regime: 20h</p></td>      <td rowspan="1" colspan="1"><p>Centro: CCS</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Não houve aprovados</p></td>     </tr>     <tr>      <td rowspan="1" colspan="6"><p>Atenção Primária<strong>à Saúde/ Práticas do Cuidado em Saúde</strong></p><p>Processo principal: 23007.000027849/2021-86</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Classificação</p></td>      <td rowspan="1" colspan="1"><p>Nome</p></td>      <td rowspan="1" colspan="1"><p>Nível: Assistente A</p></td>      <td rowspan="1" colspan="1"><p>Regime: DE</p></td>      <td rowspan="1" colspan="1"><p>Centro: CCS</p></td>      <td rowspan="1" colspan="1"><p>Processo</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>1º Lugar</p></td>      <td rowspan="1" colspan="4"><p>ANDRÉ LUÍS MELO DOS SANTOS</p></td>      <td rowspan="1" colspan="1"><p>23007.00027851/2021-32</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>2º Lugar</p></td>      <td rowspan="1" colspan="4"><p>JOSÉ VENÂNCIO BONFIM ANDRADE</p></td>      <td rowspan="1" colspan="1"><p>23007.00027852/2021-05</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>3º Lugar</p></td>      <td rowspan="1" colspan="4"><p>FERNANDA ALMEIDA DO VALLE</p></td>      <td rowspan="1" colspan="1"><p>23007.00027853/2021-75</p></td>     </tr>    </tbody>   </table>
+<table>
+<tr></tr>
+<tr><td colspan="6"><strong>AMPLA CONCORRÊNCIA</strong></td></tr>
+<tr><td colspan="6">Saúde da Mulher/ Práticas do Cuidado em Saúde<br>Processo principal:23007.000027847/2021-43</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível:<br>Auxiliar A</td><td>Regime: 20h</td><td>Centro: CCS</td><td>Processo</td></tr>
+<tr><td colspan="6">Não houve aprovados</td></tr>
+<tr><td colspan="6">Atenção Primária<strong>à Saúde/ Práticas do Cuidado em Saúde</strong><br>Processo principal: 23007.000027849/2021-86</td></tr>
+<tr><td>Classificação</td><td>Nome</td><td>Nível: Assistente A</td><td>Regime: DE</td><td>Centro: CCS</td><td>Processo</td></tr>
+<tr><td>1º Lugar</td><td colspan="4">ANDRÉ LUÍS MELO DOS SANTOS</td><td>23007.00027851/2021-32</td></tr>
+<tr><td>2º Lugar</td><td colspan="4">JOSÉ VENÂNCIO BONFIM ANDRADE</td><td>23007.00027852/2021-05</td></tr>
+<tr><td>3º Lugar</td><td colspan="4">FERNANDA ALMEIDA DO VALLE</td><td>23007.00027853/2021-75</td></tr>
+</table>
 
 1\. Os candidatos deverão manter atualizados seus endereços para correspondência, informando-os em caso de mudança, à Coordenadoria de Desenvolvimento de Pessoal, através do e-mail concursos@progep.ufrb.edu.br. Serão excluídos deste concurso os candidatos não localizados em tempo hábil.
 

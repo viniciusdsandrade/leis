@@ -53,4 +53,56 @@ Rodrigo Sergio Dias
 
 ## ANEXO I
 
-<table><tr></tr><tr><td><p>MUNICÍPIOS SELECIONADOS NO ESTADO DA PARAÍBA</p></td></tr><tr><td><p>ORDEM</p></td><td><p>MUNICÍPIO</p></td><td><p>NOTA</p></td></tr><tr><td><p>1º</p></td><td><p>Casserengue</p></td><td><p>3,1310</p></td></tr><tr><td><p>2º</p></td><td><p>Santana de Mangueira</p></td><td><p>3,0763</p></td></tr><tr><td><p>3º</p></td><td><p>Natuba</p></td><td><p>3,0708</p></td></tr><tr><td><p>4º</p></td><td><p>São José da Lagoa Tapada</p></td><td><p>2,8746</p></td></tr><tr><td><p>5º</p></td><td><p>Riachão</p></td><td><p>3,0746</p></td></tr><tr><td><p>6º</p></td><td><p>Manaíra</p></td><td><p>3,0860</p></td></tr><tr><td><p>7º</p></td><td><p>Maturéia</p></td><td><p>3,0609</p></td></tr><tr><td><p>8º</p></td><td><p>Marcação</p></td><td><p>2,4698</p></td></tr><tr><td><p>9º</p></td><td><p>Mãe d'Água</p></td><td><p>2,7329</p></td></tr><tr><td><p>10º</p></td><td><p>Ibiara</p></td><td><p>2,9014</p></td></tr><tr><td><p>11º</p></td><td><p>Nova Olinda</p></td><td><p>2,8309</p></td></tr><tr><td><p>12º</p></td><td><p>Água Branca</p></td><td><p>2,8724</p></td></tr><tr><td><p>13º</p></td><td><p>Olho d'Água</p></td><td><p>2,9969</p></td></tr><tr><td><p>14º</p></td><td><p>Juru</p></td><td><p>2,8478</p></td></tr><tr><td><p>15º</p></td><td><p>Bananeiras</p></td><td><p>2,9695</p></td></tr><tr><td><p>16º</p></td><td><p>São Francisco</p></td><td><p>2,7791</p></td></tr><tr><td><p>17º</p></td><td><p>Cajazeirinhas</p></td><td><p>2,8722</p></td></tr><tr><td><p>18º</p></td><td><p>São José dos Ramos</p></td><td><p>3,2890</p></td></tr><tr><td><p>19º</p></td><td><p>Desterro</p></td><td><p>2,9022</p></td></tr><tr><td><p>20º</p></td><td><p>Aguiar</p></td><td><p>2,9033</p></td></tr><tr><td><p>21º</p></td><td><p>Bom Sucesso</p></td><td><p>2,7544</p></td></tr><tr><td><p>22º</p></td><td><p>Triunfo</p></td><td><p>2,8177</p></td></tr><tr><td><p>23º</p></td><td><p>Brejo dos Santos</p></td><td><p>2,9132</p></td></tr><tr><td><p>24º</p></td><td><p>Serra Grande</p></td><td><p>2,9739</p></td></tr><tr><td><p>25º</p></td><td><p>Pedra Lavrada</p></td><td><p>2,8935</p></td></tr><tr><td><p>26º</p></td><td><p>Solânea</p></td><td><p>2,9342</p></td></tr><tr><td><p>27º</p></td><td><p>Caiçara</p></td><td><p>2,9289</p></td></tr><tr><td><p>28º</p></td><td><p>Cruz do Espírito Santo</p></td><td><p>3,0037</p></td></tr><tr><td><p>29º</p></td><td><p>Marizópolis</p></td><td><p>2,7855</p></td></tr><tr><td><p>30º</p></td><td><p>Cuité de Mamanguape</p></td><td><p>2,9632</p></td></tr><tr><td><p>31º</p></td><td><p>Igaracy</p></td><td><p>2,9021</p></td></tr><tr><td><p>32º</p></td><td><p>Areia</p></td><td><p>2,9359</p></td></tr><tr><td><p>33º</p></td><td><p>São José de Piranhas</p></td><td><p>2,8744</p></td></tr><tr><td><p>34º</p></td><td><p>Congo</p></td><td><p>2,9541</p></td></tr><tr><td><p>35º</p></td><td><p>Sertãozinho</p></td><td><p>2,8984</p></td></tr><tr><td><p>36º</p></td><td><p>Poço de José de Moura</p></td><td><p>2,8522</p></td></tr><tr><td><p>37º</p></td><td><p>Pocinhos</p></td><td><p>2,0717</p></td></tr><tr><td><p>38º</p></td><td><p>Areia de Baraúnas</p></td><td><p>2,8354</p></td></tr><tr><td><p>39º</p></td><td><p>São José do Bonfim</p></td><td><p>2,9325</p></td></tr><tr><td><p>40º</p></td><td><p>Remígio</p></td><td><p>2,8784</p></td></tr><tr><td><p>41º</p></td><td><p>Piancó</p></td><td><p>2,8669</p></td></tr><tr><td><p>42º</p></td><td><p>Quixabá</p></td><td><p>2,7868</p></td></tr><tr><td><p>43º</p></td><td><p>Esperança</p></td><td><p>2,8687</p></td></tr><tr><td><p>44º</p></td><td><p>Picuí</p></td><td><p>2,8546</p></td></tr><tr><td><p>45º</p></td><td><p>São Bento</p></td><td><p>2,9096</p></td></tr><tr><td><p>46º</p></td><td><p>Santo André</p></td><td><p>3,0842</p></td></tr><tr><td><p>47º</p></td><td><p>Nova Palmeira</p></td><td><p>2,8021</p></td></tr><tr><td><p>48º</p></td><td><p>Alhandra</p></td><td><p>2,7321</p></td></tr><tr><td><p>49º</p></td><td><p>Cabaceiras</p></td><td><p>2,7034</p></td></tr><tr><td><p>50º</p></td><td><p>Boa Vista</p></td><td><p>2,4036</p></td></tr></table>
+| MUNICÍPIOS SELECIONADOS NO ESTADO DA PARAÍBA |  |  |
+| --- | --- | --- |
+| ORDEM | MUNICÍPIO | NOTA |
+| 1º | Casserengue | 3,1310 |
+| 2º | Santana de Mangueira | 3,0763 |
+| 3º | Natuba | 3,0708 |
+| 4º | São José da Lagoa Tapada | 2,8746 |
+| 5º | Riachão | 3,0746 |
+| 6º | Manaíra | 3,0860 |
+| 7º | Maturéia | 3,0609 |
+| 8º | Marcação | 2,4698 |
+| 9º | Mãe d'Água | 2,7329 |
+| 10º | Ibiara | 2,9014 |
+| 11º | Nova Olinda | 2,8309 |
+| 12º | Água Branca | 2,8724 |
+| 13º | Olho d'Água | 2,9969 |
+| 14º | Juru | 2,8478 |
+| 15º | Bananeiras | 2,9695 |
+| 16º | São Francisco | 2,7791 |
+| 17º | Cajazeirinhas | 2,8722 |
+| 18º | São José dos Ramos | 3,2890 |
+| 19º | Desterro | 2,9022 |
+| 20º | Aguiar | 2,9033 |
+| 21º | Bom Sucesso | 2,7544 |
+| 22º | Triunfo | 2,8177 |
+| 23º | Brejo dos Santos | 2,9132 |
+| 24º | Serra Grande | 2,9739 |
+| 25º | Pedra Lavrada | 2,8935 |
+| 26º | Solânea | 2,9342 |
+| 27º | Caiçara | 2,9289 |
+| 28º | Cruz do Espírito Santo | 3,0037 |
+| 29º | Marizópolis | 2,7855 |
+| 30º | Cuité de Mamanguape | 2,9632 |
+| 31º | Igaracy | 2,9021 |
+| 32º | Areia | 2,9359 |
+| 33º | São José de Piranhas | 2,8744 |
+| 34º | Congo | 2,9541 |
+| 35º | Sertãozinho | 2,8984 |
+| 36º | Poço de José de Moura | 2,8522 |
+| 37º | Pocinhos | 2,0717 |
+| 38º | Areia de Baraúnas | 2,8354 |
+| 39º | São José do Bonfim | 2,9325 |
+| 40º | Remígio | 2,8784 |
+| 41º | Piancó | 2,8669 |
+| 42º | Quixabá | 2,7868 |
+| 43º | Esperança | 2,8687 |
+| 44º | Picuí | 2,8546 |
+| 45º | São Bento | 2,9096 |
+| 46º | Santo André | 3,0842 |
+| 47º | Nova Palmeira | 2,8021 |
+| 48º | Alhandra | 2,7321 |
+| 49º | Cabaceiras | 2,7034 |
+| 50º | Boa Vista | 2,4036 |

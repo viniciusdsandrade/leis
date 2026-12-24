@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/56662/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/56662/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "56662"
-sha256_texto: "bc90601aa65cddb94ea0f0ba1592eb02cbd6f8e107e6c87d6d798afbc4168697"
+sha256_texto: "14ce25b8a40fa69790192e48b4b27d0d4acc5bb90c96ed2c093b38238e424322"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/CTA nº 119, de 25 de setembro de 2014
@@ -25,6 +25,8 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM CURITIBA – PR, no uso das atribuiç
 
 Artigo único. Declarar a nulidade da inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) abaixo identificada, tendo em vista a constatação de multiplicidade de inscrições, conforme apurado no respectivo processo administrativo fiscal.
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>CONTRIBUINTE</p>  		</td>  		<td>  			<p>CNPJ</p>  		</td>  		<td>  			<p>PROCESSO</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>FUNDAÇÃO  			CULTURAL DE CURITIBA</p>  		</td>  		<td>  			<p>05.697.902/0001-42</p>  		</td>  		<td>  			<p>10980.005985/2003-88</p>  		</td>  	</tr>  </table>
+| CONTRIBUINTE | CNPJ | PROCESSO |
+| --- | --- | --- |
+| FUNDAÇÃO CULTURAL DE CURITIBA | 05.697.902/0001-42 | 10980.005985/2003-88 |
 
 ARTHUR CEZAR ROCHA CAZELLA

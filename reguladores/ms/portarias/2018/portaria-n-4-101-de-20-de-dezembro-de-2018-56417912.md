@@ -63,4 +63,9 @@ GILBERTO OCCHI
 
 Entes Habilitados para Recebimento de recurso de emenda para incremento temporário do componente de custeio do Piso de Atenção Básica (PAB)
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>MUNICÍPIO</p></td><td><p>ENTIDADE</p></td><td><p>Nº DA PROPOSTA</p></td><td><p>CÓD. EMENDA</p></td><td><p>VALOR POR PARLAMENTAR (R$)</p></td><td><p>VALOR TOTAL DA PROPOSTA (R$)</p></td><td><p>FUNCIONAL PROGRAMÁTICA</p></td></tr><tr><td><p>MT</p></td><td><p>NOVA GUARITA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE NOVA GUARITA - MT</p></td><td><p>36000237552201800</p></td><td><p>71120012</p></td><td><p>147.000,00</p></td><td><p>147.000,00</p></td><td><p>10122201545250051</p></td></tr><tr><td><p>PI</p></td><td><p>PARNAIBA</p></td><td><p>FUNDO MUNICIPAL DE SAUDE</p></td><td><p>36000238308201800</p></td><td><p>71190008</p></td><td><p>100.000,00</p></td><td><p>100.000,00</p></td><td><p>10122201545250022</p></td></tr><tr><td><p>SE</p></td><td><p>NOSSA SENHORA DO SOCORRO</p></td><td><p>FUNDO MUNICIPAL DE SAUDE DE NOSSA SENHORA DO SOCORRO</p></td><td><p>36000236489201800</p></td><td><p>71270002</p></td><td><p>323.658,00</p></td><td><p>323.658,00</p></td><td><p>10122201545250028</p></td></tr><tr><td><p>TOTAL</p></td><td><p>3 PROPOSTAS</p></td><td></td><td><p>570.658,00</p></td><td></td></tr></table>
+| UF | MUNICÍPIO | ENTIDADE | Nº DA PROPOSTA | CÓD. EMENDA | VALOR POR PARLAMENTAR (R$) | VALOR TOTAL DA PROPOSTA (R$) | FUNCIONAL PROGRAMÁTICA |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | NOVA GUARITA | FUNDO MUNICIPAL DE SAUDE DE NOVA GUARITA - MT | 36000237552201800 | 71120012 | 147.000,00 | 147.000,00 | 10122201545250051 |
+| PI | PARNAIBA | FUNDO MUNICIPAL DE SAUDE | 36000238308201800 | 71190008 | 100.000,00 | 100.000,00 | 10122201545250022 |
+| SE | NOSSA SENHORA DO SOCORRO | FUNDO MUNICIPAL DE SAUDE DE NOSSA SENHORA DO SOCORRO | 36000236489201800 | 71270002 | 323.658,00 | 323.658,00 | 10122201545250028 |
+| TOTAL | 3 PROPOSTAS |  | 570.658,00 |  |  |  |  |

@@ -37,7 +37,15 @@ BANCO DE TECIDO OCULAR HUMANO: 24.13
 
 ESPIRITO SANTO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 3 51 10 ES 02</p></td></tr><tr><td><p>II - Denominação: Hospital Evangélico de Vila Velha/Associação Evangélica Beneficente Espirito Santense</p></td></tr><tr><td><p>III - CNPJ: 28.127.926/0001-61</p></td></tr><tr><td><p>IV - CNES: 2494442</p></td></tr><tr><td><p>V - Endereço: Rua Venus, s/n , Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.</p></td></tr></table>
+I - Nº do SNT 3 51 10 ES 02
+
+II - Denominação: Hospital Evangélico de Vila Velha/Associação Evangélica Beneficente Espirito Santense
+
+III - CNPJ: 28.127.926/0001-61
+
+IV - CNES: 2494442
+
+V - Endereço: Rua Venus, s/n , Bairro: Alecrim, Vila Velha/ES, CEP: 29.118-060.
 
 **Art. 2º** A renovação de autorização concedida por meio desta Portaria terá validade de quatro anos a contar desta publicação.
 

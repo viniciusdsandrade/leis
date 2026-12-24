@@ -45,4 +45,6 @@ EDUARDO PAZUELLO
 
 MUNICÍPIO
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>UF</p></td>      <td rowspan="1" colspan="1"><p>MUNICÍPIO</p></td>      <td rowspan="1" colspan="1"><p>IBGE</p></td>      <td rowspan="1" colspan="1"><p>TIPO DE REPASSE</p></td>      <td rowspan="1" colspan="1"><p>TIPO</p></td>      <td rowspan="1" colspan="1"><p>PORTARIA DE HABILITAÇÃO</p></td>      <td rowspan="1" colspan="1"><p>ANO</p></td>      <td rowspan="1" colspan="1"><p>VALOR</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>PI</p></td>      <td rowspan="1" colspan="1"><p>PICOS</p></td>      <td rowspan="1" colspan="1"><p>220800</p></td>      <td rowspan="1" colspan="1"><p>MUNICIPAL</p></td>      <td rowspan="1" colspan="1"><p>3</p></td>      <td rowspan="1" colspan="1"><p>Portaria 2.394, 11/10/2013</p></td>      <td rowspan="1" colspan="1"><p>2013</p></td>      <td rowspan="1" colspan="1"><p>R$ 120.000,00</p></td>     </tr>    </tbody>   </table>
+| UF | MUNICÍPIO | IBGE | TIPO DE REPASSE | TIPO | PORTARIA DE HABILITAÇÃO | ANO | VALOR |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| PI | PICOS | 220800 | MUNICIPAL | 3 | Portaria 2.394, 11/10/2013 | 2013 | R$ 120.000,00 |

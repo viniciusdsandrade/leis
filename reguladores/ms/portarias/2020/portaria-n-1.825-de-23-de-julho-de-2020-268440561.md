@@ -41,4 +41,7 @@ EDUARDO PAZZUELO
 
 ## ANEXO
 
-<table><tr></tr><tr><td><p>UF</p></td><td><p>CÓDIGO</p></td><td><p>MUNICÍPIO</p></td><td><p>PORTARIA DE HABILITAÇÃO</p></td><td><p>RECURSO ANUAL (R$)</p></td><td><p>RECURSO MENSAL (R$)</p></td><td><p>FAIXA DE PRODUÇÃO PRÓTESES DENTÁRIAS</p></td><td><p>GESTÃO</p></td></tr><tr><td><p>MT</p></td><td><p>510794</p></td><td><p>TABAPORÃ</p></td><td><p>Portaria nº 1.289, de 25 de maio de 2017.</p></td><td><p>R$ 90.000,00</p></td><td><p>R$ 7.500,00</p></td><td><p>20-50</p></td><td><p>MUNICIPAL</p></td></tr><tr><td><p>SP</p></td><td><p>355610</p></td><td><p>VALENTIM GENTIL</p></td><td><p>Portaria nº 3.168, de 09 dezembro de 2019.</p></td><td><p>R$ 90.000,00</p></td><td><p>R$ 7.500,00</p></td><td><p>20-50</p></td><td><p>MUNICIPAL</p></td></tr></table>
+| UF | CÓDIGO | MUNICÍPIO | PORTARIA DE HABILITAÇÃO | RECURSO ANUAL (R$) | RECURSO MENSAL (R$) | FAIXA DE PRODUÇÃO PRÓTESES DENTÁRIAS | GESTÃO |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MT | 510794 | TABAPORÃ | Portaria nº 1.289, de 25 de maio de 2017. | R$ 90.000,00 | R$ 7.500,00 | 20-50 | MUNICIPAL |
+| SP | 355610 | VALENTIM GENTIL | Portaria nº 3.168, de 09 dezembro de 2019. | R$ 90.000,00 | R$ 7.500,00 | 20-50 | MUNICIPAL |

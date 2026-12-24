@@ -35,7 +35,9 @@ FÍGADO: 24.09
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 02 01 SP 46</p></td></tr><tr><td><p>II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;</p></td></tr></table>
+I - Nº do SNT 1 02 01 SP 46
+
+II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;
 
 **Art. 2º** Ficam excluídos da equipe de transplante habilitada pela Portaria nº 1.038/SAS/MS, de 5 de junho de 2017, publicada no Diário Oficial da União nº 107, de 6 de junho de 2017, Seção 1, página 53, os membros a seguir:
 
@@ -43,7 +45,11 @@ PÂNCREAS: 24.04
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 32 11 SP 03</p></td></tr><tr><td><p>II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;</p></td></tr><tr><td><p>III membro: David José de Barros Machado, nefrologista, CRM 85447.</p></td></tr></table>
+I - Nº do SNT 1 32 11 SP 03
+
+II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;
+
+III membro: David José de Barros Machado, nefrologista, CRM 85447.
 
 **Art. 3º** Fica excluído da equipe de transplante habilitada pela Portaria nº 254/SAS/MS, de 20 de fevereiro de 2019, publicada no Diário Oficial da União nº 41, de 27 de fevereiro de 2019, Seção 1, páginas 41 e 42, o membro a seguir:
 
@@ -51,7 +57,9 @@ RIM: 24.08
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 01 00 SP 23</p></td></tr><tr><td><p>II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;</p></td></tr></table>
+I - Nº do SNT 1 01 00 SP 23
+
+II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;
 
 **Art. 4º** Ficam excluídos da equipe de transplante habilitada pela Portaria nº 1.038/SAS/MS, de 5 de junho de 2017, publicada no Diário Oficial da União nº 107, de 6 de junho de 2017, Seção 1, página 53, os membros a seguir:
 
@@ -59,7 +67,11 @@ RIM/PÂNCREAS: 24.05
 
 SÃO PAULO
 
-<table><tr></tr><tr><td><p>I - Nº do SNT 1 31 11 SP 04</p></td></tr><tr><td><p>II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;</p></td></tr><tr><td><p>III membro: David José de Barros Machado, nefrologista, CRM 85447.</p></td></tr></table>
+I - Nº do SNT 1 31 11 SP 04
+
+II - membro: Huda Maria Noujain, cirurgiã geral, CRM 84044;
+
+III membro: David José de Barros Machado, nefrologista, CRM 85447.
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

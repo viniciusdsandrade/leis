@@ -29,7 +29,10 @@ Considerando o Titulo I, Capítulo III, Seção I da Portaria de Consolidação 
 
 **Art. 1º** Ficam habilitados os Municípios a seguir descritos no Programa "De Volta Para Casa", conforme previsto na Portaria de Consolidação nº 5/GM/MS, de 28 de setembro de 2017.
 
-<table><tr></tr><tr><td><p>SP</p></td><td><p>Cerquilho</p></td></tr><tr><td><p>SP</p></td><td><p>Rio das Pedras</p></td></tr><tr><td><p>RJ</p></td><td><p>Sapucaia</p></td></tr></table>
+| SP | Cerquilho |
+| --- | --- |
+| SP | Rio das Pedras |
+| RJ | Sapucaia |
 
 **Art. 2º** Fica estabelecido o prazo de 30 (trinta) dias contados a partir da publicação desta Portaria, para formalizar a adesão do município ao Programa de Volta Pra Casa junto à Secretaria de Atenção à Saúde/Ministério da Saúde, conforme art. 50 da Portaria de Consolidação nº 5/GM/MS, de 28 de setembro de 2017.
 

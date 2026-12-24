@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1872/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1872/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1872"
-sha256_texto: "5f1480a87666afa494ce0e4d7f69c0d88008dbedeb6bb80e4bc055dc074b3a00"
+sha256_texto: "641f0c409607278624da0f4278abefaef6a04738bd31c8f95e4ab4665f3a0359"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 44, de 17 de outubro de 1996
@@ -27,6 +27,6 @@ Declara que que os valores de ressarcimento dos selos de controle, por milheiro 
 
 ------------------------------------------------------ EMPRESA CLASSE VALOR ------------------------------------------------------ American Virginia Ind. Com. Importação e Exportação de Tabacos Ltda. A R$ 28,08 ------------------------------------------------------
 
-<table>      <tbody>        <tr>          <td>            ------------------------------------------------------        EMPRESA               CLASSE            VALOR  ------------------------------------------------------  American Virginia Ind. Com.  Importação e Exportação  de  Tabacos Ltda.                  A              R$ 28,08  ------------------------------------------------------          </td>        </tr>      </tbody>    </table>
+------------------------------------------------------ EMPRESA CLASSE VALOR ------------------------------------------------------ American Virginia Ind. Com. Importação e Exportação de Tabacos Ltda. A R$ 28,08 ------------------------------------------------------
 
 EVERARDO MACIEL
